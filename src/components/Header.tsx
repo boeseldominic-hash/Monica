@@ -18,12 +18,15 @@ export function Header({ bookingUrl }: { bookingUrl: string }) {
         <Link href="/" className="shrink-0" aria-label="Deutsch con Monica">
           <Logo />
         </Link>
-        <nav className="ml-4 hidden items-center gap-5 text-sm font-semibold lg:flex">
+        <nav className="ml-4 hidden items-center gap-5 whitespace-nowrap text-sm font-semibold xl:flex">
           {SECTIONS.map((s) => (
             <Link key={s} href={{ pathname: "/", hash: s }} className="hover:text-coral">
               {t(s)}
             </Link>
           ))}
+          <Link href="/grammatik" className="hover:text-coral">
+            {t("grammar")}
+          </Link>
         </nav>
         <div className="ml-auto flex items-center gap-3">
           <LanguageSwitcher />
@@ -35,7 +38,7 @@ export function Header({ bookingUrl }: { bookingUrl: string }) {
           </a>
           <button
             type="button"
-            className="rounded-lg border-2 border-ink bg-paper px-2.5 py-1.5 text-sm font-bold lg:hidden"
+            className="rounded-lg border-2 border-ink bg-paper px-2.5 py-1.5 text-sm font-bold xl:hidden"
             aria-expanded={open}
             onClick={() => setOpen((o) => !o)}
           >
@@ -44,7 +47,7 @@ export function Header({ bookingUrl }: { bookingUrl: string }) {
         </div>
       </div>
       {open && (
-        <nav className="border-t-2 border-ink bg-paper px-5 py-4 lg:hidden">
+        <nav className="border-t-2 border-ink bg-paper px-5 py-4 xl:hidden">
           <ul className="grid gap-3 font-semibold">
             {SECTIONS.map((s) => (
               <li key={s}>
@@ -53,6 +56,9 @@ export function Header({ bookingUrl }: { bookingUrl: string }) {
                 </Link>
               </li>
             ))}
+            <li>
+              <Link href="/grammatik">{t("grammar")}</Link>
+            </li>
             <li>
               <Link href="/login">{t("login")}</Link>
             </li>

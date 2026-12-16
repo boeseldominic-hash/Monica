@@ -17,9 +17,8 @@ export function Footer() {
         </div>
         <ul className="grid gap-2 text-sm font-semibold sm:justify-self-end">
           <li><Link href="/grammatik" className="hover:text-sun">{t("grammar")}</Link></li>
-          {/* Seiten folgen in Phase 1 (Aviso de privacidad, Términos) */}
-          <li><span className="text-cream/50">{t("privacy")}</span></li>
-          <li><span className="text-cream/50">{t("terms")}</span></li>
+          <li><Link href="/datenschutz" className="hover:text-sun">{t("privacy")}</Link></li>
+          <li><Link href="/agb" className="hover:text-sun">{t("terms")}</Link></li>
         </ul>
       </div>
       <p className="border-t border-cream/15 px-5 py-4 text-center text-xs text-cream/50">

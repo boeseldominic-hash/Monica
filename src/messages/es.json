@@ -13,7 +13,8 @@
     "login": "Entrar",
     "cta": "Clase de prueba",
     "language": "Idioma",
-    "menu": "Menú"
+    "menu": "Menú",
+    "grammar": "Gramática"
   },
   "hero": {
     "eyebrow": "Clases de alemán para hispanohablantes",
@@ -22,7 +23,11 @@
     "subtitle": "Soy Monica, mexicana y profesora de alemán. Te explico el alemán en tu idioma, con paciencia, humor y un plan claro de A1 a C2.",
     "cta": "Reserva tu clase de prueba",
     "secondary": "Ver cómo funciona",
-    "badges": ["Clases 1:1 por Google Meet", "Explicaciones en español", "Ejercicios de A1 a C2"],
+    "badges": [
+      "Clases 1:1 por Google Meet",
+      "Explicaciones en español",
+      "Ejercicios de A1 a C2"
+    ],
     "photo": "Foto de Monica"
   },
   "about": {
@@ -31,19 +36,40 @@
     "p1": "Nací en México y aprendí alemán como tú: entre artículos sin lógica aparente, casos que lo cambian todo y palabras larguísimas. Por eso sé exactamente qué les cuesta a los hispanohablantes y cómo destrabarlo.",
     "p2": "Mis clases son personales, estructuradas y divertidas, y siempre van hacia tu meta: viajar, estudiar, trabajar o vivir en un país de habla alemana.",
     "facts": [
-      { "title": "Mexicana", "text": "Entiendo tu idioma y tu forma de pensar." },
-      { "title": "Tres idiomas", "text": "Clases en español, alemán o inglés." },
-      { "title": "Plan personal", "text": "Una ruta clara de A1 a C2." }
+      {
+        "title": "Mexicana",
+        "text": "Entiendo tu idioma y tu forma de pensar."
+      },
+      {
+        "title": "Tres idiomas",
+        "text": "Clases en español, alemán o inglés."
+      },
+      {
+        "title": "Plan personal",
+        "text": "Una ruta clara de A1 a C2."
+      }
     ]
   },
   "method": {
     "kicker": "Así funciona",
     "title": "De tu primera clase a hablar con confianza",
     "steps": [
-      { "title": "Clase de prueba", "text": "30 minutos para conocernos, ver tu nivel y definir tu meta." },
-      { "title": "Tu plan", "text": "Te armo una ruta por niveles, con temas y metas claras." },
-      { "title": "Clases en vivo", "text": "Clases 1:1 por Google Meet, reservadas en tu propia zona horaria." },
-      { "title": "Practica entre clases", "text": "Ejercicios nuevos cada día en la plataforma, con tu Schnauzer al lado." }
+      {
+        "title": "Clase de prueba",
+        "text": "30 minutos para conocernos, ver tu nivel y definir tu meta."
+      },
+      {
+        "title": "Tu plan",
+        "text": "Te armo una ruta por niveles, con temas y metas claras."
+      },
+      {
+        "title": "Clases en vivo",
+        "text": "Clases 1:1 por Google Meet, reservadas en tu propia zona horaria."
+      },
+      {
+        "title": "Practica entre clases",
+        "text": "Ejercicios nuevos cada día en la plataforma, con tu Schnauzer al lado."
+      }
     ]
   },
   "levels": {
@@ -51,12 +77,36 @@
     "title": "Tu camino de A1 a C2",
     "subtitle": "Basado en el Marco Común Europeo. Cada nivel tiene temas claros y ejercicios hechos a su medida.",
     "items": [
-      { "code": "A1", "name": "Principiante", "text": "Saludar, presentarte, der/die/das, el presente y la vida diaria." },
-      { "code": "A2", "name": "Básico", "text": "Perfekt, acusativo y dativo, verbos modales, tu rutina y tus planes." },
-      { "code": "B1", "name": "Intermedio", "text": "Oraciones subordinadas, preposiciones y Präteritum. Te defiendes en el trabajo y de viaje." },
-      { "code": "B2", "name": "Intermedio alto", "text": "Terminaciones de adjetivos, Konjunktiv II, voz pasiva. Opinas y conversas con fluidez." },
-      { "code": "C1", "name": "Avanzado", "text": "Textos de actualidad, estilo nominal y matices para la universidad y el trabajo." },
-      { "code": "C2", "name": "Maestría", "text": "Análisis de artículos actuales, estilo y precisión casi nativa." }
+      {
+        "code": "A1",
+        "name": "Principiante",
+        "text": "Saludar, presentarte, der/die/das, el presente y la vida diaria."
+      },
+      {
+        "code": "A2",
+        "name": "Básico",
+        "text": "Perfekt, acusativo y dativo, verbos modales, tu rutina y tus planes."
+      },
+      {
+        "code": "B1",
+        "name": "Intermedio",
+        "text": "Oraciones subordinadas, preposiciones y Präteritum. Te defiendes en el trabajo y de viaje."
+      },
+      {
+        "code": "B2",
+        "name": "Intermedio alto",
+        "text": "Terminaciones de adjetivos, Konjunktiv II, voz pasiva. Opinas y conversas con fluidez."
+      },
+      {
+        "code": "C1",
+        "name": "Avanzado",
+        "text": "Textos de actualidad, estilo nominal y matices para la universidad y el trabajo."
+      },
+      {
+        "code": "C2",
+        "name": "Maestría",
+        "text": "Análisis de artículos actuales, estilo y precisión casi nativa."
+      }
     ]
   },
   "portal": {
@@ -64,14 +114,30 @@
     "title": "Para tus días sin clase",
     "subtitle": "Ejercicios que nunca se repiten, con puntos, rachas y un Schnauzer de píxeles que celebra contigo.",
     "features": [
-      { "title": "Ejercicios infinitos", "text": "Generados para tu nivel: artículos, terminaciones, casos y verbos. Nunca la misma pregunta dos veces." },
-      { "title": "Puntos y rachas", "text": "Cada respuesta cuenta. Mira tu progreso por tema y no rompas tu racha diaria." },
-      { "title": "Archivo de aprendizaje", "text": "Repasa todo lo que resolviste, con la solución y la explicación en español." },
-      { "title": "Portal de gramática", "text": "Reglas claras con ejemplos de colores, revisadas por Monica." }
+      {
+        "title": "Ejercicios infinitos",
+        "text": "Generados para tu nivel: artículos, terminaciones, casos y verbos. Nunca la misma pregunta dos veces."
+      },
+      {
+        "title": "Puntos y rachas",
+        "text": "Cada respuesta cuenta. Mira tu progreso por tema y no rompas tu racha diaria."
+      },
+      {
+        "title": "Archivo de aprendizaje",
+        "text": "Repasa todo lo que resolviste, con la solución y la explicación en español."
+      },
+      {
+        "title": "Portal de gramática",
+        "text": "Reglas claras con ejemplos de colores, revisadas por Monica."
+      }
     ],
     "soon": "Próximamente",
     "demoQuestion": "Ich gebe ___ Hund einen Knochen.",
-    "demoOptions": ["der", "dem", "den"],
+    "demoOptions": [
+      "der",
+      "dem",
+      "den"
+    ],
     "demoCorrect": "¡Correcto! Dativo: dem Hund. +10 puntos",
     "demoWrong": "Casi. Después de „geben“ la persona va en dativo: dem Hund.",
     "demoTry": "Pruébalo:"
@@ -98,11 +164,26 @@
     "kicker": "Preguntas",
     "title": "Lo que todos preguntan",
     "items": [
-      { "q": "¿Necesito saber algo de alemán?", "a": "No. Empezamos desde cero si hace falta, y te explico todo en español." },
-      { "q": "¿Cómo son las clases?", "a": "1:1 por Google Meet. Recibes el enlace al reservar y un recordatorio antes de la clase." },
-      { "q": "¿En qué zona horaria das clases?", "a": "Reservas en tu propia zona horaria; el calendario hace la conversión automáticamente." },
-      { "q": "¿Puedo usar la plataforma sin tomar clases?", "a": "Sí, la suscripción mensual funciona sola. Y si tienes un paquete de clases, va incluida." },
-      { "q": "¿Puedo cancelar la suscripción?", "a": "Sí, cuando quieras, con un clic desde tu cuenta." }
+      {
+        "q": "¿Necesito saber algo de alemán?",
+        "a": "No. Empezamos desde cero si hace falta, y te explico todo en español."
+      },
+      {
+        "q": "¿Cómo son las clases?",
+        "a": "1:1 por Google Meet. Recibes el enlace al reservar y un recordatorio antes de la clase."
+      },
+      {
+        "q": "¿En qué zona horaria das clases?",
+        "a": "Reservas en tu propia zona horaria; el calendario hace la conversión automáticamente."
+      },
+      {
+        "q": "¿Puedo usar la plataforma sin tomar clases?",
+        "a": "Sí, la suscripción mensual funciona sola. Y si tienes un paquete de clases, va incluida."
+      },
+      {
+        "q": "¿Puedo cancelar la suscripción?",
+        "a": "Sí, cuando quieras, con un clic desde tu cuenta."
+      }
     ]
   },
   "cta": {
@@ -119,7 +200,12 @@
   },
   "dog": {
     "name": "Max",
-    "bubbles": ["¡Hallo!", "Wuff! ¿Practicamos?", "der, die, das… ¡tú puedes!", "Guten Tag, amigo."]
+    "bubbles": [
+      "¡Hallo!",
+      "Wuff! ¿Practicamos?",
+      "der, die, das… ¡tú puedes!",
+      "Guten Tag, amigo."
+    ]
   },
   "auth": {
     "title": "Entrar",
@@ -143,8 +229,34 @@
     "forbidden": "Esta área es solo para Monica.",
     "subscribe": "Activa tu suscripción para practicar.",
     "hello": "Hola, {name}",
-    "student": ["Próxima clase", "Tus puntos", "Tu nivel"],
-    "admin": ["Ingresos del mes", "Estudiantes", "Calendario"],
+    "student": [
+      "Próxima clase",
+      "Tus puntos",
+      "Tu nivel"
+    ],
+    "admin": [
+      "Ingresos del mes",
+      "Estudiantes",
+      "Calendario"
+    ],
     "back": "Volver al inicio"
+  },
+  "grammar": {
+    "title": "Portal de gramática",
+    "subtitle": "Las reglas más importantes, explicadas en español y con ejemplos de colores. Revisadas por Monica.",
+    "rule": "La regla",
+    "examples": "Ejemplos",
+    "tip": "Truco de Monica",
+    "practice": "Practicar este tema",
+    "practiceSoon": "Los ejercicios llegan con la plataforma",
+    "back": "Todos los temas",
+    "legend": {
+      "m": "masculino",
+      "f": "femenino",
+      "n": "neutro",
+      "p": "plural",
+      "v": "verbo o terminación"
+    },
+    "draft": "Borrador: Monica todavía revisa esta página."
   }
 }
