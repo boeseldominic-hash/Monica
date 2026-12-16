@@ -8,6 +8,7 @@ import b2 from "@/content/pool/b2.json";
 import c1 from "@/content/pool/c1.json";
 import c2 from "@/content/pool/c2.json";
 import { ROUND_SIZE, type Exercise } from "./types";
+import { fromId, generate, templatesFor } from "@/lib/generator/templates";
 
 /**
  * Übungsvorrat: handgeschriebene Beispiele + einmalig erzeugte Übungen (src/content/pool/*.json).
@@ -18,11 +19,11 @@ const ALL: PoolItem[] = [...BANK.map((b) => ({ ...b, id: `bank-${b.id}` })), ...
 const BY_ID = new Map(ALL.map((p) => [p.id, p]));
 
 export function poolSize(level: Level) {
-  return ALL.filter((p) => p.level === level).length;
+  return templatesFor(level).length ? Infinity : ALL.filter((p) => p.level === level).length;
 }
 
 export function poolItem(id: string) {
-  return BY_ID.get(id) ?? null;
+  return BY_ID.get(id) ?? (id.startsWith("g-") ? fromId(id) : null);
 }
 
 type Locale = "es" | "de" | "en";
@@ -44,8 +45,27 @@ export function localize(p: PoolItem, locale: Locale, instructions: Record<Exerc
   };
 }
 
-/** Zieht eine Runde aus noch nicht gesehenen Übungen, gemischt nach Thema und Art. */
+/**
+ * Zieht eine Runde: etwa die Hälfte handgeschriebene Übungen (solange vorhanden),
+ * der Rest kommt frisch aus dem Regel-Generator (A1 bis B2, unbegrenzt).
+ */
 export function drawRound(level: Level, seen: Set<string>, size = ROUND_SIZE): PoolItem[] {
+  const templates = templatesFor(level);
+  const handCount = templates.length ? Math.ceil(size / 2) : size;
+  const hand = drawHand(level, seen, handCount);
+  const out = [...hand];
+  const ids = new Set(out.map((p) => p.id));
+  for (let tries = 0; out.length < size && templates.length && tries < size * 20; tries++) {
+    const t = templates[(out.length + tries) % templates.length];
+    const g = generate(t);
+    if (seen.has(g.id) || ids.has(g.id)) continue;
+    ids.add(g.id);
+    out.push(g);
+  }
+  return shuffle(out);
+}
+
+function drawHand(level: Level, seen: Set<string>, size: number): PoolItem[] {
   const fresh = ALL.filter((p) => p.level === level && !seen.has(p.id));
   shuffle(fresh);
   const picked: PoolItem[] = [];
@@ -62,7 +82,7 @@ export function drawRound(level: Level, seen: Set<string>, size = ROUND_SIZE): P
     if (picked.length >= size) break;
     if (!picked.includes(p)) picked.push(p);
   }
-  return shuffle(picked);
+  return picked;
 }
 
 function shuffle<T>(arr: T[]) {
