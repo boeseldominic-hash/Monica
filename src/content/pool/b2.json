@@ -4346,6 +4346,1308 @@
   ]
  },
  {
+  "id": "b2-10392ed02cb4",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Er sprach so leise, ___ niemand ihn verstand.",
+  "answer": "dass",
+  "explanation": {
+   "es": "um … zu / damit = finalidad; (so)dass = consecuencia.",
+   "de": "um … zu / damit = Ziel; (so)dass = Folge.",
+   "en": "um … zu / damit = purpose; (so)dass = result."
+  },
+  "translation": {
+   "es": "Hablaba tan bajo que nadie lo entendía.",
+   "en": "He spoke so quietly that nobody understood him."
+  },
+  "options": [
+   "dass",
+   "damit",
+   "um"
+  ]
+ },
+ {
+  "id": "b2-e4f87383dc84",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Ich schreibe es auf, ___ ich es nicht vergesse.",
+  "answer": "damit",
+  "explanation": {
+   "es": "um … zu / damit = finalidad; (so)dass = consecuencia.",
+   "de": "um … zu / damit = Ziel; (so)dass = Folge.",
+   "en": "um … zu / damit = purpose; (so)dass = result."
+  },
+  "translation": {
+   "es": "Lo apunto para no olvidarlo.",
+   "en": "I'm writing it down so I don't forget it."
+  },
+  "options": [
+   "damit",
+   "dass",
+   "um"
+  ]
+ },
+ {
+  "id": "b2-be03d45308d8",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Sie spart, ___ ein Haus zu kaufen.",
+  "answer": "um",
+  "explanation": {
+   "es": "um … zu / damit = finalidad; (so)dass = consecuencia.",
+   "de": "um … zu / damit = Ziel; (so)dass = Folge.",
+   "en": "um … zu / damit = purpose; (so)dass = result."
+  },
+  "translation": {
+   "es": "Ahorra para comprar una casa.",
+   "en": "She's saving to buy a house."
+  },
+  "options": [
+   "um",
+   "damit",
+   "sodass"
+  ]
+ },
+ {
+  "id": "b2-d171de813ba8",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Es hatte geschneit, ___ die Schule ausfiel.",
+  "answer": "sodass",
+  "explanation": {
+   "es": "um … zu / damit = finalidad; (so)dass = consecuencia.",
+   "de": "um … zu / damit = Ziel; (so)dass = Folge.",
+   "en": "um … zu / damit = purpose; (so)dass = result."
+  },
+  "translation": {
+   "es": "Había nevado, de modo que se suspendieron las clases.",
+   "en": "It had snowed, so school was cancelled."
+  },
+  "options": [
+   "sodass",
+   "damit",
+   "um"
+  ]
+ },
+ {
+  "id": "b2-3dac1db20b87",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Der Koffer war ___ schwer, dass ich ihn nicht tragen konnte.",
+  "answer": "so",
+  "explanation": {
+   "es": "um … zu / damit = finalidad; (so)dass = consecuencia.",
+   "de": "um … zu / damit = Ziel; (so)dass = Folge.",
+   "en": "um … zu / damit = purpose; (so)dass = result."
+  },
+  "translation": {
+   "es": "La maleta era tan pesada que no podía cargarla.",
+   "en": "The suitcase was so heavy I couldn't carry it."
+  },
+  "options": [
+   "so",
+   "sehr",
+   "zu"
+  ]
+ },
+ {
+  "id": "b2-24c6e5022c4d",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Er ist zu jung, ___ den Film zu sehen.",
+  "answer": "um",
+  "explanation": {
+   "es": "um … zu / damit = finalidad; (so)dass = consecuencia.",
+   "de": "um … zu / damit = Ziel; (so)dass = Folge.",
+   "en": "um … zu / damit = purpose; (so)dass = result."
+  },
+  "translation": {
+   "es": "Es demasiado joven para ver la película.",
+   "en": "He's too young to watch the film."
+  },
+  "options": [
+   "um",
+   "damit",
+   "dass"
+  ]
+ },
+ {
+  "id": "b2-e28fd3f99688",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Wir fahren früher los, ___ wir keinen Stau haben.",
+  "answer": "damit",
+  "explanation": {
+   "es": "um … zu / damit = finalidad; (so)dass = consecuencia.",
+   "de": "um … zu / damit = Ziel; (so)dass = Folge.",
+   "en": "um … zu / damit = purpose; (so)dass = result."
+  },
+  "translation": {
+   "es": "Salimos antes para no encontrar tráfico.",
+   "en": "We're leaving earlier so that we don't hit traffic."
+  },
+  "options": [
+   "damit",
+   "um",
+   "sodass wir"
+  ]
+ },
+ {
+  "id": "b2-c9fb9f6838fd",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Das Wasser ist ___ kalt zum Schwimmen.",
+  "answer": "zu",
+  "explanation": {
+   "es": "um … zu / damit = finalidad; (so)dass = consecuencia.",
+   "de": "um … zu / damit = Ziel; (so)dass = Folge.",
+   "en": "um … zu / damit = purpose; (so)dass = result."
+  },
+  "translation": {
+   "es": "El agua está demasiado fría para nadar.",
+   "en": "The water is too cold for swimming."
+  },
+  "options": [
+   "zu",
+   "so",
+   "sehr so"
+  ]
+ },
+ {
+  "id": "b2-2bb8d1518579",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Er hat sich verletzt, ___ er nicht spielen konnte.",
+  "answer": "sodass",
+  "explanation": {
+   "es": "um … zu / damit = finalidad; (so)dass = consecuencia.",
+   "de": "um … zu / damit = Ziel; (so)dass = Folge.",
+   "en": "um … zu / damit = purpose; (so)dass = result."
+  },
+  "translation": {
+   "es": "Se lastimó, de modo que no pudo jugar.",
+   "en": "He got hurt, so he couldn't play."
+  },
+  "options": [
+   "sodass",
+   "damit",
+   "um"
+  ]
+ },
+ {
+  "id": "b2-392804437cf4",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Ich erkläre es noch einmal, ___ alle es verstehen.",
+  "answer": "damit",
+  "explanation": {
+   "es": "um … zu / damit = finalidad; (so)dass = consecuencia.",
+   "de": "um … zu / damit = Ziel; (so)dass = Folge.",
+   "en": "um … zu / damit = purpose; (so)dass = result."
+  },
+  "translation": {
+   "es": "Lo explico otra vez para que todos lo entiendan.",
+   "en": "I'll explain it again so everyone understands."
+  },
+  "options": [
+   "damit",
+   "um",
+   "dass so"
+  ]
+ },
+ {
+  "id": "b2-0c0f44b4aa15",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Sie lernt jeden Tag, ___ besser zu werden.",
+  "answer": "um",
+  "explanation": {
+   "es": "um … zu / damit = finalidad; (so)dass = consecuencia.",
+   "de": "um … zu / damit = Ziel; (so)dass = Folge.",
+   "en": "um … zu / damit = purpose; (so)dass = result."
+  },
+  "translation": {
+   "es": "Estudia cada día para mejorar.",
+   "en": "She studies every day to get better."
+  },
+  "options": [
+   "um",
+   "damit",
+   "sodass"
+  ]
+ },
+ {
+  "id": "b2-1e558f5ef46f",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Es war ___ laut, dass wir nicht schlafen konnten.",
+  "answer": "so",
+  "explanation": {
+   "es": "um … zu / damit = finalidad; (so)dass = consecuencia.",
+   "de": "um … zu / damit = Ziel; (so)dass = Folge.",
+   "en": "um … zu / damit = purpose; (so)dass = result."
+  },
+  "translation": {
+   "es": "Había tanto ruido que no pudimos dormir.",
+   "en": "It was so loud that we couldn't sleep."
+  },
+  "options": [
+   "so",
+   "zu",
+   "sehr"
+  ]
+ },
+ {
+  "id": "b2-4edbbf3791d2",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "___ er viel arbeitet, verdient er wenig.",
+  "answer": "Obwohl",
+  "explanation": {
+   "es": "Concesión: obwohl (subordinada), trotzdem/dennoch (pos. 1), trotz + genitivo.",
+   "de": "Konzessiv: obwohl (Nebensatz), trotzdem/dennoch (Position 1), trotz + Genitiv.",
+   "en": "concession: obwohl (clause), trotzdem/dennoch (position 1), trotz + genitive."
+  },
+  "translation": {
+   "es": "Aunque trabaja mucho, gana poco.",
+   "en": "Although he works a lot, he earns little."
+  },
+  "options": [
+   "Obwohl",
+   "Trotz",
+   "Dennoch"
+  ]
+ },
+ {
+  "id": "b2-f59dc85233da",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "___ des Regens gingen wir spazieren.",
+  "answer": "Trotz",
+  "explanation": {
+   "es": "Concesión: obwohl (subordinada), trotzdem/dennoch (pos. 1), trotz + genitivo.",
+   "de": "Konzessiv: obwohl (Nebensatz), trotzdem/dennoch (Position 1), trotz + Genitiv.",
+   "en": "concession: obwohl (clause), trotzdem/dennoch (position 1), trotz + genitive."
+  },
+  "translation": {
+   "es": "A pesar de la lluvia, salimos a pasear.",
+   "en": "Despite the rain we went for a walk."
+  },
+  "options": [
+   "Trotz",
+   "Obwohl",
+   "Trotzdem"
+  ]
+ },
+ {
+  "id": "b2-26fc9f512636",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Es war eiskalt. ___ gingen wir spazieren.",
+  "answer": "Trotzdem",
+  "explanation": {
+   "es": "Concesión: obwohl (subordinada), trotzdem/dennoch (pos. 1), trotz + genitivo.",
+   "de": "Konzessiv: obwohl (Nebensatz), trotzdem/dennoch (Position 1), trotz + Genitiv.",
+   "en": "concession: obwohl (clause), trotzdem/dennoch (position 1), trotz + genitive."
+  },
+  "translation": {
+   "es": "Hacía un frío terrible. Aun así, salimos a pasear.",
+   "en": "It was freezing. We went for a walk anyway."
+  },
+  "options": [
+   "Trotzdem",
+   "Trotz",
+   "Obwohl"
+  ]
+ },
+ {
+  "id": "b2-d736ccf0f5af",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Auch ___ es schwierig ist, gebe ich nicht auf.",
+  "answer": "wenn",
+  "explanation": {
+   "es": "Concesión: obwohl (subordinada), trotzdem/dennoch (pos. 1), trotz + genitivo.",
+   "de": "Konzessiv: obwohl (Nebensatz), trotzdem/dennoch (Position 1), trotz + Genitiv.",
+   "en": "concession: obwohl (clause), trotzdem/dennoch (position 1), trotz + genitive."
+  },
+  "translation": {
+   "es": "Aunque sea difícil, no me rindo.",
+   "en": "Even if it's difficult I won't give up."
+  },
+  "options": [
+   "wenn",
+   "ob",
+   "als"
+  ]
+ },
+ {
+  "id": "b2-f857b1691421",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Sie kam zur Arbeit, ___ sie krank war.",
+  "answer": "obwohl",
+  "explanation": {
+   "es": "Concesión: obwohl (subordinada), trotzdem/dennoch (pos. 1), trotz + genitivo.",
+   "de": "Konzessiv: obwohl (Nebensatz), trotzdem/dennoch (Position 1), trotz + Genitiv.",
+   "en": "concession: obwohl (clause), trotzdem/dennoch (position 1), trotz + genitive."
+  },
+  "translation": {
+   "es": "Vino a trabajar aunque estaba enferma.",
+   "en": "She came to work although she was ill."
+  },
+  "options": [
+   "obwohl",
+   "trotzdem",
+   "dennoch"
+  ]
+ },
+ {
+  "id": "b2-7b11ab84500c",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "So schön das Hotel auch ___, es ist zu teuer.",
+  "answer": "ist",
+  "explanation": {
+   "es": "Concesión: obwohl (subordinada), trotzdem/dennoch (pos. 1), trotz + genitivo.",
+   "de": "Konzessiv: obwohl (Nebensatz), trotzdem/dennoch (Position 1), trotz + Genitiv.",
+   "en": "concession: obwohl (clause), trotzdem/dennoch (position 1), trotz + genitive."
+  },
+  "translation": {
+   "es": "Por bonito que sea el hotel, es demasiado caro.",
+   "en": "However nice the hotel is, it's too expensive."
+  },
+  "options": [
+   "ist",
+   "sei",
+   "war es"
+  ]
+ },
+ {
+  "id": "b2-e3b5a271c0ed",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Er ist reich, ___ ist er nicht glücklich.",
+  "answer": "dennoch",
+  "explanation": {
+   "es": "Concesión: obwohl (subordinada), trotzdem/dennoch (pos. 1), trotz + genitivo.",
+   "de": "Konzessiv: obwohl (Nebensatz), trotzdem/dennoch (Position 1), trotz + Genitiv.",
+   "en": "concession: obwohl (clause), trotzdem/dennoch (position 1), trotz + genitive."
+  },
+  "translation": {
+   "es": "Es rico; sin embargo no es feliz.",
+   "en": "He's rich; nevertheless he isn't happy."
+  },
+  "options": [
+   "dennoch",
+   "obwohl",
+   "trotz"
+  ]
+ },
+ {
+  "id": "b2-cb1f069f7bde",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Ungeachtet ___ Kritik setzte er das Projekt fort.",
+  "answer": "der",
+  "explanation": {
+   "es": "Concesión: obwohl (subordinada), trotzdem/dennoch (pos. 1), trotz + genitivo.",
+   "de": "Konzessiv: obwohl (Nebensatz), trotzdem/dennoch (Position 1), trotz + Genitiv.",
+   "en": "concession: obwohl (clause), trotzdem/dennoch (position 1), trotz + genitive."
+  },
+  "translation": {
+   "es": "Pese a las críticas, continuó el proyecto.",
+   "en": "Regardless of the criticism he continued the project."
+  },
+  "options": [
+   "der",
+   "die",
+   "den"
+  ]
+ },
+ {
+  "id": "b2-6f175bf0fced",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Ich mag ihn, ___ er manchmal nervt.",
+  "answer": "auch wenn",
+  "explanation": {
+   "es": "Concesión: obwohl (subordinada), trotzdem/dennoch (pos. 1), trotz + genitivo.",
+   "de": "Konzessiv: obwohl (Nebensatz), trotzdem/dennoch (Position 1), trotz + Genitiv.",
+   "en": "concession: obwohl (clause), trotzdem/dennoch (position 1), trotz + genitive."
+  },
+  "translation": {
+   "es": "Me cae bien, aunque a veces molesta.",
+   "en": "I like him, even if he's sometimes annoying."
+  },
+  "options": [
+   "auch wenn",
+   "wenn auch nicht",
+   "trotzdem"
+  ]
+ },
+ {
+  "id": "b2-a73bb94d0eb1",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Wir haben verloren, ___ wir gut gespielt haben.",
+  "answer": "obwohl",
+  "explanation": {
+   "es": "Concesión: obwohl (subordinada), trotzdem/dennoch (pos. 1), trotz + genitivo.",
+   "de": "Konzessiv: obwohl (Nebensatz), trotzdem/dennoch (Position 1), trotz + Genitiv.",
+   "en": "concession: obwohl (clause), trotzdem/dennoch (position 1), trotz + genitive."
+  },
+  "translation": {
+   "es": "Perdimos aunque jugamos bien.",
+   "en": "We lost although we played well."
+  },
+  "options": [
+   "obwohl",
+   "trotz",
+   "dennoch"
+  ]
+ },
+ {
+  "id": "b2-4a92d2b37482",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Verbformen",
+  "sentence": "Hast du schon den Brief ___?",
+  "answer": "geschrieben",
+  "explanation": {
+   "es": "Participio II: regular ge-…-t, irregular ge-…-en; separables: an-ge-fangen.",
+   "de": "Partizip II: regelmäßig ge-…-t, unregelmäßig ge-…-en; trennbar: an-ge-fangen.",
+   "en": "past participle: regular ge-…-t, irregular ge-…-en; separable: an-ge-fangen."
+  },
+  "translation": {
+   "es": "¿Ya escribiste la carta?",
+   "en": "Have you written the letter yet?"
+  },
+  "hint": "schreiben"
+ },
+ {
+  "id": "b2-d779542c3600",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Verbformen",
+  "sentence": "Wir sind gestern ins Kino ___.",
+  "answer": "gegangen",
+  "explanation": {
+   "es": "Participio II: regular ge-…-t, irregular ge-…-en; separables: an-ge-fangen.",
+   "de": "Partizip II: regelmäßig ge-…-t, unregelmäßig ge-…-en; trennbar: an-ge-fangen.",
+   "en": "past participle: regular ge-…-t, irregular ge-…-en; separable: an-ge-fangen."
+  },
+  "translation": {
+   "es": "Ayer fuimos al cine.",
+   "en": "We went to the cinema yesterday."
+  },
+  "hint": "gehen"
+ },
+ {
+  "id": "b2-e35f52d9957c",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Verbformen",
+  "sentence": "Er hat die Prüfung leider nicht ___.",
+  "answer": "bestanden",
+  "explanation": {
+   "es": "Participio II: regular ge-…-t, irregular ge-…-en; separables: an-ge-fangen.",
+   "de": "Partizip II: regelmäßig ge-…-t, unregelmäßig ge-…-en; trennbar: an-ge-fangen.",
+   "en": "past participle: regular ge-…-t, irregular ge-…-en; separable: an-ge-fangen."
+  },
+  "translation": {
+   "es": "Lamentablemente no aprobó el examen.",
+   "en": "Unfortunately he didn't pass the exam."
+  },
+  "hint": "bestehen"
+ },
+ {
+  "id": "b2-2cac43d91129",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Verbformen",
+  "sentence": "Sie ist in Berlin ___.",
+  "answer": "aufgewachsen",
+  "explanation": {
+   "es": "Participio II: regular ge-…-t, irregular ge-…-en; separables: an-ge-fangen.",
+   "de": "Partizip II: regelmäßig ge-…-t, unregelmäßig ge-…-en; trennbar: an-ge-fangen.",
+   "en": "past participle: regular ge-…-t, irregular ge-…-en; separable: an-ge-fangen."
+  },
+  "translation": {
+   "es": "Creció en Berlín.",
+   "en": "She grew up in Berlin."
+  },
+  "hint": "aufwachsen"
+ },
+ {
+  "id": "b2-21600b356db0",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Verbformen",
+  "sentence": "Wer hat das Fenster ___?",
+  "answer": "zerbrochen",
+  "explanation": {
+   "es": "Participio II: regular ge-…-t, irregular ge-…-en; separables: an-ge-fangen.",
+   "de": "Partizip II: regelmäßig ge-…-t, unregelmäßig ge-…-en; trennbar: an-ge-fangen.",
+   "en": "past participle: regular ge-…-t, irregular ge-…-en; separable: an-ge-fangen."
+  },
+  "translation": {
+   "es": "¿Quién rompió la ventana?",
+   "en": "Who broke the window?"
+  },
+  "hint": "zerbrechen"
+ },
+ {
+  "id": "b2-057005eb9221",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Verbformen",
+  "sentence": "Ich habe mein Handy im Zug ___.",
+  "answer": "vergessen",
+  "explanation": {
+   "es": "Participio II: regular ge-…-t, irregular ge-…-en; separables: an-ge-fangen.",
+   "de": "Partizip II: regelmäßig ge-…-t, unregelmäßig ge-…-en; trennbar: an-ge-fangen.",
+   "en": "past participle: regular ge-…-t, irregular ge-…-en; separable: an-ge-fangen."
+  },
+  "translation": {
+   "es": "Olvidé mi celular en el tren.",
+   "en": "I left my phone on the train."
+  },
+  "hint": "vergessen"
+ },
+ {
+  "id": "b2-edffbc97355b",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Verbformen",
+  "sentence": "Der Preis ist stark ___.",
+  "answer": "gestiegen",
+  "explanation": {
+   "es": "Participio II: regular ge-…-t, irregular ge-…-en; separables: an-ge-fangen.",
+   "de": "Partizip II: regelmäßig ge-…-t, unregelmäßig ge-…-en; trennbar: an-ge-fangen.",
+   "en": "past participle: regular ge-…-t, irregular ge-…-en; separable: an-ge-fangen."
+  },
+  "translation": {
+   "es": "El precio subió mucho.",
+   "en": "The price has risen sharply."
+  },
+  "hint": "steigen"
+ },
+ {
+  "id": "b2-95074afb4785",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Verbformen",
+  "sentence": "Hast du ihm die Wahrheit ___?",
+  "answer": "gesagt",
+  "explanation": {
+   "es": "Participio II: regular ge-…-t, irregular ge-…-en; separables: an-ge-fangen.",
+   "de": "Partizip II: regelmäßig ge-…-t, unregelmäßig ge-…-en; trennbar: an-ge-fangen.",
+   "en": "past participle: regular ge-…-t, irregular ge-…-en; separable: an-ge-fangen."
+  },
+  "translation": {
+   "es": "¿Le dijiste la verdad?",
+   "en": "Did you tell him the truth?"
+  },
+  "hint": "sagen"
+ },
+ {
+  "id": "b2-87ac550cb339",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Verbformen",
+  "sentence": "Die Party hat bis Mitternacht ___.",
+  "answer": "gedauert",
+  "explanation": {
+   "es": "Participio II: regular ge-…-t, irregular ge-…-en; separables: an-ge-fangen.",
+   "de": "Partizip II: regelmäßig ge-…-t, unregelmäßig ge-…-en; trennbar: an-ge-fangen.",
+   "en": "past participle: regular ge-…-t, irregular ge-…-en; separable: an-ge-fangen."
+  },
+  "translation": {
+   "es": "La fiesta duró hasta medianoche.",
+   "en": "The party lasted until midnight."
+  },
+  "hint": "dauern"
+ },
+ {
+  "id": "b2-b8710f2d3171",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Verbformen",
+  "sentence": "Wir haben uns im Urlaub kennen___.",
+  "answer": "gelernt",
+  "explanation": {
+   "es": "Participio II: regular ge-…-t, irregular ge-…-en; separables: an-ge-fangen.",
+   "de": "Partizip II: regelmäßig ge-…-t, unregelmäßig ge-…-en; trennbar: an-ge-fangen.",
+   "en": "past participle: regular ge-…-t, irregular ge-…-en; separable: an-ge-fangen."
+  },
+  "translation": {
+   "es": "Nos conocimos en las vacaciones.",
+   "en": "We met on holiday."
+  },
+  "hint": "lernen"
+ },
+ {
+  "id": "b2-082ff50ccb29",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Verbformen",
+  "sentence": "Sie hat mir ein Geschenk ___.",
+  "answer": "mitgebracht",
+  "explanation": {
+   "es": "Participio II: regular ge-…-t, irregular ge-…-en; separables: an-ge-fangen.",
+   "de": "Partizip II: regelmäßig ge-…-t, unregelmäßig ge-…-en; trennbar: an-ge-fangen.",
+   "en": "past participle: regular ge-…-t, irregular ge-…-en; separable: an-ge-fangen."
+  },
+  "translation": {
+   "es": "Me trajo un regalo.",
+   "en": "She brought me a present."
+  },
+  "hint": "mitbringen"
+ },
+ {
+  "id": "b2-9ae633dc9e49",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Verbformen",
+  "sentence": "Er ist vor zwei Jahren ___.",
+  "answer": "umgezogen",
+  "explanation": {
+   "es": "Participio II: regular ge-…-t, irregular ge-…-en; separables: an-ge-fangen.",
+   "de": "Partizip II: regelmäßig ge-…-t, unregelmäßig ge-…-en; trennbar: an-ge-fangen.",
+   "en": "past participle: regular ge-…-t, irregular ge-…-en; separable: an-ge-fangen."
+  },
+  "translation": {
+   "es": "Se mudó hace dos años.",
+   "en": "He moved two years ago."
+  },
+  "hint": "umziehen"
+ },
+ {
+  "id": "b2-fd1ad8851720",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Verbformen",
+  "sentence": "Ich habe den ganzen Tag ___.",
+  "answer": "geschlafen",
+  "explanation": {
+   "es": "Participio II: regular ge-…-t, irregular ge-…-en; separables: an-ge-fangen.",
+   "de": "Partizip II: regelmäßig ge-…-t, unregelmäßig ge-…-en; trennbar: an-ge-fangen.",
+   "en": "past participle: regular ge-…-t, irregular ge-…-en; separable: an-ge-fangen."
+  },
+  "translation": {
+   "es": "Dormí todo el día.",
+   "en": "I slept all day."
+  },
+  "hint": "schlafen"
+ },
+ {
+  "id": "b2-2c253116e2b1",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Verbformen",
+  "sentence": "Das Konzert hat um acht ___.",
+  "answer": "angefangen",
+  "explanation": {
+   "es": "Participio II: regular ge-…-t, irregular ge-…-en; separables: an-ge-fangen.",
+   "de": "Partizip II: regelmäßig ge-…-t, unregelmäßig ge-…-en; trennbar: an-ge-fangen.",
+   "en": "past participle: regular ge-…-t, irregular ge-…-en; separable: an-ge-fangen."
+  },
+  "translation": {
+   "es": "El concierto empezó a las ocho.",
+   "en": "The concert started at eight."
+  },
+  "hint": "anfangen"
+ },
+ {
+  "id": "b2-fb9ae94d7b45",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Das Museum wurde im letzten Jahr renoviert.",
+  "explanation": {
+   "es": "Auxiliar en 2ª posición, participio al final.",
+   "de": "Hilfsverb auf Position 2, Partizip am Ende.",
+   "en": "auxiliary in 2nd position, participle at the end."
+  },
+  "translation": {
+   "es": "El museo fue renovado el año pasado.",
+   "en": "The museum was renovated last year."
+  },
+  "options": [
+   "Museum",
+   "im",
+   "letzten",
+   "wurde",
+   "Jahr",
+   "renoviert",
+   "Das"
+  ]
+ },
+ {
+  "id": "b2-5b4aa26cf706",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Die Ergebnisse werden morgen veröffentlicht.",
+  "explanation": {
+   "es": "Auxiliar en 2ª posición, participio al final.",
+   "de": "Hilfsverb auf Position 2, Partizip am Ende.",
+   "en": "auxiliary in 2nd position, participle at the end."
+  },
+  "translation": {
+   "es": "Los resultados se publican mañana.",
+   "en": "The results will be published tomorrow."
+  },
+  "options": [
+   "Ergebnisse",
+   "Die",
+   "morgen",
+   "veröffentlicht",
+   "werden"
+  ]
+ },
+ {
+  "id": "b2-87d7366cef80",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Der Dieb ist noch nicht gefasst worden.",
+  "explanation": {
+   "es": "Auxiliar en 2ª posición, participio al final.",
+   "de": "Hilfsverb auf Position 2, Partizip am Ende.",
+   "en": "auxiliary in 2nd position, participle at the end."
+  },
+  "translation": {
+   "es": "El ladrón todavía no ha sido atrapado.",
+   "en": "The thief hasn't been caught yet."
+  },
+  "options": [
+   "noch",
+   "Dieb",
+   "ist",
+   "Der",
+   "nicht",
+   "worden",
+   "gefasst"
+  ]
+ },
+ {
+  "id": "b2-76f1739f517a",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Wir sind am Wochenende in die Berge gefahren.",
+  "explanation": {
+   "es": "Auxiliar en 2ª posición, participio al final.",
+   "de": "Hilfsverb auf Position 2, Partizip am Ende.",
+   "en": "auxiliary in 2nd position, participle at the end."
+  },
+  "translation": {
+   "es": "El fin de semana fuimos a las montañas.",
+   "en": "We went to the mountains at the weekend."
+  },
+  "options": [
+   "in",
+   "sind",
+   "gefahren",
+   "die",
+   "Wochenende",
+   "am",
+   "Berge",
+   "Wir"
+  ]
+ },
+ {
+  "id": "b2-bb22f49ccf23",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Sie hat sich sehr über das Geschenk gefreut.",
+  "explanation": {
+   "es": "Auxiliar en 2ª posición, participio al final.",
+   "de": "Hilfsverb auf Position 2, Partizip am Ende.",
+   "en": "auxiliary in 2nd position, participle at the end."
+  },
+  "translation": {
+   "es": "Se alegró mucho por el regalo.",
+   "en": "She was very happy about the present."
+  },
+  "options": [
+   "hat",
+   "Geschenk",
+   "gefreut",
+   "sich",
+   "sehr",
+   "Sie",
+   "das",
+   "über"
+  ]
+ },
+ {
+  "id": "b2-496adb3567dc",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Das Paket ist gestern angekommen.",
+  "explanation": {
+   "es": "Auxiliar en 2ª posición, participio al final.",
+   "de": "Hilfsverb auf Position 2, Partizip am Ende.",
+   "en": "auxiliary in 2nd position, participle at the end."
+  },
+  "translation": {
+   "es": "El paquete llegó ayer.",
+   "en": "The parcel arrived yesterday."
+  },
+  "options": [
+   "ist",
+   "Paket",
+   "Das",
+   "angekommen",
+   "gestern"
+  ]
+ },
+ {
+  "id": "b2-c225313654b3",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "In Deutschland wird viel Bier getrunken.",
+  "explanation": {
+   "es": "Auxiliar en 2ª posición, participio al final.",
+   "de": "Hilfsverb auf Position 2, Partizip am Ende.",
+   "en": "auxiliary in 2nd position, participle at the end."
+  },
+  "translation": {
+   "es": "En Alemania se bebe mucha cerveza.",
+   "en": "A lot of beer is drunk in Germany."
+  },
+  "options": [
+   "Bier",
+   "viel",
+   "Deutschland",
+   "wird",
+   "In",
+   "getrunken"
+  ]
+ },
+ {
+  "id": "b2-58b57e21be79",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Die Brücke wird gerade gebaut.",
+  "explanation": {
+   "es": "Auxiliar en 2ª posición, participio al final.",
+   "de": "Hilfsverb auf Position 2, Partizip am Ende.",
+   "en": "auxiliary in 2nd position, participle at the end."
+  },
+  "translation": {
+   "es": "El puente se está construyendo.",
+   "en": "The bridge is being built at the moment."
+  },
+  "options": [
+   "gerade",
+   "Die",
+   "Brücke",
+   "gebaut",
+   "wird"
+  ]
+ },
+ {
+  "id": "b2-405978405034",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Er hat den Zug knapp verpasst.",
+  "explanation": {
+   "es": "Auxiliar en 2ª posición, participio al final.",
+   "de": "Hilfsverb auf Position 2, Partizip am Ende.",
+   "en": "auxiliary in 2nd position, participle at the end."
+  },
+  "translation": {
+   "es": "Perdió el tren por poco.",
+   "en": "He just missed the train."
+  },
+  "options": [
+   "Zug",
+   "knapp",
+   "Er",
+   "hat",
+   "verpasst",
+   "den"
+  ]
+ },
+ {
+  "id": "b2-65faf9c49da8",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Mir ist ein Fehler passiert.",
+  "explanation": {
+   "es": "Auxiliar en 2ª posición, participio al final.",
+   "de": "Hilfsverb auf Position 2, Partizip am Ende.",
+   "en": "auxiliary in 2nd position, participle at the end."
+  },
+  "translation": {
+   "es": "Cometí un error (me pasó un error).",
+   "en": "I made a mistake."
+  },
+  "options": [
+   "ein",
+   "ist",
+   "Fehler",
+   "passiert",
+   "Mir"
+  ]
+ },
+ {
+  "id": "b2-037f7ae03b0d",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Die Kinder wurden von der Lehrerin gelobt.",
+  "explanation": {
+   "es": "Auxiliar en 2ª posición, participio al final.",
+   "de": "Hilfsverb auf Position 2, Partizip am Ende.",
+   "en": "auxiliary in 2nd position, participle at the end."
+  },
+  "translation": {
+   "es": "Los niños fueron elogiados por la maestra.",
+   "en": "The children were praised by the teacher."
+  },
+  "options": [
+   "Lehrerin",
+   "Die",
+   "von",
+   "der",
+   "Kinder",
+   "gelobt",
+   "wurden"
+  ]
+ },
+ {
+  "id": "b2-996c2aa7a976",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Ich bin heute früh aufgestanden.",
+  "explanation": {
+   "es": "Auxiliar en 2ª posición, participio al final.",
+   "de": "Hilfsverb auf Position 2, Partizip am Ende.",
+   "en": "auxiliary in 2nd position, participle at the end."
+  },
+  "translation": {
+   "es": "Hoy me levanté temprano.",
+   "en": "I got up early today."
+  },
+  "options": [
+   "heute",
+   "Ich",
+   "früh",
+   "aufgestanden",
+   "bin"
+  ]
+ },
+ {
+  "id": "b2-19738e83ba1c",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Gesundheit",
+  "sentence": "Der Arzt hat mir ein ___ verschrieben.",
+  "answer": "Medikament",
+  "explanation": {
+   "es": "Medikament = medicamento.",
+   "de": "Das passende Wort ist „Medikament“.",
+   "en": "Medikament = medicine."
+  },
+  "translation": {
+   "es": "El médico me recetó un medicamento.",
+   "en": "The doctor prescribed me a medicine."
+  },
+  "options": [
+   "Medikament",
+   "Monument",
+   "Instrument"
+  ]
+ },
+ {
+  "id": "b2-c0b0b9e9ecc9",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Gesundheit",
+  "sentence": "Ich habe mir den Fuß ___.",
+  "answer": "verstaucht",
+  "explanation": {
+   "es": "verstaucht = torcido.",
+   "de": "Das passende Wort ist „verstaucht“.",
+   "en": "verstaucht = sprained."
+  },
+  "translation": {
+   "es": "Me torcí el pie.",
+   "en": "I sprained my foot."
+  },
+  "options": [
+   "verstaucht",
+   "verstaubt",
+   "verstaut"
+  ]
+ },
+ {
+  "id": "b2-d8779e4ecd2a",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Gesundheit",
+  "sentence": "Sie muss sich einer ___ unterziehen.",
+  "answer": "Operation",
+  "explanation": {
+   "es": "Operation = operación.",
+   "de": "Das passende Wort ist „Operation“.",
+   "en": "Operation = operation."
+  },
+  "translation": {
+   "es": "Tiene que someterse a una operación.",
+   "en": "She has to undergo an operation."
+  },
+  "options": [
+   "Operation",
+   "Opposition",
+   "Option"
+  ]
+ },
+ {
+  "id": "b2-fe7c5be5db1e",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Gesundheit",
+  "sentence": "Die ganze Familie ist gegen Masern ___.",
+  "answer": "geimpft",
+  "explanation": {
+   "es": "geimpft = vacunado.",
+   "de": "Das passende Wort ist „geimpft“.",
+   "en": "geimpft = vaccinated."
+  },
+  "translation": {
+   "es": "Toda la familia está vacunada contra el sarampión.",
+   "en": "The whole family is vaccinated against measles."
+  },
+  "options": [
+   "geimpft",
+   "gekämpft",
+   "gedampft"
+  ]
+ },
+ {
+  "id": "b2-b6beee88451a",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Gesundheit",
+  "sentence": "Er hat hohes ___ und muss Tabletten nehmen.",
+  "answer": "Fieber",
+  "explanation": {
+   "es": "Fieber = fiebre.",
+   "de": "Das passende Wort ist „Fieber“.",
+   "en": "Fieber = fever."
+  },
+  "translation": {
+   "es": "Tiene fiebre alta y debe tomar pastillas.",
+   "en": "He has a high fever and must take tablets."
+  },
+  "options": [
+   "Fieber",
+   "Feder",
+   "Faser"
+  ]
+ },
+ {
+  "id": "b2-5796c1383e4b",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Gesundheit",
+  "sentence": "Rauchen ___ der Gesundheit.",
+  "answer": "schadet",
+  "explanation": {
+   "es": "schadet = perjudica.",
+   "de": "Das passende Wort ist „schadet“.",
+   "en": "schadet = harms."
+  },
+  "translation": {
+   "es": "Fumar perjudica la salud.",
+   "en": "Smoking damages your health."
+  },
+  "options": [
+   "schadet",
+   "scheidet",
+   "schaut"
+  ]
+ },
+ {
+  "id": "b2-aad39410d9c0",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Gesundheit",
+  "sentence": "Bitte lesen Sie die ___.",
+  "answer": "Packungsbeilage",
+  "explanation": {
+   "es": "Packungsbeilage = instructivo del medicamento.",
+   "de": "Das passende Wort ist „Packungsbeilage“.",
+   "en": "Packungsbeilage = package leaflet."
+  },
+  "translation": {
+   "es": "Por favor lea el instructivo.",
+   "en": "Please read the package leaflet."
+  },
+  "options": [
+   "Packungsbeilage",
+   "Packstation",
+   "Pausenbrot"
+  ]
+ },
+ {
+  "id": "b2-f7b9cc6b9eea",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Gesundheit",
+  "sentence": "Er wurde ins ___ eingeliefert.",
+  "answer": "Krankenhaus",
+  "explanation": {
+   "es": "Krankenhaus = hospital.",
+   "de": "Das passende Wort ist „Krankenhaus“.",
+   "en": "Krankenhaus = hospital."
+  },
+  "translation": {
+   "es": "Fue ingresado en el hospital.",
+   "en": "He was admitted to hospital."
+  },
+  "options": [
+   "Krankenhaus",
+   "Kaufhaus",
+   "Kraftwerk"
+  ]
+ },
+ {
+  "id": "b2-2de928cc16c4",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Gesundheit",
+  "sentence": "Gegen Kopfschmerzen hilft oft schon ein ___.",
+  "answer": "Spaziergang",
+  "explanation": {
+   "es": "Spaziergang = paseo.",
+   "de": "Das passende Wort ist „Spaziergang“.",
+   "en": "Spaziergang = walk."
+  },
+  "translation": {
+   "es": "Contra el dolor de cabeza a menudo ayuda un paseo.",
+   "en": "A walk often helps against headaches."
+  },
+  "options": [
+   "Spaziergang",
+   "Spielzeug",
+   "Sparbuch"
+  ]
+ },
+ {
+  "id": "b2-ad8eb0cbe912",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Gesundheit",
+  "sentence": "Ich bin ___ gegen Nüsse.",
+  "answer": "allergisch",
+  "explanation": {
+   "es": "allergisch = alérgico.",
+   "de": "Das passende Wort ist „allergisch“.",
+   "en": "allergisch = allergic."
+  },
+  "translation": {
+   "es": "Soy alérgico a las nueces.",
+   "en": "I'm allergic to nuts."
+  },
+  "options": [
+   "allergisch",
+   "allgemein",
+   "alltäglich"
+  ]
+ },
+ {
+  "id": "b2-aba9f6cb067a",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Gesundheit",
+  "sentence": "Die Wunde muss genäht ___.",
+  "answer": "werden",
+  "explanation": {
+   "es": "werden = ser (cosida).",
+   "de": "Das passende Wort ist „werden“.",
+   "en": "werden = be (stitched)."
+  },
+  "translation": {
+   "es": "Hay que suturar la herida.",
+   "en": "The wound needs to be stitched."
+  },
+  "options": [
+   "werden",
+   "wird",
+   "worden"
+  ]
+ },
+ {
+  "id": "b2-e0b2d0e97981",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Gesundheit",
+  "sentence": "Ich habe einen ___ beim Zahnarzt.",
+  "answer": "Termin",
+  "explanation": {
+   "es": "Termin = cita.",
+   "de": "Das passende Wort ist „Termin“.",
+   "en": "Termin = appointment."
+  },
+  "translation": {
+   "es": "Tengo cita con el dentista.",
+   "en": "I have an appointment at the dentist."
+  },
+  "options": [
+   "Termin",
+   "Terminal",
+   "Termite"
+  ]
+ },
+ {
   "id": "b2-cae2e1f7c74f",
   "level": "B2",
   "kind": "choice",
