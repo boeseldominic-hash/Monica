@@ -21,6 +21,21 @@
   set("answered", p0.answered);
   set("accuracy", (p0.answered ? Math.round((p0.correct / p0.answered) * 100) : 0) + "%");
 
+  // Punktestand löschen (mit Bestätigung auf der Seite, ohne Browser-Dialog)
+  const box = document.querySelector("[data-reset-box]");
+  if (box) {
+    const ask = () => {
+      box.innerHTML = `<button type="button" data-reset-ask class="font-semibold text-ink-soft underline underline-offset-4 hover:text-coral">${t("resetScore")}</button>`;
+      box.querySelector("[data-reset-ask]").onclick = confirmView;
+    };
+    const confirmView = () => {
+      box.innerHTML = `<span class="font-semibold">${t("resetConfirm")}</span><button type="button" data-reset-yes class="btn btn-primary !px-4 !py-2 text-sm">${t("resetYes")}</button><button type="button" data-reset-no class="btn btn-light !px-4 !py-2 text-sm">${t("resetNo")}</button>`;
+      box.querySelector("[data-reset-yes]").onclick = () => { localStorage.removeItem(KEY); set("points", 0); set("answered", 0); set("accuracy", "0%"); ask(); };
+      box.querySelector("[data-reset-no]").onclick = ask;
+    };
+    ask();
+  }
+
   // Archiv
   const arch = document.querySelector("[data-archive]");
   if (arch) {

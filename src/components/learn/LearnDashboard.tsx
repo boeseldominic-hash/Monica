@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { PixelSchnauzer } from "@/components/PixelSchnauzer";
-import { loadProgress } from "@/lib/exercises/local";
+import { loadProgress, resetProgress } from "@/lib/exercises/local";
 import { LEVELS } from "@/lib/exercises/types";
 
 type Stats = { points: number; answered: number; correct: number };
@@ -22,6 +22,18 @@ export function LearnDashboard({ stats, preview }: { stats: Stats | null; previe
     }
   }, [stats]);
 
+  const [confirm, setConfirm] = useState(false);
+  const [busy, setBusy] = useState(false);
+
+  async function reset() {
+    setBusy(true);
+    if (stats) await fetch("/api/lernen/zuruecksetzen", { method: "POST" }).catch(() => null);
+    resetProgress();
+    setS({ points: 0, answered: 0, correct: 0 });
+    setConfirm(false);
+    setBusy(false);
+  }
+
   const accuracy = s.answered ? Math.round((s.correct / s.answered) * 100) : 0;
 
   return (
@@ -36,6 +48,24 @@ export function LearnDashboard({ stats, preview }: { stats: Stats | null; previe
           <Stat label={t("answered")} value={s.answered} k="answered" />
           <Stat label={t("accuracy")} value={`${accuracy}%`} k="accuracy" />
         </div>
+      </div>
+
+      <div data-reset-box className="-mt-6 flex flex-wrap items-center justify-end gap-3 text-sm">
+        {confirm ? (
+          <>
+            <span className="font-semibold">{t("resetConfirm")}</span>
+            <button type="button" data-reset-yes disabled={busy} onClick={reset} className="btn btn-primary !px-4 !py-2 text-sm">
+              {t("resetYes")}
+            </button>
+            <button type="button" data-reset-no onClick={() => setConfirm(false)} className="btn btn-light !px-4 !py-2 text-sm">
+              {t("resetNo")}
+            </button>
+          </>
+        ) : (
+          <button type="button" data-reset-ask onClick={() => setConfirm(true)} className="font-semibold text-ink-soft underline underline-offset-4 hover:text-coral">
+            {t("resetScore")}
+          </button>
+        )}
       </div>
 
       <section>

@@ -348,6 +348,10 @@
       "B2": "Intermedio alto",
       "C1": "Avanzado",
       "C2": "Experto"
-    }
+    },
+    "resetScore": "Borrar mi puntuación",
+    "resetConfirm": "¿Seguro? Se borrarán tus puntos, tu archivo y tu progreso.",
+    "resetYes": "Sí, borrar",
+    "resetNo": "Cancelar"
   }
 }

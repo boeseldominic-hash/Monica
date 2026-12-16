@@ -8036,5 +8036,2932 @@
    "es": "Todo tiene su precio.",
    "en": "Everything has its price."
   }
+ },
+ {
+  "id": "c2-4fac39e603aa",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Stilebenen",
+  "sentence": "Umgangssprachlich für „arbeiten“: ___",
+  "answer": "malochen",
+  "explanation": {
+   "es": "malochen (coloquial) = currar.",
+   "de": "malochen = hart arbeiten.",
+   "en": "graft."
+  },
+  "translation": {
+   "es": "currar",
+   "en": "to graft"
+  },
+  "options": [
+   "malochen",
+   "malen",
+   "mahlen"
+  ],
+  "alternatives": [
+   "schuften"
+  ]
+ },
+ {
+  "id": "c2-9c5f8382bd89",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Stilebenen",
+  "sentence": "Gehoben für „wohnen“: ___",
+  "answer": "residieren",
+  "explanation": {
+   "es": "residieren (elevado) = residir.",
+   "de": "residieren.",
+   "en": "reside."
+  },
+  "translation": {
+   "es": "residir",
+   "en": "reside"
+  },
+  "options": [
+   "residieren",
+   "resignieren",
+   "reservieren"
+  ]
+ },
+ {
+  "id": "c2-2d3dc05de762",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Stilebenen",
+  "sentence": "Umgangssprachlich: „Ich bin pleite.“ = Ich habe kein ___.",
+  "answer": "Geld",
+  "explanation": {
+   "es": "pleite = sin blanca.",
+   "de": "pleite = kein Geld.",
+   "en": "broke."
+  },
+  "translation": {
+   "es": "Estoy sin blanca.",
+   "en": "I'm broke."
+  },
+  "options": [
+   "Geld",
+   "Glück",
+   "Gold"
+  ]
+ },
+ {
+  "id": "c2-a65f0de9379f",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Stilebenen",
+  "sentence": "Gehoben für „schnell“: ___",
+  "answer": "zügig",
+  "explanation": {
+   "es": "zügig = con celeridad.",
+   "de": "zügig.",
+   "en": "swiftly."
+  },
+  "translation": {
+   "es": "con celeridad",
+   "en": "swiftly"
+  },
+  "options": [
+   "zügig",
+   "zögerlich",
+   "zugig"
+  ]
+ },
+ {
+  "id": "c2-8b549fcacf3b",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Stilebenen",
+  "sentence": "Umgangssprachlich: „Das ist mir zu ___.“ (= zu teuer)",
+  "answer": "happig",
+  "explanation": {
+   "es": "happig (coloquial) = carísimo.",
+   "de": "happig = sehr teuer.",
+   "en": "steep."
+  },
+  "translation": {
+   "es": "Eso es demasiado caro para mí.",
+   "en": "That's too steep for me."
+  },
+  "options": [
+   "happig",
+   "hippig",
+   "haptisch"
+  ],
+  "alternatives": [
+   "heftig"
+  ]
+ },
+ {
+  "id": "c2-b81e622b5d65",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Stilebenen",
+  "sentence": "Gehoben für „bekommen“: ___",
+  "answer": "erhalten",
+  "explanation": {
+   "es": "erhalten = recibir (formal).",
+   "de": "erhalten.",
+   "en": "receive."
+  },
+  "translation": {
+   "es": "recibir",
+   "en": "receive"
+  },
+  "options": [
+   "erhalten",
+   "erhalten sich",
+   "halten"
+  ]
+ },
+ {
+  "id": "c2-065fcdae9e50",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Stilebenen",
+  "sentence": "Umgangssprachlich: „Der Typ ist voll ___.“ (= nervig)",
+  "answer": "ätzend",
+  "explanation": {
+   "es": "ätzend (juvenil) = insoportable.",
+   "de": "ätzend.",
+   "en": "awful."
+  },
+  "translation": {
+   "es": "Ese tío es insoportable.",
+   "en": "That guy is so annoying."
+  },
+  "options": [
+   "ätzend",
+   "ätzig",
+   "atzend"
+  ]
+ },
+ {
+  "id": "c2-0147b1c534f4",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Stilebenen",
+  "sentence": "Gehoben für „Frau“ (Anrede in Briefen): ___",
+  "answer": "Gnädige Frau",
+  "explanation": {
+   "es": "Gnädige Frau = muy señora mía (anticuado).",
+   "de": "gnädige Frau.",
+   "en": "madam."
+  },
+  "translation": {
+   "es": "Señora",
+   "en": "Madam"
+  },
+  "options": [
+   "Gnädige Frau",
+   "Liebe Frau",
+   "Weib"
+  ]
+ },
+ {
+  "id": "c2-9effc9d55667",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Stilebenen",
+  "sentence": "Umgangssprachlich für „Polizei“: ___",
+  "answer": "Bullen",
+  "explanation": {
+   "es": "die Bullen (coloquial, despectivo) = la poli.",
+   "de": "Bullen.",
+   "en": "cops."
+  },
+  "translation": {
+   "es": "la poli",
+   "en": "the cops"
+  },
+  "options": [
+   "Bullen",
+   "Ochsen",
+   "Kühe"
+  ]
+ },
+ {
+  "id": "c2-af615560d7e9",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Stilebenen",
+  "sentence": "Gehoben für „sagen“: ___",
+  "answer": "äußern",
+  "explanation": {
+   "es": "äußern = manifestar.",
+   "de": "äußern.",
+   "en": "express."
+  },
+  "translation": {
+   "es": "manifestar",
+   "en": "express"
+  },
+  "options": [
+   "äußern",
+   "äußerln",
+   "außern"
+  ]
+ },
+ {
+  "id": "c2-23ef214876fc",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Stilebenen",
+  "sentence": "Umgangssprachlich: „Hau ___!“ (= Geh weg!)",
+  "answer": "ab",
+  "explanation": {
+   "es": "Hau ab! = ¡lárgate!",
+   "de": "abhauen.",
+   "en": "get lost."
+  },
+  "translation": {
+   "es": "¡Lárgate!",
+   "en": "Get lost!"
+  },
+  "options": [
+   "ab",
+   "an",
+   "auf"
+  ]
+ },
+ {
+  "id": "c2-9a699ea1bc4f",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Stilebenen",
+  "sentence": "Gehoben für „vielleicht“: ___",
+  "answer": "möglicherweise",
+  "explanation": {
+   "es": "möglicherweise = posiblemente.",
+   "de": "möglicherweise.",
+   "en": "possibly."
+  },
+  "translation": {
+   "es": "posiblemente",
+   "en": "possibly"
+  },
+  "options": [
+   "möglicherweise",
+   "mögen",
+   "mögenweise"
+  ],
+  "alternatives": [
+   "eventuell"
+  ]
+ },
+ {
+  "id": "c2-814849f2e37c",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Stilebenen",
+  "sentence": "Umgangssprachlich: „Ich bin ___.“ (= sehr müde, erschöpft)",
+  "answer": "fix und fertig",
+  "explanation": {
+   "es": "fix und fertig = hecho polvo.",
+   "de": "erschöpft.",
+   "en": "worn out."
+  },
+  "translation": {
+   "es": "Estoy hecha polvo.",
+   "en": "I'm completely worn out."
+  },
+  "options": [
+   "fix und fertig",
+   "fix und alle",
+   "fertig und fix"
+  ],
+  "alternatives": [
+   "fix und alle"
+  ]
+ },
+ {
+  "id": "c2-02efabc73a5e",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Stilebenen",
+  "sentence": "Umgangssprachlich für „Kind“: ___ (Göre / Knirps)",
+  "answer": "Knirps",
+  "explanation": {
+   "es": "Knirps = chaval pequeño.",
+   "de": "Knirps.",
+   "en": "nipper."
+  },
+  "translation": {
+   "es": "chaval",
+   "en": "nipper"
+  },
+  "alternatives": [
+   "Göre",
+   "Gör"
+  ]
+ },
+ {
+  "id": "c2-dce1945e363e",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Ironie",
+  "sentence": "„Na, ___!“, sagte sie, als er zum dritten Mal zu spät kam.",
+  "answer": "toll",
+  "explanation": {
+   "es": "Ironía: «toll» = fatal.",
+   "de": "Ironie: toll = schlecht.",
+   "en": "Irony: great = bad."
+  },
+  "translation": {
+   "es": "«¡Pues genial!», dijo cuando llegó tarde por tercera vez.",
+   "en": "\"Oh, great!\" she said when he arrived late for the third time."
+  },
+  "options": [
+   "toll",
+   "schön dumm",
+   "traurig"
+  ],
+  "alternatives": [
+   "super",
+   "klasse"
+  ]
+ },
+ {
+  "id": "c2-e318197d63a4",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Ironie",
+  "sentence": "„Du bist ja ein ___!“ – nachdem er die Vase zerbrochen hatte.",
+  "answer": "Held",
+  "explanation": {
+   "es": "Ironía: Held = torpe.",
+   "de": "Ironie.",
+   "en": "Irony."
+  },
+  "translation": {
+   "es": "«¡Menudo héroe estás hecho!»",
+   "en": "\"Well, aren't you the hero!\""
+  },
+  "options": [
+   "Held",
+   "Feigling",
+   "Dieb"
+  ]
+ },
+ {
+  "id": "c2-5f9f05aadcca",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Ironie",
+  "sentence": "„Das hat ja ___ geklappt.“ (= es ging alles schief)",
+  "answer": "prima",
+  "explanation": {
+   "es": "Ironía: prima = mal.",
+   "de": "Ironie.",
+   "en": "Irony."
+  },
+  "translation": {
+   "es": "«Pues sí que ha salido bien.»",
+   "en": "\"Well, that went brilliantly.\""
+  },
+  "options": [
+   "prima",
+   "schlecht",
+   "nie"
+  ],
+  "alternatives": [
+   "super",
+   "toll"
+  ]
+ },
+ {
+  "id": "c2-280d4fdbdd42",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Ironie",
+  "sentence": "„Wie ___ von dir!“ – als er ihr das letzte Stück Kuchen wegaß.",
+  "answer": "nett",
+  "explanation": {
+   "es": "Ironía: nett = egoísta.",
+   "de": "Ironie.",
+   "en": "Irony."
+  },
+  "translation": {
+   "es": "«¡Qué detalle por tu parte!»",
+   "en": "\"How nice of you!\""
+  },
+  "options": [
+   "nett",
+   "gemein",
+   "frech"
+  ]
+ },
+ {
+  "id": "c2-cbeca24add83",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Ironie",
+  "sentence": "„Der Montag fängt ja ___ an.“ (Regen, Stau, kaputte Kaffeemaschine)",
+  "answer": "gut",
+  "explanation": {
+   "es": "Ironía: gut = mal.",
+   "de": "Ironie.",
+   "en": "Irony."
+  },
+  "translation": {
+   "es": "«Pues el lunes empieza bien.»",
+   "en": "\"Well, Monday's off to a great start.\""
+  },
+  "options": [
+   "gut",
+   "schlecht",
+   "spät"
+  ]
+ },
+ {
+  "id": "c2-ed9dd1e32dd1",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Ironie",
+  "sentence": "„Danke für ___!“ – nachdem er gar nicht geholfen hatte.",
+  "answer": "nichts",
+  "explanation": {
+   "es": "«Danke für nichts» = gracias por nada.",
+   "de": "Ironie.",
+   "en": "thanks for nothing."
+  },
+  "translation": {
+   "es": "«¡Gracias por nada!»",
+   "en": "\"Thanks for nothing!\""
+  }
+ },
+ {
+  "id": "c2-57ba83179be2",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Er handelt ___. (= ohne an andere zu denken)",
+  "answer": "rücksichtslos",
+  "explanation": {
+   "es": "-los = sin.",
+   "de": "rücksichtslos.",
+   "en": "inconsiderately."
+  },
+  "translation": {
+   "es": "Actúa sin consideración.",
+   "en": "He acts inconsiderately."
+  },
+  "options": [
+   "rücksichtslos",
+   "rücksichtsvoll",
+   "ohne Rücksicht nehmend"
+  ]
+ },
+ {
+  "id": "c2-e18b0572a66b",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Das Wetter ist ___. (= wechselt ständig)",
+  "answer": "wechselhaft",
+  "explanation": {
+   "es": "-haft = con tendencia a.",
+   "de": "wechselhaft.",
+   "en": "changeable."
+  },
+  "translation": {
+   "es": "El tiempo es cambiante.",
+   "en": "The weather is changeable."
+  },
+  "options": [
+   "wechselhaft",
+   "wechselbar",
+   "wechselnd sich"
+  ]
+ },
+ {
+  "id": "c2-f4180b730127",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Die Entscheidung ist ___. (= kann nicht rückgängig gemacht werden)",
+  "answer": "unumkehrbar",
+  "explanation": {
+   "es": "un- + um- + -bar.",
+   "de": "unumkehrbar.",
+   "en": "irreversible."
+  },
+  "translation": {
+   "es": "La decisión es irreversible.",
+   "en": "The decision is irreversible."
+  },
+  "options": [
+   "unumkehrbar",
+   "umkehrbar",
+   "unkehrbar"
+  ],
+  "alternatives": [
+   "unwiderruflich"
+  ]
+ },
+ {
+  "id": "c2-42a2d33b86be",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Die ___ der Daten ist wichtig. (sicher → ?)",
+  "answer": "Sicherheit",
+  "explanation": {
+   "es": "sicher → Sicherheit.",
+   "de": "-heit.",
+   "en": "security."
+  },
+  "translation": {
+   "es": "La seguridad de los datos es importante.",
+   "en": "Data security is important."
+  },
+  "options": [
+   "Sicherheit",
+   "Sicherung",
+   "Sicherkeit"
+  ],
+  "alternatives": [
+   "Sicherung"
+  ]
+ },
+ {
+  "id": "c2-ec5d9333af97",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Er ist ein ___. (= schreibt Bücher)",
+  "answer": "Schriftsteller",
+  "explanation": {
+   "es": "Schriftsteller = escritor.",
+   "de": "Schriftsteller.",
+   "en": "writer."
+  },
+  "translation": {
+   "es": "Es escritor.",
+   "en": "He's a writer."
+  },
+  "options": [
+   "Schriftsteller",
+   "Schreiberer",
+   "Schriftsetzer"
+  ],
+  "alternatives": [
+   "Autor"
+  ]
+ },
+ {
+  "id": "c2-18032959c667",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Sie arbeitet als ___. (= übersetzt mündlich)",
+  "answer": "Dolmetscherin",
+  "explanation": {
+   "es": "Dolmetscherin = intérprete.",
+   "de": "Dolmetscherin.",
+   "en": "interpreter."
+  },
+  "translation": {
+   "es": "Trabaja como intérprete.",
+   "en": "She works as an interpreter."
+  },
+  "options": [
+   "Dolmetscherin",
+   "Übersetzerin",
+   "Dolmetschin"
+  ]
+ },
+ {
+  "id": "c2-03e5cc2e65b3",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Das war ein ___ Fehler. (= kann man verzeihen)",
+  "answer": "verzeihlicher",
+  "explanation": {
+   "es": "verzeihlich = perdonable.",
+   "de": "verzeihlich.",
+   "en": "forgivable."
+  },
+  "translation": {
+   "es": "Fue un error perdonable.",
+   "en": "That was a forgivable mistake."
+  },
+  "options": [
+   "verzeihlicher",
+   "verzeihbarer",
+   "verziehener"
+  ]
+ },
+ {
+  "id": "c2-813b3d07823f",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Er ist ___. (= hat keine Arbeit)",
+  "answer": "erwerbslos",
+  "explanation": {
+   "es": "erwerbslos = desempleado (formal).",
+   "de": "erwerbslos.",
+   "en": "unemployed."
+  },
+  "translation": {
+   "es": "Está desempleado.",
+   "en": "He's unemployed."
+  },
+  "options": [
+   "erwerbslos",
+   "arbeitsfrei",
+   "werblos"
+  ],
+  "alternatives": [
+   "arbeitslos"
+  ]
+ },
+ {
+  "id": "c2-38d86a9b4e3c",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Die ___ des Waldes ist bedroht. (Pflanzen und Tiere)",
+  "answer": "Artenvielfalt",
+  "explanation": {
+   "es": "Artenvielfalt = biodiversidad.",
+   "de": "Artenvielfalt.",
+   "en": "biodiversity."
+  },
+  "translation": {
+   "es": "La biodiversidad del bosque está amenazada.",
+   "en": "The forest's biodiversity is threatened."
+  },
+  "options": [
+   "Artenvielfalt",
+   "Artenreichtum nicht",
+   "Vielartigkeit"
+  ],
+  "alternatives": [
+   "Biodiversität"
+  ]
+ },
+ {
+  "id": "c2-d92cae9598a6",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Er ist ___. (= mag keine Fremden)",
+  "answer": "fremdenfeindlich",
+  "explanation": {
+   "es": "fremdenfeindlich = xenófobo.",
+   "de": "fremdenfeindlich.",
+   "en": "xenophobic."
+  },
+  "translation": {
+   "es": "Es xenófobo.",
+   "en": "He's xenophobic."
+  },
+  "options": [
+   "fremdenfeindlich",
+   "fremdenfreundlich",
+   "feindfremd"
+  ]
+ },
+ {
+  "id": "c2-0db88e388d1f",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Das Gerät ist ___. (= spart Energie)",
+  "answer": "energiesparend",
+  "explanation": {
+   "es": "energiesparend = de bajo consumo.",
+   "de": "energiesparend.",
+   "en": "energy-saving."
+  },
+  "translation": {
+   "es": "El aparato es de bajo consumo.",
+   "en": "The device is energy-saving."
+  },
+  "options": [
+   "energiesparend",
+   "energiesparsam nicht",
+   "sparenergie"
+  ]
+ },
+ {
+  "id": "c2-6eeb2064c00f",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Er ist sehr ___. (= vergisst viel)",
+  "answer": "vergesslich",
+  "explanation": {
+   "es": "vergesslich = olvidadizo.",
+   "de": "vergesslich.",
+   "en": "forgetful."
+  },
+  "translation": {
+   "es": "Es muy olvidadizo.",
+   "en": "He's very forgetful."
+  },
+  "options": [
+   "vergesslich",
+   "vergessbar",
+   "vergessen"
+  ]
+ },
+ {
+  "id": "c2-67ca48427fe9",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Die Mannschaft ist ___. (= kann nicht besiegt werden)",
+  "answer": "unbesiegbar",
+  "explanation": {
+   "es": "-bar con un-.",
+   "de": "unbesiegbar.",
+   "en": "invincible."
+  },
+  "translation": {
+   "es": "El equipo es invencible.",
+   "en": "The team is invincible."
+  },
+  "options": [
+   "unbesiegbar",
+   "unbesiegt",
+   "besieglos"
+  ]
+ },
+ {
+  "id": "c2-8f886f25ebd7",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Die Mannschaft ist seit zehn Spielen ___. (= hat nicht verloren)",
+  "answer": "unbesiegt",
+  "explanation": {
+   "es": "unbesiegt = invicto.",
+   "de": "unbesiegt.",
+   "en": "unbeaten."
+  },
+  "translation": {
+   "es": "El equipo lleva diez partidos invicto.",
+   "en": "The team has been unbeaten for ten games."
+  },
+  "options": [
+   "unbesiegt",
+   "unbesiegbar",
+   "besiegt"
+  ]
+ },
+ {
+  "id": "c2-5a581f2f9afd",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Wortbildung",
+  "sentence": "lesen → les___ (= kann man gut lesen)",
+  "answer": "bar",
+  "explanation": {
+   "es": "lesbar = legible.",
+   "de": "lesbar.",
+   "en": "legible."
+  },
+  "translation": {
+   "es": "legible",
+   "en": "legible"
+  },
+  "alternatives": [
+   "lesbar"
+  ]
+ },
+ {
+  "id": "c2-9f4d81d5ebd9",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Konjunktiv gehoben",
+  "sentence": "Gesetzt den Fall, er ___ recht: Was dann?",
+  "answer": "hätte",
+  "explanation": {
+   "es": "gesetzt den Fall = suponiendo que.",
+   "de": "gesetzt den Fall.",
+   "en": "supposing."
+  },
+  "translation": {
+   "es": "Suponiendo que tuviera razón, ¿qué pasaría?",
+   "en": "Supposing he were right: what then?"
+  },
+  "options": [
+   "hätte",
+   "habe",
+   "hat"
+  ],
+  "alternatives": [
+   "habe"
+  ]
+ },
+ {
+  "id": "c2-3d887f666aaf",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Konjunktiv gehoben",
+  "sentence": "Möge er in Frieden ___.",
+  "answer": "ruhen",
+  "explanation": {
+   "es": "Konjunktiv I de deseo.",
+   "de": "Wunsch.",
+   "en": "rest in peace."
+  },
+  "translation": {
+   "es": "Que descanse en paz.",
+   "en": "May he rest in peace."
+  },
+  "options": [
+   "ruhen",
+   "ruht",
+   "ruhte"
+  ]
+ },
+ {
+  "id": "c2-cf4508c1a64c",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Konjunktiv gehoben",
+  "sentence": "Es sei darauf ___, dass …",
+  "answer": "hingewiesen",
+  "explanation": {
+   "es": "Es sei darauf hingewiesen = cabe señalar.",
+   "de": "formell.",
+   "en": "It should be noted."
+  },
+  "translation": {
+   "es": "Cabe señalar que…",
+   "en": "It should be pointed out that…"
+  },
+  "options": [
+   "hingewiesen",
+   "hinweisen",
+   "hingewiesen sei"
+  ]
+ },
+ {
+  "id": "c2-8e77660d3699",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Konjunktiv gehoben",
+  "sentence": "Man ___ bedenken, dass … (gehoben: man sollte)",
+  "answer": "bedenke",
+  "explanation": {
+   "es": "man bedenke = considérese.",
+   "de": "man bedenke.",
+   "en": "consider."
+  },
+  "translation": {
+   "es": "Considérese que…",
+   "en": "Bear in mind that…"
+  },
+  "options": [
+   "bedenke",
+   "bedenkt",
+   "bedächte nicht"
+  ]
+ },
+ {
+  "id": "c2-4e0d08461846",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Konjunktiv gehoben",
+  "sentence": "Er sprach, als ob er alles ___.",
+  "answer": "wüsste",
+  "explanation": {
+   "es": "als ob + Konj. II.",
+   "de": "als ob.",
+   "en": "as if."
+  },
+  "translation": {
+   "es": "Hablaba como si lo supiera todo.",
+   "en": "He spoke as if he knew everything."
+  },
+  "options": [
+   "wüsste",
+   "weiß",
+   "wisse"
+  ]
+ },
+ {
+  "id": "c2-c936aa65d95f",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Konjunktiv gehoben",
+  "sentence": "Wäre ich doch nur zu Hause ___!",
+  "answer": "geblieben",
+  "explanation": {
+   "es": "Deseo irreal pasado.",
+   "de": "irrealer Wunsch.",
+   "en": "if only I had."
+  },
+  "translation": {
+   "es": "¡Ojalá me hubiera quedado en casa!",
+   "en": "If only I had stayed at home!"
+  },
+  "options": [
+   "geblieben",
+   "bleiben",
+   "blieb"
+  ]
+ },
+ {
+  "id": "c2-07c751bbdd65",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Konjunktiv gehoben",
+  "sentence": "Wie dem auch ___, wir fangen an.",
+  "answer": "sei",
+  "explanation": {
+   "es": "Wie dem auch sei = sea como sea.",
+   "de": "wie dem auch sei.",
+   "en": "be that as it may."
+  },
+  "translation": {
+   "es": "Sea como sea, empezamos.",
+   "en": "Be that as it may, we'll start."
+  },
+  "options": [
+   "sei",
+   "ist",
+   "wäre"
+  ]
+ },
+ {
+  "id": "c2-861d9746bb75",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Konjunktiv gehoben",
+  "sentence": "Komme, was da ___! (venga lo que venga)",
+  "answer": "wolle",
+  "explanation": {
+   "es": "Komme, was da wolle.",
+   "de": "Konj. I.",
+   "en": "come what may."
+  },
+  "translation": {
+   "es": "¡Pase lo que pase!",
+   "en": "Come what may!"
+  }
+ },
+ {
+  "id": "c2-91180de71403",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Synonymnuancen",
+  "sentence": "Der Plan ist ___ gescheitert. (= vollständig, ohne Rest)",
+  "answer": "restlos",
+  "explanation": {
+   "es": "restlos = por completo.",
+   "de": "restlos = ganz.",
+   "en": "utterly."
+  },
+  "translation": {
+   "es": "El plan fracasó por completo.",
+   "en": "The plan failed utterly."
+  },
+  "options": [
+   "restlos",
+   "rastlos",
+   "ruhelos"
+  ],
+  "alternatives": [
+   "völlig"
+  ]
+ },
+ {
+  "id": "c2-9f5e4c5f27c7",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Synonymnuancen",
+  "sentence": "Sie arbeitet ___, ohne Pause.",
+  "answer": "rastlos",
+  "explanation": {
+   "es": "rastlos = sin descanso.",
+   "de": "rastlos = ohne Ruhe.",
+   "en": "tirelessly."
+  },
+  "translation": {
+   "es": "Trabaja sin descanso.",
+   "en": "She works tirelessly."
+  },
+  "options": [
+   "rastlos",
+   "restlos",
+   "rasant"
+  ],
+  "alternatives": [
+   "unermüdlich"
+  ]
+ },
+ {
+  "id": "c2-2a7d9b6a3fa4",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Synonymnuancen",
+  "sentence": "Die Preise sind ___ gestiegen. (= sehr schnell)",
+  "answer": "rasant",
+  "explanation": {
+   "es": "rasant = vertiginosamente.",
+   "de": "rasant = sehr schnell.",
+   "en": "rapidly."
+  },
+  "translation": {
+   "es": "Los precios subieron vertiginosamente.",
+   "en": "Prices rose rapidly."
+  },
+  "options": [
+   "rasant",
+   "rastlos",
+   "resolut"
+  ]
+ },
+ {
+  "id": "c2-2362c98642bd",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Synonymnuancen",
+  "sentence": "Sie trat sehr ___ auf. (= entschlossen)",
+  "answer": "resolut",
+  "explanation": {
+   "es": "resolut = resuelto.",
+   "de": "resolut = entschlossen.",
+   "en": "resolute."
+  },
+  "translation": {
+   "es": "Se mostró muy resuelta.",
+   "en": "She came across as very resolute."
+  },
+  "options": [
+   "resolut",
+   "resultierend",
+   "rasant"
+  ]
+ },
+ {
+  "id": "c2-b85489c42f7c",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Synonymnuancen",
+  "sentence": "Der Vortrag war ___. (= langweilig, ohne Höhepunkte)",
+  "answer": "eintönig",
+  "explanation": {
+   "es": "eintönig = monótono.",
+   "de": "eintönig.",
+   "en": "monotonous."
+  },
+  "translation": {
+   "es": "La charla fue monótona.",
+   "en": "The talk was monotonous."
+  },
+  "options": [
+   "eintönig",
+   "einstimmig",
+   "eindeutig"
+  ],
+  "alternatives": [
+   "monoton"
+  ]
+ },
+ {
+  "id": "c2-eba1f1b359bf",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Synonymnuancen",
+  "sentence": "Der Antrag wurde ___ angenommen. (= alle dafür)",
+  "answer": "einstimmig",
+  "explanation": {
+   "es": "einstimmig = por unanimidad.",
+   "de": "einstimmig.",
+   "en": "unanimously."
+  },
+  "translation": {
+   "es": "La moción se aprobó por unanimidad.",
+   "en": "The motion was adopted unanimously."
+  },
+  "options": [
+   "einstimmig",
+   "eintönig",
+   "einseitig"
+  ]
+ },
+ {
+  "id": "c2-9bd1f31deaac",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Synonymnuancen",
+  "sentence": "Seine Antwort war ___. (= klar, nicht zweideutig)",
+  "answer": "eindeutig",
+  "explanation": {
+   "es": "eindeutig = inequívoco.",
+   "de": "eindeutig.",
+   "en": "unambiguous."
+  },
+  "translation": {
+   "es": "Su respuesta fue inequívoca.",
+   "en": "His answer was unambiguous."
+  },
+  "options": [
+   "eindeutig",
+   "eindringlich",
+   "einträglich"
+  ]
+ },
+ {
+  "id": "c2-04015ecad7a5",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Synonymnuancen",
+  "sentence": "Sie hat ___ gewarnt. (= mit Nachdruck)",
+  "answer": "eindringlich",
+  "explanation": {
+   "es": "eindringlich = encarecidamente.",
+   "de": "eindringlich.",
+   "en": "urgently."
+  },
+  "translation": {
+   "es": "Advirtió encarecidamente.",
+   "en": "She warned urgently."
+  },
+  "options": [
+   "eindringlich",
+   "eindeutig",
+   "einträglich"
+  ]
+ },
+ {
+  "id": "c2-a46c9e716d43",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Synonymnuancen",
+  "sentence": "Das Geschäft ist sehr ___. (= bringt viel Geld)",
+  "answer": "einträglich",
+  "explanation": {
+   "es": "einträglich = lucrativo.",
+   "de": "einträglich.",
+   "en": "lucrative."
+  },
+  "translation": {
+   "es": "El negocio es muy lucrativo.",
+   "en": "The business is very lucrative."
+  },
+  "options": [
+   "einträglich",
+   "verträglich",
+   "erträglich"
+  ],
+  "alternatives": [
+   "lukrativ"
+  ]
+ },
+ {
+  "id": "c2-0587e0528c32",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Synonymnuancen",
+  "sentence": "Die Hitze ist kaum ___. (= auszuhalten)",
+  "answer": "erträglich",
+  "explanation": {
+   "es": "erträglich = soportable.",
+   "de": "erträglich.",
+   "en": "bearable."
+  },
+  "translation": {
+   "es": "El calor apenas es soportable.",
+   "en": "The heat is barely bearable."
+  },
+  "options": [
+   "erträglich",
+   "einträglich",
+   "verträglich"
+  ]
+ },
+ {
+  "id": "c2-2e9bd0522079",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Synonymnuancen",
+  "sentence": "Das Medikament ist gut ___. (= ohne Nebenwirkungen)",
+  "answer": "verträglich",
+  "explanation": {
+   "es": "verträglich = bien tolerado.",
+   "de": "verträglich.",
+   "en": "well tolerated."
+  },
+  "translation": {
+   "es": "El medicamento se tolera bien.",
+   "en": "The medication is well tolerated."
+  },
+  "options": [
+   "verträglich",
+   "erträglich",
+   "vertraglich"
+  ]
+ },
+ {
+  "id": "c2-603eee1ba978",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Synonymnuancen",
+  "sentence": "Das ist ___ geregelt. (= im Vertrag)",
+  "answer": "vertraglich",
+  "explanation": {
+   "es": "vertraglich = contractualmente.",
+   "de": "vertraglich.",
+   "en": "contractually."
+  },
+  "translation": {
+   "es": "Está regulado por contrato.",
+   "en": "That's regulated contractually."
+  },
+  "options": [
+   "vertraglich",
+   "verträglich",
+   "vertraulich"
+  ]
+ },
+ {
+  "id": "c2-ee715dbc2886",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Synonymnuancen",
+  "sentence": "Die Information ist ___. (= geheim)",
+  "answer": "vertraulich",
+  "explanation": {
+   "es": "vertraulich = confidencial.",
+   "de": "vertraulich.",
+   "en": "confidential."
+  },
+  "translation": {
+   "es": "La información es confidencial.",
+   "en": "The information is confidential."
+  },
+  "options": [
+   "vertraulich",
+   "vertraglich",
+   "vertraut"
+  ]
+ },
+ {
+  "id": "c2-d42754d6213c",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Synonymnuancen",
+  "sentence": "Das Ergebnis war ___. (= sehr gering)",
+  "answer": "dürftig",
+  "explanation": {
+   "es": "dürftig = pobre, escaso.",
+   "de": "dürftig.",
+   "en": "meagre."
+  },
+  "translation": {
+   "es": "El resultado fue pobre.",
+   "en": "The result was meagre."
+  },
+  "options": [
+   "dürftig",
+   "dürstig",
+   "dürr"
+  ],
+  "alternatives": [
+   "mager"
+  ]
+ },
+ {
+  "id": "c2-6859d0f11ade",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Synonymnuancen",
+  "sentence": "Er ist ein ___ Redner. (= mitreißend)",
+  "answer": "fesselnder",
+  "explanation": {
+   "es": "fesselnd = cautivador.",
+   "de": "fesselnd.",
+   "en": "captivating."
+  },
+  "translation": {
+   "es": "Es un orador cautivador.",
+   "en": "He's a captivating speaker."
+  },
+  "options": [
+   "fesselnder",
+   "gefesselter",
+   "fesselnd"
+  ]
+ },
+ {
+  "id": "c2-e1360015061b",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Synonymnuancen",
+  "sentence": "Das Buch ist ___. (= langatmig)",
+  "answer": "weitschweifig",
+  "explanation": {
+   "es": "weitschweifig = prolijo.",
+   "de": "weitschweifig.",
+   "en": "long-winded."
+  },
+  "translation": {
+   "es": "El libro es prolijo.",
+   "en": "The book is long-winded."
+  },
+  "options": [
+   "weitschweifig",
+   "weitsichtig",
+   "weitläufig"
+  ]
+ },
+ {
+  "id": "c2-9f0c132a1f0d",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Synonymnuancen",
+  "sentence": "Er ist ___. (= denkt an die Zukunft)",
+  "answer": "weitsichtig",
+  "explanation": {
+   "es": "weitsichtig = previsor.",
+   "de": "weitsichtig.",
+   "en": "far-sighted."
+  },
+  "translation": {
+   "es": "Es previsor.",
+   "en": "He's far-sighted."
+  },
+  "options": [
+   "weitsichtig",
+   "weitschweifig",
+   "kurzsichtig"
+  ],
+  "alternatives": [
+   "vorausschauend"
+  ]
+ },
+ {
+  "id": "c2-8acfc665c7af",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Synonymnuancen",
+  "sentence": "Das Gelände ist sehr ___. (= groß, ausgedehnt)",
+  "answer": "weitläufig",
+  "explanation": {
+   "es": "weitläufig = extenso.",
+   "de": "weitläufig.",
+   "en": "extensive."
+  },
+  "translation": {
+   "es": "El terreno es muy extenso.",
+   "en": "The grounds are very extensive."
+  },
+  "options": [
+   "weitläufig",
+   "weitschweifig",
+   "weitsichtig"
+  ]
+ },
+ {
+  "id": "c2-283fa3dd1635",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Synonymnuancen",
+  "sentence": "Sein Verhalten war ___ (irreprochable).",
+  "answer": "tadellos",
+  "explanation": {
+   "es": "tadellos = impecable.",
+   "de": "tadellos.",
+   "en": "impeccable."
+  },
+  "translation": {
+   "es": "Su comportamiento fue intachable.",
+   "en": "His behaviour was impeccable."
+  },
+  "alternatives": [
+   "einwandfrei"
+  ]
+ },
+ {
+  "id": "c2-e97ce63b2817",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Der Plan wurde zur ___ gebracht. (= realisiert)",
+  "answer": "Durchführung",
+  "explanation": {
+   "es": "zur Durchführung bringen = ejecutar.",
+   "de": "durchführen.",
+   "en": "carry out."
+  },
+  "translation": {
+   "es": "El plan se ejecutó.",
+   "en": "The plan was carried out."
+  },
+  "options": [
+   "Durchführung",
+   "Durchsicht",
+   "Durchreise"
+  ]
+ },
+ {
+  "id": "c2-3f8e85650668",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Das Problem wurde zur ___ gestellt. (= zur Wahl)",
+  "answer": "Disposition",
+  "explanation": {
+   "es": "zur Disposition stellen = poner en cuestión.",
+   "de": "zur Disposition stellen.",
+   "en": "put up for debate."
+  },
+  "translation": {
+   "es": "El problema se puso en cuestión.",
+   "en": "The problem was put up for debate."
+  },
+  "options": [
+   "Disposition",
+   "Dispensierung",
+   "Disputation"
+  ]
+ },
+ {
+  "id": "c2-e0e925ac2fb8",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Seine Worte gaben ___ zu Spekulationen.",
+  "answer": "Anlass",
+  "explanation": {
+   "es": "Anlass geben zu = dar pie a.",
+   "de": "Anlass geben.",
+   "en": "give rise to."
+  },
+  "translation": {
+   "es": "Sus palabras dieron pie a especulaciones.",
+   "en": "His words gave rise to speculation."
+  },
+  "options": [
+   "Anlass",
+   "Anstoß",
+   "Ablass"
+  ]
+ },
+ {
+  "id": "c2-552b243bf8d2",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Das Verhalten erregte ___. (= Ärgernis)",
+  "answer": "Anstoß",
+  "explanation": {
+   "es": "Anstoß erregen = escandalizar.",
+   "de": "Anstoß erregen.",
+   "en": "cause offence."
+  },
+  "translation": {
+   "es": "El comportamiento escandalizó.",
+   "en": "The behaviour caused offence."
+  },
+  "options": [
+   "Anstoß",
+   "Anlass",
+   "Ansturm"
+  ]
+ },
+ {
+  "id": "c2-674cd6c58014",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Der Fall wird in ___ genommen. (= überprüft)",
+  "answer": "Augenschein",
+  "explanation": {
+   "es": "in Augenschein nehmen = examinar.",
+   "de": "prüfen.",
+   "en": "inspect."
+  },
+  "translation": {
+   "es": "El caso será examinado.",
+   "en": "The case will be inspected."
+  },
+  "options": [
+   "Augenschein",
+   "Augenblick",
+   "Augenmaß"
+  ]
+ },
+ {
+  "id": "c2-28a73661ea77",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Er hat großen ___ auf die Entscheidung genommen.",
+  "answer": "Einfluss",
+  "explanation": {
+   "es": "Einfluss nehmen auf = influir en.",
+   "de": "Einfluss nehmen.",
+   "en": "influence."
+  },
+  "translation": {
+   "es": "Influyó mucho en la decisión.",
+   "en": "He had great influence on the decision."
+  },
+  "options": [
+   "Einfluss",
+   "Einfall",
+   "Einlass"
+  ]
+ },
+ {
+  "id": "c2-cfd8de268838",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Wir haben von dem Angebot ___ genommen.",
+  "answer": "Abstand",
+  "explanation": {
+   "es": "Abstand nehmen von = desistir de.",
+   "de": "Abstand nehmen.",
+   "en": "refrain from."
+  },
+  "translation": {
+   "es": "Desistimos de la oferta.",
+   "en": "We refrained from taking up the offer."
+  },
+  "options": [
+   "Abstand",
+   "Anstand",
+   "Umstand"
+  ]
+ },
+ {
+  "id": "c2-68510ebc9a14",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Er hat die Tat in ___ gestellt. (= bestritten)",
+  "answer": "Abrede",
+  "explanation": {
+   "es": "in Abrede stellen = negar.",
+   "de": "bestreiten.",
+   "en": "deny."
+  },
+  "translation": {
+   "es": "Negó el hecho.",
+   "en": "He denied the act."
+  },
+  "options": [
+   "Abrede",
+   "Anrede",
+   "Ausrede"
+  ]
+ },
+ {
+  "id": "c2-36c7afa7f4e7",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Die Regierung hat ___ getroffen. (= sich vorbereitet)",
+  "answer": "Vorkehrungen",
+  "explanation": {
+   "es": "Vorkehrungen treffen = tomar precauciones.",
+   "de": "Vorkehrungen treffen.",
+   "en": "make provisions."
+  },
+  "translation": {
+   "es": "El gobierno tomó precauciones.",
+   "en": "The government made provisions."
+  },
+  "options": [
+   "Vorkehrungen",
+   "Vorkehrung machen",
+   "Vorgänge"
+  ]
+ },
+ {
+  "id": "c2-5885de0532ac",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Das Projekt ist ins ___ gekommen. (= hat begonnen)",
+  "answer": "Rollen",
+  "explanation": {
+   "es": "ins Rollen kommen = ponerse en marcha.",
+   "de": "ins Rollen kommen.",
+   "en": "get going."
+  },
+  "translation": {
+   "es": "El proyecto se puso en marcha.",
+   "en": "The project got going."
+  },
+  "options": [
+   "Rollen",
+   "Laufen",
+   "Gehen"
+  ]
+ },
+ {
+  "id": "c2-9b6b27c9fef6",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Er hat sich große ___ um die Stadt erworben.",
+  "answer": "Verdienste",
+  "explanation": {
+   "es": "sich Verdienste erwerben = hacer méritos.",
+   "de": "Verdienste.",
+   "en": "render services."
+  },
+  "translation": {
+   "es": "Hizo grandes méritos por la ciudad.",
+   "en": "He rendered great services to the city."
+  },
+  "options": [
+   "Verdienste",
+   "Verdienst",
+   "Dienste"
+  ]
+ },
+ {
+  "id": "c2-27b7e153359b",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Die Debatte nahm eine unerwartete ___.",
+  "answer": "Wendung",
+  "explanation": {
+   "es": "eine Wendung nehmen = dar un giro.",
+   "de": "Wendung.",
+   "en": "turn."
+  },
+  "translation": {
+   "es": "El debate dio un giro inesperado.",
+   "en": "The debate took an unexpected turn."
+  },
+  "options": [
+   "Wendung",
+   "Wandlung",
+   "Windung"
+  ]
+ },
+ {
+  "id": "c2-4a1d4e0a1a8f",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Die Regeln finden keine ___ (aplicación) auf Kinder.",
+  "answer": "Anwendung",
+  "explanation": {
+   "es": "Anwendung finden = aplicarse.",
+   "de": "Anwendung.",
+   "en": "application."
+  },
+  "translation": {
+   "es": "Las normas no se aplican a los niños.",
+   "en": "The rules don't apply to children."
+  }
+ },
+ {
+  "id": "c2-8a7f535dedaa",
+  "level": "C2",
+  "kind": "order",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "",
+  "answer": "Er muss darüber Rechenschaft ablegen.",
+  "explanation": {
+   "es": "Rechenschaft ablegen = rendir cuentas.",
+   "de": "Rechenschaft ablegen.",
+   "en": "account for."
+  },
+  "translation": {
+   "es": "Tiene que rendir cuentas de ello.",
+   "en": "He has to account for it."
+  },
+  "options": [
+   "Rechenschaft",
+   "Er",
+   "ablegen",
+   "muss",
+   "darüber"
+  ]
+ },
+ {
+  "id": "c2-41f9962b73ce",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Presse",
+  "sentence": "Der Skandal hat hohe ___ geschlagen.",
+  "answer": "Wellen",
+  "explanation": {
+   "es": "hohe Wellen schlagen = causar revuelo.",
+   "de": "Aufsehen.",
+   "en": "make waves."
+  },
+  "translation": {
+   "es": "El escándalo causó gran revuelo.",
+   "en": "The scandal made big waves."
+  },
+  "options": [
+   "Wellen",
+   "Wogen",
+   "Wolken"
+  ]
+ },
+ {
+  "id": "c2-f1b1ee308870",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Presse",
+  "sentence": "Die Regierung steht unter ___.",
+  "answer": "Beschuss",
+  "explanation": {
+   "es": "unter Beschuss = bajo fuego (crítico).",
+   "de": "stark kritisiert.",
+   "en": "under fire."
+  },
+  "translation": {
+   "es": "El gobierno está en el punto de mira.",
+   "en": "The government is under fire."
+  },
+  "options": [
+   "Beschuss",
+   "Beschluss",
+   "Verschluss"
+  ]
+ },
+ {
+  "id": "c2-47a02f82321f",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Presse",
+  "sentence": "Die Partei hat einen ___ erlitten. (= schwere Niederlage)",
+  "answer": "Erdrutsch",
+  "explanation": {
+   "es": "Erdrutschniederlage = derrota aplastante.",
+   "de": "Erdrutsch.",
+   "en": "landslide."
+  },
+  "translation": {
+   "es": "El partido sufrió una derrota aplastante.",
+   "en": "The party suffered a landslide defeat."
+  },
+  "options": [
+   "Erdrutsch",
+   "Erdbeben",
+   "Erdreich"
+  ]
+ },
+ {
+  "id": "c2-ef330b29054c",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Presse",
+  "sentence": "Die Verhandlungen sind in eine ___ geraten.",
+  "answer": "Sackgasse",
+  "explanation": {
+   "es": "in eine Sackgasse geraten = llegar a un callejón sin salida.",
+   "de": "Sackgasse.",
+   "en": "dead end."
+  },
+  "translation": {
+   "es": "Las negociaciones llegaron a un callejón sin salida.",
+   "en": "The negotiations reached a dead end."
+  },
+  "options": [
+   "Sackgasse",
+   "Seitengasse",
+   "Gasse"
+  ]
+ },
+ {
+  "id": "c2-a475549f0b28",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Presse",
+  "sentence": "Die Firma ist ins ___ geraten. (= in Schwierigkeiten)",
+  "answer": "Schlingern",
+  "explanation": {
+   "es": "ins Schlingern geraten = tambalearse.",
+   "de": "in Schwierigkeiten.",
+   "en": "get into difficulty."
+  },
+  "translation": {
+   "es": "La empresa empezó a tambalearse.",
+   "en": "The company got into difficulties."
+  },
+  "options": [
+   "Schlingern",
+   "Schlendern",
+   "Schlummern"
+  ],
+  "alternatives": [
+   "Trudeln"
+  ]
+ },
+ {
+  "id": "c2-58157f349d61",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Presse",
+  "sentence": "Der Minister ist ___ geraten. (= unter Druck)",
+  "answer": "in die Defensive",
+  "explanation": {
+   "es": "in die Defensive geraten = ponerse a la defensiva.",
+   "de": "Defensive.",
+   "en": "on the defensive."
+  },
+  "translation": {
+   "es": "El ministro se vio a la defensiva.",
+   "en": "The minister was forced onto the defensive."
+  },
+  "options": [
+   "in die Defensive",
+   "in die Offensive",
+   "ins Defensive"
+  ]
+ },
+ {
+  "id": "c2-0d51e3522c53",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Presse",
+  "sentence": "Die Wirtschaft ___ sich langsam.",
+  "answer": "erholt",
+  "explanation": {
+   "es": "sich erholen = recuperarse.",
+   "de": "sich erholen.",
+   "en": "recover."
+  },
+  "translation": {
+   "es": "La economía se recupera lentamente.",
+   "en": "The economy is slowly recovering."
+  },
+  "options": [
+   "erholt",
+   "holt",
+   "erhält"
+  ]
+ },
+ {
+  "id": "c2-c337b8443cf2",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Presse",
+  "sentence": "Die Polizei hat einen Hinweis aus der ___ erhalten.",
+  "answer": "Bevölkerung",
+  "explanation": {
+   "es": "Hinweis aus der Bevölkerung = pista ciudadana.",
+   "de": "Bevölkerung.",
+   "en": "public."
+  },
+  "translation": {
+   "es": "La policía recibió una pista ciudadana.",
+   "en": "The police received a tip-off from the public."
+  },
+  "options": [
+   "Bevölkerung",
+   "Bevölkerungen",
+   "Bevölkern"
+  ]
+ },
+ {
+  "id": "c2-966ca165b319",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Presse",
+  "sentence": "Die Opposition fordert eine lückenlose ___.",
+  "answer": "Aufklärung",
+  "explanation": {
+   "es": "lückenlose Aufklärung = esclarecimiento completo.",
+   "de": "Aufklärung.",
+   "en": "full investigation."
+  },
+  "translation": {
+   "es": "La oposición exige un esclarecimiento completo.",
+   "en": "The opposition is demanding a full investigation."
+  },
+  "options": [
+   "Aufklärung",
+   "Aufklarung",
+   "Erklärung"
+  ]
+ },
+ {
+  "id": "c2-70742010fd93",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Presse",
+  "sentence": "Das Gesetz ist ___ (polémico).",
+  "answer": "umstritten",
+  "explanation": {
+   "es": "umstritten = controvertido.",
+   "de": "umstritten.",
+   "en": "controversial."
+  },
+  "translation": {
+   "es": "La ley es controvertida.",
+   "en": "The law is controversial."
+  },
+  "alternatives": [
+   "kontrovers"
+  ]
+ },
+ {
+  "id": "c2-842595f34387",
+  "level": "C2",
+  "kind": "order",
+  "topic": "Presse",
+  "sentence": "",
+  "answer": "Der Krieg hat die Preise in die Höhe getrieben.",
+  "explanation": {
+   "es": "in die Höhe treiben = disparar.",
+   "de": "in die Höhe treiben.",
+   "en": "drive up."
+  },
+  "translation": {
+   "es": "La guerra disparó los precios.",
+   "en": "The war drove prices up."
+  },
+  "options": [
+   "in die Höhe",
+   "Die Preise",
+   "getrieben",
+   "hat",
+   "der Krieg"
+  ],
+  "alternatives": [
+   "Die Preise hat der Krieg in die Höhe getrieben."
+  ]
+ },
+ {
+  "id": "c2-7a4385125122",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Genitiv gehoben",
+  "sentence": "Er war sich ___ Fehlers bewusst.",
+  "answer": "seines",
+  "explanation": {
+   "es": "sich bewusst sein + genitivo.",
+   "de": "Genitiv.",
+   "en": "be aware of."
+  },
+  "translation": {
+   "es": "Era consciente de su error.",
+   "en": "He was aware of his mistake."
+  },
+  "options": [
+   "seines",
+   "seinem",
+   "seinen"
+  ]
+ },
+ {
+  "id": "c2-fe74c79008c0",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Genitiv gehoben",
+  "sentence": "Sie wurde ___ Mordes angeklagt.",
+  "answer": "des",
+  "explanation": {
+   "es": "anklagen + genitivo.",
+   "de": "anklagen + Genitiv.",
+   "en": "accuse of."
+  },
+  "translation": {
+   "es": "Fue acusada de asesinato.",
+   "en": "She was charged with murder."
+  },
+  "options": [
+   "des",
+   "dem",
+   "den"
+  ]
+ },
+ {
+  "id": "c2-5a1b96fe1b70",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Genitiv gehoben",
+  "sentence": "Er ist ___ Lobes voll.",
+  "answer": "des",
+  "explanation": {
+   "es": "des Lobes voll sein = deshacerse en elogios.",
+   "de": "Genitiv.",
+   "en": "full of praise."
+  },
+  "translation": {
+   "es": "Se deshace en elogios.",
+   "en": "He is full of praise."
+  },
+  "options": [
+   "des",
+   "dem",
+   "den"
+  ]
+ },
+ {
+  "id": "c2-23d6bce6cc35",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Genitiv gehoben",
+  "sentence": "Wir gedenken ___ Opfer.",
+  "answer": "der",
+  "explanation": {
+   "es": "gedenken + genitivo plural: der.",
+   "de": "gedenken + Genitiv.",
+   "en": "commemorate."
+  },
+  "translation": {
+   "es": "Recordamos a las víctimas.",
+   "en": "We commemorate the victims."
+  },
+  "options": [
+   "der",
+   "den",
+   "die"
+  ]
+ },
+ {
+  "id": "c2-5d37d9c00cbc",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Genitiv gehoben",
+  "sentence": "Sie erfreut sich bester ___.",
+  "answer": "Gesundheit",
+  "explanation": {
+   "es": "sich erfreuen + genitivo.",
+   "de": "sich erfreuen + Genitiv.",
+   "en": "enjoy."
+  },
+  "translation": {
+   "es": "Goza de muy buena salud.",
+   "en": "She enjoys the best of health."
+  },
+  "options": [
+   "Gesundheit",
+   "Gesundheiten",
+   "Gesundheitlich"
+  ]
+ },
+ {
+  "id": "c2-bb46a1bead8b",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Genitiv gehoben",
+  "sentence": "Er hat sich ___ Stimme enthalten.",
+  "answer": "der",
+  "explanation": {
+   "es": "sich enthalten + genitivo.",
+   "de": "sich der Stimme enthalten.",
+   "en": "abstain."
+  },
+  "translation": {
+   "es": "Se abstuvo.",
+   "en": "He abstained."
+  },
+  "options": [
+   "der",
+   "die",
+   "dem"
+  ]
+ },
+ {
+  "id": "c2-748b38298c67",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Genitiv gehoben",
+  "sentence": "___ Tages kam ein Fremder ins Dorf.",
+  "answer": "Eines",
+  "explanation": {
+   "es": "Genitivo temporal: eines Tages.",
+   "de": "eines Tages.",
+   "en": "one day."
+  },
+  "translation": {
+   "es": "Un día llegó un forastero al pueblo.",
+   "en": "One day a stranger came to the village."
+  },
+  "options": [
+   "Eines",
+   "Einen",
+   "Einem"
+  ]
+ },
+ {
+  "id": "c2-abd68c798b08",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Genitiv gehoben",
+  "sentence": "Er ging ___ Weges.",
+  "answer": "seines",
+  "explanation": {
+   "es": "seines Weges gehen = seguir su camino.",
+   "de": "Genitiv.",
+   "en": "go on one's way."
+  },
+  "translation": {
+   "es": "Siguió su camino.",
+   "en": "He went on his way."
+  },
+  "options": [
+   "seines",
+   "seinen",
+   "seinem"
+  ]
+ },
+ {
+  "id": "c2-8aa532b1e89d",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Genitiv gehoben",
+  "sentence": "Ich bin ___ Meinung.",
+  "answer": "anderer",
+  "explanation": {
+   "es": "anderer Meinung sein.",
+   "de": "Genitiv.",
+   "en": "of a different opinion."
+  },
+  "translation": {
+   "es": "Soy de otra opinión.",
+   "en": "I'm of a different opinion."
+  },
+  "options": [
+   "anderer",
+   "andere",
+   "anderen"
+  ]
+ },
+ {
+  "id": "c2-251794cf0b13",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Genitiv gehoben",
+  "sentence": "Sie bedarf ___ Hilfe.",
+  "answer": "keiner",
+  "explanation": {
+   "es": "bedürfen + genitivo.",
+   "de": "bedürfen + Genitiv.",
+   "en": "need."
+  },
+  "translation": {
+   "es": "No necesita ayuda.",
+   "en": "She needs no help."
+  },
+  "options": [
+   "keiner",
+   "keine",
+   "keinen"
+  ]
+ },
+ {
+  "id": "c2-5b8407da0a52",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Genitiv gehoben",
+  "sentence": "Das entbehrt nicht ___ Komik.",
+  "answer": "einer gewissen",
+  "explanation": {
+   "es": "entbehren + genitivo.",
+   "de": "entbehren + Genitiv.",
+   "en": "not lack."
+  },
+  "translation": {
+   "es": "No carece de cierta comicidad.",
+   "en": "It's not without a certain comedy."
+  },
+  "options": [
+   "einer gewissen",
+   "einer gewisse",
+   "eine gewisse"
+  ]
+ },
+ {
+  "id": "c2-618f47a753f0",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Genitiv gehoben",
+  "sentence": "Er wurde ___ Landes verwiesen.",
+  "answer": "des",
+  "explanation": {
+   "es": "des Landes verweisen = expulsar del país.",
+   "de": "Genitiv.",
+   "en": "expel."
+  },
+  "translation": {
+   "es": "Fue expulsado del país.",
+   "en": "He was expelled from the country."
+  }
+ },
+ {
+  "id": "c2-5a2b352b6051",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Modalpartikeln",
+  "sentence": "Das ist ___ die Höhe!",
+  "answer": "doch",
+  "explanation": {
+   "es": "Das ist doch die Höhe! = ¡es el colmo!",
+   "de": "doch.",
+   "en": "That's the limit!"
+  },
+  "translation": {
+   "es": "¡Es el colmo!",
+   "en": "That's the limit!"
+  },
+  "options": [
+   "doch",
+   "denn",
+   "etwa"
+  ],
+  "alternatives": [
+   "ja"
+  ]
+ },
+ {
+  "id": "c2-3fb3398f0bf5",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Modalpartikeln",
+  "sentence": "Sei ___ still!",
+  "answer": "doch",
+  "explanation": {
+   "es": "doch en imperativo.",
+   "de": "doch.",
+   "en": "do."
+  },
+  "translation": {
+   "es": "¡Cállate ya!",
+   "en": "Do be quiet!"
+  },
+  "options": [
+   "doch",
+   "denn",
+   "etwa"
+  ],
+  "alternatives": [
+   "mal"
+  ]
+ },
+ {
+  "id": "c2-479bbed54022",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Modalpartikeln",
+  "sentence": "Was willst du ___ hier?",
+  "answer": "denn",
+  "explanation": {
+   "es": "denn en pregunta.",
+   "de": "denn.",
+   "en": "then."
+  },
+  "translation": {
+   "es": "¿Pero qué haces aquí?",
+   "en": "What are you doing here then?"
+  },
+  "options": [
+   "denn",
+   "doch",
+   "ja"
+  ],
+  "alternatives": [
+   "eigentlich"
+  ]
+ },
+ {
+  "id": "c2-1d16bb23ab0d",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Modalpartikeln",
+  "sentence": "Du hast ___ recht.",
+  "answer": "ja",
+  "explanation": {
+   "es": "ja = obviamente.",
+   "de": "ja.",
+   "en": "of course."
+  },
+  "translation": {
+   "es": "Tienes razón, claro.",
+   "en": "You're right, of course."
+  },
+  "options": [
+   "ja",
+   "denn",
+   "etwa"
+  ],
+  "alternatives": [
+   "schon"
+  ]
+ },
+ {
+  "id": "c2-23228d633f6f",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Modalpartikeln",
+  "sentence": "Das kann ___ jeder.",
+  "answer": "ja",
+  "explanation": {
+   "es": "ja = como todos saben.",
+   "de": "ja.",
+   "en": "after all."
+  },
+  "translation": {
+   "es": "Eso lo sabe hacer cualquiera.",
+   "en": "Anyone can do that."
+  },
+  "options": [
+   "ja",
+   "denn",
+   "etwa"
+  ],
+  "alternatives": [
+   "doch"
+  ]
+ },
+ {
+  "id": "c2-a505f38046ae",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Modalpartikeln",
+  "sentence": "Na, dann versuch es ___!",
+  "answer": "halt",
+  "explanation": {
+   "es": "halt = pues.",
+   "de": "halt.",
+   "en": "just."
+  },
+  "translation": {
+   "es": "Pues inténtalo.",
+   "en": "Well, just try it then!"
+  },
+  "options": [
+   "halt",
+   "etwa",
+   "denn"
+  ],
+  "alternatives": [
+   "eben",
+   "doch"
+  ]
+ },
+ {
+  "id": "c2-aa9e23c05e26",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Modalpartikeln",
+  "sentence": "Er ist ___ ein Kind.",
+  "answer": "nun mal",
+  "explanation": {
+   "es": "nun mal = es que (resignación).",
+   "de": "nun mal.",
+   "en": "just."
+  },
+  "translation": {
+   "es": "Es que es un niño.",
+   "en": "He's just a child."
+  },
+  "options": [
+   "nun mal",
+   "etwa",
+   "denn"
+  ],
+  "alternatives": [
+   "eben",
+   "halt"
+  ]
+ },
+ {
+  "id": "c2-8b7ba27ff1a7",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Modalpartikeln",
+  "sentence": "Hast du ___ gehört?",
+  "answer": "schon",
+  "explanation": {
+   "es": "schon = ya.",
+   "de": "schon.",
+   "en": "already."
+  },
+  "translation": {
+   "es": "¿Ya te has enterado?",
+   "en": "Have you heard already?"
+  },
+  "options": [
+   "schon",
+   "denn",
+   "etwa"
+  ]
+ },
+ {
+  "id": "c2-e08c2781236e",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Modalpartikeln",
+  "sentence": "Das wird ___ klappen.",
+  "answer": "schon",
+  "explanation": {
+   "es": "schon = tranquilizador.",
+   "de": "schon = beruhigend.",
+   "en": "it'll be fine."
+  },
+  "translation": {
+   "es": "Ya saldrá bien.",
+   "en": "It'll work out."
+  },
+  "options": [
+   "schon",
+   "etwa",
+   "denn"
+  ]
+ },
+ {
+  "id": "c2-2a30744907a5",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Modalpartikeln",
+  "sentence": "Hör ___ auf!",
+  "answer": "endlich",
+  "explanation": {
+   "es": "endlich = de una vez.",
+   "de": "endlich.",
+   "en": "at last."
+  },
+  "translation": {
+   "es": "¡Para de una vez!",
+   "en": "Stop it, will you!"
+  },
+  "options": [
+   "endlich",
+   "eben",
+   "etwa"
+  ],
+  "alternatives": [
+   "doch"
+  ]
+ },
+ {
+  "id": "c2-0b892a303ca8",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Modalpartikeln",
+  "sentence": "Wie spät ist es ___? (curiosidad)",
+  "answer": "denn",
+  "explanation": {
+   "es": "denn.",
+   "de": "denn.",
+   "en": "then."
+  },
+  "translation": {
+   "es": "¿Qué hora es?",
+   "en": "What time is it, then?"
+  },
+  "alternatives": [
+   "eigentlich"
+  ]
+ },
+ {
+  "id": "c2-aeb917ccdcdd",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Literarische Sprache",
+  "sentence": "Die Sonne ___ hinter den Bergen. (= ging unter, gehoben)",
+  "answer": "versank",
+  "explanation": {
+   "es": "versinken (pret.) → versank.",
+   "de": "versank.",
+   "en": "sank."
+  },
+  "translation": {
+   "es": "El sol se hundió tras las montañas.",
+   "en": "The sun sank behind the mountains."
+  },
+  "options": [
+   "versank",
+   "versunk",
+   "versinkte"
+  ]
+ },
+ {
+  "id": "c2-727fad0d47f3",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Literarische Sprache",
+  "sentence": "Ein ___ Lächeln huschte über ihr Gesicht.",
+  "answer": "flüchtiges",
+  "explanation": {
+   "es": "flüchtig = fugaz.",
+   "de": "flüchtig.",
+   "en": "fleeting."
+  },
+  "translation": {
+   "es": "Una sonrisa fugaz cruzó su rostro.",
+   "en": "A fleeting smile flitted across her face."
+  },
+  "options": [
+   "flüchtiges",
+   "flüchtendes",
+   "geflüchtetes"
+  ]
+ },
+ {
+  "id": "c2-d01b4e3c642d",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Literarische Sprache",
+  "sentence": "Er ___ in Gedanken versunken am Fenster.",
+  "answer": "stand",
+  "explanation": {
+   "es": "stehen → stand.",
+   "de": "stand.",
+   "en": "stood."
+  },
+  "translation": {
+   "es": "Estaba de pie junto a la ventana, absorto.",
+   "en": "He stood at the window, lost in thought."
+  },
+  "options": [
+   "stand",
+   "stund",
+   "stehe"
+  ]
+ },
+ {
+  "id": "c2-6f473e996c61",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Literarische Sprache",
+  "sentence": "Ihr Herz ___ vor Aufregung.",
+  "answer": "pochte",
+  "explanation": {
+   "es": "pochen = latir con fuerza.",
+   "de": "pochen.",
+   "en": "pound."
+  },
+  "translation": {
+   "es": "Su corazón latía de emoción.",
+   "en": "Her heart pounded with excitement."
+  },
+  "options": [
+   "pochte",
+   "puckte",
+   "pochtete"
+  ]
+ },
+ {
+  "id": "c2-e95551a127bf",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Literarische Sprache",
+  "sentence": "Der Wind ___ durch die Bäume.",
+  "answer": "rauschte",
+  "explanation": {
+   "es": "rauschen = susurrar (viento).",
+   "de": "rauschen.",
+   "en": "rustle."
+  },
+  "translation": {
+   "es": "El viento susurraba entre los árboles.",
+   "en": "The wind rustled through the trees."
+  },
+  "options": [
+   "rauschte",
+   "raschte",
+   "rauschelte"
+  ]
+ },
+ {
+  "id": "c2-094c97b7ac80",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Literarische Sprache",
+  "sentence": "Eine ___ Stille lag über dem Tal.",
+  "answer": "gespenstische",
+  "explanation": {
+   "es": "gespenstisch = fantasmal.",
+   "de": "gespenstisch.",
+   "en": "eerie."
+  },
+  "translation": {
+   "es": "Un silencio fantasmal cubría el valle.",
+   "en": "An eerie silence lay over the valley."
+  },
+  "options": [
+   "gespenstische",
+   "gespenstige",
+   "gespenstert"
+  ]
+ },
+ {
+  "id": "c2-5d18a906a694",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Literarische Sprache",
+  "sentence": "Sie ___ ihm einen vielsagenden Blick zu.",
+  "answer": "warf",
+  "explanation": {
+   "es": "jemandem einen Blick zuwerfen.",
+   "de": "warf zu.",
+   "en": "cast."
+  },
+  "translation": {
+   "es": "Le lanzó una mirada elocuente.",
+   "en": "She cast him a meaningful look."
+  },
+  "options": [
+   "warf",
+   "wirft",
+   "werfte"
+  ]
+ },
+ {
+  "id": "c2-dbd4ebb53ecb",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Literarische Sprache",
+  "sentence": "Die Nacht ___ herein.",
+  "answer": "brach",
+  "explanation": {
+   "es": "hereinbrechen = caer (la noche).",
+   "de": "brach herein.",
+   "en": "fell."
+  },
+  "translation": {
+   "es": "Cayó la noche.",
+   "en": "Night fell."
+  },
+  "options": [
+   "brach",
+   "brech",
+   "brachte"
+  ]
+ },
+ {
+  "id": "c2-25b7aa9b5ec6",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Literarische Sprache",
+  "sentence": "Kaum hatte sie das gesagt, ___ sie es schon.",
+  "answer": "bereute",
+  "explanation": {
+   "es": "bereuen = arrepentirse.",
+   "de": "bereuen.",
+   "en": "regret."
+  },
+  "translation": {
+   "es": "Apenas lo dijo, ya se arrepintió.",
+   "en": "No sooner had she said it than she regretted it."
+  },
+  "options": [
+   "bereute",
+   "reute",
+   "bereuen"
+  ]
+ },
+ {
+  "id": "c2-307809cb2642",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Literarische Sprache",
+  "sentence": "___ er auch suchte, er fand nichts.",
+  "answer": "Wie sehr",
+  "explanation": {
+   "es": "wie sehr … auch = por mucho que.",
+   "de": "wie sehr auch.",
+   "en": "however much."
+  },
+  "translation": {
+   "es": "Por mucho que buscó, no encontró nada.",
+   "en": "However much he searched, he found nothing."
+  },
+  "options": [
+   "Wie sehr",
+   "Wie viel",
+   "So wie"
+  ]
+ },
+ {
+  "id": "c2-69a7a03f8439",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Literarische Sprache",
+  "sentence": "Es ___ einmal ein Mädchen, das … (Märchen)",
+  "answer": "war",
+  "explanation": {
+   "es": "Es war einmal.",
+   "de": "Märchen.",
+   "en": "Once upon a time."
+  },
+  "translation": {
+   "es": "Érase una vez una niña que…",
+   "en": "Once upon a time there was a girl who…"
+  }
+ },
+ {
+  "id": "c2-35a20d845aeb",
+  "level": "C2",
+  "kind": "order",
+  "topic": "Literarische Sprache",
+  "sentence": "",
+  "answer": "Die Tränen stiegen ihr in die Augen.",
+  "explanation": {
+   "es": "Expresión literaria.",
+   "de": "gehoben.",
+   "en": "literary."
+  },
+  "translation": {
+   "es": "Se le saltaron las lágrimas.",
+   "en": "Tears welled up in her eyes."
+  },
+  "options": [
+   "ihr",
+   "Tränen",
+   "die",
+   "in die Augen",
+   "stiegen"
+  ],
+  "alternatives": [
+   "Ihr stiegen die Tränen in die Augen."
+  ]
+ },
+ {
+  "id": "c2-4ad6b6ba2d46",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Wortstellung",
+  "sentence": "___ hat er das nicht gewollt. (Betonung: wirklich nicht)",
+  "answer": "Gewollt",
+  "explanation": {
+   "es": "Participio al inicio para énfasis.",
+   "de": "Partizip vorne = Betonung.",
+   "en": "Fronted participle for emphasis."
+  },
+  "translation": {
+   "es": "Lo que es quererlo, no lo quería.",
+   "en": "He certainly didn't intend that."
+  },
+  "options": [
+   "Gewollt",
+   "Wollen",
+   "Gewollen"
+  ]
+ },
+ {
+  "id": "c2-2eb3e6e3913c",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Wortstellung",
+  "sentence": "Er hat sich gefreut ___ das Geschenk. (Ausklammerung)",
+  "answer": "über",
+  "explanation": {
+   "es": "Ausklammerung: complemento tras el participio (oral).",
+   "de": "Ausklammerung.",
+   "en": "extraposition."
+  },
+  "translation": {
+   "es": "Se alegró del regalo.",
+   "en": "He was pleased about the present."
+  },
+  "options": [
+   "über",
+   "an",
+   "von"
+  ]
+ },
+ {
+  "id": "c2-6db6e559f3aa",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Wortstellung",
+  "sentence": "Nicht nur ___ er klug, sondern auch fleißig.",
+  "answer": "ist",
+  "explanation": {
+   "es": "Inversión tras nicht nur.",
+   "de": "Verb nach nicht nur.",
+   "en": "inversion."
+  },
+  "translation": {
+   "es": "No solo es listo, sino también trabajador.",
+   "en": "Not only is he clever, but also hard-working."
+  },
+  "options": [
+   "ist",
+   "sei",
+   "wäre"
+  ]
+ },
+ {
+  "id": "c2-fcb18b34c2dd",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Wortstellung",
+  "sentence": "Selten ___ ich so gelacht.",
+  "answer": "habe",
+  "explanation": {
+   "es": "Inversión tras selten.",
+   "de": "Verb Position 2.",
+   "en": "inversion."
+  },
+  "translation": {
+   "es": "Pocas veces me he reído tanto.",
+   "en": "Rarely have I laughed so much."
+  },
+  "options": [
+   "habe",
+   "hatte nicht",
+   "bin"
+  ]
+ },
+ {
+  "id": "c2-74901c5b598e",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Wortstellung",
+  "sentence": "Dem Kind ___ das Buch nicht.",
+  "answer": "gefiel",
+  "explanation": {
+   "es": "Dativo en posición 1 (énfasis).",
+   "de": "Dativ vorne.",
+   "en": "dative first."
+  },
+  "translation": {
+   "es": "Al niño no le gustó el libro.",
+   "en": "The child didn't like the book."
+  },
+  "options": [
+   "gefiel",
+   "gefällt es",
+   "gefallen"
+  ]
+ },
+ {
+  "id": "c2-f678b9ac9b0d",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Wortstellung",
+  "sentence": "Den Film ___ ich schon gesehen.",
+  "answer": "habe",
+  "explanation": {
+   "es": "Acusativo en posición 1.",
+   "de": "Akkusativ vorne.",
+   "en": "object first."
+  },
+  "translation": {
+   "es": "La película ya la he visto.",
+   "en": "I've already seen the film."
+  }
+ },
+ {
+  "id": "c2-63f8238e0070",
+  "level": "C2",
+  "kind": "order",
+  "topic": "Wortstellung",
+  "sentence": "",
+  "answer": "Verstanden habe ich es nicht.",
+  "explanation": {
+   "es": "Participio en posición 1 (énfasis).",
+   "de": "Partizip vorne.",
+   "en": "Fronted participle."
+  },
+  "translation": {
+   "es": "Entenderlo, no lo entendí.",
+   "en": "Understand it I did not."
+  },
+  "options": [
+   "Verstanden",
+   "ich",
+   "habe",
+   "es",
+   "nicht"
+  ],
+  "alternatives": [
+   "Ich habe es nicht verstanden."
+  ]
+ },
+ {
+  "id": "c2-6f82163f7ac9",
+  "level": "C2",
+  "kind": "order",
+  "topic": "Wortstellung",
+  "sentence": "",
+  "answer": "Zu spät war es.",
+  "explanation": {
+   "es": "Énfasis: predicado al inicio.",
+   "de": "Prädikativ vorne.",
+   "en": "emphasis."
+  },
+  "translation": {
+   "es": "Ya era demasiado tarde.",
+   "en": "Too late it was."
+  },
+  "options": [
+   "Zu",
+   "war",
+   "spät",
+   "es"
+  ],
+  "alternatives": [
+   "Es war zu spät."
+  ]
  }
 ]

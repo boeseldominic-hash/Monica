@@ -348,6 +348,10 @@
       "B2": "Gute Mittelstufe",
       "C1": "Fortgeschritten",
       "C2": "Experte"
-    }
+    },
+    "resetScore": "Meinen Punktestand löschen",
+    "resetConfirm": "Sicher? Punkte, Archiv und Fortschritt werden gelöscht.",
+    "resetYes": "Ja, löschen",
+    "resetNo": "Abbrechen"
   }
 }

@@ -36,3 +36,8 @@ export function forgetSeen(level: string) {
   p.seen = p.seen.filter((id) => !p.archive.some((a) => a.ex.id === id && a.ex.level === level));
   localStorage.setItem(KEY, JSON.stringify(p));
 }
+
+/** Setzt Punkte, Statistik, Archiv und gesehene Übungen in diesem Browser zurück. */
+export function resetProgress() {
+  localStorage.removeItem(KEY);
+}
