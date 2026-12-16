@@ -14,19 +14,20 @@
     "cta": "Probestunde",
     "language": "Sprache",
     "menu": "Menü",
-    "grammar": "Grammatik"
+    "grammar": "Grammatik",
+    "modules": "Module"
   },
   "hero": {
     "eyebrow": "Deutschunterricht für Spanischsprachige",
     "titleA": "Lerne Deutsch",
     "titleB": "mit einer Lehrerin, die es selbst gelernt hat.",
-    "subtitle": "Ich bin Monica, Mexikanerin und Deutschlehrerin. Ich erkläre dir Deutsch in deiner Sprache, mit Geduld, Humor und einem klaren Plan von A1 bis C2.",
+    "subtitle": "Ich bin Monica, Mexikanerin und Deutschlehrerin. Ich unterrichte dich live von A1 bis B1, erklärt in deiner Sprache, und auf der Plattform übst du weiter bis C2.",
     "cta": "Probestunde buchen",
     "secondary": "So funktioniert's",
     "badges": [
       "Einzelunterricht per Google Meet",
       "Erklärungen auf Spanisch",
-      "Übungen von A1 bis C2"
+      "Plattform von A1 bis C2"
     ],
     "photo": "Foto von Monica"
   },
@@ -45,8 +46,8 @@
         "text": "Unterricht auf Spanisch, Deutsch oder Englisch."
       },
       {
-        "title": "Persönlicher Plan",
-        "text": "Ein klarer Weg von A1 bis C2."
+        "title": "A1 bis C2",
+        "text": "Unterricht bei mir bis B1, Plattform bis C2."
       }
     ]
   },
@@ -75,7 +76,7 @@
   "levels": {
     "kicker": "Lehrstruktur",
     "title": "Dein Weg von A1 bis C2",
-    "subtitle": "Nach dem Gemeinsamen Europäischen Referenzrahmen. Jedes Niveau hat klare Themen und passende Übungen.",
+    "subtitle": "Nach dem Gemeinsamen Europäischen Referenzrahmen. Von A1 bis B1 lernst du bei mir im Live-Unterricht und übst auf der Plattform. Von B2 bis C2 geht es selbstständig auf der Plattform weiter.",
     "items": [
       {
         "code": "A1",
@@ -107,7 +108,9 @@
         "name": "Meisterschaft",
         "text": "Aktuelle Artikel analysieren, Stil und fast muttersprachliche Präzision."
       }
-    ]
+    ],
+    "tagLive": "Unterricht + Plattform",
+    "tagSelf": "Nur Plattform"
   },
   "portal": {
     "kicker": "Übungsplattform",
@@ -167,6 +170,10 @@
       {
         "q": "Muss ich schon Deutsch können?",
         "a": "Nein. Wir fangen bei null an, wenn nötig, und ich erkläre dir alles auf Spanisch."
+      },
+      {
+        "q": "Unterrichtest du alle Niveaus?",
+        "a": "Live-Unterricht gebe ich von A1 bis B1. Für B2, C1 und C2 gibt es die Übungsplattform mit aktuellen Texten und anspruchsvollen Themen."
       },
       {
         "q": "Wie läuft der Unterricht ab?",
@@ -258,5 +265,30 @@
       "v": "Verb oder Endung"
     },
     "draft": "Entwurf: Monica prüft diese Seite noch."
+  },
+  "modules": {
+    "kicker": "Zusatzmodule",
+    "title": "Deutsch für deinen Beruf oder deine Prüfung",
+    "subtitle": "Extra-Module in der Plattform mit Fachwortschatz und eigenen Übungen. Sie werden zusätzlich gebucht und setzen das Plattform-Abo voraus.",
+    "items": [
+      {
+        "title": "Deutsch für die Medizin",
+        "text": "Anatomie, Symptome, Gespräche mit Patienten und medizinische Dokumentation."
+      },
+      {
+        "title": "Deutsch für Ingenieure",
+        "text": "Technischer Wortschatz, Werkstoffe, Prozesse, Normen und Projektbesprechungen."
+      },
+      {
+        "title": "Deutsch für Recht",
+        "text": "Rechtsbegriffe, Verträge, Gerichte und Behördensprache."
+      },
+      {
+        "title": "Goethe-Prüfungsvorbereitung",
+        "text": "Probeprüfungen für Lesen, Hören, Schreiben und Sprechen auf dem Weg zum Zertifikat."
+      }
+    ],
+    "price": "{price} USD/Monat pro Modul",
+    "note": "Preisvorschlag, noch nicht bestätigt."
   }
 }

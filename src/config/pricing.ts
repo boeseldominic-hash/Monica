@@ -8,4 +8,6 @@ export const pricing = {
   pack10: 200,
   portalMonthly: 10,
   portalYearly: 90,
+  // VORSCHLAG, noch nicht bestätigt: Zusatzmodul (Medizin, Technik, Recht, Goethe) pro Monat, zusätzlich zum Plattform-Abo
+  moduleMonthly: 5,
 } as const;

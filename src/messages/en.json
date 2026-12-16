@@ -14,19 +14,20 @@
     "cta": "Trial lesson",
     "language": "Language",
     "menu": "Menu",
-    "grammar": "Grammar"
+    "grammar": "Grammar",
+    "modules": "Modules"
   },
   "hero": {
     "eyebrow": "German lessons for Spanish speakers",
     "titleA": "Learn German",
     "titleB": "with someone who learned it too.",
-    "subtitle": "I'm Monica, Mexican and a German teacher. I explain German in your language, with patience, humor and a clear plan from A1 to C2.",
+    "subtitle": "I'm Monica, Mexican and a German teacher. I teach you live from A1 to B1, explained in your language, and on the platform you keep practising all the way to C2.",
     "cta": "Book your trial lesson",
     "secondary": "See how it works",
     "badges": [
       "1:1 lessons on Google Meet",
       "Explanations in Spanish or English",
-      "Exercises from A1 to C2"
+      "Platform from A1 to C2"
     ],
     "photo": "Photo of Monica"
   },
@@ -45,8 +46,8 @@
         "text": "Lessons in Spanish, German or English."
       },
       {
-        "title": "Personal plan",
-        "text": "A clear path from A1 to C2."
+        "title": "A1 to C2",
+        "text": "Lessons with me up to B1, platform up to C2."
       }
     ]
   },
@@ -75,7 +76,7 @@
   "levels": {
     "kicker": "Structure",
     "title": "Your path from A1 to C2",
-    "subtitle": "Based on the Common European Framework. Every level has clear topics and exercises made for it.",
+    "subtitle": "Based on the Common European Framework. From A1 to B1 you learn with me in live lessons and practise on the platform. From B2 to C2 you continue on your own on the platform.",
     "items": [
       {
         "code": "A1",
@@ -107,7 +108,9 @@
         "name": "Mastery",
         "text": "Analysing current articles, style and near-native precision."
       }
-    ]
+    ],
+    "tagLive": "Lessons + platform",
+    "tagSelf": "Platform only"
   },
   "portal": {
     "kicker": "Practice platform",
@@ -167,6 +170,10 @@
       {
         "q": "Do I need to know any German?",
         "a": "No. We start from zero if needed, and I explain everything in Spanish or English."
+      },
+      {
+        "q": "Do you teach every level?",
+        "a": "I give live lessons from A1 to B1. For B2, C1 and C2 there's the practice platform, with current texts and advanced topics."
       },
       {
         "q": "What are the lessons like?",
@@ -258,5 +265,30 @@
       "v": "verb or ending"
     },
     "draft": "Draft: Monica is still reviewing this page."
+  },
+  "modules": {
+    "kicker": "Extra modules",
+    "title": "German for your profession or your exam",
+    "subtitle": "Extra modules inside the platform with specialist vocabulary and exercises. They're booked separately and require the platform subscription.",
+    "items": [
+      {
+        "title": "German for medicine",
+        "text": "Anatomy, symptoms, talking to patients and clinical documentation."
+      },
+      {
+        "title": "German for engineers",
+        "text": "Technical vocabulary, materials, processes, standards and project meetings."
+      },
+      {
+        "title": "Legal German",
+        "text": "Legal terms, contracts, courts and the language of authorities."
+      },
+      {
+        "title": "Goethe exam prep",
+        "text": "Mock exams for reading, listening, writing and speaking on the way to your certificate."
+      }
+    ],
+    "price": "{price} USD/month per module",
+    "note": "Proposed price, not yet confirmed."
   }
 }

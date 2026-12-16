@@ -14,19 +14,20 @@
     "cta": "Clase de prueba",
     "language": "Idioma",
     "menu": "Menú",
-    "grammar": "Gramática"
+    "grammar": "Gramática",
+    "modules": "Módulos"
   },
   "hero": {
     "eyebrow": "Clases de alemán para hispanohablantes",
     "titleA": "Aprende alemán",
     "titleB": "con alguien que también lo aprendió.",
-    "subtitle": "Soy Monica, mexicana y profesora de alemán. Te explico el alemán en tu idioma, con paciencia, humor y un plan claro de A1 a C2.",
+    "subtitle": "Soy Monica, mexicana y profesora de alemán. Te doy clases en vivo de A1 a B1, explicadas en tu idioma, y en la plataforma sigues practicando hasta C2.",
     "cta": "Reserva tu clase de prueba",
     "secondary": "Ver cómo funciona",
     "badges": [
       "Clases 1:1 por Google Meet",
       "Explicaciones en español",
-      "Ejercicios de A1 a C2"
+      "Plataforma de A1 a C2"
     ],
     "photo": "Foto de Monica"
   },
@@ -45,8 +46,8 @@
         "text": "Clases en español, alemán o inglés."
       },
       {
-        "title": "Plan personal",
-        "text": "Una ruta clara de A1 a C2."
+        "title": "De A1 a C2",
+        "text": "Clases conmigo hasta B1, plataforma hasta C2."
       }
     ]
   },
@@ -75,7 +76,7 @@
   "levels": {
     "kicker": "Estructura",
     "title": "Tu camino de A1 a C2",
-    "subtitle": "Basado en el Marco Común Europeo. Cada nivel tiene temas claros y ejercicios hechos a su medida.",
+    "subtitle": "Basado en el Marco Común Europeo. De A1 a B1 aprendes conmigo en clases en vivo y practicas en la plataforma. De B2 a C2 sigues por tu cuenta en la plataforma.",
     "items": [
       {
         "code": "A1",
@@ -107,7 +108,9 @@
         "name": "Maestría",
         "text": "Análisis de artículos actuales, estilo y precisión casi nativa."
       }
-    ]
+    ],
+    "tagLive": "Clases + plataforma",
+    "tagSelf": "Solo plataforma"
   },
   "portal": {
     "kicker": "Plataforma de ejercicios",
@@ -167,6 +170,10 @@
       {
         "q": "¿Necesito saber algo de alemán?",
         "a": "No. Empezamos desde cero si hace falta, y te explico todo en español."
+      },
+      {
+        "q": "¿Das clases en todos los niveles?",
+        "a": "Doy clases en vivo de A1 a B1. Para B2, C1 y C2 tienes la plataforma de ejercicios, con textos actuales y temas avanzados."
       },
       {
         "q": "¿Cómo son las clases?",
@@ -258,5 +265,30 @@
       "v": "verbo o terminación"
     },
     "draft": "Borrador: Monica todavía revisa esta página."
+  },
+  "modules": {
+    "kicker": "Módulos especiales",
+    "title": "Alemán para tu profesión o tu examen",
+    "subtitle": "Módulos extra dentro de la plataforma, con vocabulario y ejercicios especializados. Se contratan aparte y requieren la suscripción a la plataforma.",
+    "items": [
+      {
+        "title": "Alemán para medicina",
+        "text": "Anatomía, síntomas, conversación con pacientes y documentación clínica."
+      },
+      {
+        "title": "Alemán para ingeniería",
+        "text": "Vocabulario técnico, materiales, procesos, normas y reuniones de proyecto."
+      },
+      {
+        "title": "Alemán jurídico",
+        "text": "Términos legales, contratos, tribunales y el lenguaje de las autoridades."
+      },
+      {
+        "title": "Preparación Goethe",
+        "text": "Simulacros por módulo (Lesen, Hören, Schreiben, Sprechen) para tu certificado."
+      }
+    ],
+    "price": "{price} USD/mes por módulo",
+    "note": "Precio propuesto, por confirmar."
   }
 }

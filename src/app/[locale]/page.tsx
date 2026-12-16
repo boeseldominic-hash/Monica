@@ -15,6 +15,7 @@ type Faq = { q: string; a: string };
 
 const LEVEL_COLORS = ["bg-mint-soft", "bg-mint", "bg-sky-soft", "bg-sky", "bg-sun-soft", "bg-sun"];
 const FEATURE_ICONS = ["∞", "★", "▤", "Aa"];
+const MODULE_COLORS = ["bg-coral-soft", "bg-sky-soft", "bg-sun-soft", "bg-mint-soft"];
 const FEATURE_COLORS = ["bg-coral-soft", "bg-sun-soft", "bg-mint-soft", "bg-sky-soft"];
 
 function SectionHead({ kicker, title, subtitle, center = false }: { kicker: string; title: string; subtitle?: string; center?: boolean }) {
@@ -39,6 +40,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   const features = t.raw("portal.features") as Item[];
   const faqs = t.raw("faq.items") as Faq[];
   const bubbles = t.raw("dog.bubbles") as string[];
+  const modules = t.raw("modules.items") as Item[];
 
   return (
     <>
@@ -165,6 +167,13 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                       </div>
                     </div>
                     <p className="mt-4 text-ink-soft">{l.text}</p>
+                    <span
+                      className={`mt-4 inline-block rounded-full border-2 border-ink px-3 py-0.5 text-xs font-bold ${
+                        i < 3 ? "bg-coral text-white" : "border-dashed bg-paper"
+                      }`}
+                    >
+                      {i < 3 ? t("levels.tagLive") : t("levels.tagSelf")}
+                    </span>
                   </article>
                 </Reveal>
               ))}
@@ -206,6 +215,34 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                 tryLabel={t("portal.demoTry")}
               />
             </Reveal>
+          </div>
+        </section>
+
+        {/* ZUSATZMODULE */}
+        <section id="modules" className="scroll-mt-20 border-b-2 border-ink bg-ink text-cream">
+          <div className="mx-auto max-w-6xl px-5 py-24">
+            <Reveal>
+              <div className="max-w-2xl">
+                <span className="inline-block rounded-full border-2 border-cream bg-ink px-3 py-0.5 font-pixel text-sm">{t("modules.kicker")}</span>
+                <h2 className="mt-4 font-display text-4xl font-bold leading-[1.05] sm:text-5xl">{t("modules.title")}</h2>
+                <p className="mt-4 text-lg text-cream/75">{t("modules.subtitle")}</p>
+              </div>
+            </Reveal>
+            <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+              {modules.map((m, i) => (
+                <Reveal key={m.title} delay={i * 0.07}>
+                  <article className={`card flex h-full flex-col p-6 text-ink ${MODULE_COLORS[i]}`}>
+                    <span className="grid h-14 w-14 place-items-center rounded-2xl border-2 border-ink bg-paper" aria-hidden>
+                      <ModuleIcon kind={i} />
+                    </span>
+                    <h3 className="mt-4 font-display text-xl font-bold">{m.title}</h3>
+                    <p className="mt-2 flex-1 text-ink-soft">{m.text}</p>
+                    <p className="mt-5 font-display text-lg font-bold">{t("modules.price", { price: pricing.moduleMonthly })}</p>
+                  </article>
+                </Reveal>
+              ))}
+            </div>
+            <p className="mt-6 text-sm text-cream/60">{t("modules.note")}</p>
           </div>
         </section>
 
@@ -350,5 +387,23 @@ function FloatingChips() {
         </span>
       ))}
     </div>
+  );
+}
+
+/** Kleine Pixel-Symbole für die Zusatzmodule: Kreuz, Zahnrad, Waage, Zertifikat */
+function ModuleIcon({ kind }: { kind: number }) {
+  const maps = [
+    ["..XX..", "..XX..", "XXXXXX", "XXXXXX", "..XX..", "..XX.."],
+    [".X..X.", "XXXXXX", ".X..X.", ".X..X.", "XXXXXX", ".X..X."],
+    ["..XX..", "XXXXXX", "X.XX.X", "X.XX.X", "..XX..", ".XXXX."],
+    ["XXXXXX", "X....X", "X.XX.X", "X....X", "XXXXXX", "..XX.."],
+  ];
+  const colors = ["#ff5d3a", "#6c8cff", "#1e1b3a", "#2fc3a0"];
+  return (
+    <svg viewBox="0 0 6 6" width="28" height="28" shapeRendering="crispEdges">
+      {maps[kind].flatMap((row, y) =>
+        [...row].map((c, x) => (c === "X" ? <rect key={`${x}-${y}`} x={x} y={y} width={1} height={1} fill={colors[kind]} /> : null)),
+      )}
+    </svg>
   );
 }

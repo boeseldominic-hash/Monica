@@ -149,7 +149,7 @@ export const terms: Record<Loc, LegalDoc> = {
       {
         h: "Servicios",
         p: [
-          "Clases individuales de alemán de 60 minutos por Google Meet, una clase de prueba de 30 minutos, paquetes de 5 y 10 clases, y una suscripción a la plataforma de ejercicios.",
+          "Clases individuales de alemán de 60 minutos por Google Meet para los niveles A1 a B1, una clase de prueba de 30 minutos, paquetes de 5 y 10 clases, una suscripción a la plataforma de ejercicios (A1 a C2) y módulos especiales de pago adicional (medicina, ingeniería, derecho y preparación Goethe).",
           "Los ejercicios se generan con ayuda de inteligencia artificial y pueden contener errores. Puedes reportarlos con el botón de cada ejercicio.",
         ],
       },
@@ -201,7 +201,7 @@ export const terms: Record<Loc, LegalDoc> = {
       {
         h: "Leistungen",
         p: [
-          "Deutsch-Einzelstunden von 60 Minuten per Google Meet, eine Probestunde von 30 Minuten, Pakete mit 5 und 10 Stunden sowie ein Abo für die Übungsplattform.",
+          "Deutsch-Einzelstunden von 60 Minuten per Google Meet für die Niveaus A1 bis B1, eine Probestunde von 30 Minuten, Pakete mit 5 und 10 Stunden, ein Abo für die Übungsplattform (A1 bis C2) sowie kostenpflichtige Zusatzmodule (Medizin, Technik, Recht und Goethe-Vorbereitung).",
           "Übungen werden mit Hilfe künstlicher Intelligenz erzeugt und können Fehler enthalten. Du kannst sie über den Knopf bei jeder Übung melden.",
         ],
       },
@@ -236,7 +236,7 @@ export const terms: Record<Loc, LegalDoc> = {
       {
         h: "Services",
         p: [
-          "60-minute 1:1 German lessons on Google Meet, a 30-minute trial lesson, packages of 5 and 10 lessons, and a subscription to the practice platform.",
+          "60-minute 1:1 German lessons on Google Meet for levels A1 to B1, a 30-minute trial lesson, packages of 5 and 10 lessons, a subscription to the practice platform (A1 to C2), and extra paid modules (medicine, engineering, law and Goethe exam prep).",
           "Exercises are generated with the help of artificial intelligence and may contain mistakes. You can report them with the button on each exercise.",
         ],
       },

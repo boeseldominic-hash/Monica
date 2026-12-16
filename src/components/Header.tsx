@@ -6,7 +6,7 @@ import { Link } from "@/i18n/navigation";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { Logo } from "./Logo";
 
-const SECTIONS = ["about", "method", "levels", "portal", "pricing", "faq"] as const;
+const SECTIONS = ["about", "levels", "portal", "modules", "pricing", "faq"] as const;
 
 export function Header({ bookingUrl }: { bookingUrl: string }) {
   const t = useTranslations("nav");
