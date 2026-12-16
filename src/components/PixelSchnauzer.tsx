@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 
 /**
- * Platzhalter für den Pixel-Schnauzer "Max".
+ * Platzhalter für den Pixel-Schnauzerdame "Milly" (Monicas Schnauzer hieß so).
  * Später durch ein gezeichnetes Sprite-Sheet ersetzen (siehe Plan).
  * Jede Zeile ist eine Pixelreihe; Buchstaben stehen für Farben.
  */
@@ -29,6 +29,13 @@ const BODY = [
   "...WWW.WWW.......WWW.WWW..",
 ];
 
+// Rosa Schleife auf dem Kopf (Milly ist eine Schnauzerdame)
+const BOW: [number, number, string][] = [
+  [18, -2, "B"], [18, -1, "B"], [19, -1, "B"], [19, -2, "B"],
+  [20, -1, "R"],
+  [21, -1, "B"], [22, -1, "B"], [21, -2, "B"], [22, -2, "B"],
+];
+
 const TAIL: [number, number][] = [
   [1, 5],
   [1, 6],
@@ -49,6 +56,7 @@ const COLORS: Record<string, string> = {
   P: "#ff7a9a",
   R: "#ff5d3a",
   Y: "#ffc53d",
+  B: "#ff7a9a",
 };
 const OUTLINE = "#1e1b3a";
 
@@ -83,7 +91,7 @@ export function PixelSchnauzer({
   bubbles,
   bubbleSide = "right",
   className = "",
-  label = "Max",
+  label = "Milly",
 }: {
   size?: number;
   mood?: DogMood;
@@ -118,6 +126,10 @@ export function PixelSchnauzer({
         else body.push(px);
       }),
     );
+    BOW.forEach(([x, y, ch]) => {
+      filled.add(`${x},${y}`);
+      body.push({ x, y, c: COLORS[ch] });
+    });
     const tailSet = new Set(TAIL.map(([x, y]) => `${x},${y}`));
     const tail = TAIL.map(([x, y]) => ({ x, y, c: COLORS.D }));
     // Schwanz-Umriss ohne die Stellen, die der Körper schon abdeckt
@@ -153,9 +165,9 @@ export function PixelSchnauzer({
         className="block w-full cursor-pointer rounded-xl"
       >
         <svg
-          viewBox="-1 -1 28 21"
+          viewBox="-1 -3 28 23"
           width={size}
-          height={(size * 21) / 28}
+          height={(size * 23) / 28}
           shapeRendering="crispEdges"
           className={current === "happy" ? "dog-happy" : ""}
           aria-hidden

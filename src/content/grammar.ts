@@ -41,7 +41,7 @@ export const grammarTopics: GrammarTopic[] = [
       ],
     },
     examples: [
-      { de: "[m:Der] Hund heißt Max.", note: { es: "Hund es masculino.", de: "Hund ist maskulin.", en: "Hund is masculine." } },
+      { de: "[m:Der] Hund heißt Milly.", note: { es: "Hund es masculino.", de: "Hund ist maskulin.", en: "Hund is masculine." } },
       { de: "[f:Die] Sonne scheint.", note: { es: "Sonne es femenino (en español: el sol).", de: "Sonne ist feminin (spanisch: el sol).", en: "Sonne is feminine (Spanish: el sol)." } },
       { de: "[n:Das] Mädchen lacht.", note: { es: "Las palabras en -chen siempre son das.", de: "Wörter auf -chen sind immer das.", en: "Words ending in -chen are always das." } },
       { de: "[p:Die] Kinder spielen.", note: { es: "En plural siempre die.", de: "Im Plural immer die.", en: "Plural is always die." } },
@@ -381,7 +381,7 @@ export const grammarTopics: GrammarTopic[] = [
       { de: "Hier [v:wird] Deutsch [v:gesprochen].", note: { es: "Aquí se habla alemán.", de: "Wer spricht, ist egal.", en: "German is spoken here." } },
       { de: "Der Brief [v:wurde] gestern [v:geschickt].", note: { es: "Pasado: wurde + participio.", de: "Präteritum: wurde + Partizip.", en: "Past: wurde + participle." } },
       { de: "Die Kirche [v:ist] 1890 [v:renoviert worden].", note: { es: "Perfekt: worden, sin ge-.", de: "Perfekt: worden ohne ge-.", en: "Perfekt: worden without ge-." } },
-      { de: "Das Fenster [v:wurde] von Max [v:kaputt gemacht].", note: { es: "von + dativo = por quién.", de: "von + Dativ = wer es getan hat.", en: "von + dative = by whom." } },
+      { de: "Das Fenster [v:wurde] von Milly [v:kaputt gemacht].", note: { es: "von + dativo = por quién.", de: "von + Dativ = wer es getan hat.", en: "von + dative = by whom." } },
     ],
     tip: {
       es: "El español prefiere „se“ (se construyó la casa). Cuando en español usarías „se“ impersonal, en alemán piensa en el pasivo.",
