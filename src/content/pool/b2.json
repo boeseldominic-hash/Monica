@@ -19710,5 +19710,965 @@
    "entwerfen",
    "entwickeln"
   ]
+ },
+ {
+  "id": "b2-r0c05903eb21",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was hat viele Beobachter am meisten überrascht?",
+  "options": [
+   "Dass die Produktivität fast gleich blieb.",
+   "Dass die Gehälter gleich blieben.",
+   "Dass weniger Menschen krank waren.",
+   "Dass die Mitarbeiter weniger gestresst waren."
+  ],
+  "answer": "Dass die Produktivität fast gleich blieb.",
+  "passage": "t-b2-cc505017a1",
+  "explanation": {
+   "es": "\"Erstaunlicher für viele Beobachter: Die Produktivität sank kaum\".",
+   "de": "„Erstaunlicher“ bezieht sich auf die Produktivität.",
+   "en": "\"More surprising\": productivity barely fell."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-ra5ffbfb9919",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie erklärt der Text, dass die Produktivität nicht sank?",
+  "options": [
+   "Unnötige Meetings fielen weg und Prozesse wurden verbessert.",
+   "Die Firmen nutzten mehr Maschinen.",
+   "Es wurden neue Mitarbeiter eingestellt.",
+   "Die Mitarbeiter arbeiteten länger an den vier Tagen."
+  ],
+  "answer": "Unnötige Meetings fielen weg und Prozesse wurden verbessert.",
+  "passage": "t-b2-cc505017a1",
+  "explanation": {
+   "es": "Se eliminaron reuniones superfluas y se agilizaron procesos.",
+   "de": "„überflüssige Besprechungen gestrichen und Abläufe effizienter gestaltet“.",
+   "en": "Superfluous meetings cut, processes streamlined."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rf71274f2c7f",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum sind die Ergebnisse laut Forschern nur begrenzt aussagekräftig?",
+  "options": [
+   "Die teilnehmenden Firmen waren nicht repräsentativ.",
+   "Es haben zu wenige Firmen mitgemacht.",
+   "Der Versuch hat zu kurz gedauert.",
+   "Die Mitarbeiter haben gelogen."
+  ],
+  "answer": "Die teilnehmenden Firmen waren nicht repräsentativ.",
+  "passage": "t-b2-cc505017a1",
+  "explanation": {
+   "es": "Participaron sobre todo empresas convencidas y de oficina.",
+   "de": "Vor allem überzeugte Firmen und Büroberufe nahmen teil.",
+   "en": "Mainly convinced firms and office jobs took part."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rffaa5f53ca4",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welches Argument nennen die Kritiker zusätzlich?",
+  "options": [
+   "Es fehlen ohnehin schon Fachkräfte.",
+   "Die Kunden sind unzufrieden.",
+   "Die Löhne steigen zu stark.",
+   "Die Mitarbeiter langweilen sich."
+  ],
+  "answer": "Es fehlen ohnehin schon Fachkräfte.",
+  "passage": "t-b2-cc505017a1",
+  "explanation": {
+   "es": "La escasez de personal cualificado.",
+   "de": "„Hinzu komme der Fachkräftemangel“.",
+   "en": "The skills shortage."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-re564d3106b4",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was bedeutet „Auslaufmodell“ im Text?",
+  "options": [
+   "Ein Zug für Touristen.",
+   "Ein sehr beliebtes Angebot.",
+   "Ein neues Modell.",
+   "Etwas, das keine Zukunft zu haben scheint."
+  ],
+  "answer": "Etwas, das keine Zukunft zu haben scheint.",
+  "passage": "t-b2-2d060f16d3",
+  "explanation": {
+   "es": "Algo que va a desaparecer.",
+   "de": "Ein Modell, das bald endet.",
+   "en": "Something being phased out."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r67897871f72",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welchen Vorteil nennen Reisende NICHT?",
+  "options": [
+   "Keine Sicherheitskontrolle.",
+   "Ankunft im Stadtzentrum.",
+   "Ausgeruht ankommen.",
+   "Niedrigere Preise als beim Fliegen."
+  ],
+  "answer": "Niedrigere Preise als beim Fliegen.",
+  "passage": "t-b2-2d060f16d3",
+  "explanation": {
+   "es": "Al contrario: suelen ser más caros que volar.",
+   "de": "Der Text sagt, Schlafwagen sei oft teurer als ein Flug.",
+   "en": "The text says they're often pricier than flying."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-ra93ae6dd7b7",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum sind internationale Verbindungen schwierig?",
+  "options": [
+   "Weil es zu wenige Bahnhöfe gibt.",
+   "Weil die Züge zu langsam sind.",
+   "Wegen unterschiedlicher technischer Regeln in den Ländern.",
+   "Weil die Fahrgäste verschiedene Sprachen sprechen."
+  ],
+  "answer": "Wegen unterschiedlicher technischer Regeln in den Ländern.",
+  "passage": "t-b2-2d060f16d3",
+  "explanation": {
+   "es": "Cada país tiene otras normas técnicas.",
+   "de": "„in jedem Land andere technische Vorschriften“.",
+   "en": "Different technical rules in each country."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r9f3e7cf2f4e",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was verlangen Fahrgastverbände?",
+  "options": [
+   "Mehr Nachtzüge nach Paris.",
+   "Verbote für Billigflieger.",
+   "Bessere Betten.",
+   "Niedrigere Gebühren für die Schienennutzung."
+  ],
+  "answer": "Niedrigere Gebühren für die Schienennutzung.",
+  "passage": "t-b2-2d060f16d3",
+  "explanation": {
+   "es": "Que la política baje esas tarifas.",
+   "de": "Die Politik soll die Kosten für die Schienennutzung senken.",
+   "en": "Lower track-access charges."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r6ed40d81cd0",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was meint Paula Wenzel mit ihrem Zitat?",
+  "options": [
+   "Die Menschen schätzen am Ende vor allem das Zusammensein.",
+   "Das Gemüse ist nicht besonders gut.",
+   "Man muss viel arbeiten, um Gemüse zu bekommen.",
+   "Viele Leute kommen nur einmal."
+  ],
+  "answer": "Die Menschen schätzen am Ende vor allem das Zusammensein.",
+  "passage": "t-b2-41184fd944",
+  "explanation": {
+   "es": "Vienen por las verduras y se quedan por la comunidad.",
+   "de": "Die Gemeinschaft hält die Leute.",
+   "en": "Community is what keeps people."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r82f740157b7",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum ist die Zukunft vieler Gärten unsicher?",
+  "options": [
+   "Weil die Stadt keine Gärten mag.",
+   "Weil zu wenige Menschen mitmachen.",
+   "Weil das Klima zu trocken ist.",
+   "Weil die Flächen oft nur zeitweise zur Verfügung stehen."
+  ],
+  "answer": "Weil die Flächen oft nur zeitweise zur Verfügung stehen.",
+  "passage": "t-b2-41184fd944",
+  "explanation": {
+   "es": "Usan terrenos solo temporalmente.",
+   "de": "„nutzen sie Flächen nur vorübergehend“.",
+   "en": "The land is only used temporarily."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rbcdb81b2a05",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was wollen die Leipziger Gärtner erreichen?",
+  "options": [
+   "Mehr Geld von der Stadt.",
+   "Dass das Gelände für immer Grünfläche bleibt.",
+   "Einen neuen Pachtvertrag mit einem Investor.",
+   "Dass sie dort Wohnungen bauen dürfen."
+  ],
+  "answer": "Dass das Gelände für immer Grünfläche bleibt.",
+  "passage": "t-b2-41184fd944",
+  "explanation": {
+   "es": "Que la ciudad lo declare área verde permanente.",
+   "de": "„dauerhaft als Grünfläche ausweist“.",
+   "en": "Permanent green space."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r73a6a4122e1",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum ist der Ausgang laut Text offen?",
+  "options": [
+   "Weil die Pflanzen nicht wachsen.",
+   "Weil der Investor schon gebaut hat.",
+   "Weil die Gärtner nicht genug Unterschriften haben.",
+   "Weil auch Wohnungen dringend gebraucht werden."
+  ],
+  "answer": "Weil auch Wohnungen dringend gebraucht werden.",
+  "passage": "t-b2-41184fd944",
+  "explanation": {
+   "es": "También falta vivienda asequible.",
+   "de": "„bezahlbarer Wohnraum ist ebenfalls knapp“ – ein Zielkonflikt.",
+   "en": "Affordable housing is also scarce."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rb44f2bcec33",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist das Problem vieler Viertklässler genau?",
+  "options": [
+   "Sie können keine Buchstaben lesen.",
+   "Sie verstehen den Sinn von Texten nicht.",
+   "Sie haben keine Bücher.",
+   "Sie lesen zu langsam laut vor."
+  ],
+  "answer": "Sie verstehen den Sinn von Texten nicht.",
+  "passage": "t-b2-bb749da3f1",
+  "explanation": {
+   "es": "Descifran palabras pero no comprenden el texto.",
+   "de": "Sie entziffern Wörter, verstehen aber den Zusammenhang nicht.",
+   "en": "They decode words but don't understand texts."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r50e867cefc1",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie bewertet der Text, dass Kinder mit einer anderen Familiensprache aufwachsen?",
+  "options": [
+   "Als großen Vorteil für die Klasse.",
+   "Der Text bewertet es nicht.",
+   "Als neutral, aber mit Bedarf an mehr Unterstützung.",
+   "Als Hauptursache des Problems."
+  ],
+  "answer": "Als neutral, aber mit Bedarf an mehr Unterstützung.",
+  "passage": "t-b2-bb749da3f1",
+  "explanation": {
+   "es": "\"an sich kein Nachteil\", pero requiere apoyo adicional.",
+   "de": "„an sich kein Nachteil“, aber Förderung nötig.",
+   "en": "Not a disadvantage per se, but needs support."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rfe3610514bb",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Maßnahme gibt es in Hamburg?",
+  "options": [
+   "Weniger Bildschirmzeit in der Schule.",
+   "Kleinere Klassen.",
+   "Vorlesen durch Eltern in der Schule.",
+   "Tägliche feste Lesezeit."
+  ],
+  "answer": "Tägliche feste Lesezeit.",
+  "passage": "t-b2-bb749da3f1",
+  "explanation": {
+   "es": "20 minutos de lectura diaria.",
+   "de": "Täglich 20 Minuten feste Lesezeit.",
+   "en": "20 minutes of reading daily."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rd191fdcae74",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Einschränkung machen Bildungsforscher?",
+  "options": [
+   "Die Ergebnisse sind gefälscht.",
+   "Ohne ausreichend Personal helfen solche Maßnahmen wenig.",
+   "Die Maßnahme ist zu teuer.",
+   "Die Kinder mögen die Lesezeit nicht."
+  ],
+  "answer": "Ohne ausreichend Personal helfen solche Maßnahmen wenig.",
+  "passage": "t-b2-bb749da3f1",
+  "explanation": {
+   "es": "Solo funcionan con suficiente personal.",
+   "de": "Sie wirken nur mit genug Personal.",
+   "en": "They only work with enough staff."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r27454497050",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was hat sich am Image von Second-Hand-Kleidung geändert?",
+  "options": [
+   "Sie ist nicht mehr nur etwas für Arme, sondern bei Jungen beliebt.",
+   "Sie wird nur noch online verkauft.",
+   "Niemand kauft sie mehr.",
+   "Sie gilt heute als teuer."
+  ],
+  "answer": "Sie ist nicht mehr nur etwas für Arme, sondern bei Jungen beliebt.",
+  "passage": "t-b2-250d21d54c",
+  "explanation": {
+   "es": "Antes se veía como algo para gente con poco dinero.",
+   "de": "Früher „für Menschen mit wenig Geld“, heute bei Jüngeren beliebt.",
+   "en": "Once for the poor, now popular with the young."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r807ca6a3eb5",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist der „paradoxe Effekt“?",
+  "options": [
+   "Der Weiterverkauf kann dazu führen, dass mehr gekauft wird.",
+   "Apps haben zu wenige Nutzer.",
+   "Gebrauchte Kleidung ist teurer als neue.",
+   "Kleidung geht schneller kaputt."
+  ],
+  "answer": "Der Weiterverkauf kann dazu führen, dass mehr gekauft wird.",
+  "passage": "t-b2-250d21d54c",
+  "explanation": {
+   "es": "Compran más porque luego pueden revender.",
+   "de": "Man kauft mehr, weil man weiterverkaufen kann.",
+   "en": "Resale encourages buying more."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rcac6dc953d2",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was bedeutet „das schlechte Gewissen ist beruhigt“?",
+  "options": [
+   "Die Käufer haben Angst.",
+   "Die Käufer schlafen besser.",
+   "Die Käufer sind wütend.",
+   "Die Käufer fühlen sich weniger schuldig."
+  ],
+  "answer": "Die Käufer fühlen sich weniger schuldig.",
+  "passage": "t-b2-250d21d54c",
+  "explanation": {
+   "es": "Ya no se sienten culpables.",
+   "de": "Sie fühlen sich nicht mehr schuldig.",
+   "en": "They feel less guilty."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-ra34cd45f07d",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Empfehlung geben Umweltschützer?",
+  "options": [
+   "Nur Second Hand zu kaufen.",
+   "Möglichst die Kleidung zu tragen, die man schon hat.",
+   "Kleidung zu tauschen statt zu verkaufen.",
+   "Teure Markenkleidung zu kaufen."
+  ],
+  "answer": "Möglichst die Kleidung zu tragen, die man schon hat.",
+  "passage": "t-b2-250d21d54c",
+  "explanation": {
+   "es": "Lo más sostenible es lo que ya tienes.",
+   "de": "„das, das man schon im Schrank hat“.",
+   "en": "Wear what you already own."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r3bee07ef5b9",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welchen Vorteil sieht die Ärztin?",
+  "options": [
+   "Sie spart Zeit bei der Dokumentation.",
+   "Sie braucht keine Ausbildung mehr.",
+   "Die Patienten zahlen weniger.",
+   "Sie verdient mehr Geld."
+  ],
+  "answer": "Sie spart Zeit bei der Dokumentation.",
+  "passage": "t-b2-a51914b786",
+  "explanation": {
+   "es": "Ya no pasa dos horas documentando por la noche.",
+   "de": "Sie hat mehr Zeit, weil sie weniger dokumentieren muss.",
+   "en": "She saves documentation time."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r7a1907cce91",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was kritisieren Datenschützer?",
+  "options": [
+   "Die Berichte sind zu kurz.",
+   "Die Software ist zu langsam.",
+   "Die Patienten werden nicht gefragt.",
+   "Es ist unklar, wo die sensiblen Daten gespeichert sind."
+  ],
+  "answer": "Es ist unklar, wo die sensiblen Daten gespeichert sind.",
+  "passage": "t-b2-a51914b786",
+  "explanation": {
+   "es": "No siempre está claro en qué servidores se guardan.",
+   "de": "Unklar, „auf welchen Servern sie gespeichert werden“.",
+   "en": "Unclear where data is stored."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r637840c1101",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie reagieren die meisten Patienten der Praxis?",
+  "options": [
+   "Sie sind überwiegend einverstanden.",
+   "Sie lehnen die Software ab.",
+   "Sie wechseln den Arzt.",
+   "Sie wissen nichts davon."
+  ],
+  "answer": "Sie sind überwiegend einverstanden.",
+  "passage": "t-b2-a51914b786",
+  "explanation": {
+   "es": "Solo pocos rechazaron.",
+   "de": "Nur wenige haben abgelehnt.",
+   "en": "Only a few refused."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r74e2e01c66b",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum bleibt die Ärztin für den Bericht verantwortlich?",
+  "options": [
+   "Weil das Gesetz Software verbietet.",
+   "Weil sie den Bericht selbst schreibt.",
+   "Weil die Patienten es wollen.",
+   "Weil die Programme manchmal Falsches notieren."
+  ],
+  "answer": "Weil die Programme manchmal Falsches notieren.",
+  "passage": "t-b2-a51914b786",
+  "explanation": {
+   "es": "A veces anotan cosas que no se dijeron.",
+   "de": "Programme notierten Dinge, die nicht gesagt wurden.",
+   "en": "Programs sometimes record things never said."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r8ade534b8fd",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie unterscheidet sich Deutschland von Schweden?",
+  "options": [
+   "In Deutschland gibt es keine Kartenzahlung.",
+   "In Schweden ist Bargeld verboten.",
+   "In Deutschland ist Bargeld noch viel wichtiger.",
+   "In beiden Ländern zahlt man gleich."
+  ],
+  "answer": "In Deutschland ist Bargeld noch viel wichtiger.",
+  "passage": "t-b2-bf008b5ec7",
+  "explanation": {
+   "es": "Los alemanes siguen muy apegados al efectivo.",
+   "de": "Deutsche „hängen am Bargeld wie kaum anderswo“.",
+   "en": "Germans are very attached to cash."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r51cbef50f55",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welcher Grund für Bargeld wird genannt?",
+  "options": [
+   "Man bleibt anonym.",
+   "Händler bevorzugen es.",
+   "Es ist schneller als eine Karte.",
+   "Es ist hygienischer."
+  ],
+  "answer": "Man bleibt anonym.",
+  "passage": "t-b2-bf008b5ec7",
+  "explanation": {
+   "es": "Pagar en efectivo no deja rastro de datos.",
+   "de": "„Wer bar zahlt, hinterlässt keine Datenspur.“",
+   "en": "Paying cash leaves no data trail."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r186783d2f95",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist die Haltung der Händler?",
+  "options": [
+   "Sie nehmen nur Bargeld.",
+   "Sie lieben Bargeld.",
+   "Bargeld verursacht ihnen Kosten.",
+   "Sie haben keine Meinung."
+  ],
+  "answer": "Bargeld verursacht ihnen Kosten.",
+  "passage": "t-b2-bf008b5ec7",
+  "explanation": {
+   "es": "Contar, transportar y asegurar cuesta.",
+   "de": "Sie klagen über die Kosten.",
+   "en": "They complain about the costs."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r8b8cbcade6c",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie interpretieren einige den digitalen Euro?",
+  "options": [
+   "Als Ersatz für Kreditkarten.",
+   "Als möglichen Anfang vom Ende des Bargelds.",
+   "Als Lösung für Händler.",
+   "Als Geschenk der Zentralbank."
+  ],
+  "answer": "Als möglichen Anfang vom Ende des Bargelds.",
+  "passage": "t-b2-bf008b5ec7",
+  "explanation": {
+   "es": "Algunos lo ven como el primer paso para abolir el efectivo.",
+   "de": "„erster Schritt zur Abschaffung der Münzen“.",
+   "en": "A first step to abolishing cash."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r9d26f78021b",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wofür ist es besonders schwer, Freiwillige zu finden?",
+  "options": [
+   "Für Leitungsaufgaben im Vorstand.",
+   "Für das Training.",
+   "Für die Reinigung.",
+   "Für Sportfeste."
+  ],
+  "answer": "Für Leitungsaufgaben im Vorstand.",
+  "passage": "t-b2-b569bc55d1",
+  "explanation": {
+   "es": "Nadie quiere asumir la responsabilidad directiva.",
+   "de": "Vorstandsposten sind schwer zu besetzen.",
+   "en": "Board positions are hard to fill."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-ra5f09032cbf",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Ursache wird NICHT genannt?",
+  "options": [
+   "Wunsch nach kurzfristigem Engagement.",
+   "Weniger Zeit wegen des Berufs.",
+   "Weniger Interesse an Sport.",
+   "Mehr Bürokratie."
+  ],
+  "answer": "Weniger Interesse an Sport.",
+  "passage": "t-b2-b569bc55d1",
+  "explanation": {
+   "es": "El texto no dice que interese menos el deporte.",
+   "de": "Weniger Interesse an Sport wird nicht erwähnt.",
+   "en": "Less interest in sport isn't mentioned."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r1b28c95bc5b",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was bedeutet „projektbezogen“ engagieren?",
+  "options": [
+   "Lebenslang Mitglied sein.",
+   "Für Geld arbeiten.",
+   "Nur online helfen.",
+   "Sich für ein bestimmtes, zeitlich begrenztes Vorhaben einsetzen."
+  ],
+  "answer": "Sich für ein bestimmtes, zeitlich begrenztes Vorhaben einsetzen.",
+  "passage": "t-b2-b569bc55d1",
+  "explanation": {
+   "es": "Comprometerse con un proyecto concreto y limitado.",
+   "de": "z. B. für ein einzelnes Sportfest.",
+   "en": "For a single, limited project."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r973a025ceb7",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum ist die Lösung „hauptamtlicher Geschäftsführer“ nicht für alle möglich?",
+  "options": [
+   "Weil es keine Bewerber gibt.",
+   "Weil kleine Vereine sie nicht bezahlen können.",
+   "Weil das verboten ist.",
+   "Weil die Mitglieder dagegen sind."
+  ],
+  "answer": "Weil kleine Vereine sie nicht bezahlen können.",
+  "passage": "t-b2-b569bc55d1",
+  "explanation": {
+   "es": "Solo los clubes grandes pueden pagarlo.",
+   "de": "„können sich nur größere Vereine leisten“.",
+   "en": "Only bigger clubs can afford it."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rf57b0ac5cb4",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist ein „Rufbus“?",
+  "options": [
+   "Ein Bus nur für Touristen.",
+   "Ein Schulbus.",
+   "Ein Bus, den man bei Bedarf bestellt.",
+   "Ein Bus, der nach festem Fahrplan fährt."
+  ],
+  "answer": "Ein Bus, den man bei Bedarf bestellt.",
+  "passage": "t-b2-57bc2b31eb",
+  "explanation": {
+   "es": "Se pide por app o teléfono.",
+   "de": "Man bestellt ihn per App oder Telefon.",
+   "en": "You order it by app or phone."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r4acc5d94dcd",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wer profitiert am meisten vom Angebot?",
+  "options": [
+   "Pendler in die Stadt.",
+   "Menschen ohne Führerschein.",
+   "Der Bürgermeister.",
+   "Familien mit Kindern."
+  ],
+  "answer": "Menschen ohne Führerschein.",
+  "passage": "t-b2-57bc2b31eb",
+  "explanation": {
+   "es": "Jóvenes y mayores sin licencia.",
+   "de": "Jugendliche und Ältere ohne Führerschein nutzen es begeistert.",
+   "en": "Young and old people without a licence."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rcfb141775fc",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum sieht der Bürgermeister das Projekt als Erfolg?",
+  "options": [
+   "Weil alle ihr Auto verkauft haben.",
+   "Weil viele Familien auf ein zweites Auto verzichten.",
+   "Weil der Rufbus Gewinn macht.",
+   "Weil mehr Touristen kommen."
+  ],
+  "answer": "Weil viele Familien auf ein zweites Auto verzichten.",
+  "passage": "t-b2-57bc2b31eb",
+  "explanation": {
+   "es": "Muchos renuncian al segundo coche.",
+   "de": "Viele verzichten auf den Zweitwagen.",
+   "en": "Many families gave up a second car."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r2cf710e95e1",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was gefährdet die Zukunft des Projekts?",
+  "options": [
+   "Technische Probleme mit der App.",
+   "Widerstand der Bewohner.",
+   "Die unsichere Finanzierung nach dem Ende der Förderung.",
+   "Zu wenige Nutzer."
+  ],
+  "answer": "Die unsichere Finanzierung nach dem Ende der Förderung.",
+  "passage": "t-b2-57bc2b31eb",
+  "explanation": {
+   "es": "No se sabe si habrá dinero tras la subvención.",
+   "de": "Nach dem Ende der Förderung ist es ungewiss.",
+   "en": "Funding after the subsidy ends is uncertain."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r634740bc997",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie erklären Psychologen heute das Aufschieben?",
+  "options": [
+   "Als Faulheit.",
+   "Als Krankheit.",
+   "Als Vermeidung unangenehmer Gefühle.",
+   "Als Problem der Intelligenz."
+  ],
+  "answer": "Als Vermeidung unangenehmer Gefühle.",
+  "passage": "t-b2-6324c531fb",
+  "explanation": {
+   "es": "Evitamos tareas que provocan emociones desagradables.",
+   "de": "„vor allem um Gefühle“.",
+   "en": "Avoiding unpleasant emotions."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r093a1605a74",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was bewirkt das Aufschieben langfristig?",
+  "options": [
+   "Mehr Stress.",
+   "Mehr Freizeit.",
+   "Weniger Angst.",
+   "Bessere Ergebnisse."
+  ],
+  "answer": "Mehr Stress.",
+  "passage": "t-b2-6324c531fb",
+  "explanation": {
+   "es": "A largo plazo aumenta el estrés.",
+   "de": "„verstärkt aber langfristig den Stress“.",
+   "en": "It increases stress long term."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r9f28db6f114",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum genügt ein Plan oft nicht?",
+  "options": [
+   "Weil Pläne Zeit kosten.",
+   "Weil Pläne zu lang sind.",
+   "Weil das eigentliche Problem emotional ist.",
+   "Weil niemand Pläne mag."
+  ],
+  "answer": "Weil das eigentliche Problem emotional ist.",
+  "passage": "t-b2-6324c531fb",
+  "explanation": {
+   "es": "Si la causa es emocional, un plan no basta.",
+   "de": "Die Ursache sind Gefühle, nicht fehlende Planung.",
+   "en": "The real problem is emotional."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-recc38e9488b",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was passiert laut Studien, wenn man sich selbst stark kritisiert?",
+  "options": [
+   "Man schiebt beim nächsten Mal eher noch mehr auf.",
+   "Man vergisst die Aufgabe.",
+   "Man arbeitet schneller.",
+   "Man wird ordentlicher."
+  ],
+  "answer": "Man schiebt beim nächsten Mal eher noch mehr auf.",
+  "passage": "t-b2-6324c531fb",
+  "explanation": {
+   "es": "Criticarse mucho aumenta la procrastinación.",
+   "de": "Wer sich heftig kritisiert, prokrastiniert eher mehr.",
+   "en": "Harsh self-criticism leads to more procrastination."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
  }
 ]
