@@ -237,12 +237,11 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                     </span>
                     <h3 className="mt-4 font-display text-xl font-bold">{m.title}</h3>
                     <p className="mt-2 flex-1 text-ink-soft">{m.text}</p>
-                    <p className="mt-5 font-display text-lg font-bold">{t("modules.price", { price: pricing.moduleMonthly })}</p>
+                    <p className="mt-5 font-display text-lg font-bold">{t("modules.price", { price: i === 3 ? pricing.goetheMonthly : pricing.moduleMonthly })}</p>
                   </article>
                 </Reveal>
               ))}
             </div>
-            <p className="mt-6 text-sm text-cream/60">{t("modules.note")}</p>
           </div>
         </section>
 
