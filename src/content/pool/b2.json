@@ -2918,6 +2918,1434 @@
   ]
  },
  {
+  "id": "b2-6e7fbcdab69d",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Modalpartikeln",
+  "sentence": "Komm ___ mal her!",
+  "answer": "doch",
+  "explanation": {
+   "es": "doch suaviza/insiste en una orden.",
+   "de": "doch macht die Aufforderung freundlicher/drängender.",
+   "en": "doch softens/urges a request."
+  },
+  "translation": {
+   "es": "¡Ven acá, anda!",
+   "en": "Come here, will you!"
+  },
+  "options": [
+   "doch",
+   "ja",
+   "eben"
+  ]
+ },
+ {
+  "id": "b2-3dda520196de",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Modalpartikeln",
+  "sentence": "Das ist ___ unglaublich!",
+  "answer": "ja",
+  "explanation": {
+   "es": "ja expresa sorpresa o algo obvio.",
+   "de": "ja drückt Erstaunen oder Bekanntes aus.",
+   "en": "ja expresses surprise or the obvious."
+  },
+  "translation": {
+   "es": "¡Eso es increíble!",
+   "en": "That's really unbelievable!"
+  },
+  "options": [
+   "ja",
+   "denn",
+   "mal"
+  ]
+ },
+ {
+  "id": "b2-8556f4b51471",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Modalpartikeln",
+  "sentence": "Was ist ___ hier los?",
+  "answer": "denn",
+  "explanation": {
+   "es": "denn en preguntas: interés o sorpresa.",
+   "de": "denn in Fragen: Interesse/Überraschung.",
+   "en": "denn in questions: interest/surprise."
+  },
+  "translation": {
+   "es": "¿Pero qué pasa aquí?",
+   "en": "What's going on here?"
+  },
+  "options": [
+   "denn",
+   "doch",
+   "eben"
+  ]
+ },
+ {
+  "id": "b2-28571e217ca7",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Modalpartikeln",
+  "sentence": "Das ist ___ so, da kann man nichts machen.",
+  "answer": "eben",
+  "explanation": {
+   "es": "eben = así es, resignación.",
+   "de": "eben = so ist es, Resignation.",
+   "en": "eben = that's just how it is."
+  },
+  "translation": {
+   "es": "Así es, no se puede hacer nada.",
+   "en": "That's just how it is, nothing can be done."
+  },
+  "options": [
+   "eben",
+   "denn",
+   "mal"
+  ]
+ },
+ {
+  "id": "b2-39d74985248f",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Modalpartikeln",
+  "sentence": "Kannst du mir ___ helfen?",
+  "answer": "mal",
+  "explanation": {
+   "es": "mal suaviza una petición.",
+   "de": "mal macht die Bitte weicher.",
+   "en": "mal softens a request."
+  },
+  "translation": {
+   "es": "¿Me ayudas un momento?",
+   "en": "Can you help me for a sec?"
+  },
+  "options": [
+   "mal",
+   "ja",
+   "eben doch"
+  ]
+ },
+ {
+  "id": "b2-896f78fe13e2",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Modalpartikeln",
+  "sentence": "Du weißt ___, dass ich keine Zeit habe.",
+  "answer": "doch",
+  "explanation": {
+   "es": "doch = ya lo sabes (reproche).",
+   "de": "doch = das weißt du eigentlich.",
+   "en": "doch = you do know (reproach)."
+  },
+  "translation": {
+   "es": "Ya sabes que no tengo tiempo.",
+   "en": "You do know I don't have time."
+  },
+  "options": [
+   "doch",
+   "denn",
+   "mal"
+  ]
+ },
+ {
+  "id": "b2-c40000965421",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Modalpartikeln",
+  "sentence": "Ruf ___ an, wenn du Hilfe brauchst!",
+  "answer": "einfach",
+  "explanation": {
+   "es": "einfach = simplemente.",
+   "de": "einfach = ohne Umstände.",
+   "en": "einfach = just."
+  },
+  "translation": {
+   "es": "¡Simplemente llama si necesitas ayuda!",
+   "en": "Just call if you need help!"
+  },
+  "options": [
+   "einfach",
+   "eben ja",
+   "denn"
+  ]
+ },
+ {
+  "id": "b2-9c0c8f6f9460",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Modalpartikeln",
+  "sentence": "Wie heißt du ___?",
+  "answer": "eigentlich",
+  "explanation": {
+   "es": "eigentlich = por cierto.",
+   "de": "eigentlich = übrigens.",
+   "en": "eigentlich = actually/by the way."
+  },
+  "translation": {
+   "es": "Por cierto, ¿cómo te llamas?",
+   "en": "What's your name, actually?"
+  },
+  "options": [
+   "eigentlich",
+   "eben",
+   "ja"
+  ]
+ },
+ {
+  "id": "b2-93ab33a47831",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Modalpartikeln",
+  "sentence": "Sie ist ___ erst fünf Jahre alt!",
+  "answer": "ja",
+  "explanation": {
+   "es": "ja = es obvio.",
+   "de": "ja = bekanntlich.",
+   "en": "ja = after all."
+  },
+  "translation": {
+   "es": "¡Si apenas tiene cinco años!",
+   "en": "She's only five, after all!"
+  },
+  "options": [
+   "ja",
+   "denn",
+   "mal"
+  ]
+ },
+ {
+  "id": "b2-f8178187821b",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Modalpartikeln",
+  "sentence": "Das kann ___ jeder.",
+  "answer": "doch",
+  "explanation": {
+   "es": "doch = cualquiera puede (obvio).",
+   "de": "doch = selbstverständlich.",
+   "en": "doch = surely."
+  },
+  "translation": {
+   "es": "Eso lo puede hacer cualquiera.",
+   "en": "Surely anyone can do that."
+  },
+  "options": [
+   "doch",
+   "denn",
+   "mal"
+  ]
+ },
+ {
+  "id": "b2-51da9f9affcf",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Präpositionen",
+  "sentence": "Das Geschäft ist ___ 9 bis 18 Uhr geöffnet.",
+  "answer": "von",
+  "explanation": {
+   "es": "Preposición de tiempo o lugar; fíjate en el caso.",
+   "de": "Temporale/lokale Präposition; auf den Kasus achten.",
+   "en": "preposition of time or place; watch the case."
+  },
+  "translation": {
+   "es": "La tienda abre de 9 a 18.",
+   "en": "The shop is open from 9 to 6."
+  },
+  "options": [
+   "von",
+   "ab",
+   "seit"
+  ]
+ },
+ {
+  "id": "b2-d4995057e551",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Präpositionen",
+  "sentence": "___ nächster Woche habe ich Urlaub.",
+  "answer": "Ab",
+  "explanation": {
+   "es": "Preposición de tiempo o lugar; fíjate en el caso.",
+   "de": "Temporale/lokale Präposition; auf den Kasus achten.",
+   "en": "preposition of time or place; watch the case."
+  },
+  "translation": {
+   "es": "A partir de la próxima semana tengo vacaciones.",
+   "en": "From next week I'm on holiday."
+  },
+  "options": [
+   "Ab",
+   "Seit",
+   "Vor"
+  ]
+ },
+ {
+  "id": "b2-1028a4bd307d",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Präpositionen",
+  "sentence": "Ich wohne ___ drei Jahren in Puebla.",
+  "answer": "seit",
+  "explanation": {
+   "es": "Preposición de tiempo o lugar; fíjate en el caso.",
+   "de": "Temporale/lokale Präposition; auf den Kasus achten.",
+   "en": "preposition of time or place; watch the case."
+  },
+  "translation": {
+   "es": "Vivo en Puebla desde hace tres años.",
+   "en": "I've lived in Puebla for three years."
+  },
+  "options": [
+   "seit",
+   "vor",
+   "ab"
+  ]
+ },
+ {
+  "id": "b2-ea5ab5d9b596",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Präpositionen",
+  "sentence": "___ zwei Jahren war ich in Berlin.",
+  "answer": "Vor",
+  "explanation": {
+   "es": "Preposición de tiempo o lugar; fíjate en el caso.",
+   "de": "Temporale/lokale Präposition; auf den Kasus achten.",
+   "en": "preposition of time or place; watch the case."
+  },
+  "translation": {
+   "es": "Hace dos años estuve en Berlín.",
+   "en": "Two years ago I was in Berlin."
+  },
+  "options": [
+   "Vor",
+   "Seit",
+   "Ab"
+  ]
+ },
+ {
+  "id": "b2-e40281450c18",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Präpositionen",
+  "sentence": "Wir treffen uns ___ dem Kino.",
+  "answer": "vor",
+  "explanation": {
+   "es": "Preposición de tiempo o lugar; fíjate en el caso.",
+   "de": "Temporale/lokale Präposition; auf den Kasus achten.",
+   "en": "preposition of time or place; watch the case."
+  },
+  "translation": {
+   "es": "Nos vemos frente al cine.",
+   "en": "We're meeting in front of the cinema."
+  },
+  "options": [
+   "vor",
+   "für",
+   "bei"
+  ]
+ },
+ {
+  "id": "b2-4fc5aef69431",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Präpositionen",
+  "sentence": "Das Bild hängt ___ der Wand.",
+  "answer": "an",
+  "explanation": {
+   "es": "Preposición de tiempo o lugar; fíjate en el caso.",
+   "de": "Temporale/lokale Präposition; auf den Kasus achten.",
+   "en": "preposition of time or place; watch the case."
+  },
+  "translation": {
+   "es": "El cuadro cuelga en la pared.",
+   "en": "The picture is hanging on the wall."
+  },
+  "options": [
+   "an",
+   "auf",
+   "in"
+  ]
+ },
+ {
+  "id": "b2-db12e2fcea16",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Präpositionen",
+  "sentence": "Er fährt ___ seinen Eltern.",
+  "answer": "zu",
+  "explanation": {
+   "es": "Preposición de tiempo o lugar; fíjate en el caso.",
+   "de": "Temporale/lokale Präposition; auf den Kasus achten.",
+   "en": "preposition of time or place; watch the case."
+  },
+  "translation": {
+   "es": "Va a casa de sus padres.",
+   "en": "He's going to his parents'."
+  },
+  "options": [
+   "zu",
+   "nach",
+   "bei"
+  ]
+ },
+ {
+  "id": "b2-1d0013a1fbc7",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Präpositionen",
+  "sentence": "Sie wohnt noch ___ ihren Eltern.",
+  "answer": "bei",
+  "explanation": {
+   "es": "Preposición de tiempo o lugar; fíjate en el caso.",
+   "de": "Temporale/lokale Präposition; auf den Kasus achten.",
+   "en": "preposition of time or place; watch the case."
+  },
+  "translation": {
+   "es": "Todavía vive con sus padres.",
+   "en": "She still lives with her parents."
+  },
+  "options": [
+   "bei",
+   "zu",
+   "mit"
+  ]
+ },
+ {
+  "id": "b2-f58be57adfd7",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Präpositionen",
+  "sentence": "Wir fahren ___ die Schweiz.",
+  "answer": "in",
+  "explanation": {
+   "es": "Preposición de tiempo o lugar; fíjate en el caso.",
+   "de": "Temporale/lokale Präposition; auf den Kasus achten.",
+   "en": "preposition of time or place; watch the case."
+  },
+  "translation": {
+   "es": "Vamos a Suiza.",
+   "en": "We're going to Switzerland."
+  },
+  "options": [
+   "in",
+   "nach",
+   "zu"
+  ]
+ },
+ {
+  "id": "b2-e59ab0994d8f",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Präpositionen",
+  "sentence": "___ des Konzerts war es sehr laut.",
+  "answer": "Während",
+  "explanation": {
+   "es": "Preposición de tiempo o lugar; fíjate en el caso.",
+   "de": "Temporale/lokale Präposition; auf den Kasus achten.",
+   "en": "preposition of time or place; watch the case."
+  },
+  "translation": {
+   "es": "Durante el concierto hubo mucho ruido.",
+   "en": "During the concert it was very loud."
+  },
+  "options": [
+   "Während",
+   "Seit",
+   "Bis"
+  ]
+ },
+ {
+  "id": "b2-2d2f3e60d135",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Präpositionen",
+  "sentence": "Er läuft jeden Morgen ___ den See.",
+  "answer": "um",
+  "explanation": {
+   "es": "Preposición de tiempo o lugar; fíjate en el caso.",
+   "de": "Temporale/lokale Präposition; auf den Kasus achten.",
+   "en": "preposition of time or place; watch the case."
+  },
+  "translation": {
+   "es": "Corre cada mañana alrededor del lago.",
+   "en": "He runs around the lake every morning."
+  },
+  "options": [
+   "um",
+   "an",
+   "über"
+  ]
+ },
+ {
+  "id": "b2-f5d49c96133e",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Präpositionen",
+  "sentence": "Die Katze springt ___ den Tisch.",
+  "answer": "auf",
+  "explanation": {
+   "es": "Preposición de tiempo o lugar; fíjate en el caso.",
+   "de": "Temporale/lokale Präposition; auf den Kasus achten.",
+   "en": "preposition of time or place; watch the case."
+  },
+  "translation": {
+   "es": "El gato salta sobre la mesa.",
+   "en": "The cat jumps onto the table."
+  },
+  "options": [
+   "auf",
+   "an",
+   "über dem"
+  ]
+ },
+ {
+  "id": "b2-846b53082469",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Präpositionen",
+  "sentence": "Das Projekt muss ___ Ende des Monats fertig sein.",
+  "answer": "bis",
+  "explanation": {
+   "es": "Preposición de tiempo o lugar; fíjate en el caso.",
+   "de": "Temporale/lokale Präposition; auf den Kasus achten.",
+   "en": "preposition of time or place; watch the case."
+  },
+  "translation": {
+   "es": "El proyecto debe estar listo para fin de mes.",
+   "en": "The project must be done by the end of the month."
+  },
+  "options": [
+   "bis",
+   "seit",
+   "ab"
+  ]
+ },
+ {
+  "id": "b2-46bb4451b66f",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Präpositionen",
+  "sentence": "Wir gehen ___ den Park spazieren.",
+  "answer": "durch",
+  "explanation": {
+   "es": "Preposición de tiempo o lugar; fíjate en el caso.",
+   "de": "Temporale/lokale Präposition; auf den Kasus achten.",
+   "en": "preposition of time or place; watch the case."
+  },
+  "translation": {
+   "es": "Paseamos por el parque.",
+   "en": "We walk through the park."
+  },
+  "options": [
+   "durch",
+   "über dem",
+   "um dem"
+  ]
+ },
+ {
+  "id": "b2-cb296cc064af",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Kasus",
+  "sentence": "Kannst du ___ das Buch leihen?",
+  "answer": "mir",
+  "explanation": {
+   "es": "Algunos verbos rigen dativo (helfen, danken, gefallen), otros acusativo.",
+   "de": "Manche Verben verlangen Dativ (helfen, danken, gefallen), andere Akkusativ.",
+   "en": "some verbs take dative (helfen, danken, gefallen), others accusative."
+  },
+  "translation": {
+   "es": "¿Me prestas el libro?",
+   "en": "Can you lend me the book?"
+  },
+  "options": [
+   "mir",
+   "mich",
+   "ich"
+  ]
+ },
+ {
+  "id": "b2-c60a6ecbfb9f",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Kasus",
+  "sentence": "Ich habe ___ zum Geburtstag gratuliert.",
+  "answer": "ihm",
+  "explanation": {
+   "es": "Algunos verbos rigen dativo (helfen, danken, gefallen), otros acusativo.",
+   "de": "Manche Verben verlangen Dativ (helfen, danken, gefallen), andere Akkusativ.",
+   "en": "some verbs take dative (helfen, danken, gefallen), others accusative."
+  },
+  "translation": {
+   "es": "Lo felicité por su cumpleaños.",
+   "en": "I congratulated him on his birthday."
+  },
+  "options": [
+   "ihm",
+   "ihn",
+   "er"
+  ]
+ },
+ {
+  "id": "b2-076aadb3075a",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Kasus",
+  "sentence": "Das Kleid steht ___ sehr gut.",
+  "answer": "dir",
+  "explanation": {
+   "es": "Algunos verbos rigen dativo (helfen, danken, gefallen), otros acusativo.",
+   "de": "Manche Verben verlangen Dativ (helfen, danken, gefallen), andere Akkusativ.",
+   "en": "some verbs take dative (helfen, danken, gefallen), others accusative."
+  },
+  "translation": {
+   "es": "El vestido te queda muy bien.",
+   "en": "The dress suits you very well."
+  },
+  "options": [
+   "dir",
+   "dich",
+   "du"
+  ]
+ },
+ {
+  "id": "b2-ef9565e7b90d",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Kasus",
+  "sentence": "Wir haben ___ gestern im Café gesehen.",
+  "answer": "euch",
+  "explanation": {
+   "es": "Algunos verbos rigen dativo (helfen, danken, gefallen), otros acusativo.",
+   "de": "Manche Verben verlangen Dativ (helfen, danken, gefallen), andere Akkusativ.",
+   "en": "some verbs take dative (helfen, danken, gefallen), others accusative."
+  },
+  "translation": {
+   "es": "Ayer los vimos en el café.",
+   "en": "We saw you in the café yesterday."
+  },
+  "options": [
+   "euch",
+   "ihr",
+   "eure"
+  ]
+ },
+ {
+  "id": "b2-8551fee79e63",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Kasus",
+  "sentence": "Der Film hat ___ nicht gefallen.",
+  "answer": "uns",
+  "explanation": {
+   "es": "Algunos verbos rigen dativo (helfen, danken, gefallen), otros acusativo.",
+   "de": "Manche Verben verlangen Dativ (helfen, danken, gefallen), andere Akkusativ.",
+   "en": "some verbs take dative (helfen, danken, gefallen), others accusative."
+  },
+  "translation": {
+   "es": "La película no nos gustó.",
+   "en": "We didn't like the film."
+  },
+  "options": [
+   "uns",
+   "wir",
+   "unser"
+  ]
+ },
+ {
+  "id": "b2-f751bf1e1b9a",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Kasus",
+  "sentence": "Ich danke ___ für die Einladung.",
+  "answer": "Ihnen",
+  "explanation": {
+   "es": "Algunos verbos rigen dativo (helfen, danken, gefallen), otros acusativo.",
+   "de": "Manche Verben verlangen Dativ (helfen, danken, gefallen), andere Akkusativ.",
+   "en": "some verbs take dative (helfen, danken, gefallen), others accusative."
+  },
+  "translation": {
+   "es": "Le agradezco la invitación.",
+   "en": "Thank you for the invitation."
+  },
+  "options": [
+   "Ihnen",
+   "Sie",
+   "Ihr"
+  ]
+ },
+ {
+  "id": "b2-04ea7332dc4b",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Kasus",
+  "sentence": "Kannst du ___ morgen anrufen?",
+  "answer": "mich",
+  "explanation": {
+   "es": "Algunos verbos rigen dativo (helfen, danken, gefallen), otros acusativo.",
+   "de": "Manche Verben verlangen Dativ (helfen, danken, gefallen), andere Akkusativ.",
+   "en": "some verbs take dative (helfen, danken, gefallen), others accusative."
+  },
+  "translation": {
+   "es": "¿Me puedes llamar mañana?",
+   "en": "Can you call me tomorrow?"
+  },
+  "options": [
+   "mich",
+   "mir",
+   "ich"
+  ]
+ },
+ {
+  "id": "b2-99292eae019f",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Kasus",
+  "sentence": "Dieses Auto gehört ___ Chef.",
+  "answer": "dem",
+  "explanation": {
+   "es": "Algunos verbos rigen dativo (helfen, danken, gefallen), otros acusativo.",
+   "de": "Manche Verben verlangen Dativ (helfen, danken, gefallen), andere Akkusativ.",
+   "en": "some verbs take dative (helfen, danken, gefallen), others accusative."
+  },
+  "translation": {
+   "es": "Este coche es del jefe.",
+   "en": "This car belongs to the boss."
+  },
+  "options": [
+   "dem",
+   "den",
+   "der"
+  ]
+ },
+ {
+  "id": "b2-0ff84c462130",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Kasus",
+  "sentence": "Die Suppe schmeckt ___ Kindern nicht.",
+  "answer": "den",
+  "explanation": {
+   "es": "Algunos verbos rigen dativo (helfen, danken, gefallen), otros acusativo.",
+   "de": "Manche Verben verlangen Dativ (helfen, danken, gefallen), andere Akkusativ.",
+   "en": "some verbs take dative (helfen, danken, gefallen), others accusative."
+  },
+  "translation": {
+   "es": "A los niños no les gusta la sopa.",
+   "en": "The children don't like the soup."
+  },
+  "options": [
+   "den",
+   "die",
+   "der"
+  ]
+ },
+ {
+  "id": "b2-2972814848b2",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Kasus",
+  "sentence": "Hast du ___ Nachbarn gefragt?",
+  "answer": "den",
+  "explanation": {
+   "es": "Algunos verbos rigen dativo (helfen, danken, gefallen), otros acusativo.",
+   "de": "Manche Verben verlangen Dativ (helfen, danken, gefallen), andere Akkusativ.",
+   "en": "some verbs take dative (helfen, danken, gefallen), others accusative."
+  },
+  "translation": {
+   "es": "¿Le preguntaste al vecino?",
+   "en": "Did you ask the neighbour?"
+  },
+  "options": [
+   "den",
+   "dem",
+   "der"
+  ]
+ },
+ {
+  "id": "b2-2cb41dbbf3bb",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Kasus",
+  "sentence": "Ich glaube ___ kein Wort.",
+  "answer": "dir",
+  "explanation": {
+   "es": "Algunos verbos rigen dativo (helfen, danken, gefallen), otros acusativo.",
+   "de": "Manche Verben verlangen Dativ (helfen, danken, gefallen), andere Akkusativ.",
+   "en": "some verbs take dative (helfen, danken, gefallen), others accusative."
+  },
+  "translation": {
+   "es": "No te creo ni una palabra.",
+   "en": "I don't believe a word you say."
+  },
+  "options": [
+   "dir",
+   "dich",
+   "du"
+  ]
+ },
+ {
+  "id": "b2-203499476568",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Kasus",
+  "sentence": "Er hat ___ Frau Blumen geschenkt.",
+  "answer": "seiner",
+  "explanation": {
+   "es": "Algunos verbos rigen dativo (helfen, danken, gefallen), otros acusativo.",
+   "de": "Manche Verben verlangen Dativ (helfen, danken, gefallen), andere Akkusativ.",
+   "en": "some verbs take dative (helfen, danken, gefallen), others accusative."
+  },
+  "translation": {
+   "es": "Le regaló flores a su esposa.",
+   "en": "He gave his wife flowers."
+  },
+  "options": [
+   "seiner",
+   "seine",
+   "seinen"
+  ]
+ },
+ {
+  "id": "b2-9ef866d9bc91",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Ich glaube, dass er die Wahrheit gesagt hat.",
+  "explanation": {
+   "es": "En la subordinada el verbo conjugado va al final.",
+   "de": "Im Nebensatz steht das konjugierte Verb am Ende.",
+   "en": "in a subordinate clause the finite verb goes last."
+  },
+  "translation": {
+   "es": "Creo que dijo la verdad.",
+   "en": "I think he told the truth."
+  },
+  "options": [
+   "Wahrheit",
+   "Ich",
+   "er",
+   "hat",
+   "dass",
+   "die",
+   "gesagt",
+   "glaube,"
+  ]
+ },
+ {
+  "id": "b2-239cb7b78ccc",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Weil der Bus nicht kam, nahmen wir ein Taxi.",
+  "explanation": {
+   "es": "En la subordinada el verbo conjugado va al final.",
+   "de": "Im Nebensatz steht das konjugierte Verb am Ende.",
+   "en": "in a subordinate clause the finite verb goes last."
+  },
+  "translation": {
+   "es": "Como no llegó el autobús, tomamos un taxi.",
+   "en": "Because the bus didn't come, we took a taxi."
+  },
+  "options": [
+   "nicht",
+   "Taxi",
+   "der",
+   "Weil",
+   "ein",
+   "kam,",
+   "Bus",
+   "wir",
+   "nahmen"
+  ]
+ },
+ {
+  "id": "b2-375b39f07f2a",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Obwohl es kalt war, trug er kurze Hosen.",
+  "explanation": {
+   "es": "En la subordinada el verbo conjugado va al final.",
+   "de": "Im Nebensatz steht das konjugierte Verb am Ende.",
+   "en": "in a subordinate clause the finite verb goes last."
+  },
+  "translation": {
+   "es": "Aunque hacía frío, llevaba shorts.",
+   "en": "Although it was cold he wore shorts."
+  },
+  "options": [
+   "Hosen",
+   "kalt",
+   "trug",
+   "war,",
+   "es",
+   "kurze",
+   "Obwohl",
+   "er"
+  ]
+ },
+ {
+  "id": "b2-d358b36d2d57",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Sie fragte, ob wir mitkommen wollten.",
+  "explanation": {
+   "es": "En la subordinada el verbo conjugado va al final.",
+   "de": "Im Nebensatz steht das konjugierte Verb am Ende.",
+   "en": "in a subordinate clause the finite verb goes last."
+  },
+  "translation": {
+   "es": "Preguntó si queríamos ir.",
+   "en": "She asked whether we wanted to come."
+  },
+  "options": [
+   "mitkommen",
+   "wir",
+   "wollten",
+   "fragte,",
+   "ob",
+   "Sie"
+  ]
+ },
+ {
+  "id": "b2-a8b7c765276a",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Falls du Hunger hast, ist noch Suppe da.",
+  "explanation": {
+   "es": "En la subordinada el verbo conjugado va al final.",
+   "de": "Im Nebensatz steht das konjugierte Verb am Ende.",
+   "en": "in a subordinate clause the finite verb goes last."
+  },
+  "translation": {
+   "es": "Si tienes hambre, todavía hay sopa.",
+   "en": "If you're hungry there's still some soup."
+  },
+  "options": [
+   "Falls",
+   "da",
+   "ist",
+   "du",
+   "noch",
+   "Hunger",
+   "Suppe",
+   "hast,"
+  ]
+ },
+ {
+  "id": "b2-be4c115d4948",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Ich rufe dich an, sobald ich angekommen bin.",
+  "explanation": {
+   "es": "En la subordinada el verbo conjugado va al final.",
+   "de": "Im Nebensatz steht das konjugierte Verb am Ende.",
+   "en": "in a subordinate clause the finite verb goes last."
+  },
+  "translation": {
+   "es": "Te llamo en cuanto llegue.",
+   "en": "I'll call you as soon as I've arrived."
+  },
+  "options": [
+   "angekommen",
+   "dich",
+   "an,",
+   "rufe",
+   "ich",
+   "bin",
+   "sobald",
+   "Ich"
+  ]
+ },
+ {
+  "id": "b2-1cd8edc4d52a",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Er lernt Deutsch, weil er in Wien arbeiten möchte.",
+  "explanation": {
+   "es": "En la subordinada el verbo conjugado va al final.",
+   "de": "Im Nebensatz steht das konjugierte Verb am Ende.",
+   "en": "in a subordinate clause the finite verb goes last."
+  },
+  "translation": {
+   "es": "Aprende alemán porque quiere trabajar en Viena.",
+   "en": "He's learning German because he wants to work in Vienna."
+  },
+  "options": [
+   "Deutsch,",
+   "er",
+   "Er",
+   "in",
+   "weil",
+   "lernt",
+   "möchte",
+   "Wien",
+   "arbeiten"
+  ]
+ },
+ {
+  "id": "b2-bd61ed9c36ae",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Als wir jung waren, reisten wir viel.",
+  "explanation": {
+   "es": "En la subordinada el verbo conjugado va al final.",
+   "de": "Im Nebensatz steht das konjugierte Verb am Ende.",
+   "en": "in a subordinate clause the finite verb goes last."
+  },
+  "translation": {
+   "es": "Cuando éramos jóvenes viajábamos mucho.",
+   "en": "When we were young we travelled a lot."
+  },
+  "options": [
+   "viel",
+   "Als",
+   "jung",
+   "wir",
+   "reisten",
+   "waren,",
+   "wir"
+  ]
+ },
+ {
+  "id": "b2-a0b25aa7a052",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Es ist schade, dass du nicht kommen kannst.",
+  "explanation": {
+   "es": "En la subordinada el verbo conjugado va al final.",
+   "de": "Im Nebensatz steht das konjugierte Verb am Ende.",
+   "en": "in a subordinate clause the finite verb goes last."
+  },
+  "translation": {
+   "es": "Es una lástima que no puedas venir.",
+   "en": "It's a pity you can't come."
+  },
+  "options": [
+   "kannst",
+   "nicht",
+   "kommen",
+   "dass",
+   "du",
+   "Es",
+   "schade,",
+   "ist"
+  ]
+ },
+ {
+  "id": "b2-157445c3c686",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Bevor du losfährst, solltest du tanken.",
+  "explanation": {
+   "es": "En la subordinada el verbo conjugado va al final.",
+   "de": "Im Nebensatz steht das konjugierte Verb am Ende.",
+   "en": "in a subordinate clause the finite verb goes last."
+  },
+  "translation": {
+   "es": "Antes de salir deberías cargar gasolina.",
+   "en": "Before you set off you should get petrol."
+  },
+  "options": [
+   "losfährst,",
+   "Bevor",
+   "du",
+   "du",
+   "tanken",
+   "solltest"
+  ]
+ },
+ {
+  "id": "b2-dc74b04e9d70",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Wir bleiben drinnen, solange es regnet.",
+  "explanation": {
+   "es": "En la subordinada el verbo conjugado va al final.",
+   "de": "Im Nebensatz steht das konjugierte Verb am Ende.",
+   "en": "in a subordinate clause the finite verb goes last."
+  },
+  "translation": {
+   "es": "Nos quedamos adentro mientras llueva.",
+   "en": "We'll stay inside as long as it rains."
+  },
+  "options": [
+   "solange",
+   "es",
+   "regnet",
+   "bleiben",
+   "drinnen,",
+   "Wir"
+  ]
+ },
+ {
+  "id": "b2-ef97740206c6",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Nachdem sie geduscht hatte, frühstückte sie.",
+  "explanation": {
+   "es": "En la subordinada el verbo conjugado va al final.",
+   "de": "Im Nebensatz steht das konjugierte Verb am Ende.",
+   "en": "in a subordinate clause the finite verb goes last."
+  },
+  "translation": {
+   "es": "Después de ducharse, desayunó.",
+   "en": "After she had showered she had breakfast."
+  },
+  "options": [
+   "hatte,",
+   "Nachdem",
+   "geduscht",
+   "sie",
+   "sie",
+   "frühstückte"
+  ]
+ },
+ {
+  "id": "b2-95925db54488",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Ich bin sicher, dass wir eine Lösung finden werden.",
+  "explanation": {
+   "es": "En la subordinada el verbo conjugado va al final.",
+   "de": "Im Nebensatz steht das konjugierte Verb am Ende.",
+   "en": "in a subordinate clause the finite verb goes last."
+  },
+  "translation": {
+   "es": "Estoy seguro de que encontraremos una solución.",
+   "en": "I'm sure we'll find a solution."
+  },
+  "options": [
+   "wir",
+   "bin",
+   "werden",
+   "finden",
+   "Ich",
+   "eine",
+   "sicher,",
+   "Lösung",
+   "dass"
+  ]
+ },
+ {
+  "id": "b2-bed0806ff851",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Wenn ich Zeit hätte, würde ich mehr lesen.",
+  "explanation": {
+   "es": "En la subordinada el verbo conjugado va al final.",
+   "de": "Im Nebensatz steht das konjugierte Verb am Ende.",
+   "en": "in a subordinate clause the finite verb goes last."
+  },
+  "translation": {
+   "es": "Si tuviera tiempo, leería más.",
+   "en": "If I had time I would read more."
+  },
+  "options": [
+   "lesen",
+   "hätte,",
+   "Wenn",
+   "ich",
+   "würde",
+   "mehr",
+   "Zeit",
+   "ich"
+  ]
+ },
+ {
+  "id": "b2-a1412cabec1b",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Gefühle",
+  "sentence": "Er ist sehr ___, er hilft immer allen.",
+  "answer": "hilfsbereit",
+  "explanation": {
+   "es": "hilfsbereit = servicial.",
+   "de": "Das passende Wort ist „hilfsbereit“.",
+   "en": "hilfsbereit = helpful."
+  },
+  "translation": {
+   "es": "Es muy servicial, siempre ayuda a todos.",
+   "en": "He's very helpful, he always helps everyone."
+  },
+  "options": [
+   "hilfsbereit",
+   "hilflos",
+   "hilfreich gemacht"
+  ]
+ },
+ {
+  "id": "b2-a991d6edd9a8",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Gefühle",
+  "sentence": "Sie war ___, weil niemand sie angerufen hat.",
+  "answer": "enttäuscht",
+  "explanation": {
+   "es": "enttäuscht = decepcionada.",
+   "de": "Das passende Wort ist „enttäuscht“.",
+   "en": "enttäuscht = disappointed."
+  },
+  "translation": {
+   "es": "Estaba decepcionada porque nadie la llamó.",
+   "en": "She was disappointed because nobody called her."
+  },
+  "options": [
+   "enttäuscht",
+   "entspannt",
+   "entschieden"
+  ]
+ },
+ {
+  "id": "b2-12b793743d75",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Gefühle",
+  "sentence": "Vor der Prüfung bin ich immer sehr ___.",
+  "answer": "aufgeregt",
+  "explanation": {
+   "es": "aufgeregt = nervioso.",
+   "de": "Das passende Wort ist „aufgeregt“.",
+   "en": "aufgeregt = nervous."
+  },
+  "translation": {
+   "es": "Antes del examen siempre estoy muy nervioso.",
+   "en": "I'm always very nervous before an exam."
+  },
+  "options": [
+   "aufgeregt",
+   "aufgeräumt",
+   "aufgegeben"
+  ]
+ },
+ {
+  "id": "b2-8331011ef740",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Gefühle",
+  "sentence": "Er ist ___ auf seinen Bruder, weil der mehr verdient.",
+  "answer": "neidisch",
+  "explanation": {
+   "es": "neidisch = envidioso.",
+   "de": "Das passende Wort ist „neidisch“.",
+   "en": "neidisch = envious."
+  },
+  "translation": {
+   "es": "Envidia a su hermano porque gana más.",
+   "en": "He's envious of his brother because he earns more."
+  },
+  "options": [
+   "neidisch",
+   "neugierig",
+   "nett"
+  ]
+ },
+ {
+  "id": "b2-6acfd9acba67",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Gefühle",
+  "sentence": "Sei nicht so ___, es dauert nur fünf Minuten!",
+  "answer": "ungeduldig",
+  "explanation": {
+   "es": "ungeduldig = impaciente.",
+   "de": "Das passende Wort ist „ungeduldig“.",
+   "en": "ungeduldig = impatient."
+  },
+  "translation": {
+   "es": "¡No seas tan impaciente, solo tarda cinco minutos!",
+   "en": "Don't be so impatient, it only takes five minutes!"
+  },
+  "options": [
+   "ungeduldig",
+   "unglücklich",
+   "ungefähr"
+  ]
+ },
+ {
+  "id": "b2-cf8cc431e43d",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Gefühle",
+  "sentence": "Sie ist sehr ___ und spricht nicht gern vor Leuten.",
+  "answer": "schüchtern",
+  "explanation": {
+   "es": "schüchtern = tímida.",
+   "de": "Das passende Wort ist „schüchtern“.",
+   "en": "schüchtern = shy."
+  },
+  "translation": {
+   "es": "Es muy tímida y no le gusta hablar en público.",
+   "en": "She's very shy and doesn't like speaking in front of people."
+  },
+  "options": [
+   "schüchtern",
+   "schlicht",
+   "schick"
+  ]
+ },
+ {
+  "id": "b2-d3e654a33f8f",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Gefühle",
+  "sentence": "Ich bin dir sehr ___ für deine Hilfe.",
+  "answer": "dankbar",
+  "explanation": {
+   "es": "dankbar = agradecido.",
+   "de": "Das passende Wort ist „dankbar“.",
+   "en": "dankbar = grateful."
+  },
+  "translation": {
+   "es": "Te estoy muy agradecido por tu ayuda.",
+   "en": "I'm very grateful for your help."
+  },
+  "options": [
+   "dankbar",
+   "denkbar",
+   "dankend"
+  ]
+ },
+ {
+  "id": "b2-09c7d5ef5ce0",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Gefühle",
+  "sentence": "Nach dem Urlaub fühle ich mich ganz ___.",
+  "answer": "erholt",
+  "explanation": {
+   "es": "erholt = descansado.",
+   "de": "Das passende Wort ist „erholt“.",
+   "en": "erholt = rested."
+  },
+  "translation": {
+   "es": "Después de las vacaciones me siento muy descansado.",
+   "en": "After the holiday I feel completely rested."
+  },
+  "options": [
+   "erholt",
+   "erhalten",
+   "erhöht"
+  ]
+ },
+ {
+  "id": "b2-a24784b3faef",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Gefühle",
+  "sentence": "Er ist ___ und gibt nie auf.",
+  "answer": "ehrgeizig",
+  "explanation": {
+   "es": "ehrgeizig = ambicioso.",
+   "de": "Das passende Wort ist „ehrgeizig“.",
+   "en": "ehrgeizig = ambitious."
+  },
+  "translation": {
+   "es": "Es ambicioso y nunca se rinde.",
+   "en": "He's ambitious and never gives up."
+  },
+  "options": [
+   "ehrgeizig",
+   "ehrlich gesagt",
+   "eifersüchtig gemacht"
+  ]
+ },
+ {
+  "id": "b2-121ad2a73b07",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Gefühle",
+  "sentence": "Das Kind war ___, als es den Hund sah.",
+  "answer": "begeistert",
+  "explanation": {
+   "es": "begeistert = entusiasmado.",
+   "de": "Das passende Wort ist „begeistert“.",
+   "en": "begeistert = thrilled."
+  },
+  "translation": {
+   "es": "El niño estaba entusiasmado al ver al perro.",
+   "en": "The child was thrilled when it saw the dog."
+  },
+  "options": [
+   "begeistert",
+   "begabt",
+   "begrenzt"
+  ]
+ },
+ {
+  "id": "b2-391525528456",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Gefühle",
+  "sentence": "Ich finde ihn sehr ___, er lügt nie.",
+  "answer": "ehrlich",
+  "explanation": {
+   "es": "ehrlich = honesto.",
+   "de": "Das passende Wort ist „ehrlich“.",
+   "en": "ehrlich = honest."
+  },
+  "translation": {
+   "es": "Me parece muy honesto, nunca miente.",
+   "en": "I find him very honest, he never lies."
+  },
+  "options": [
+   "ehrlich",
+   "herrlich",
+   "ehrenamtlich"
+  ]
+ },
+ {
+  "id": "b2-206b0d51d0b3",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Gefühle",
+  "sentence": "Sie ist ___ auf ihre Tochter.",
+  "answer": "stolz",
+  "explanation": {
+   "es": "stolz = orgullosa.",
+   "de": "Das passende Wort ist „stolz“.",
+   "en": "stolz = proud."
+  },
+  "translation": {
+   "es": "Está orgullosa de su hija.",
+   "en": "She's proud of her daughter."
+  },
+  "options": [
+   "stolz",
+   "steif",
+   "still"
+  ]
+ },
+ {
   "id": "b2-cae2e1f7c74f",
   "level": "B2",
   "kind": "choice",
