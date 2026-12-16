@@ -5648,6 +5648,1411 @@
   ]
  },
  {
+  "id": "b2-b8e7383e2ce7",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "n-Deklination",
+  "sentence": "Ich habe gestern mit dem ___ gesprochen.",
+  "answer": "Kollegen",
+  "explanation": {
+   "es": "n-Deklination: algunos masculinos toman -(e)n fuera del nominativo.",
+   "de": "n-Deklination: manche Maskulina bekommen außer im Nominativ -(e)n.",
+   "en": "weak nouns: some masculines take -(e)n outside the nominative."
+  },
+  "translation": {
+   "es": "Ayer hablé con el colega.",
+   "en": "I spoke to the colleague yesterday."
+  },
+  "options": [
+   "Kollegen",
+   "Kollege",
+   "Kolleges"
+  ]
+ },
+ {
+  "id": "b2-81287bd6044f",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "n-Deklination",
+  "sentence": "Kennst du den neuen ___?",
+  "answer": "Studenten",
+  "explanation": {
+   "es": "n-Deklination: algunos masculinos toman -(e)n fuera del nominativo.",
+   "de": "n-Deklination: manche Maskulina bekommen außer im Nominativ -(e)n.",
+   "en": "weak nouns: some masculines take -(e)n outside the nominative."
+  },
+  "translation": {
+   "es": "¿Conoces al nuevo estudiante?",
+   "en": "Do you know the new student?"
+  },
+  "options": [
+   "Studenten",
+   "Student",
+   "Studente"
+  ]
+ },
+ {
+  "id": "b2-073ff92be64e",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "n-Deklination",
+  "sentence": "Wir haben einen ___ um Hilfe gebeten.",
+  "answer": "Polizisten",
+  "explanation": {
+   "es": "n-Deklination: algunos masculinos toman -(e)n fuera del nominativo.",
+   "de": "n-Deklination: manche Maskulina bekommen außer im Nominativ -(e)n.",
+   "en": "weak nouns: some masculines take -(e)n outside the nominative."
+  },
+  "translation": {
+   "es": "Le pedimos ayuda a un policía.",
+   "en": "We asked a police officer for help."
+  },
+  "options": [
+   "Polizisten",
+   "Polizist",
+   "Polizists"
+  ]
+ },
+ {
+  "id": "b2-be6d7c0904ac",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "n-Deklination",
+  "sentence": "Der Name des ___ ist unbekannt.",
+  "answer": "Jungen",
+  "explanation": {
+   "es": "n-Deklination: algunos masculinos toman -(e)n fuera del nominativo.",
+   "de": "n-Deklination: manche Maskulina bekommen außer im Nominativ -(e)n.",
+   "en": "weak nouns: some masculines take -(e)n outside the nominative."
+  },
+  "translation": {
+   "es": "El nombre del chico es desconocido.",
+   "en": "The boy's name is unknown."
+  },
+  "options": [
+   "Jungen",
+   "Junge",
+   "Junges"
+  ]
+ },
+ {
+  "id": "b2-f34d1d0f85d2",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "n-Deklination",
+  "sentence": "Für den Neubau suchen wir einen erfahrenen ___.",
+  "answer": "Architekten",
+  "explanation": {
+   "es": "n-Deklination: algunos masculinos toman -(e)n fuera del nominativo.",
+   "de": "n-Deklination: manche Maskulina bekommen außer im Nominativ -(e)n.",
+   "en": "weak nouns: some masculines take -(e)n outside the nominative."
+  },
+  "translation": {
+   "es": "Para la obra nueva buscamos un arquitecto con experiencia.",
+   "en": "We are looking for an experienced architect for the new building."
+  },
+  "options": [
+   "Architekten",
+   "Architekt",
+   "Architekts"
+  ]
+ },
+ {
+  "id": "b2-b9491c3bba89",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "n-Deklination",
+  "sentence": "Der Arzt untersucht den ___.",
+  "answer": "Patienten",
+  "explanation": {
+   "es": "n-Deklination: algunos masculinos toman -(e)n fuera del nominativo.",
+   "de": "n-Deklination: manche Maskulina bekommen außer im Nominativ -(e)n.",
+   "en": "weak nouns: some masculines take -(e)n outside the nominative."
+  },
+  "translation": {
+   "es": "El médico examina al paciente.",
+   "en": "The doctor examines the patient."
+  },
+  "options": [
+   "Patienten",
+   "Patient",
+   "Patients"
+  ]
+ },
+ {
+  "id": "b2-ea970cb65d8b",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "n-Deklination",
+  "sentence": "Ich schreibe dem ___ eine E-Mail.",
+  "answer": "Kunden",
+  "explanation": {
+   "es": "n-Deklination: algunos masculinos toman -(e)n fuera del nominativo.",
+   "de": "n-Deklination: manche Maskulina bekommen außer im Nominativ -(e)n.",
+   "en": "weak nouns: some masculines take -(e)n outside the nominative."
+  },
+  "translation": {
+   "es": "Le escribo un correo al cliente.",
+   "en": "I'm writing the customer an email."
+  },
+  "options": [
+   "Kunden",
+   "Kunde",
+   "Kundes"
+  ]
+ },
+ {
+  "id": "b2-cf48517d6401",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "n-Deklination",
+  "sentence": "Hast du den ___ gefüttert?",
+  "answer": "Hasen",
+  "explanation": {
+   "es": "n-Deklination: algunos masculinos toman -(e)n fuera del nominativo.",
+   "de": "n-Deklination: manche Maskulina bekommen außer im Nominativ -(e)n.",
+   "en": "weak nouns: some masculines take -(e)n outside the nominative."
+  },
+  "translation": {
+   "es": "¿Le diste de comer al conejo?",
+   "en": "Did you feed the rabbit?"
+  },
+  "options": [
+   "Hasen",
+   "Hase",
+   "Hases"
+  ]
+ },
+ {
+  "id": "b2-357540bca955",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "n-Deklination",
+  "sentence": "Das ist das Haus meines ___.",
+  "answer": "Nachbarn",
+  "explanation": {
+   "es": "n-Deklination: algunos masculinos toman -(e)n fuera del nominativo.",
+   "de": "n-Deklination: manche Maskulina bekommen außer im Nominativ -(e)n.",
+   "en": "weak nouns: some masculines take -(e)n outside the nominative."
+  },
+  "translation": {
+   "es": "Es la casa de mi vecino.",
+   "en": "That's my neighbour's house."
+  },
+  "options": [
+   "Nachbarn",
+   "Nachbar",
+   "Nachbars"
+  ]
+ },
+ {
+  "id": "b2-0ffe98f3a3f3",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "n-Deklination",
+  "sentence": "Wir gratulieren dem ___ zur Wahl.",
+  "answer": "Präsidenten",
+  "explanation": {
+   "es": "n-Deklination: algunos masculinos toman -(e)n fuera del nominativo.",
+   "de": "n-Deklination: manche Maskulina bekommen außer im Nominativ -(e)n.",
+   "en": "weak nouns: some masculines take -(e)n outside the nominative."
+  },
+  "translation": {
+   "es": "Felicitamos al presidente por la elección.",
+   "en": "We congratulate the president on the election."
+  },
+  "options": [
+   "Präsidenten",
+   "Präsident",
+   "Präsidents"
+  ]
+ },
+ {
+  "id": "b2-fa598f59a3e3",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "n-Deklination",
+  "sentence": "Er hat keinen ___ an die Zukunft.",
+  "answer": "Gedanken",
+  "explanation": {
+   "es": "n-Deklination: algunos masculinos toman -(e)n fuera del nominativo.",
+   "de": "n-Deklination: manche Maskulina bekommen außer im Nominativ -(e)n.",
+   "en": "weak nouns: some masculines take -(e)n outside the nominative."
+  },
+  "translation": {
+   "es": "No piensa en el futuro.",
+   "en": "He doesn't give the future a thought."
+  },
+  "options": [
+   "Gedanken",
+   "Gedanke",
+   "Gedankes"
+  ]
+ },
+ {
+  "id": "b2-9afa16fb1b9b",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "n-Deklination",
+  "sentence": "Ich habe den ___ nicht verstanden.",
+  "answer": "Menschen",
+  "explanation": {
+   "es": "n-Deklination: algunos masculinos toman -(e)n fuera del nominativo.",
+   "de": "n-Deklination: manche Maskulina bekommen außer im Nominativ -(e)n.",
+   "en": "weak nouns: some masculines take -(e)n outside the nominative."
+  },
+  "translation": {
+   "es": "No entendí a esa persona.",
+   "en": "I didn't understand the person."
+  },
+  "options": [
+   "Menschen",
+   "Mensch",
+   "Menschs"
+  ]
+ },
+ {
+  "id": "b2-1c5df9167d5d",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Diese Aufgabe ist leicht ___.",
+  "answer": "lösbar",
+  "explanation": {
+   "es": "Sufijos: -bar (posible), -heit/-keit/-ung (sustantivos), -ig/-lich/-voll (adjetivos).",
+   "de": "Suffixe: -bar (möglich), -heit/-keit/-ung (Nomen), -ig/-lich/-voll (Adjektive).",
+   "en": "suffixes: -bar (able), -heit/-keit/-ung (nouns), -ig/-lich/-voll (adjectives)."
+  },
+  "translation": {
+   "es": "Esta tarea se puede resolver fácilmente.",
+   "en": "This task is easily solvable."
+  },
+  "options": [
+   "lösbar",
+   "lösbarkeit",
+   "lösung"
+  ]
+ },
+ {
+  "id": "b2-068e9bed1b1a",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Die ___ der Stadt ist beeindruckend.",
+  "answer": "Schönheit",
+  "explanation": {
+   "es": "Sufijos: -bar (posible), -heit/-keit/-ung (sustantivos), -ig/-lich/-voll (adjetivos).",
+   "de": "Suffixe: -bar (möglich), -heit/-keit/-ung (Nomen), -ig/-lich/-voll (Adjektive).",
+   "en": "suffixes: -bar (able), -heit/-keit/-ung (nouns), -ig/-lich/-voll (adjectives)."
+  },
+  "translation": {
+   "es": "La belleza de la ciudad es impresionante.",
+   "en": "The beauty of the city is impressive."
+  },
+  "options": [
+   "Schönheit",
+   "Schönung",
+   "Schönkeit"
+  ]
+ },
+ {
+  "id": "b2-67d19550e2e1",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Er ist sehr ___, er macht nie Fehler.",
+  "answer": "zuverlässig",
+  "explanation": {
+   "es": "Sufijos: -bar (posible), -heit/-keit/-ung (sustantivos), -ig/-lich/-voll (adjetivos).",
+   "de": "Suffixe: -bar (möglich), -heit/-keit/-ung (Nomen), -ig/-lich/-voll (Adjektive).",
+   "en": "suffixes: -bar (able), -heit/-keit/-ung (nouns), -ig/-lich/-voll (adjectives)."
+  },
+  "translation": {
+   "es": "Es muy confiable, nunca comete errores.",
+   "en": "He's very reliable, he never makes mistakes."
+  },
+  "options": [
+   "zuverlässig",
+   "zuverlässlich",
+   "verlässigkeit"
+  ]
+ },
+ {
+  "id": "b2-062318a000b5",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Wir danken für Ihre ___.",
+  "answer": "Freundlichkeit",
+  "explanation": {
+   "es": "Sufijos: -bar (posible), -heit/-keit/-ung (sustantivos), -ig/-lich/-voll (adjetivos).",
+   "de": "Suffixe: -bar (möglich), -heit/-keit/-ung (Nomen), -ig/-lich/-voll (Adjektive).",
+   "en": "suffixes: -bar (able), -heit/-keit/-ung (nouns), -ig/-lich/-voll (adjectives)."
+  },
+  "translation": {
+   "es": "Le agradecemos su amabilidad.",
+   "en": "We thank you for your kindness."
+  },
+  "options": [
+   "Freundlichkeit",
+   "Freundheit",
+   "Freundung"
+  ]
+ },
+ {
+  "id": "b2-2cec2d67151f",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Das Wasser ist nicht ___.",
+  "answer": "trinkbar",
+  "explanation": {
+   "es": "Sufijos: -bar (posible), -heit/-keit/-ung (sustantivos), -ig/-lich/-voll (adjetivos).",
+   "de": "Suffixe: -bar (möglich), -heit/-keit/-ung (Nomen), -ig/-lich/-voll (Adjektive).",
+   "en": "suffixes: -bar (able), -heit/-keit/-ung (nouns), -ig/-lich/-voll (adjectives)."
+  },
+  "translation": {
+   "es": "El agua no es potable.",
+   "en": "The water isn't drinkable."
+  },
+  "options": [
+   "trinkbar",
+   "trinkig",
+   "trinklich"
+  ]
+ },
+ {
+  "id": "b2-0791ee7f729a",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Die ___ hat lange gedauert.",
+  "answer": "Renovierung",
+  "explanation": {
+   "es": "Sufijos: -bar (posible), -heit/-keit/-ung (sustantivos), -ig/-lich/-voll (adjetivos).",
+   "de": "Suffixe: -bar (möglich), -heit/-keit/-ung (Nomen), -ig/-lich/-voll (Adjektive).",
+   "en": "suffixes: -bar (able), -heit/-keit/-ung (nouns), -ig/-lich/-voll (adjectives)."
+  },
+  "translation": {
+   "es": "La renovación tardó mucho.",
+   "en": "The renovation took a long time."
+  },
+  "options": [
+   "Renovierung",
+   "Renovation",
+   "Renovierheit"
+  ]
+ },
+ {
+  "id": "b2-d47771bcc6d0",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Sie arbeitet sehr ___.",
+  "answer": "selbstständig",
+  "explanation": {
+   "es": "Sufijos: -bar (posible), -heit/-keit/-ung (sustantivos), -ig/-lich/-voll (adjetivos).",
+   "de": "Suffixe: -bar (möglich), -heit/-keit/-ung (Nomen), -ig/-lich/-voll (Adjektive).",
+   "en": "suffixes: -bar (able), -heit/-keit/-ung (nouns), -ig/-lich/-voll (adjectives)."
+  },
+  "translation": {
+   "es": "Trabaja de forma muy independiente.",
+   "en": "She works very independently."
+  },
+  "options": [
+   "selbstständig",
+   "selbstständlich",
+   "selbsthaft"
+  ]
+ },
+ {
+  "id": "b2-957fa2007968",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Das war ein ___ Fehler.",
+  "answer": "unverzeihlicher",
+  "explanation": {
+   "es": "Sufijos: -bar (posible), -heit/-keit/-ung (sustantivos), -ig/-lich/-voll (adjetivos).",
+   "de": "Suffixe: -bar (möglich), -heit/-keit/-ung (Nomen), -ig/-lich/-voll (Adjektive).",
+   "en": "suffixes: -bar (able), -heit/-keit/-ung (nouns), -ig/-lich/-voll (adjectives)."
+  },
+  "translation": {
+   "es": "Fue un error imperdonable.",
+   "en": "That was an unforgivable mistake."
+  },
+  "options": [
+   "unverzeihlicher",
+   "unverzeihbarer",
+   "nichtverzeihlicher"
+  ]
+ },
+ {
+  "id": "b2-43cb30e8f6c7",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Die ___ der Mitarbeiter ist wichtig.",
+  "answer": "Zufriedenheit",
+  "explanation": {
+   "es": "Sufijos: -bar (posible), -heit/-keit/-ung (sustantivos), -ig/-lich/-voll (adjetivos).",
+   "de": "Suffixe: -bar (möglich), -heit/-keit/-ung (Nomen), -ig/-lich/-voll (Adjektive).",
+   "en": "suffixes: -bar (able), -heit/-keit/-ung (nouns), -ig/-lich/-voll (adjectives)."
+  },
+  "translation": {
+   "es": "La satisfacción de los empleados es importante.",
+   "en": "Employee satisfaction is important."
+  },
+  "options": [
+   "Zufriedenheit",
+   "Zufriedenung",
+   "Zufriedenkeit"
+  ]
+ },
+ {
+  "id": "b2-09560e2e6a28",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Er ist ein sehr ___ Mensch.",
+  "answer": "humorvoller",
+  "explanation": {
+   "es": "Sufijos: -bar (posible), -heit/-keit/-ung (sustantivos), -ig/-lich/-voll (adjetivos).",
+   "de": "Suffixe: -bar (möglich), -heit/-keit/-ung (Nomen), -ig/-lich/-voll (Adjektive).",
+   "en": "suffixes: -bar (able), -heit/-keit/-ung (nouns), -ig/-lich/-voll (adjectives)."
+  },
+  "translation": {
+   "es": "Es una persona con mucho humor.",
+   "en": "He's a very humorous person."
+  },
+  "options": [
+   "humorvoller",
+   "humorlich",
+   "humorig"
+  ]
+ },
+ {
+  "id": "b2-346986fa87cf",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Wir haben eine ___ Wohnung gefunden.",
+  "answer": "bezahlbare",
+  "explanation": {
+   "es": "Sufijos: -bar (posible), -heit/-keit/-ung (sustantivos), -ig/-lich/-voll (adjetivos).",
+   "de": "Suffixe: -bar (möglich), -heit/-keit/-ung (Nomen), -ig/-lich/-voll (Adjektive).",
+   "en": "suffixes: -bar (able), -heit/-keit/-ung (nouns), -ig/-lich/-voll (adjectives)."
+  },
+  "translation": {
+   "es": "Encontramos un departamento asequible.",
+   "en": "We found an affordable flat."
+  },
+  "options": [
+   "bezahlbare",
+   "bezahlliche",
+   "bezahlige"
+  ]
+ },
+ {
+  "id": "b2-6d405eb29310",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Die ___ des Problems ist unklar.",
+  "answer": "Ursache",
+  "explanation": {
+   "es": "Sufijos: -bar (posible), -heit/-keit/-ung (sustantivos), -ig/-lich/-voll (adjetivos).",
+   "de": "Suffixe: -bar (möglich), -heit/-keit/-ung (Nomen), -ig/-lich/-voll (Adjektive).",
+   "en": "suffixes: -bar (able), -heit/-keit/-ung (nouns), -ig/-lich/-voll (adjectives)."
+  },
+  "translation": {
+   "es": "La causa del problema no está clara.",
+   "en": "The cause of the problem is unclear."
+  },
+  "options": [
+   "Ursache",
+   "Ursachung",
+   "Ursächlichkeit"
+  ]
+ },
+ {
+  "id": "b2-bffed95389ca",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Komparation",
+  "sentence": "Berlin ist ___ als München.",
+  "answer": "größer",
+  "explanation": {
+   "es": "Comparativo -er (als), superlativo am -sten / der -ste; ojo con Umlaut e irregulares.",
+   "de": "Komparativ -er (als), Superlativ am -sten / der -ste; Umlaut und unregelmäßige Formen beachten.",
+   "en": "comparative -er (als), superlative am -sten / der -ste; mind umlauts and irregulars."
+  },
+  "translation": {
+   "es": "Berlín es más grande que Múnich.",
+   "en": "Berlin is bigger than Munich."
+  },
+  "hint": "groß"
+ },
+ {
+  "id": "b2-07ec97981692",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Komparation",
+  "sentence": "Das ist der ___ Tag meines Lebens.",
+  "answer": "schönste",
+  "explanation": {
+   "es": "Comparativo -er (als), superlativo am -sten / der -ste; ojo con Umlaut e irregulares.",
+   "de": "Komparativ -er (als), Superlativ am -sten / der -ste; Umlaut und unregelmäßige Formen beachten.",
+   "en": "comparative -er (als), superlative am -sten / der -ste; mind umlauts and irregulars."
+  },
+  "translation": {
+   "es": "Es el día más bonito de mi vida.",
+   "en": "This is the most beautiful day of my life."
+  },
+  "hint": "schön"
+ },
+ {
+  "id": "b2-cc2e2b200a6f",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Komparation",
+  "sentence": "Im Sommer sind die Tage ___.",
+  "answer": "länger",
+  "explanation": {
+   "es": "Comparativo -er (als), superlativo am -sten / der -ste; ojo con Umlaut e irregulares.",
+   "de": "Komparativ -er (als), Superlativ am -sten / der -ste; Umlaut und unregelmäßige Formen beachten.",
+   "en": "comparative -er (als), superlative am -sten / der -ste; mind umlauts and irregulars."
+  },
+  "translation": {
+   "es": "En verano los días son más largos.",
+   "en": "In summer the days are longer."
+  },
+  "hint": "lang"
+ },
+ {
+  "id": "b2-ccc9e9fab4fc",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Komparation",
+  "sentence": "Er läuft am ___.",
+  "answer": "schnellsten",
+  "explanation": {
+   "es": "Comparativo -er (als), superlativo am -sten / der -ste; ojo con Umlaut e irregulares.",
+   "de": "Komparativ -er (als), Superlativ am -sten / der -ste; Umlaut und unregelmäßige Formen beachten.",
+   "en": "comparative -er (als), superlative am -sten / der -ste; mind umlauts and irregulars."
+  },
+  "translation": {
+   "es": "Él corre más rápido que todos.",
+   "en": "He runs the fastest."
+  },
+  "hint": "schnell"
+ },
+ {
+  "id": "b2-d96d295815be",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Komparation",
+  "sentence": "Ich trinke ___ Tee als Kaffee.",
+  "answer": "lieber",
+  "explanation": {
+   "es": "Comparativo -er (als), superlativo am -sten / der -ste; ojo con Umlaut e irregulares.",
+   "de": "Komparativ -er (als), Superlativ am -sten / der -ste; Umlaut und unregelmäßige Formen beachten.",
+   "en": "comparative -er (als), superlative am -sten / der -ste; mind umlauts and irregulars."
+  },
+  "translation": {
+   "es": "Prefiero el té al café.",
+   "en": "I prefer tea to coffee."
+  },
+  "hint": "gern"
+ },
+ {
+  "id": "b2-4f21e5126517",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Komparation",
+  "sentence": "Das ist die ___ Lösung.",
+  "answer": "beste",
+  "explanation": {
+   "es": "Comparativo -er (als), superlativo am -sten / der -ste; ojo con Umlaut e irregulares.",
+   "de": "Komparativ -er (als), Superlativ am -sten / der -ste; Umlaut und unregelmäßige Formen beachten.",
+   "en": "comparative -er (als), superlative am -sten / der -ste; mind umlauts and irregulars."
+  },
+  "translation": {
+   "es": "Es la mejor solución.",
+   "en": "That's the best solution."
+  },
+  "hint": "gut"
+ },
+ {
+  "id": "b2-b0339911817f",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Komparation",
+  "sentence": "Heute ist es ___ als gestern.",
+  "answer": "wärmer",
+  "explanation": {
+   "es": "Comparativo -er (als), superlativo am -sten / der -ste; ojo con Umlaut e irregulares.",
+   "de": "Komparativ -er (als), Superlativ am -sten / der -ste; Umlaut und unregelmäßige Formen beachten.",
+   "en": "comparative -er (als), superlative am -sten / der -ste; mind umlauts and irregulars."
+  },
+  "translation": {
+   "es": "Hoy hace más calor que ayer.",
+   "en": "It's warmer today than yesterday."
+  },
+  "hint": "warm"
+ },
+ {
+  "id": "b2-bbfbb095e7f8",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Komparation",
+  "sentence": "Je ___ ich ihn kenne, desto mehr mag ich ihn.",
+  "answer": "länger",
+  "explanation": {
+   "es": "Comparativo -er (als), superlativo am -sten / der -ste; ojo con Umlaut e irregulares.",
+   "de": "Komparativ -er (als), Superlativ am -sten / der -ste; Umlaut und unregelmäßige Formen beachten.",
+   "en": "comparative -er (als), superlative am -sten / der -ste; mind umlauts and irregulars."
+  },
+  "translation": {
+   "es": "Cuanto más lo conozco, más me cae bien.",
+   "en": "The longer I know him, the more I like him."
+  },
+  "hint": "lang"
+ },
+ {
+  "id": "b2-75166bd2cc0b",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Komparation",
+  "sentence": "Der Mount Everest ist der ___ Berg der Welt.",
+  "answer": "höchste",
+  "explanation": {
+   "es": "Comparativo -er (als), superlativo am -sten / der -ste; ojo con Umlaut e irregulares.",
+   "de": "Komparativ -er (als), Superlativ am -sten / der -ste; Umlaut und unregelmäßige Formen beachten.",
+   "en": "comparative -er (als), superlative am -sten / der -ste; mind umlauts and irregulars."
+  },
+  "translation": {
+   "es": "El Everest es la montaña más alta del mundo.",
+   "en": "Everest is the highest mountain in the world."
+  },
+  "hint": "hoch"
+ },
+ {
+  "id": "b2-72fe13215fb3",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Komparation",
+  "sentence": "Mein Bruder ist zwei Jahre ___ als ich.",
+  "answer": "älter",
+  "explanation": {
+   "es": "Comparativo -er (als), superlativo am -sten / der -ste; ojo con Umlaut e irregulares.",
+   "de": "Komparativ -er (als), Superlativ am -sten / der -ste; Umlaut und unregelmäßige Formen beachten.",
+   "en": "comparative -er (als), superlative am -sten / der -ste; mind umlauts and irregulars."
+  },
+  "translation": {
+   "es": "Mi hermano es dos años mayor que yo.",
+   "en": "My brother is two years older than me."
+  },
+  "hint": "alt"
+ },
+ {
+  "id": "b2-dd111b03dcb5",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Komparation",
+  "sentence": "Die Wohnung ist ___ als erwartet.",
+  "answer": "teurer",
+  "explanation": {
+   "es": "Comparativo -er (als), superlativo am -sten / der -ste; ojo con Umlaut e irregulares.",
+   "de": "Komparativ -er (als), Superlativ am -sten / der -ste; Umlaut und unregelmäßige Formen beachten.",
+   "en": "comparative -er (als), superlative am -sten / der -ste; mind umlauts and irregulars."
+  },
+  "translation": {
+   "es": "El departamento es más caro de lo esperado.",
+   "en": "The flat is more expensive than expected."
+  },
+  "hint": "teuer"
+ },
+ {
+  "id": "b2-366df6be0696",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Komparation",
+  "sentence": "Am ___ esse ich Tacos.",
+  "answer": "liebsten",
+  "explanation": {
+   "es": "Comparativo -er (als), superlativo am -sten / der -ste; ojo con Umlaut e irregulares.",
+   "de": "Komparativ -er (als), Superlativ am -sten / der -ste; Umlaut und unregelmäßige Formen beachten.",
+   "en": "comparative -er (als), superlative am -sten / der -ste; mind umlauts and irregulars."
+  },
+  "translation": {
+   "es": "Lo que más me gusta comer son tacos.",
+   "en": "I like eating tacos best."
+  },
+  "hint": "gern"
+ },
+ {
+  "id": "b2-8a173d3fb7a1",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Komparation",
+  "sentence": "Wir brauchen ___ Zeit für das Projekt.",
+  "answer": "mehr",
+  "explanation": {
+   "es": "Comparativo -er (als), superlativo am -sten / der -ste; ojo con Umlaut e irregulares.",
+   "de": "Komparativ -er (als), Superlativ am -sten / der -ste; Umlaut und unregelmäßige Formen beachten.",
+   "en": "comparative -er (als), superlative am -sten / der -ste; mind umlauts and irregulars."
+  },
+  "translation": {
+   "es": "Necesitamos más tiempo para el proyecto.",
+   "en": "We need more time for the project."
+  },
+  "hint": "viel"
+ },
+ {
+  "id": "b2-6b6b4576b35d",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Komparation",
+  "sentence": "Das war die ___ Entscheidung meines Lebens.",
+  "answer": "wichtigste",
+  "explanation": {
+   "es": "Comparativo -er (als), superlativo am -sten / der -ste; ojo con Umlaut e irregulares.",
+   "de": "Komparativ -er (als), Superlativ am -sten / der -ste; Umlaut und unregelmäßige Formen beachten.",
+   "en": "comparative -er (als), superlative am -sten / der -ste; mind umlauts and irregulars."
+  },
+  "translation": {
+   "es": "Fue la decisión más importante de mi vida.",
+   "en": "That was the most important decision of my life."
+  },
+  "hint": "wichtig"
+ },
+ {
+  "id": "b2-897cb17c0ea6",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Morgen muss ich früh zur Arbeit fahren.",
+  "explanation": {
+   "es": "Verbo conjugado en 2ª posición, el resto al final.",
+   "de": "Konjugiertes Verb auf Position 2, Rest am Ende.",
+   "en": "finite verb in 2nd position, the rest at the end."
+  },
+  "translation": {
+   "es": "Mañana tengo que ir temprano al trabajo.",
+   "en": "Tomorrow I have to go to work early."
+  },
+  "options": [
+   "Arbeit",
+   "früh",
+   "zur",
+   "muss",
+   "fahren",
+   "Morgen",
+   "ich"
+  ]
+ },
+ {
+  "id": "b2-1cbf74d546c7",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Leider konnte sie nicht an der Sitzung teilnehmen.",
+  "explanation": {
+   "es": "Verbo conjugado en 2ª posición, el resto al final.",
+   "de": "Konjugiertes Verb auf Position 2, Rest am Ende.",
+   "en": "finite verb in 2nd position, the rest at the end."
+  },
+  "translation": {
+   "es": "Lamentablemente no pudo asistir a la reunión.",
+   "en": "Unfortunately she couldn't attend the meeting."
+  },
+  "options": [
+   "Sitzung",
+   "sie",
+   "Leider",
+   "nicht",
+   "teilnehmen",
+   "der",
+   "konnte",
+   "an"
+  ]
+ },
+ {
+  "id": "b2-8fd1db5faa84",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Im Winter wird es hier sehr früh dunkel.",
+  "explanation": {
+   "es": "Verbo conjugado en 2ª posición, el resto al final.",
+   "de": "Konjugiertes Verb auf Position 2, Rest am Ende.",
+   "en": "finite verb in 2nd position, the rest at the end."
+  },
+  "translation": {
+   "es": "En invierno aquí oscurece muy temprano.",
+   "en": "In winter it gets dark very early here."
+  },
+  "options": [
+   "Winter",
+   "es",
+   "früh",
+   "sehr",
+   "dunkel",
+   "hier",
+   "wird",
+   "Im"
+  ]
+ },
+ {
+  "id": "b2-b988c4008170",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Seit Jahren träumt er von einer Weltreise.",
+  "explanation": {
+   "es": "Verbo conjugado en 2ª posición, el resto al final.",
+   "de": "Konjugiertes Verb auf Position 2, Rest am Ende.",
+   "en": "finite verb in 2nd position, the rest at the end."
+  },
+  "translation": {
+   "es": "Desde hace años sueña con un viaje alrededor del mundo.",
+   "en": "He's been dreaming of a world trip for years."
+  },
+  "options": [
+   "einer",
+   "er",
+   "träumt",
+   "von",
+   "Jahren",
+   "Seit",
+   "Weltreise"
+  ]
+ },
+ {
+  "id": "b2-0dc72ea9468e",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Am Wochenende haben wir einen Ausflug gemacht.",
+  "explanation": {
+   "es": "Verbo conjugado en 2ª posición, el resto al final.",
+   "de": "Konjugiertes Verb auf Position 2, Rest am Ende.",
+   "en": "finite verb in 2nd position, the rest at the end."
+  },
+  "translation": {
+   "es": "El fin de semana hicimos una excursión.",
+   "en": "At the weekend we went on an outing."
+  },
+  "options": [
+   "Wochenende",
+   "Am",
+   "wir",
+   "Ausflug",
+   "einen",
+   "gemacht",
+   "haben"
+  ]
+ },
+ {
+  "id": "b2-b97936520fdd",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Diesen Fehler werde ich nie wieder machen.",
+  "explanation": {
+   "es": "Verbo conjugado en 2ª posición, el resto al final.",
+   "de": "Konjugiertes Verb auf Position 2, Rest am Ende.",
+   "en": "finite verb in 2nd position, the rest at the end."
+  },
+  "translation": {
+   "es": "Ese error no lo volveré a cometer.",
+   "en": "I'll never make that mistake again."
+  },
+  "options": [
+   "Fehler",
+   "wieder",
+   "ich",
+   "machen",
+   "nie",
+   "werde",
+   "Diesen"
+  ]
+ },
+ {
+  "id": "b2-e71606735c4d",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Nach dem Essen legt er sich gern hin.",
+  "explanation": {
+   "es": "Verbo conjugado en 2ª posición, el resto al final.",
+   "de": "Konjugiertes Verb auf Position 2, Rest am Ende.",
+   "en": "finite verb in 2nd position, the rest at the end."
+  },
+  "translation": {
+   "es": "Después de comer le gusta acostarse.",
+   "en": "After eating he likes to lie down."
+  },
+  "options": [
+   "Nach",
+   "er",
+   "gern",
+   "hin",
+   "legt",
+   "dem",
+   "sich",
+   "Essen"
+  ]
+ },
+ {
+  "id": "b2-07018b0e2e22",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Ihrer Mutter hat sie nichts davon erzählt.",
+  "explanation": {
+   "es": "Verbo conjugado en 2ª posición, el resto al final.",
+   "de": "Konjugiertes Verb auf Position 2, Rest am Ende.",
+   "en": "finite verb in 2nd position, the rest at the end."
+  },
+  "translation": {
+   "es": "A su madre no le contó nada de eso.",
+   "en": "She didn't tell her mother anything about it."
+  },
+  "options": [
+   "davon",
+   "Mutter",
+   "nichts",
+   "sie",
+   "Ihrer",
+   "hat",
+   "erzählt"
+  ]
+ },
+ {
+  "id": "b2-98e85df5e3b9",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Wahrscheinlich kommt er etwas später.",
+  "explanation": {
+   "es": "Verbo conjugado en 2ª posición, el resto al final.",
+   "de": "Konjugiertes Verb auf Position 2, Rest am Ende.",
+   "en": "finite verb in 2nd position, the rest at the end."
+  },
+  "translation": {
+   "es": "Probablemente llegue un poco más tarde.",
+   "en": "He'll probably come a bit later."
+  },
+  "options": [
+   "Wahrscheinlich",
+   "er",
+   "später",
+   "kommt",
+   "etwas"
+  ]
+ },
+ {
+  "id": "b2-0a2d7fa96403",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Vielleicht sollten wir einen Tisch reservieren.",
+  "explanation": {
+   "es": "Verbo conjugado en 2ª posición, el resto al final.",
+   "de": "Konjugiertes Verb auf Position 2, Rest am Ende.",
+   "en": "finite verb in 2nd position, the rest at the end."
+  },
+  "translation": {
+   "es": "Quizás deberíamos reservar una mesa.",
+   "en": "Maybe we should book a table."
+  },
+  "options": [
+   "Tisch",
+   "einen",
+   "sollten",
+   "wir",
+   "Vielleicht",
+   "reservieren"
+  ]
+ },
+ {
+  "id": "b2-a1c8107178e9",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Mit dem Fahrrad braucht man zehn Minuten.",
+  "explanation": {
+   "es": "Verbo conjugado en 2ª posición, el resto al final.",
+   "de": "Konjugiertes Verb auf Position 2, Rest am Ende.",
+   "en": "finite verb in 2nd position, the rest at the end."
+  },
+  "translation": {
+   "es": "En bici se tardan diez minutos.",
+   "en": "By bike it takes ten minutes."
+  },
+  "options": [
+   "dem",
+   "Fahrrad",
+   "zehn",
+   "Mit",
+   "man",
+   "braucht",
+   "Minuten"
+  ]
+ },
+ {
+  "id": "b2-daed2a3422bf",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Zum Glück ist niemand verletzt worden.",
+  "explanation": {
+   "es": "Verbo conjugado en 2ª posición, el resto al final.",
+   "de": "Konjugiertes Verb auf Position 2, Rest am Ende.",
+   "en": "finite verb in 2nd position, the rest at the end."
+  },
+  "translation": {
+   "es": "Por suerte nadie resultó herido.",
+   "en": "Fortunately nobody was injured."
+  },
+  "options": [
+   "niemand",
+   "Zum",
+   "ist",
+   "verletzt",
+   "worden",
+   "Glück"
+  ]
+ },
+ {
+  "id": "b2-734b354894c7",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Ohne Brille kann ich nichts lesen.",
+  "explanation": {
+   "es": "Verbo conjugado en 2ª posición, el resto al final.",
+   "de": "Konjugiertes Verb auf Position 2, Rest am Ende.",
+   "en": "finite verb in 2nd position, the rest at the end."
+  },
+  "translation": {
+   "es": "Sin lentes no puedo leer nada.",
+   "en": "Without glasses I can't read anything."
+  },
+  "options": [
+   "Brille",
+   "Ohne",
+   "ich",
+   "kann",
+   "nichts",
+   "lesen"
+  ]
+ },
+ {
+  "id": "b2-b723b765913c",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Gestern Abend haben wir lange telefoniert.",
+  "explanation": {
+   "es": "Verbo conjugado en 2ª posición, el resto al final.",
+   "de": "Konjugiertes Verb auf Position 2, Rest am Ende.",
+   "en": "finite verb in 2nd position, the rest at the end."
+  },
+  "translation": {
+   "es": "Anoche hablamos mucho por teléfono.",
+   "en": "Last night we talked on the phone for a long time."
+  },
+  "options": [
+   "wir",
+   "telefoniert",
+   "haben",
+   "lange",
+   "Abend",
+   "Gestern"
+  ]
+ },
+ {
+  "id": "b2-100598f738a9",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Kultur",
+  "sentence": "Die ___ des Museums zeigt Bilder von Frida Kahlo.",
+  "answer": "Ausstellung",
+  "explanation": {
+   "es": "Ausstellung = exposición.",
+   "de": "Das passende Wort ist „Ausstellung“.",
+   "en": "Ausstellung = exhibition."
+  },
+  "translation": {
+   "es": "La exposición del museo muestra cuadros de Frida Kahlo.",
+   "en": "The museum's exhibition shows paintings by Frida Kahlo."
+  },
+  "options": [
+   "Ausstellung",
+   "Ausstattung",
+   "Ausstrahlung"
+  ]
+ },
+ {
+  "id": "b2-bfd246fe2027",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Kultur",
+  "sentence": "Nach dem Konzert gab es viel ___.",
+  "answer": "Beifall",
+  "explanation": {
+   "es": "Beifall = aplausos.",
+   "de": "Das passende Wort ist „Beifall“.",
+   "en": "Beifall = applause."
+  },
+  "translation": {
+   "es": "Después del concierto hubo muchos aplausos.",
+   "en": "After the concert there was a lot of applause."
+  },
+  "options": [
+   "Beifall",
+   "Beitrag",
+   "Beispiel"
+  ]
+ },
+ {
+  "id": "b2-c80cf20c7d57",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Kultur",
+  "sentence": "Der Roman wurde in viele Sprachen ___.",
+  "answer": "übersetzt",
+  "explanation": {
+   "es": "übersetzt = traducido.",
+   "de": "Das passende Wort ist „übersetzt“.",
+   "en": "übersetzt = translated."
+  },
+  "translation": {
+   "es": "La novela fue traducida a muchos idiomas.",
+   "en": "The novel was translated into many languages."
+  },
+  "options": [
+   "übersetzt",
+   "übergesetzt",
+   "übersehen"
+  ]
+ },
+ {
+  "id": "b2-d059572464a1",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Kultur",
+  "sentence": "Die ___ des Theaterstücks war ausverkauft.",
+  "answer": "Premiere",
+  "explanation": {
+   "es": "Premiere = estreno.",
+   "de": "Das passende Wort ist „Premiere“.",
+   "en": "Premiere = premiere."
+  },
+  "translation": {
+   "es": "El estreno de la obra se agotó.",
+   "en": "The premiere of the play was sold out."
+  },
+  "options": [
+   "Premiere",
+   "Prämie",
+   "Primel"
+  ]
+ },
+ {
+  "id": "b2-ee02af59a266",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Kultur",
+  "sentence": "In meiner Freizeit ___ ich gern im Garten.",
+  "answer": "arbeite",
+  "explanation": {
+   "es": "arbeite = trabajo.",
+   "de": "Das passende Wort ist „arbeite“.",
+   "en": "arbeite = work."
+  },
+  "translation": {
+   "es": "En mi tiempo libre me gusta trabajar en el jardín.",
+   "en": "In my free time I like working in the garden."
+  },
+  "options": [
+   "arbeite",
+   "arbeiten",
+   "Arbeit"
+  ]
+ },
+ {
+  "id": "b2-2ff583c34f3f",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Kultur",
+  "sentence": "Der Regisseur hat einen Preis ___.",
+  "answer": "gewonnen",
+  "explanation": {
+   "es": "gewonnen = ganado.",
+   "de": "Das passende Wort ist „gewonnen“.",
+   "en": "gewonnen = won."
+  },
+  "translation": {
+   "es": "El director ganó un premio.",
+   "en": "The director won a prize."
+  },
+  "options": [
+   "gewonnen",
+   "gewohnt",
+   "gewöhnt"
+  ]
+ },
+ {
+  "id": "b2-01528537457e",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Kultur",
+  "sentence": "Wir sind Mitglied in einem ___.",
+  "answer": "Verein",
+  "explanation": {
+   "es": "Verein = club/asociación.",
+   "de": "Das passende Wort ist „Verein“.",
+   "en": "Verein = club."
+  },
+  "translation": {
+   "es": "Somos miembros de un club.",
+   "en": "We're members of a club."
+  },
+  "options": [
+   "Verein",
+   "Verband",
+   "Vertrag"
+  ]
+ },
+ {
+  "id": "b2-62d965710349",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Kultur",
+  "sentence": "Der Eintritt für Studenten ist ___.",
+  "answer": "ermäßigt",
+  "explanation": {
+   "es": "ermäßigt = reducido.",
+   "de": "Das passende Wort ist „ermäßigt“.",
+   "en": "ermäßigt = reduced."
+  },
+  "translation": {
+   "es": "La entrada para estudiantes tiene descuento.",
+   "en": "Admission for students is reduced."
+  },
+  "options": [
+   "ermäßigt",
+   "ermittelt",
+   "ermüdet"
+  ]
+ },
+ {
+  "id": "b2-306b17aea402",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Kultur",
+  "sentence": "Das Festival findet jedes Jahr im ___ statt.",
+  "answer": "Freien",
+  "explanation": {
+   "es": "Freien = al aire libre.",
+   "de": "Das passende Wort ist „Freien“.",
+   "en": "Freien = open air."
+  },
+  "translation": {
+   "es": "El festival se celebra cada año al aire libre.",
+   "en": "The festival takes place outdoors every year."
+  },
+  "options": [
+   "Freien",
+   "Freie",
+   "Frieden"
+  ]
+ },
+ {
+  "id": "b2-68a076b3ef67",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Kultur",
+  "sentence": "Sie spielt ___ in einem Orchester.",
+  "answer": "Geige",
+  "explanation": {
+   "es": "Geige = violín.",
+   "de": "Das passende Wort ist „Geige“.",
+   "en": "Geige = violin."
+  },
+  "translation": {
+   "es": "Toca el violín en una orquesta.",
+   "en": "She plays the violin in an orchestra."
+  },
+  "options": [
+   "Geige",
+   "Gage",
+   "Gegend"
+  ]
+ },
+ {
+  "id": "b2-30867c56dab3",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Kultur",
+  "sentence": "Die ___ des Films ist spannend.",
+  "answer": "Handlung",
+  "explanation": {
+   "es": "Handlung = trama.",
+   "de": "Das passende Wort ist „Handlung“.",
+   "en": "Handlung = plot."
+  },
+  "translation": {
+   "es": "La trama de la película es emocionante.",
+   "en": "The film's plot is exciting."
+  },
+  "options": [
+   "Handlung",
+   "Handel",
+   "Handlungsreisende"
+  ]
+ },
+ {
+  "id": "b2-5c00402a94a9",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Kultur",
+  "sentence": "Er sammelt alte ___.",
+  "answer": "Briefmarken",
+  "explanation": {
+   "es": "Briefmarken = estampillas.",
+   "de": "Das passende Wort ist „Briefmarken“.",
+   "en": "Briefmarken = stamps."
+  },
+  "translation": {
+   "es": "Colecciona estampillas antiguas.",
+   "en": "He collects old stamps."
+  },
+  "options": [
+   "Briefmarken",
+   "Briefkästen",
+   "Brieftaschen"
+  ]
+ },
+ {
   "id": "b2-cae2e1f7c74f",
   "level": "B2",
   "kind": "choice",
