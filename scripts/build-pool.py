@@ -19,7 +19,7 @@ errors, total = [], 0
 seen = set()
 for level in ["a1", "a2", "b1", "b2", "c1", "c2"]:
     items = []
-    for src in sorted((ROOT / "scripts" / "pool-src").glob(f"{level}*.txt")):
+    for src in sorted((ROOT / "scripts" / "pool-src").glob(f"{level}*.txt"), key=lambda p: (p.stem != level, p.name)):
         for no, line in enumerate(src.read_text().splitlines(), 1):
             if not line.strip() or line.startswith("#"):
                 continue

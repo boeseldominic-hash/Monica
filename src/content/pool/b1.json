@@ -1,1246 +1,5 @@
 [
  {
-  "id": "b1-1b030974bb53",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Adjektive mit Präpositionen",
-  "sentence": "Ich bin sehr stolz ___ dich.",
-  "answer": "auf",
-  "explanation": {
-   "es": "stolz auf = orgulloso de.",
-   "de": "stolz auf + Akk.",
-   "en": "proud of."
-  },
-  "translation": {
-   "es": "Estoy muy orgullosa de ti.",
-   "en": "I'm very proud of you."
-  },
-  "options": [
-   "auf",
-   "über",
-   "für"
-  ]
- },
- {
-  "id": "b1-2f4e1425300e",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Adjektive mit Präpositionen",
-  "sentence": "Bist du zufrieden ___ deiner neuen Wohnung?",
-  "answer": "mit",
-  "explanation": {
-   "es": "zufrieden mit = satisfecho con.",
-   "de": "zufrieden mit + Dativ.",
-   "en": "satisfied with."
-  },
-  "translation": {
-   "es": "¿Estás contento con tu nuevo piso?",
-   "en": "Are you happy with your new flat?"
-  },
-  "options": [
-   "mit",
-   "über",
-   "von"
-  ]
- },
- {
-  "id": "b1-5a2ebd9cbd56",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Adjektive mit Präpositionen",
-  "sentence": "Sie ist verheiratet ___ einem Deutschen.",
-  "answer": "mit",
-  "explanation": {
-   "es": "verheiratet mit = casada con.",
-   "de": "verheiratet mit.",
-   "en": "married to."
-  },
-  "translation": {
-   "es": "Está casada con un alemán.",
-   "en": "She's married to a German."
-  },
-  "options": [
-   "mit",
-   "an",
-   "zu"
-  ]
- },
- {
-  "id": "b1-401ba750e078",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Adjektive mit Präpositionen",
-  "sentence": "Ich bin müde ___ dem langen Tag.",
-  "answer": "nach",
-  "explanation": {
-   "es": "nach = después de.",
-   "de": "nach dem Tag.",
-   "en": "after the day."
-  },
-  "translation": {
-   "es": "Estoy cansada después del largo día.",
-   "en": "I'm tired after the long day."
-  },
-  "options": [
-   "nach",
-   "bis",
-   "um"
-  ]
- },
- {
-  "id": "b1-1a297599633c",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Adjektive mit Präpositionen",
-  "sentence": "Er ist verliebt ___ seine Kollegin.",
-  "answer": "in",
-  "explanation": {
-   "es": "verliebt in = enamorado de.",
-   "de": "verliebt in + Akk.",
-   "en": "in love with."
-  },
-  "translation": {
-   "es": "Está enamorado de su compañera.",
-   "en": "He's in love with his colleague."
-  },
-  "options": [
-   "in",
-   "an",
-   "auf"
-  ]
- },
- {
-  "id": "b1-80ed4861a407",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Adjektive mit Präpositionen",
-  "sentence": "Ich bin gespannt ___ den Film.",
-  "answer": "auf",
-  "explanation": {
-   "es": "gespannt auf = con ganas de ver.",
-   "de": "gespannt auf.",
-   "en": "curious about."
-  },
-  "translation": {
-   "es": "Tengo curiosidad por la película.",
-   "en": "I'm curious about the film."
-  },
-  "options": [
-   "auf",
-   "über",
-   "für"
-  ]
- },
- {
-  "id": "b1-79c1e58b1e47",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Adjektive mit Präpositionen",
-  "sentence": "Bist du ___ mir böse?",
-  "answer": "auf",
-  "explanation": {
-   "es": "böse auf = enfadado con.",
-   "de": "böse auf + Akk.",
-   "en": "angry with."
-  },
-  "translation": {
-   "es": "¿Estás enfadada conmigo?",
-   "en": "Are you angry with me?"
-  },
-  "options": [
-   "auf",
-   "mit",
-   "über"
-  ]
- },
- {
-  "id": "b1-b77d451b7ec5",
-  "level": "B1",
-  "kind": "gap",
-  "topic": "Adjektive mit Präpositionen",
-  "sentence": "Mexiko ist bekannt ___ sein gutes Essen.",
-  "answer": "für",
-  "explanation": {
-   "es": "bekannt für = conocido por.",
-   "de": "bekannt für.",
-   "en": "known for."
-  },
-  "translation": {
-   "es": "México es conocido por su buena comida.",
-   "en": "Mexico is known for its good food."
-  }
- },
- {
-  "id": "b1-66b2a9f111e1",
-  "level": "B1",
-  "kind": "gap",
-  "topic": "Adjektive mit Präpositionen",
-  "sentence": "Ich bin nicht einverstanden ___ diesem Plan.",
-  "answer": "mit",
-  "explanation": {
-   "es": "einverstanden mit = de acuerdo con.",
-   "de": "einverstanden mit.",
-   "en": "agree with."
-  },
-  "translation": {
-   "es": "No estoy de acuerdo con este plan.",
-   "en": "I don't agree with this plan."
-  }
- },
- {
-  "id": "b1-757c3043e822",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "lassen",
-  "sentence": "Ich ___ mir die Haare schneiden.",
-  "answer": "lasse",
-  "explanation": {
-   "es": "lassen = hacer que otro lo haga.",
-   "de": "lassen = jemand anderes macht es.",
-   "en": "have something done."
-  },
-  "translation": {
-   "es": "Me corto el pelo (en la peluquería).",
-   "en": "I'm having my hair cut."
-  },
-  "options": [
-   "lasse",
-   "lässt",
-   "lassen"
-  ]
- },
- {
-  "id": "b1-62e0d08e2413",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "lassen",
-  "sentence": "Er ___ sein Auto reparieren.",
-  "answer": "lässt",
-  "explanation": {
-   "es": "er lässt (con Umlaut).",
-   "de": "er lässt.",
-   "en": "er lässt."
-  },
-  "translation": {
-   "es": "Lleva su coche a reparar.",
-   "en": "He's having his car repaired."
-  },
-  "options": [
-   "lässt",
-   "lasst",
-   "lasse"
-  ]
- },
- {
-  "id": "b1-782337a1a6dc",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "lassen",
-  "sentence": "___ mich in Ruhe!",
-  "answer": "Lass",
-  "explanation": {
-   "es": "Imperativo: Lass!",
-   "de": "Imperativ: Lass!",
-   "en": "Imperative: Lass!"
-  },
-  "translation": {
-   "es": "¡Déjame en paz!",
-   "en": "Leave me alone!"
-  },
-  "options": [
-   "Lass",
-   "Lässt",
-   "Lasse"
-  ]
- },
- {
-  "id": "b1-c5f91d50dabc",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "lassen",
-  "sentence": "Ich habe meinen Schirm im Bus ___.",
-  "answer": "liegen lassen",
-  "explanation": {
-   "es": "Doble infinitivo: liegen lassen (también: liegen gelassen).",
-   "de": "liegen lassen oder liegen gelassen.",
-   "en": "liegen lassen or liegen gelassen."
-  },
-  "translation": {
-   "es": "Me dejé el paraguas en el autobús.",
-   "en": "I left my umbrella on the bus."
-  },
-  "options": [
-   "liegen lassen",
-   "gelegen lassen",
-   "liegen lässt"
-  ],
-  "alternatives": [
-   "liegen gelassen"
-  ]
- },
- {
-  "id": "b1-89c7d6f53dcd",
-  "level": "B1",
-  "kind": "gap",
-  "topic": "lassen",
-  "sentence": "Wir ___ die Kinder heute länger aufbleiben. (lassen)",
-  "answer": "lassen",
-  "explanation": {
-   "es": "wir lassen.",
-   "de": "wir lassen.",
-   "en": "we let."
-  },
-  "translation": {
-   "es": "Hoy dejamos que los niños se queden despiertos más tiempo.",
-   "en": "We're letting the children stay up later today."
-  },
-  "hint": "lassen"
- },
- {
-  "id": "b1-c9e744d5f720",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Indirekte Fragen",
-  "sentence": "Können Sie mir sagen, wo der Bahnhof ___?",
-  "answer": "ist",
-  "explanation": {
-   "es": "Pregunta indirecta: verbo al final.",
-   "de": "Verb am Ende.",
-   "en": "Verb at the end."
-  },
-  "translation": {
-   "es": "¿Me puede decir dónde está la estación?",
-   "en": "Can you tell me where the station is?"
-  },
-  "options": [
-   "ist",
-   "sein",
-   "bist"
-  ]
- },
- {
-  "id": "b1-8eaa1b5b34c9",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Indirekte Fragen",
-  "sentence": "Ich weiß nicht, ___ er Zeit hat.",
-  "answer": "ob",
-  "explanation": {
-   "es": "ob = si.",
-   "de": "ob = ja/nein.",
-   "en": "ob = whether."
-  },
-  "translation": {
-   "es": "No sé si tiene tiempo.",
-   "en": "I don't know whether he has time."
-  },
-  "options": [
-   "ob",
-   "wenn",
-   "dass"
-  ]
- },
- {
-  "id": "b1-378e5fa99035",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Indirekte Fragen",
-  "sentence": "Weißt du, wie viel das ___?",
-  "answer": "kostet",
-  "explanation": {
-   "es": "Verbo al final.",
-   "de": "Verb am Ende.",
-   "en": "Verb at the end."
-  },
-  "translation": {
-   "es": "¿Sabes cuánto cuesta?",
-   "en": "Do you know how much it costs?"
-  },
-  "options": [
-   "kostet",
-   "kosten",
-   "kostet es"
-  ]
- },
- {
-  "id": "b1-6c672edb805c",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Indirekte Fragen",
-  "sentence": "Ich frage mich, warum sie nicht ___ ist.",
-  "answer": "gekommen",
-  "explanation": {
-   "es": "Perfecto en subordinada: gekommen ist.",
-   "de": "gekommen ist.",
-   "en": "gekommen ist."
-  },
-  "translation": {
-   "es": "Me pregunto por qué no ha venido.",
-   "en": "I wonder why she didn't come."
-  },
-  "options": [
-   "gekommen",
-   "kommt",
-   "kam"
-  ]
- },
- {
-  "id": "b1-ba112ad3aa72",
-  "level": "B1",
-  "kind": "order",
-  "topic": "Indirekte Fragen",
-  "sentence": "",
-  "answer": "Wissen Sie, wann der Kurs beginnt?",
-  "explanation": {
-   "es": "Pregunta indirecta: verbo al final.",
-   "de": "indirekte Frage.",
-   "en": "Indirect question."
-  },
-  "translation": {
-   "es": "¿Sabe cuándo empieza el curso?",
-   "en": "Do you know when the course starts?"
-  },
-  "options": [
-   "wann",
-   "Wissen Sie",
-   "der Kurs",
-   "beginnt",
-   "?"
-  ]
- },
- {
-  "id": "b1-9f2e80262cbf",
-  "level": "B1",
-  "kind": "order",
-  "topic": "Indirekte Fragen",
-  "sentence": "",
-  "answer": "Ich weiß nicht, ob sie heute kommt.",
-  "explanation": {
-   "es": "ob + verbo al final.",
-   "de": "ob + Verb am Ende.",
-   "en": "ob + verb at the end."
-  },
-  "translation": {
-   "es": "No sé si viene hoy.",
-   "en": "I don't know whether she's coming today."
-  },
-  "options": [
-   "ob",
-   "Ich weiß nicht",
-   "sie",
-   "kommt",
-   "heute"
-  ]
- },
- {
-  "id": "b1-d57edffacef2",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Wortbildung",
-  "sentence": "frei → die ___",
-  "answer": "Freiheit",
-  "explanation": {
-   "es": "-heit forma sustantivos de adjetivos.",
-   "de": "-heit.",
-   "en": "-heit."
-  },
-  "translation": {
-   "es": "libre → la libertad",
-   "en": "free → freedom"
-  },
-  "options": [
-   "Freiheit",
-   "Freikeit",
-   "Freiung"
-  ]
- },
- {
-  "id": "b1-93f129351e0c",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Wortbildung",
-  "sentence": "möglich → die ___",
-  "answer": "Möglichkeit",
-  "explanation": {
-   "es": "-lich → -keit.",
-   "de": "-lich → -keit.",
-   "en": "-lich → -keit."
-  },
-  "translation": {
-   "es": "posible → la posibilidad",
-   "en": "possible → possibility"
-  },
-  "options": [
-   "Möglichkeit",
-   "Möglichheit",
-   "Möglichung"
-  ]
- },
- {
-  "id": "b1-8c5b4036cac6",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Wortbildung",
-  "sentence": "wohnen → die ___",
-  "answer": "Wohnung",
-  "explanation": {
-   "es": "Verbo → -ung.",
-   "de": "Verb → -ung.",
-   "en": "Verb → -ung."
-  },
-  "translation": {
-   "es": "vivir → el piso",
-   "en": "to live → flat"
-  },
-  "options": [
-   "Wohnung",
-   "Wohnheit",
-   "Wohnkeit"
-  ]
- },
- {
-  "id": "b1-cda03034c824",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Wortbildung",
-  "sentence": "Ein Mann, der lehrt, ist ein ___.",
-  "answer": "Lehrer",
-  "explanation": {
-   "es": "-er = persona que hace algo.",
-   "de": "-er = Person.",
-   "en": "-er = person."
-  },
-  "translation": {
-   "es": "Un hombre que enseña es un profesor.",
-   "en": "A man who teaches is a teacher."
-  },
-  "options": [
-   "Lehrer",
-   "Lehrung",
-   "Lehre"
-  ]
- },
- {
-  "id": "b1-c4b7ef50e7e0",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Wortbildung",
-  "sentence": "Das Gegenteil von „freundlich“ ist ___.",
-  "answer": "unfreundlich",
-  "explanation": {
-   "es": "un- = contrario.",
-   "de": "un- = Gegenteil.",
-   "en": "un- = opposite."
-  },
-  "translation": {
-   "es": "Lo contrario de «amable» es «antipático».",
-   "en": "The opposite of \"friendly\" is \"unfriendly\"."
-  },
-  "options": [
-   "unfreundlich",
-   "nichtfreundlich",
-   "missfreundlich"
-  ]
- },
- {
-  "id": "b1-f9265cef8907",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Wortbildung",
-  "sentence": "Ein Tisch, an dem man schreibt, ist ein ___.",
-  "answer": "Schreibtisch",
-  "explanation": {
-   "es": "Compuesto: la última palabra manda.",
-   "de": "Kompositum.",
-   "en": "Compound noun."
-  },
-  "translation": {
-   "es": "Una mesa para escribir es un escritorio.",
-   "en": "A table for writing is a desk."
-  },
-  "options": [
-   "Schreibtisch",
-   "Tischschreib",
-   "Schreibertisch"
-  ]
- },
- {
-  "id": "b1-651005b896ac",
-  "level": "B1",
-  "kind": "gap",
-  "topic": "Wortbildung",
-  "sentence": "gesund → die ___",
-  "answer": "Gesundheit",
-  "explanation": {
-   "es": "gesund → Gesundheit.",
-   "de": "-heit.",
-   "en": "-heit."
-  },
-  "translation": {
-   "es": "sano → la salud",
-   "en": "healthy → health"
-  }
- },
- {
-  "id": "b1-349e0b99842e",
-  "level": "B1",
-  "kind": "gap",
-  "topic": "Wortbildung",
-  "sentence": "Eine Frau, die arbeitet, ist eine Arbeiter___.",
-  "answer": "in",
-  "explanation": {
-   "es": "Femenino: -in.",
-   "de": "feminin: -in.",
-   "en": "Feminine: -in."
-  },
-  "translation": {
-   "es": "Una mujer que trabaja es una trabajadora.",
-   "en": "A woman who works is a worker."
-  }
- },
- {
-  "id": "b1-d23053b70e0c",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Arbeit",
-  "sentence": "Ich habe morgen ein ___ bei einer Firma.",
-  "answer": "Vorstellungsgespräch",
-  "explanation": {
-   "es": "das Vorstellungsgespräch = la entrevista de trabajo.",
-   "de": "Vorstellungsgespräch.",
-   "en": "job interview."
-  },
-  "translation": {
-   "es": "Mañana tengo una entrevista en una empresa.",
-   "en": "I have a job interview with a company tomorrow."
-  },
-  "options": [
-   "Vorstellungsgespräch",
-   "Vorstellung",
-   "Gesprächsvorstellung"
-  ]
- },
- {
-  "id": "b1-f98ccc43d90d",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Arbeit",
-  "sentence": "Zu einer Bewerbung gehören ein Anschreiben und ein ___.",
-  "answer": "Lebenslauf",
-  "explanation": {
-   "es": "der Lebenslauf = el currículum.",
-   "de": "Lebenslauf.",
-   "en": "CV."
-  },
-  "translation": {
-   "es": "Una solicitud incluye una carta y un currículum.",
-   "en": "An application includes a cover letter and a CV."
-  },
-  "options": [
-   "Lebenslauf",
-   "Lebensweg",
-   "Lauf"
-  ]
- },
- {
-  "id": "b1-f1ed9e71ed25",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Arbeit",
-  "sentence": "Ich arbeite ___, nur 20 Stunden pro Woche.",
-  "answer": "Teilzeit",
-  "explanation": {
-   "es": "Teilzeit = media jornada.",
-   "de": "Teilzeit.",
-   "en": "part-time."
-  },
-  "translation": {
-   "es": "Trabajo a media jornada, solo 20 horas a la semana.",
-   "en": "I work part-time, only 20 hours a week."
-  },
-  "options": [
-   "Teilzeit",
-   "Vollzeit",
-   "Halbzeit"
-  ]
- },
- {
-  "id": "b1-f63f770b636f",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Arbeit",
-  "sentence": "Meine ___ sind sehr nett. Wir essen oft zusammen.",
-  "answer": "Kollegen",
-  "explanation": {
-   "es": "der Kollege → die Kollegen.",
-   "de": "Kollegen.",
-   "en": "colleagues."
-  },
-  "translation": {
-   "es": "Mis compañeros son muy simpáticos. Comemos juntos a menudo.",
-   "en": "My colleagues are very nice. We often eat together."
-  },
-  "options": [
-   "Kollegen",
-   "Kollege",
-   "Kollegens"
-  ]
- },
- {
-  "id": "b1-3e7359d8115e",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Arbeit",
-  "sentence": "Er ist seit einem Jahr ___ und sucht Arbeit.",
-  "answer": "arbeitslos",
-  "explanation": {
-   "es": "arbeitslos = desempleado.",
-   "de": "arbeitslos.",
-   "en": "unemployed."
-  },
-  "translation": {
-   "es": "Lleva un año en paro y busca trabajo.",
-   "en": "He's been unemployed for a year and is looking for work."
-  },
-  "options": [
-   "arbeitslos",
-   "arbeitsfrei",
-   "arbeitslosig"
-  ]
- },
- {
-  "id": "b1-166f2482c82e",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Arbeit",
-  "sentence": "Ich ___ mich um die Stelle als Verkäuferin.",
-  "answer": "bewerbe",
-  "explanation": {
-   "es": "sich bewerben: ich bewerbe.",
-   "de": "ich bewerbe mich.",
-   "en": "ich bewerbe mich."
-  },
-  "translation": {
-   "es": "Me postulo al puesto de vendedora.",
-   "en": "I'm applying for the sales assistant job."
-  },
-  "options": [
-   "bewerbe",
-   "bewirbe",
-   "werbe"
-  ]
- },
- {
-  "id": "b1-fad180a45b67",
-  "level": "B1",
-  "kind": "gap",
-  "topic": "Arbeit",
-  "sentence": "Ich mache jeden Tag eine ___ von 12 bis 13 Uhr. (descanso)",
-  "answer": "Pause",
-  "explanation": {
-   "es": "die Pause = la pausa.",
-   "de": "Pause.",
-   "en": "break."
-  },
-  "translation": {
-   "es": "Cada día hago una pausa de 12 a 13.",
-   "en": "I take a break every day from 12 to 1."
-  }
- },
- {
-  "id": "b1-c19e52dd7658",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Medien",
-  "sentence": "Ich habe dir eine Nachricht ___. Hast du sie gelesen?",
-  "answer": "geschickt",
-  "explanation": {
-   "es": "schicken → geschickt.",
-   "de": "geschickt.",
-   "en": "sent."
-  },
-  "translation": {
-   "es": "Te mandé un mensaje. ¿Lo leíste?",
-   "en": "I sent you a message. Did you read it?"
-  },
-  "options": [
-   "geschickt",
-   "geschicken",
-   "schickte"
-  ]
- },
- {
-  "id": "b1-66b98ee0b9c5",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Medien",
-  "sentence": "Kannst du die Datei ___?",
-  "answer": "herunterladen",
-  "explanation": {
-   "es": "herunterladen = descargar.",
-   "de": "herunterladen.",
-   "en": "download."
-  },
-  "translation": {
-   "es": "¿Puedes descargar el archivo?",
-   "en": "Can you download the file?"
-  },
-  "options": [
-   "herunterladen",
-   "runterlad",
-   "heruntergeladen"
-  ]
- },
- {
-  "id": "b1-02d809012e27",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Medien",
-  "sentence": "Ich habe mein ___ vergessen. Wie kann ich mich einloggen?",
-  "answer": "Passwort",
-  "explanation": {
-   "es": "das Passwort = la contraseña.",
-   "de": "Passwort.",
-   "en": "password."
-  },
-  "translation": {
-   "es": "Olvidé mi contraseña. ¿Cómo entro?",
-   "en": "I've forgotten my password. How can I log in?"
-  },
-  "options": [
-   "Passwort",
-   "Passport",
-   "Wortpass"
-  ]
- },
- {
-  "id": "b1-ce0e1e49e95f",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Medien",
-  "sentence": "In den ___ habe ich gehört, dass es morgen schneit.",
-  "answer": "Nachrichten",
-  "explanation": {
-   "es": "die Nachrichten = las noticias.",
-   "de": "die Nachrichten (TV).",
-   "en": "the news."
-  },
-  "translation": {
-   "es": "En las noticias oí que mañana nieva.",
-   "en": "I heard on the news that it's going to snow tomorrow."
-  },
-  "options": [
-   "Nachrichten",
-   "Neuigkeit",
-   "Nachricht"
-  ]
- },
- {
-  "id": "b1-5b02e74f29da",
-  "level": "B1",
-  "kind": "gap",
-  "topic": "Medien",
-  "sentence": "Ich bin gerade nicht erreichbar. Bitte hinterlassen Sie eine ___.",
-  "answer": "Nachricht",
-  "explanation": {
-   "es": "eine Nachricht hinterlassen = dejar un mensaje.",
-   "de": "Nachricht.",
-   "en": "message."
-  },
-  "translation": {
-   "es": "Ahora no estoy disponible. Deje un mensaje, por favor.",
-   "en": "I'm not available right now. Please leave a message."
-  }
- },
- {
-  "id": "b1-d724148efac7",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Umwelt",
-  "sentence": "Plastik gehört in den gelben ___.",
-  "answer": "Sack",
-  "explanation": {
-   "es": "der gelbe Sack = bolsa amarilla para envases.",
-   "de": "gelber Sack.",
-   "en": "yellow bag (packaging)."
-  },
-  "translation": {
-   "es": "El plástico va en la bolsa amarilla.",
-   "en": "Plastic goes in the yellow bag."
-  },
-  "options": [
-   "Sack",
-   "Sach",
-   "Satz"
-  ]
- },
- {
-  "id": "b1-2a2e452d8686",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Umwelt",
-  "sentence": "Wir sollten weniger Energie ___.",
-  "answer": "verbrauchen",
-  "explanation": {
-   "es": "verbrauchen = consumir.",
-   "de": "verbrauchen.",
-   "en": "consume."
-  },
-  "translation": {
-   "es": "Deberíamos consumir menos energía.",
-   "en": "We should use less energy."
-  },
-  "options": [
-   "verbrauchen",
-   "gebrauchen",
-   "brauchen nicht"
-  ]
- },
- {
-  "id": "b1-eb8189016373",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Umwelt",
-  "sentence": "Ich fahre mit dem Rad, das ist gut für die ___.",
-  "answer": "Umwelt",
-  "explanation": {
-   "es": "die Umwelt = el medio ambiente.",
-   "de": "Umwelt.",
-   "en": "environment."
-  },
-  "translation": {
-   "es": "Voy en bici, es bueno para el medio ambiente.",
-   "en": "I cycle, it's good for the environment."
-  },
-  "options": [
-   "Umwelt",
-   "Umgebung",
-   "Welt um"
-  ]
- },
- {
-  "id": "b1-3ba1175215ac",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Umwelt",
-  "sentence": "Viele junge Leute ___ für den Klimaschutz.",
-  "answer": "demonstrieren",
-  "explanation": {
-   "es": "demonstrieren = manifestarse.",
-   "de": "demonstrieren.",
-   "en": "demonstrate."
-  },
-  "translation": {
-   "es": "Muchos jóvenes se manifiestan por la protección del clima.",
-   "en": "Many young people demonstrate for climate protection."
-  },
-  "options": [
-   "demonstrieren",
-   "demonstriert",
-   "demonstrierten sich"
-  ]
- },
- {
-  "id": "b1-8c26d89f7faa",
-  "level": "B1",
-  "kind": "gap",
-  "topic": "Umwelt",
-  "sentence": "Leere Flaschen bringe ich zum ___. (contenedor de vidrio = Glas…)",
-  "answer": "Glascontainer",
-  "explanation": {
-   "es": "der Glascontainer.",
-   "de": "Glascontainer.",
-   "en": "bottle bank."
-  },
-  "translation": {
-   "es": "Llevo las botellas vacías al contenedor de vidrio.",
-   "en": "I take empty bottles to the bottle bank."
-  }
- },
- {
-  "id": "b1-08d84548faf5",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Meinungen",
-  "sentence": "Ich finde, ___ du recht hast.",
-  "answer": "dass",
-  "explanation": {
-   "es": "Ich finde, dass …",
-   "de": "Ich finde, dass.",
-   "en": "I think that."
-  },
-  "translation": {
-   "es": "Creo que tienes razón.",
-   "en": "I think you're right."
-  },
-  "options": [
-   "dass",
-   "das",
-   "ob"
-  ]
- },
- {
-  "id": "b1-91144dba1088",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Meinungen",
-  "sentence": "Da bin ich anderer ___.",
-  "answer": "Meinung",
-  "explanation": {
-   "es": "anderer Meinung sein = no estar de acuerdo.",
-   "de": "anderer Meinung.",
-   "en": "disagree."
-  },
-  "translation": {
-   "es": "En eso no estoy de acuerdo.",
-   "en": "I see that differently."
-  },
-  "options": [
-   "Meinung",
-   "Meinen",
-   "Mein"
-  ]
- },
- {
-  "id": "b1-d9b8690042e9",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Meinungen",
-  "sentence": "Es tut mir ___, dass ich zu spät bin.",
-  "answer": "leid",
-  "explanation": {
-   "es": "Es tut mir leid = lo siento.",
-   "de": "Es tut mir leid.",
-   "en": "I'm sorry."
-  },
-  "translation": {
-   "es": "Siento llegar tarde.",
-   "en": "I'm sorry I'm late."
-  },
-  "options": [
-   "leid",
-   "leicht",
-   "lieb"
-  ]
- },
- {
-  "id": "b1-2ad9b24dc677",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Meinungen",
-  "sentence": "Ich habe mich sehr ___ deine Nachricht gefreut.",
-  "answer": "über",
-  "explanation": {
-   "es": "sich freuen über (algo ya recibido).",
-   "de": "sich freuen über.",
-   "en": "be glad about."
-  },
-  "translation": {
-   "es": "Me alegré mucho de tu mensaje.",
-   "en": "I was very happy about your message."
-  },
-  "options": [
-   "über",
-   "auf",
-   "an"
-  ]
- },
- {
-  "id": "b1-541f1a1bd518",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Meinungen",
-  "sentence": "Ich ärgere mich ___ den Lärm.",
-  "answer": "über",
-  "explanation": {
-   "es": "sich ärgern über = enfadarse por.",
-   "de": "sich ärgern über.",
-   "en": "be annoyed about."
-  },
-  "translation": {
-   "es": "Me molesta el ruido.",
-   "en": "I'm annoyed about the noise."
-  },
-  "options": [
-   "über",
-   "auf",
-   "an"
-  ]
- },
- {
-  "id": "b1-796ba640c79c",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Meinungen",
-  "sentence": "Das ist mir ___. Mach, was du willst.",
-  "answer": "egal",
-  "explanation": {
-   "es": "Das ist mir egal = me da igual.",
-   "de": "egal.",
-   "en": "I don't care."
-  },
-  "translation": {
-   "es": "Me da igual. Haz lo que quieras.",
-   "en": "I don't mind. Do what you want."
-  },
-  "options": [
-   "egal",
-   "eben",
-   "eigen"
-  ]
- },
- {
-  "id": "b1-c4f503ded85a",
-  "level": "B1",
-  "kind": "order",
-  "topic": "Meinungen",
-  "sentence": "",
-  "answer": "Ich bin der Meinung, dass das richtig ist.",
-  "explanation": {
-   "es": "der Meinung sein, dass …",
-   "de": "der Meinung sein.",
-   "en": "be of the opinion."
-  },
-  "translation": {
-   "es": "Opino que eso es correcto.",
-   "en": "I'm of the opinion that this is right."
-  },
-  "options": [
-   "Ich",
-   "der Meinung",
-   "bin",
-   "dass",
-   "das richtig ist"
-  ]
- },
- {
-  "id": "b1-e7a010c7496b",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Briefe",
-  "sentence": "Sehr ___ Damen und Herren,",
-  "answer": "geehrte",
-  "explanation": {
-   "es": "Saludo formal: Sehr geehrte Damen und Herren.",
-   "de": "formell.",
-   "en": "formal greeting."
-  },
-  "translation": {
-   "es": "Estimados señores:",
-   "en": "Dear Sir or Madam,"
-  },
-  "options": [
-   "geehrte",
-   "geehrten",
-   "geehrter"
-  ]
- },
- {
-  "id": "b1-2e6ba221cc87",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Briefe",
-  "sentence": "Sehr geehrter ___ Müller,",
-  "answer": "Herr",
-  "explanation": {
-   "es": "Sehr geehrter Herr …",
-   "de": "Sehr geehrter Herr.",
-   "en": "Dear Mr."
-  },
-  "translation": {
-   "es": "Estimado señor Müller:",
-   "en": "Dear Mr Müller,"
-  },
-  "options": [
-   "Herr",
-   "Herrn",
-   "Herren"
-  ]
- },
- {
-  "id": "b1-8cd45f607d14",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Briefe",
-  "sentence": "Ich ___ mich auf Ihre Antwort.",
-  "answer": "freue",
-  "explanation": {
-   "es": "Despedida: Ich freue mich auf Ihre Antwort.",
-   "de": "Ich freue mich.",
-   "en": "I look forward."
-  },
-  "translation": {
-   "es": "Quedo a la espera de su respuesta.",
-   "en": "I look forward to your reply."
-  },
-  "options": [
-   "freue",
-   "freuen",
-   "freut"
-  ]
- },
- {
-  "id": "b1-67210d987295",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Briefe",
-  "sentence": "___ Grüße, Ana",
-  "answer": "Liebe",
-  "explanation": {
-   "es": "Despedida informal: Liebe Grüße.",
-   "de": "Liebe Grüße.",
-   "en": "Love."
-  },
-  "translation": {
-   "es": "Un abrazo, Ana",
-   "en": "Love, Ana"
-  },
-  "options": [
-   "Liebe",
-   "Lieber",
-   "Lieben"
-  ]
- },
- {
-  "id": "b1-80c29a5f8684",
-  "level": "B1",
-  "kind": "choice",
-  "topic": "Briefe",
-  "sentence": "Im ___ finden Sie meinen Lebenslauf.",
-  "answer": "Anhang",
-  "explanation": {
-   "es": "im Anhang = adjunto.",
-   "de": "im Anhang.",
-   "en": "attached."
-  },
-  "translation": {
-   "es": "Adjunto encontrará mi currículum.",
-   "en": "Please find my CV attached."
-  },
-  "options": [
-   "Anhang",
-   "Anfang",
-   "Hang"
-  ]
- },
- {
-  "id": "b1-361d8e1cb77a",
-  "level": "B1",
-  "kind": "gap",
-  "topic": "Briefe",
-  "sentence": "Vielen Dank ___ Ihre schnelle Antwort.",
-  "answer": "für",
-  "explanation": {
-   "es": "Danke für.",
-   "de": "Danke für.",
-   "en": "thanks for."
-  },
-  "translation": {
-   "es": "Muchas gracias por su rápida respuesta.",
-   "en": "Thank you for your quick reply."
-  }
- },
- {
   "id": "b1-0661082e91ae",
   "level": "B1",
   "kind": "choice",
@@ -3039,5 +1798,1246 @@
   "alternatives": [
    "Das Essen ist meiner Meinung nach zu scharf."
   ]
+ },
+ {
+  "id": "b1-1b030974bb53",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Adjektive mit Präpositionen",
+  "sentence": "Ich bin sehr stolz ___ dich.",
+  "answer": "auf",
+  "explanation": {
+   "es": "stolz auf = orgulloso de.",
+   "de": "stolz auf + Akk.",
+   "en": "proud of."
+  },
+  "translation": {
+   "es": "Estoy muy orgullosa de ti.",
+   "en": "I'm very proud of you."
+  },
+  "options": [
+   "auf",
+   "über",
+   "für"
+  ]
+ },
+ {
+  "id": "b1-2f4e1425300e",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Adjektive mit Präpositionen",
+  "sentence": "Bist du zufrieden ___ deiner neuen Wohnung?",
+  "answer": "mit",
+  "explanation": {
+   "es": "zufrieden mit = satisfecho con.",
+   "de": "zufrieden mit + Dativ.",
+   "en": "satisfied with."
+  },
+  "translation": {
+   "es": "¿Estás contento con tu nuevo piso?",
+   "en": "Are you happy with your new flat?"
+  },
+  "options": [
+   "mit",
+   "über",
+   "von"
+  ]
+ },
+ {
+  "id": "b1-5a2ebd9cbd56",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Adjektive mit Präpositionen",
+  "sentence": "Sie ist verheiratet ___ einem Deutschen.",
+  "answer": "mit",
+  "explanation": {
+   "es": "verheiratet mit = casada con.",
+   "de": "verheiratet mit.",
+   "en": "married to."
+  },
+  "translation": {
+   "es": "Está casada con un alemán.",
+   "en": "She's married to a German."
+  },
+  "options": [
+   "mit",
+   "an",
+   "zu"
+  ]
+ },
+ {
+  "id": "b1-401ba750e078",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Adjektive mit Präpositionen",
+  "sentence": "Ich bin müde ___ dem langen Tag.",
+  "answer": "nach",
+  "explanation": {
+   "es": "nach = después de.",
+   "de": "nach dem Tag.",
+   "en": "after the day."
+  },
+  "translation": {
+   "es": "Estoy cansada después del largo día.",
+   "en": "I'm tired after the long day."
+  },
+  "options": [
+   "nach",
+   "bis",
+   "um"
+  ]
+ },
+ {
+  "id": "b1-1a297599633c",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Adjektive mit Präpositionen",
+  "sentence": "Er ist verliebt ___ seine Kollegin.",
+  "answer": "in",
+  "explanation": {
+   "es": "verliebt in = enamorado de.",
+   "de": "verliebt in + Akk.",
+   "en": "in love with."
+  },
+  "translation": {
+   "es": "Está enamorado de su compañera.",
+   "en": "He's in love with his colleague."
+  },
+  "options": [
+   "in",
+   "an",
+   "auf"
+  ]
+ },
+ {
+  "id": "b1-80ed4861a407",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Adjektive mit Präpositionen",
+  "sentence": "Ich bin gespannt ___ den Film.",
+  "answer": "auf",
+  "explanation": {
+   "es": "gespannt auf = con ganas de ver.",
+   "de": "gespannt auf.",
+   "en": "curious about."
+  },
+  "translation": {
+   "es": "Tengo curiosidad por la película.",
+   "en": "I'm curious about the film."
+  },
+  "options": [
+   "auf",
+   "über",
+   "für"
+  ]
+ },
+ {
+  "id": "b1-79c1e58b1e47",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Adjektive mit Präpositionen",
+  "sentence": "Bist du ___ mir böse?",
+  "answer": "auf",
+  "explanation": {
+   "es": "böse auf = enfadado con.",
+   "de": "böse auf + Akk.",
+   "en": "angry with."
+  },
+  "translation": {
+   "es": "¿Estás enfadada conmigo?",
+   "en": "Are you angry with me?"
+  },
+  "options": [
+   "auf",
+   "mit",
+   "über"
+  ]
+ },
+ {
+  "id": "b1-b77d451b7ec5",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Adjektive mit Präpositionen",
+  "sentence": "Mexiko ist bekannt ___ sein gutes Essen.",
+  "answer": "für",
+  "explanation": {
+   "es": "bekannt für = conocido por.",
+   "de": "bekannt für.",
+   "en": "known for."
+  },
+  "translation": {
+   "es": "México es conocido por su buena comida.",
+   "en": "Mexico is known for its good food."
+  }
+ },
+ {
+  "id": "b1-66b2a9f111e1",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Adjektive mit Präpositionen",
+  "sentence": "Ich bin nicht einverstanden ___ diesem Plan.",
+  "answer": "mit",
+  "explanation": {
+   "es": "einverstanden mit = de acuerdo con.",
+   "de": "einverstanden mit.",
+   "en": "agree with."
+  },
+  "translation": {
+   "es": "No estoy de acuerdo con este plan.",
+   "en": "I don't agree with this plan."
+  }
+ },
+ {
+  "id": "b1-757c3043e822",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "lassen",
+  "sentence": "Ich ___ mir die Haare schneiden.",
+  "answer": "lasse",
+  "explanation": {
+   "es": "lassen = hacer que otro lo haga.",
+   "de": "lassen = jemand anderes macht es.",
+   "en": "have something done."
+  },
+  "translation": {
+   "es": "Me corto el pelo (en la peluquería).",
+   "en": "I'm having my hair cut."
+  },
+  "options": [
+   "lasse",
+   "lässt",
+   "lassen"
+  ]
+ },
+ {
+  "id": "b1-62e0d08e2413",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "lassen",
+  "sentence": "Er ___ sein Auto reparieren.",
+  "answer": "lässt",
+  "explanation": {
+   "es": "er lässt (con Umlaut).",
+   "de": "er lässt.",
+   "en": "er lässt."
+  },
+  "translation": {
+   "es": "Lleva su coche a reparar.",
+   "en": "He's having his car repaired."
+  },
+  "options": [
+   "lässt",
+   "lasst",
+   "lasse"
+  ]
+ },
+ {
+  "id": "b1-782337a1a6dc",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "lassen",
+  "sentence": "___ mich in Ruhe!",
+  "answer": "Lass",
+  "explanation": {
+   "es": "Imperativo: Lass!",
+   "de": "Imperativ: Lass!",
+   "en": "Imperative: Lass!"
+  },
+  "translation": {
+   "es": "¡Déjame en paz!",
+   "en": "Leave me alone!"
+  },
+  "options": [
+   "Lass",
+   "Lässt",
+   "Lasse"
+  ]
+ },
+ {
+  "id": "b1-c5f91d50dabc",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "lassen",
+  "sentence": "Ich habe meinen Schirm im Bus ___.",
+  "answer": "liegen lassen",
+  "explanation": {
+   "es": "Doble infinitivo: liegen lassen (también: liegen gelassen).",
+   "de": "liegen lassen oder liegen gelassen.",
+   "en": "liegen lassen or liegen gelassen."
+  },
+  "translation": {
+   "es": "Me dejé el paraguas en el autobús.",
+   "en": "I left my umbrella on the bus."
+  },
+  "options": [
+   "liegen lassen",
+   "gelegen lassen",
+   "liegen lässt"
+  ],
+  "alternatives": [
+   "liegen gelassen"
+  ]
+ },
+ {
+  "id": "b1-89c7d6f53dcd",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "lassen",
+  "sentence": "Wir ___ die Kinder heute länger aufbleiben. (lassen)",
+  "answer": "lassen",
+  "explanation": {
+   "es": "wir lassen.",
+   "de": "wir lassen.",
+   "en": "we let."
+  },
+  "translation": {
+   "es": "Hoy dejamos que los niños se queden despiertos más tiempo.",
+   "en": "We're letting the children stay up later today."
+  },
+  "hint": "lassen"
+ },
+ {
+  "id": "b1-c9e744d5f720",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Indirekte Fragen",
+  "sentence": "Können Sie mir sagen, wo der Bahnhof ___?",
+  "answer": "ist",
+  "explanation": {
+   "es": "Pregunta indirecta: verbo al final.",
+   "de": "Verb am Ende.",
+   "en": "Verb at the end."
+  },
+  "translation": {
+   "es": "¿Me puede decir dónde está la estación?",
+   "en": "Can you tell me where the station is?"
+  },
+  "options": [
+   "ist",
+   "sein",
+   "bist"
+  ]
+ },
+ {
+  "id": "b1-8eaa1b5b34c9",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Indirekte Fragen",
+  "sentence": "Ich weiß nicht, ___ er Zeit hat.",
+  "answer": "ob",
+  "explanation": {
+   "es": "ob = si.",
+   "de": "ob = ja/nein.",
+   "en": "ob = whether."
+  },
+  "translation": {
+   "es": "No sé si tiene tiempo.",
+   "en": "I don't know whether he has time."
+  },
+  "options": [
+   "ob",
+   "wenn",
+   "dass"
+  ]
+ },
+ {
+  "id": "b1-378e5fa99035",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Indirekte Fragen",
+  "sentence": "Weißt du, wie viel das ___?",
+  "answer": "kostet",
+  "explanation": {
+   "es": "Verbo al final.",
+   "de": "Verb am Ende.",
+   "en": "Verb at the end."
+  },
+  "translation": {
+   "es": "¿Sabes cuánto cuesta?",
+   "en": "Do you know how much it costs?"
+  },
+  "options": [
+   "kostet",
+   "kosten",
+   "kostet es"
+  ]
+ },
+ {
+  "id": "b1-6c672edb805c",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Indirekte Fragen",
+  "sentence": "Ich frage mich, warum sie nicht ___ ist.",
+  "answer": "gekommen",
+  "explanation": {
+   "es": "Perfecto en subordinada: gekommen ist.",
+   "de": "gekommen ist.",
+   "en": "gekommen ist."
+  },
+  "translation": {
+   "es": "Me pregunto por qué no ha venido.",
+   "en": "I wonder why she didn't come."
+  },
+  "options": [
+   "gekommen",
+   "kommt",
+   "kam"
+  ]
+ },
+ {
+  "id": "b1-ba112ad3aa72",
+  "level": "B1",
+  "kind": "order",
+  "topic": "Indirekte Fragen",
+  "sentence": "",
+  "answer": "Wissen Sie, wann der Kurs beginnt?",
+  "explanation": {
+   "es": "Pregunta indirecta: verbo al final.",
+   "de": "indirekte Frage.",
+   "en": "Indirect question."
+  },
+  "translation": {
+   "es": "¿Sabe cuándo empieza el curso?",
+   "en": "Do you know when the course starts?"
+  },
+  "options": [
+   "wann",
+   "Wissen Sie",
+   "der Kurs",
+   "beginnt",
+   "?"
+  ]
+ },
+ {
+  "id": "b1-9f2e80262cbf",
+  "level": "B1",
+  "kind": "order",
+  "topic": "Indirekte Fragen",
+  "sentence": "",
+  "answer": "Ich weiß nicht, ob sie heute kommt.",
+  "explanation": {
+   "es": "ob + verbo al final.",
+   "de": "ob + Verb am Ende.",
+   "en": "ob + verb at the end."
+  },
+  "translation": {
+   "es": "No sé si viene hoy.",
+   "en": "I don't know whether she's coming today."
+  },
+  "options": [
+   "ob",
+   "Ich weiß nicht",
+   "sie",
+   "kommt",
+   "heute"
+  ]
+ },
+ {
+  "id": "b1-d57edffacef2",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "frei → die ___",
+  "answer": "Freiheit",
+  "explanation": {
+   "es": "-heit forma sustantivos de adjetivos.",
+   "de": "-heit.",
+   "en": "-heit."
+  },
+  "translation": {
+   "es": "libre → la libertad",
+   "en": "free → freedom"
+  },
+  "options": [
+   "Freiheit",
+   "Freikeit",
+   "Freiung"
+  ]
+ },
+ {
+  "id": "b1-93f129351e0c",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "möglich → die ___",
+  "answer": "Möglichkeit",
+  "explanation": {
+   "es": "-lich → -keit.",
+   "de": "-lich → -keit.",
+   "en": "-lich → -keit."
+  },
+  "translation": {
+   "es": "posible → la posibilidad",
+   "en": "possible → possibility"
+  },
+  "options": [
+   "Möglichkeit",
+   "Möglichheit",
+   "Möglichung"
+  ]
+ },
+ {
+  "id": "b1-8c5b4036cac6",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "wohnen → die ___",
+  "answer": "Wohnung",
+  "explanation": {
+   "es": "Verbo → -ung.",
+   "de": "Verb → -ung.",
+   "en": "Verb → -ung."
+  },
+  "translation": {
+   "es": "vivir → el piso",
+   "en": "to live → flat"
+  },
+  "options": [
+   "Wohnung",
+   "Wohnheit",
+   "Wohnkeit"
+  ]
+ },
+ {
+  "id": "b1-cda03034c824",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Ein Mann, der lehrt, ist ein ___.",
+  "answer": "Lehrer",
+  "explanation": {
+   "es": "-er = persona que hace algo.",
+   "de": "-er = Person.",
+   "en": "-er = person."
+  },
+  "translation": {
+   "es": "Un hombre que enseña es un profesor.",
+   "en": "A man who teaches is a teacher."
+  },
+  "options": [
+   "Lehrer",
+   "Lehrung",
+   "Lehre"
+  ]
+ },
+ {
+  "id": "b1-c4b7ef50e7e0",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Das Gegenteil von „freundlich“ ist ___.",
+  "answer": "unfreundlich",
+  "explanation": {
+   "es": "un- = contrario.",
+   "de": "un- = Gegenteil.",
+   "en": "un- = opposite."
+  },
+  "translation": {
+   "es": "Lo contrario de «amable» es «antipático».",
+   "en": "The opposite of \"friendly\" is \"unfriendly\"."
+  },
+  "options": [
+   "unfreundlich",
+   "nichtfreundlich",
+   "missfreundlich"
+  ]
+ },
+ {
+  "id": "b1-f9265cef8907",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Ein Tisch, an dem man schreibt, ist ein ___.",
+  "answer": "Schreibtisch",
+  "explanation": {
+   "es": "Compuesto: la última palabra manda.",
+   "de": "Kompositum.",
+   "en": "Compound noun."
+  },
+  "translation": {
+   "es": "Una mesa para escribir es un escritorio.",
+   "en": "A table for writing is a desk."
+  },
+  "options": [
+   "Schreibtisch",
+   "Tischschreib",
+   "Schreibertisch"
+  ]
+ },
+ {
+  "id": "b1-651005b896ac",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Wortbildung",
+  "sentence": "gesund → die ___",
+  "answer": "Gesundheit",
+  "explanation": {
+   "es": "gesund → Gesundheit.",
+   "de": "-heit.",
+   "en": "-heit."
+  },
+  "translation": {
+   "es": "sano → la salud",
+   "en": "healthy → health"
+  }
+ },
+ {
+  "id": "b1-349e0b99842e",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Wortbildung",
+  "sentence": "Eine Frau, die arbeitet, ist eine Arbeiter___.",
+  "answer": "in",
+  "explanation": {
+   "es": "Femenino: -in.",
+   "de": "feminin: -in.",
+   "en": "Feminine: -in."
+  },
+  "translation": {
+   "es": "Una mujer que trabaja es una trabajadora.",
+   "en": "A woman who works is a worker."
+  }
+ },
+ {
+  "id": "b1-d23053b70e0c",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Arbeit",
+  "sentence": "Ich habe morgen ein ___ bei einer Firma.",
+  "answer": "Vorstellungsgespräch",
+  "explanation": {
+   "es": "das Vorstellungsgespräch = la entrevista de trabajo.",
+   "de": "Vorstellungsgespräch.",
+   "en": "job interview."
+  },
+  "translation": {
+   "es": "Mañana tengo una entrevista en una empresa.",
+   "en": "I have a job interview with a company tomorrow."
+  },
+  "options": [
+   "Vorstellungsgespräch",
+   "Vorstellung",
+   "Gesprächsvorstellung"
+  ]
+ },
+ {
+  "id": "b1-f98ccc43d90d",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Arbeit",
+  "sentence": "Zu einer Bewerbung gehören ein Anschreiben und ein ___.",
+  "answer": "Lebenslauf",
+  "explanation": {
+   "es": "der Lebenslauf = el currículum.",
+   "de": "Lebenslauf.",
+   "en": "CV."
+  },
+  "translation": {
+   "es": "Una solicitud incluye una carta y un currículum.",
+   "en": "An application includes a cover letter and a CV."
+  },
+  "options": [
+   "Lebenslauf",
+   "Lebensweg",
+   "Lauf"
+  ]
+ },
+ {
+  "id": "b1-f1ed9e71ed25",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Arbeit",
+  "sentence": "Ich arbeite ___, nur 20 Stunden pro Woche.",
+  "answer": "Teilzeit",
+  "explanation": {
+   "es": "Teilzeit = media jornada.",
+   "de": "Teilzeit.",
+   "en": "part-time."
+  },
+  "translation": {
+   "es": "Trabajo a media jornada, solo 20 horas a la semana.",
+   "en": "I work part-time, only 20 hours a week."
+  },
+  "options": [
+   "Teilzeit",
+   "Vollzeit",
+   "Halbzeit"
+  ]
+ },
+ {
+  "id": "b1-f63f770b636f",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Arbeit",
+  "sentence": "Meine ___ sind sehr nett. Wir essen oft zusammen.",
+  "answer": "Kollegen",
+  "explanation": {
+   "es": "der Kollege → die Kollegen.",
+   "de": "Kollegen.",
+   "en": "colleagues."
+  },
+  "translation": {
+   "es": "Mis compañeros son muy simpáticos. Comemos juntos a menudo.",
+   "en": "My colleagues are very nice. We often eat together."
+  },
+  "options": [
+   "Kollegen",
+   "Kollege",
+   "Kollegens"
+  ]
+ },
+ {
+  "id": "b1-3e7359d8115e",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Arbeit",
+  "sentence": "Er ist seit einem Jahr ___ und sucht Arbeit.",
+  "answer": "arbeitslos",
+  "explanation": {
+   "es": "arbeitslos = desempleado.",
+   "de": "arbeitslos.",
+   "en": "unemployed."
+  },
+  "translation": {
+   "es": "Lleva un año en paro y busca trabajo.",
+   "en": "He's been unemployed for a year and is looking for work."
+  },
+  "options": [
+   "arbeitslos",
+   "arbeitsfrei",
+   "arbeitslosig"
+  ]
+ },
+ {
+  "id": "b1-166f2482c82e",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Arbeit",
+  "sentence": "Ich ___ mich um die Stelle als Verkäuferin.",
+  "answer": "bewerbe",
+  "explanation": {
+   "es": "sich bewerben: ich bewerbe.",
+   "de": "ich bewerbe mich.",
+   "en": "ich bewerbe mich."
+  },
+  "translation": {
+   "es": "Me postulo al puesto de vendedora.",
+   "en": "I'm applying for the sales assistant job."
+  },
+  "options": [
+   "bewerbe",
+   "bewirbe",
+   "werbe"
+  ]
+ },
+ {
+  "id": "b1-fad180a45b67",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Arbeit",
+  "sentence": "Ich mache jeden Tag eine ___ von 12 bis 13 Uhr. (descanso)",
+  "answer": "Pause",
+  "explanation": {
+   "es": "die Pause = la pausa.",
+   "de": "Pause.",
+   "en": "break."
+  },
+  "translation": {
+   "es": "Cada día hago una pausa de 12 a 13.",
+   "en": "I take a break every day from 12 to 1."
+  }
+ },
+ {
+  "id": "b1-c19e52dd7658",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Medien",
+  "sentence": "Ich habe dir eine Nachricht ___. Hast du sie gelesen?",
+  "answer": "geschickt",
+  "explanation": {
+   "es": "schicken → geschickt.",
+   "de": "geschickt.",
+   "en": "sent."
+  },
+  "translation": {
+   "es": "Te mandé un mensaje. ¿Lo leíste?",
+   "en": "I sent you a message. Did you read it?"
+  },
+  "options": [
+   "geschickt",
+   "geschicken",
+   "schickte"
+  ]
+ },
+ {
+  "id": "b1-66b98ee0b9c5",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Medien",
+  "sentence": "Kannst du die Datei ___?",
+  "answer": "herunterladen",
+  "explanation": {
+   "es": "herunterladen = descargar.",
+   "de": "herunterladen.",
+   "en": "download."
+  },
+  "translation": {
+   "es": "¿Puedes descargar el archivo?",
+   "en": "Can you download the file?"
+  },
+  "options": [
+   "herunterladen",
+   "runterlad",
+   "heruntergeladen"
+  ]
+ },
+ {
+  "id": "b1-02d809012e27",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Medien",
+  "sentence": "Ich habe mein ___ vergessen. Wie kann ich mich einloggen?",
+  "answer": "Passwort",
+  "explanation": {
+   "es": "das Passwort = la contraseña.",
+   "de": "Passwort.",
+   "en": "password."
+  },
+  "translation": {
+   "es": "Olvidé mi contraseña. ¿Cómo entro?",
+   "en": "I've forgotten my password. How can I log in?"
+  },
+  "options": [
+   "Passwort",
+   "Passport",
+   "Wortpass"
+  ]
+ },
+ {
+  "id": "b1-ce0e1e49e95f",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Medien",
+  "sentence": "In den ___ habe ich gehört, dass es morgen schneit.",
+  "answer": "Nachrichten",
+  "explanation": {
+   "es": "die Nachrichten = las noticias.",
+   "de": "die Nachrichten (TV).",
+   "en": "the news."
+  },
+  "translation": {
+   "es": "En las noticias oí que mañana nieva.",
+   "en": "I heard on the news that it's going to snow tomorrow."
+  },
+  "options": [
+   "Nachrichten",
+   "Neuigkeit",
+   "Nachricht"
+  ]
+ },
+ {
+  "id": "b1-5b02e74f29da",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Medien",
+  "sentence": "Ich bin gerade nicht erreichbar. Bitte hinterlassen Sie eine ___.",
+  "answer": "Nachricht",
+  "explanation": {
+   "es": "eine Nachricht hinterlassen = dejar un mensaje.",
+   "de": "Nachricht.",
+   "en": "message."
+  },
+  "translation": {
+   "es": "Ahora no estoy disponible. Deje un mensaje, por favor.",
+   "en": "I'm not available right now. Please leave a message."
+  }
+ },
+ {
+  "id": "b1-d724148efac7",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Umwelt",
+  "sentence": "Plastik gehört in den gelben ___.",
+  "answer": "Sack",
+  "explanation": {
+   "es": "der gelbe Sack = bolsa amarilla para envases.",
+   "de": "gelber Sack.",
+   "en": "yellow bag (packaging)."
+  },
+  "translation": {
+   "es": "El plástico va en la bolsa amarilla.",
+   "en": "Plastic goes in the yellow bag."
+  },
+  "options": [
+   "Sack",
+   "Sach",
+   "Satz"
+  ]
+ },
+ {
+  "id": "b1-2a2e452d8686",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Umwelt",
+  "sentence": "Wir sollten weniger Energie ___.",
+  "answer": "verbrauchen",
+  "explanation": {
+   "es": "verbrauchen = consumir.",
+   "de": "verbrauchen.",
+   "en": "consume."
+  },
+  "translation": {
+   "es": "Deberíamos consumir menos energía.",
+   "en": "We should use less energy."
+  },
+  "options": [
+   "verbrauchen",
+   "gebrauchen",
+   "brauchen nicht"
+  ]
+ },
+ {
+  "id": "b1-eb8189016373",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Umwelt",
+  "sentence": "Ich fahre mit dem Rad, das ist gut für die ___.",
+  "answer": "Umwelt",
+  "explanation": {
+   "es": "die Umwelt = el medio ambiente.",
+   "de": "Umwelt.",
+   "en": "environment."
+  },
+  "translation": {
+   "es": "Voy en bici, es bueno para el medio ambiente.",
+   "en": "I cycle, it's good for the environment."
+  },
+  "options": [
+   "Umwelt",
+   "Umgebung",
+   "Welt um"
+  ]
+ },
+ {
+  "id": "b1-3ba1175215ac",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Umwelt",
+  "sentence": "Viele junge Leute ___ für den Klimaschutz.",
+  "answer": "demonstrieren",
+  "explanation": {
+   "es": "demonstrieren = manifestarse.",
+   "de": "demonstrieren.",
+   "en": "demonstrate."
+  },
+  "translation": {
+   "es": "Muchos jóvenes se manifiestan por la protección del clima.",
+   "en": "Many young people demonstrate for climate protection."
+  },
+  "options": [
+   "demonstrieren",
+   "demonstriert",
+   "demonstrierten sich"
+  ]
+ },
+ {
+  "id": "b1-8c26d89f7faa",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Umwelt",
+  "sentence": "Leere Flaschen bringe ich zum ___. (contenedor de vidrio = Glas…)",
+  "answer": "Glascontainer",
+  "explanation": {
+   "es": "der Glascontainer.",
+   "de": "Glascontainer.",
+   "en": "bottle bank."
+  },
+  "translation": {
+   "es": "Llevo las botellas vacías al contenedor de vidrio.",
+   "en": "I take empty bottles to the bottle bank."
+  }
+ },
+ {
+  "id": "b1-08d84548faf5",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Meinungen",
+  "sentence": "Ich finde, ___ du recht hast.",
+  "answer": "dass",
+  "explanation": {
+   "es": "Ich finde, dass …",
+   "de": "Ich finde, dass.",
+   "en": "I think that."
+  },
+  "translation": {
+   "es": "Creo que tienes razón.",
+   "en": "I think you're right."
+  },
+  "options": [
+   "dass",
+   "das",
+   "ob"
+  ]
+ },
+ {
+  "id": "b1-91144dba1088",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Meinungen",
+  "sentence": "Da bin ich anderer ___.",
+  "answer": "Meinung",
+  "explanation": {
+   "es": "anderer Meinung sein = no estar de acuerdo.",
+   "de": "anderer Meinung.",
+   "en": "disagree."
+  },
+  "translation": {
+   "es": "En eso no estoy de acuerdo.",
+   "en": "I see that differently."
+  },
+  "options": [
+   "Meinung",
+   "Meinen",
+   "Mein"
+  ]
+ },
+ {
+  "id": "b1-d9b8690042e9",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Meinungen",
+  "sentence": "Es tut mir ___, dass ich zu spät bin.",
+  "answer": "leid",
+  "explanation": {
+   "es": "Es tut mir leid = lo siento.",
+   "de": "Es tut mir leid.",
+   "en": "I'm sorry."
+  },
+  "translation": {
+   "es": "Siento llegar tarde.",
+   "en": "I'm sorry I'm late."
+  },
+  "options": [
+   "leid",
+   "leicht",
+   "lieb"
+  ]
+ },
+ {
+  "id": "b1-2ad9b24dc677",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Meinungen",
+  "sentence": "Ich habe mich sehr ___ deine Nachricht gefreut.",
+  "answer": "über",
+  "explanation": {
+   "es": "sich freuen über (algo ya recibido).",
+   "de": "sich freuen über.",
+   "en": "be glad about."
+  },
+  "translation": {
+   "es": "Me alegré mucho de tu mensaje.",
+   "en": "I was very happy about your message."
+  },
+  "options": [
+   "über",
+   "auf",
+   "an"
+  ]
+ },
+ {
+  "id": "b1-541f1a1bd518",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Meinungen",
+  "sentence": "Ich ärgere mich ___ den Lärm.",
+  "answer": "über",
+  "explanation": {
+   "es": "sich ärgern über = enfadarse por.",
+   "de": "sich ärgern über.",
+   "en": "be annoyed about."
+  },
+  "translation": {
+   "es": "Me molesta el ruido.",
+   "en": "I'm annoyed about the noise."
+  },
+  "options": [
+   "über",
+   "auf",
+   "an"
+  ]
+ },
+ {
+  "id": "b1-796ba640c79c",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Meinungen",
+  "sentence": "Das ist mir ___. Mach, was du willst.",
+  "answer": "egal",
+  "explanation": {
+   "es": "Das ist mir egal = me da igual.",
+   "de": "egal.",
+   "en": "I don't care."
+  },
+  "translation": {
+   "es": "Me da igual. Haz lo que quieras.",
+   "en": "I don't mind. Do what you want."
+  },
+  "options": [
+   "egal",
+   "eben",
+   "eigen"
+  ]
+ },
+ {
+  "id": "b1-c4f503ded85a",
+  "level": "B1",
+  "kind": "order",
+  "topic": "Meinungen",
+  "sentence": "",
+  "answer": "Ich bin der Meinung, dass das richtig ist.",
+  "explanation": {
+   "es": "der Meinung sein, dass …",
+   "de": "der Meinung sein.",
+   "en": "be of the opinion."
+  },
+  "translation": {
+   "es": "Opino que eso es correcto.",
+   "en": "I'm of the opinion that this is right."
+  },
+  "options": [
+   "Ich",
+   "der Meinung",
+   "bin",
+   "dass",
+   "das richtig ist"
+  ]
+ },
+ {
+  "id": "b1-e7a010c7496b",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Briefe",
+  "sentence": "Sehr ___ Damen und Herren,",
+  "answer": "geehrte",
+  "explanation": {
+   "es": "Saludo formal: Sehr geehrte Damen und Herren.",
+   "de": "formell.",
+   "en": "formal greeting."
+  },
+  "translation": {
+   "es": "Estimados señores:",
+   "en": "Dear Sir or Madam,"
+  },
+  "options": [
+   "geehrte",
+   "geehrten",
+   "geehrter"
+  ]
+ },
+ {
+  "id": "b1-2e6ba221cc87",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Briefe",
+  "sentence": "Sehr geehrter ___ Müller,",
+  "answer": "Herr",
+  "explanation": {
+   "es": "Sehr geehrter Herr …",
+   "de": "Sehr geehrter Herr.",
+   "en": "Dear Mr."
+  },
+  "translation": {
+   "es": "Estimado señor Müller:",
+   "en": "Dear Mr Müller,"
+  },
+  "options": [
+   "Herr",
+   "Herrn",
+   "Herren"
+  ]
+ },
+ {
+  "id": "b1-8cd45f607d14",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Briefe",
+  "sentence": "Ich ___ mich auf Ihre Antwort.",
+  "answer": "freue",
+  "explanation": {
+   "es": "Despedida: Ich freue mich auf Ihre Antwort.",
+   "de": "Ich freue mich.",
+   "en": "I look forward."
+  },
+  "translation": {
+   "es": "Quedo a la espera de su respuesta.",
+   "en": "I look forward to your reply."
+  },
+  "options": [
+   "freue",
+   "freuen",
+   "freut"
+  ]
+ },
+ {
+  "id": "b1-67210d987295",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Briefe",
+  "sentence": "___ Grüße, Ana",
+  "answer": "Liebe",
+  "explanation": {
+   "es": "Despedida informal: Liebe Grüße.",
+   "de": "Liebe Grüße.",
+   "en": "Love."
+  },
+  "translation": {
+   "es": "Un abrazo, Ana",
+   "en": "Love, Ana"
+  },
+  "options": [
+   "Liebe",
+   "Lieber",
+   "Lieben"
+  ]
+ },
+ {
+  "id": "b1-80c29a5f8684",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Briefe",
+  "sentence": "Im ___ finden Sie meinen Lebenslauf.",
+  "answer": "Anhang",
+  "explanation": {
+   "es": "im Anhang = adjunto.",
+   "de": "im Anhang.",
+   "en": "attached."
+  },
+  "translation": {
+   "es": "Adjunto encontrará mi currículum.",
+   "en": "Please find my CV attached."
+  },
+  "options": [
+   "Anhang",
+   "Anfang",
+   "Hang"
+  ]
+ },
+ {
+  "id": "b1-361d8e1cb77a",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Briefe",
+  "sentence": "Vielen Dank ___ Ihre schnelle Antwort.",
+  "answer": "für",
+  "explanation": {
+   "es": "Danke für.",
+   "de": "Danke für.",
+   "en": "thanks for."
+  },
+  "translation": {
+   "es": "Muchas gracias por su rápida respuesta.",
+   "en": "Thank you for your quick reply."
+  }
  }
 ]

@@ -1,1201 +1,5 @@
 [
  {
-  "id": "b2-cae2e1f7c74f",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Nomen-Verb-Verbindungen",
-  "sentence": "Wir müssen eine Entscheidung ___.",
-  "answer": "treffen",
-  "explanation": {
-   "es": "eine Entscheidung treffen = tomar una decisión.",
-   "de": "Entscheidung treffen.",
-   "en": "make a decision."
-  },
-  "translation": {
-   "es": "Tenemos que tomar una decisión.",
-   "en": "We have to make a decision."
-  },
-  "options": [
-   "treffen",
-   "machen",
-   "tun"
-  ]
- },
- {
-  "id": "b2-358c7cbbf210",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Nomen-Verb-Verbindungen",
-  "sentence": "Darf ich Ihnen eine Frage ___?",
-  "answer": "stellen",
-  "explanation": {
-   "es": "eine Frage stellen = hacer una pregunta.",
-   "de": "Frage stellen.",
-   "en": "ask a question."
-  },
-  "translation": {
-   "es": "¿Puedo hacerle una pregunta?",
-   "en": "May I ask you a question?"
-  },
-  "options": [
-   "stellen",
-   "machen",
-   "fragen"
-  ]
- },
- {
-  "id": "b2-902171ba2694",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Nomen-Verb-Verbindungen",
-  "sentence": "Du musst auf deine Gesundheit Rücksicht ___.",
-  "answer": "nehmen",
-  "explanation": {
-   "es": "Rücksicht nehmen auf = tener en cuenta.",
-   "de": "Rücksicht nehmen.",
-   "en": "take into account."
-  },
-  "translation": {
-   "es": "Tienes que cuidar tu salud.",
-   "en": "You have to look after your health."
-  },
-  "options": [
-   "nehmen",
-   "geben",
-   "machen"
-  ]
- },
- {
-  "id": "b2-94d98417ee15",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Nomen-Verb-Verbindungen",
-  "sentence": "Die Ärztin hat mir einen guten Rat ___.",
-  "answer": "gegeben",
-  "explanation": {
-   "es": "einen Rat geben = dar un consejo.",
-   "de": "Rat geben.",
-   "en": "give advice."
-  },
-  "translation": {
-   "es": "La médica me dio un buen consejo.",
-   "en": "The doctor gave me some good advice."
-  },
-  "options": [
-   "gegeben",
-   "gemacht",
-   "gestellt"
-  ]
- },
- {
-  "id": "b2-40bc64e9dcdb",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Nomen-Verb-Verbindungen",
-  "sentence": "Ich habe mir große Mühe ___.",
-  "answer": "gegeben",
-  "explanation": {
-   "es": "sich Mühe geben = esforzarse.",
-   "de": "sich Mühe geben.",
-   "en": "make an effort."
-  },
-  "translation": {
-   "es": "Me esforcé mucho.",
-   "en": "I made a great effort."
-  },
-  "options": [
-   "gegeben",
-   "gemacht",
-   "genommen"
-  ]
- },
- {
-  "id": "b2-f11e9215cfb5",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Nomen-Verb-Verbindungen",
-  "sentence": "Die Regierung will Maßnahmen ___.",
-  "answer": "ergreifen",
-  "explanation": {
-   "es": "Maßnahmen ergreifen = tomar medidas.",
-   "de": "Maßnahmen ergreifen.",
-   "en": "take measures."
-  },
-  "translation": {
-   "es": "El gobierno quiere tomar medidas.",
-   "en": "The government wants to take measures."
-  },
-  "options": [
-   "ergreifen",
-   "greifen",
-   "fassen an"
-  ]
- },
- {
-  "id": "b2-eb62d69daabc",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Nomen-Verb-Verbindungen",
-  "sentence": "Das Projekt hat großen Einfluss ___ die Region.",
-  "answer": "auf",
-  "explanation": {
-   "es": "Einfluss auf = influencia en.",
-   "de": "Einfluss auf.",
-   "en": "influence on."
-  },
-  "translation": {
-   "es": "El proyecto tiene gran influencia en la región.",
-   "en": "The project has a big influence on the region."
-  },
-  "options": [
-   "auf",
-   "über",
-   "für"
-  ]
- },
- {
-  "id": "b2-7c7d7a5842ea",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Nomen-Verb-Verbindungen",
-  "sentence": "Kannst du mir einen Gefallen ___?",
-  "answer": "tun",
-  "explanation": {
-   "es": "einen Gefallen tun = hacer un favor.",
-   "de": "Gefallen tun.",
-   "en": "do a favour."
-  },
-  "translation": {
-   "es": "¿Me puedes hacer un favor?",
-   "en": "Can you do me a favour?"
-  },
-  "options": [
-   "tun",
-   "geben",
-   "machen dir"
-  ]
- },
- {
-  "id": "b2-12c19e3800bc",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Nomen-Verb-Verbindungen",
-  "sentence": "Wir haben den Vertrag zur Kenntnis ___.",
-  "answer": "genommen",
-  "explanation": {
-   "es": "zur Kenntnis nehmen = tomar nota.",
-   "de": "zur Kenntnis nehmen.",
-   "en": "take note of."
-  },
-  "translation": {
-   "es": "Hemos tomado nota del contrato.",
-   "en": "We have taken note of the contract."
-  },
-  "options": [
-   "genommen",
-   "gegeben",
-   "gebracht"
-  ]
- },
- {
-  "id": "b2-979c5629ae6c",
-  "level": "B2",
-  "kind": "gap",
-  "topic": "Nomen-Verb-Verbindungen",
-  "sentence": "Sie hat einen Antrag auf Elterngeld ___. (presentar: stellen)",
-  "answer": "gestellt",
-  "explanation": {
-   "es": "einen Antrag stellen.",
-   "de": "Antrag stellen.",
-   "en": "submit an application."
-  },
-  "translation": {
-   "es": "Presentó una solicitud de subsidio parental.",
-   "en": "She applied for parental allowance."
-  }
- },
- {
-  "id": "b2-436be06af7b4",
-  "level": "B2",
-  "kind": "gap",
-  "topic": "Nomen-Verb-Verbindungen",
-  "sentence": "Er hat sein Versprechen nicht ___. (cumplir: halten)",
-  "answer": "gehalten",
-  "explanation": {
-   "es": "ein Versprechen halten.",
-   "de": "Versprechen halten.",
-   "en": "keep a promise."
-  },
-  "translation": {
-   "es": "No cumplió su promesa.",
-   "en": "He didn't keep his promise."
-  }
- },
- {
-  "id": "b2-6d39543ad8d9",
-  "level": "B2",
-  "kind": "order",
-  "topic": "Nomen-Verb-Verbindungen",
-  "sentence": "",
-  "answer": "Ich möchte Ihre Hilfe in Anspruch nehmen.",
-  "explanation": {
-   "es": "in Anspruch nehmen = recurrir a.",
-   "de": "in Anspruch nehmen.",
-   "en": "make use of."
-  },
-  "translation": {
-   "es": "Quisiera recurrir a su ayuda.",
-   "en": "I would like to make use of your help."
-  },
-  "options": [
-   "in Anspruch",
-   "Ich möchte",
-   "Ihre Hilfe",
-   "nehmen"
-  ]
- },
- {
-  "id": "b2-03e9442ce02f",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Subjektive Modalverben",
-  "sentence": "Er ___ sehr reich sein. Das sagen alle.",
-  "answer": "soll",
-  "explanation": {
-   "es": "sollen = se dice que.",
-   "de": "sollen = man sagt.",
-   "en": "sollen = is said to."
-  },
-  "translation": {
-   "es": "Dicen que es muy rico.",
-   "en": "He's said to be very rich."
-  },
-  "options": [
-   "soll",
-   "muss",
-   "will"
-  ]
- },
- {
-  "id": "b2-fc84041d783c",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Subjektive Modalverben",
-  "sentence": "Das Licht ist an. Sie ___ zu Hause sein.",
-  "answer": "muss",
-  "explanation": {
-   "es": "müssen = seguramente (deducción).",
-   "de": "müssen = sicher.",
-   "en": "must (deduction)."
-  },
-  "translation": {
-   "es": "La luz está encendida. Tiene que estar en casa.",
-   "en": "The light is on. She must be at home."
-  },
-  "options": [
-   "muss",
-   "soll",
-   "will"
-  ]
- },
- {
-  "id": "b2-54653f575061",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Subjektive Modalverben",
-  "sentence": "Er ___ das Buch gelesen haben, aber ich glaube ihm nicht.",
-  "answer": "will",
-  "explanation": {
-   "es": "wollen = afirma (dudoso).",
-   "de": "wollen = behauptet selbst.",
-   "en": "wollen = claims to."
-  },
-  "translation": {
-   "es": "Dice que ha leído el libro, pero no le creo.",
-   "en": "He claims to have read the book, but I don't believe him."
-  },
-  "options": [
-   "will",
-   "soll",
-   "muss"
-  ]
- },
- {
-  "id": "b2-9f5b1633c24f",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Subjektive Modalverben",
-  "sentence": "Es ___ morgen regnen, aber sicher ist es nicht.",
-  "answer": "könnte",
-  "explanation": {
-   "es": "könnte = posibilidad.",
-   "de": "könnte = vielleicht.",
-   "en": "could (possibility)."
-  },
-  "translation": {
-   "es": "Podría llover mañana, pero no es seguro.",
-   "en": "It could rain tomorrow, but it isn't certain."
-  },
-  "options": [
-   "könnte",
-   "muss",
-   "will"
-  ]
- },
- {
-  "id": "b2-2d12d5fa2ad1",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Subjektive Modalverben",
-  "sentence": "Sie ___ etwa 40 Jahre alt sein.",
-  "answer": "dürfte",
-  "explanation": {
-   "es": "dürfte = probablemente.",
-   "de": "dürfte = wahrscheinlich.",
-   "en": "dürfte = probably."
-  },
-  "translation": {
-   "es": "Tendrá unos 40 años.",
-   "en": "She's probably about 40."
-  },
-  "options": [
-   "dürfte",
-   "darf",
-   "durfte"
-  ]
- },
- {
-  "id": "b2-52e2453ee877",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Konnektoren",
-  "sentence": "___ ich zu Hause bin, rufe ich dich an.",
-  "answer": "Sobald",
-  "explanation": {
-   "es": "sobald = en cuanto.",
-   "de": "sobald = direkt wenn.",
-   "en": "as soon as."
-  },
-  "translation": {
-   "es": "En cuanto llegue a casa, te llamo.",
-   "en": "As soon as I'm home, I'll call you."
-  },
-  "options": [
-   "Sobald",
-   "Solange",
-   "Sofern"
-  ]
- },
- {
-  "id": "b2-12a28dec3eae",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Konnektoren",
-  "sentence": "___ du Fieber hast, bleibst du im Bett.",
-  "answer": "Solange",
-  "explanation": {
-   "es": "solange = mientras (duración).",
-   "de": "solange = während der ganzen Zeit.",
-   "en": "as long as."
-  },
-  "translation": {
-   "es": "Mientras tengas fiebre, te quedas en la cama.",
-   "en": "As long as you have a fever, you stay in bed."
-  },
-  "options": [
-   "Solange",
-   "Sobald",
-   "Sodass"
-  ]
- },
- {
-  "id": "b2-555b3d676058",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Konnektoren",
-  "sentence": "___ nichts dazwischenkommt, sind wir um acht da.",
-  "answer": "Sofern",
-  "explanation": {
-   "es": "sofern = siempre que.",
-   "de": "sofern = falls.",
-   "en": "provided that."
-  },
-  "translation": {
-   "es": "Siempre que no pase nada, estaremos a las ocho.",
-   "en": "Provided nothing comes up, we'll be there at eight."
-  },
-  "options": [
-   "Sofern",
-   "Sobald",
-   "Seit"
-  ]
- },
- {
-  "id": "b2-1b8b9b41fd5a",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Konnektoren",
-  "sentence": "Er spricht so schnell, ___ ich ihn nicht verstehe.",
-  "answer": "dass",
-  "explanation": {
-   "es": "so … dass = tan … que.",
-   "de": "so … dass.",
-   "en": "so … that."
-  },
-  "translation": {
-   "es": "Habla tan rápido que no le entiendo.",
-   "en": "He speaks so fast that I don't understand him."
-  },
-  "options": [
-   "dass",
-   "damit",
-   "als"
-  ]
- },
- {
-  "id": "b2-5043540059af",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Konnektoren",
-  "sentence": "Das Essen war besser, ___ ich erwartet hatte.",
-  "answer": "als",
-  "explanation": {
-   "es": "Comparativo + als.",
-   "de": "Komparativ + als.",
-   "en": "Comparative + als."
-  },
-  "translation": {
-   "es": "La comida fue mejor de lo que esperaba.",
-   "en": "The food was better than I had expected."
-  },
-  "options": [
-   "als",
-   "wie",
-   "dass"
-  ]
- },
- {
-  "id": "b2-07c5bc63d4c9",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Konnektoren",
-  "sentence": "___ sie wenig Zeit hatte, half sie uns.",
-  "answer": "Obwohl",
-  "explanation": {
-   "es": "obwohl = aunque.",
-   "de": "obwohl.",
-   "en": "although."
-  },
-  "translation": {
-   "es": "Aunque tenía poco tiempo, nos ayudó.",
-   "en": "Although she had little time, she helped us."
-  },
-  "options": [
-   "Obwohl",
-   "Weil",
-   "Damit"
-  ]
- },
- {
-  "id": "b2-59a8a49aacdb",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Konnektoren",
-  "sentence": "Er arbeitet viel, ___ seine Frau sich um die Kinder kümmert.",
-  "answer": "während",
-  "explanation": {
-   "es": "während = mientras que (contraste).",
-   "de": "während = Gegensatz.",
-   "en": "whereas."
-  },
-  "translation": {
-   "es": "Él trabaja mucho, mientras que su mujer cuida a los niños.",
-   "en": "He works a lot, whereas his wife looks after the children."
-  },
-  "options": [
-   "während",
-   "nachdem",
-   "bevor"
-  ]
- },
- {
-  "id": "b2-6cbef9b43528",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Konnektoren",
-  "sentence": "Sie hat die Prüfung bestanden, ___ sie kaum gelernt hat.",
-  "answer": "obwohl",
-  "explanation": {
-   "es": "obwohl = aunque.",
-   "de": "obwohl.",
-   "en": "although."
-  },
-  "translation": {
-   "es": "Aprobó el examen aunque apenas estudió.",
-   "en": "She passed the exam although she hardly studied."
-  },
-  "options": [
-   "obwohl",
-   "weil",
-   "sodass"
-  ]
- },
- {
-  "id": "b2-ffd422701fd1",
-  "level": "B2",
-  "kind": "gap",
-  "topic": "Konnektoren",
-  "sentence": "___ du Hilfe brauchst, sag Bescheid. (falls)",
-  "answer": "Falls",
-  "explanation": {
-   "es": "falls/wenn = si.",
-   "de": "falls.",
-   "en": "if."
-  },
-  "translation": {
-   "es": "Si necesitas ayuda, avísame.",
-   "en": "If you need help, let me know."
-  },
-  "alternatives": [
-   "Wenn"
-  ]
- },
- {
-  "id": "b2-ee30ca6f4876",
-  "level": "B2",
-  "kind": "order",
-  "topic": "Konnektoren",
-  "sentence": "",
-  "answer": "Ich schreibe dir, sobald ich angekommen bin.",
-  "explanation": {
-   "es": "sobald + verbo al final.",
-   "de": "sobald + Verb am Ende.",
-   "en": "sobald + verb at the end."
-  },
-  "translation": {
-   "es": "Te escribo en cuanto llegue.",
-   "en": "I'll write to you as soon as I've arrived."
-  },
-  "options": [
-   "sobald",
-   "Ich schreibe dir",
-   "ich",
-   "angekommen bin"
-  ],
-  "alternatives": [
-   "Sobald ich angekommen bin, schreibe ich dir."
-  ]
- },
- {
-  "id": "b2-68ce8ad47afe",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Wortstellung",
-  "sentence": "Ich fahre ___ nach München.",
-  "answer": "morgen mit dem Zug",
-  "explanation": {
-   "es": "Orden: tiempo – modo – lugar (TeMoLo).",
-   "de": "Te-Ka-Mo-Lo: Zeit vor Art und Ort.",
-   "en": "Time – manner – place."
-  },
-  "translation": {
-   "es": "Mañana voy en tren a Múnich.",
-   "en": "I'm going to Munich by train tomorrow."
-  },
-  "options": [
-   "morgen mit dem Zug",
-   "mit dem Zug morgen",
-   "nach morgen dem Zug"
-  ]
- },
- {
-  "id": "b2-81c20fad284a",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Wortstellung",
-  "sentence": "Ich gebe ___.",
-  "answer": "es ihm",
-  "explanation": {
-   "es": "Pronombre acusativo antes de dativo.",
-   "de": "Pronomen: Akk. vor Dat.",
-   "en": "Pronouns: accusative before dative."
-  },
-  "translation": {
-   "es": "Se lo doy.",
-   "en": "I'll give it to him."
-  },
-  "options": [
-   "es ihm",
-   "ihm es",
-   "es zu ihm"
-  ]
- },
- {
-  "id": "b2-9cb177a57c63",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Wortstellung",
-  "sentence": "Ich habe ___ geschenkt.",
-  "answer": "meiner Mutter Blumen",
-  "explanation": {
-   "es": "Sustantivos: dativo antes de acusativo.",
-   "de": "Nomen: Dat. vor Akk.",
-   "en": "Nouns: dative before accusative."
-  },
-  "translation": {
-   "es": "Le regalé flores a mi madre.",
-   "en": "I gave my mother flowers."
-  },
-  "options": [
-   "meiner Mutter Blumen",
-   "Blumen meiner Mutter",
-   "Blumen zu meiner Mutter"
-  ]
- },
- {
-  "id": "b2-6258433f9476",
-  "level": "B2",
-  "kind": "order",
-  "topic": "Wortstellung",
-  "sentence": "",
-  "answer": "Wir sind gestern wegen des Regens im Haus geblieben.",
-  "explanation": {
-   "es": "Tiempo – causa – modo – lugar.",
-   "de": "Te-Ka-Mo-Lo.",
-   "en": "Time – cause – manner – place."
-  },
-  "translation": {
-   "es": "Ayer nos quedamos en casa por la lluvia.",
-   "en": "We stayed in the house yesterday because of the rain."
-  },
-  "options": [
-   "Wir",
-   "wegen des Regens",
-   "im Haus",
-   "gestern",
-   "geblieben",
-   "sind"
-  ],
-  "alternatives": [
-   "Gestern sind wir wegen des Regens im Haus geblieben."
-  ]
- },
- {
-  "id": "b2-1a657d5bdd13",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Wortschatz",
-  "sentence": "Die Studie ___, dass Schlaf wichtig ist.",
-  "answer": "zeigt",
-  "explanation": {
-   "es": "zeigen = mostrar.",
-   "de": "zeigen.",
-   "en": "show."
-  },
-  "translation": {
-   "es": "El estudio muestra que el sueño es importante.",
-   "en": "The study shows that sleep is important."
-  },
-  "options": [
-   "zeigt",
-   "zeichnet",
-   "zieht"
-  ]
- },
- {
-  "id": "b2-8194c4c075ab",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Wortschatz",
-  "sentence": "Die ___ des Medikaments sind Kopfschmerzen und Müdigkeit.",
-  "answer": "Nebenwirkungen",
-  "explanation": {
-   "es": "Nebenwirkungen = efectos secundarios.",
-   "de": "Nebenwirkungen.",
-   "en": "side effects."
-  },
-  "translation": {
-   "es": "Los efectos secundarios del medicamento son dolor de cabeza y cansancio.",
-   "en": "The side effects of the drug are headaches and tiredness."
-  },
-  "options": [
-   "Nebenwirkungen",
-   "Wirkungen neben",
-   "Nebensachen"
-  ]
- },
- {
-  "id": "b2-5b4342b722f7",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Wortschatz",
-  "sentence": "Er muss sich einer ___ unterziehen.",
-  "answer": "Operation",
-  "explanation": {
-   "es": "sich einer Operation unterziehen = someterse a una operación.",
-   "de": "Operation.",
-   "en": "undergo an operation."
-  },
-  "translation": {
-   "es": "Tiene que operarse.",
-   "en": "He has to undergo an operation."
-  },
-  "options": [
-   "Operation",
-   "Operierung",
-   "Opera"
-  ]
- },
- {
-  "id": "b2-febcee5f9a4b",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Wortschatz",
-  "sentence": "Die Forscher haben ein neues Verfahren ___.",
-  "answer": "entwickelt",
-  "explanation": {
-   "es": "entwickeln = desarrollar.",
-   "de": "entwickeln.",
-   "en": "develop."
-  },
-  "translation": {
-   "es": "Los investigadores desarrollaron un nuevo método.",
-   "en": "The researchers have developed a new method."
-  },
-  "options": [
-   "entwickelt",
-   "erwickelt",
-   "gewickelt"
-  ]
- },
- {
-  "id": "b2-228b1ce48bfb",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Wortschatz",
-  "sentence": "Laut ___ leben Frauen länger als Männer.",
-  "answer": "Statistik",
-  "explanation": {
-   "es": "die Statistik = la estadística.",
-   "de": "Statistik.",
-   "en": "statistics."
-  },
-  "translation": {
-   "es": "Según las estadísticas, las mujeres viven más que los hombres.",
-   "en": "According to statistics, women live longer than men."
-  },
-  "options": [
-   "Statistik",
-   "Statist",
-   "Statik"
-  ]
- },
- {
-  "id": "b2-0cf7ddd7502c",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Wortschatz",
-  "sentence": "Ich bin gegen Grippe ___.",
-  "answer": "geimpft",
-  "explanation": {
-   "es": "impfen = vacunar.",
-   "de": "geimpft.",
-   "en": "vaccinated."
-  },
-  "translation": {
-   "es": "Estoy vacunada contra la gripe.",
-   "en": "I'm vaccinated against flu."
-  },
-  "options": [
-   "geimpft",
-   "geimpfen",
-   "impft"
-  ]
- },
- {
-  "id": "b2-508b8074bc6f",
-  "level": "B2",
-  "kind": "gap",
-  "topic": "Wortschatz",
-  "sentence": "Rauchen ist ___ für die Gesundheit. (perjudicial: schädlich)",
-  "answer": "schädlich",
-  "explanation": {
-   "es": "schädlich = perjudicial.",
-   "de": "schädlich.",
-   "en": "harmful."
-  },
-  "translation": {
-   "es": "Fumar es perjudicial para la salud.",
-   "en": "Smoking is harmful to your health."
-  }
- },
- {
-  "id": "b2-d093b850fb9a",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Wirtschaft",
-  "sentence": "Die Preise sind ___ gestiegen.",
-  "answer": "deutlich",
-  "explanation": {
-   "es": "deutlich = claramente.",
-   "de": "deutlich = stark.",
-   "en": "significantly."
-  },
-  "translation": {
-   "es": "Los precios han subido notablemente.",
-   "en": "Prices have risen significantly."
-  },
-  "options": [
-   "deutlich",
-   "deutsch",
-   "deutend"
-  ]
- },
- {
-  "id": "b2-ca2995a4d2e9",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Wirtschaft",
-  "sentence": "Die ___ ist auf 5 % gesunken.",
-  "answer": "Arbeitslosigkeit",
-  "explanation": {
-   "es": "la tasa de desempleo.",
-   "de": "Arbeitslosigkeit.",
-   "en": "unemployment."
-  },
-  "translation": {
-   "es": "El desempleo bajó al 5 %.",
-   "en": "Unemployment has fallen to 5%."
-  },
-  "options": [
-   "Arbeitslosigkeit",
-   "Arbeitslose",
-   "Arbeitlosigkeit"
-  ]
- },
- {
-  "id": "b2-9b7b4dafdeb7",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Wirtschaft",
-  "sentence": "Das Unternehmen hat 200 Mitarbeiter ___.",
-  "answer": "entlassen",
-  "explanation": {
-   "es": "entlassen = despedir.",
-   "de": "entlassen.",
-   "en": "lay off."
-  },
-  "translation": {
-   "es": "La empresa despidió a 200 empleados.",
-   "en": "The company laid off 200 employees."
-  },
-  "options": [
-   "entlassen",
-   "verlassen",
-   "gelassen"
-  ]
- },
- {
-  "id": "b2-d923a60c30c5",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Wirtschaft",
-  "sentence": "Wir müssen die Kosten ___.",
-  "answer": "senken",
-  "explanation": {
-   "es": "senken (transitivo) = reducir.",
-   "de": "senken + Akk.",
-   "en": "reduce."
-  },
-  "translation": {
-   "es": "Tenemos que reducir los costes.",
-   "en": "We have to reduce costs."
-  },
-  "options": [
-   "senken",
-   "sinken",
-   "sanken"
-  ]
- },
- {
-  "id": "b2-4795728ae3fc",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Wirtschaft",
-  "sentence": "Die Kosten sind ___.",
-  "answer": "gesunken",
-  "explanation": {
-   "es": "sinken (intransitivo) → gesunken.",
-   "de": "sinken → gesunken.",
-   "en": "sinken → gesunken."
-  },
-  "translation": {
-   "es": "Los costes han bajado.",
-   "en": "Costs have fallen."
-  },
-  "options": [
-   "gesunken",
-   "gesenkt",
-   "gesinkt"
-  ]
- },
- {
-  "id": "b2-c9f73adfa800",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Wirtschaft",
-  "sentence": "Die Firma macht einen hohen ___.",
-  "answer": "Umsatz",
-  "explanation": {
-   "es": "der Umsatz = la facturación.",
-   "de": "Umsatz.",
-   "en": "turnover."
-  },
-  "translation": {
-   "es": "La empresa tiene una facturación alta.",
-   "en": "The company has a high turnover."
-  },
-  "options": [
-   "Umsatz",
-   "Umsetz",
-   "Aufsatz"
-  ]
- },
- {
-  "id": "b2-0088be791dd8",
-  "level": "B2",
-  "kind": "gap",
-  "topic": "Wirtschaft",
-  "sentence": "Wir haben ein ___ von 1.000 Euro für das Projekt. (presupuesto: Budget)",
-  "answer": "Budget",
-  "explanation": {
-   "es": "das Budget = el presupuesto.",
-   "de": "Budget.",
-   "en": "budget."
-  },
-  "translation": {
-   "es": "Tenemos un presupuesto de 1.000 euros para el proyecto.",
-   "en": "We have a budget of 1,000 euros for the project."
-  }
- },
- {
-  "id": "b2-8c853177c20e",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Diskutieren",
-  "sentence": "Da muss ich dir ___.",
-  "answer": "widersprechen",
-  "explanation": {
-   "es": "widersprechen = contradecir.",
-   "de": "widersprechen.",
-   "en": "contradict."
-  },
-  "translation": {
-   "es": "Ahí tengo que contradecirte.",
-   "en": "I have to disagree with you there."
-  },
-  "options": [
-   "widersprechen",
-   "versprechen",
-   "besprechen"
-  ]
- },
- {
-  "id": "b2-f8be77ec497d",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Diskutieren",
-  "sentence": "Einerseits ist es teuer, ___ spart man Zeit.",
-  "answer": "andererseits",
-  "explanation": {
-   "es": "einerseits … andererseits = por un lado … por otro.",
-   "de": "einerseits … andererseits.",
-   "en": "on the one hand … on the other."
-  },
-  "translation": {
-   "es": "Por un lado es caro, por otro se ahorra tiempo.",
-   "en": "On the one hand it's expensive, on the other you save time."
-  },
-  "options": [
-   "andererseits",
-   "anderseits",
-   "zweitens"
-  ]
- },
- {
-  "id": "b2-7de63993b789",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Diskutieren",
-  "sentence": "Ich stimme dir völlig ___.",
-  "answer": "zu",
-  "explanation": {
-   "es": "zustimmen = estar de acuerdo.",
-   "de": "zustimmen.",
-   "en": "agree."
-  },
-  "translation": {
-   "es": "Estoy totalmente de acuerdo contigo.",
-   "en": "I completely agree with you."
-  },
-  "options": [
-   "zu",
-   "bei",
-   "ein"
-  ]
- },
- {
-  "id": "b2-44fcae1ce8a9",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Diskutieren",
-  "sentence": "Das ist ein gutes ___, aber …",
-  "answer": "Argument",
-  "explanation": {
-   "es": "das Argument.",
-   "de": "Argument.",
-   "en": "argument."
-  },
-  "translation": {
-   "es": "Es un buen argumento, pero…",
-   "en": "That's a good argument, but…"
-  },
-  "options": [
-   "Argument",
-   "Argumentation",
-   "Argumentieren"
-  ]
- },
- {
-  "id": "b2-cad2b3f35474",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "Diskutieren",
-  "sentence": "___ man es genau nimmt, ist das falsch.",
-  "answer": "Wenn",
-  "explanation": {
-   "es": "Wenn man es genau nimmt = estrictamente hablando.",
-   "de": "Wenn man es genau nimmt.",
-   "en": "Strictly speaking."
-  },
-  "translation": {
-   "es": "Estrictamente hablando, eso es incorrecto.",
-   "en": "Strictly speaking, that's wrong."
-  },
-  "options": [
-   "Wenn",
-   "Ob",
-   "Als"
-  ]
- },
- {
-  "id": "b2-ff3b4c581a21",
-  "level": "B2",
-  "kind": "order",
-  "topic": "Diskutieren",
-  "sentence": "",
-  "answer": "Ich bin davon überzeugt, dass wir es schaffen.",
-  "explanation": {
-   "es": "überzeugt sein, dass …",
-   "de": "überzeugt davon.",
-   "en": "be convinced."
-  },
-  "translation": {
-   "es": "Estoy convencida de que lo lograremos.",
-   "en": "I'm convinced that we'll manage it."
-  },
-  "options": [
-   "Ich",
-   "davon überzeugt",
-   "bin",
-   "dass",
-   "wir es schaffen"
-  ]
- },
- {
-  "id": "b2-b7d19677d5b7",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "es",
-  "sentence": "___ gibt viele Gründe dafür.",
-  "answer": "Es",
-  "explanation": {
-   "es": "es gibt = hay.",
-   "de": "es gibt.",
-   "en": "there are."
-  },
-  "translation": {
-   "es": "Hay muchas razones para ello.",
-   "en": "There are many reasons for it."
-  },
-  "options": [
-   "Es",
-   "Er",
-   "Sie"
-  ]
- },
- {
-  "id": "b2-c159990e9ac0",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "es",
-  "sentence": "Ich finde ___ schade, dass du gehst.",
-  "answer": "es",
-  "explanation": {
-   "es": "es anticipa la oración con dass.",
-   "de": "es = Korrelat.",
-   "en": "es as placeholder."
-  },
-  "translation": {
-   "es": "Me da pena que te vayas.",
-   "en": "I think it's a pity you're leaving."
-  },
-  "options": [
-   "es",
-   "ihn",
-   "sie"
-  ]
- },
- {
-  "id": "b2-2bde7bf623f4",
-  "level": "B2",
-  "kind": "choice",
-  "topic": "es",
-  "sentence": "___ kamen viele Leute zum Fest.",
-  "answer": "Es",
-  "explanation": {
-   "es": "es en posición 1 como relleno.",
-   "de": "es auf Position 1 (Platzhalter).",
-   "en": "Placeholder es."
-  },
-  "translation": {
-   "es": "Vinieron muchas personas a la fiesta.",
-   "en": "Lots of people came to the party."
-  },
-  "options": [
-   "Es",
-   "Er",
-   "Sie"
-  ]
- },
- {
-  "id": "b2-2f7e2e5b60c1",
-  "level": "B2",
-  "kind": "gap",
-  "topic": "es",
-  "sentence": "Ich habe ___ eilig.",
-  "answer": "es",
-  "explanation": {
-   "es": "es eilig haben = tener prisa.",
-   "de": "es eilig haben.",
-   "en": "be in a hurry."
-  },
-  "translation": {
-   "es": "Tengo prisa.",
-   "en": "I'm in a hurry."
-  }
- },
- {
   "id": "b2-722d90434743",
   "level": "B2",
   "kind": "choice",
@@ -4112,5 +2916,1201 @@
   "alternatives": [
    "Gestern habe ich erfahren, dass sie umzieht."
   ]
+ },
+ {
+  "id": "b2-cae2e1f7c74f",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "Wir müssen eine Entscheidung ___.",
+  "answer": "treffen",
+  "explanation": {
+   "es": "eine Entscheidung treffen = tomar una decisión.",
+   "de": "Entscheidung treffen.",
+   "en": "make a decision."
+  },
+  "translation": {
+   "es": "Tenemos que tomar una decisión.",
+   "en": "We have to make a decision."
+  },
+  "options": [
+   "treffen",
+   "machen",
+   "tun"
+  ]
+ },
+ {
+  "id": "b2-358c7cbbf210",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "Darf ich Ihnen eine Frage ___?",
+  "answer": "stellen",
+  "explanation": {
+   "es": "eine Frage stellen = hacer una pregunta.",
+   "de": "Frage stellen.",
+   "en": "ask a question."
+  },
+  "translation": {
+   "es": "¿Puedo hacerle una pregunta?",
+   "en": "May I ask you a question?"
+  },
+  "options": [
+   "stellen",
+   "machen",
+   "fragen"
+  ]
+ },
+ {
+  "id": "b2-902171ba2694",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "Du musst auf deine Gesundheit Rücksicht ___.",
+  "answer": "nehmen",
+  "explanation": {
+   "es": "Rücksicht nehmen auf = tener en cuenta.",
+   "de": "Rücksicht nehmen.",
+   "en": "take into account."
+  },
+  "translation": {
+   "es": "Tienes que cuidar tu salud.",
+   "en": "You have to look after your health."
+  },
+  "options": [
+   "nehmen",
+   "geben",
+   "machen"
+  ]
+ },
+ {
+  "id": "b2-94d98417ee15",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "Die Ärztin hat mir einen guten Rat ___.",
+  "answer": "gegeben",
+  "explanation": {
+   "es": "einen Rat geben = dar un consejo.",
+   "de": "Rat geben.",
+   "en": "give advice."
+  },
+  "translation": {
+   "es": "La médica me dio un buen consejo.",
+   "en": "The doctor gave me some good advice."
+  },
+  "options": [
+   "gegeben",
+   "gemacht",
+   "gestellt"
+  ]
+ },
+ {
+  "id": "b2-40bc64e9dcdb",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "Ich habe mir große Mühe ___.",
+  "answer": "gegeben",
+  "explanation": {
+   "es": "sich Mühe geben = esforzarse.",
+   "de": "sich Mühe geben.",
+   "en": "make an effort."
+  },
+  "translation": {
+   "es": "Me esforcé mucho.",
+   "en": "I made a great effort."
+  },
+  "options": [
+   "gegeben",
+   "gemacht",
+   "genommen"
+  ]
+ },
+ {
+  "id": "b2-f11e9215cfb5",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "Die Regierung will Maßnahmen ___.",
+  "answer": "ergreifen",
+  "explanation": {
+   "es": "Maßnahmen ergreifen = tomar medidas.",
+   "de": "Maßnahmen ergreifen.",
+   "en": "take measures."
+  },
+  "translation": {
+   "es": "El gobierno quiere tomar medidas.",
+   "en": "The government wants to take measures."
+  },
+  "options": [
+   "ergreifen",
+   "greifen",
+   "fassen an"
+  ]
+ },
+ {
+  "id": "b2-eb62d69daabc",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "Das Projekt hat großen Einfluss ___ die Region.",
+  "answer": "auf",
+  "explanation": {
+   "es": "Einfluss auf = influencia en.",
+   "de": "Einfluss auf.",
+   "en": "influence on."
+  },
+  "translation": {
+   "es": "El proyecto tiene gran influencia en la región.",
+   "en": "The project has a big influence on the region."
+  },
+  "options": [
+   "auf",
+   "über",
+   "für"
+  ]
+ },
+ {
+  "id": "b2-7c7d7a5842ea",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "Kannst du mir einen Gefallen ___?",
+  "answer": "tun",
+  "explanation": {
+   "es": "einen Gefallen tun = hacer un favor.",
+   "de": "Gefallen tun.",
+   "en": "do a favour."
+  },
+  "translation": {
+   "es": "¿Me puedes hacer un favor?",
+   "en": "Can you do me a favour?"
+  },
+  "options": [
+   "tun",
+   "geben",
+   "machen dir"
+  ]
+ },
+ {
+  "id": "b2-12c19e3800bc",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "Wir haben den Vertrag zur Kenntnis ___.",
+  "answer": "genommen",
+  "explanation": {
+   "es": "zur Kenntnis nehmen = tomar nota.",
+   "de": "zur Kenntnis nehmen.",
+   "en": "take note of."
+  },
+  "translation": {
+   "es": "Hemos tomado nota del contrato.",
+   "en": "We have taken note of the contract."
+  },
+  "options": [
+   "genommen",
+   "gegeben",
+   "gebracht"
+  ]
+ },
+ {
+  "id": "b2-979c5629ae6c",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "Sie hat einen Antrag auf Elterngeld ___. (presentar: stellen)",
+  "answer": "gestellt",
+  "explanation": {
+   "es": "einen Antrag stellen.",
+   "de": "Antrag stellen.",
+   "en": "submit an application."
+  },
+  "translation": {
+   "es": "Presentó una solicitud de subsidio parental.",
+   "en": "She applied for parental allowance."
+  }
+ },
+ {
+  "id": "b2-436be06af7b4",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "Er hat sein Versprechen nicht ___. (cumplir: halten)",
+  "answer": "gehalten",
+  "explanation": {
+   "es": "ein Versprechen halten.",
+   "de": "Versprechen halten.",
+   "en": "keep a promise."
+  },
+  "translation": {
+   "es": "No cumplió su promesa.",
+   "en": "He didn't keep his promise."
+  }
+ },
+ {
+  "id": "b2-6d39543ad8d9",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "",
+  "answer": "Ich möchte Ihre Hilfe in Anspruch nehmen.",
+  "explanation": {
+   "es": "in Anspruch nehmen = recurrir a.",
+   "de": "in Anspruch nehmen.",
+   "en": "make use of."
+  },
+  "translation": {
+   "es": "Quisiera recurrir a su ayuda.",
+   "en": "I would like to make use of your help."
+  },
+  "options": [
+   "in Anspruch",
+   "Ich möchte",
+   "Ihre Hilfe",
+   "nehmen"
+  ]
+ },
+ {
+  "id": "b2-03e9442ce02f",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Subjektive Modalverben",
+  "sentence": "Er ___ sehr reich sein. Das sagen alle.",
+  "answer": "soll",
+  "explanation": {
+   "es": "sollen = se dice que.",
+   "de": "sollen = man sagt.",
+   "en": "sollen = is said to."
+  },
+  "translation": {
+   "es": "Dicen que es muy rico.",
+   "en": "He's said to be very rich."
+  },
+  "options": [
+   "soll",
+   "muss",
+   "will"
+  ]
+ },
+ {
+  "id": "b2-fc84041d783c",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Subjektive Modalverben",
+  "sentence": "Das Licht ist an. Sie ___ zu Hause sein.",
+  "answer": "muss",
+  "explanation": {
+   "es": "müssen = seguramente (deducción).",
+   "de": "müssen = sicher.",
+   "en": "must (deduction)."
+  },
+  "translation": {
+   "es": "La luz está encendida. Tiene que estar en casa.",
+   "en": "The light is on. She must be at home."
+  },
+  "options": [
+   "muss",
+   "soll",
+   "will"
+  ]
+ },
+ {
+  "id": "b2-54653f575061",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Subjektive Modalverben",
+  "sentence": "Er ___ das Buch gelesen haben, aber ich glaube ihm nicht.",
+  "answer": "will",
+  "explanation": {
+   "es": "wollen = afirma (dudoso).",
+   "de": "wollen = behauptet selbst.",
+   "en": "wollen = claims to."
+  },
+  "translation": {
+   "es": "Dice que ha leído el libro, pero no le creo.",
+   "en": "He claims to have read the book, but I don't believe him."
+  },
+  "options": [
+   "will",
+   "soll",
+   "muss"
+  ]
+ },
+ {
+  "id": "b2-9f5b1633c24f",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Subjektive Modalverben",
+  "sentence": "Es ___ morgen regnen, aber sicher ist es nicht.",
+  "answer": "könnte",
+  "explanation": {
+   "es": "könnte = posibilidad.",
+   "de": "könnte = vielleicht.",
+   "en": "could (possibility)."
+  },
+  "translation": {
+   "es": "Podría llover mañana, pero no es seguro.",
+   "en": "It could rain tomorrow, but it isn't certain."
+  },
+  "options": [
+   "könnte",
+   "muss",
+   "will"
+  ]
+ },
+ {
+  "id": "b2-2d12d5fa2ad1",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Subjektive Modalverben",
+  "sentence": "Sie ___ etwa 40 Jahre alt sein.",
+  "answer": "dürfte",
+  "explanation": {
+   "es": "dürfte = probablemente.",
+   "de": "dürfte = wahrscheinlich.",
+   "en": "dürfte = probably."
+  },
+  "translation": {
+   "es": "Tendrá unos 40 años.",
+   "en": "She's probably about 40."
+  },
+  "options": [
+   "dürfte",
+   "darf",
+   "durfte"
+  ]
+ },
+ {
+  "id": "b2-52e2453ee877",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "___ ich zu Hause bin, rufe ich dich an.",
+  "answer": "Sobald",
+  "explanation": {
+   "es": "sobald = en cuanto.",
+   "de": "sobald = direkt wenn.",
+   "en": "as soon as."
+  },
+  "translation": {
+   "es": "En cuanto llegue a casa, te llamo.",
+   "en": "As soon as I'm home, I'll call you."
+  },
+  "options": [
+   "Sobald",
+   "Solange",
+   "Sofern"
+  ]
+ },
+ {
+  "id": "b2-12a28dec3eae",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "___ du Fieber hast, bleibst du im Bett.",
+  "answer": "Solange",
+  "explanation": {
+   "es": "solange = mientras (duración).",
+   "de": "solange = während der ganzen Zeit.",
+   "en": "as long as."
+  },
+  "translation": {
+   "es": "Mientras tengas fiebre, te quedas en la cama.",
+   "en": "As long as you have a fever, you stay in bed."
+  },
+  "options": [
+   "Solange",
+   "Sobald",
+   "Sodass"
+  ]
+ },
+ {
+  "id": "b2-555b3d676058",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "___ nichts dazwischenkommt, sind wir um acht da.",
+  "answer": "Sofern",
+  "explanation": {
+   "es": "sofern = siempre que.",
+   "de": "sofern = falls.",
+   "en": "provided that."
+  },
+  "translation": {
+   "es": "Siempre que no pase nada, estaremos a las ocho.",
+   "en": "Provided nothing comes up, we'll be there at eight."
+  },
+  "options": [
+   "Sofern",
+   "Sobald",
+   "Seit"
+  ]
+ },
+ {
+  "id": "b2-1b8b9b41fd5a",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Er spricht so schnell, ___ ich ihn nicht verstehe.",
+  "answer": "dass",
+  "explanation": {
+   "es": "so … dass = tan … que.",
+   "de": "so … dass.",
+   "en": "so … that."
+  },
+  "translation": {
+   "es": "Habla tan rápido que no le entiendo.",
+   "en": "He speaks so fast that I don't understand him."
+  },
+  "options": [
+   "dass",
+   "damit",
+   "als"
+  ]
+ },
+ {
+  "id": "b2-5043540059af",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Das Essen war besser, ___ ich erwartet hatte.",
+  "answer": "als",
+  "explanation": {
+   "es": "Comparativo + als.",
+   "de": "Komparativ + als.",
+   "en": "Comparative + als."
+  },
+  "translation": {
+   "es": "La comida fue mejor de lo que esperaba.",
+   "en": "The food was better than I had expected."
+  },
+  "options": [
+   "als",
+   "wie",
+   "dass"
+  ]
+ },
+ {
+  "id": "b2-07c5bc63d4c9",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "___ sie wenig Zeit hatte, half sie uns.",
+  "answer": "Obwohl",
+  "explanation": {
+   "es": "obwohl = aunque.",
+   "de": "obwohl.",
+   "en": "although."
+  },
+  "translation": {
+   "es": "Aunque tenía poco tiempo, nos ayudó.",
+   "en": "Although she had little time, she helped us."
+  },
+  "options": [
+   "Obwohl",
+   "Weil",
+   "Damit"
+  ]
+ },
+ {
+  "id": "b2-59a8a49aacdb",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Er arbeitet viel, ___ seine Frau sich um die Kinder kümmert.",
+  "answer": "während",
+  "explanation": {
+   "es": "während = mientras que (contraste).",
+   "de": "während = Gegensatz.",
+   "en": "whereas."
+  },
+  "translation": {
+   "es": "Él trabaja mucho, mientras que su mujer cuida a los niños.",
+   "en": "He works a lot, whereas his wife looks after the children."
+  },
+  "options": [
+   "während",
+   "nachdem",
+   "bevor"
+  ]
+ },
+ {
+  "id": "b2-6cbef9b43528",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Sie hat die Prüfung bestanden, ___ sie kaum gelernt hat.",
+  "answer": "obwohl",
+  "explanation": {
+   "es": "obwohl = aunque.",
+   "de": "obwohl.",
+   "en": "although."
+  },
+  "translation": {
+   "es": "Aprobó el examen aunque apenas estudió.",
+   "en": "She passed the exam although she hardly studied."
+  },
+  "options": [
+   "obwohl",
+   "weil",
+   "sodass"
+  ]
+ },
+ {
+  "id": "b2-ffd422701fd1",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Konnektoren",
+  "sentence": "___ du Hilfe brauchst, sag Bescheid. (falls)",
+  "answer": "Falls",
+  "explanation": {
+   "es": "falls/wenn = si.",
+   "de": "falls.",
+   "en": "if."
+  },
+  "translation": {
+   "es": "Si necesitas ayuda, avísame.",
+   "en": "If you need help, let me know."
+  },
+  "alternatives": [
+   "Wenn"
+  ]
+ },
+ {
+  "id": "b2-ee30ca6f4876",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Konnektoren",
+  "sentence": "",
+  "answer": "Ich schreibe dir, sobald ich angekommen bin.",
+  "explanation": {
+   "es": "sobald + verbo al final.",
+   "de": "sobald + Verb am Ende.",
+   "en": "sobald + verb at the end."
+  },
+  "translation": {
+   "es": "Te escribo en cuanto llegue.",
+   "en": "I'll write to you as soon as I've arrived."
+  },
+  "options": [
+   "sobald",
+   "Ich schreibe dir",
+   "ich",
+   "angekommen bin"
+  ],
+  "alternatives": [
+   "Sobald ich angekommen bin, schreibe ich dir."
+  ]
+ },
+ {
+  "id": "b2-68ce8ad47afe",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortstellung",
+  "sentence": "Ich fahre ___ nach München.",
+  "answer": "morgen mit dem Zug",
+  "explanation": {
+   "es": "Orden: tiempo – modo – lugar (TeMoLo).",
+   "de": "Te-Ka-Mo-Lo: Zeit vor Art und Ort.",
+   "en": "Time – manner – place."
+  },
+  "translation": {
+   "es": "Mañana voy en tren a Múnich.",
+   "en": "I'm going to Munich by train tomorrow."
+  },
+  "options": [
+   "morgen mit dem Zug",
+   "mit dem Zug morgen",
+   "nach morgen dem Zug"
+  ]
+ },
+ {
+  "id": "b2-81c20fad284a",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortstellung",
+  "sentence": "Ich gebe ___.",
+  "answer": "es ihm",
+  "explanation": {
+   "es": "Pronombre acusativo antes de dativo.",
+   "de": "Pronomen: Akk. vor Dat.",
+   "en": "Pronouns: accusative before dative."
+  },
+  "translation": {
+   "es": "Se lo doy.",
+   "en": "I'll give it to him."
+  },
+  "options": [
+   "es ihm",
+   "ihm es",
+   "es zu ihm"
+  ]
+ },
+ {
+  "id": "b2-9cb177a57c63",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortstellung",
+  "sentence": "Ich habe ___ geschenkt.",
+  "answer": "meiner Mutter Blumen",
+  "explanation": {
+   "es": "Sustantivos: dativo antes de acusativo.",
+   "de": "Nomen: Dat. vor Akk.",
+   "en": "Nouns: dative before accusative."
+  },
+  "translation": {
+   "es": "Le regalé flores a mi madre.",
+   "en": "I gave my mother flowers."
+  },
+  "options": [
+   "meiner Mutter Blumen",
+   "Blumen meiner Mutter",
+   "Blumen zu meiner Mutter"
+  ]
+ },
+ {
+  "id": "b2-6258433f9476",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Wortstellung",
+  "sentence": "",
+  "answer": "Wir sind gestern wegen des Regens im Haus geblieben.",
+  "explanation": {
+   "es": "Tiempo – causa – modo – lugar.",
+   "de": "Te-Ka-Mo-Lo.",
+   "en": "Time – cause – manner – place."
+  },
+  "translation": {
+   "es": "Ayer nos quedamos en casa por la lluvia.",
+   "en": "We stayed in the house yesterday because of the rain."
+  },
+  "options": [
+   "Wir",
+   "wegen des Regens",
+   "im Haus",
+   "gestern",
+   "geblieben",
+   "sind"
+  ],
+  "alternatives": [
+   "Gestern sind wir wegen des Regens im Haus geblieben."
+  ]
+ },
+ {
+  "id": "b2-1a657d5bdd13",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz",
+  "sentence": "Die Studie ___, dass Schlaf wichtig ist.",
+  "answer": "zeigt",
+  "explanation": {
+   "es": "zeigen = mostrar.",
+   "de": "zeigen.",
+   "en": "show."
+  },
+  "translation": {
+   "es": "El estudio muestra que el sueño es importante.",
+   "en": "The study shows that sleep is important."
+  },
+  "options": [
+   "zeigt",
+   "zeichnet",
+   "zieht"
+  ]
+ },
+ {
+  "id": "b2-8194c4c075ab",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz",
+  "sentence": "Die ___ des Medikaments sind Kopfschmerzen und Müdigkeit.",
+  "answer": "Nebenwirkungen",
+  "explanation": {
+   "es": "Nebenwirkungen = efectos secundarios.",
+   "de": "Nebenwirkungen.",
+   "en": "side effects."
+  },
+  "translation": {
+   "es": "Los efectos secundarios del medicamento son dolor de cabeza y cansancio.",
+   "en": "The side effects of the drug are headaches and tiredness."
+  },
+  "options": [
+   "Nebenwirkungen",
+   "Wirkungen neben",
+   "Nebensachen"
+  ]
+ },
+ {
+  "id": "b2-5b4342b722f7",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz",
+  "sentence": "Er muss sich einer ___ unterziehen.",
+  "answer": "Operation",
+  "explanation": {
+   "es": "sich einer Operation unterziehen = someterse a una operación.",
+   "de": "Operation.",
+   "en": "undergo an operation."
+  },
+  "translation": {
+   "es": "Tiene que operarse.",
+   "en": "He has to undergo an operation."
+  },
+  "options": [
+   "Operation",
+   "Operierung",
+   "Opera"
+  ]
+ },
+ {
+  "id": "b2-febcee5f9a4b",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz",
+  "sentence": "Die Forscher haben ein neues Verfahren ___.",
+  "answer": "entwickelt",
+  "explanation": {
+   "es": "entwickeln = desarrollar.",
+   "de": "entwickeln.",
+   "en": "develop."
+  },
+  "translation": {
+   "es": "Los investigadores desarrollaron un nuevo método.",
+   "en": "The researchers have developed a new method."
+  },
+  "options": [
+   "entwickelt",
+   "erwickelt",
+   "gewickelt"
+  ]
+ },
+ {
+  "id": "b2-228b1ce48bfb",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz",
+  "sentence": "Laut ___ leben Frauen länger als Männer.",
+  "answer": "Statistik",
+  "explanation": {
+   "es": "die Statistik = la estadística.",
+   "de": "Statistik.",
+   "en": "statistics."
+  },
+  "translation": {
+   "es": "Según las estadísticas, las mujeres viven más que los hombres.",
+   "en": "According to statistics, women live longer than men."
+  },
+  "options": [
+   "Statistik",
+   "Statist",
+   "Statik"
+  ]
+ },
+ {
+  "id": "b2-0cf7ddd7502c",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz",
+  "sentence": "Ich bin gegen Grippe ___.",
+  "answer": "geimpft",
+  "explanation": {
+   "es": "impfen = vacunar.",
+   "de": "geimpft.",
+   "en": "vaccinated."
+  },
+  "translation": {
+   "es": "Estoy vacunada contra la gripe.",
+   "en": "I'm vaccinated against flu."
+  },
+  "options": [
+   "geimpft",
+   "geimpfen",
+   "impft"
+  ]
+ },
+ {
+  "id": "b2-508b8074bc6f",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Wortschatz",
+  "sentence": "Rauchen ist ___ für die Gesundheit. (perjudicial: schädlich)",
+  "answer": "schädlich",
+  "explanation": {
+   "es": "schädlich = perjudicial.",
+   "de": "schädlich.",
+   "en": "harmful."
+  },
+  "translation": {
+   "es": "Fumar es perjudicial para la salud.",
+   "en": "Smoking is harmful to your health."
+  }
+ },
+ {
+  "id": "b2-d093b850fb9a",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wirtschaft",
+  "sentence": "Die Preise sind ___ gestiegen.",
+  "answer": "deutlich",
+  "explanation": {
+   "es": "deutlich = claramente.",
+   "de": "deutlich = stark.",
+   "en": "significantly."
+  },
+  "translation": {
+   "es": "Los precios han subido notablemente.",
+   "en": "Prices have risen significantly."
+  },
+  "options": [
+   "deutlich",
+   "deutsch",
+   "deutend"
+  ]
+ },
+ {
+  "id": "b2-ca2995a4d2e9",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wirtschaft",
+  "sentence": "Die ___ ist auf 5 % gesunken.",
+  "answer": "Arbeitslosigkeit",
+  "explanation": {
+   "es": "la tasa de desempleo.",
+   "de": "Arbeitslosigkeit.",
+   "en": "unemployment."
+  },
+  "translation": {
+   "es": "El desempleo bajó al 5 %.",
+   "en": "Unemployment has fallen to 5%."
+  },
+  "options": [
+   "Arbeitslosigkeit",
+   "Arbeitslose",
+   "Arbeitlosigkeit"
+  ]
+ },
+ {
+  "id": "b2-9b7b4dafdeb7",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wirtschaft",
+  "sentence": "Das Unternehmen hat 200 Mitarbeiter ___.",
+  "answer": "entlassen",
+  "explanation": {
+   "es": "entlassen = despedir.",
+   "de": "entlassen.",
+   "en": "lay off."
+  },
+  "translation": {
+   "es": "La empresa despidió a 200 empleados.",
+   "en": "The company laid off 200 employees."
+  },
+  "options": [
+   "entlassen",
+   "verlassen",
+   "gelassen"
+  ]
+ },
+ {
+  "id": "b2-d923a60c30c5",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wirtschaft",
+  "sentence": "Wir müssen die Kosten ___.",
+  "answer": "senken",
+  "explanation": {
+   "es": "senken (transitivo) = reducir.",
+   "de": "senken + Akk.",
+   "en": "reduce."
+  },
+  "translation": {
+   "es": "Tenemos que reducir los costes.",
+   "en": "We have to reduce costs."
+  },
+  "options": [
+   "senken",
+   "sinken",
+   "sanken"
+  ]
+ },
+ {
+  "id": "b2-4795728ae3fc",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wirtschaft",
+  "sentence": "Die Kosten sind ___.",
+  "answer": "gesunken",
+  "explanation": {
+   "es": "sinken (intransitivo) → gesunken.",
+   "de": "sinken → gesunken.",
+   "en": "sinken → gesunken."
+  },
+  "translation": {
+   "es": "Los costes han bajado.",
+   "en": "Costs have fallen."
+  },
+  "options": [
+   "gesunken",
+   "gesenkt",
+   "gesinkt"
+  ]
+ },
+ {
+  "id": "b2-c9f73adfa800",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wirtschaft",
+  "sentence": "Die Firma macht einen hohen ___.",
+  "answer": "Umsatz",
+  "explanation": {
+   "es": "der Umsatz = la facturación.",
+   "de": "Umsatz.",
+   "en": "turnover."
+  },
+  "translation": {
+   "es": "La empresa tiene una facturación alta.",
+   "en": "The company has a high turnover."
+  },
+  "options": [
+   "Umsatz",
+   "Umsetz",
+   "Aufsatz"
+  ]
+ },
+ {
+  "id": "b2-0088be791dd8",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Wirtschaft",
+  "sentence": "Wir haben ein ___ von 1.000 Euro für das Projekt. (presupuesto: Budget)",
+  "answer": "Budget",
+  "explanation": {
+   "es": "das Budget = el presupuesto.",
+   "de": "Budget.",
+   "en": "budget."
+  },
+  "translation": {
+   "es": "Tenemos un presupuesto de 1.000 euros para el proyecto.",
+   "en": "We have a budget of 1,000 euros for the project."
+  }
+ },
+ {
+  "id": "b2-8c853177c20e",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Diskutieren",
+  "sentence": "Da muss ich dir ___.",
+  "answer": "widersprechen",
+  "explanation": {
+   "es": "widersprechen = contradecir.",
+   "de": "widersprechen.",
+   "en": "contradict."
+  },
+  "translation": {
+   "es": "Ahí tengo que contradecirte.",
+   "en": "I have to disagree with you there."
+  },
+  "options": [
+   "widersprechen",
+   "versprechen",
+   "besprechen"
+  ]
+ },
+ {
+  "id": "b2-f8be77ec497d",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Diskutieren",
+  "sentence": "Einerseits ist es teuer, ___ spart man Zeit.",
+  "answer": "andererseits",
+  "explanation": {
+   "es": "einerseits … andererseits = por un lado … por otro.",
+   "de": "einerseits … andererseits.",
+   "en": "on the one hand … on the other."
+  },
+  "translation": {
+   "es": "Por un lado es caro, por otro se ahorra tiempo.",
+   "en": "On the one hand it's expensive, on the other you save time."
+  },
+  "options": [
+   "andererseits",
+   "anderseits",
+   "zweitens"
+  ]
+ },
+ {
+  "id": "b2-7de63993b789",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Diskutieren",
+  "sentence": "Ich stimme dir völlig ___.",
+  "answer": "zu",
+  "explanation": {
+   "es": "zustimmen = estar de acuerdo.",
+   "de": "zustimmen.",
+   "en": "agree."
+  },
+  "translation": {
+   "es": "Estoy totalmente de acuerdo contigo.",
+   "en": "I completely agree with you."
+  },
+  "options": [
+   "zu",
+   "bei",
+   "ein"
+  ]
+ },
+ {
+  "id": "b2-44fcae1ce8a9",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Diskutieren",
+  "sentence": "Das ist ein gutes ___, aber …",
+  "answer": "Argument",
+  "explanation": {
+   "es": "das Argument.",
+   "de": "Argument.",
+   "en": "argument."
+  },
+  "translation": {
+   "es": "Es un buen argumento, pero…",
+   "en": "That's a good argument, but…"
+  },
+  "options": [
+   "Argument",
+   "Argumentation",
+   "Argumentieren"
+  ]
+ },
+ {
+  "id": "b2-cad2b3f35474",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Diskutieren",
+  "sentence": "___ man es genau nimmt, ist das falsch.",
+  "answer": "Wenn",
+  "explanation": {
+   "es": "Wenn man es genau nimmt = estrictamente hablando.",
+   "de": "Wenn man es genau nimmt.",
+   "en": "Strictly speaking."
+  },
+  "translation": {
+   "es": "Estrictamente hablando, eso es incorrecto.",
+   "en": "Strictly speaking, that's wrong."
+  },
+  "options": [
+   "Wenn",
+   "Ob",
+   "Als"
+  ]
+ },
+ {
+  "id": "b2-ff3b4c581a21",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Diskutieren",
+  "sentence": "",
+  "answer": "Ich bin davon überzeugt, dass wir es schaffen.",
+  "explanation": {
+   "es": "überzeugt sein, dass …",
+   "de": "überzeugt davon.",
+   "en": "be convinced."
+  },
+  "translation": {
+   "es": "Estoy convencida de que lo lograremos.",
+   "en": "I'm convinced that we'll manage it."
+  },
+  "options": [
+   "Ich",
+   "davon überzeugt",
+   "bin",
+   "dass",
+   "wir es schaffen"
+  ]
+ },
+ {
+  "id": "b2-b7d19677d5b7",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "es",
+  "sentence": "___ gibt viele Gründe dafür.",
+  "answer": "Es",
+  "explanation": {
+   "es": "es gibt = hay.",
+   "de": "es gibt.",
+   "en": "there are."
+  },
+  "translation": {
+   "es": "Hay muchas razones para ello.",
+   "en": "There are many reasons for it."
+  },
+  "options": [
+   "Es",
+   "Er",
+   "Sie"
+  ]
+ },
+ {
+  "id": "b2-c159990e9ac0",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "es",
+  "sentence": "Ich finde ___ schade, dass du gehst.",
+  "answer": "es",
+  "explanation": {
+   "es": "es anticipa la oración con dass.",
+   "de": "es = Korrelat.",
+   "en": "es as placeholder."
+  },
+  "translation": {
+   "es": "Me da pena que te vayas.",
+   "en": "I think it's a pity you're leaving."
+  },
+  "options": [
+   "es",
+   "ihn",
+   "sie"
+  ]
+ },
+ {
+  "id": "b2-2bde7bf623f4",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "es",
+  "sentence": "___ kamen viele Leute zum Fest.",
+  "answer": "Es",
+  "explanation": {
+   "es": "es en posición 1 como relleno.",
+   "de": "es auf Position 1 (Platzhalter).",
+   "en": "Placeholder es."
+  },
+  "translation": {
+   "es": "Vinieron muchas personas a la fiesta.",
+   "en": "Lots of people came to the party."
+  },
+  "options": [
+   "Es",
+   "Er",
+   "Sie"
+  ]
+ },
+ {
+  "id": "b2-2f7e2e5b60c1",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "es",
+  "sentence": "Ich habe ___ eilig.",
+  "answer": "es",
+  "explanation": {
+   "es": "es eilig haben = tener prisa.",
+   "de": "es eilig haben.",
+   "en": "be in a hurry."
+  },
+  "translation": {
+   "es": "Tengo prisa.",
+   "en": "I'm in a hurry."
+  }
  }
 ]
