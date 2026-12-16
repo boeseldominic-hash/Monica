@@ -326,17 +326,20 @@ function PriceCard({
   );
 }
 
+// Schwebende Wörter nur im freien Rand neben dem Inhalt (max-w-6xl = 72rem), nie hinter Text
+const L = "right-[calc(50%+36rem+1rem)]";
+const R = "left-[calc(50%+36rem+2.5rem)]";
 const CHIPS = [
-  { w: "der", c: "bg-sky", pos: "left-[4%] top-[12%]", r: "-8deg", d: "0s" },
-  { w: "die", c: "bg-coral text-white", pos: "left-[44%] top-[6%]", r: "6deg", d: "1.2s" },
-  { w: "das", c: "bg-mint", pos: "right-[4%] top-[14%]", r: "-4deg", d: "2s" },
-  { w: "¡Hola!", c: "bg-sun", pos: "left-[2%] bottom-[10%]", r: "5deg", d: "0.6s" },
-  { w: "Wunderbar", c: "bg-lilac", pos: "right-[3%] bottom-[14%]", r: "-6deg", d: "1.8s" },
+  { w: "der", c: "bg-sky", pos: `${L} top-[14%]`, r: "-8deg", d: "0s" },
+  { w: "¡Hola!", c: "bg-sun", pos: `${L} top-[48%]`, r: "5deg", d: "0.6s" },
+  { w: "die", c: "bg-coral text-white", pos: `${L} bottom-[12%]`, r: "6deg", d: "1.2s" },
+  { w: "das", c: "bg-mint", pos: `${R} top-[12%]`, r: "-4deg", d: "2s" },
+  { w: "Wunderbar", c: "bg-lilac", pos: `${R} bottom-[14%]`, r: "-6deg", d: "1.8s" },
 ];
 
 function FloatingChips() {
   return (
-    <div className="pointer-events-none absolute inset-0 hidden md:block" aria-hidden>
+    <div className="pointer-events-none absolute inset-0 hidden min-[1400px]:block" aria-hidden>
       {CHIPS.map((c) => (
         <span
           key={c.w}
