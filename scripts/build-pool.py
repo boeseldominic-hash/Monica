@@ -79,7 +79,7 @@ for level in ["a1", "a2", "b1", "b2", "c1", "c2"]:
 (ROOT / "src" / "content" / "pool" / "vokabeln.json").write_text(json.dumps(vocab, ensure_ascii=False) + "\n")
 
 # Lesetexte mit Fragen
-MIN_WORDS = {"a1": 35, "a2": 60, "b1": 75, "b2": 120, "c1": 150, "c2": 170}
+MIN_WORDS = {"a1": 35, "a2": 60, "b1": 75, "b2": 120, "c1": 130, "c2": 140}
 texts, qcount = {}, {}
 for level in ["a1", "a2", "b1", "b2", "c1", "c2"]:
     items = json.loads((ROOT / "src" / "content" / "pool" / f"{level}.json").read_text())

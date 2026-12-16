@@ -19648,5 +19648,965 @@
    "extrem",
    "höchst"
   ]
+ },
+ {
+  "id": "c1-r7dcb3b93dc3",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Aussage über häufige Unterbrechungen trifft der Text?",
+  "options": [
+   "Sie betreffen nur Führungskräfte.",
+   "Sie steigern die Arbeitsgeschwindigkeit.",
+   "Sie sind in modernen Büros unvermeidbar.",
+   "Sie erzeugen Hektik, ohne die Arbeit zu beschleunigen."
+  ],
+  "answer": "Sie erzeugen Hektik, ohne die Arbeit zu beschleunigen.",
+  "passage": "t-c1-7d4a89f97d",
+  "explanation": {
+   "es": "\"no se trabaja más rápido, sino solo con más prisa\".",
+   "de": "„nicht schneller, sondern lediglich hektischer“.",
+   "en": "Not faster, merely more hectic."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rdbcea51999f",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie bewertet der Autor den Einwand der Kritiker?",
+  "options": [
+   "Er geht nicht darauf ein.",
+   "Er teilt ihn uneingeschränkt.",
+   "Er erkennt ihn teilweise an, hält ihn aber für unvollständig.",
+   "Er hält ihn für völlig falsch."
+  ],
+  "answer": "Er erkennt ihn teilweise an, hält ihn aber für unvollständig.",
+  "passage": "t-c1-7d4a89f97d",
+  "explanation": {
+   "es": "\"no es descartable\", pero \"pasa por alto\" algo.",
+   "de": "„nicht von der Hand zu weisen. Doch es verkennt …“",
+   "en": "He concedes it, then says it misses a point."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rec75398f306",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum ist Erreichbarkeit laut Text „keine individuelle Entscheidung“ mehr?",
+  "options": [
+   "Weil Vorgesetzte sie kontrollieren.",
+   "Weil Arbeitsverträge sie vorschreiben.",
+   "Weil Technik sie automatisch herstellt.",
+   "Weil jeder aus Angst, als Einziger nicht verfügbar zu sein, mitmacht."
+  ],
+  "answer": "Weil jeder aus Angst, als Einziger nicht verfügbar zu sein, mitmacht.",
+  "passage": "t-c1-7d4a89f97d",
+  "explanation": {
+   "es": "Nadie quiere ser el único no disponible.",
+   "de": "Sozialer Druck: niemand will der Einzige sein.",
+   "en": "Social pressure: no one wants to be the only one offline."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rbedfa623dee",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Funktion haben verbindliche Regeln nach Ansicht des Autors?",
+  "options": [
+   "Sie sollen Mitarbeiter bestrafen.",
+   "Sie sollen alle vor einem gemeinsamen Nachteil bewahren.",
+   "Sie sollen die Produktivität messen.",
+   "Sie sollen globale Teams abschaffen."
+  ],
+  "answer": "Sie sollen alle vor einem gemeinsamen Nachteil bewahren.",
+  "passage": "t-c1-7d4a89f97d",
+  "explanation": {
+   "es": "\"protección frente a una carrera que todos pierden\".",
+   "de": "Schutz vor einem Wettlauf, den alle verlieren.",
+   "en": "Protection from a race everyone loses."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r5ea40826eec",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum hält der Autor die gängigen Maßnahmen für wenig erfolgversprechend?",
+  "options": [
+   "Weil die Händler sie ablehnen.",
+   "Weil sie auf einem veralteten Verständnis der Innenstadt beruhen.",
+   "Weil sie zu teuer sind.",
+   "Weil der Onlinehandel bald verschwindet."
+  ],
+  "answer": "Weil sie auf einem veralteten Verständnis der Innenstadt beruhen.",
+  "passage": "t-c1-1bc3020f66",
+  "explanation": {
+   "es": "Se aferran a la idea de la ciudad como solo lugar de compras.",
+   "de": "„an einem überholten Leitbild festhält“.",
+   "en": "They cling to an outdated model."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r739dc170605",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was wird über die Nachkriegsplanung gesagt?",
+  "options": [
+   "Sie hat den Onlinehandel gefördert.",
+   "Sie hat zu viele Wohnungen gebaut.",
+   "Sie hat die Innenstädte gerettet.",
+   "Sie hat die verschiedenen Funktionen des Zentrums getrennt."
+  ],
+  "answer": "Sie hat die verschiedenen Funktionen des Zentrums getrennt.",
+  "passage": "t-c1-1bc3020f66",
+  "explanation": {
+   "es": "Separó las funciones del centro.",
+   "de": "„diese Funktionen sauber voneinander getrennt“.",
+   "en": "It separated the centre's functions."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rfd63a72fb0f",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist mit „dritten Orten“ gemeint?",
+  "options": [
+   "Orte, an denen man sich ohne Kaufpflicht aufhalten kann.",
+   "Büros der Verwaltung.",
+   "Private Wohnungen.",
+   "Einkaufszentren am Stadtrand."
+  ],
+  "answer": "Orte, an denen man sich ohne Kaufpflicht aufhalten kann.",
+  "passage": "t-c1-1bc3020f66",
+  "explanation": {
+   "es": "Lugares sin obligación de consumir.",
+   "de": "„ohne Konsumzwang“.",
+   "en": "Places without pressure to buy."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r32138b30f46",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Worin sieht der Autor das Haupthindernis?",
+  "options": [
+   "In zu niedrigen Mieten.",
+   "In der fehlenden Kreativität der Planer.",
+   "Im Verhalten von Eigentümern, die lieber leer stehen lassen als die Miete senken.",
+   "Im Widerstand der Bewohner."
+  ],
+  "answer": "Im Verhalten von Eigentümern, die lieber leer stehen lassen als die Miete senken.",
+  "passage": "t-c1-1bc3020f66",
+  "explanation": {
+   "es": "Fondos que prefieren el local vacío a bajar la renta.",
+   "de": "Investmentfonds nehmen Leerstand in Kauf.",
+   "en": "Funds that accept vacancy over lower rents."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r03c3e6a160c",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist laut Psychologie Multitasking tatsächlich?",
+  "options": [
+   "Eine angeborene Begabung.",
+   "Schnelles Wechseln zwischen Aufgaben.",
+   "Eine Form der Entspannung.",
+   "Echtes gleichzeitiges Arbeiten."
+  ],
+  "answer": "Schnelles Wechseln zwischen Aufgaben.",
+  "passage": "t-c1-cb9e9b1969",
+  "explanation": {
+   "es": "Un cambio rápido de una tarea a otra.",
+   "de": "„rasches Hin- und Herschalten“.",
+   "en": "Rapid switching between tasks."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r7617985bdf9",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wann ist Multitasking laut Text weitgehend unproblematisch?",
+  "options": [
+   "Niemals.",
+   "Bei automatisierten Alltagstätigkeiten.",
+   "Bei komplexen Aufgaben.",
+   "Bei kreativer Arbeit."
+  ],
+  "answer": "Bei automatisierten Alltagstätigkeiten.",
+  "passage": "t-c1-cb9e9b1969",
+  "explanation": {
+   "es": "En rutinas como caminar y hablar por teléfono apenas importa.",
+   "de": "Bei Routinetätigkeiten fällt es kaum ins Gewicht.",
+   "en": "For routine tasks it barely matters."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r16d011f61fe",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist das „Pikante“ an den Studienergebnissen?",
+  "options": [
+   "Dass Frauen besser abschneiden.",
+   "Dass Multitasking angeboren ist.",
+   "Dass niemand an den Tests teilnehmen wollte.",
+   "Dass selbsternannte gute Multitasker besonders schlecht abschneiden."
+  ],
+  "answer": "Dass selbsternannte gute Multitasker besonders schlecht abschneiden.",
+  "passage": "t-c1-cb9e9b1969",
+  "explanation": {
+   "es": "Quienes se creen buenos lo hacen peor.",
+   "de": "Gerade sie schneiden schlechter ab – ironisch.",
+   "en": "Self-declared multitaskers do worse – ironic."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rb358ba3dcaa",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Erklärung bietet der Autor dafür an, dass Arbeitgeber am Ideal festhalten?",
+  "options": [
+   "Gesetze verlangen es.",
+   "Mitarbeiter wünschen es sich.",
+   "Geschäftigkeit erweckt den Eindruck von Engagement.",
+   "Multitasking spart nachweislich Geld."
+  ],
+  "answer": "Geschäftigkeit erweckt den Eindruck von Engagement.",
+  "passage": "t-c1-cb9e9b1969",
+  "explanation": {
+   "es": "Estar ocupado \"se ve bien\".",
+   "de": "„weil permanente Geschäftigkeit gut aussieht“.",
+   "en": "Constant busyness looks good."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r42b84febf15",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Absicht verfolgt der Autor mit dem Beispiel aus dem 17. Jahrhundert?",
+  "options": [
+   "Er will zeigen, dass Gelehrte immer recht haben.",
+   "Er will zeigen, dass die Sorge um die Sprache keine neue ist.",
+   "Er will das Französische kritisieren.",
+   "Er will alte Wörter wiederbeleben."
+  ],
+  "answer": "Er will zeigen, dass die Sorge um die Sprache keine neue ist.",
+  "passage": "t-c1-350e1f4ef9",
+  "explanation": {
+   "es": "Muestra que la queja es muy antigua.",
+   "de": "„Die Klage ist erstaunlich alt.“",
+   "en": "The complaint is very old."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r4a89ca79486",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was zeigt das Beispiel „Gesichtserker“?",
+  "options": [
+   "Dass nicht jeder Ersatzbegriff angenommen wurde.",
+   "Dass alle Vorschläge erfolgreich waren.",
+   "Dass die Gelehrten Humor hatten.",
+   "Dass „Nase“ ein Fremdwort ist."
+  ],
+  "answer": "Dass nicht jeder Ersatzbegriff angenommen wurde.",
+  "passage": "t-c1-350e1f4ef9",
+  "explanation": {
+   "es": "Algunas propuestas fracasaron, otras triunfaron.",
+   "de": "Manche Vorschläge wirken kurios, andere setzten sich durch.",
+   "en": "Some coinages failed, others stuck."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rd004bc0dab1",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie sehen Sprachwissenschaftler die Jugendsprache?",
+  "options": [
+   "Als Beweis für fehlende Bildung.",
+   "Als Gefahr für die Rechtschreibung.",
+   "Als Ausdruck der Fähigkeit, zwischen Sprachstilen zu wechseln.",
+   "Als vorübergehende Mode ohne Bedeutung."
+  ],
+  "answer": "Als Ausdruck der Fähigkeit, zwischen Sprachstilen zu wechseln.",
+  "passage": "t-c1-350e1f4ef9",
+  "explanation": {
+   "es": "Dominan varios registros y cambian según la situación.",
+   "de": "Sie beherrschen mehrere Register.",
+   "en": "They master several registers."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r2c6eb93a8d5",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Entwicklung halten auch gelassene Linguisten für problematisch?",
+  "options": [
+   "Die neue Rechtschreibung.",
+   "Die Zunahme von Anglizismen im Alltag.",
+   "Den Einfluss des Französischen.",
+   "Den Verlust deutscher Fachsprache in bestimmten Bereichen."
+  ],
+  "answer": "Den Verlust deutscher Fachsprache in bestimmten Bereichen.",
+  "passage": "t-c1-350e1f4ef9",
+  "explanation": {
+   "es": "Que la ciencia se pase totalmente al inglés.",
+   "de": "Wenn Fachgebiete ganz ins Englische abwandern.",
+   "en": "Whole disciplines switching to English."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r6049267f1c0",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was bezeichnet der Begriff „Orthosomnie“?",
+  "options": [
+   "Eine Methode, schneller einzuschlafen.",
+   "Zu viel Schlaf.",
+   "Eine neue Schlaf-App.",
+   "Schlafprobleme durch die Sorge um optimalen Schlaf."
+  ],
+  "answer": "Schlafprobleme durch die Sorge um optimalen Schlaf.",
+  "passage": "t-c1-dd796a2454",
+  "explanation": {
+   "es": "Insomnio por obsesión con dormir \"bien\" según la app.",
+   "de": "Man schläft schlecht aus Angst, die Schlafqualität zu verfehlen.",
+   "en": "Poor sleep from worrying about ideal sleep."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-re84b9f79a55",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Worin sieht der Autor das eigentliche Problem?",
+  "options": [
+   "In zu teuren Apps.",
+   "In fehlender ärztlicher Beratung.",
+   "In ungenauen Geräten.",
+   "In der Denkweise, die hinter der Vermessung steht."
+  ],
+  "answer": "In der Denkweise, die hinter der Vermessung steht.",
+  "passage": "t-c1-dd796a2454",
+  "explanation": {
+   "es": "\"menos en la técnica que en la lógica que sigue\".",
+   "de": "Problem liegt in der Logik, nicht in der Technik.",
+   "en": "In the underlying logic, not the tech."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r2c305514bc8",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum erwähnt der Autor die Funktionsweise von Schrittzählern und Schlaftrackern?",
+  "options": [
+   "Um zu zeigen, dass die Daten weniger objektiv sind, als sie wirken.",
+   "Um technische Fortschritte zu loben.",
+   "Um Wanderer zu kritisieren.",
+   "Um die Geräte zu empfehlen."
+  ],
+  "answer": "Um zu zeigen, dass die Daten weniger objektiv sind, als sie wirken.",
+  "passage": "t-c1-dd796a2454",
+  "explanation": {
+   "es": "Los datos sugieren una objetividad que no existe.",
+   "de": "„Daten suggerieren Objektivität, wo es oft keine gibt.“",
+   "en": "Data suggest objectivity that isn't there."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r3af7295f777",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was meint der Autor mit „Gesundheit wird zur Leistung“?",
+  "options": [
+   "Sport ist gesund.",
+   "Ärzte verlangen mehr Leistung.",
+   "Gesunde Menschen arbeiten mehr.",
+   "Gesundheit wird zu einem Ziel, das man ständig neu erreichen muss."
+  ],
+  "answer": "Gesundheit wird zu einem Ziel, das man ständig neu erreichen muss.",
+  "passage": "t-c1-dd796a2454",
+  "explanation": {
+   "es": "Algo que hay que lograr cada día y en lo que se puede fallar.",
+   "de": "Man muss sie täglich neu erbringen und kann scheitern.",
+   "en": "A daily performance one can fail at."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r97ca9110902",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Worin besteht das „Paradoxe“ beim Umzug in eine kleinere Wohnung?",
+  "options": [
+   "Ältere Menschen wollen mehr Platz.",
+   "Die kleinere Wohnung wäre teurer als die große.",
+   "Die Kinder wollen zurückziehen.",
+   "Kleinere Wohnungen sind schwerer zu putzen."
+  ],
+  "answer": "Die kleinere Wohnung wäre teurer als die große.",
+  "passage": "t-c1-0fecb3a4cb",
+  "explanation": {
+   "es": "Por contratos antiguos, la grande cuesta menos que una pequeña nueva.",
+   "de": "Altverträge machen die große Wohnung günstiger.",
+   "en": "Old contracts make the big flat cheaper."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rff8c926bc20",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie funktionieren die Tauschbörsen der Genossenschaften?",
+  "options": [
+   "Man zieht in ein Heim.",
+   "Man erhält eine kleinere Wohnung zum gleichen Preis pro Quadratmeter.",
+   "Man tauscht mit Fremden ohne Vertrag.",
+   "Man bekommt Geld für den Auszug."
+  ],
+  "answer": "Man erhält eine kleinere Wohnung zum gleichen Preis pro Quadratmeter.",
+  "passage": "t-c1-0fecb3a4cb",
+  "explanation": {
+   "es": "Misma renta por metro cuadrado.",
+   "de": "„zur gleichen Quadratmetermiete“.",
+   "en": "Same rent per square metre."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r8c634124c7a",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum ist der Erfolg der Tauschbörsen begrenzt?",
+  "options": [
+   "Weil es zu wenige kleine Wohnungen gibt.",
+   "Weil die Genossenschaften sie kaum bewerben.",
+   "Weil auch emotionale Bindungen eine Rolle spielen.",
+   "Weil sie zu teuer sind."
+  ],
+  "answer": "Weil auch emotionale Bindungen eine Rolle spielen.",
+  "passage": "t-c1-0fecb3a4cb",
+  "explanation": {
+   "es": "La casa está llena de recuerdos y vecinos conocidos.",
+   "de": "„neben dem Geld spielt auch das Emotionale eine Rolle“.",
+   "en": "Emotional ties matter too."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rd5d4162080a",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Lösung hält der Text für aussichtsreicher?",
+  "options": [
+   "Wohnformen, die den Verbleib im vertrauten Viertel ermöglichen.",
+   "Höhere Mieten für große Wohnungen.",
+   "Den Umzug zu den Kindern.",
+   "Neubauten am Stadtrand."
+  ],
+  "answer": "Wohnformen, die den Verbleib im vertrauten Viertel ermöglichen.",
+  "passage": "t-c1-0fecb3a4cb",
+  "explanation": {
+   "es": "Modelos que permiten quedarse en el barrio.",
+   "de": "z. B. Mehrgenerationenhäuser im Viertel.",
+   "en": "E.g. multigenerational houses in the area."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r07a3515bbca",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum wird die Luftfahrt als Beispiel angeführt?",
+  "options": [
+   "Weil Piloten besser ausgebildet sind.",
+   "Weil Flugzeuge nie Unfälle haben.",
+   "Weil Ärzte oft fliegen.",
+   "Weil dort ein offener Umgang mit Fehlern etabliert ist."
+  ],
+  "answer": "Weil dort ein offener Umgang mit Fehlern etabliert ist.",
+  "passage": "t-c1-a9ec1e11b6",
+  "explanation": {
+   "es": "Allí se reportan incidentes de forma anónima.",
+   "de": "Anonyme Meldungen sind dort Alltag.",
+   "en": "Open error reporting is routine there."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r6e4dffabea3",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was erschwert eine offene Fehlerkultur in der Medizin?",
+  "options": [
+   "Das traditionelle Bild vom unfehlbaren Arzt.",
+   "Fehlende Gesetze.",
+   "Fehlende Technik.",
+   "Zu viele Patienten."
+  ],
+  "answer": "Das traditionelle Bild vom unfehlbaren Arzt.",
+  "passage": "t-c1-a9ec1e11b6",
+  "explanation": {
+   "es": "Se espera que el médico no cometa errores.",
+   "de": "Ärzte gelten als Instanzen, die keine Fehler machen dürfen.",
+   "en": "Doctors seen as infallible."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-ra95e330d2cd",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist die Folge des „Klimas des Schweigens“?",
+  "options": [
+   "Mehr Klagen gegen Kliniken.",
+   "Vermeidbare Fehler wiederholen sich.",
+   "Ärzte verlassen den Beruf.",
+   "Patienten vertrauen mehr."
+  ],
+  "answer": "Vermeidbare Fehler wiederholen sich.",
+  "passage": "t-c1-a9ec1e11b6",
+  "explanation": {
+   "es": "Se repiten errores evitables.",
+   "de": "„in dem sich vermeidbare Fehler wiederholen“.",
+   "en": "Avoidable errors recur."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r04b02f961d7",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was bedeutet der letzte Satz des Textes?",
+  "options": [
+   "Sanktionen verbessern die Sicherheit.",
+   "Wer für eine Meldung bestraft wird, meldet nie wieder etwas.",
+   "Meldungen sind überflüssig.",
+   "Mitarbeiter melden nur einmal im Leben einen Fehler."
+  ],
+  "answer": "Wer für eine Meldung bestraft wird, meldet nie wieder etwas.",
+  "passage": "t-c1-a9ec1e11b6",
+  "explanation": {
+   "es": "Si te sancionan, no vuelves a reportar.",
+   "de": "Strafe verhindert künftige Meldungen.",
+   "en": "Punishment stops future reports."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-re6d85973b72",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Funktion schreiben Forscher der Langeweile zu?",
+  "options": [
+   "Sie verhindert Stress.",
+   "Sie dient der Erholung des Körpers.",
+   "Sie verbessert das Gedächtnis.",
+   "Sie zeigt Unzufriedenheit an und regt zu neuen Zielen an."
+  ],
+  "answer": "Sie zeigt Unzufriedenheit an und regt zu neuen Zielen an.",
+  "passage": "t-c1-2f98f964c8",
+  "explanation": {
+   "es": "Señala insatisfacción y motiva a buscar metas.",
+   "de": "Sie signalisiert Unzufriedenheit und motiviert.",
+   "en": "It signals dissatisfaction and motivates."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r8449257803d",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was zeigte das Experiment?",
+  "options": [
+   "Kreative Menschen langweilen sich nie.",
+   "Smartphones fördern Kreativität.",
+   "Monotone Aufgaben machen müde.",
+   "Gelangweilte Personen waren danach kreativer."
+  ],
+  "answer": "Gelangweilte Personen waren danach kreativer.",
+  "passage": "t-c1-2f98f964c8",
+  "explanation": {
+   "es": "Resolvieron mejor tareas creativas.",
+   "de": "Sie lösten danach kreative Aufgaben besser.",
+   "en": "They solved creative tasks better."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r10693e7043d",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie erklären die Forscher das Ergebnis?",
+  "options": [
+   "Das Gehirn verknüpft ohne äußere Reize eigene Gedanken.",
+   "Durch mehr Schlaf.",
+   "Die Aufgabe war leichter.",
+   "Die Personen waren besser vorbereitet."
+  ],
+  "answer": "Das Gehirn verknüpft ohne äußere Reize eigene Gedanken.",
+  "passage": "t-c1-2f98f964c8",
+  "explanation": {
+   "es": "Sin estímulos externos, el cerebro conecta ideas propias.",
+   "de": "Fehlende Stimulation wird zum Verknüpfen genutzt.",
+   "en": "Without stimulation the brain links ideas."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rc2bf96b557b",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Schlussfolgerung zieht der Text?",
+  "options": [
+   "Man sollte Langeweile gezielt suchen.",
+   "Langeweile ist gefährlich.",
+   "Man sollte das Handy abschaffen.",
+   "Man sollte Langeweile manchmal zulassen."
+  ],
+  "answer": "Man sollte Langeweile manchmal zulassen.",
+  "passage": "t-c1-2f98f964c8",
+  "explanation": {
+   "es": "No buscarla, pero tolerarla de vez en cuando.",
+   "de": "„gelegentlich auszuhalten“, nicht suchen.",
+   "en": "Tolerate it occasionally, don't seek it."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r8fc9d790aef",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was halten Personalverantwortliche von Antworten wie „Perfektionismus“?",
+  "options": [
+   "Sie empfinden sie als abgedroschen.",
+   "Sie halten sie für ehrlich.",
+   "Sie lehnen Bewerber sofort ab.",
+   "Sie finden sie überzeugend."
+  ],
+  "answer": "Sie empfinden sie als abgedroschen.",
+  "passage": "t-c1-2a8552adba",
+  "explanation": {
+   "es": "Las conocen de memoria y les aburren.",
+   "de": "Sie kennen sie auswendig und sind gelangweilt.",
+   "en": "They find them stale."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r5309f031aa5",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Worauf kommt es bei der Frage laut Befragungen an?",
+  "options": [
+   "Auf die Fähigkeit, sich selbst kritisch zu betrachten.",
+   "Auf eine möglichst kleine Schwäche.",
+   "Auf eine lustige Antwort.",
+   "Auf möglichst viele Schwächen."
+  ],
+  "answer": "Auf die Fähigkeit, sich selbst kritisch zu betrachten.",
+  "passage": "t-c1-2a8552adba",
+  "explanation": {
+   "es": "Lo importante es la autorreflexión.",
+   "de": "„Fähigkeit zur Selbstreflexion“.",
+   "en": "Self-reflection."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r322837214e5",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum wirkt der Bewerber mit dem Rhetorikkurs überzeugend?",
+  "options": [
+   "Weil er fleißig ist.",
+   "Weil er gut reden kann.",
+   "Weil er keine Schwäche hat.",
+   "Weil er eine echte Schwäche nennt und zeigt, wie er daran arbeitet."
+  ],
+  "answer": "Weil er eine echte Schwäche nennt und zeigt, wie er daran arbeitet.",
+  "passage": "t-c1-2a8552adba",
+  "explanation": {
+   "es": "Admite una debilidad real y muestra qué hace al respecto.",
+   "de": "Echte Schwäche plus Umgang damit.",
+   "en": "Real weakness plus how he handles it."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r3c90c31d8c4",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was meint der Satz „Ehrlichkeit bedeutet nicht Naivität“?",
+  "options": [
+   "Buchhalter sind unehrlich.",
+   "Ehrliche Menschen sind naiv.",
+   "Man sollte im Gespräch lügen.",
+   "Man sollte keine Schwäche nennen, die für die Stelle zentral ist."
+  ],
+  "answer": "Man sollte keine Schwäche nennen, die für die Stelle zentral ist.",
+  "passage": "t-c1-2a8552adba",
+  "explanation": {
+   "es": "No confesar algo que descalifica para ese puesto.",
+   "de": "Beispiel Buchhalter: keine Schwäche, die zum Job im Widerspruch steht.",
+   "en": "Don't confess a weakness central to the job."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r78ad1e6ce8c",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum verbrauchen Hotelgäste besonders viel Wasser?",
+  "options": [
+   "Wegen Pools, Gärten, Golfplätzen und täglicher Wäsche.",
+   "Weil sie länger duschen als Einheimische.",
+   "Weil Hotels undichte Leitungen haben.",
+   "Weil sie mehr trinken."
+  ],
+  "answer": "Wegen Pools, Gärten, Golfplätzen und täglicher Wäsche.",
+  "passage": "t-c1-bb33d7b896",
+  "explanation": {
+   "es": "Piscinas, jardines, golf y toallas diarias.",
+   "de": "Diese Einrichtungen „fordern ihren Tribut“.",
+   "en": "Pools, gardens, golf, daily laundry."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r8f184f39fd9",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Position vertritt der Text zur Zukunft des Tourismus?",
+  "options": [
+   "Nur Einheimische sollten die Inseln besuchen.",
+   "Man sollte den Tourismus stark reduzieren.",
+   "Ein Verzicht auf Touristen ist unrealistisch; es geht um die Verteilung der Lasten.",
+   "Der Tourismus hat keine Probleme."
+  ],
+  "answer": "Ein Verzicht auf Touristen ist unrealistisch; es geht um die Verteilung der Lasten.",
+  "passage": "t-c1-bb33d7b896",
+  "explanation": {
+   "es": "La cuestión es quién paga la escasez.",
+   "de": "„Es geht vielmehr um die Frage, wer die Kosten … trägt.“",
+   "en": "It's about who bears the costs."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-ref157c1b844",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wer leidet bisher am meisten unter Wasserknappheit?",
+  "options": [
+   "Die Hotelgäste.",
+   "Die Golfspieler.",
+   "Die Umweltverbände.",
+   "Die Landwirte."
+  ],
+  "answer": "Die Landwirte.",
+  "passage": "t-c1-bb33d7b896",
+  "explanation": {
+   "es": "A ellos se les raciona primero el agua.",
+   "de": "Landwirten wird zuerst rationiert.",
+   "en": "Farmers are rationed first."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rbf3e844654e",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie ist der letzte Satz über die Hotels zu verstehen?",
+  "options": [
+   "Sie werben mit falschen Angaben.",
+   "Ihr Engagement hat auch einen wirtschaftlichen Vorteil.",
+   "Sie verschwenden noch mehr Wasser.",
+   "Sie handeln nur aus Umweltliebe."
+  ],
+  "answer": "Ihr Engagement hat auch einen wirtschaftlichen Vorteil.",
+  "passage": "t-c1-bb33d7b896",
+  "explanation": {
+   "es": "Pueden usarlo como publicidad.",
+   "de": "Der „Nebeneffekt“: sie können damit werben.",
+   "en": "They can also use it for marketing."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
  }
 ]
