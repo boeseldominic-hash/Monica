@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -270,9 +271,14 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             </div>
             <Reveal delay={0.05}>
               <div className="card mt-8 flex flex-col items-start gap-6 bg-sky-soft p-7 md:flex-row md:items-center">
-                <span className="flex size-16 shrink-0 items-center justify-center rounded-full border-2 border-ink bg-paper font-display text-2xl font-bold" aria-hidden>
-                  DE
-                </span>
+                <Image
+                  src="/dominic.webp"
+                  alt="Dominic"
+                  width={320}
+                  height={320}
+                  className="size-28 shrink-0 -rotate-3 rounded-full border-2 border-ink bg-sun object-cover"
+                  style={{ boxShadow: "var(--shadow-pop)" }}
+                />
                 <div className="flex-1">
                   <p className="text-xs font-bold uppercase tracking-widest text-ink-soft">{t("pricing.nativeKicker")}</p>
                   <h3 className="mt-1 font-display text-2xl font-bold">{t("pricing.nativeTitle")}</h3>
