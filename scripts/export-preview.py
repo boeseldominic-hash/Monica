@@ -25,6 +25,18 @@ SEARCH = ('<meta name="claude:search" content="Preview of a playful three-langua
           'who teaches Spanish speakers. Visitors read about her, the A1 to C2 course structure, grammar pages with '
           'colour-coded examples and prices, with an animated pixel-art schnauzer mascot. Language school site.">')
 
+# Mini-Übung auf der Startseite ohne React nachbauen
+DEMO = """<script>{const d=document.querySelector('[data-demo]');if(d){
+const ok=+d.dataset.correct,blank=d.querySelector('[data-blank]'),fb=d.querySelector('[data-feedback]'),
+bs=[...d.querySelectorAll('[data-opt]')],dog=d.querySelector('svg');
+bs.forEach(b=>b.addEventListener('click',()=>{const i=+b.dataset.opt,r=i===ok;
+bs.forEach(x=>{x.classList.remove('bg-mint','bg-coral','text-white');x.classList.add('btn-light')});
+b.classList.remove('btn-light');b.classList.add(...(r?['bg-mint']:['bg-coral','text-white']));
+blank.textContent=b.textContent;blank.classList.remove('border-ink/30','border-mint','bg-mint-soft','border-coral','bg-coral-soft');
+blank.classList.add(...(r?['border-mint','bg-mint-soft']:['border-coral','bg-coral-soft']));
+fb.hidden=false;fb.textContent=r?d.dataset.ok:d.dataset.ko;fb.classList.remove('bg-mint-soft','bg-coral-soft');fb.classList.add(r?'bg-mint-soft':'bg-coral-soft');
+if(dog){dog.classList.remove('dog-happy');void dog.offsetWidth;if(r)dog.classList.add('dog-happy')}}))}}</script>"""
+
 def get(path):
     return urllib.request.urlopen(base + path).read().decode()
 
@@ -55,7 +67,7 @@ for loc in LOCALES:
         html = re.sub(r'href="/(es|de|en)(/[^"#]*)?(#[^"]*)?"', link, html)
         switch = {l: fname(l, page) for l in LOCALES}
         script = ("<script>{const m=%s;document.querySelectorAll('button[lang]').forEach(b=>"
-                  "b.addEventListener('click',()=>location.href=m[b.lang]));}</script>") % json.dumps(switch)
+                  "b.addEventListener('click',()=>location.href=m[b.lang]));}</script>") % json.dumps(switch) + DEMO
         html = html.replace("</title>", "</title>" + SEARCH, 1)
         html = html.replace("</head>", FONTS + f"<style>{css}</style></head>", 1)
         html = html.replace("</body>", script + "</body>", 1)
