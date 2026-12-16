@@ -3146,5 +3146,5112 @@
    "en": "Have a nice day!"
   },
   "hint": "schön"
+ },
+ {
+  "id": "a2-dac5586f22de",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Perfekt",
+  "sentence": "Ich habe gestern Pizza ___.",
+  "answer": "gegessen",
+  "explanation": {
+   "es": "Verbo irregular: participio en -en.",
+   "de": "Unregelmäßiges Verb: Partizip auf -en.",
+   "en": "Irregular verb: participle ends in -en."
+  },
+  "translation": {
+   "es": "Ayer comí pizza.",
+   "en": "I ate pizza yesterday."
+  },
+  "hint": "essen"
+ },
+ {
+  "id": "a2-ce7af9c24c29",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Perfekt",
+  "sentence": "Wir haben einen Film ___.",
+  "answer": "gesehen",
+  "explanation": {
+   "es": "Verbo irregular: participio en -en.",
+   "de": "Unregelmäßiges Verb: Partizip auf -en.",
+   "en": "Irregular verb: participle ends in -en."
+  },
+  "translation": {
+   "es": "Vimos una película.",
+   "en": "We watched a film."
+  },
+  "hint": "sehen"
+ },
+ {
+  "id": "a2-7a4dbd63d863",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Perfekt",
+  "sentence": "Hast du die E-Mail schon ___?",
+  "answer": "geschrieben",
+  "explanation": {
+   "es": "Verbo irregular: participio en -en.",
+   "de": "Unregelmäßiges Verb: Partizip auf -en.",
+   "en": "Irregular verb: participle ends in -en."
+  },
+  "translation": {
+   "es": "¿Ya escribiste el correo?",
+   "en": "Have you written the e-mail yet?"
+  },
+  "hint": "schreiben"
+ },
+ {
+  "id": "a2-a7d5b380bdca",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Perfekt",
+  "sentence": "Er hat das Buch ___.",
+  "answer": "gelesen",
+  "explanation": {
+   "es": "Verbo irregular: participio en -en.",
+   "de": "Unregelmäßiges Verb: Partizip auf -en.",
+   "en": "Irregular verb: participle ends in -en."
+  },
+  "translation": {
+   "es": "Él leyó el libro.",
+   "en": "He read the book."
+  },
+  "hint": "lesen"
+ },
+ {
+  "id": "a2-e6006abb67a4",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Perfekt",
+  "sentence": "Sie hat ihre Mutter ___. (llamar)",
+  "answer": "angerufen",
+  "explanation": {
+   "es": "Separable: el ge- va en medio.",
+   "de": "Trennbar: ge- in der Mitte.",
+   "en": "Separable: ge- goes in the middle."
+  },
+  "translation": {
+   "es": "Ella llamó a su mamá.",
+   "en": "She called her mother."
+  },
+  "hint": "anrufen"
+ },
+ {
+  "id": "a2-2ea2bff9ce43",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Perfekt",
+  "sentence": "Wir haben im Supermarkt ___.",
+  "answer": "eingekauft",
+  "explanation": {
+   "es": "Separable: el ge- va en medio.",
+   "de": "Trennbar: ge- in der Mitte.",
+   "en": "Separable: ge- goes in the middle."
+  },
+  "translation": {
+   "es": "Compramos en el supermercado.",
+   "en": "We shopped at the supermarket."
+  },
+  "hint": "einkaufen"
+ },
+ {
+  "id": "a2-a55d7f878175",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Perfekt",
+  "sentence": "Ich habe meine Freunde ___.",
+  "answer": "getroffen",
+  "explanation": {
+   "es": "Verbo irregular: participio en -en.",
+   "de": "Unregelmäßiges Verb: Partizip auf -en.",
+   "en": "Irregular verb: participle ends in -en."
+  },
+  "translation": {
+   "es": "Me encontré con mis amigos.",
+   "en": "I met my friends."
+  },
+  "hint": "treffen"
+ },
+ {
+  "id": "a2-e959f1826d8e",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Perfekt",
+  "sentence": "Habt ihr gut ___?",
+  "answer": "geschlafen",
+  "explanation": {
+   "es": "Verbo irregular: participio en -en.",
+   "de": "Unregelmäßiges Verb: Partizip auf -en.",
+   "en": "Irregular verb: participle ends in -en."
+  },
+  "translation": {
+   "es": "¿Durmieron bien?",
+   "en": "Did you sleep well?"
+  },
+  "hint": "schlafen"
+ },
+ {
+  "id": "a2-238b20c4c73e",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Perfekt",
+  "sentence": "Er hat mir ein Geschenk ___.",
+  "answer": "gegeben",
+  "explanation": {
+   "es": "Verbo irregular: participio en -en.",
+   "de": "Unregelmäßiges Verb: Partizip auf -en.",
+   "en": "Irregular verb: participle ends in -en."
+  },
+  "translation": {
+   "es": "Él me dio un regalo.",
+   "en": "He gave me a present."
+  },
+  "hint": "geben"
+ },
+ {
+  "id": "a2-03723c84e0cc",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Perfekt",
+  "sentence": "Ich habe den Schlüssel ___.",
+  "answer": "vergessen",
+  "explanation": {
+   "es": "Prefijo inseparable (ver-, be-, er-): sin ge-.",
+   "de": "Untrennbares Präfix: kein ge-.",
+   "en": "Inseparable prefix: no ge-."
+  },
+  "translation": {
+   "es": "Olvidé la llave.",
+   "en": "I forgot the key."
+  },
+  "hint": "vergessen"
+ },
+ {
+  "id": "a2-a6c012938046",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Perfekt",
+  "sentence": "Hast du das ___?",
+  "answer": "verstanden",
+  "explanation": {
+   "es": "Prefijo inseparable (ver-, be-, er-): sin ge-.",
+   "de": "Untrennbares Präfix: kein ge-.",
+   "en": "Inseparable prefix: no ge-."
+  },
+  "translation": {
+   "es": "¿Lo entendiste?",
+   "en": "Did you understand that?"
+  },
+  "hint": "verstehen"
+ },
+ {
+  "id": "a2-f224539f646e",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Perfekt",
+  "sentence": "Wir haben das Auto ___.",
+  "answer": "verkauft",
+  "explanation": {
+   "es": "Prefijo inseparable (ver-, be-, er-): sin ge-.",
+   "de": "Untrennbares Präfix: kein ge-.",
+   "en": "Inseparable prefix: no ge-."
+  },
+  "translation": {
+   "es": "Vendimos el carro.",
+   "en": "We sold the car."
+  },
+  "hint": "verkaufen"
+ },
+ {
+  "id": "a2-aa91d0529506",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Perfekt",
+  "sentence": "Sie hat Deutsch ___.",
+  "answer": "studiert",
+  "explanation": {
+   "es": "Verbos en -ieren: sin ge-, terminan en -t.",
+   "de": "Verben auf -ieren: kein ge-.",
+   "en": "Verbs in -ieren: no ge-."
+  },
+  "translation": {
+   "es": "Ella estudió alemán.",
+   "en": "She studied German."
+  },
+  "hint": "studieren"
+ },
+ {
+  "id": "a2-737bb524c1dc",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Perfekt",
+  "sentence": "Ich habe die Wohnung ___.",
+  "answer": "renoviert",
+  "explanation": {
+   "es": "Verbos en -ieren: sin ge-, terminan en -t.",
+   "de": "Verben auf -ieren: kein ge-.",
+   "en": "Verbs in -ieren: no ge-."
+  },
+  "translation": {
+   "es": "Renové el departamento.",
+   "en": "I renovated the flat."
+  },
+  "hint": "renovieren"
+ },
+ {
+  "id": "a2-2f64cca0d61e",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Perfekt",
+  "sentence": "Was ist ___? (pasar)",
+  "answer": "passiert",
+  "explanation": {
+   "es": "Verbos en -ieren: sin ge-, terminan en -t.",
+   "de": "Verben auf -ieren: kein ge-.",
+   "en": "Verbs in -ieren: no ge-."
+  },
+  "translation": {
+   "es": "¿Qué pasó?",
+   "en": "What happened?"
+  },
+  "hint": "passieren"
+ },
+ {
+  "id": "a2-83305f4a5e02",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Perfekt",
+  "sentence": "Er hat Kaffee ___.",
+  "answer": "getrunken",
+  "explanation": {
+   "es": "Verbo irregular: participio en -en.",
+   "de": "Unregelmäßiges Verb: Partizip auf -en.",
+   "en": "Irregular verb: participle ends in -en."
+  },
+  "translation": {
+   "es": "Él tomó café.",
+   "en": "He drank coffee."
+  },
+  "hint": "trinken"
+ },
+ {
+  "id": "a2-ad9e57b995ee",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Perfekt",
+  "sentence": "Wir haben lange ___. (esperar)",
+  "answer": "gewartet",
+  "explanation": {
+   "es": "Verbo regular: ge- + raíz + -t.",
+   "de": "Regelmäßig: ge- + Stamm + -t.",
+   "en": "Regular: ge- + stem + -t."
+  },
+  "translation": {
+   "es": "Esperamos mucho.",
+   "en": "We waited a long time."
+  },
+  "hint": "warten"
+ },
+ {
+  "id": "a2-e5891ceab65f",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Perfekt",
+  "sentence": "Ich habe am Wochenende ___. (trabajar)",
+  "answer": "gearbeitet",
+  "explanation": {
+   "es": "Verbo regular: ge- + raíz + -t.",
+   "de": "Regelmäßig: ge- + Stamm + -t.",
+   "en": "Regular: ge- + stem + -t."
+  },
+  "translation": {
+   "es": "Trabajé el fin de semana.",
+   "en": "I worked at the weekend."
+  },
+  "hint": "arbeiten"
+ },
+ {
+  "id": "a2-b919479e94b7",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Perfekt",
+  "sentence": "Hast du schon ___? (cocinar)",
+  "answer": "gekocht",
+  "explanation": {
+   "es": "Verbo regular: ge- + raíz + -t.",
+   "de": "Regelmäßig: ge- + Stamm + -t.",
+   "en": "Regular: ge- + stem + -t."
+  },
+  "translation": {
+   "es": "¿Ya cocinaste?",
+   "en": "Have you cooked already?"
+  },
+  "hint": "kochen"
+ },
+ {
+  "id": "a2-330cacbe1a84",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Perfekt",
+  "sentence": "Sie hat ein Kleid ___.",
+  "answer": "gekauft",
+  "explanation": {
+   "es": "Verbo regular: ge- + raíz + -t.",
+   "de": "Regelmäßig: ge- + Stamm + -t.",
+   "en": "Regular: ge- + stem + -t."
+  },
+  "translation": {
+   "es": "Ella compró un vestido.",
+   "en": "She bought a dress."
+  },
+  "hint": "kaufen"
+ },
+ {
+  "id": "a2-d1038230d2ab",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Perfekt",
+  "sentence": "Wir haben viel ___. (reír)",
+  "answer": "gelacht",
+  "explanation": {
+   "es": "Verbo regular: ge- + raíz + -t.",
+   "de": "Regelmäßig: ge- + Stamm + -t.",
+   "en": "Regular: ge- + stem + -t."
+  },
+  "translation": {
+   "es": "Nos reímos mucho.",
+   "en": "We laughed a lot."
+  },
+  "hint": "lachen"
+ },
+ {
+  "id": "a2-f9bb205f9488",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Perfekt",
+  "sentence": "Er hat seine Hausaufgaben ___.",
+  "answer": "gemacht",
+  "explanation": {
+   "es": "Verbo regular: ge- + raíz + -t.",
+   "de": "Regelmäßig: ge- + Stamm + -t.",
+   "en": "Regular: ge- + stem + -t."
+  },
+  "translation": {
+   "es": "Él hizo su tarea.",
+   "en": "He did his homework."
+  },
+  "hint": "machen"
+ },
+ {
+  "id": "a2-4b5d0a93198d",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Perfekt",
+  "sentence": "Ich habe dir eine Nachricht ___.",
+  "answer": "geschickt",
+  "explanation": {
+   "es": "Verbo regular: ge- + raíz + -t.",
+   "de": "Regelmäßig: ge- + Stamm + -t.",
+   "en": "Regular: ge- + stem + -t."
+  },
+  "translation": {
+   "es": "Te mandé un mensaje.",
+   "en": "I sent you a message."
+  },
+  "hint": "schicken"
+ },
+ {
+  "id": "a2-c77e6e62d33c",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Perfekt",
+  "sentence": "Wer hat das ___? (decir)",
+  "answer": "gesagt",
+  "explanation": {
+   "es": "Verbo regular: ge- + raíz + -t.",
+   "de": "Regelmäßig: ge- + Stamm + -t.",
+   "en": "Regular: ge- + stem + -t."
+  },
+  "translation": {
+   "es": "¿Quién dijo eso?",
+   "en": "Who said that?"
+  },
+  "hint": "sagen"
+ },
+ {
+  "id": "a2-b5d24eb8f402",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Perfekt",
+  "sentence": "Habt ihr die Party ___? (organizar)",
+  "answer": "organisiert",
+  "explanation": {
+   "es": "Verbos en -ieren: sin ge-, terminan en -t.",
+   "de": "Verben auf -ieren: kein ge-.",
+   "en": "Verbs in -ieren: no ge-."
+  },
+  "translation": {
+   "es": "¿Organizaron la fiesta?",
+   "en": "Did you organise the party?"
+  },
+  "hint": "organisieren"
+ },
+ {
+  "id": "a2-298e19dc3cdf",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Perfekt",
+  "sentence": "Ich habe dich nicht ___. (oír)",
+  "answer": "gehört",
+  "explanation": {
+   "es": "Verbo regular: ge- + raíz + -t.",
+   "de": "Regelmäßig: ge- + Stamm + -t.",
+   "en": "Regular: ge- + stem + -t."
+  },
+  "translation": {
+   "es": "No te oí.",
+   "en": "I didn't hear you."
+  },
+  "hint": "hören"
+ },
+ {
+  "id": "a2-7ea33da94eeb",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Perfekt",
+  "sentence": "Milly hat den Ball ___. (traer)",
+  "answer": "gebracht",
+  "explanation": {
+   "es": "Verbo mixto: cambia la raíz y termina en -t.",
+   "de": "Mischverb: Stammwechsel + -t.",
+   "en": "Mixed verb: stem change + -t."
+  },
+  "translation": {
+   "es": "Milly trajo la pelota.",
+   "en": "Milly brought the ball."
+  },
+  "hint": "bringen"
+ },
+ {
+  "id": "a2-fed8f70a294f",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Perfekt",
+  "sentence": "Ich habe an dich ___.",
+  "answer": "gedacht",
+  "explanation": {
+   "es": "Verbo mixto: cambia la raíz y termina en -t.",
+   "de": "Mischverb: Stammwechsel + -t.",
+   "en": "Mixed verb: stem change + -t."
+  },
+  "translation": {
+   "es": "Pensé en ti.",
+   "en": "I thought of you."
+  },
+  "hint": "denken"
+ },
+ {
+  "id": "a2-5431de15b3e9",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Perfekt",
+  "sentence": "Wir haben es nicht ___. (saber)",
+  "answer": "gewusst",
+  "explanation": {
+   "es": "Verbo mixto: cambia la raíz y termina en -t.",
+   "de": "Mischverb: Stammwechsel + -t.",
+   "en": "Mixed verb: stem change + -t."
+  },
+  "translation": {
+   "es": "No lo sabíamos.",
+   "en": "We didn't know."
+  },
+  "hint": "wissen"
+ },
+ {
+  "id": "a2-56ce1543fe64",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Perfekt",
+  "sentence": "Sie hat die Tür ___. (cerrar)",
+  "answer": "zugemacht",
+  "explanation": {
+   "es": "Separable: el ge- va en medio.",
+   "de": "Trennbar: ge- in der Mitte.",
+   "en": "Separable: ge- goes in the middle."
+  },
+  "translation": {
+   "es": "Ella cerró la puerta.",
+   "en": "She closed the door."
+  },
+  "hint": "zumachen"
+ },
+ {
+  "id": "a2-5a365adac810",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Perfekt sein",
+  "sentence": "Ich ___ nach Berlin gefahren.",
+  "answer": "bin",
+  "explanation": {
+   "es": "Movimiento o cambio de estado (y sein, bleiben): Perfekt con sein.",
+   "de": "Bewegung, Zustandswechsel, sein, bleiben: Perfekt mit sein.",
+   "en": "Movement, change of state, sein, bleiben: perfect with sein."
+  },
+  "translation": {
+   "es": "Fui a Berlín.",
+   "en": "I went to Berlin."
+  },
+  "options": [
+   "bin",
+   "habe",
+   "ist"
+  ]
+ },
+ {
+  "id": "a2-1ba5502ba907",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Perfekt sein",
+  "sentence": "Wir ___ um sieben Uhr aufgestanden.",
+  "answer": "sind",
+  "explanation": {
+   "es": "Movimiento o cambio de estado (y sein, bleiben): Perfekt con sein.",
+   "de": "Bewegung, Zustandswechsel, sein, bleiben: Perfekt mit sein.",
+   "en": "Movement, change of state, sein, bleiben: perfect with sein."
+  },
+  "translation": {
+   "es": "Nos levantamos a las siete.",
+   "en": "We got up at seven."
+  },
+  "options": [
+   "sind",
+   "haben",
+   "seid"
+  ]
+ },
+ {
+  "id": "a2-5175163ca1fe",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Perfekt sein",
+  "sentence": "Er ___ zu Hause geblieben.",
+  "answer": "ist",
+  "explanation": {
+   "es": "Movimiento o cambio de estado (y sein, bleiben): Perfekt con sein.",
+   "de": "Bewegung, Zustandswechsel, sein, bleiben: Perfekt mit sein.",
+   "en": "Movement, change of state, sein, bleiben: perfect with sein."
+  },
+  "translation": {
+   "es": "Él se quedó en casa.",
+   "en": "He stayed at home."
+  },
+  "options": [
+   "ist",
+   "hat",
+   "bin"
+  ]
+ },
+ {
+  "id": "a2-c0a2e205fadf",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Perfekt sein",
+  "sentence": "Wann ___ du angekommen?",
+  "answer": "bist",
+  "explanation": {
+   "es": "Movimiento o cambio de estado (y sein, bleiben): Perfekt con sein.",
+   "de": "Bewegung, Zustandswechsel, sein, bleiben: Perfekt mit sein.",
+   "en": "Movement, change of state, sein, bleiben: perfect with sein."
+  },
+  "translation": {
+   "es": "¿Cuándo llegaste?",
+   "en": "When did you arrive?"
+  },
+  "options": [
+   "bist",
+   "hast",
+   "ist"
+  ]
+ },
+ {
+  "id": "a2-d798c63840c1",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Perfekt sein",
+  "sentence": "Sie ___ im Meer geschwommen. (ellos)",
+  "answer": "sind",
+  "explanation": {
+   "es": "Movimiento o cambio de estado (y sein, bleiben): Perfekt con sein.",
+   "de": "Bewegung, Zustandswechsel, sein, bleiben: Perfekt mit sein.",
+   "en": "Movement, change of state, sein, bleiben: perfect with sein."
+  },
+  "translation": {
+   "es": "Nadaron en el mar.",
+   "en": "They swam in the sea."
+  },
+  "options": [
+   "sind",
+   "haben",
+   "ist"
+  ]
+ },
+ {
+  "id": "a2-a55985b0e648",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Perfekt sein",
+  "sentence": "Das Kind ___ schnell gewachsen.",
+  "answer": "ist",
+  "explanation": {
+   "es": "Movimiento o cambio de estado (y sein, bleiben): Perfekt con sein.",
+   "de": "Bewegung, Zustandswechsel, sein, bleiben: Perfekt mit sein.",
+   "en": "Movement, change of state, sein, bleiben: perfect with sein."
+  },
+  "translation": {
+   "es": "El niño creció rápido.",
+   "en": "The child grew quickly."
+  },
+  "options": [
+   "ist",
+   "hat",
+   "sind"
+  ]
+ },
+ {
+  "id": "a2-f6b737064018",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Perfekt sein",
+  "sentence": "Ihr ___ zu spät gekommen.",
+  "answer": "seid",
+  "explanation": {
+   "es": "Movimiento o cambio de estado (y sein, bleiben): Perfekt con sein.",
+   "de": "Bewegung, Zustandswechsel, sein, bleiben: Perfekt mit sein.",
+   "en": "Movement, change of state, sein, bleiben: perfect with sein."
+  },
+  "translation": {
+   "es": "Llegaron tarde.",
+   "en": "You came too late."
+  },
+  "options": [
+   "seid",
+   "habt",
+   "sind"
+  ]
+ },
+ {
+  "id": "a2-30fbf412f2d6",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Perfekt sein",
+  "sentence": "Ich ___ gestern früh eingeschlafen.",
+  "answer": "bin",
+  "explanation": {
+   "es": "Movimiento o cambio de estado (y sein, bleiben): Perfekt con sein.",
+   "de": "Bewegung, Zustandswechsel, sein, bleiben: Perfekt mit sein.",
+   "en": "Movement, change of state, sein, bleiben: perfect with sein."
+  },
+  "translation": {
+   "es": "Ayer me dormí temprano.",
+   "en": "I fell asleep early yesterday."
+  },
+  "options": [
+   "bin",
+   "habe",
+   "ist"
+  ]
+ },
+ {
+  "id": "a2-0f503d189c47",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Perfekt sein",
+  "sentence": "Was ___ passiert?",
+  "answer": "ist",
+  "explanation": {
+   "es": "Movimiento o cambio de estado (y sein, bleiben): Perfekt con sein.",
+   "de": "Bewegung, Zustandswechsel, sein, bleiben: Perfekt mit sein.",
+   "en": "Movement, change of state, sein, bleiben: perfect with sein."
+  },
+  "translation": {
+   "es": "¿Qué pasó?",
+   "en": "What happened?"
+  },
+  "options": [
+   "ist",
+   "hat",
+   "sind"
+  ]
+ },
+ {
+  "id": "a2-f1aa492a83d0",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Perfekt sein",
+  "sentence": "Er ___ letztes Jahr gestorben.",
+  "answer": "ist",
+  "explanation": {
+   "es": "Movimiento o cambio de estado (y sein, bleiben): Perfekt con sein.",
+   "de": "Bewegung, Zustandswechsel, sein, bleiben: Perfekt mit sein.",
+   "en": "Movement, change of state, sein, bleiben: perfect with sein."
+  },
+  "translation": {
+   "es": "Murió el año pasado.",
+   "en": "He died last year."
+  },
+  "options": [
+   "ist",
+   "hat",
+   "habe"
+  ]
+ },
+ {
+  "id": "a2-7d124a2394a3",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Perfekt sein",
+  "sentence": "Wir ___ den ganzen Tag gewandert.",
+  "answer": "sind",
+  "explanation": {
+   "es": "Movimiento o cambio de estado (y sein, bleiben): Perfekt con sein.",
+   "de": "Bewegung, Zustandswechsel, sein, bleiben: Perfekt mit sein.",
+   "en": "Movement, change of state, sein, bleiben: perfect with sein."
+  },
+  "translation": {
+   "es": "Caminamos todo el día.",
+   "en": "We hiked all day."
+  },
+  "options": [
+   "sind",
+   "haben",
+   "seid"
+  ]
+ },
+ {
+  "id": "a2-ab831bd0ecad",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Perfekt sein",
+  "sentence": "Ich ___ heute Morgen gejoggt.",
+  "answer": "bin",
+  "explanation": {
+   "es": "Movimiento o cambio de estado (y sein, bleiben): Perfekt con sein.",
+   "de": "Bewegung, Zustandswechsel, sein, bleiben: Perfekt mit sein.",
+   "en": "Movement, change of state, sein, bleiben: perfect with sein."
+  },
+  "translation": {
+   "es": "Esta mañana corrí.",
+   "en": "I jogged this morning."
+  },
+  "options": [
+   "bin",
+   "habe",
+   "hat"
+  ]
+ },
+ {
+  "id": "a2-367016f8a0ac",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Perfekt sein",
+  "sentence": "Sie ___ sehr nett gewesen. (ella)",
+  "answer": "ist",
+  "explanation": {
+   "es": "Movimiento o cambio de estado (y sein, bleiben): Perfekt con sein.",
+   "de": "Bewegung, Zustandswechsel, sein, bleiben: Perfekt mit sein.",
+   "en": "Movement, change of state, sein, bleiben: perfect with sein."
+  },
+  "translation": {
+   "es": "Ella fue muy amable.",
+   "en": "She was very nice."
+  },
+  "options": [
+   "ist",
+   "hat",
+   "haben"
+  ]
+ },
+ {
+  "id": "a2-88fa44adccd5",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Perfekt sein",
+  "sentence": "Ich ___ den Bus genommen.",
+  "answer": "habe",
+  "explanation": {
+   "es": "Con objeto directo (acusativo) se usa haben.",
+   "de": "Mit Akkusativobjekt: haben.",
+   "en": "With a direct object: haben."
+  },
+  "translation": {
+   "es": "Tomé el autobús.",
+   "en": "I took the bus."
+  },
+  "options": [
+   "habe",
+   "bin",
+   "hat"
+  ]
+ },
+ {
+  "id": "a2-568efd7d0682",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Perfekt sein",
+  "sentence": "Wir ___ mit dem Zug gefahren.",
+  "answer": "sind",
+  "explanation": {
+   "es": "Movimiento o cambio de estado (y sein, bleiben): Perfekt con sein.",
+   "de": "Bewegung, Zustandswechsel, sein, bleiben: Perfekt mit sein.",
+   "en": "Movement, change of state, sein, bleiben: perfect with sein."
+  },
+  "translation": {
+   "es": "Fuimos en tren.",
+   "en": "We went by train."
+  },
+  "options": [
+   "sind",
+   "haben",
+   "ist"
+  ]
+ },
+ {
+  "id": "a2-5142cca4cc47",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Perfekt sein",
+  "sentence": "Er ___ ein Auto gefahren. (manejó un carro)",
+  "answer": "hat",
+  "explanation": {
+   "es": "Con objeto directo (acusativo) se usa haben.",
+   "de": "Mit Akkusativobjekt: haben.",
+   "en": "With a direct object: haben."
+  },
+  "translation": {
+   "es": "Manejó un carro.",
+   "en": "He drove a car."
+  },
+  "options": [
+   "hat",
+   "ist",
+   "bin"
+  ]
+ },
+ {
+  "id": "a2-9e54fecaa869",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Perfekt sein",
+  "sentence": "___ du schon einmal in Mexiko gewesen?",
+  "answer": "Bist",
+  "explanation": {
+   "es": "Movimiento o cambio de estado (y sein, bleiben): Perfekt con sein.",
+   "de": "Bewegung, Zustandswechsel, sein, bleiben: Perfekt mit sein.",
+   "en": "Movement, change of state, sein, bleiben: perfect with sein."
+  },
+  "translation": {
+   "es": "¿Ya has estado en México?",
+   "en": "Have you ever been to Mexico?"
+  },
+  "options": [
+   "Bist",
+   "Hast",
+   "Ist"
+  ]
+ },
+ {
+  "id": "a2-a0aa5f590a2b",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Perfekt sein",
+  "sentence": "Wir ___ letzten Sommer umgezogen.",
+  "answer": "sind",
+  "explanation": {
+   "es": "Movimiento o cambio de estado (y sein, bleiben): Perfekt con sein.",
+   "de": "Bewegung, Zustandswechsel, sein, bleiben: Perfekt mit sein.",
+   "en": "Movement, change of state, sein, bleiben: perfect with sein."
+  },
+  "translation": {
+   "es": "Nos mudamos el verano pasado.",
+   "en": "We moved last summer."
+  },
+  "options": [
+   "sind",
+   "haben",
+   "seid"
+  ]
+ },
+ {
+  "id": "a2-28daa67a7dff",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Perfekt sein",
+  "sentence": "Milly ___ in den Garten gelaufen.",
+  "answer": "ist",
+  "explanation": {
+   "es": "Movimiento o cambio de estado (y sein, bleiben): Perfekt con sein.",
+   "de": "Bewegung, Zustandswechsel, sein, bleiben: Perfekt mit sein.",
+   "en": "Movement, change of state, sein, bleiben: perfect with sein."
+  },
+  "translation": {
+   "es": "Milly corrió al jardín.",
+   "en": "Milly ran into the garden."
+  },
+  "options": [
+   "ist",
+   "hat",
+   "sind"
+  ]
+ },
+ {
+  "id": "a2-d56b8d4baf24",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Dativ",
+  "sentence": "Ich helfe ___ Mann.",
+  "answer": "dem",
+  "explanation": {
+   "es": "helfen + dativo; masculino → dem.",
+   "de": "helfen + Dativ: dem.",
+   "en": "helfen + dative: dem."
+  },
+  "translation": {
+   "es": "Ayudo al hombre.",
+   "en": "I help the man."
+  },
+  "options": [
+   "dem",
+   "den",
+   "der"
+  ]
+ },
+ {
+  "id": "a2-61a278f908e0",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Dativ",
+  "sentence": "Das Kleid gefällt ___ Frau.",
+  "answer": "der",
+  "explanation": {
+   "es": "gefallen + dativo; femenino → der.",
+   "de": "gefallen + Dativ: der.",
+   "en": "gefallen + dative: der."
+  },
+  "translation": {
+   "es": "A la mujer le gusta el vestido.",
+   "en": "The woman likes the dress."
+  },
+  "options": [
+   "der",
+   "die",
+   "den"
+  ]
+ },
+ {
+  "id": "a2-67382db3faa1",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Dativ",
+  "sentence": "Wir danken ___ Lehrerin.",
+  "answer": "der",
+  "explanation": {
+   "es": "danken + dativo; femenino → der.",
+   "de": "danken + Dativ: der.",
+   "en": "danken + dative: der."
+  },
+  "translation": {
+   "es": "Agradecemos a la maestra.",
+   "en": "We thank the teacher."
+  },
+  "options": [
+   "der",
+   "die",
+   "dem"
+  ]
+ },
+ {
+  "id": "a2-d2b0ffcb2c84",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Dativ",
+  "sentence": "Das Auto gehört ___ Nachbarn.",
+  "answer": "dem",
+  "explanation": {
+   "es": "gehören + dativo; masculino → dem.",
+   "de": "gehören + Dativ: dem.",
+   "en": "gehören + dative: dem."
+  },
+  "translation": {
+   "es": "El carro es del vecino.",
+   "en": "The car belongs to the neighbour."
+  },
+  "options": [
+   "dem",
+   "den",
+   "der"
+  ]
+ },
+ {
+  "id": "a2-998999ac2f0c",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Dativ",
+  "sentence": "Ich gebe ___ Kind einen Apfel.",
+  "answer": "dem",
+  "explanation": {
+   "es": "A quién: dativo; neutro → dem.",
+   "de": "Wem? Dativ: dem Kind.",
+   "en": "To whom: dative: dem."
+  },
+  "translation": {
+   "es": "Le doy una manzana al niño.",
+   "en": "I give the child an apple."
+  },
+  "options": [
+   "dem",
+   "das",
+   "den"
+  ]
+ },
+ {
+  "id": "a2-b28058bea5f3",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Dativ",
+  "sentence": "Er schenkt ___ Freundin Blumen.",
+  "answer": "seiner",
+  "explanation": {
+   "es": "A quién: dativo; femenino → seiner.",
+   "de": "Wem? Dativ: seiner.",
+   "en": "To whom: dative: seiner."
+  },
+  "translation": {
+   "es": "Le regala flores a su novia.",
+   "en": "He gives his girlfriend flowers."
+  },
+  "options": [
+   "seiner",
+   "seine",
+   "seinen"
+  ]
+ },
+ {
+  "id": "a2-bd847073ec08",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Dativ",
+  "sentence": "Wir zeigen ___ Gästen die Stadt.",
+  "answer": "den",
+  "explanation": {
+   "es": "dativo plural: den + -n.",
+   "de": "Dativ Plural: den Gästen.",
+   "en": "dative plural: den …-n."
+  },
+  "translation": {
+   "es": "Mostramos la ciudad a los invitados.",
+   "en": "We show the guests the city."
+  },
+  "options": [
+   "den",
+   "die",
+   "dem"
+  ]
+ },
+ {
+  "id": "a2-af879bd2bd51",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Dativ",
+  "sentence": "Kannst du ___ das Salz geben? (a mí)",
+  "answer": "mir",
+  "explanation": {
+   "es": "A quién: dativo → mir.",
+   "de": "Dativ: mir.",
+   "en": "dative: mir."
+  },
+  "translation": {
+   "es": "¿Me pasas la sal?",
+   "en": "Can you pass me the salt?"
+  },
+  "options": [
+   "mir",
+   "mich",
+   "ich"
+  ]
+ },
+ {
+  "id": "a2-b163e7e2eaac",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Dativ",
+  "sentence": "Ich schreibe ___ eine E-Mail. (a ti)",
+  "answer": "dir",
+  "explanation": {
+   "es": "dativo → dir.",
+   "de": "Dativ: dir.",
+   "en": "dative: dir."
+  },
+  "translation": {
+   "es": "Te escribo un correo.",
+   "en": "I'll write you an e-mail."
+  },
+  "options": [
+   "dir",
+   "dich",
+   "du"
+  ]
+ },
+ {
+  "id": "a2-2ba87a768437",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Dativ",
+  "sentence": "Wie geht es ___? (a él)",
+  "answer": "ihm",
+  "explanation": {
+   "es": "Wie geht es + dativo: ihm.",
+   "de": "Dativ: ihm.",
+   "en": "dative: ihm."
+  },
+  "translation": {
+   "es": "¿Cómo está él?",
+   "en": "How is he?"
+  },
+  "options": [
+   "ihm",
+   "ihn",
+   "er"
+  ]
+ },
+ {
+  "id": "a2-4343bf3b0ca6",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Dativ",
+  "sentence": "Das Essen schmeckt ___. (a nosotros)",
+  "answer": "uns",
+  "explanation": {
+   "es": "schmecken + dativo: uns.",
+   "de": "schmecken + Dativ.",
+   "en": "schmecken + dative."
+  },
+  "translation": {
+   "es": "La comida nos sabe rica.",
+   "en": "We like the food."
+  },
+  "options": [
+   "uns",
+   "wir",
+   "unser"
+  ]
+ },
+ {
+  "id": "a2-b24290792802",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Dativ",
+  "sentence": "Ich gratuliere ___ zum Geburtstag. (a ti)",
+  "answer": "dir",
+  "explanation": {
+   "es": "gratulieren + dativo.",
+   "de": "gratulieren + Dativ.",
+   "en": "gratulieren + dative."
+  },
+  "translation": {
+   "es": "Te felicito por tu cumpleaños.",
+   "en": "Happy birthday to you."
+  },
+  "options": [
+   "dir",
+   "dich",
+   "du"
+  ]
+ },
+ {
+  "id": "a2-c4d977acf17b",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Dativ",
+  "sentence": "Die Schuhe passen ___ nicht. (a ella)",
+  "answer": "ihr",
+  "explanation": {
+   "es": "passen + dativo: ihr.",
+   "de": "passen + Dativ.",
+   "en": "passen + dative."
+  },
+  "translation": {
+   "es": "Los zapatos no le quedan.",
+   "en": "The shoes don't fit her."
+  },
+  "options": [
+   "ihr",
+   "sie",
+   "ihre"
+  ]
+ },
+ {
+  "id": "a2-bcdfe7ebaf7a",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Dativ",
+  "sentence": "Ich glaube ___ nicht. (a ustedes)",
+  "answer": "euch",
+  "explanation": {
+   "es": "glauben + dativo: euch.",
+   "de": "glauben + Dativ.",
+   "en": "glauben + dative."
+  },
+  "translation": {
+   "es": "No les creo.",
+   "en": "I don't believe you."
+  },
+  "options": [
+   "euch",
+   "ihr",
+   "eure"
+  ]
+ },
+ {
+  "id": "a2-89a4c3316d27",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Dativ",
+  "sentence": "Kannst du ___ helfen? (a nosotros)",
+  "answer": "uns",
+  "explanation": {
+   "es": "helfen + dativo: uns.",
+   "de": "helfen + Dativ.",
+   "en": "helfen + dative."
+  },
+  "translation": {
+   "es": "¿Nos puedes ayudar?",
+   "en": "Can you help us?"
+  },
+  "options": [
+   "uns",
+   "unser",
+   "wir"
+  ]
+ },
+ {
+  "id": "a2-95d4928f15d5",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Dativ",
+  "sentence": "Was tut ___ weh? (a ti)",
+  "answer": "dir",
+  "explanation": {
+   "es": "wehtun + dativo.",
+   "de": "wehtun + Dativ.",
+   "en": "wehtun + dative."
+  },
+  "translation": {
+   "es": "¿Qué te duele?",
+   "en": "What hurts?"
+  },
+  "options": [
+   "dir",
+   "dich",
+   "du"
+  ]
+ },
+ {
+  "id": "a2-4a2098ed0fdd",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Dativ",
+  "sentence": "Ich fahre mit ___ Kollegen zur Arbeit.",
+  "answer": "meinem",
+  "explanation": {
+   "es": "mit + dativo; masculino → meinem.",
+   "de": "mit + Dativ.",
+   "en": "mit + dative."
+  },
+  "translation": {
+   "es": "Voy al trabajo con mi colega.",
+   "en": "I go to work with my colleague."
+  },
+  "options": [
+   "meinem",
+   "meinen",
+   "mein"
+  ]
+ },
+ {
+  "id": "a2-c18c02eaa3c1",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Dativ",
+  "sentence": "Nach ___ Unterricht gehen wir essen.",
+  "answer": "dem",
+  "explanation": {
+   "es": "nach + dativo; masculino → dem.",
+   "de": "nach + Dativ.",
+   "en": "nach + dative."
+  },
+  "translation": {
+   "es": "Después de la clase vamos a comer.",
+   "en": "After class we go to eat."
+  },
+  "options": [
+   "dem",
+   "den",
+   "der"
+  ]
+ },
+ {
+  "id": "a2-68727c7fc325",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Dativ",
+  "sentence": "Seit ___ Jahr wohnt sie in München.",
+  "answer": "einem",
+  "explanation": {
+   "es": "seit + dativo; neutro → einem.",
+   "de": "seit + Dativ.",
+   "en": "seit + dative."
+  },
+  "translation": {
+   "es": "Vive en Múnich desde hace un año.",
+   "en": "She has lived in Munich for a year."
+  },
+  "options": [
+   "einem",
+   "einen",
+   "ein"
+  ]
+ },
+ {
+  "id": "a2-eb5d73bf4ae4",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Dativ",
+  "sentence": "Ich komme gerade von ___ Arbeit.",
+  "answer": "der",
+  "explanation": {
+   "es": "von + dativo; femenino → der.",
+   "de": "von + Dativ.",
+   "en": "von + dative."
+  },
+  "translation": {
+   "es": "Vengo del trabajo.",
+   "en": "I'm just coming from work."
+  },
+  "options": [
+   "der",
+   "die",
+   "dem"
+  ]
+ },
+ {
+  "id": "a2-e1d599b2d3e0",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Dativ",
+  "sentence": "Das Hotel liegt gegenüber ___ Bahnhof.",
+  "answer": "dem",
+  "explanation": {
+   "es": "gegenüber + dativo.",
+   "de": "gegenüber + Dativ.",
+   "en": "gegenüber + dative."
+  },
+  "translation": {
+   "es": "El hotel está frente a la estación.",
+   "en": "The hotel is opposite the station."
+  },
+  "options": [
+   "dem",
+   "den",
+   "der"
+  ]
+ },
+ {
+  "id": "a2-9203be739ad9",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Dativ",
+  "sentence": "Außer ___ Bruder kommen alle.",
+  "answer": "meinem",
+  "explanation": {
+   "es": "außer + dativo.",
+   "de": "außer + Dativ.",
+   "en": "außer + dative."
+  },
+  "translation": {
+   "es": "Vienen todos menos mi hermano.",
+   "en": "Everyone is coming except my brother."
+  },
+  "options": [
+   "meinem",
+   "meinen",
+   "mein"
+  ]
+ },
+ {
+  "id": "a2-9ef9c53198f4",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Wechselpräpositionen",
+  "sentence": "Ich lege die Zeitung auf ___ Schreibtisch.",
+  "answer": "den",
+  "explanation": {
+   "es": "Wohin? (movimiento) → acusativo.",
+   "de": "Wohin? → Akkusativ.",
+   "en": "Where to? → accusative."
+  },
+  "translation": {
+   "es": "Pongo el periódico sobre el escritorio.",
+   "en": "I put the newspaper on the desk."
+  },
+  "options": [
+   "den",
+   "dem",
+   "der"
+  ]
+ },
+ {
+  "id": "a2-04b780cfdfa1",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Wechselpräpositionen",
+  "sentence": "Die Zeitung liegt auf ___ Schreibtisch.",
+  "answer": "dem",
+  "explanation": {
+   "es": "Wo? (lugar) → dativo.",
+   "de": "Wo? → Dativ.",
+   "en": "Where? → dative."
+  },
+  "translation": {
+   "es": "El periódico está sobre el escritorio.",
+   "en": "The newspaper is on the desk."
+  },
+  "options": [
+   "dem",
+   "den",
+   "der"
+  ]
+ },
+ {
+  "id": "a2-9047e267dbb0",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Wechselpräpositionen",
+  "sentence": "Ich hänge das Bild an ___ Wand.",
+  "answer": "die",
+  "explanation": {
+   "es": "Wohin? (movimiento) → acusativo.",
+   "de": "Wohin? → Akkusativ.",
+   "en": "Where to? → accusative."
+  },
+  "translation": {
+   "es": "Cuelgo el cuadro en la pared.",
+   "en": "I hang the picture on the wall."
+  },
+  "options": [
+   "die",
+   "der",
+   "den"
+  ]
+ },
+ {
+  "id": "a2-dd353f521a48",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Wechselpräpositionen",
+  "sentence": "Jetzt hängt das Bild an ___ Wand.",
+  "answer": "der",
+  "explanation": {
+   "es": "Wo? (lugar) → dativo.",
+   "de": "Wo? → Dativ.",
+   "en": "Where? → dative."
+  },
+  "translation": {
+   "es": "Ahora el cuadro cuelga en la pared.",
+   "en": "Now the picture is hanging on the wall."
+  },
+  "options": [
+   "der",
+   "die",
+   "dem"
+  ]
+ },
+ {
+  "id": "a2-75d750284ef7",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Wechselpräpositionen",
+  "sentence": "Wir gehen in ___ Park.",
+  "answer": "den",
+  "explanation": {
+   "es": "Wohin? (movimiento) → acusativo.",
+   "de": "Wohin? → Akkusativ.",
+   "en": "Where to? → accusative."
+  },
+  "translation": {
+   "es": "Vamos al parque.",
+   "en": "We are going to the park."
+  },
+  "options": [
+   "den",
+   "dem",
+   "der"
+  ]
+ },
+ {
+  "id": "a2-8c7fbc362b91",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Wechselpräpositionen",
+  "sentence": "Wir sind in ___ Park.",
+  "answer": "dem",
+  "explanation": {
+   "es": "Wo? (lugar) → dativo.",
+   "de": "Wo? → Dativ.",
+   "en": "Where? → dative."
+  },
+  "translation": {
+   "es": "Estamos en el parque.",
+   "en": "We are in the park."
+  },
+  "options": [
+   "dem",
+   "den",
+   "der"
+  ]
+ },
+ {
+  "id": "a2-dfb5c73818c8",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Wechselpräpositionen",
+  "sentence": "Stell die Flasche in ___ Kühlschrank!",
+  "answer": "den",
+  "explanation": {
+   "es": "Wohin? (movimiento) → acusativo.",
+   "de": "Wohin? → Akkusativ.",
+   "en": "Where to? → accusative."
+  },
+  "translation": {
+   "es": "¡Pon la botella en el refrigerador!",
+   "en": "Put the bottle in the fridge!"
+  },
+  "options": [
+   "den",
+   "dem",
+   "der"
+  ]
+ },
+ {
+  "id": "a2-d5c217545f0c",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Wechselpräpositionen",
+  "sentence": "Die Flasche steht in ___ Kühlschrank.",
+  "answer": "dem",
+  "explanation": {
+   "es": "Wo? (lugar) → dativo.",
+   "de": "Wo? → Dativ.",
+   "en": "Where? → dative."
+  },
+  "translation": {
+   "es": "La botella está en el refrigerador.",
+   "en": "The bottle is in the fridge."
+  },
+  "options": [
+   "dem",
+   "den",
+   "der"
+  ]
+ },
+ {
+  "id": "a2-1dfb634b3c0c",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Wechselpräpositionen",
+  "sentence": "Milly springt auf ___ Sofa.",
+  "answer": "das",
+  "explanation": {
+   "es": "Wohin? (movimiento) → acusativo.",
+   "de": "Wohin? → Akkusativ.",
+   "en": "Where to? → accusative."
+  },
+  "translation": {
+   "es": "Milly salta al sofá.",
+   "en": "Milly jumps onto the sofa."
+  },
+  "options": [
+   "das",
+   "dem",
+   "den"
+  ]
+ },
+ {
+  "id": "a2-db3892f46a08",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Wechselpräpositionen",
+  "sentence": "Milly schläft auf ___ Sofa.",
+  "answer": "dem",
+  "explanation": {
+   "es": "Wo? (lugar) → dativo.",
+   "de": "Wo? → Dativ.",
+   "en": "Where? → dative."
+  },
+  "translation": {
+   "es": "Milly duerme en el sofá.",
+   "en": "Milly sleeps on the sofa."
+  },
+  "options": [
+   "dem",
+   "das",
+   "den"
+  ]
+ },
+ {
+  "id": "a2-2244fe25ab5f",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Wechselpräpositionen",
+  "sentence": "Ich setze mich neben ___ Fenster.",
+  "answer": "das",
+  "explanation": {
+   "es": "Wohin? (movimiento) → acusativo.",
+   "de": "Wohin? → Akkusativ.",
+   "en": "Where to? → accusative."
+  },
+  "translation": {
+   "es": "Me siento junto a la ventana.",
+   "en": "I sit down next to the window."
+  },
+  "options": [
+   "das",
+   "dem",
+   "den"
+  ]
+ },
+ {
+  "id": "a2-e375de98ff9c",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Wechselpräpositionen",
+  "sentence": "Ich sitze neben ___ Fenster.",
+  "answer": "dem",
+  "explanation": {
+   "es": "Wo? (lugar) → dativo.",
+   "de": "Wo? → Dativ.",
+   "en": "Where? → dative."
+  },
+  "translation": {
+   "es": "Estoy sentado junto a la ventana.",
+   "en": "I am sitting next to the window."
+  },
+  "options": [
+   "dem",
+   "das",
+   "den"
+  ]
+ },
+ {
+  "id": "a2-65d84634c219",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Wechselpräpositionen",
+  "sentence": "Die Katze läuft unter ___ Bett.",
+  "answer": "das",
+  "explanation": {
+   "es": "Wohin? (movimiento) → acusativo.",
+   "de": "Wohin? → Akkusativ.",
+   "en": "Where to? → accusative."
+  },
+  "translation": {
+   "es": "El gato corre debajo de la cama.",
+   "en": "The cat runs under the bed."
+  },
+  "options": [
+   "das",
+   "dem",
+   "den"
+  ]
+ },
+ {
+  "id": "a2-8f56c89b515f",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Wechselpräpositionen",
+  "sentence": "Die Katze liegt unter ___ Bett.",
+  "answer": "dem",
+  "explanation": {
+   "es": "Wo? (lugar) → dativo.",
+   "de": "Wo? → Dativ.",
+   "en": "Where? → dative."
+  },
+  "translation": {
+   "es": "El gato está debajo de la cama.",
+   "en": "The cat is lying under the bed."
+  },
+  "options": [
+   "dem",
+   "das",
+   "den"
+  ]
+ },
+ {
+  "id": "a2-90243f6eb1d2",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Wechselpräpositionen",
+  "sentence": "Wir fahren an ___ Meer.",
+  "answer": "das",
+  "explanation": {
+   "es": "Wohin? (movimiento) → acusativo.",
+   "de": "Wohin? → Akkusativ.",
+   "en": "Where to? → accusative."
+  },
+  "translation": {
+   "es": "Vamos al mar.",
+   "en": "We are going to the sea."
+  },
+  "options": [
+   "das",
+   "dem",
+   "den"
+  ]
+ },
+ {
+  "id": "a2-f5636a8417cc",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Wechselpräpositionen",
+  "sentence": "Wir machen Urlaub an ___ Meer.",
+  "answer": "dem",
+  "explanation": {
+   "es": "Wo? (lugar) → dativo.",
+   "de": "Wo? → Dativ.",
+   "en": "Where? → dative."
+  },
+  "translation": {
+   "es": "Pasamos las vacaciones en el mar.",
+   "en": "We are on holiday by the sea."
+  },
+  "options": [
+   "dem",
+   "das",
+   "den"
+  ]
+ },
+ {
+  "id": "a2-e51b224084a0",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Wechselpräpositionen",
+  "sentence": "Er stellt das Fahrrad vor ___ Haus.",
+  "answer": "das",
+  "explanation": {
+   "es": "Wohin? (movimiento) → acusativo.",
+   "de": "Wohin? → Akkusativ.",
+   "en": "Where to? → accusative."
+  },
+  "translation": {
+   "es": "Pone la bici delante de la casa.",
+   "en": "He puts the bike in front of the house."
+  },
+  "options": [
+   "das",
+   "dem",
+   "den"
+  ]
+ },
+ {
+  "id": "a2-a0e6122c861c",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Wechselpräpositionen",
+  "sentence": "Das Fahrrad steht vor ___ Haus.",
+  "answer": "dem",
+  "explanation": {
+   "es": "Wo? (lugar) → dativo.",
+   "de": "Wo? → Dativ.",
+   "en": "Where? → dative."
+  },
+  "translation": {
+   "es": "La bici está delante de la casa.",
+   "en": "The bike is in front of the house."
+  },
+  "options": [
+   "dem",
+   "das",
+   "den"
+  ]
+ },
+ {
+  "id": "a2-a2cd8685007d",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Wechselpräpositionen",
+  "sentence": "Ich gehe in ___ Küche.",
+  "answer": "die",
+  "explanation": {
+   "es": "Wohin? (movimiento) → acusativo.",
+   "de": "Wohin? → Akkusativ.",
+   "en": "Where to? → accusative."
+  },
+  "translation": {
+   "es": "Voy a la cocina.",
+   "en": "I go into the kitchen."
+  },
+  "options": [
+   "die",
+   "der",
+   "den"
+  ]
+ },
+ {
+  "id": "a2-50fec23674fd",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Wechselpräpositionen",
+  "sentence": "Ich koche in ___ Küche.",
+  "answer": "der",
+  "explanation": {
+   "es": "Wo? (lugar) → dativo.",
+   "de": "Wo? → Dativ.",
+   "en": "Where? → dative."
+  },
+  "translation": {
+   "es": "Cocino en la cocina.",
+   "en": "I cook in the kitchen."
+  },
+  "options": [
+   "der",
+   "die",
+   "dem"
+  ]
+ },
+ {
+  "id": "a2-62e3ac6b7637",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Wechselpräpositionen",
+  "sentence": "Leg den Schlüssel zwischen ___ Bücher!",
+  "answer": "die",
+  "explanation": {
+   "es": "Wohin? (movimiento) → acusativo.",
+   "de": "Wohin? → Akkusativ.",
+   "en": "Where to? → accusative."
+  },
+  "translation": {
+   "es": "¡Pon la llave entre los libros!",
+   "en": "Put the key between the books!"
+  },
+  "options": [
+   "die",
+   "den",
+   "der"
+  ]
+ },
+ {
+  "id": "a2-84adb82422e0",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Wechselpräpositionen",
+  "sentence": "Der Schlüssel liegt zwischen ___ Büchern.",
+  "answer": "den",
+  "explanation": {
+   "es": "Wo? (lugar) → dativo.",
+   "de": "Wo? → Dativ.",
+   "en": "Where? → dative."
+  },
+  "translation": {
+   "es": "La llave está entre los libros.",
+   "en": "The key is between the books."
+  },
+  "options": [
+   "den",
+   "die",
+   "der"
+  ]
+ },
+ {
+  "id": "a2-a7e55da6c190",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Positionsverben",
+  "sentence": "Ich ___ das Handy auf den Tisch.",
+  "answer": "lege",
+  "explanation": {
+   "es": "legen (acción, acusativo) = poner acostado.",
+   "de": "legen + Akkusativ.",
+   "en": "legen = put (flat)."
+  },
+  "translation": {
+   "es": "Pongo el celular en la mesa.",
+   "en": "I put the phone on the table."
+  },
+  "options": [
+   "lege",
+   "liege",
+   "liegt"
+  ]
+ },
+ {
+  "id": "a2-498ed7df8630",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Positionsverben",
+  "sentence": "Das Handy ___ auf dem Tisch.",
+  "answer": "liegt",
+  "explanation": {
+   "es": "liegen (estado, dativo) = estar acostado.",
+   "de": "liegen + Dativ.",
+   "en": "liegen = lie."
+  },
+  "translation": {
+   "es": "El celular está en la mesa.",
+   "en": "The phone is on the table."
+  },
+  "options": [
+   "liegt",
+   "legt",
+   "lege"
+  ]
+ },
+ {
+  "id": "a2-4c5a27fbfc08",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Positionsverben",
+  "sentence": "Er ___ die Vase auf das Regal.",
+  "answer": "stellt",
+  "explanation": {
+   "es": "stellen = poner de pie.",
+   "de": "stellen + Akkusativ.",
+   "en": "stellen = put (upright)."
+  },
+  "translation": {
+   "es": "Pone el florero en el estante.",
+   "en": "He puts the vase on the shelf."
+  },
+  "options": [
+   "stellt",
+   "steht",
+   "stehen"
+  ]
+ },
+ {
+  "id": "a2-063b236f071a",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Positionsverben",
+  "sentence": "Die Vase ___ auf dem Regal.",
+  "answer": "steht",
+  "explanation": {
+   "es": "stehen = estar de pie.",
+   "de": "stehen + Dativ.",
+   "en": "stehen = stand."
+  },
+  "translation": {
+   "es": "El florero está en el estante.",
+   "en": "The vase is on the shelf."
+  },
+  "options": [
+   "steht",
+   "stellt",
+   "stellen"
+  ]
+ },
+ {
+  "id": "a2-88fec0f928c4",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Positionsverben",
+  "sentence": "Sie ___ das Bild an die Wand.",
+  "answer": "hängt",
+  "explanation": {
+   "es": "hängen (acción) + acusativo.",
+   "de": "hängen + Akkusativ.",
+   "en": "hang (action)."
+  },
+  "translation": {
+   "es": "Ella cuelga el cuadro en la pared.",
+   "en": "She hangs the picture on the wall."
+  },
+  "options": [
+   "hängt",
+   "hing",
+   "hangt"
+  ]
+ },
+ {
+  "id": "a2-c5fedae56b25",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Positionsverben",
+  "sentence": "Wir ___ uns auf die Bank.",
+  "answer": "setzen",
+  "explanation": {
+   "es": "sich setzen = sentarse (acción).",
+   "de": "sich setzen + Akkusativ.",
+   "en": "sit down."
+  },
+  "translation": {
+   "es": "Nos sentamos en la banca.",
+   "en": "We sit down on the bench."
+  },
+  "options": [
+   "setzen",
+   "sitzen",
+   "sitzt"
+  ]
+ },
+ {
+  "id": "a2-7423d7babcd6",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Positionsverben",
+  "sentence": "Wir ___ auf der Bank.",
+  "answer": "sitzen",
+  "explanation": {
+   "es": "sitzen = estar sentado.",
+   "de": "sitzen + Dativ.",
+   "en": "be sitting."
+  },
+  "translation": {
+   "es": "Estamos sentados en la banca.",
+   "en": "We are sitting on the bench."
+  },
+  "options": [
+   "sitzen",
+   "setzen",
+   "setzt"
+  ]
+ },
+ {
+  "id": "a2-bf4947377dfa",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Positionsverben",
+  "sentence": "Wo ___ meine Brille?",
+  "answer": "liegt",
+  "explanation": {
+   "es": "liegen = estar (acostado).",
+   "de": "liegen.",
+   "en": "lie."
+  },
+  "translation": {
+   "es": "¿Dónde están mis lentes?",
+   "en": "Where are my glasses?"
+  },
+  "options": [
+   "liegt",
+   "legt",
+   "lege"
+  ]
+ },
+ {
+  "id": "a2-d9c85570f299",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Komparativ",
+  "sentence": "Berlin ist ___ als Tlaxcala.",
+  "answer": "größer",
+  "explanation": {
+   "es": "Comparativo: groß → größer (+ als).",
+   "de": "Komparativ: größer als.",
+   "en": "comparative: größer than."
+  },
+  "translation": {
+   "es": "Berlín es más grande que Tlaxcala.",
+   "en": "Berlin is bigger than Tlaxcala."
+  },
+  "options": [
+   "größer",
+   "groß",
+   "am größten"
+  ]
+ },
+ {
+  "id": "a2-6fd3c5e55bc4",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Komparativ",
+  "sentence": "Mein Bruder ist ___ als ich.",
+  "answer": "älter",
+  "explanation": {
+   "es": "alt → älter.",
+   "de": "alt → älter.",
+   "en": "alt → älter."
+  },
+  "translation": {
+   "es": "Mi hermano es mayor que yo.",
+   "en": "My brother is older than me."
+  },
+  "options": [
+   "älter",
+   "alter",
+   "alt"
+  ]
+ },
+ {
+  "id": "a2-ecbfe44e0f81",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Komparativ",
+  "sentence": "Der Zug ist ___ als der Bus.",
+  "answer": "schneller",
+  "explanation": {
+   "es": "schnell → schneller.",
+   "de": "Komparativ + als.",
+   "en": "comparative + als."
+  },
+  "translation": {
+   "es": "El tren es más rápido que el autobús.",
+   "en": "The train is faster than the bus."
+  },
+  "options": [
+   "schneller",
+   "schnell",
+   "am schnellsten"
+  ]
+ },
+ {
+  "id": "a2-d472fb5bfbf0",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Komparativ",
+  "sentence": "Im Juli ist es ___ als im März.",
+  "answer": "wärmer",
+  "explanation": {
+   "es": "warm → wärmer.",
+   "de": "warm → wärmer.",
+   "en": "warm → wärmer."
+  },
+  "translation": {
+   "es": "En julio hace más calor que en marzo.",
+   "en": "It's warmer in July than in March."
+  },
+  "options": [
+   "wärmer",
+   "warm",
+   "wärmsten"
+  ]
+ },
+ {
+  "id": "a2-0a8e063d6a84",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Komparativ",
+  "sentence": "Im Urlaub fahre ich ___ ans Meer als in die Berge.",
+  "answer": "lieber",
+  "explanation": {
+   "es": "gern → lieber.",
+   "de": "gern → lieber.",
+   "en": "gern → lieber."
+  },
+  "translation": {
+   "es": "En vacaciones prefiero el mar a la montaña.",
+   "en": "On holiday I prefer the sea to the mountains."
+  },
+  "options": [
+   "lieber",
+   "gerner",
+   "mehr gern"
+  ]
+ },
+ {
+  "id": "a2-d6d97ef8553d",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Komparativ",
+  "sentence": "Heute habe ich ___ Zeit als gestern.",
+  "answer": "mehr",
+  "explanation": {
+   "es": "viel → mehr.",
+   "de": "viel → mehr.",
+   "en": "viel → mehr."
+  },
+  "translation": {
+   "es": "Hoy tengo más tiempo que ayer.",
+   "en": "I have more time today than yesterday."
+  },
+  "options": [
+   "mehr",
+   "viel",
+   "meist"
+  ]
+ },
+ {
+  "id": "a2-a50e862ce413",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Komparativ",
+  "sentence": "Dieses Handy ist ___ als das andere.",
+  "answer": "besser",
+  "explanation": {
+   "es": "gut → besser.",
+   "de": "gut → besser.",
+   "en": "gut → besser."
+  },
+  "translation": {
+   "es": "Este celular es mejor que el otro.",
+   "en": "This phone is better than the other."
+  },
+  "options": [
+   "besser",
+   "guter",
+   "gut"
+  ]
+ },
+ {
+  "id": "a2-424f0a0bfa7b",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Komparativ",
+  "sentence": "Milly ist so groß ___ ein kleiner Koffer.",
+  "answer": "wie",
+  "explanation": {
+   "es": "so … wie = tan … como.",
+   "de": "so … wie (gleich).",
+   "en": "as … as."
+  },
+  "translation": {
+   "es": "Milly es tan grande como una maleta pequeña.",
+   "en": "Milly is as big as a small suitcase."
+  },
+  "options": [
+   "wie",
+   "als",
+   "dann"
+  ]
+ },
+ {
+  "id": "a2-88d00a7a7b7a",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Komparativ",
+  "sentence": "Mein Auto ist teurer ___ dein Auto.",
+  "answer": "als",
+  "explanation": {
+   "es": "Comparativo + als.",
+   "de": "Komparativ + als.",
+   "en": "comparative + als."
+  },
+  "translation": {
+   "es": "Mi carro es más caro que el tuyo.",
+   "en": "My car is more expensive than yours."
+  },
+  "options": [
+   "als",
+   "wie",
+   "so"
+  ]
+ },
+ {
+  "id": "a2-819af604408b",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Komparativ",
+  "sentence": "Das ist der ___ Tag des Jahres.",
+  "answer": "längste",
+  "explanation": {
+   "es": "Superlativo: der längste.",
+   "de": "Superlativ: der längste.",
+   "en": "superlative: the longest."
+  },
+  "translation": {
+   "es": "Es el día más largo del año.",
+   "en": "It is the longest day of the year."
+  },
+  "options": [
+   "längste",
+   "längere",
+   "lang"
+  ]
+ },
+ {
+  "id": "a2-6d059e46bedd",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Komparativ",
+  "sentence": "Wer läuft am ___?",
+  "answer": "schnellsten",
+  "explanation": {
+   "es": "am + -sten.",
+   "de": "am schnellsten.",
+   "en": "am …sten."
+  },
+  "translation": {
+   "es": "¿Quién corre más rápido?",
+   "en": "Who runs the fastest?"
+  },
+  "options": [
+   "schnellsten",
+   "schneller",
+   "schnell"
+  ]
+ },
+ {
+  "id": "a2-3fbdcbdd2eaa",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Komparativ",
+  "sentence": "Pozole esse ich am ___.",
+  "answer": "liebsten",
+  "explanation": {
+   "es": "gern → am liebsten.",
+   "de": "gern → am liebsten.",
+   "en": "gern → am liebsten."
+  },
+  "translation": {
+   "es": "Lo que más me gusta comer es pozole.",
+   "en": "I like pozole best."
+  },
+  "options": [
+   "liebsten",
+   "lieber",
+   "gern"
+  ]
+ },
+ {
+  "id": "a2-cd2c75fc5126",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Komparativ",
+  "sentence": "Die Zugspitze ist der ___ Berg Deutschlands.",
+  "answer": "höchste",
+  "explanation": {
+   "es": "hoch → der höchste.",
+   "de": "hoch → höchste.",
+   "en": "hoch → highest."
+  },
+  "translation": {
+   "es": "La Zugspitze es la montaña más alta de Alemania.",
+   "en": "The Zugspitze is Germany's highest mountain."
+  },
+  "options": [
+   "höchste",
+   "hohe",
+   "höhere"
+  ]
+ },
+ {
+  "id": "a2-98b5be4071c2",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Komparativ",
+  "sentence": "Das ist das ___ Restaurant der Stadt.",
+  "answer": "beste",
+  "explanation": {
+   "es": "gut → das beste.",
+   "de": "gut → das beste.",
+   "en": "gut → the best."
+  },
+  "translation": {
+   "es": "Es el mejor restaurante de la ciudad.",
+   "en": "It is the best restaurant in town."
+  },
+  "options": [
+   "beste",
+   "besser",
+   "gut"
+  ]
+ },
+ {
+  "id": "a2-1b0ecf0c43b3",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Komparativ",
+  "sentence": "Im Dezember ist es am ___.",
+  "answer": "kältesten",
+  "explanation": {
+   "es": "kalt → am kältesten.",
+   "de": "kalt → am kältesten.",
+   "en": "kalt → coldest."
+  },
+  "translation": {
+   "es": "En diciembre hace más frío.",
+   "en": "It is coldest in December."
+  },
+  "options": [
+   "kältesten",
+   "kälter",
+   "kalt"
+  ]
+ },
+ {
+  "id": "a2-5b889d9e059e",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Komparativ",
+  "sentence": "Er arbeitet ___ als früher.",
+  "answer": "weniger",
+  "explanation": {
+   "es": "wenig → weniger.",
+   "de": "wenig → weniger.",
+   "en": "wenig → less."
+  },
+  "translation": {
+   "es": "Él trabaja menos que antes.",
+   "en": "He works less than before."
+  },
+  "options": [
+   "weniger",
+   "wenig",
+   "am wenigsten"
+  ]
+ },
+ {
+  "id": "a2-a8d635b3da39",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Komparativ",
+  "sentence": "Die Wohnung ist ___ als das Haus.",
+  "answer": "kleiner",
+  "explanation": {
+   "es": "klein → kleiner.",
+   "de": "klein → kleiner.",
+   "en": "klein → smaller."
+  },
+  "translation": {
+   "es": "El departamento es más pequeño que la casa.",
+   "en": "The flat is smaller than the house."
+  },
+  "options": [
+   "kleiner",
+   "klein",
+   "kleinste"
+  ]
+ },
+ {
+  "id": "a2-c17810b67705",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Komparativ",
+  "sentence": "Sie spricht ___ Deutsch als ich.",
+  "answer": "besser",
+  "explanation": {
+   "es": "gut → besser.",
+   "de": "gut → besser.",
+   "en": "gut → better."
+  },
+  "translation": {
+   "es": "Ella habla alemán mejor que yo.",
+   "en": "She speaks German better than me."
+  },
+  "options": [
+   "besser",
+   "gut",
+   "am besten"
+  ]
+ },
+ {
+  "id": "a2-74f5bf0c0a40",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Komparativ",
+  "sentence": "Mein ___ Bruder heißt Luis. (el más joven)",
+  "answer": "jüngster",
+  "explanation": {
+   "es": "jung → der jüngste / mein jüngster.",
+   "de": "Superlativ: mein jüngster.",
+   "en": "superlative: my youngest."
+  },
+  "translation": {
+   "es": "Mi hermano menor se llama Luis.",
+   "en": "My youngest brother is called Luis."
+  },
+  "options": [
+   "jüngster",
+   "jünger",
+   "jung"
+  ]
+ },
+ {
+  "id": "a2-5547009ba4b1",
+  "level": "A2",
+  "kind": "order",
+  "topic": "Nebensätze",
+  "sentence": "",
+  "answer": "Ich lerne Deutsch, weil ich in Berlin arbeiten möchte.",
+  "explanation": {
+   "es": "En la subordinada el verbo conjugado va al final.",
+   "de": "Im Nebensatz steht das Verb am Ende.",
+   "en": "In a subordinate clause the verb goes last."
+  },
+  "translation": {
+   "es": "Aprendo alemán porque quiero trabajar en Berlín.",
+   "en": "I'm learning German because I want to work in Berlin."
+  },
+  "options": [
+   "in",
+   "Berlin",
+   "möchte",
+   "weil",
+   "arbeiten",
+   "lerne",
+   "Ich",
+   "Deutsch,",
+   "ich"
+  ]
+ },
+ {
+  "id": "a2-2900657cac4f",
+  "level": "A2",
+  "kind": "order",
+  "topic": "Nebensätze",
+  "sentence": "",
+  "answer": "Sie bleibt heute im Bett, weil sie Fieber hat.",
+  "explanation": {
+   "es": "En la subordinada el verbo conjugado va al final.",
+   "de": "Im Nebensatz steht das Verb am Ende.",
+   "en": "In a subordinate clause the verb goes last."
+  },
+  "translation": {
+   "es": "Hoy se queda en cama porque tiene fiebre.",
+   "en": "She is staying in bed today because she has a fever."
+  },
+  "options": [
+   "hat",
+   "Sie",
+   "Fieber",
+   "heute",
+   "sie",
+   "Bett,",
+   "im",
+   "weil",
+   "bleibt"
+  ]
+ },
+ {
+  "id": "a2-3d9a505ee579",
+  "level": "A2",
+  "kind": "order",
+  "topic": "Nebensätze",
+  "sentence": "",
+  "answer": "Er sagt, dass er keine Zeit hat.",
+  "explanation": {
+   "es": "En la subordinada el verbo conjugado va al final.",
+   "de": "Im Nebensatz steht das Verb am Ende.",
+   "en": "In a subordinate clause the verb goes last."
+  },
+  "translation": {
+   "es": "Dice que no tiene tiempo.",
+   "en": "He says he has no time."
+  },
+  "options": [
+   "sagt,",
+   "dass",
+   "keine",
+   "hat",
+   "Er",
+   "Zeit",
+   "er"
+  ]
+ },
+ {
+  "id": "a2-cd17f6e0f28e",
+  "level": "A2",
+  "kind": "order",
+  "topic": "Nebensätze",
+  "sentence": "",
+  "answer": "Ich glaube, dass es morgen regnet.",
+  "explanation": {
+   "es": "En la subordinada el verbo conjugado va al final.",
+   "de": "Im Nebensatz steht das Verb am Ende.",
+   "en": "In a subordinate clause the verb goes last."
+  },
+  "translation": {
+   "es": "Creo que mañana llueve.",
+   "en": "I think it will rain tomorrow."
+  },
+  "options": [
+   "morgen",
+   "Ich",
+   "es",
+   "glaube,",
+   "dass",
+   "regnet"
+  ]
+ },
+ {
+  "id": "a2-3a8ea6d60554",
+  "level": "A2",
+  "kind": "order",
+  "topic": "Nebensätze",
+  "sentence": "",
+  "answer": "Wenn ich Zeit habe, besuche ich dich.",
+  "explanation": {
+   "es": "En la subordinada el verbo conjugado va al final.",
+   "de": "Im Nebensatz steht das Verb am Ende.",
+   "en": "In a subordinate clause the verb goes last."
+  },
+  "translation": {
+   "es": "Si tengo tiempo, te visito.",
+   "en": "If I have time, I'll visit you."
+  },
+  "options": [
+   "ich",
+   "Zeit",
+   "Wenn",
+   "ich",
+   "dich",
+   "habe,",
+   "besuche"
+  ]
+ },
+ {
+  "id": "a2-5022bd535c43",
+  "level": "A2",
+  "kind": "order",
+  "topic": "Nebensätze",
+  "sentence": "",
+  "answer": "Wenn es regnet, bleiben wir zu Hause.",
+  "explanation": {
+   "es": "En la subordinada el verbo conjugado va al final.",
+   "de": "Im Nebensatz steht das Verb am Ende.",
+   "en": "In a subordinate clause the verb goes last."
+  },
+  "translation": {
+   "es": "Si llueve, nos quedamos en casa.",
+   "en": "If it rains, we stay at home."
+  },
+  "options": [
+   "regnet,",
+   "zu",
+   "Hause",
+   "wir",
+   "Wenn",
+   "es",
+   "bleiben"
+  ]
+ },
+ {
+  "id": "a2-3afe2eee7207",
+  "level": "A2",
+  "kind": "order",
+  "topic": "Nebensätze",
+  "sentence": "",
+  "answer": "Weißt du, ob der Laden offen ist?",
+  "explanation": {
+   "es": "En la subordinada el verbo conjugado va al final.",
+   "de": "Im Nebensatz steht das Verb am Ende.",
+   "en": "In a subordinate clause the verb goes last."
+  },
+  "translation": {
+   "es": "¿Sabes si la tienda está abierta?",
+   "en": "Do you know if the shop is open?"
+  },
+  "options": [
+   "offen",
+   "ist",
+   "ob",
+   "der",
+   "Weißt",
+   "Laden",
+   "du,"
+  ]
+ },
+ {
+  "id": "a2-d1118a188448",
+  "level": "A2",
+  "kind": "order",
+  "topic": "Nebensätze",
+  "sentence": "",
+  "answer": "Ich frage, wann der Zug kommt.",
+  "explanation": {
+   "es": "En la subordinada el verbo conjugado va al final.",
+   "de": "Im Nebensatz steht das Verb am Ende.",
+   "en": "In a subordinate clause the verb goes last."
+  },
+  "translation": {
+   "es": "Pregunto cuándo llega el tren.",
+   "en": "I ask when the train is coming."
+  },
+  "options": [
+   "Ich",
+   "wann",
+   "Zug",
+   "kommt",
+   "der",
+   "frage,"
+  ]
+ },
+ {
+  "id": "a2-293f62a9e271",
+  "level": "A2",
+  "kind": "order",
+  "topic": "Nebensätze",
+  "sentence": "",
+  "answer": "Sie ist froh, dass du gekommen bist.",
+  "explanation": {
+   "es": "En la subordinada el verbo conjugado va al final.",
+   "de": "Im Nebensatz steht das Verb am Ende.",
+   "en": "In a subordinate clause the verb goes last."
+  },
+  "translation": {
+   "es": "Está contenta de que hayas venido.",
+   "en": "She is glad you came."
+  },
+  "options": [
+   "dass",
+   "gekommen",
+   "bist",
+   "du",
+   "Sie",
+   "ist",
+   "froh,"
+  ]
+ },
+ {
+  "id": "a2-774d7be41ded",
+  "level": "A2",
+  "kind": "order",
+  "topic": "Nebensätze",
+  "sentence": "",
+  "answer": "Wir gehen spazieren, obwohl es kalt ist.",
+  "explanation": {
+   "es": "En la subordinada el verbo conjugado va al final.",
+   "de": "Im Nebensatz steht das Verb am Ende.",
+   "en": "In a subordinate clause the verb goes last."
+  },
+  "translation": {
+   "es": "Salimos a pasear aunque hace frío.",
+   "en": "We go for a walk although it is cold."
+  },
+  "options": [
+   "obwohl",
+   "es",
+   "gehen",
+   "kalt",
+   "spazieren,",
+   "ist",
+   "Wir"
+  ]
+ },
+ {
+  "id": "a2-7d2708d5c8cb",
+  "level": "A2",
+  "kind": "order",
+  "topic": "Nebensätze",
+  "sentence": "",
+  "answer": "Ich weiß nicht, wo er wohnt.",
+  "explanation": {
+   "es": "En la subordinada el verbo conjugado va al final.",
+   "de": "Im Nebensatz steht das Verb am Ende.",
+   "en": "In a subordinate clause the verb goes last."
+  },
+  "translation": {
+   "es": "No sé dónde vive.",
+   "en": "I don't know where he lives."
+  },
+  "options": [
+   "weiß",
+   "nicht,",
+   "Ich",
+   "wo",
+   "wohnt",
+   "er"
+  ]
+ },
+ {
+  "id": "a2-3d6ff8705a19",
+  "level": "A2",
+  "kind": "order",
+  "topic": "Nebensätze",
+  "sentence": "",
+  "answer": "Als ich klein war, hatte ich einen Hund.",
+  "explanation": {
+   "es": "En la subordinada el verbo conjugado va al final.",
+   "de": "Im Nebensatz steht das Verb am Ende.",
+   "en": "In a subordinate clause the verb goes last."
+  },
+  "translation": {
+   "es": "Cuando era pequeño tenía un perro.",
+   "en": "When I was little I had a dog."
+  },
+  "options": [
+   "ich",
+   "hatte",
+   "klein",
+   "Als",
+   "einen",
+   "war,",
+   "ich",
+   "Hund"
+  ]
+ },
+ {
+  "id": "a2-fafe5b397e20",
+  "level": "A2",
+  "kind": "order",
+  "topic": "Nebensätze",
+  "sentence": "",
+  "answer": "Ruf mich an, wenn du angekommen bist.",
+  "explanation": {
+   "es": "En la subordinada el verbo conjugado va al final.",
+   "de": "Im Nebensatz steht das Verb am Ende.",
+   "en": "In a subordinate clause the verb goes last."
+  },
+  "translation": {
+   "es": "Llámame cuando hayas llegado.",
+   "en": "Call me when you have arrived."
+  },
+  "options": [
+   "bist",
+   "an,",
+   "angekommen",
+   "Ruf",
+   "mich",
+   "wenn",
+   "du"
+  ]
+ },
+ {
+  "id": "a2-8e1fa0148316",
+  "level": "A2",
+  "kind": "order",
+  "topic": "Nebensätze",
+  "sentence": "",
+  "answer": "Es ist wichtig, dass du jeden Tag übst.",
+  "explanation": {
+   "es": "En la subordinada el verbo conjugado va al final.",
+   "de": "Im Nebensatz steht das Verb am Ende.",
+   "en": "In a subordinate clause the verb goes last."
+  },
+  "translation": {
+   "es": "Es importante que practiques cada día.",
+   "en": "It's important that you practise every day."
+  },
+  "options": [
+   "übst",
+   "Tag",
+   "du",
+   "Es",
+   "dass",
+   "ist",
+   "jeden",
+   "wichtig,"
+  ]
+ },
+ {
+  "id": "a2-11438ae465c8",
+  "level": "A2",
+  "kind": "order",
+  "topic": "Nebensätze",
+  "sentence": "",
+  "answer": "Kannst du mir sagen, wie spät es ist?",
+  "explanation": {
+   "es": "En la subordinada el verbo conjugado va al final.",
+   "de": "Im Nebensatz steht das Verb am Ende.",
+   "en": "In a subordinate clause the verb goes last."
+  },
+  "translation": {
+   "es": "¿Me puedes decir qué hora es?",
+   "en": "Can you tell me what time it is?"
+  },
+  "options": [
+   "es",
+   "wie",
+   "spät",
+   "du",
+   "mir",
+   "ist",
+   "sagen,",
+   "Kannst"
+  ]
+ },
+ {
+  "id": "a2-d73a2cd91880",
+  "level": "A2",
+  "kind": "order",
+  "topic": "Nebensätze",
+  "sentence": "",
+  "answer": "Ich hoffe, dass wir uns bald sehen.",
+  "explanation": {
+   "es": "En la subordinada el verbo conjugado va al final.",
+   "de": "Im Nebensatz steht das Verb am Ende.",
+   "en": "In a subordinate clause the verb goes last."
+  },
+  "translation": {
+   "es": "Espero que nos veamos pronto.",
+   "en": "I hope we see each other soon."
+  },
+  "options": [
+   "wir",
+   "sehen",
+   "hoffe,",
+   "dass",
+   "bald",
+   "Ich",
+   "uns"
+  ]
+ },
+ {
+  "id": "a2-f6c5787b4986",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Nebensätze",
+  "sentence": "Ich komme nicht, ___ ich arbeiten muss.",
+  "answer": "weil",
+  "explanation": {
+   "es": "weil = porque.",
+   "de": "weil = Grund.",
+   "en": "weil = because."
+  },
+  "translation": {
+   "es": "No voy porque tengo que trabajar.",
+   "en": "I'm not coming because I have to work."
+  },
+  "options": [
+   "weil",
+   "dass",
+   "ob"
+  ]
+ },
+ {
+  "id": "a2-3d7515e0c154",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Nebensätze",
+  "sentence": "Ich weiß, ___ du recht hast.",
+  "answer": "dass",
+  "explanation": {
+   "es": "dass = que.",
+   "de": "dass.",
+   "en": "dass = that."
+  },
+  "translation": {
+   "es": "Sé que tienes razón.",
+   "en": "I know you are right."
+  },
+  "options": [
+   "dass",
+   "ob",
+   "wenn"
+  ]
+ },
+ {
+  "id": "a2-e6f6c84351f8",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Nebensätze",
+  "sentence": "Ich weiß nicht, ___ er kommt.",
+  "answer": "ob",
+  "explanation": {
+   "es": "ob = si (pregunta indirecta).",
+   "de": "ob = indirekte Ja/Nein-Frage.",
+   "en": "ob = whether."
+  },
+  "translation": {
+   "es": "No sé si viene.",
+   "en": "I don't know whether he is coming."
+  },
+  "options": [
+   "ob",
+   "dass",
+   "weil"
+  ]
+ },
+ {
+  "id": "a2-4e3bdfa8e076",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Nebensätze",
+  "sentence": "___ ich jung war, wohnte ich in Puebla.",
+  "answer": "Als",
+  "explanation": {
+   "es": "als = cuando (una vez en el pasado).",
+   "de": "als = einmalig, Vergangenheit.",
+   "en": "als = when (once, past)."
+  },
+  "translation": {
+   "es": "Cuando era joven vivía en Puebla.",
+   "en": "When I was young I lived in Puebla."
+  },
+  "options": [
+   "Als",
+   "Wenn",
+   "Ob"
+  ]
+ },
+ {
+  "id": "a2-78d7baac9e7c",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Nebensätze",
+  "sentence": "___ ich nach Hause komme, koche ich.",
+  "answer": "Wenn",
+  "explanation": {
+   "es": "wenn = cuando (repetido/presente).",
+   "de": "wenn = wiederholt/Gegenwart.",
+   "en": "wenn = when(ever)."
+  },
+  "translation": {
+   "es": "Cuando llego a casa, cocino.",
+   "en": "When I get home, I cook."
+  },
+  "options": [
+   "Wenn",
+   "Als",
+   "Ob"
+  ]
+ },
+ {
+  "id": "a2-4a8fb12a0d90",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Nebensätze",
+  "sentence": "Er geht arbeiten, ___ er krank ist.",
+  "answer": "obwohl",
+  "explanation": {
+   "es": "obwohl = aunque.",
+   "de": "obwohl = Gegensatz.",
+   "en": "obwohl = although."
+  },
+  "translation": {
+   "es": "Va a trabajar aunque está enfermo.",
+   "en": "He goes to work although he is ill."
+  },
+  "options": [
+   "obwohl",
+   "weil",
+   "dass"
+  ]
+ },
+ {
+  "id": "a2-9ab6eedb9caf",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Nebensätze",
+  "sentence": "Ich lerne viel, ___ ich die Prüfung bestehe.",
+  "answer": "damit",
+  "explanation": {
+   "es": "damit = para que.",
+   "de": "damit = Ziel.",
+   "en": "damit = so that."
+  },
+  "translation": {
+   "es": "Estudio mucho para aprobar el examen.",
+   "en": "I study a lot so that I pass the exam."
+  },
+  "options": [
+   "damit",
+   "obwohl",
+   "ob"
+  ]
+ },
+ {
+  "id": "a2-8a9b4f9d3ad3",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Nebensätze",
+  "sentence": "Sag mir bitte, ___ du heißt.",
+  "answer": "wie",
+  "explanation": {
+   "es": "wie = cómo (pregunta indirecta).",
+   "de": "wie = indirekte W-Frage.",
+   "en": "wie = how."
+  },
+  "translation": {
+   "es": "Dime cómo te llamas.",
+   "en": "Please tell me your name."
+  },
+  "options": [
+   "wie",
+   "ob",
+   "dass"
+  ]
+ },
+ {
+  "id": "a2-5236618b106e",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Nebensätze",
+  "sentence": "Ich bin müde, ___ ich schlecht geschlafen habe.",
+  "answer": "weil",
+  "explanation": {
+   "es": "weil + verbo al final.",
+   "de": "weil + Verb am Ende.",
+   "en": "weil + verb last."
+  },
+  "translation": {
+   "es": "Estoy cansado porque dormí mal.",
+   "en": "I'm tired because I slept badly."
+  },
+  "options": [
+   "weil",
+   "denn",
+   "deshalb"
+  ]
+ },
+ {
+  "id": "a2-2ddff135aaf7",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Nebensätze",
+  "sentence": "Ich bin müde, ___ ich habe schlecht geschlafen.",
+  "answer": "denn",
+  "explanation": {
+   "es": "denn + orden normal (verbo en posición 2).",
+   "de": "denn + Verb Position 2.",
+   "en": "denn + normal word order."
+  },
+  "translation": {
+   "es": "Estoy cansado, pues dormí mal.",
+   "en": "I'm tired, for I slept badly."
+  },
+  "options": [
+   "denn",
+   "weil",
+   "dass"
+  ]
+ },
+ {
+  "id": "a2-c2ac752b776c",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Nebensätze",
+  "sentence": "Es regnet, ___ bleiben wir zu Hause.",
+  "answer": "deshalb",
+  "explanation": {
+   "es": "deshalb = por eso (verbo después).",
+   "de": "deshalb + Verb direkt danach.",
+   "en": "deshalb = therefore."
+  },
+  "translation": {
+   "es": "Llueve, por eso nos quedamos en casa.",
+   "en": "It's raining, so we stay home."
+  },
+  "options": [
+   "deshalb",
+   "weil",
+   "obwohl"
+  ]
+ },
+ {
+  "id": "a2-ad866c6695bf",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Reflexive Verben",
+  "sentence": "Ich freue ___ auf das Wochenende.",
+  "answer": "mich",
+  "explanation": {
+   "es": "sich freuen auf; ich → mich.",
+   "de": "ich → mich.",
+   "en": "ich → mich."
+  },
+  "translation": {
+   "es": "Me alegra que llegue el fin de semana.",
+   "en": "I'm looking forward to the weekend."
+  },
+  "options": [
+   "mich",
+   "mir",
+   "dich"
+  ]
+ },
+ {
+  "id": "a2-4978bea2ce7c",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Reflexive Verben",
+  "sentence": "Du musst ___ beeilen.",
+  "answer": "dich",
+  "explanation": {
+   "es": "sich beeilen; du → dich.",
+   "de": "du → dich.",
+   "en": "du → dich."
+  },
+  "translation": {
+   "es": "Tienes que darte prisa.",
+   "en": "You have to hurry."
+  },
+  "options": [
+   "dich",
+   "dir",
+   "sich"
+  ]
+ },
+ {
+  "id": "a2-8131885f5c84",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Reflexive Verben",
+  "sentence": "Er interessiert ___ für Fußball.",
+  "answer": "sich",
+  "explanation": {
+   "es": "er → sich.",
+   "de": "er → sich.",
+   "en": "er → sich."
+  },
+  "translation": {
+   "es": "A él le interesa el fútbol.",
+   "en": "He is interested in football."
+  },
+  "options": [
+   "sich",
+   "ihn",
+   "ihm"
+  ]
+ },
+ {
+  "id": "a2-a1bc2a276066",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Reflexive Verben",
+  "sentence": "Wir treffen ___ um acht.",
+  "answer": "uns",
+  "explanation": {
+   "es": "wir → uns.",
+   "de": "wir → uns.",
+   "en": "wir → uns."
+  },
+  "translation": {
+   "es": "Nos vemos a las ocho.",
+   "en": "We're meeting at eight."
+  },
+  "options": [
+   "uns",
+   "sich",
+   "euch"
+  ]
+ },
+ {
+  "id": "a2-c6a712ff3af8",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Reflexive Verben",
+  "sentence": "Habt ihr ___ gut erholt?",
+  "answer": "euch",
+  "explanation": {
+   "es": "ihr → euch.",
+   "de": "ihr → euch.",
+   "en": "ihr → euch."
+  },
+  "translation": {
+   "es": "¿Descansaron bien?",
+   "en": "Did you have a good rest?"
+  },
+  "options": [
+   "euch",
+   "sich",
+   "uns"
+  ]
+ },
+ {
+  "id": "a2-3eb0a5229d64",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Reflexive Verben",
+  "sentence": "Sie ärgern ___ über das Wetter. (ellos)",
+  "answer": "sich",
+  "explanation": {
+   "es": "sie (pl.) → sich.",
+   "de": "sie → sich.",
+   "en": "they → sich."
+  },
+  "translation": {
+   "es": "Se enojan por el clima.",
+   "en": "They are annoyed about the weather."
+  },
+  "options": [
+   "sich",
+   "ihnen",
+   "sie"
+  ]
+ },
+ {
+  "id": "a2-9dd68920b1b1",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Reflexive Verben",
+  "sentence": "Ich wasche ___ die Hände.",
+  "answer": "mir",
+  "explanation": {
+   "es": "Con objeto directo (die Hände): dativo mir.",
+   "de": "mit Akkusativobjekt: mir.",
+   "en": "with an object: mir."
+  },
+  "translation": {
+   "es": "Me lavo las manos.",
+   "en": "I wash my hands."
+  },
+  "options": [
+   "mir",
+   "mich",
+   "sich"
+  ]
+ },
+ {
+  "id": "a2-44f1ae6664b6",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Reflexive Verben",
+  "sentence": "Ich wasche ___ jeden Morgen.",
+  "answer": "mich",
+  "explanation": {
+   "es": "Sin otro objeto: acusativo mich.",
+   "de": "ohne Objekt: mich.",
+   "en": "no object: mich."
+  },
+  "translation": {
+   "es": "Me lavo cada mañana.",
+   "en": "I wash every morning."
+  },
+  "options": [
+   "mich",
+   "mir",
+   "sich"
+  ]
+ },
+ {
+  "id": "a2-f75988cd1256",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Reflexive Verben",
+  "sentence": "Putz ___ die Zähne!",
+  "answer": "dir",
+  "explanation": {
+   "es": "dativo con objeto: dir.",
+   "de": "mit Objekt: dir.",
+   "en": "with object: dir."
+  },
+  "translation": {
+   "es": "¡Lávate los dientes!",
+   "en": "Brush your teeth!"
+  },
+  "options": [
+   "dir",
+   "dich",
+   "sich"
+  ]
+ },
+ {
+  "id": "a2-d17c2fc7d937",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Reflexive Verben",
+  "sentence": "Ich ziehe ___ schnell an.",
+  "answer": "mich",
+  "explanation": {
+   "es": "sich anziehen; ich → mich.",
+   "de": "ich → mich.",
+   "en": "ich → mich."
+  },
+  "translation": {
+   "es": "Me visto rápido.",
+   "en": "I get dressed quickly."
+  },
+  "options": [
+   "mich",
+   "mir",
+   "sich"
+  ]
+ },
+ {
+  "id": "a2-b84fce6d4f7f",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Reflexive Verben",
+  "sentence": "Kannst du ___ das vorstellen? (imaginar)",
+  "answer": "dir",
+  "explanation": {
+   "es": "sich etwas vorstellen: dativo.",
+   "de": "sich (Dat.) etwas vorstellen.",
+   "en": "imagine (dative)."
+  },
+  "translation": {
+   "es": "¿Te lo puedes imaginar?",
+   "en": "Can you imagine that?"
+  },
+  "options": [
+   "dir",
+   "dich",
+   "sich"
+  ]
+ },
+ {
+  "id": "a2-963048d9d82a",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Reflexive Verben",
+  "sentence": "Ich erinnere ___ an meine Kindheit.",
+  "answer": "mich",
+  "explanation": {
+   "es": "sich erinnern an; ich → mich.",
+   "de": "ich → mich.",
+   "en": "ich → mich."
+  },
+  "translation": {
+   "es": "Recuerdo mi infancia.",
+   "en": "I remember my childhood."
+  },
+  "options": [
+   "mich",
+   "mir",
+   "sich"
+  ]
+ },
+ {
+  "id": "a2-a19edf816bf9",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Reflexive Verben",
+  "sentence": "Sie hat ___ in Berlin verliebt. (ella)",
+  "answer": "sich",
+  "explanation": {
+   "es": "sie → sich.",
+   "de": "sie → sich.",
+   "en": "she → sich."
+  },
+  "translation": {
+   "es": "Se enamoró en Berlín.",
+   "en": "She fell in love in Berlin."
+  },
+  "options": [
+   "sich",
+   "ihr",
+   "sie"
+  ]
+ },
+ {
+  "id": "a2-5d2e31b270d9",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Reflexive Verben",
+  "sentence": "Setz ___ bitte!",
+  "answer": "dich",
+  "explanation": {
+   "es": "sich setzen; du → dich.",
+   "de": "du → dich.",
+   "en": "du → dich."
+  },
+  "translation": {
+   "es": "¡Siéntate, por favor!",
+   "en": "Please sit down!"
+  },
+  "options": [
+   "dich",
+   "dir",
+   "sich"
+  ]
+ },
+ {
+  "id": "a2-3d104fe0f514",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Reflexive Verben",
+  "sentence": "Ich fühle ___ heute nicht gut.",
+  "answer": "mich",
+  "explanation": {
+   "es": "sich fühlen; ich → mich.",
+   "de": "ich → mich.",
+   "en": "ich → mich."
+  },
+  "translation": {
+   "es": "Hoy no me siento bien.",
+   "en": "I don't feel well today."
+  },
+  "options": [
+   "mich",
+   "mir",
+   "sich"
+  ]
+ },
+ {
+  "id": "a2-6a34dcafe3f6",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Reflexive Verben",
+  "sentence": "Wir müssen ___ entscheiden.",
+  "answer": "uns",
+  "explanation": {
+   "es": "wir → uns.",
+   "de": "wir → uns.",
+   "en": "wir → uns."
+  },
+  "translation": {
+   "es": "Tenemos que decidirnos.",
+   "en": "We have to decide."
+  },
+  "options": [
+   "uns",
+   "sich",
+   "euch"
+  ]
+ },
+ {
+  "id": "a2-0f5efcc7a762",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Reflexive Verben",
+  "sentence": "Er hat ___ beim Sport verletzt.",
+  "answer": "sich",
+  "explanation": {
+   "es": "er → sich.",
+   "de": "er → sich.",
+   "en": "er → sich."
+  },
+  "translation": {
+   "es": "Se lastimó haciendo deporte.",
+   "en": "He hurt himself doing sport."
+  },
+  "options": [
+   "sich",
+   "ihn",
+   "ihm"
+  ]
+ },
+ {
+  "id": "a2-03a2b7baa07a",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Reflexive Verben",
+  "sentence": "Ich kann ___ nicht konzentrieren.",
+  "answer": "mich",
+  "explanation": {
+   "es": "sich konzentrieren; ich → mich.",
+   "de": "ich → mich.",
+   "en": "ich → mich."
+  },
+  "translation": {
+   "es": "No me puedo concentrar.",
+   "en": "I can't concentrate."
+  },
+  "options": [
+   "mich",
+   "mir",
+   "sich"
+  ]
+ },
+ {
+  "id": "a2-d2c0a801a914",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Adjektivendungen",
+  "sentence": "Ich habe einen neu___ Computer.",
+  "answer": "en",
+  "explanation": {
+   "es": "ein + masculino acusativo: -en.",
+   "de": "einen … -en.",
+   "en": "masc. acc. after ein: -en."
+  },
+  "translation": {
+   "es": "Tengo una computadora nueva.",
+   "en": "I have a new computer."
+  }
+ },
+ {
+  "id": "a2-9422a2657776",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Adjektivendungen",
+  "sentence": "Das ist ein schön___ Haus.",
+  "answer": "es",
+  "explanation": {
+   "es": "ein + neutro nominativo: -es.",
+   "de": "ein … -es (neutral).",
+   "en": "neuter after ein: -es."
+  },
+  "translation": {
+   "es": "Es una casa bonita.",
+   "en": "That is a beautiful house."
+  }
+ },
+ {
+  "id": "a2-b7b8ec6b4aa7",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Adjektivendungen",
+  "sentence": "Sie trägt eine rot___ Jacke.",
+  "answer": "e",
+  "explanation": {
+   "es": "eine + femenino: -e.",
+   "de": "eine … -e.",
+   "en": "fem. after eine: -e."
+  },
+  "translation": {
+   "es": "Lleva una chamarra roja.",
+   "en": "She wears a red jacket."
+  }
+ },
+ {
+  "id": "a2-999cf824298f",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Adjektivendungen",
+  "sentence": "Der alt___ Mann wohnt hier.",
+  "answer": "e",
+  "explanation": {
+   "es": "der + nominativo: -e.",
+   "de": "der … -e.",
+   "en": "after der (nom.): -e."
+  },
+  "translation": {
+   "es": "El hombre viejo vive aquí.",
+   "en": "The old man lives here."
+  }
+ },
+ {
+  "id": "a2-9818e591c982",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Adjektivendungen",
+  "sentence": "Ich sehe den groß___ Hund.",
+  "answer": "en",
+  "explanation": {
+   "es": "den + masculino acusativo: -en.",
+   "de": "den … -en.",
+   "en": "after den: -en."
+  },
+  "translation": {
+   "es": "Veo al perro grande.",
+   "en": "I see the big dog."
+  }
+ },
+ {
+  "id": "a2-a066e4bec120",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Adjektivendungen",
+  "sentence": "Die klein___ Kinder spielen.",
+  "answer": "en",
+  "explanation": {
+   "es": "plural con artículo: -en.",
+   "de": "Plural mit Artikel: -en.",
+   "en": "plural with article: -en."
+  },
+  "translation": {
+   "es": "Los niños pequeños juegan.",
+   "en": "The little children are playing."
+  }
+ },
+ {
+  "id": "a2-62e71a08254d",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Adjektivendungen",
+  "sentence": "Ein gut___ Freund hilft immer.",
+  "answer": "er",
+  "explanation": {
+   "es": "ein + masculino nominativo: -er.",
+   "de": "ein … -er (maskulin).",
+   "en": "masc. nom. after ein: -er."
+  },
+  "translation": {
+   "es": "Un buen amigo siempre ayuda.",
+   "en": "A good friend always helps."
+  }
+ },
+ {
+  "id": "a2-91b4f38d4761",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Adjektivendungen",
+  "sentence": "Wir wohnen in einer klein___ Wohnung.",
+  "answer": "en",
+  "explanation": {
+   "es": "dativo: -en.",
+   "de": "Dativ: -en.",
+   "en": "dative: -en."
+  },
+  "translation": {
+   "es": "Vivimos en un departamento pequeño.",
+   "en": "We live in a small flat."
+  }
+ },
+ {
+  "id": "a2-58e6bd9989d0",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Adjektivendungen",
+  "sentence": "Das neu___ Auto ist sehr schnell.",
+  "answer": "e",
+  "explanation": {
+   "es": "das + nominativo: -e.",
+   "de": "das … -e.",
+   "en": "after das: -e."
+  },
+  "translation": {
+   "es": "El carro nuevo es muy rápido.",
+   "en": "The new car is very fast."
+  }
+ },
+ {
+  "id": "a2-d021fadcd9ea",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Adjektivendungen",
+  "sentence": "Ich trinke gern kalt___ Wasser.",
+  "answer": "es",
+  "explanation": {
+   "es": "sin artículo, neutro: -es.",
+   "de": "ohne Artikel, neutral: -es.",
+   "en": "no article, neuter: -es."
+  },
+  "translation": {
+   "es": "Me gusta tomar agua fría.",
+   "en": "I like drinking cold water."
+  }
+ },
+ {
+  "id": "a2-a4bef97ac0b0",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Adjektivendungen",
+  "sentence": "Mit meinem best___ Freund gehe ich ins Kino.",
+  "answer": "en",
+  "explanation": {
+   "es": "dativo: -en.",
+   "de": "Dativ: -en.",
+   "en": "dative: -en."
+  },
+  "translation": {
+   "es": "Voy al cine con mi mejor amigo.",
+   "en": "I go to the cinema with my best friend."
+  }
+ },
+ {
+  "id": "a2-185a9028ee05",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Adjektivendungen",
+  "sentence": "Sie hat lang___ Haare.",
+  "answer": "e",
+  "explanation": {
+   "es": "plural sin artículo: -e.",
+   "de": "Plural ohne Artikel: -e.",
+   "en": "plural, no article: -e."
+  },
+  "translation": {
+   "es": "Ella tiene el pelo largo.",
+   "en": "She has long hair."
+  }
+ },
+ {
+  "id": "a2-846c6ad118a0",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Adjektivendungen",
+  "sentence": "Milly ist ein lieb___ Hund.",
+  "answer": "er",
+  "explanation": {
+   "es": "ein + masculino nominativo: -er.",
+   "de": "ein … -er.",
+   "en": "masc. nom. after ein: -er."
+  },
+  "translation": {
+   "es": "Milly es una perra buena.",
+   "en": "Milly is a sweet dog."
+  }
+ },
+ {
+  "id": "a2-75d51035525c",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Adjektivendungen",
+  "sentence": "Ich esse gern frisch___ Brot.",
+  "answer": "es",
+  "explanation": {
+   "es": "sin artículo, neutro acusativo: -es.",
+   "de": "ohne Artikel, neutral: -es.",
+   "en": "no article, neuter: -es."
+  },
+  "translation": {
+   "es": "Me gusta comer pan fresco.",
+   "en": "I like eating fresh bread."
+  }
+ },
+ {
+  "id": "a2-76e2610e4161",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Adjektivendungen",
+  "sentence": "Wo ist die blau___ Tasche?",
+  "answer": "e",
+  "explanation": {
+   "es": "die + nominativo singular: -e.",
+   "de": "die … -e.",
+   "en": "after die (sg.): -e."
+  },
+  "translation": {
+   "es": "¿Dónde está la bolsa azul?",
+   "en": "Where is the blue bag?"
+  }
+ },
+ {
+  "id": "a2-b3ec833f9acf",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Adjektivendungen",
+  "sentence": "Er kauft einen teur___ Ring.",
+  "answer": "en",
+  "explanation": {
+   "es": "einen … -en (teuer pierde la e: teuren).",
+   "de": "einen teuren.",
+   "en": "einen teuren."
+  },
+  "translation": {
+   "es": "Compra un anillo caro.",
+   "en": "He buys an expensive ring."
+  }
+ },
+ {
+  "id": "a2-44c80c1b43ba",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Adjektivendungen",
+  "sentence": "Das ist der Mann mit dem schwarz___ Hut.",
+  "answer": "en",
+  "explanation": {
+   "es": "dativo: -en.",
+   "de": "Dativ: -en.",
+   "en": "dative: -en."
+  },
+  "translation": {
+   "es": "Es el hombre del sombrero negro.",
+   "en": "That's the man with the black hat."
+  }
+ },
+ {
+  "id": "a2-7084cae56ad4",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Adjektivendungen",
+  "sentence": "Wir haben ein groß___ Problem.",
+  "answer": "es",
+  "explanation": {
+   "es": "ein + neutro acusativo: -es.",
+   "de": "ein … -es.",
+   "en": "neuter after ein: -es."
+  },
+  "translation": {
+   "es": "Tenemos un gran problema.",
+   "en": "We have a big problem."
+  }
+ },
+ {
+  "id": "a2-ea0727d41f50",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Adjektivendungen",
+  "sentence": "Heiß___ Kaffee mag ich nicht.",
+  "answer": "en",
+  "explanation": {
+   "es": "sin artículo, masculino acusativo: -en.",
+   "de": "ohne Artikel, maskulin Akk.: -en.",
+   "en": "no article, masc. acc.: -en."
+  },
+  "translation": {
+   "es": "No me gusta el café caliente.",
+   "en": "I don't like hot coffee."
+  }
+ },
+ {
+  "id": "a2-f66d10e6fe1c",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Modalverben Präteritum",
+  "sentence": "Gestern ___ ich lange arbeiten.",
+  "answer": "musste",
+  "explanation": {
+   "es": "Modal en pretérito: sin diéresis + -te.",
+   "de": "Modalverb Präteritum: ohne Umlaut + -te.",
+   "en": "Modal past: no umlaut + -te."
+  },
+  "translation": {
+   "es": "Ayer tuve que trabajar mucho.",
+   "en": "Yesterday I had to work late."
+  },
+  "hint": "müssen"
+ },
+ {
+  "id": "a2-495a87dffb98",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Modalverben Präteritum",
+  "sentence": "Als Kind ___ er gut schwimmen.",
+  "answer": "konnte",
+  "explanation": {
+   "es": "Modal en pretérito: sin diéresis + -te.",
+   "de": "Modalverb Präteritum: ohne Umlaut + -te.",
+   "en": "Modal past: no umlaut + -te."
+  },
+  "translation": {
+   "es": "De niño sabía nadar bien.",
+   "en": "As a child he could swim well."
+  },
+  "hint": "können"
+ },
+ {
+  "id": "a2-486505000b46",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Modalverben Präteritum",
+  "sentence": "Wir ___ ins Kino gehen, aber es war zu spät.",
+  "answer": "wollten",
+  "explanation": {
+   "es": "Modal en pretérito: sin diéresis + -te.",
+   "de": "Modalverb Präteritum: ohne Umlaut + -te.",
+   "en": "Modal past: no umlaut + -te."
+  },
+  "translation": {
+   "es": "Queríamos ir al cine, pero era demasiado tarde.",
+   "en": "We wanted to go to the cinema, but it was too late."
+  },
+  "hint": "wollen"
+ },
+ {
+  "id": "a2-af7d981eefa0",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Modalverben Präteritum",
+  "sentence": "Früher ___ man hier rauchen.",
+  "answer": "durfte",
+  "explanation": {
+   "es": "Modal en pretérito: sin diéresis + -te.",
+   "de": "Modalverb Präteritum: ohne Umlaut + -te.",
+   "en": "Modal past: no umlaut + -te."
+  },
+  "translation": {
+   "es": "Antes se podía fumar aquí.",
+   "en": "You used to be allowed to smoke here."
+  },
+  "hint": "dürfen"
+ },
+ {
+  "id": "a2-99802032b0e9",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Modalverben Präteritum",
+  "sentence": "___ du gestern nicht kommen?",
+  "answer": "Konntest",
+  "explanation": {
+   "es": "Modal en pretérito: sin diéresis + -te.",
+   "de": "Modalverb Präteritum: ohne Umlaut + -te.",
+   "en": "Modal past: no umlaut + -te."
+  },
+  "translation": {
+   "es": "¿No pudiste venir ayer?",
+   "en": "Couldn't you come yesterday?"
+  },
+  "hint": "können"
+ },
+ {
+  "id": "a2-bd06f993f623",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Modalverben Präteritum",
+  "sentence": "Ihr ___ um zehn zu Hause sein.",
+  "answer": "solltet",
+  "explanation": {
+   "es": "Modal en pretérito: sin diéresis + -te.",
+   "de": "Modalverb Präteritum: ohne Umlaut + -te.",
+   "en": "Modal past: no umlaut + -te."
+  },
+  "translation": {
+   "es": "Ustedes tenían que estar en casa a las diez.",
+   "en": "You were supposed to be home by ten."
+  },
+  "hint": "sollen"
+ },
+ {
+  "id": "a2-a7c09bf4f6b1",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Modalverben Präteritum",
+  "sentence": "Sie ___ Ärztin werden. (ella)",
+  "answer": "wollte",
+  "explanation": {
+   "es": "Modal en pretérito: sin diéresis + -te.",
+   "de": "Modalverb Präteritum: ohne Umlaut + -te.",
+   "en": "Modal past: no umlaut + -te."
+  },
+  "translation": {
+   "es": "Ella quería ser médica.",
+   "en": "She wanted to become a doctor."
+  },
+  "hint": "wollen"
+ },
+ {
+  "id": "a2-ef9240ee5ff3",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Modalverben Präteritum",
+  "sentence": "Ich ___ als Kind keinen Kaffee trinken.",
+  "answer": "durfte",
+  "explanation": {
+   "es": "Modal en pretérito: sin diéresis + -te.",
+   "de": "Modalverb Präteritum: ohne Umlaut + -te.",
+   "en": "Modal past: no umlaut + -te."
+  },
+  "translation": {
+   "es": "De niño no podía tomar café.",
+   "en": "As a child I wasn't allowed to drink coffee."
+  },
+  "hint": "dürfen"
+ },
+ {
+  "id": "a2-154267b54b75",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Modalverben Präteritum",
+  "sentence": "Wir ___ den Zug nehmen.",
+  "answer": "mussten",
+  "explanation": {
+   "es": "Modal en pretérito: sin diéresis + -te.",
+   "de": "Modalverb Präteritum: ohne Umlaut + -te.",
+   "en": "Modal past: no umlaut + -te."
+  },
+  "translation": {
+   "es": "Tuvimos que tomar el tren.",
+   "en": "We had to take the train."
+  },
+  "hint": "müssen"
+ },
+ {
+  "id": "a2-c715e74dc4ac",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Modalverben Präteritum",
+  "sentence": "Er ___ das Problem nicht lösen.",
+  "answer": "konnte",
+  "explanation": {
+   "es": "Modal en pretérito: sin diéresis + -te.",
+   "de": "Modalverb Präteritum: ohne Umlaut + -te.",
+   "en": "Modal past: no umlaut + -te."
+  },
+  "translation": {
+   "es": "No pudo resolver el problema.",
+   "en": "He couldn't solve the problem."
+  },
+  "hint": "können"
+ },
+ {
+  "id": "a2-c980beacf1a6",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Modalverben Präteritum",
+  "sentence": "Du ___ doch anrufen!",
+  "answer": "solltest",
+  "explanation": {
+   "es": "Modal en pretérito: sin diéresis + -te.",
+   "de": "Modalverb Präteritum: ohne Umlaut + -te.",
+   "en": "Modal past: no umlaut + -te."
+  },
+  "translation": {
+   "es": "¡Tenías que llamar!",
+   "en": "You were supposed to call!"
+  },
+  "hint": "sollen"
+ },
+ {
+  "id": "a2-3573e63f28fa",
+  "level": "A2",
+  "kind": "gap",
+  "topic": "Modalverben Präteritum",
+  "sentence": "Die Kinder ___ nicht schlafen.",
+  "answer": "wollten",
+  "explanation": {
+   "es": "Modal en pretérito: sin diéresis + -te.",
+   "de": "Modalverb Präteritum: ohne Umlaut + -te.",
+   "en": "Modal past: no umlaut + -te."
+  },
+  "translation": {
+   "es": "Los niños no querían dormir.",
+   "en": "The children didn't want to sleep."
+  },
+  "hint": "wollen"
+ },
+ {
+  "id": "a2-96aa86187056",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Arbeit",
+  "sentence": "Ich schicke meine ___ an viele Firmen.",
+  "answer": "Bewerbung",
+  "explanation": {
+   "es": "Bewerbung = solicitud de empleo.",
+   "de": "Das passende Wort ist „Bewerbung“.",
+   "en": "Bewerbung = application."
+  },
+  "translation": {
+   "es": "Mando mi solicitud a muchas empresas.",
+   "en": "I send my application to many companies."
+  },
+  "options": [
+   "Bewerbung",
+   "Rechnung",
+   "Quittung"
+  ]
+ },
+ {
+  "id": "a2-fce26acc49cc",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Arbeit",
+  "sentence": "Morgen habe ich ein ___ bei einer Bank.",
+  "answer": "Vorstellungsgespräch",
+  "explanation": {
+   "es": "Vorstellungsgespräch = entrevista de trabajo.",
+   "de": "Das passende Wort ist „Vorstellungsgespräch“.",
+   "en": "Vorstellungsgespräch = job interview."
+  },
+  "translation": {
+   "es": "Mañana tengo una entrevista en un banco.",
+   "en": "Tomorrow I have a job interview at a bank."
+  },
+  "options": [
+   "Vorstellungsgespräch",
+   "Telefonbuch",
+   "Kaufhaus"
+  ]
+ },
+ {
+  "id": "a2-fa4d010784a7",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Arbeit",
+  "sentence": "Mein ___ ist sehr nett. Er hilft mir oft.",
+  "answer": "Chef",
+  "explanation": {
+   "es": "Chef = jefe.",
+   "de": "Das passende Wort ist „Chef“.",
+   "en": "Chef = boss."
+  },
+  "translation": {
+   "es": "Mi jefe es muy amable.",
+   "en": "My boss is very nice."
+  },
+  "options": [
+   "Chef",
+   "Kunde",
+   "Gast"
+  ]
+ },
+ {
+  "id": "a2-8b161eb97567",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Arbeit",
+  "sentence": "Ich arbeite acht Stunden am Tag. Das ist eine ___stelle.",
+  "answer": "Vollzeit",
+  "explanation": {
+   "es": "Vollzeit = tiempo completo.",
+   "de": "Das passende Wort ist „Vollzeit“.",
+   "en": "Vollzeit = full-time."
+  },
+  "translation": {
+   "es": "Trabajo ocho horas al día. Es un puesto de tiempo completo.",
+   "en": "I work eight hours a day. It's a full-time job."
+  },
+  "options": [
+   "Vollzeit",
+   "Teilzeit",
+   "Freizeit"
+  ]
+ },
+ {
+  "id": "a2-b3363a7680da",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Arbeit",
+  "sentence": "Er arbeitet nur vormittags, also in ___.",
+  "answer": "Teilzeit",
+  "explanation": {
+   "es": "Teilzeit = medio tiempo.",
+   "de": "Das passende Wort ist „Teilzeit“.",
+   "en": "Teilzeit = part-time."
+  },
+  "translation": {
+   "es": "Solo trabaja en la mañana, o sea, medio tiempo.",
+   "en": "He only works mornings, so part-time."
+  },
+  "options": [
+   "Teilzeit",
+   "Vollzeit",
+   "Urlaub"
+  ]
+ },
+ {
+  "id": "a2-958c214d50da",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Arbeit",
+  "sentence": "Am Ende des Monats bekomme ich mein ___.",
+  "answer": "Gehalt",
+  "explanation": {
+   "es": "Gehalt = sueldo.",
+   "de": "Das passende Wort ist „Gehalt“.",
+   "en": "Gehalt = salary."
+  },
+  "translation": {
+   "es": "A fin de mes recibo mi sueldo.",
+   "en": "At the end of the month I get my salary."
+  },
+  "options": [
+   "Gehalt",
+   "Geschenk",
+   "Gericht"
+  ]
+ },
+ {
+  "id": "a2-10d55c111572",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Arbeit",
+  "sentence": "Meine ___ arbeiten im selben Büro.",
+  "answer": "Kollegen",
+  "explanation": {
+   "es": "Kollegen = colegas.",
+   "de": "Das passende Wort ist „Kollegen“.",
+   "en": "Kollegen = colleagues."
+  },
+  "translation": {
+   "es": "Mis colegas trabajan en la misma oficina.",
+   "en": "My colleagues work in the same office."
+  },
+  "options": [
+   "Kollegen",
+   "Kunden",
+   "Gäste"
+  ]
+ },
+ {
+  "id": "a2-51b9d1e1421f",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Arbeit",
+  "sentence": "Im August habe ich drei Wochen ___.",
+  "answer": "Urlaub",
+  "explanation": {
+   "es": "Urlaub = vacaciones.",
+   "de": "Das passende Wort ist „Urlaub“.",
+   "en": "Urlaub = holiday."
+  },
+  "translation": {
+   "es": "En agosto tengo tres semanas de vacaciones.",
+   "en": "In August I have three weeks' holiday."
+  },
+  "options": [
+   "Urlaub",
+   "Arbeit",
+   "Termin"
+  ]
+ },
+ {
+  "id": "a2-ce214dcabe39",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Arbeit",
+  "sentence": "Die Firma sucht neue ___.",
+  "answer": "Mitarbeiter",
+  "explanation": {
+   "es": "Mitarbeiter = empleados.",
+   "de": "Das passende Wort ist „Mitarbeiter“.",
+   "en": "Mitarbeiter = employees."
+  },
+  "translation": {
+   "es": "La empresa busca nuevos empleados.",
+   "en": "The company is looking for new staff."
+  },
+  "options": [
+   "Mitarbeiter",
+   "Mitglieder",
+   "Mitfahrer"
+  ]
+ },
+ {
+  "id": "a2-1b0515149966",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Arbeit",
+  "sentence": "Ich habe meine Arbeit ___. Jetzt suche ich eine neue Stelle.",
+  "answer": "gekündigt",
+  "explanation": {
+   "es": "gekündigt = renunciado.",
+   "de": "Das passende Wort ist „gekündigt“.",
+   "en": "gekündigt = quit."
+  },
+  "translation": {
+   "es": "Renuncié a mi trabajo. Ahora busco uno nuevo.",
+   "en": "I quit my job. Now I'm looking for a new one."
+  },
+  "options": [
+   "gekündigt",
+   "gekauft",
+   "gekocht"
+  ]
+ },
+ {
+  "id": "a2-3ab824fc5248",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Arbeit",
+  "sentence": "Um zwölf Uhr machen wir ___.",
+  "answer": "Mittagspause",
+  "explanation": {
+   "es": "Mittagspause = hora de comida.",
+   "de": "Das passende Wort ist „Mittagspause“.",
+   "en": "Mittagspause = lunch break."
+  },
+  "translation": {
+   "es": "A las doce hacemos la pausa para comer.",
+   "en": "At twelve we have our lunch break."
+  },
+  "options": [
+   "Mittagspause",
+   "Feierabend",
+   "Urlaub"
+  ]
+ },
+ {
+  "id": "a2-d25336155c02",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Arbeit",
+  "sentence": "Um 17 Uhr habe ich ___ und gehe nach Hause.",
+  "answer": "Feierabend",
+  "explanation": {
+   "es": "Feierabend = fin de la jornada.",
+   "de": "Das passende Wort ist „Feierabend“.",
+   "en": "Feierabend = end of work."
+  },
+  "translation": {
+   "es": "A las 17 h termino de trabajar y me voy a casa.",
+   "en": "At 5 pm I finish work and go home."
+  },
+  "options": [
+   "Feierabend",
+   "Frühstück",
+   "Termin"
+  ]
+ },
+ {
+  "id": "a2-a5cb9ea0d34c",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Arbeit",
+  "sentence": "Ich habe eine wichtige ___ mit dem Team.",
+  "answer": "Besprechung",
+  "explanation": {
+   "es": "Besprechung = reunión.",
+   "de": "Das passende Wort ist „Besprechung“.",
+   "en": "Besprechung = meeting."
+  },
+  "translation": {
+   "es": "Tengo una reunión importante con el equipo.",
+   "en": "I have an important meeting with the team."
+  },
+  "options": [
+   "Besprechung",
+   "Bestellung",
+   "Beschwerde"
+  ]
+ },
+ {
+  "id": "a2-a1fc07b52077",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Arbeit",
+  "sentence": "In meinem ___ stehen meine Ausbildung und meine Erfahrung.",
+  "answer": "Lebenslauf",
+  "explanation": {
+   "es": "Lebenslauf = currículum.",
+   "de": "Das passende Wort ist „Lebenslauf“.",
+   "en": "Lebenslauf = CV."
+  },
+  "translation": {
+   "es": "En mi currículum están mi formación y mi experiencia.",
+   "en": "My CV shows my education and experience."
+  },
+  "options": [
+   "Lebenslauf",
+   "Kalender",
+   "Vertrag"
+  ]
+ },
+ {
+  "id": "a2-850bc69cdd05",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Arbeit",
+  "sentence": "Ich unterschreibe den ___. Ab Montag arbeite ich hier.",
+  "answer": "Arbeitsvertrag",
+  "explanation": {
+   "es": "Arbeitsvertrag = contrato de trabajo.",
+   "de": "Das passende Wort ist „Arbeitsvertrag“.",
+   "en": "Arbeitsvertrag = employment contract."
+  },
+  "translation": {
+   "es": "Firmo el contrato. Desde el lunes trabajo aquí.",
+   "en": "I sign the contract. I start here on Monday."
+  },
+  "options": [
+   "Arbeitsvertrag",
+   "Lebenslauf",
+   "Brief"
+  ]
+ },
+ {
+  "id": "a2-00bec6009c9d",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Reisen",
+  "sentence": "Ich möchte ein ___ für zwei Nächte reservieren.",
+  "answer": "Doppelzimmer",
+  "explanation": {
+   "es": "Doppelzimmer = habitación doble.",
+   "de": "Das passende Wort ist „Doppelzimmer“.",
+   "en": "Doppelzimmer = double room."
+  },
+  "translation": {
+   "es": "Quisiera reservar una habitación doble por dos noches.",
+   "en": "I'd like to book a double room for two nights."
+  },
+  "options": [
+   "Doppelzimmer",
+   "Wohnzimmer",
+   "Badezimmer"
+  ]
+ },
+ {
+  "id": "a2-153747202497",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Reisen",
+  "sentence": "Ist das Frühstück im Preis ___?",
+  "answer": "inbegriffen",
+  "explanation": {
+   "es": "inbegriffen = incluido.",
+   "de": "Das passende Wort ist „inbegriffen“.",
+   "en": "inbegriffen = included."
+  },
+  "translation": {
+   "es": "¿El desayuno está incluido en el precio?",
+   "en": "Is breakfast included in the price?"
+  },
+  "options": [
+   "inbegriffen",
+   "eingekauft",
+   "eingepackt"
+  ]
+ },
+ {
+  "id": "a2-d76e4c1b4803",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Reisen",
+  "sentence": "An der ___ bekomme ich den Zimmerschlüssel.",
+  "answer": "Rezeption",
+  "explanation": {
+   "es": "Rezeption = recepción.",
+   "de": "Das passende Wort ist „Rezeption“.",
+   "en": "Rezeption = reception."
+  },
+  "translation": {
+   "es": "En la recepción me dan la llave.",
+   "en": "I get the room key at reception."
+  },
+  "options": [
+   "Rezeption",
+   "Kasse",
+   "Garderobe"
+  ]
+ },
+ {
+  "id": "a2-635fbfed1a94",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Reisen",
+  "sentence": "Vor der Reise packe ich meinen ___.",
+  "answer": "Koffer",
+  "explanation": {
+   "es": "Koffer = maleta.",
+   "de": "Das passende Wort ist „Koffer“.",
+   "en": "Koffer = suitcase."
+  },
+  "translation": {
+   "es": "Antes del viaje hago la maleta.",
+   "en": "Before the trip I pack my suitcase."
+  },
+  "options": [
+   "Koffer",
+   "Kühlschrank",
+   "Korb"
+  ]
+ },
+ {
+  "id": "a2-60ceadf86650",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Reisen",
+  "sentence": "Für die Reise nach Deutschland brauche ich einen ___.",
+  "answer": "Reisepass",
+  "explanation": {
+   "es": "Reisepass = pasaporte.",
+   "de": "Das passende Wort ist „Reisepass“.",
+   "en": "Reisepass = passport."
+  },
+  "translation": {
+   "es": "Para viajar a Alemania necesito pasaporte.",
+   "en": "I need a passport to travel to Germany."
+  },
+  "options": [
+   "Reisepass",
+   "Führerschein",
+   "Fahrplan"
+  ]
+ },
+ {
+  "id": "a2-d2e9bfb34852",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Reisen",
+  "sentence": "Der Flug hat zwei Stunden ___.",
+  "answer": "Verspätung",
+  "explanation": {
+   "es": "Verspätung = retraso.",
+   "de": "Das passende Wort ist „Verspätung“.",
+   "en": "Verspätung = delay."
+  },
+  "translation": {
+   "es": "El vuelo tiene dos horas de retraso.",
+   "en": "The flight is two hours late."
+  },
+  "options": [
+   "Verspätung",
+   "Verbindung",
+   "Vorstellung"
+  ]
+ },
+ {
+  "id": "a2-69b4631b80a6",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Reisen",
+  "sentence": "In Frankfurt muss ich ___.",
+  "answer": "umsteigen",
+  "explanation": {
+   "es": "umsteigen = cambiar de tren/avión.",
+   "de": "Das passende Wort ist „umsteigen“.",
+   "en": "umsteigen = change."
+  },
+  "translation": {
+   "es": "En Fráncfort tengo que hacer transbordo.",
+   "en": "I have to change in Frankfurt."
+  },
+  "options": [
+   "umsteigen",
+   "aussteigen",
+   "einsteigen"
+  ]
+ },
+ {
+  "id": "a2-d26a7d7f763c",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Reisen",
+  "sentence": "Wir machen eine ___ durch die Altstadt.",
+  "answer": "Stadtführung",
+  "explanation": {
+   "es": "Stadtführung = visita guiada.",
+   "de": "Das passende Wort ist „Stadtführung“.",
+   "en": "Stadtführung = guided tour."
+  },
+  "translation": {
+   "es": "Hacemos una visita guiada por el centro histórico.",
+   "en": "We take a guided tour of the old town."
+  },
+  "options": [
+   "Stadtführung",
+   "Stadtplan",
+   "Stadtteil"
+  ]
+ },
+ {
+  "id": "a2-df4405523bb6",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Reisen",
+  "sentence": "Am ___ zeige ich meinen Pass.",
+  "answer": "Schalter",
+  "explanation": {
+   "es": "Schalter = mostrador.",
+   "de": "Das passende Wort ist „Schalter“.",
+   "en": "Schalter = counter."
+  },
+  "translation": {
+   "es": "En el mostrador enseño mi pasaporte.",
+   "en": "I show my passport at the counter."
+  },
+  "options": [
+   "Schalter",
+   "Strand",
+   "Spielplatz"
+  ]
+ },
+ {
+  "id": "a2-fc21c2eda5c3",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Reisen",
+  "sentence": "Hin und zurück, oder nur ___?",
+  "answer": "einfach",
+  "explanation": {
+   "es": "einfach = sencillo (solo ida).",
+   "de": "Das passende Wort ist „einfach“.",
+   "en": "einfach = one way."
+  },
+  "translation": {
+   "es": "¿Ida y vuelta o solo ida?",
+   "en": "Return or single?"
+  },
+  "options": [
+   "einfach",
+   "doppelt",
+   "halb"
+  ]
+ },
+ {
+  "id": "a2-2b9ac89f9b33",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Reisen",
+  "sentence": "Ich habe meine ___ im Zug vergessen.",
+  "answer": "Tasche",
+  "explanation": {
+   "es": "Tasche = bolsa.",
+   "de": "Das passende Wort ist „Tasche“.",
+   "en": "Tasche = bag."
+  },
+  "translation": {
+   "es": "Olvidé mi bolsa en el tren.",
+   "en": "I left my bag on the train."
+  },
+  "options": [
+   "Tasche",
+   "Taste",
+   "Tasse"
+  ]
+ },
+ {
+  "id": "a2-93c9c947fcec",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Reisen",
+  "sentence": "Im Urlaub schicke ich viele Fotos und ___.",
+  "answer": "Grüße",
+  "explanation": {
+   "es": "Grüße = saludos.",
+   "de": "Das passende Wort ist „Grüße“.",
+   "en": "Grüße = greetings."
+  },
+  "translation": {
+   "es": "En vacaciones mando muchas fotos y saludos.",
+   "en": "On holiday I send lots of photos and greetings."
+  },
+  "options": [
+   "Grüße",
+   "Größen",
+   "Gründe"
+  ]
+ },
+ {
+  "id": "a2-08d5136c068d",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Gesundheit",
+  "sentence": "Ich habe Halsschmerzen und ___.",
+  "answer": "Husten",
+  "explanation": {
+   "es": "Husten = tos.",
+   "de": "Das passende Wort ist „Husten“.",
+   "en": "Husten = cough."
+  },
+  "translation": {
+   "es": "Tengo dolor de garganta y tos.",
+   "en": "I have a sore throat and a cough."
+  },
+  "options": [
+   "Husten",
+   "Hunger",
+   "Humor"
+  ]
+ },
+ {
+  "id": "a2-4ac33af0064a",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Gesundheit",
+  "sentence": "Der Arzt gibt mir ein ___ für Tabletten.",
+  "answer": "Rezept",
+  "explanation": {
+   "es": "Rezept = receta.",
+   "de": "Das passende Wort ist „Rezept“.",
+   "en": "Rezept = prescription."
+  },
+  "translation": {
+   "es": "El médico me da una receta para pastillas.",
+   "en": "The doctor gives me a prescription for tablets."
+  },
+  "options": [
+   "Rezept",
+   "Rezeption",
+   "Rechnung"
+  ]
+ },
+ {
+  "id": "a2-904efcab5efb",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Gesundheit",
+  "sentence": "Ich bin erkältet. Ich habe ___.",
+  "answer": "Schnupfen",
+  "explanation": {
+   "es": "Schnupfen = catarro, gripa.",
+   "de": "Das passende Wort ist „Schnupfen“.",
+   "en": "Schnupfen = runny nose."
+  },
+  "translation": {
+   "es": "Estoy resfriado. Tengo catarro.",
+   "en": "I have a cold. I have a runny nose."
+  },
+  "options": [
+   "Schnupfen",
+   "Schmuck",
+   "Schnee"
+  ]
+ },
+ {
+  "id": "a2-38d54ddf4098",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Gesundheit",
+  "sentence": "Nehmen Sie die Tabletten dreimal ___ Tag.",
+  "answer": "am",
+  "explanation": {
+   "es": "am = dreimal am Tag = tres veces al día.",
+   "de": "Das passende Wort ist „am“.",
+   "en": "am = three times a day."
+  },
+  "translation": {
+   "es": "Tome las pastillas tres veces al día.",
+   "en": "Take the tablets three times a day."
+  },
+  "options": [
+   "am",
+   "im",
+   "um"
+  ]
+ },
+ {
+  "id": "a2-d75bd7932628",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Gesundheit",
+  "sentence": "Ich brauche eine ___ für meinen Chef. (justificante)",
+  "answer": "Krankmeldung",
+  "explanation": {
+   "es": "Krankmeldung = incapacidad médica.",
+   "de": "Das passende Wort ist „Krankmeldung“.",
+   "en": "Krankmeldung = sick note."
+  },
+  "translation": {
+   "es": "Necesito una incapacidad para mi jefe.",
+   "en": "I need a sick note for my boss."
+  },
+  "options": [
+   "Krankmeldung",
+   "Krankenschwester",
+   "Krankenkasse"
+  ]
+ },
+ {
+  "id": "a2-2da8458127ff",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Gesundheit",
+  "sentence": "Im Wartezimmer muss ich lange ___.",
+  "answer": "warten",
+  "explanation": {
+   "es": "warten = esperar.",
+   "de": "Das passende Wort ist „warten“.",
+   "en": "warten = wait."
+  },
+  "translation": {
+   "es": "En la sala de espera tengo que esperar mucho.",
+   "en": "I have to wait a long time in the waiting room."
+  },
+  "options": [
+   "warten",
+   "wandern",
+   "waschen"
+  ]
+ },
+ {
+  "id": "a2-710a6f746105",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Gesundheit",
+  "sentence": "Ich habe mir das Bein ___.",
+  "answer": "gebrochen",
+  "explanation": {
+   "es": "gebrochen = roto.",
+   "de": "Das passende Wort ist „gebrochen“.",
+   "en": "gebrochen = broken."
+  },
+  "translation": {
+   "es": "Me rompí la pierna.",
+   "en": "I broke my leg."
+  },
+  "options": [
+   "gebrochen",
+   "gebracht",
+   "gebacken"
+  ]
+ },
+ {
+  "id": "a2-eb7e8f3d4057",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Gesundheit",
+  "sentence": "Gute ___! – Danke!",
+  "answer": "Besserung",
+  "explanation": {
+   "es": "Besserung = que te mejores.",
+   "de": "Das passende Wort ist „Besserung“.",
+   "en": "Besserung = get well soon."
+  },
+  "translation": {
+   "es": "¡Que te mejores! – ¡Gracias!",
+   "en": "Get well soon! – Thanks!"
+  },
+  "options": [
+   "Besserung",
+   "Reise",
+   "Nacht"
+  ]
+ },
+ {
+  "id": "a2-527065bd6364",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Gesundheit",
+  "sentence": "Ich habe einen ___ beim Zahnarzt um 10 Uhr.",
+  "answer": "Termin",
+  "explanation": {
+   "es": "Termin = cita.",
+   "de": "Das passende Wort ist „Termin“.",
+   "en": "Termin = appointment."
+  },
+  "translation": {
+   "es": "Tengo cita con el dentista a las 10.",
+   "en": "I have a dentist appointment at 10."
+  },
+  "options": [
+   "Termin",
+   "Plan",
+   "Platz"
+  ]
+ },
+ {
+  "id": "a2-5fe5c6e5439e",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Gesundheit",
+  "sentence": "Sie hat hohes ___. 39 Grad!",
+  "answer": "Fieber",
+  "explanation": {
+   "es": "Fieber = fiebre.",
+   "de": "Das passende Wort ist „Fieber“.",
+   "en": "Fieber = fever."
+  },
+  "translation": {
+   "es": "Tiene fiebre alta. ¡39 grados!",
+   "en": "She has a high fever. 39 degrees!"
+  },
+  "options": [
+   "Fieber",
+   "Wetter",
+   "Gewicht"
+  ]
+ },
+ {
+  "id": "a2-a8ab7cef044e",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Medien",
+  "sentence": "Ich lade die App aus dem Internet ___.",
+  "answer": "herunter",
+  "explanation": {
+   "es": "herunter = herunterladen = descargar.",
+   "de": "Das passende Wort ist „herunter“.",
+   "en": "herunter = download."
+  },
+  "translation": {
+   "es": "Descargo la app de internet.",
+   "en": "I download the app from the internet."
+  },
+  "options": [
+   "herunter",
+   "hinauf",
+   "heraus"
+  ]
+ },
+ {
+  "id": "a2-f51c430d3909",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Medien",
+  "sentence": "Ich habe mein ___ vergessen und kann mich nicht anmelden.",
+  "answer": "Passwort",
+  "explanation": {
+   "es": "Passwort = contraseña.",
+   "de": "Das passende Wort ist „Passwort“.",
+   "en": "Passwort = password."
+  },
+  "translation": {
+   "es": "Olvidé mi contraseña y no puedo entrar.",
+   "en": "I forgot my password and can't log in."
+  },
+  "options": [
+   "Passwort",
+   "Postfach",
+   "Programm"
+  ]
+ },
+ {
+  "id": "a2-50adf756d5bc",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Medien",
+  "sentence": "Kannst du mir den ___ zur Seite schicken?",
+  "answer": "Link",
+  "explanation": {
+   "es": "Link = enlace.",
+   "de": "Das passende Wort ist „Link“.",
+   "en": "Link = link."
+  },
+  "translation": {
+   "es": "¿Me mandas el enlace de la página?",
+   "en": "Can you send me the link to the page?"
+  },
+  "options": [
+   "Link",
+   "Lift",
+   "Laden"
+  ]
+ },
+ {
+  "id": "a2-e0f183e4e011",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Medien",
+  "sentence": "Mein Akku ist leer. Wo ist das ___?",
+  "answer": "Ladegerät",
+  "explanation": {
+   "es": "Ladegerät = cargador.",
+   "de": "Das passende Wort ist „Ladegerät“.",
+   "en": "Ladegerät = charger."
+  },
+  "translation": {
+   "es": "Mi batería está vacía. ¿Dónde está el cargador?",
+   "en": "My battery is flat. Where is the charger?"
+  },
+  "options": [
+   "Ladegerät",
+   "Lautsprecher",
+   "Lenkrad"
+  ]
+ },
+ {
+  "id": "a2-22391ff4cc3b",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Medien",
+  "sentence": "Ich schreibe dir eine ___ auf WhatsApp.",
+  "answer": "Nachricht",
+  "explanation": {
+   "es": "Nachricht = mensaje.",
+   "de": "Das passende Wort ist „Nachricht“.",
+   "en": "Nachricht = message."
+  },
+  "translation": {
+   "es": "Te escribo un mensaje por WhatsApp.",
+   "en": "I'll send you a message on WhatsApp."
+  },
+  "options": [
+   "Nachricht",
+   "Nachspeise",
+   "Nachbarin"
+  ]
+ },
+ {
+  "id": "a2-2b8fb38a676b",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Medien",
+  "sentence": "Im Fernsehen kommt heute ein guter ___.",
+  "answer": "Krimi",
+  "explanation": {
+   "es": "Krimi = película policiaca.",
+   "de": "Das passende Wort ist „Krimi“.",
+   "en": "Krimi = crime drama."
+  },
+  "translation": {
+   "es": "Hoy en la tele hay una buena película policiaca.",
+   "en": "There's a good crime film on TV today."
+  },
+  "options": [
+   "Krimi",
+   "Kunde",
+   "Kuchen"
+  ]
+ },
+ {
+  "id": "a2-c8c6e01e063f",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Medien",
+  "sentence": "Ich lese die ___ online.",
+  "answer": "Nachrichten",
+  "explanation": {
+   "es": "Nachrichten = noticias.",
+   "de": "Das passende Wort ist „Nachrichten“.",
+   "en": "Nachrichten = news."
+  },
+  "translation": {
+   "es": "Leo las noticias en línea.",
+   "en": "I read the news online."
+  },
+  "options": [
+   "Nachrichten",
+   "Nachbarn",
+   "Nächte"
+  ]
+ },
+ {
+  "id": "a2-ed8c22aa076f",
+  "level": "A2",
+  "kind": "choice",
+  "topic": "Medien",
+  "sentence": "Drück bitte auf den grünen ___.",
+  "answer": "Knopf",
+  "explanation": {
+   "es": "Knopf = botón.",
+   "de": "Das passende Wort ist „Knopf“.",
+   "en": "Knopf = button."
+  },
+  "translation": {
+   "es": "Aprieta el botón verde, por favor.",
+   "en": "Please press the green button."
+  },
+  "options": [
+   "Knopf",
+   "Kopf",
+   "Korb"
+  ]
  }
 ]
