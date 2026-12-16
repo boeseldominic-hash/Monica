@@ -157,7 +157,7 @@ export const terms: Record<Loc, LegalDoc> = {
         h: "Precios y pagos",
         p: [
           "Los precios están en dólares estadounidenses (USD) y se pagan por adelantado en la página a través de Stripe. Tu banco puede cobrar comisiones por conversión de moneda.",
-          "[Indicar si los precios incluyen IVA, según lo que defina la contadora.]",
+          "Todos los precios incluyen el IVA.",
         ],
       },
       {
@@ -209,7 +209,7 @@ export const terms: Record<Loc, LegalDoc> = {
         h: "Preise und Zahlung",
         p: [
           "Die Preise sind in US-Dollar (USD) und werden im Voraus auf der Seite über Stripe bezahlt. Deine Bank kann Gebühren für die Währungsumrechnung verlangen.",
-          "[Angeben, ob die Preise IVA enthalten, je nach Vorgabe der Contadora.]",
+          "Alle Preise enthalten die mexikanische Mehrwertsteuer (IVA).",
         ],
       },
       {
@@ -244,7 +244,7 @@ export const terms: Record<Loc, LegalDoc> = {
         h: "Prices and payment",
         p: [
           "Prices are in US dollars (USD) and paid in advance on the site through Stripe. Your bank may charge currency conversion fees.",
-          "[State whether prices include IVA, as advised by the accountant.]",
+          "All prices include Mexican VAT (IVA).",
         ],
       },
       {
