@@ -19928,5 +19928,965 @@
   "alternatives": [
    "Es war zu spät."
   ]
+ },
+ {
+  "id": "c2-rda0a6741b8d",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie deutet der Autor die deutsche Pünktlichkeit zunächst?",
+  "options": [
+   "Als Zeichen von Angst.",
+   "Als bloße Pedanterie ohne tieferen Sinn.",
+   "Als Ausdruck der Achtung vor der Zeit anderer.",
+   "Als wirtschaftliche Notwendigkeit."
+  ],
+  "answer": "Als Ausdruck der Achtung vor der Zeit anderer.",
+  "passage": "t-c2-1c2c4ddbb9",
+  "explanation": {
+   "es": "Un contrato tácito: el tiempo del otro vale tanto como el propio.",
+   "de": "Ein „stillschweigender Vertrag“ über den Wert fremder Zeit.",
+   "en": "A tacit contract valuing others' time."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r03fffff32f8",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was bedeutet „den Spieß umdrehen“ im Kontext?",
+  "options": [
+   "Die Perspektive wechseln.",
+   "Jemanden angreifen.",
+   "Pünktlicher werden.",
+   "Eine Einladung absagen."
+  ],
+  "answer": "Die Perspektive wechseln.",
+  "passage": "t-c2-1c2c4ddbb9",
+  "explanation": {
+   "es": "Mirar la cuestión desde el otro lado.",
+   "de": "Die Sache aus der Gegenperspektive betrachten.",
+   "en": "To look at it the other way round."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rcff59a41524",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Position vertritt der Autor im zweiten Absatz?",
+  "options": [
+   "Die deutsche Haltung sollte exportiert werden.",
+   "Unpünktlichkeit ist grundsätzlich besser.",
+   "Beide Zeitkulturen sind gleichwertig; problematisch ist die Verabsolutierung einer davon.",
+   "Man sollte immer zu früh kommen."
+  ],
+  "answer": "Beide Zeitkulturen sind gleichwertig; problematisch ist die Verabsolutierung einer davon.",
+  "passage": "t-c2-1c2c4ddbb9",
+  "explanation": {
+   "es": "Ninguna es superior; el problema es imponer una como norma.",
+   "de": "„Keine der beiden Haltungen ist an sich überlegen.“",
+   "en": "Neither is superior; the problem is making one the norm."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r76673fbbf93",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was unterstellt der Autor im letzten Satz einem Teil der deutschen Gesellschaft?",
+  "options": [
+   "Dass sie Mexiko gut kennt.",
+   "Dass sie Effizienz fälschlich für Höflichkeit hält.",
+   "Dass sie gern unpünktlich wäre.",
+   "Dass sie zu wenig arbeitet."
+  ],
+  "answer": "Dass sie Effizienz fälschlich für Höflichkeit hält.",
+  "passage": "t-c2-1c2c4ddbb9",
+  "explanation": {
+   "es": "Confunde eficiencia con respeto.",
+   "de": "„die Effizienz mit Respekt verwechselt“.",
+   "en": "It confuses efficiency with respect."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r496d891daf0",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Entwicklung beschreibt der erste Absatz?",
+  "options": [
+   "Auch Kunden werden inzwischen bewertet und dadurch kontrolliert.",
+   "Kunden haben heute mehr Macht als je zuvor.",
+   "Taxifahrer bewerten keine Gäste.",
+   "Plattformen schaffen Bewertungen ab."
+  ],
+  "answer": "Auch Kunden werden inzwischen bewertet und dadurch kontrolliert.",
+  "passage": "t-c2-6e82374882",
+  "explanation": {
+   "es": "Las plataformas también califican a los clientes.",
+   "de": "„Plattformen ihre Kunden“ – gegenseitige Überwachung.",
+   "en": "Platforms now rate customers too."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rbafd92c296e",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist mit der „Inflation der Noten“ gemeint?",
+  "options": [
+   "Die Höchstnote ist so üblich geworden, dass sie kaum noch etwas bedeutet.",
+   "Bewertungen werden teurer.",
+   "Kunden vergeben nur noch schlechte Noten.",
+   "Es gibt immer mehr Sterne."
+  ],
+  "answer": "Die Höchstnote ist so üblich geworden, dass sie kaum noch etwas bedeutet.",
+  "passage": "t-c2-6e82374882",
+  "explanation": {
+   "es": "Cinco estrellas se volvieron una fórmula de cortesía.",
+   "de": "Die Höchstwertung ist zur „Höflichkeitsfloskel“ geworden.",
+   "en": "Top marks became meaningless courtesy."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rfb3ddd01066",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welchen Widerspruch sieht der Autor im Bewertungssystem?",
+  "options": [
+   "Es ist beliebt, aber verboten.",
+   "Es ist billig, aber ineffizient.",
+   "Es unterscheidet kaum noch, diszipliniert aber weiterhin.",
+   "Es schützt Kunden, aber nicht Firmen."
+  ],
+  "answer": "Es unterscheidet kaum noch, diszipliniert aber weiterhin.",
+  "passage": "t-c2-6e82374882",
+  "explanation": {
+   "es": "Pierde su poder de distinguir pero conserva su efecto disciplinario.",
+   "de": "Verlust der Unterscheidungskraft bei bleibender Disziplinierung.",
+   "en": "Loses discrimination, keeps disciplining effect."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r2d570858ab8",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was legt die abschließende Frage nahe?",
+  "options": [
+   "Dienstleister lächeln heute häufiger aus Herzlichkeit.",
+   "Algorithmen können lächeln.",
+   "Lächeln ist im Service verboten.",
+   "Es ist unklar geworden, ob Freundlichkeit echt oder erzwungen ist."
+  ],
+  "answer": "Es ist unklar geworden, ob Freundlichkeit echt oder erzwungen ist.",
+  "passage": "t-c2-6e82374882",
+  "explanation": {
+   "es": "No se sabe si la sonrisa es gesto o sumisión anticipada.",
+   "de": "Geste oder „vorauseilender Gehorsam“?",
+   "en": "Gesture or pre-emptive obedience?"
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r84823f23136",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie charakterisiert der Autor das Argument der Befürworter?",
+  "options": [
+   "Als wissenschaftlich bewiesen.",
+   "Als emotional und unbegründet.",
+   "Als sachlich überzeugend, aber unvollständig.",
+   "Als lächerlich."
+  ],
+  "answer": "Als sachlich überzeugend, aber unvollständig.",
+  "passage": "t-c2-ada58e1601",
+  "explanation": {
+   "es": "Convence por su sobriedad pero pasa por alto lo esencial.",
+   "de": "„besticht durch seine Nüchternheit und übersieht doch Wesentliches“.",
+   "en": "Compelling but incomplete."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rad0bf107a53",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum fördert handschriftliches Notieren laut Text das Verstehen?",
+  "options": [
+   "Weil man mehr Wörter notiert.",
+   "Weil man gezwungen ist, auszuwählen und zusammenzufassen.",
+   "Weil Papier besser riecht.",
+   "Weil man langsamer liest."
+  ],
+  "answer": "Weil man gezwungen ist, auszuwählen und zusammenzufassen.",
+  "passage": "t-c2-ada58e1601",
+  "explanation": {
+   "es": "Al no poder copiar todo, hay que resumir.",
+   "de": "Die Beschränkung zwingt zum Zusammenfassen.",
+   "en": "The limitation forces summarising."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r231d1a2369f",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welchen Unterschied macht der Autor zwischen getippten und handgeschriebenen Briefen?",
+  "options": [
+   "Handgeschriebene tragen eine persönliche Spur.",
+   "Handgeschriebene sind schwerer zu lesen.",
+   "Getippte sind unhöflich.",
+   "Es gibt keinen Unterschied."
+  ],
+  "answer": "Handgeschriebene tragen eine persönliche Spur.",
+  "passage": "t-c2-ada58e1601",
+  "explanation": {
+   "es": "Uno puede ser cortés, el otro es personal.",
+   "de": "„höflich“ vs. „persönlich“.",
+   "en": "Polite vs personal."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r13e5e663da4",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Funktion hat der letzte Halbsatz des Textes?",
+  "options": [
+   "Er relativiert die eigene Position selbstkritisch.",
+   "Er widerlegt die ganze Argumentation.",
+   "Er fasst die Studien zusammen.",
+   "Er fordert ein Verbot von Tastaturen."
+  ],
+  "answer": "Er relativiert die eigene Position selbstkritisch.",
+  "passage": "t-c2-ada58e1601",
+  "explanation": {
+   "es": "Admite que estas pérdidas también pueden verse como liberación.",
+   "de": "Er räumt ein, dass Verluste auch Befreiung sein können.",
+   "en": "He concedes losses can also be liberation."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r70beac6d5dd",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Worin besteht die „Ironie“, von der der erste Satz spricht?",
+  "options": [
+   "Satire ist heute verboten.",
+   "Menschen arbeiten nachts.",
+   "Technik schafft genau die Art mühsamer Arbeit, von der sie befreien sollte.",
+   "Maschinen sind langsamer als Menschen."
+  ],
+  "answer": "Technik schafft genau die Art mühsamer Arbeit, von der sie befreien sollte.",
+  "passage": "t-c2-6eb5492d6e",
+  "explanation": {
+   "es": "La técnica que liberaría crea nuevas tareas pesadas.",
+   "de": "Befreiende Technik bringt neue lästige Tätigkeiten hervor.",
+   "en": "Liberating tech creates new drudgery."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r03fdbe2bbad",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum verwendet der Autor das Bild des „Nachtwächters“?",
+  "options": [
+   "Weil die Menschen nachts arbeiten.",
+   "Um die Arbeit zu romantisieren.",
+   "Weil es ein historischer Beruf in der IT ist.",
+   "Um die unsichtbare, gering geschätzte Wächterfunktion dieser Arbeit zu betonen."
+  ],
+  "answer": "Um die unsichtbare, gering geschätzte Wächterfunktion dieser Arbeit zu betonen.",
+  "passage": "t-c2-6eb5492d6e",
+  "explanation": {
+   "es": "Vigilan sin ser vistos y ganan poco.",
+   "de": "„unsichtbar, schlecht bezahlt“ – sie bewachen das Netz.",
+   "en": "Invisible, underpaid guards of the net."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r0d08b6314c6",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum sprechen Unternehmen laut Text ungern über diese Arbeit?",
+  "options": [
+   "Weil sie illegal ist.",
+   "Weil die Arbeiter es nicht wollen.",
+   "Weil sie zu teuer ist.",
+   "Weil sie dem Image der autonomen Maschine widerspricht."
+  ],
+  "answer": "Weil sie dem Image der autonomen Maschine widerspricht.",
+  "passage": "t-c2-6eb5492d6e",
+  "explanation": {
+   "es": "Perturba la imagen de la máquina autónoma.",
+   "de": "„stört das Bild der … autonomen Maschine“.",
+   "en": "It undermines the autonomous-machine image."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rf346c04be4a",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche These formuliert der Schluss?",
+  "options": [
+   "Automatisierung verschiebt Arbeit, statt sie abzuschaffen.",
+   "Automatisierung beseitigt Arbeit endgültig.",
+   "Künftig gibt es nur kreative Berufe.",
+   "Die Schattenökonomie wird bald verschwinden."
+  ],
+  "answer": "Automatisierung verschiebt Arbeit, statt sie abzuschaffen.",
+  "passage": "t-c2-6eb5492d6e",
+  "explanation": {
+   "es": "No la abolle, la desplaza a otros países y salarios.",
+   "de": "„nicht abschafft, sondern … verlagert“.",
+   "en": "It relocates work rather than abolishing it."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r8082ce2267a",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Worin unterscheidet sich die psychologische Sicht von der traditionellen?",
+  "options": [
+   "Sie lehnt Verzeihen ab.",
+   "Sie hält Verzeihen für unmöglich.",
+   "Sie sieht Verzeihen als Strafe.",
+   "Sie betont den Nutzen des Verzeihens für den Verletzten selbst."
+  ],
+  "answer": "Sie betont den Nutzen des Verzeihens für den Verletzten selbst.",
+  "passage": "t-c2-a1a78ec1f8",
+  "explanation": {
+   "es": "Perdonar libera sobre todo a quien perdona.",
+   "de": "„weniger ein Geschenk an den anderen als eine Befreiung seiner selbst“.",
+   "en": "It frees the forgiver."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r2a4c67385fa",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was bedeutet es, dem Täter „die Herrschaft über das eigene Innenleben“ zu überlassen?",
+  "options": [
+   "Der Täter entschuldigt sich.",
+   "Das Opfer gehorcht dem Täter.",
+   "Der Täter kontrolliert das Leben des Opfers tatsächlich.",
+   "Die Kränkung bestimmt weiterhin die Gedanken des Verletzten."
+  ],
+  "answer": "Die Kränkung bestimmt weiterhin die Gedanken des Verletzten.",
+  "passage": "t-c2-a1a78ec1f8",
+  "explanation": {
+   "es": "La ofensa sigue dominando sus pensamientos.",
+   "de": "Man kehrt gedanklich immer wieder zur Kränkung zurück.",
+   "en": "The hurt keeps ruling one's thoughts."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rd3c5cfdb994",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Gefahr sieht der Autor in der psychologischen Sicht?",
+  "options": [
+   "Dass niemand mehr wütend wird.",
+   "Dass Täter häufiger werden.",
+   "Dass Verzeihen zur Pflicht und Zögern als Unreife gewertet wird.",
+   "Dass Therapien zu teuer werden."
+  ],
+  "answer": "Dass Verzeihen zur Pflicht und Zögern als Unreife gewertet wird.",
+  "passage": "t-c2-a1a78ec1f8",
+  "explanation": {
+   "es": "Presión para soltar la ira; quien duda parece inmaduro.",
+   "de": "Wer zögert, „erscheint … als unreif“.",
+   "en": "Hesitation is seen as immaturity."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r586ec542d2c",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist nach Ansicht der zitierten Philosophen Voraussetzung echten Verzeihens?",
+  "options": [
+   "Dass der Täter bestraft wird.",
+   "Dass das Unrecht als solches anerkannt wird.",
+   "Dass man den Vorfall vergisst.",
+   "Dass viel Zeit vergeht."
+  ],
+  "answer": "Dass das Unrecht als solches anerkannt wird.",
+  "passage": "t-c2-a1a78ec1f8",
+  "explanation": {
+   "es": "Primero hay que reconocer la injusticia.",
+   "de": "Die Kränkung muss „als Unrecht anerkannt“ werden.",
+   "en": "The wrong must be acknowledged."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rae57ffdcc7c",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Beobachtung der Wissenschaftsgeschichte widerspricht dem Geniemythos?",
+  "options": [
+   "Dass viele Entdeckungen gleichzeitig von mehreren gemacht wurden.",
+   "Dass Entdeckungen meist zufällig sind.",
+   "Dass Erfinder selten Biografien schrieben.",
+   "Dass Genies oft arm waren."
+  ],
+  "answer": "Dass viele Entdeckungen gleichzeitig von mehreren gemacht wurden.",
+  "passage": "t-c2-07d4c101d9",
+  "explanation": {
+   "es": "Casi siempre varios descubrieron lo mismo a la vez.",
+   "de": "Mehrfachentdeckungen zeigen: die Zeit war reif.",
+   "en": "Simultaneous discoveries show the time was ripe."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r347b1db63e9",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum sind manche Konkurrenten laut Text vergessen?",
+  "options": [
+   "Weil sie nicht veröffentlichten.",
+   "Weil sie im Team arbeiteten.",
+   "Weil ihre Ideen falsch waren.",
+   "Weil sie knapp nach den anderen kamen."
+  ],
+  "answer": "Weil sie knapp nach den anderen kamen.",
+  "passage": "t-c2-07d4c101d9",
+  "explanation": {
+   "es": "Llegaron un poco tarde.",
+   "de": "„die nur knapp zu spät kamen“.",
+   "en": "They came just too late."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rdb594e82d8b",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Funktion erfüllt der Geniekult NICHT laut Text?",
+  "options": [
+   "Er vereinfacht komplexe Vorgänge.",
+   "Er rechtfertigt ungleiche Verteilung.",
+   "Er schmeichelt bestimmten Personen.",
+   "Er beschleunigt wissenschaftlichen Fortschritt."
+  ],
+  "answer": "Er beschleunigt wissenschaftlichen Fortschritt.",
+  "passage": "t-c2-07d4c101d9",
+  "explanation": {
+   "es": "Eso no se menciona.",
+   "de": "Die anderen drei Funktionen werden genannt.",
+   "en": "The other three are named."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r598600444b7",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum nennt der Autor den Abschied vom Geniemythos einen „politischen Akt“?",
+  "options": [
+   "Weil Wahlen davon abhängen.",
+   "Weil er die Frage der Verteilung von Erträgen berührt.",
+   "Weil Gesetze geändert werden müssten.",
+   "Weil Politiker Genies sind."
+  ],
+  "answer": "Weil er die Frage der Verteilung von Erträgen berührt.",
+  "passage": "t-c2-07d4c101d9",
+  "explanation": {
+   "es": "Cambia cómo se juzga el reparto de los frutos.",
+   "de": "Er verändert die Beurteilung der Verteilung.",
+   "en": "It affects how gains are distributed."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r36bb0fa907d",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum mieden Intellektuelle das Wort lange?",
+  "options": [
+   "Weil es zu selten benutzt wurde.",
+   "Wegen seiner kitschigen und ideologisch missbrauchten Vergangenheit.",
+   "Weil es schwer zu übersetzen ist.",
+   "Weil es zu modern klang."
+  ],
+  "answer": "Wegen seiner kitschigen und ideologisch missbrauchten Vergangenheit.",
+  "passage": "t-c2-c4d1cf8143",
+  "explanation": {
+   "es": "Por su tono de kitsch y su abuso en el nazismo.",
+   "de": "Trachtenverein-Image und NS-Missbrauch.",
+   "en": "Kitsch connotations and Nazi abuse."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-re71246d5e8b",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist neu an der heutigen Verwendung des Begriffs?",
+  "options": [
+   "Er wird nur noch auf dem Land benutzt.",
+   "Auch Menschen mit Migrationsgeschichte beanspruchen ihn.",
+   "Er wird nur noch ironisch verwendet.",
+   "Er ist aus der Sprache verschwunden."
+  ],
+  "answer": "Auch Menschen mit Migrationsgeschichte beanspruchen ihn.",
+  "passage": "t-c2-c4d1cf8143",
+  "explanation": {
+   "es": "Lo adoptan personas de familias migrantes.",
+   "de": "Menschen mit Familien aus der Türkei, Syrien, Mexiko eignen ihn sich an.",
+   "en": "People with migrant backgrounds adopt it."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r46f92ea41cf",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie verändert sich laut Text die Bedeutung von „Heimat“?",
+  "options": [
+   "Von der Familie zum Staat.",
+   "Von der Sprache zum Essen.",
+   "Vom Geburtsort zur selbst gestalteten Beziehung.",
+   "Vom Land zur Stadt."
+  ],
+  "answer": "Vom Geburtsort zur selbst gestalteten Beziehung.",
+  "passage": "t-c2-c4d1cf8143",
+  "explanation": {
+   "es": "De lugar de nacimiento a vínculo que se cultiva.",
+   "de": "„nicht mehr als Ort … sondern als Beziehung“.",
+   "en": "From birthplace to a cultivated relationship."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rf27abf59c7b",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie geht der Autor mit dem Einwand der Kritiker um?",
+  "options": [
+   "Er stellt ihm eine mögliche Gegenposition gegenüber, ohne sich endgültig festzulegen.",
+   "Er übernimmt ihn vollständig.",
+   "Er erklärt ihn für bösartig.",
+   "Er ignoriert ihn."
+  ],
+  "answer": "Er stellt ihm eine mögliche Gegenposition gegenüber, ohne sich endgültig festzulegen.",
+  "passage": "t-c2-c4d1cf8143",
+  "explanation": {
+   "es": "\"Man könnte freilich entgegnen…\" y deja la cuestión abierta.",
+   "de": "Vorsichtige Gegenrede („könnte entgegnen“), Ausgang offen.",
+   "en": "A cautious counter, outcome left open."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-ref4a8120e52",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Grundthese stellt der Text an den Anfang?",
+  "options": [
+   "Werbung ist überflüssig.",
+   "Ökonomen irren oft.",
+   "Nicht Information, sondern Aufmerksamkeit ist das knappe Gut.",
+   "Information ist knapp."
+  ],
+  "answer": "Nicht Information, sondern Aufmerksamkeit ist das knappe Gut.",
+  "passage": "t-c2-3be053d90f",
+  "explanation": {
+   "es": "Lo escaso es la atención, no la información.",
+   "de": "„knapp ist allein die Aufmerksamkeit“.",
+   "en": "Attention, not information, is scarce."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rc5641a5ae80",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Worin besteht das Dilemma seriöser Medien?",
+  "options": [
+   "Zwischen Reichweitenverlust und Glaubwürdigkeitsverlust.",
+   "Zwischen Werbung und Abonnements.",
+   "Zwischen Print und Online.",
+   "Zwischen teurer und billiger Produktion."
+  ],
+  "answer": "Zwischen Reichweitenverlust und Glaubwürdigkeitsverlust.",
+  "passage": "t-c2-3be053d90f",
+  "explanation": {
+   "es": "Pierden audiencia o pierden credibilidad.",
+   "de": "Nüchtern = weniger Reichweite; Anpassung = weniger Glaubwürdigkeit.",
+   "en": "Lose reach or lose credibility."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r215896c405e",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie beurteilt der Autor die wirtschaftlichen Aussichten des „dritten Weges“?",
+  "options": [
+   "Als ungewiss.",
+   "Er äußert sich nicht dazu.",
+   "Als hoffnungslos.",
+   "Als sicher erfolgreich."
+  ],
+  "answer": "Als ungewiss.",
+  "passage": "t-c2-3be053d90f",
+  "explanation": {
+   "es": "\"keineswegs ausgemacht\" = nada seguro.",
+   "de": "„keineswegs ausgemacht“.",
+   "en": "By no means certain."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r354b32d2057",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was meint die Formulierung „Angebote, die weniger wollen als unsere ganze Aufmerksamkeit“?",
+  "options": [
+   "Kostenlose Nachrichten.",
+   "Medien mit weniger Werbung.",
+   "Medien, die bewusst nicht um maximale Aufmerksamkeit kämpfen.",
+   "Kürzere Artikel."
+  ],
+  "answer": "Medien, die bewusst nicht um maximale Aufmerksamkeit kämpfen.",
+  "passage": "t-c2-3be053d90f",
+  "explanation": {
+   "es": "Ofertas que no compiten por absorbernos por completo.",
+   "de": "Bewusste Zurückhaltung statt Kampf um jede Sekunde.",
+   "en": "Offers that don't fight for all our attention."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r8eb2e99b94d",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was hat sich durch das Internet am „Vergessen“ geändert?",
+  "options": [
+   "Nachbarn erinnern sich besser.",
+   "Alte Informationen bleiben leicht auffindbar.",
+   "Zeitungen archivieren nichts mehr.",
+   "Es geschieht schneller."
+  ],
+  "answer": "Alte Informationen bleiben leicht auffindbar.",
+  "passage": "t-c2-7426b0bab3",
+  "explanation": {
+   "es": "Todo sigue encontrándose con un clic.",
+   "de": "„Im Netz … bleibt alles auffindbar“.",
+   "en": "Everything stays findable online."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rf9bde209be7",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum greifen laut Autor beide Lesarten des Urteils zu kurz?",
+  "options": [
+   "Weil die Presse nicht betroffen ist.",
+   "Weil die Informationen nicht gelöscht, sondern nur schwerer zu finden sind.",
+   "Weil das Urteil nie umgesetzt wurde.",
+   "Weil das Gericht nicht zuständig war."
+  ],
+  "answer": "Weil die Informationen nicht gelöscht, sondern nur schwerer zu finden sind.",
+  "passage": "t-c2-7426b0bab3",
+  "explanation": {
+   "es": "No desaparecen, solo cuesta más encontrarlas.",
+   "de": "„lediglich schwerer auffindbar“.",
+   "en": "Only harder to find, not deleted."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r5ec12fcd098",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was hat das Gericht laut Autor „wiederhergestellt“?",
+  "options": [
+   "Die Pressefreiheit.",
+   "Eine Hürde, die früher das Vergessen ermöglichte.",
+   "Das Vertrauen in Suchmaschinen.",
+   "Die Archive der Zeitungen."
+  ],
+  "answer": "Eine Hürde, die früher das Vergessen ermöglichte.",
+  "passage": "t-c2-7426b0bab3",
+  "explanation": {
+   "es": "El esfuerzo que antes requería buscar en archivos.",
+   "de": "Die „Mühe“ als Schwelle zum Vergessen.",
+   "en": "The effort barrier that allowed forgetting."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r792f1bec743",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was kritisiert der Autor an der Umsetzung?",
+  "options": [
+   "Dass zu wenige Anträge gestellt werden.",
+   "Dass Unternehmen mit eigenen Interessen über Anträge entscheiden.",
+   "Dass die Presse zu viel Macht hat.",
+   "Dass Gerichte zu langsam sind."
+  ],
+  "answer": "Dass Unternehmen mit eigenen Interessen über Anträge entscheiden.",
+  "passage": "t-c2-7426b0bab3",
+  "explanation": {
+   "es": "Empresas privadas con interés en datos deciden.",
+   "de": "Entscheidung liegt bei Konzernen statt bei Gerichten.",
+   "en": "Companies, not courts, decide."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r3a56b651043",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Faktoren begünstigen laut Text den Zuzug aufs Land?",
+  "options": [
+   "Hohe Stadtmieten und die Möglichkeit, aus der Ferne zu arbeiten.",
+   "Bessere Schulen und Ärzte.",
+   "Staatliche Prämien.",
+   "Billigere Lebensmittel."
+  ],
+  "answer": "Hohe Stadtmieten und die Möglichkeit, aus der Ferne zu arbeiten.",
+  "passage": "t-c2-958167741d",
+  "explanation": {
+   "es": "Rentas altas en ciudad e internet rápido.",
+   "de": "Mieten und Homeoffice dank Internet.",
+   "en": "High urban rents and remote work."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rce8b85d23b9",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie relativiert der Autor den Trend?",
+  "options": [
+   "Die Bewegung betrifft vor allem das Umland der Städte.",
+   "Die Menschen ziehen bald zurück.",
+   "Er bestreitet ihn ganz.",
+   "Nur Rentner ziehen aufs Land."
+  ],
+  "answer": "Die Bewegung betrifft vor allem das Umland der Städte.",
+  "passage": "t-c2-958167741d",
+  "explanation": {
+   "es": "Sobre todo hacia la periferia, no zonas remotas.",
+   "de": "„vor allem eine Bewegung in das Umland großer Städte“.",
+   "en": "Mainly to the suburbs."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rce1d1763613",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was zeigt das Beispiel mit Misthaufen und Kirchenglocken?",
+  "options": [
+   "Dass das Dorfleben gefährlich ist.",
+   "Dass Städter Tiere lieben.",
+   "Dass Kirchen geschlossen werden.",
+   "Dass die Idylle-Erwartungen der Zugezogenen mit der Realität kollidieren."
+  ],
+  "answer": "Dass die Idylle-Erwartungen der Zugezogenen mit der Realität kollidieren.",
+  "passage": "t-c2-958167741d",
+  "explanation": {
+   "es": "Esperan idilio y les molesta la realidad rural.",
+   "de": "Erwartung an Idylle vs. Alltag auf dem Dorf.",
+   "en": "Idyll expectations clash with reality."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-re8614c95013",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wovon hängt das Gelingen des Zusammenlebens laut Schluss vor allem ab?",
+  "options": [
+   "Von der gegenseitigen Offenheit.",
+   "Von der Technik.",
+   "Von den Grundstückspreisen.",
+   "Von der Politik."
+  ],
+  "answer": "Von der gegenseitigen Offenheit.",
+  "passage": "t-c2-958167741d",
+  "explanation": {
+   "es": "De la disposición de ambos a abrirse a lo ajeno.",
+   "de": "„weniger von Breitbandanschlüssen … als von der Bereitschaft beider Seiten“.",
+   "en": "On both sides' openness."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
  }
 ]

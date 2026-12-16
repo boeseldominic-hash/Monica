@@ -50,9 +50,9 @@
         <div class="flex flex-wrap items-center gap-2 text-xs font-bold"><span class="rounded-full border-2 border-ink bg-sun-soft px-2.5 py-0.5">${a.ex.level}</span>
         <span class="rounded-full border-2 border-ink bg-sky-soft px-2.5 py-0.5">${esc(a.ex.topic)}</span>
         <span class="ml-auto rounded-full px-2.5 py-0.5 ${a.correct ? "bg-mint text-ink" : "bg-coral text-white"}">${a.correct ? "✓ +" + a.points : "✗"}</span></div>
-        <p class="mt-3 font-display text-xl font-bold">${esc(a.ex.kind === "order" ? a.ex.answer : a.ex.sentence.replace("___", "[" + a.ex.answer + "]"))}</p>
-        ${a.correct ? "" : `<p class="mt-1 text-sm">${t("yourAnswer")}: <span class="font-semibold line-through decoration-coral decoration-2">${esc(a.given)}</span></p>`}
-        <p class="mt-2 text-sm text-ink-soft">${esc(a.ex.explanation)}</p>${a.ex.translation ? `<p class="mt-1 text-sm text-ink-soft italic">${esc(a.ex.translation)}</p>` : ""}</li>`)));
+        <p class="mt-3 font-display text-xl font-bold">${esc(a.ex.kind === "order" ? a.ex.answer : a.ex.kind === "match" ? a.ex.explanation : a.ex.kind === "reading" ? (a.ex.passage?.title || "") + ": " + a.ex.sentence + " → " + a.ex.answer : a.ex.sentence.replace("___", "[" + a.ex.answer + "]"))}</p>
+        ${a.correct || a.ex.kind === "match" ? "" : `<p class="mt-1 text-sm">${t("yourAnswer")}: <span class="font-semibold line-through decoration-coral decoration-2">${esc(a.given)}</span></p>`}
+        ${a.ex.kind === "match" ? "" : `<p class="mt-2 text-sm text-ink-soft">${esc(a.ex.explanation)}</p>`}${a.ex.translation ? `<p class="mt-1 text-sm text-ink-soft italic">${esc(a.ex.translation)}</p>` : ""}</li>`)));
     };
     arch.appendChild(list);
     arch.querySelectorAll("button").forEach((b, i) => b.addEventListener("click", () => {
@@ -67,16 +67,16 @@
 
   // Übungsrunde
   const root = document.querySelector("[data-round]");
-  if (!root || !L.ex) return;
+  if (!root || !L.rounds) return;
+  const ALL = L.rounds.flat();
+  const SEP = " / ";
   const dogSvg = root.querySelector("svg")?.outerHTML ?? "";
   const links = L.links;
   let items, i, results;
 
   const start = () => {
     const seen = new Set(load().seen);
-    items = L.ex.filter((e) => !seen.has(e.id));
-    for (let k = items.length - 1; k > 0; k--) { const j = Math.floor(Math.random() * (k + 1)); [items[k], items[j]] = [items[j], items[k]]; }
-    items = items.slice(0, 6);
+    items = L.rounds.find((r) => r.some((e) => !seen.has(e.id))) || [];
     i = 0; results = [];
     if (!items.length) return emptyView();
     view();
@@ -87,7 +87,7 @@
 
   const emptyView = () => {
     root.innerHTML = note + centered(`<p class="font-display text-xl font-bold">${t("bankDone")}</p><div class="mt-5 flex flex-wrap justify-center gap-3"><button class="btn btn-primary" data-reset>${t("resetBank")}</button><a class="btn btn-light" href="${links.dash}">${t("back")}</a></div>`);
-    root.querySelector("[data-reset]").onclick = () => { const p = load(); const ids = new Set(L.ex.map((e) => e.id)); p.seen = p.seen.filter((x) => !ids.has(x)); save(p); start(); };
+    root.querySelector("[data-reset]").onclick = () => { const p = load(); const ids = new Set(ALL.map((e) => e.id)); p.seen = p.seen.filter((x) => !ids.has(x)); save(p); start(); };
   };
 
   const view = () => {
@@ -97,19 +97,27 @@
     const [before, after = ""] = ex.sentence.split("___");
     const dots = items.map((_, k) => `<span class="h-2.5 w-7 rounded-full border-2 border-ink ${k < results.length ? (results[k].correct ? "bg-mint" : "bg-coral") : k === i ? "bg-sun" : "bg-paper"}"></span>`).join("");
     let body = "";
-    if (ex.kind !== "order") {
+    if (ex.kind === "reading" && ex.passage) {
+      const paras = ex.passage.text.split(/\n\s*\n/).map((p) => `<p class="mt-3 whitespace-pre-line leading-relaxed">${esc(p)}</p>`).join("");
+      body += `<article class="mt-5 max-h-[22rem] overflow-y-auto rounded-2xl border-2 border-ink bg-cream p-5"><h3 class="font-display text-xl font-bold">${esc(ex.passage.title)}</h3>${paras}</article>
+        <p class="mt-5 font-display text-xl font-bold leading-snug sm:text-2xl">${esc(ex.sentence)}</p>
+        <div class="mt-4 grid gap-3">${ex.options.map((o, k) => `<button data-o="${k}" ${done ? "disabled" : ""} class="btn btn-light justify-start !rounded-2xl text-left ${done ? (o === ex.answer ? "bg-mint-soft" : o === r.given ? "bg-coral-soft" : "opacity-60") : ""}"><span class="mr-2 font-display font-bold">${"abcd"[k]})</span>${esc(o)}</button>`).join("")}</div>`;
+    } else if (ex.kind === "match") {
+      body += `<div class="mt-5"><p class="text-sm text-ink-soft">${t("matchHelp")}</p><div data-match class="mt-4 grid grid-cols-2 gap-3 sm:gap-6"></div>
+        ${done ? "" : `<div class="mt-5 flex gap-3"><button data-check class="btn btn-primary" disabled>${t("check")}</button><button data-clear class="btn btn-light">${t("clear")}</button></div>`}</div>`;
+    } else if (ex.kind !== "order") {
       body += `<p class="mt-5 font-display text-2xl font-bold leading-relaxed sm:text-3xl">${esc(before)}<span data-blank class="mx-1 inline-block min-w-20 border-b-4 border-dashed border-coral px-1 text-center text-coral">${done ? esc(ex.answer) : ex.kind === "choice" ? "?" : "&nbsp;"}</span>${esc(after)}${ex.hint ? `<span class="ml-2 text-base font-semibold text-ink-soft">(${esc(ex.hint)})</span>` : ""}</p>`;
     }
     if (ex.kind === "choice") {
       body += `<div class="mt-6 grid gap-3 sm:grid-cols-2">${ex.options.map((o, k) => `<button data-o="${k}" ${done ? "disabled" : ""} class="btn btn-light justify-start !rounded-2xl text-left text-lg ${done ? (o === ex.answer ? "bg-mint-soft" : o === r.given ? "bg-coral-soft" : "opacity-60") : ""}">${esc(o)}</button>`).join("")}</div>`;
     } else if (ex.kind === "gap") {
       body += `<form data-f class="mt-6 flex flex-col gap-3 sm:flex-row"><input ${done ? `disabled value="${esc(r.given)}"` : ""} placeholder="${t("typeHere")}" autocapitalize="off" autocomplete="off" spellcheck="false" class="flex-1 rounded-2xl border-2 border-ink bg-cream px-4 py-3 text-lg outline-none focus:bg-paper focus:ring-4 focus:ring-sun">${done ? "" : `<button class="btn btn-primary">${t("check")}</button>`}</form>`;
-    } else {
+    } else if (ex.kind === "order") {
       body += `<div class="mt-5"><p class="text-sm text-ink-soft">${t("tapWords")}</p><div data-picked class="mt-3 flex min-h-16 flex-wrap gap-2 rounded-2xl border-2 border-dashed border-ink/50 bg-cream p-3"></div><div data-pool class="mt-3 flex flex-wrap gap-2"></div>
         ${done ? `<p class="mt-4 text-ink-soft">${t("yourAnswer")}: <span class="font-semibold text-ink">${esc(r.given)}</span></p>` : `<div class="mt-5 flex gap-3"><button data-check class="btn btn-primary" disabled>${t("check")}</button><button data-clear class="btn btn-light">${t("clear")}</button></div>`}</div>`;
     }
     const fb = done ? `<div role="status" class="card mt-5 p-5 ${r.correct ? "bg-mint-soft" : "bg-coral-soft"}"><p class="font-display text-xl font-bold">${r.correct ? t("correct") : t("wrong")}</p>
-      ${r.correct ? "" : `<p class="mt-1">${t("solution")}: <strong>${esc(ex.answer)}</strong></p>`}<p class="mt-2 text-ink-soft">${esc(ex.explanation)}</p>
+      ${r.correct || ex.kind === "match" ? "" : `<p class="mt-1">${t("solution")}: <strong>${esc(ex.answer)}</strong></p>`}<p class="mt-2 text-ink-soft">${esc(ex.explanation)}</p>
       ${ex.translation ? `<p class="mt-2 text-sm text-ink-soft"><span class="font-bold">${t("translation")}:</span> ${esc(ex.translation)}</p>` : ""}
       <div class="mt-4"><button data-next class="btn btn-primary">${i + 1 < items.length ? t("next") : t("finish")}</button></div></div>` : "";
     root.innerHTML = `${note}<div class="grid gap-8 md:grid-cols-[1fr_180px] md:items-start"><div>
@@ -131,6 +139,28 @@
         if (chk) chk.disabled = picked.length !== ex.options.length;
       };
       if (!done) { draw(); chk.onclick = () => answer(picked.map((k) => ex.options[k]).join(" ")); root.querySelector("[data-clear]").onclick = () => { picked.length = 0; draw(); }; }
+    }
+    if (ex.kind === "match") {
+      const COLORS = ["bg-sun", "bg-sky-soft", "bg-mint-soft", "bg-coral-soft", "bg-sun-soft"];
+      const sol = ex.answer.split(SEP), right = ex.right || [], board = root.querySelector("[data-match]"), chk = root.querySelector("[data-check]");
+      let pairs = done ? right.map((_, k) => { const g = r.given.split(SEP)[k]; const i = ex.options.indexOf(g); return i >= 0 ? i : null; }) : right.map(() => null);
+      let sel = null;
+      const draw = () => {
+        const left = ex.options.map((w, l) => { const k = pairs.indexOf(l); return `<button data-l="${l}" ${done ? "disabled" : ""} class="rounded-2xl border-2 border-ink px-3 py-2.5 text-left font-semibold ${k >= 0 ? COLORS[k % 5] : "bg-paper"} ${sel === l ? "ring-4 ring-coral" : ""}">${esc(w)}</button>`; }).join("");
+        const rightH = right.map((w, k) => {
+          const p = pairs[k], ok = done && p !== null && ex.options[p] === sol[k];
+          const st = done ? (ok ? "bg-mint-soft" : "bg-coral-soft") : p !== null ? COLORS[k % 5] : "bg-cream";
+          const sub = done ? `<span class="block text-xs font-bold">${ok ? "✓ " + esc(sol[k]) : "✗ " + (p !== null ? esc(ex.options[p]) : "–") + " → " + esc(sol[k])}</span>` : p !== null ? `<span class="block text-xs font-bold text-ink-soft">↔ ${esc(ex.options[p])}</span>` : "";
+          return `<button data-r="${k}" ${done ? "disabled" : ""} class="rounded-2xl border-2 border-ink px-3 py-2.5 text-left ${st}"><span class="block">${esc(w)}</span>${sub}</button>`;
+        }).join("");
+        board.innerHTML = `<div class="grid content-start gap-2">${left}</div><div class="grid content-start gap-2">${rightH}</div>`;
+        if (done) return;
+        board.querySelectorAll("[data-l]").forEach((b) => (b.onclick = () => { const l = +b.dataset.l, k = pairs.indexOf(l); if (k >= 0) { pairs[k] = null; sel = null; } else sel = sel === l ? null : l; draw(); }));
+        board.querySelectorAll("[data-r]").forEach((b) => (b.onclick = () => { const k = +b.dataset.r; if (sel === null) { pairs[k] = null; } else { pairs = pairs.map((p) => (p === sel ? null : p)); pairs[k] = sel; sel = null; } draw(); }));
+        chk.disabled = pairs.some((p) => p === null);
+      };
+      draw();
+      if (!done) { chk.onclick = () => answer(pairs.map((p) => ex.options[p]).join(SEP)); root.querySelector("[data-clear]").onclick = () => { pairs = right.map(() => null); sel = null; draw(); }; }
     }
     const nx = root.querySelector("[data-next]");
     if (nx) nx.onclick = () => { if (i + 1 < items.length) { i++; view(); } else finish(); };

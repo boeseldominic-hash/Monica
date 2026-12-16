@@ -44,10 +44,18 @@ if(dog){dog.classList.remove('dog-happy');void dog.offsetWidth;if(r)dog.classLis
 def get(path):
     return urllib.request.urlopen(base + path).read().decode()
 
-def round_items(level, loc):
-    req = urllib.request.Request(base + "/api/lernen/runde", data=json.dumps({"level": level.upper(), "locale": loc, "size": 60}).encode(),
-                                 headers={"content-type": "application/json"})
-    return json.loads(urllib.request.urlopen(req).read())["exercises"]
+def round_items(level, loc, count=10):
+    """Mehrere echte Runden (wie in der App: Zuordnen, Lesetext, …), ohne Wiederholungen."""
+    rounds, seen = [], []
+    for _ in range(count):
+        req = urllib.request.Request(base + "/api/lernen/runde", data=json.dumps({"level": level.upper(), "locale": loc, "seen": seen}).encode(),
+                                     headers={"content-type": "application/json"})
+        ex = json.loads(urllib.request.urlopen(req).read())["exercises"]
+        if not ex:
+            break
+        rounds.append(ex)
+        seen += [e["id"] for e in ex]
+    return rounds
 
 css_cache = {}
 for loc in LOCALES:
@@ -82,7 +90,7 @@ for loc in LOCALES:
         if page in LEARN:
             data = {"t": MESSAGES[loc], "links": {"dash": fname(loc, "lernen"), "archive": fname(loc, "lernen/archiv")}}
             if page.startswith("lernen/ueben/"):
-                data["ex"] = round_items(page.rsplit("/", 1)[1], loc)
+                data["rounds"] = round_items(page.rsplit("/", 1)[1], loc)
             script += "<script>window.LEARN=%s;</script><script>%s</script>" % (json.dumps(data, ensure_ascii=False).replace("</", "<\\/"), LEARN_JS)
         html = html.replace("</body>", script + "</body>", 1)
         (out / fname(loc, page)).write_text(html)
