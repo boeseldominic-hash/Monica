@@ -22,7 +22,7 @@ export async function AreaShell({ title, access, children }: { title: string; ac
       <Header bookingUrl={bookingUrl} />
       <main className="dotted-bg min-h-[70vh]">
         <div className="mx-auto max-w-5xl px-5 py-16">
-          <h1 className="font-display text-5xl font-extrabold tracking-tight">{title}</h1>
+          <h1 className="font-display text-5xl font-bold">{title}</h1>
           {notice ? (
             <div className="card mt-10 flex flex-col items-center gap-6 p-10 text-center sm:flex-row sm:text-left">
               <PixelSchnauzer size={140} mood={access === "preview" ? "sleep" : "idle"} />
@@ -52,7 +52,7 @@ export function PlaceholderCards({ labels }: { labels: string[] }) {
       {labels.map((l, i) => (
         <div key={l} className={`card p-6 ${["bg-mint-soft", "bg-sun-soft", "bg-sky-soft"][i % 3]}`}>
           <p className="text-sm font-bold text-ink-soft">{l}</p>
-          <p className="mt-3 font-display text-4xl font-extrabold">–</p>
+          <p className="mt-3 font-display text-4xl font-bold">–</p>
         </div>
       ))}
     </div>

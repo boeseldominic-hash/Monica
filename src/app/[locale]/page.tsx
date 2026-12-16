@@ -21,7 +21,7 @@ function SectionHead({ kicker, title, subtitle, center = false }: { kicker: stri
   return (
     <div className={center ? "mx-auto max-w-2xl text-center" : "max-w-2xl"}>
       <span className="inline-block rounded-full border-2 border-ink bg-paper px-3 py-0.5 font-pixel text-sm">{kicker}</span>
-      <h2 className="mt-4 font-display text-4xl font-extrabold leading-[1.05] tracking-tight sm:text-5xl">{title}</h2>
+      <h2 className="mt-4 font-display text-4xl font-bold leading-[1.05] sm:text-5xl">{title}</h2>
       {subtitle && <p className="mt-4 text-lg text-ink-soft">{subtitle}</p>}
     </div>
   );
@@ -52,9 +52,9 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               <span className="inline-flex items-center gap-2 rounded-full border-2 border-ink bg-sun px-3 py-1 text-sm font-bold shadow-[2px_2px_0_0_var(--color-ink)]">
                 <span className="h-2 w-2 animate-pulse rounded-full bg-coral" /> {t("hero.eyebrow")}
               </span>
-              <h1 className="mt-6 font-display text-5xl font-extrabold leading-[0.98] tracking-tight sm:text-6xl lg:text-7xl">
+              <h1 className="mt-6 font-display text-5xl font-semibold leading-[1.02] sm:text-6xl lg:text-7xl">
                 {t("hero.titleA")}{" "}
-                <span className="relative inline-block text-coral">
+                <span className="relative inline-block">
                   {t("hero.titleB")}
                   <svg className="absolute -bottom-2 left-0 w-full" viewBox="0 0 300 12" preserveAspectRatio="none" aria-hidden>
                     <path d="M2 9 C 60 2, 120 2, 180 7 S 270 10, 298 4" stroke="var(--color-sun)" strokeWidth="5" fill="none" strokeLinecap="round" />
@@ -105,7 +105,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                     className={`card flex items-center gap-5 p-5 ${i === 1 ? "md:ml-10" : ""} ${i === 2 ? "md:ml-4" : ""}`}
                     style={{ rotate: `${[-1.5, 1, -0.5][i]}deg` }}
                   >
-                    <span className={`grid h-14 w-14 shrink-0 place-items-center rounded-2xl border-2 border-ink font-display text-2xl font-extrabold ${["bg-coral text-white", "bg-sun", "bg-mint"][i]}`}>
+                    <span className={`grid h-14 w-14 shrink-0 place-items-center rounded-2xl border-2 border-ink font-display text-2xl font-bold ${["bg-coral text-white", "bg-sun", "bg-mint"][i]}`}>
                       {["MX", "3", "A1"][i]}
                     </span>
                     <div>
@@ -183,7 +183,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                 {features.map((f, i) => (
                   <Reveal key={f.title} delay={i * 0.07}>
                     <div className="card h-full p-5">
-                      <span className={`grid h-11 w-11 place-items-center rounded-xl border-2 border-ink font-display text-lg font-extrabold ${FEATURE_COLORS[i]}`}>
+                      <span className={`grid h-11 w-11 place-items-center rounded-xl border-2 border-ink font-display text-lg font-bold ${FEATURE_COLORS[i]}`}>
                         {FEATURE_ICONS[i]}
                       </span>
                       <h3 className="mt-3 font-display text-lg font-bold">{f.title}</h3>
@@ -238,7 +238,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                     {t("pricing.yearly", { price: pricing.portalYearly })} · {t("pricing.included")}
                   </p>
                 </div>
-                <p className="font-display text-5xl font-extrabold text-sun">
+                <p className="font-display text-5xl font-bold text-sun">
                   {pricing.portalMonthly}
                   <span className="text-lg font-bold text-cream/70"> USD{t("pricing.perMonth")}</span>
                 </p>
@@ -273,7 +273,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         <section className="px-5 py-24">
           <Reveal>
             <div className="card relative mx-auto max-w-4xl overflow-hidden bg-mint p-10 text-center sm:p-14" style={{ boxShadow: "var(--shadow-pop-lg)" }}>
-              <h2 className="font-display text-5xl font-extrabold tracking-tight sm:text-6xl">{t("cta.title")}</h2>
+              <h2 className="font-display text-5xl font-bold sm:text-6xl">{t("cta.title")}</h2>
               <p className="mx-auto mt-4 max-w-xl text-lg">{t("cta.text")}</p>
               <a href={bookingUrl} className="btn btn-primary mt-8 text-lg">
                 {t("cta.button")} →
@@ -313,7 +313,7 @@ function PriceCard({
           <span className="absolute -top-4 right-5 rotate-3 rounded-full border-2 border-ink bg-coral px-3 py-0.5 text-xs font-bold text-white">{badge}</span>
         )}
         <h3 className="font-display text-lg font-bold">{title}</h3>
-        <p className="mt-4 font-display text-5xl font-extrabold">
+        <p className="mt-4 font-display text-5xl font-bold">
           {price}
           <span className="text-base font-bold text-ink-soft"> USD</span>
         </p>

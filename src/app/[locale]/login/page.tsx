@@ -19,7 +19,7 @@ export default async function LoginPage({ params }: { params: Promise<{ locale: 
             <PixelSchnauzer size={130} />
           </div>
           <div className="card mt-4 p-8">
-            <h1 className="font-display text-4xl font-extrabold">{t("title")}</h1>
+            <h1 className="font-display text-4xl font-bold">{t("title")}</h1>
             <p className="mt-2 text-ink-soft">{t("subtitle")}</p>
             {isSupabaseConfigured ? (
               <LoginForm locale={locale} />
