@@ -355,6 +355,181 @@ export const grammarTopics: GrammarTopic[] = [
     },
   },
   {
+    slug: "passiv",
+    level: "B2",
+    title: { es: "La voz pasiva", de: "Das Passiv", en: "The passive voice" },
+    summary: {
+      es: "Cuando lo importante es la acción, no quién la hace.",
+      de: "Wenn die Handlung wichtig ist, nicht wer sie macht.",
+      en: "When the action matters, not who does it.",
+    },
+    rule: {
+      es: "Se forma con werden + Partizip II al final. El objeto en acusativo de la oración activa se vuelve sujeto. Quien hace la acción se puede añadir con von + dativo, pero muchas veces se omite. En pasado se usa wurde; en Perfekt, ist … worden (¡no geworden!).",
+      de: "Gebildet mit werden + Partizip II am Satzende. Das Akkusativobjekt des Aktivsatzes wird zum Subjekt. Wer handelt, kann mit von + Dativ genannt werden, fällt aber oft weg. Im Präteritum steht wurde, im Perfekt ist … worden (nicht geworden!).",
+      en: "Formed with werden + Partizip II at the end. The accusative object of the active sentence becomes the subject. The doer can be added with von + dative but is often left out. Past: wurde; Perfekt: ist … worden (not geworden!).",
+    },
+    table: {
+      head: ["Zeit", "Passiv"],
+      rows: [
+        ["Präsens", "Das Haus [v:wird] [v:gebaut]."],
+        ["Präteritum", "Das Haus [v:wurde] [v:gebaut]."],
+        ["Perfekt", "Das Haus [v:ist] [v:gebaut worden]."],
+        ["mit Modalverb", "Das Haus [v:muss] [v:gebaut werden]."],
+      ],
+    },
+    examples: [
+      { de: "Hier [v:wird] Deutsch [v:gesprochen].", note: { es: "Aquí se habla alemán.", de: "Wer spricht, ist egal.", en: "German is spoken here." } },
+      { de: "Der Brief [v:wurde] gestern [v:geschickt].", note: { es: "Pasado: wurde + participio.", de: "Präteritum: wurde + Partizip.", en: "Past: wurde + participle." } },
+      { de: "Die Kirche [v:ist] 1890 [v:renoviert worden].", note: { es: "Perfekt: worden, sin ge-.", de: "Perfekt: worden ohne ge-.", en: "Perfekt: worden without ge-." } },
+      { de: "Das Fenster [v:wurde] von Max [v:kaputt gemacht].", note: { es: "von + dativo = por quién.", de: "von + Dativ = wer es getan hat.", en: "von + dative = by whom." } },
+    ],
+    tip: {
+      es: "El español prefiere „se“ (se construyó la casa). Cuando en español usarías „se“ impersonal, en alemán piensa en el pasivo.",
+      de: "Spanisch nimmt lieber „se“ (se construyó la casa). Wo du auf Spanisch ein unpersönliches „se“ sagen würdest, denk im Deutschen ans Passiv.",
+      en: "Spanish prefers “se” (se construyó la casa). Where Spanish uses an impersonal “se”, think passive in German.",
+    },
+  },
+  {
+    slug: "relativsaetze",
+    level: "B2",
+    title: { es: "Oraciones de relativo", de: "Relativsätze", en: "Relative clauses" },
+    summary: {
+      es: "der, die, das como „que“, también con preposición.",
+      de: "der, die, das als Relativpronomen, auch mit Präposition.",
+      en: "der, die, das as relative pronouns, also with prepositions.",
+    },
+    rule: {
+      es: "El pronombre relativo toma el género y número del sustantivo al que se refiere, pero el caso lo decide su función dentro de la oración de relativo. El verbo va al final. Si hay preposición, va delante del pronombre: der Freund, mit dem ich …",
+      de: "Das Relativpronomen richtet sich in Genus und Numerus nach dem Bezugswort, den Kasus bestimmt aber seine Rolle im Relativsatz. Das Verb steht am Ende. Eine Präposition steht vor dem Pronomen: der Freund, mit dem ich …",
+      en: "The relative pronoun takes the gender and number of the noun it refers to, but its case comes from its role inside the relative clause. The verb goes last. A preposition goes before the pronoun: der Freund, mit dem ich …",
+    },
+    table: {
+      head: ["", "maskulin", "feminin", "neutral", "Plural"],
+      rows: [
+        ["Nominativ", "[m:der]", "[f:die]", "[n:das]", "[p:die]"],
+        ["Akkusativ", "[m:den]", "[f:die]", "[n:das]", "[p:die]"],
+        ["Dativ", "[m:dem]", "[f:der]", "[n:dem]", "[p:denen]"],
+        ["Genitiv", "[m:dessen]", "[f:deren]", "[n:dessen]", "[p:deren]"],
+      ],
+    },
+    examples: [
+      { de: "Das ist der Mann, [m:den] ich gestern [v:gesehen habe].", note: { es: "den: objeto directo en la relativa.", de: "den: Akkusativobjekt im Relativsatz.", en: "den: direct object in the clause." } },
+      { de: "Die Freundin, mit [f:der] ich [v:reise], kommt aus Puebla.", note: { es: "mit + dativo → der.", de: "mit + Dativ → der.", en: "mit + dative → der." } },
+      { de: "Die Kinder, [p:denen] ich [v:helfe], sind sehr nett.", note: { es: "Plural dativo: denen.", de: "Dativ Plural: denen.", en: "Dative plural: denen." } },
+      { de: "Alles, [v:was] du [v:sagst], stimmt.", note: { es: "Después de alles, etwas, nichts: was.", de: "Nach alles, etwas, nichts: was.", en: "After alles, etwas, nichts: was." } },
+    ],
+    tip: {
+      es: "En español „que“ sirve para todo. En alemán pregúntate dos cosas: ¿a qué palabra se refiere? (género) y ¿qué papel tiene en la relativa? (caso).",
+      de: "Im Spanischen passt „que“ immer. Im Deutschen frag dich zweimal: Worauf bezieht es sich (Genus)? Welche Rolle hat es im Relativsatz (Kasus)?",
+      en: "In Spanish “que” fits everything. In German ask twice: what noun does it refer to (gender)? What role does it play in the clause (case)?",
+    },
+  },
+  {
+    slug: "genitiv",
+    level: "B2",
+    title: { es: "El genitivo", de: "Der Genitiv", en: "The genitive" },
+    summary: {
+      es: "Posesión y preposiciones como wegen, trotz y während.",
+      de: "Besitz und Präpositionen wie wegen, trotz und während.",
+      en: "Possession and prepositions like wegen, trotz and während.",
+    },
+    rule: {
+      es: "El genitivo expresa pertenencia (el coche de mi padre = das Auto meines Vaters). Masculino y neutro llevan des y el sustantivo recibe -s o -es; femenino y plural llevan der. También lo piden preposiciones del lenguaje escrito: wegen, trotz, während, innerhalb, außerhalb, statt.",
+      de: "Der Genitiv zeigt Zugehörigkeit (das Auto meines Vaters). Maskulin und neutral haben des, das Nomen bekommt -s oder -es; feminin und Plural haben der. Auch Präpositionen der Schriftsprache verlangen ihn: wegen, trotz, während, innerhalb, außerhalb, statt.",
+      en: "The genitive shows belonging (my father's car = das Auto meines Vaters). Masculine and neuter take des and the noun adds -s or -es; feminine and plural take der. Written-language prepositions require it too: wegen, trotz, während, innerhalb, außerhalb, statt.",
+    },
+    table: {
+      head: ["", "maskulin", "feminin", "neutral", "Plural"],
+      rows: [
+        ["Genitiv", "[m:des] Mann[v:es]", "[f:der] Frau", "[n:des] Kind[v:es]", "[p:der] Kinder"],
+        ["ein / mein", "[m:eines] Mann[v:es]", "[f:einer] Frau", "[n:meines] Kind[v:es]", "[p:meiner] Kinder"],
+      ],
+    },
+    examples: [
+      { de: "Das ist das Auto [m:meines] Vater[v:s].", note: { es: "el coche de mi padre.", de: "Wem gehört das Auto?", en: "my father's car." } },
+      { de: "Die Farbe [f:der] Tür gefällt mir.", note: { es: "Femenino: der, sin -s.", de: "Feminin: der, ohne -s.", en: "Feminine: der, no -s." } },
+      { de: "Wegen [m:des] Regen[v:s] bleiben wir zu Hause.", note: { es: "wegen + genitivo (escrito).", de: "wegen + Genitiv (Schriftsprache).", en: "wegen + genitive (written)." } },
+      { de: "Während [f:der] Reise habe ich viel gelernt.", note: { es: "während = durante.", de: "während + Genitiv.", en: "während = during." } },
+    ],
+    tip: {
+      es: "Al hablar, muchos alemanes usan von + dativo (das Auto von meinem Vater) o wegen + dativo. En textos formales y exámenes, usa el genitivo.",
+      de: "In der gesprochenen Sprache sagen viele von + Dativ (das Auto von meinem Vater) oder wegen + Dativ. In formellen Texten und Prüfungen nimm den Genitiv.",
+      en: "In speech many Germans use von + dative (das Auto von meinem Vater) or wegen + dative. In formal texts and exams, use the genitive.",
+    },
+  },
+  {
+    slug: "zweiteilige-konnektoren",
+    level: "B2",
+    title: { es: "Conectores de dos partes", de: "Zweiteilige Konnektoren", en: "Two-part connectors" },
+    summary: {
+      es: "sowohl … als auch, weder … noch, je … desto y más.",
+      de: "sowohl … als auch, weder … noch, je … desto und mehr.",
+      en: "sowohl … als auch, weder … noch, je … desto and more.",
+    },
+    rule: {
+      es: "Estos conectores unen dos ideas con dos piezas fijas. La mayoría no cambia el orden de las palabras. Excepción: je + comparativo abre una oración subordinada (verbo al final) y desto + comparativo va seguido del verbo.",
+      de: "Diese Konnektoren verbinden zwei Gedanken mit zwei festen Teilen. Die meisten ändern die Wortstellung nicht. Ausnahme: je + Komparativ leitet einen Nebensatz ein (Verb am Ende), nach desto + Komparativ folgt direkt das Verb.",
+      en: "These connectors join two ideas with two fixed parts. Most don't change word order. Exception: je + comparative starts a subordinate clause (verb last), and desto + comparative is followed directly by the verb.",
+    },
+    table: {
+      head: ["Konnektor", "Bedeutung"],
+      rows: [
+        ["sowohl … als auch", "tanto … como / both … and"],
+        ["weder … noch", "ni … ni / neither … nor"],
+        ["entweder … oder", "o … o / either … or"],
+        ["nicht nur … sondern auch", "no solo … sino también / not only … but also"],
+        ["zwar … aber", "si bien … pero / admittedly … but"],
+        ["je … desto", "cuanto más … más / the more … the more"],
+      ],
+    },
+    examples: [
+      { de: "Sie spricht [v:sowohl] Spanisch [v:als auch] Deutsch.", note: { es: "tanto español como alemán.", de: "beides.", en: "both Spanish and German." } },
+      { de: "Ich habe [v:weder] Zeit [v:noch] Geld.", note: { es: "ni tiempo ni dinero.", de: "beides nicht.", en: "neither time nor money." } },
+      { de: "Das Hotel ist [v:zwar] teuer, [v:aber] sehr schön.", note: { es: "Admite algo y lo contrasta.", de: "Einräumung und Gegensatz.", en: "Concedes, then contrasts." } },
+      { de: "[v:Je] mehr du übst, [v:desto] besser sprichst du.", note: { es: "je … übst (al final), desto besser sprichst.", de: "je … Verb am Ende, desto … Verb direkt.", en: "je … verb last, desto … verb next." } },
+    ],
+    tip: {
+      es: "„je … desto“ es el favorito de los exámenes B2. Practícalo con frases sobre tu vida: Je länger ich in Deutschland lebe, desto …",
+      de: "„je … desto“ ist ein Liebling in B2-Prüfungen. Übe es mit Sätzen über dein Leben: Je länger ich Deutsch lerne, desto …",
+      en: "“je … desto” is a B2 exam favourite. Practise with sentences about your life: Je länger ich Deutsch lerne, desto …",
+    },
+  },
+  {
+    slug: "n-deklination",
+    level: "B2",
+    title: { es: "Declinación n", de: "N-Deklination", en: "Weak nouns (n-declension)" },
+    summary: {
+      es: "Sustantivos masculinos que reciben -n o -en fuera del nominativo.",
+      de: "Maskuline Nomen, die außer im Nominativ -n oder -en bekommen.",
+      en: "Masculine nouns that add -n or -en outside the nominative.",
+    },
+    rule: {
+      es: "Algunos sustantivos masculinos reciben -n o -en en acusativo, dativo y genitivo. Suelen ser personas o animales que terminan en -e (der Junge, der Kunde), palabras extranjeras en -ent, -ant, -ist, -at (der Student, der Polizist) y algunos más (der Mensch, der Herr, der Nachbar).",
+      de: "Einige maskuline Nomen bekommen im Akkusativ, Dativ und Genitiv -n oder -en. Meist sind es Personen oder Tiere auf -e (der Junge, der Kunde), Fremdwörter auf -ent, -ant, -ist, -at (der Student, der Polizist) und einige mehr (der Mensch, der Herr, der Nachbar).",
+      en: "Some masculine nouns add -n or -en in the accusative, dative and genitive. Usually people or animals ending in -e (der Junge, der Kunde), foreign words in -ent, -ant, -ist, -at (der Student, der Polizist) and a few others (der Mensch, der Herr, der Nachbar).",
+    },
+    table: {
+      head: ["", "der Junge", "der Student", "der Herr"],
+      rows: [
+        ["Nominativ", "[m:der] Junge", "[m:der] Student", "[m:der] Herr"],
+        ["Akkusativ", "[m:den] Junge[v:n]", "[m:den] Student[v:en]", "[m:den] Herr[v:n]"],
+        ["Dativ", "[m:dem] Junge[v:n]", "[m:dem] Student[v:en]", "[m:dem] Herr[v:n]"],
+        ["Genitiv", "[m:des] Junge[v:n]", "[m:des] Student[v:en]", "[m:des] Herr[v:n]"],
+      ],
+    },
+    examples: [
+      { de: "Ich frage [m:den] Kollege[v:n].", note: { es: "Acusativo: Kollegen.", de: "Akkusativ: Kollegen.", en: "Accusative: Kollegen." } },
+      { de: "Sie hilft [m:dem] Student[v:en].", note: { es: "Dativo: Studenten.", de: "Dativ: Studenten.", en: "Dative: Studenten." } },
+      { de: "Sehr geehrter [m:Herr] Müller, …", note: { es: "Nominativo en el saludo: Herr.", de: "Anrede im Nominativ: Herr.", en: "Nominative in a greeting: Herr." } },
+      { de: "Das ist das Auto [m:des] Nachbar[v:n].", note: { es: "Genitivo: -n, no -s.", de: "Genitiv: -n, nicht -s.", en: "Genitive: -n, not -s." } },
+    ],
+    tip: {
+      es: "En las cartas: „Sehr geehrter Herr …“ (nominativo), pero „Ich schreibe Herrn Müller“ (dativo). Ese -n delata a quien sabe alemán de verdad.",
+      de: "In Briefen: „Sehr geehrter Herr …“ (Nominativ), aber „Ich schreibe Herrn Müller“ (Dativ). An diesem -n erkennt man gutes Deutsch.",
+      en: "In letters: “Sehr geehrter Herr …” (nominative), but “Ich schreibe Herrn Müller” (dative). That -n marks really good German.",
+    },
+  },
+  {
     slug: "nominalstil",
     level: "C1",
     title: { es: "Estilo nominal", de: "Nominalstil", en: "Nominal style" },
