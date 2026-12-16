@@ -18,14 +18,13 @@ def norm(s):
 errors, total = [], 0
 seen = set()
 for level in ["a1", "a2", "b1", "b2", "c1", "c2"]:
-    src = ROOT / "scripts" / "pool-src" / f"{level}.txt"
     items = []
-    if src.exists():
+    for src in sorted((ROOT / "scripts" / "pool-src").glob(f"{level}*.txt")):
         for no, line in enumerate(src.read_text().splitlines(), 1):
             if not line.strip() or line.startswith("#"):
                 continue
             f = [x.strip() for x in line.split(" | ")]
-            where = f"{level}.txt:{no}"
+            where = f"{src.name}:{no}"
             if len(f) != 12:
                 errors.append(f"{where}: {len(f)} Felder statt 12"); continue
             k, topic, sent, hint, opts, ans, alts, ees, ede, een, tes, ten = f

@@ -1,5 +1,1083 @@
 [
  {
+  "id": "c1-37a2303dbfb0",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "Diesmal drücke ich noch ein ___ zu.",
+  "answer": "Auge",
+  "explanation": {
+   "es": "ein Auge zudrücken = hacer la vista gorda.",
+   "de": "nachsichtig sein.",
+   "en": "turn a blind eye."
+  },
+  "translation": {
+   "es": "Esta vez hago la vista gorda.",
+   "en": "This time I'll turn a blind eye."
+  },
+  "options": [
+   "Auge",
+   "Ohr",
+   "Herz"
+  ]
+ },
+ {
+  "id": "c1-4dd6cbb12e9e",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "Du willst mir doch keinen ___ aufbinden!",
+  "answer": "Bären",
+  "explanation": {
+   "es": "jemandem einen Bären aufbinden = tomar el pelo con una mentira.",
+   "de": "anlügen.",
+   "en": "pull someone's leg."
+  },
+  "translation": {
+   "es": "¡No me quieras tomar el pelo!",
+   "en": "You're pulling my leg!"
+  },
+  "options": [
+   "Bären",
+   "Hund",
+   "Fuchs"
+  ]
+ },
+ {
+  "id": "c1-3325d34f4e57",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "Mit dieser Theorie bist du auf dem ___.",
+  "answer": "Holzweg",
+  "explanation": {
+   "es": "auf dem Holzweg sein = estar equivocado.",
+   "de": "sich irren.",
+   "en": "be on the wrong track."
+  },
+  "translation": {
+   "es": "Con esa teoría vas por mal camino.",
+   "en": "You're on the wrong track with that theory."
+  },
+  "options": [
+   "Holzweg",
+   "Feldweg",
+   "Waldweg"
+  ]
+ },
+ {
+  "id": "c1-e5face7de28e",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "Ohne Probefahrt kaufst du die Katze im ___.",
+  "answer": "Sack",
+  "explanation": {
+   "es": "die Katze im Sack kaufen = comprar a ciegas.",
+   "de": "ungeprüft kaufen.",
+   "en": "buy a pig in a poke."
+  },
+  "translation": {
+   "es": "Sin prueba compras a ciegas.",
+   "en": "Without a test drive you're buying a pig in a poke."
+  },
+  "options": [
+   "Sack",
+   "Korb",
+   "Kasten"
+  ]
+ },
+ {
+  "id": "c1-e7e2790cd073",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "Sie haben sich Hals über ___ verliebt.",
+  "answer": "Kopf",
+  "explanation": {
+   "es": "Hals über Kopf = precipitadamente.",
+   "de": "sehr schnell.",
+   "en": "head over heels."
+  },
+  "translation": {
+   "es": "Se enamoraron perdidamente.",
+   "en": "They fell head over heels in love."
+  },
+  "options": [
+   "Kopf",
+   "Fuß",
+   "Bauch"
+  ]
+ },
+ {
+  "id": "c1-048d49c4b622",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "Können wir das unter vier ___ besprechen?",
+  "answer": "Augen",
+  "explanation": {
+   "es": "unter vier Augen = a solas.",
+   "de": "privat.",
+   "en": "in private."
+  },
+  "translation": {
+   "es": "¿Podemos hablarlo a solas?",
+   "en": "Can we discuss this in private?"
+  },
+  "options": [
+   "Augen",
+   "Ohren",
+   "Händen"
+  ]
+ },
+ {
+  "id": "c1-275eb0797cb0",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "Seit der Hochzeit schwebt sie auf Wolke ___.",
+  "answer": "sieben",
+  "explanation": {
+   "es": "auf Wolke sieben = en el séptimo cielo.",
+   "de": "sehr glücklich.",
+   "en": "on cloud nine."
+  },
+  "translation": {
+   "es": "Desde la boda está en el séptimo cielo.",
+   "en": "Since the wedding she's been on cloud nine."
+  },
+  "options": [
+   "sieben",
+   "neun",
+   "eins"
+  ]
+ },
+ {
+  "id": "c1-206cfcbffaeb",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "Jetzt geht es um die ___.",
+  "answer": "Wurst",
+  "explanation": {
+   "es": "Es geht um die Wurst = es el momento decisivo.",
+   "de": "entscheidender Moment.",
+   "en": "crunch time."
+  },
+  "translation": {
+   "es": "Ahora es el momento decisivo.",
+   "en": "Now it's crunch time."
+  },
+  "options": [
+   "Wurst",
+   "Käse",
+   "Butter"
+  ]
+ },
+ {
+  "id": "c1-ca419f7615c3",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "Mach dir keinen ___! Alles wird gut.",
+  "answer": "Kopf",
+  "explanation": {
+   "es": "sich den Kopf machen = preocuparse.",
+   "de": "sich Sorgen machen.",
+   "en": "worry."
+  },
+  "translation": {
+   "es": "¡No te preocupes! Todo saldrá bien.",
+   "en": "Don't worry! Everything will be fine."
+  },
+  "options": [
+   "Kopf",
+   "Bauch",
+   "Fuß"
+  ]
+ },
+ {
+  "id": "c1-f6da94a4fe2a",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "Das kannst du dir abschminken! Daraus wird ___.",
+  "answer": "nichts",
+  "explanation": {
+   "es": "daraus wird nichts = eso no va a pasar.",
+   "de": "nichts.",
+   "en": "that's not happening."
+  },
+  "translation": {
+   "es": "¡Olvídalo! No va a pasar.",
+   "en": "Forget it! That's not going to happen."
+  },
+  "options": [
+   "nichts",
+   "etwas",
+   "alles"
+  ]
+ },
+ {
+  "id": "c1-8a560ad7848f",
+  "level": "C1",
+  "kind": "gap",
+  "topic": "Redewendungen",
+  "sentence": "Das ist ein Kinder___. (= ganz leicht)",
+  "answer": "spiel",
+  "explanation": {
+   "es": "ein Kinderspiel = pan comido.",
+   "de": "Kinderspiel.",
+   "en": "child's play."
+  },
+  "translation": {
+   "es": "Es pan comido.",
+   "en": "It's child's play."
+  }
+ },
+ {
+  "id": "c1-1eab1bb1906f",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Präfixverben",
+  "sentence": "Sie hat den Roman ins Spanische ___.",
+  "answer": "übersetzt",
+  "explanation": {
+   "es": "übersetzen (inseparable) = traducir.",
+   "de": "übersetzen (untrennbar) = in eine andere Sprache.",
+   "en": "translate."
+  },
+  "translation": {
+   "es": "Tradujo la novela al español.",
+   "en": "She translated the novel into Spanish."
+  },
+  "options": [
+   "übersetzt",
+   "übergesetzt",
+   "setzt über"
+  ]
+ },
+ {
+  "id": "c1-857ac49ea100",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Präfixverben",
+  "sentence": "Wir ___ die Stadt mit dem Fahrrad.",
+  "answer": "durchquerten",
+  "explanation": {
+   "es": "durchqueren (inseparable) = atravesar.",
+   "de": "durchqueren untrennbar.",
+   "en": "cross."
+  },
+  "translation": {
+   "es": "Cruzamos la ciudad en bici.",
+   "en": "We crossed the city by bike."
+  },
+  "options": [
+   "durchquerten",
+   "querten durch",
+   "durchgequert"
+  ]
+ },
+ {
+  "id": "c1-21b813459733",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Präfixverben",
+  "sentence": "Der Schüler hat die Prüfung leider nicht ___.",
+  "answer": "bestanden",
+  "explanation": {
+   "es": "bestehen = aprobar.",
+   "de": "bestehen.",
+   "en": "pass."
+  },
+  "translation": {
+   "es": "Por desgracia, el alumno no aprobó el examen.",
+   "en": "Unfortunately the student didn't pass the exam."
+  },
+  "options": [
+   "bestanden",
+   "gestanden",
+   "verstanden"
+  ]
+ },
+ {
+  "id": "c1-6efa1065d9b9",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Präfixverben",
+  "sentence": "Der Lehrer ___ die Hausaufgaben.",
+  "answer": "wiederholt",
+  "explanation": {
+   "es": "wiederholen (inseparable) = repetir.",
+   "de": "wiederholen = noch einmal machen.",
+   "en": "repeat."
+  },
+  "translation": {
+   "es": "El profesor repite los deberes.",
+   "en": "The teacher goes over the homework again."
+  },
+  "options": [
+   "wiederholt",
+   "holt wieder",
+   "wiedergeholt"
+  ]
+ },
+ {
+  "id": "c1-a36e430f56d3",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Präfixverben",
+  "sentence": "Kannst du mir das Buch ___? (= zurückbringen)",
+  "answer": "wiederholen",
+  "explanation": {
+   "es": "wieder-holen (separable) = ir a buscar de nuevo.",
+   "de": "wiederholen (trennbar) = zurückholen.",
+   "en": "fetch back."
+  },
+  "translation": {
+   "es": "¿Puedes traerme el libro de vuelta?",
+   "en": "Can you fetch the book back for me?"
+  },
+  "options": [
+   "wiederholen",
+   "wiederholt",
+   "holen wieder"
+  ]
+ },
+ {
+  "id": "c1-06f231c55654",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Präfixverben",
+  "sentence": "Der Arzt hat ihn gründlich ___.",
+  "answer": "untersucht",
+  "explanation": {
+   "es": "untersuchen = examinar.",
+   "de": "untersuchen untrennbar.",
+   "en": "examine."
+  },
+  "translation": {
+   "es": "El médico lo examinó a fondo.",
+   "en": "The doctor examined him thoroughly."
+  },
+  "options": [
+   "untersucht",
+   "unterzusucht",
+   "gesucht unter"
+  ]
+ },
+ {
+  "id": "c1-e30ac4d0b9f3",
+  "level": "C1",
+  "kind": "gap",
+  "topic": "Präfixverben",
+  "sentence": "Die Firma ___ ein neues Produkt. (desarrollar, presente)",
+  "answer": "entwickelt",
+  "explanation": {
+   "es": "entwickeln, inseparable.",
+   "de": "entwickelt.",
+   "en": "develops."
+  },
+  "translation": {
+   "es": "La empresa desarrolla un nuevo producto.",
+   "en": "The company is developing a new product."
+  }
+ },
+ {
+  "id": "c1-9a11d2e5cddc",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Wissenschaftssprache",
+  "sentence": "Im Folgenden wird das Problem näher ___.",
+  "answer": "erläutert",
+  "explanation": {
+   "es": "erläutern = explicar en detalle.",
+   "de": "erläutern = erklären.",
+   "en": "explain."
+  },
+  "translation": {
+   "es": "A continuación se explica el problema con más detalle.",
+   "en": "The problem is explained in more detail below."
+  },
+  "options": [
+   "erläutert",
+   "erlaubt",
+   "erledigt"
+  ]
+ },
+ {
+  "id": "c1-e30cb3d51a52",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Wissenschaftssprache",
+  "sentence": "Die Ergebnisse ___ darauf hin, dass …",
+  "answer": "deuten",
+  "explanation": {
+   "es": "hindeuten auf = indicar.",
+   "de": "darauf hindeuten.",
+   "en": "suggest."
+  },
+  "translation": {
+   "es": "Los resultados indican que…",
+   "en": "The results suggest that…"
+  },
+  "options": [
+   "deuten",
+   "deutet",
+   "zeigen"
+  ]
+ },
+ {
+  "id": "c1-0c54c1390975",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Wissenschaftssprache",
+  "sentence": "Die Hypothese konnte nicht ___ werden.",
+  "answer": "bestätigt",
+  "explanation": {
+   "es": "bestätigen = confirmar.",
+   "de": "bestätigen.",
+   "en": "confirm."
+  },
+  "translation": {
+   "es": "La hipótesis no pudo confirmarse.",
+   "en": "The hypothesis could not be confirmed."
+  },
+  "options": [
+   "bestätigt",
+   "bestanden",
+   "bestellt"
+  ]
+ },
+ {
+  "id": "c1-90fe05ceb251",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Wissenschaftssprache",
+  "sentence": "Die Daten wurden ___ einer Umfrage erhoben.",
+  "answer": "im Rahmen",
+  "explanation": {
+   "es": "im Rahmen + genitivo = en el marco de.",
+   "de": "im Rahmen + Genitiv.",
+   "en": "as part of."
+  },
+  "translation": {
+   "es": "Los datos se recogieron en el marco de una encuesta.",
+   "en": "The data was collected as part of a survey."
+  },
+  "options": [
+   "im Rahmen",
+   "in Rahmen",
+   "im Rahmens"
+  ]
+ },
+ {
+  "id": "c1-142a29baf9fd",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Wissenschaftssprache",
+  "sentence": "Zusammenfassend lässt sich ___, dass …",
+  "answer": "festhalten",
+  "explanation": {
+   "es": "festhalten = constatar.",
+   "de": "festhalten = feststellen.",
+   "en": "state."
+  },
+  "translation": {
+   "es": "En resumen, cabe señalar que…",
+   "en": "In summary, it can be stated that…"
+  },
+  "options": [
+   "festhalten",
+   "festmachen",
+   "festlegen"
+  ]
+ },
+ {
+  "id": "c1-459d8def58ab",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Wissenschaftssprache",
+  "sentence": "Die Studie ___ sich auf 500 Befragte.",
+  "answer": "stützt",
+  "explanation": {
+   "es": "sich stützen auf = basarse en.",
+   "de": "sich stützen auf.",
+   "en": "be based on."
+  },
+  "translation": {
+   "es": "El estudio se basa en 500 encuestados.",
+   "en": "The study is based on 500 respondents."
+  },
+  "options": [
+   "stützt",
+   "stutzt",
+   "setzt"
+  ]
+ },
+ {
+  "id": "c1-b12e400a5973",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Wissenschaftssprache",
+  "sentence": "Dieser Aspekt wird in der Forschung oft ___.",
+  "answer": "vernachlässigt",
+  "explanation": {
+   "es": "vernachlässigen = descuidar.",
+   "de": "vernachlässigen.",
+   "en": "neglect."
+  },
+  "translation": {
+   "es": "Este aspecto se descuida a menudo en la investigación.",
+   "en": "This aspect is often neglected in research."
+  },
+  "options": [
+   "vernachlässigt",
+   "nachgelassen",
+   "verlassen"
+  ]
+ },
+ {
+  "id": "c1-594ef37bdd3d",
+  "level": "C1",
+  "kind": "gap",
+  "topic": "Wissenschaftssprache",
+  "sentence": "Die Ergebnisse lassen ___ verallgemeinern.",
+  "answer": "sich",
+  "explanation": {
+   "es": "sich lassen + infinitivo.",
+   "de": "sich lassen.",
+   "en": "can be generalised."
+  },
+  "translation": {
+   "es": "Los resultados pueden generalizarse.",
+   "en": "The results can be generalised."
+  }
+ },
+ {
+  "id": "c1-375486d71673",
+  "level": "C1",
+  "kind": "order",
+  "topic": "Wissenschaftssprache",
+  "sentence": "",
+  "answer": "Es ist davon auszugehen, dass die Zahl steigt.",
+  "explanation": {
+   "es": "Es ist davon auszugehen = cabe suponer.",
+   "de": "davon ausgehen.",
+   "en": "It can be assumed."
+  },
+  "translation": {
+   "es": "Cabe suponer que la cifra aumentará.",
+   "en": "It can be assumed that the number will rise."
+  },
+  "options": [
+   "Es",
+   "dass",
+   "ist",
+   "davon auszugehen",
+   "die Zahl steigt"
+  ]
+ },
+ {
+  "id": "c1-db30f3417c3b",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Er war krank, ___ konnte er nicht kommen.",
+  "answer": "infolgedessen",
+  "explanation": {
+   "es": "infolgedessen = por consiguiente.",
+   "de": "infolgedessen = deshalb.",
+   "en": "consequently."
+  },
+  "translation": {
+   "es": "Estaba enfermo; por consiguiente, no pudo venir.",
+   "en": "He was ill; consequently, he couldn't come."
+  },
+  "options": [
+   "infolgedessen",
+   "wohingegen",
+   "zumal"
+  ]
+ },
+ {
+  "id": "c1-2565c1e670be",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Ich bleibe zu Hause, ___ es draußen regnet.",
+  "answer": "zumal",
+  "explanation": {
+   "es": "zumal = sobre todo porque.",
+   "de": "zumal = besonders weil.",
+   "en": "especially since."
+  },
+  "translation": {
+   "es": "Me quedo en casa, sobre todo porque llueve.",
+   "en": "I'm staying home, especially since it's raining."
+  },
+  "options": [
+   "zumal",
+   "infolgedessen",
+   "wohingegen"
+  ]
+ },
+ {
+  "id": "c1-4efafb010d85",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Sie liebt Kaffee, ___ er nur Tee trinkt.",
+  "answer": "wohingegen",
+  "explanation": {
+   "es": "wohingegen = mientras que.",
+   "de": "wohingegen = Gegensatz.",
+   "en": "whereas."
+  },
+  "translation": {
+   "es": "A ella le encanta el café, mientras que él solo bebe té.",
+   "en": "She loves coffee, whereas he only drinks tea."
+  },
+  "options": [
+   "wohingegen",
+   "zumal",
+   "demnach"
+  ]
+ },
+ {
+  "id": "c1-68e523dabee7",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Die Zahlen sind gesunken. ___ war die Maßnahme erfolgreich.",
+  "answer": "Demnach",
+  "explanation": {
+   "es": "demnach = por lo tanto.",
+   "de": "demnach = folglich.",
+   "en": "accordingly."
+  },
+  "translation": {
+   "es": "Las cifras bajaron. Por lo tanto, la medida tuvo éxito.",
+   "en": "The figures have fallen. Accordingly, the measure was successful."
+  },
+  "options": [
+   "Demnach",
+   "Zumal",
+   "Wohingegen"
+  ]
+ },
+ {
+  "id": "c1-47c32b258077",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "___ der Kritik hält die Regierung an ihrem Plan fest.",
+  "answer": "Ungeachtet",
+  "explanation": {
+   "es": "ungeachtet = a pesar de.",
+   "de": "ungeachtet = trotz.",
+   "en": "notwithstanding."
+  },
+  "translation": {
+   "es": "Pese a las críticas, el gobierno mantiene su plan.",
+   "en": "Notwithstanding the criticism, the government is sticking to its plan."
+  },
+  "options": [
+   "Ungeachtet",
+   "Angesichts",
+   "Aufgrund"
+  ]
+ },
+ {
+  "id": "c1-8ac9afd116e0",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Er ist nicht nur klug, ___ auch fleißig.",
+  "answer": "sondern",
+  "explanation": {
+   "es": "nicht nur … sondern auch.",
+   "de": "nicht nur … sondern auch.",
+   "en": "not only … but also."
+  },
+  "translation": {
+   "es": "No solo es listo, sino también trabajador.",
+   "en": "He's not only clever but also hard-working."
+  },
+  "options": [
+   "sondern",
+   "aber",
+   "doch"
+  ]
+ },
+ {
+  "id": "c1-3bc14ba67b47",
+  "level": "C1",
+  "kind": "gap",
+  "topic": "Konnektoren",
+  "sentence": "Je länger ich darüber nachdenke, ___ unsicherer werde ich.",
+  "answer": "desto",
+  "explanation": {
+   "es": "je … desto/umso.",
+   "de": "je … desto.",
+   "en": "the … the."
+  },
+  "translation": {
+   "es": "Cuanto más lo pienso, más inseguro me siento.",
+   "en": "The longer I think about it, the less sure I am."
+  },
+  "alternatives": [
+   "umso"
+  ]
+ },
+ {
+  "id": "c1-8da06099b572",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Verben mit Genitiv",
+  "sentence": "Die Bürger ___ der Toten mit einer Schweigeminute.",
+  "answer": "gedachten",
+  "explanation": {
+   "es": "gedenken + genitivo = conmemorar.",
+   "de": "gedenken + Genitiv.",
+   "en": "commemorate."
+  },
+  "translation": {
+   "es": "Los ciudadanos recordaron a los muertos con un minuto de silencio.",
+   "en": "The citizens commemorated the dead with a minute's silence."
+  },
+  "options": [
+   "gedachten",
+   "dachten",
+   "bedachten"
+  ]
+ },
+ {
+  "id": "c1-c4b05e4dd61b",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Verben mit Genitiv",
+  "sentence": "Er wurde ___ Diebstahls beschuldigt.",
+  "answer": "des",
+  "explanation": {
+   "es": "beschuldigen + genitivo.",
+   "de": "beschuldigen + Genitiv.",
+   "en": "accuse of."
+  },
+  "translation": {
+   "es": "Fue acusado de robo.",
+   "en": "He was accused of theft."
+  },
+  "options": [
+   "des",
+   "dem",
+   "den"
+  ]
+ },
+ {
+  "id": "c1-b07a4a3da7cc",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Verben mit Genitiv",
+  "sentence": "Das ___ jeder Grundlage.",
+  "answer": "entbehrt",
+  "explanation": {
+   "es": "entbehren + genitivo = carecer de.",
+   "de": "entbehren + Genitiv.",
+   "en": "lack."
+  },
+  "translation": {
+   "es": "Eso carece de todo fundamento.",
+   "en": "That lacks any foundation."
+  },
+  "options": [
+   "entbehrt",
+   "verzichtet",
+   "fehlt"
+  ]
+ },
+ {
+  "id": "c1-dd9885360f97",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Verben mit Genitiv",
+  "sentence": "Wir bedienen uns ___ modernen Methoden.",
+  "answer": "moderner",
+  "explanation": {
+   "es": "sich bedienen + genitivo plural sin artículo: -er.",
+   "de": "sich bedienen + Genitiv.",
+   "en": "make use of."
+  },
+  "translation": {
+   "es": "Nos servimos de métodos modernos.",
+   "en": "We make use of modern methods."
+  },
+  "options": [
+   "moderner",
+   "modernen",
+   "moderne"
+  ]
+ },
+ {
+  "id": "c1-57cf00d677ec",
+  "level": "C1",
+  "kind": "gap",
+  "topic": "Verben mit Genitiv",
+  "sentence": "Sie ist sich ___ Risikos bewusst.",
+  "answer": "des",
+  "explanation": {
+   "es": "sich bewusst sein + genitivo.",
+   "de": "sich bewusst + Genitiv.",
+   "en": "be aware of."
+  },
+  "translation": {
+   "es": "Es consciente del riesgo.",
+   "en": "She is aware of the risk."
+  }
+ },
+ {
+  "id": "c1-61292a31f78e",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Modalpartikeln",
+  "sentence": "Komm ___ mal her!",
+  "answer": "doch",
+  "explanation": {
+   "es": "doch en imperativo = suaviza o insiste.",
+   "de": "doch im Imperativ.",
+   "en": "doch softens imperatives."
+  },
+  "translation": {
+   "es": "¡Ven aquí, anda!",
+   "en": "Come here, will you!"
+  },
+  "options": [
+   "doch",
+   "denn",
+   "etwa"
+  ]
+ },
+ {
+  "id": "c1-9c5b75b82e51",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Modalpartikeln",
+  "sentence": "Was ist ___ los?",
+  "answer": "denn",
+  "explanation": {
+   "es": "denn en preguntas = interés.",
+   "de": "denn in Fragen.",
+   "en": "denn in questions."
+  },
+  "translation": {
+   "es": "¿Qué pasa?",
+   "en": "What's the matter?"
+  },
+  "options": [
+   "denn",
+   "doch",
+   "ja"
+  ]
+ },
+ {
+  "id": "c1-3ddf0ccbce05",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Modalpartikeln",
+  "sentence": "Das ist ___ toll!",
+  "answer": "ja",
+  "explanation": {
+   "es": "ja = sorpresa / énfasis.",
+   "de": "ja = Überraschung.",
+   "en": "ja = surprise."
+  },
+  "translation": {
+   "es": "¡Pero qué bien!",
+   "en": "That's really great!"
+  },
+  "options": [
+   "ja",
+   "denn",
+   "etwa"
+  ]
+ },
+ {
+  "id": "c1-ca5763b2d27e",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Modalpartikeln",
+  "sentence": "Du kommst ___ mit, oder?",
+  "answer": "doch",
+  "explanation": {
+   "es": "doch = esperar confirmación.",
+   "de": "doch = Bestätigung erwartet.",
+   "en": "doch = expects confirmation."
+  },
+  "translation": {
+   "es": "Vienes, ¿no?",
+   "en": "You're coming along, aren't you?"
+  },
+  "options": [
+   "doch",
+   "etwa",
+   "denn"
+  ]
+ },
+ {
+  "id": "c1-0692fca4e48b",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Modalpartikeln",
+  "sentence": "Das kann ___ passieren.",
+  "answer": "schon mal",
+  "explanation": {
+   "es": "schon mal = puede pasar.",
+   "de": "schon mal = kommt vor.",
+   "en": "can happen."
+  },
+  "translation": {
+   "es": "Eso puede pasar.",
+   "en": "That can happen."
+  },
+  "options": [
+   "schon mal",
+   "denn",
+   "etwa"
+  ]
+ },
+ {
+  "id": "c1-d949b3cc0b43",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Kollokationen",
+  "sentence": "Er hat einen schweren Fehler ___.",
+  "answer": "begangen",
+  "explanation": {
+   "es": "einen Fehler begehen/machen.",
+   "de": "Fehler begehen.",
+   "en": "commit an error."
+  },
+  "translation": {
+   "es": "Cometió un grave error.",
+   "en": "He made a serious mistake."
+  },
+  "options": [
+   "begangen",
+   "gemacht hat",
+   "getan"
+  ],
+  "alternatives": [
+   "gemacht"
+  ]
+ },
+ {
+  "id": "c1-02500ae3d948",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Kollokationen",
+  "sentence": "Die Firma ___ hohe Gewinne.",
+  "answer": "erzielt",
+  "explanation": {
+   "es": "Gewinne erzielen = obtener beneficios.",
+   "de": "Gewinn erzielen.",
+   "en": "achieve profits."
+  },
+  "translation": {
+   "es": "La empresa obtiene altos beneficios.",
+   "en": "The company is making high profits."
+  },
+  "options": [
+   "erzielt",
+   "erzieht",
+   "zielt"
+  ]
+ },
+ {
+  "id": "c1-ee1b28138375",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Kollokationen",
+  "sentence": "Er hat eine wichtige Rolle ___.",
+  "answer": "gespielt",
+  "explanation": {
+   "es": "eine Rolle spielen = desempeñar un papel.",
+   "de": "Rolle spielen.",
+   "en": "play a role."
+  },
+  "translation": {
+   "es": "Desempeñó un papel importante.",
+   "en": "He played an important role."
+  },
+  "options": [
+   "gespielt",
+   "gemacht",
+   "getan"
+  ]
+ },
+ {
+  "id": "c1-54f5a13ae462",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Kollokationen",
+  "sentence": "Wir müssen ___ Bilanz ziehen.",
+  "answer": "Bilanz",
+  "explanation": {
+   "es": "Bilanz ziehen = hacer balance.",
+   "de": "Bilanz ziehen.",
+   "en": "take stock."
+  },
+  "translation": {
+   "es": "Tenemos que hacer balance.",
+   "en": "We have to take stock."
+  },
+  "options": [
+   "Bilanz",
+   "Rechnung",
+   "Summe"
+  ]
+ },
+ {
+  "id": "c1-9f1d3c9b59ec",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Kollokationen",
+  "sentence": "Das Gesetz tritt am 1. Januar in ___.",
+  "answer": "Kraft",
+  "explanation": {
+   "es": "in Kraft treten = entrar en vigor.",
+   "de": "in Kraft treten.",
+   "en": "come into force."
+  },
+  "translation": {
+   "es": "La ley entra en vigor el 1 de enero.",
+   "en": "The law comes into force on 1 January."
+  },
+  "options": [
+   "Kraft",
+   "Macht",
+   "Stärke"
+  ]
+ },
+ {
+  "id": "c1-331ebeb62ce4",
+  "level": "C1",
+  "kind": "gap",
+  "topic": "Kollokationen",
+  "sentence": "Wir sollten die Gelegenheit ___. (aprovechar: nutzen)",
+  "answer": "nutzen",
+  "explanation": {
+   "es": "die Gelegenheit nutzen.",
+   "de": "Gelegenheit nutzen.",
+   "en": "seize the opportunity."
+  },
+  "translation": {
+   "es": "Deberíamos aprovechar la oportunidad.",
+   "en": "We should seize the opportunity."
+  }
+ },
+ {
   "id": "c1-dfd2b056ae93",
   "level": "C1",
   "kind": "choice",

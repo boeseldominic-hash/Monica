@@ -1,5 +1,1053 @@
 [
  {
+  "id": "c2-448dc0b49e5b",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Bedeutungsunterschiede",
+  "sentence": "Er ist ___ krank, in Wirklichkeit hat er nur keine Lust.",
+  "answer": "scheinbar",
+  "explanation": {
+   "es": "scheinbar = solo en apariencia (no es verdad).",
+   "de": "scheinbar = nur dem Schein nach.",
+   "en": "scheinbar = seemingly (but not really)."
+  },
+  "translation": {
+   "es": "Aparentemente está enfermo; en realidad solo no tiene ganas.",
+   "en": "He's seemingly ill; in reality he just doesn't feel like it."
+  },
+  "options": [
+   "scheinbar",
+   "anscheinend",
+   "offenbar"
+  ]
+ },
+ {
+  "id": "c2-5c77769f0014",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Bedeutungsunterschiede",
+  "sentence": "Sie ist ___ krank, sie war heute nicht im Büro.",
+  "answer": "anscheinend",
+  "explanation": {
+   "es": "anscheinend = por lo visto (probablemente cierto).",
+   "de": "anscheinend = wahrscheinlich wahr.",
+   "en": "anscheinend = apparently (probably true)."
+  },
+  "translation": {
+   "es": "Por lo visto está enferma; hoy no vino a la oficina.",
+   "en": "She's apparently ill; she wasn't in the office today."
+  },
+  "options": [
+   "anscheinend",
+   "scheinbar",
+   "scheinend"
+  ],
+  "alternatives": [
+   "offenbar"
+  ]
+ },
+ {
+  "id": "c2-2e07b2ac719b",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Bedeutungsunterschiede",
+  "sentence": "Die Diskussion war sehr ___, alle haben etwas gelernt.",
+  "answer": "sachlich",
+  "explanation": {
+   "es": "sachlich = objetivo.",
+   "de": "sachlich = objektiv.",
+   "en": "objective."
+  },
+  "translation": {
+   "es": "La discusión fue muy objetiva, todos aprendieron algo.",
+   "en": "The discussion was very objective; everyone learned something."
+  },
+  "options": [
+   "sachlich",
+   "sächlich",
+   "sachig"
+  ]
+ },
+ {
+  "id": "c2-5ad9023dd668",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Bedeutungsunterschiede",
+  "sentence": "Die Frist ist ___. Wir können nichts mehr tun.",
+  "answer": "abgelaufen",
+  "explanation": {
+   "es": "ablaufen = vencer (plazo).",
+   "de": "Frist abgelaufen.",
+   "en": "expired."
+  },
+  "translation": {
+   "es": "El plazo ha vencido. Ya no podemos hacer nada.",
+   "en": "The deadline has passed. There's nothing more we can do."
+  },
+  "options": [
+   "abgelaufen",
+   "verlaufen",
+   "ausgelaufen"
+  ]
+ },
+ {
+  "id": "c2-d89a5c559017",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Bedeutungsunterschiede",
+  "sentence": "Das Öl ist aus dem Tank ___.",
+  "answer": "ausgelaufen",
+  "explanation": {
+   "es": "auslaufen = derramarse.",
+   "de": "auslaufen = herausfließen.",
+   "en": "leak out."
+  },
+  "translation": {
+   "es": "El aceite se ha salido del depósito.",
+   "en": "The oil has leaked out of the tank."
+  },
+  "options": [
+   "ausgelaufen",
+   "abgelaufen",
+   "verlaufen"
+  ]
+ },
+ {
+  "id": "c2-159103819b1d",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Bedeutungsunterschiede",
+  "sentence": "Wir haben uns im Wald ___.",
+  "answer": "verlaufen",
+  "explanation": {
+   "es": "sich verlaufen = perderse a pie.",
+   "de": "sich verlaufen.",
+   "en": "get lost."
+  },
+  "translation": {
+   "es": "Nos perdimos en el bosque.",
+   "en": "We got lost in the woods."
+  },
+  "options": [
+   "verlaufen",
+   "abgelaufen",
+   "ausgelaufen"
+  ]
+ },
+ {
+  "id": "c2-507753c93ae9",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Bedeutungsunterschiede",
+  "sentence": "Er ist ein sehr ___ Mensch, er glaubt an Gott.",
+  "answer": "religiöser",
+  "explanation": {
+   "es": "ein + masculino nominativo: -er.",
+   "de": "ein religiöser Mensch.",
+   "en": "a religious person."
+  },
+  "translation": {
+   "es": "Es una persona muy religiosa, cree en Dios.",
+   "en": "He's a very religious person; he believes in God."
+  },
+  "options": [
+   "religiöser",
+   "religiöse",
+   "religiöses"
+  ]
+ },
+ {
+  "id": "c2-5d213c1a34a8",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Bedeutungsunterschiede",
+  "sentence": "Sie hat ___ gehandelt und an die Folgen gedacht.",
+  "answer": "umsichtig",
+  "explanation": {
+   "es": "umsichtig = prudente, previsor.",
+   "de": "umsichtig = alles bedenkend.",
+   "en": "prudent."
+  },
+  "translation": {
+   "es": "Actuó con prudencia y pensó en las consecuencias.",
+   "en": "She acted prudently and thought about the consequences."
+  },
+  "options": [
+   "umsichtig",
+   "nachsichtig",
+   "vorsichtig gegen"
+  ]
+ },
+ {
+  "id": "c2-26a075a9d06b",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Bedeutungsunterschiede",
+  "sentence": "Der Lehrer war ___ mit dem Schüler, der krank gewesen war.",
+  "answer": "nachsichtig",
+  "explanation": {
+   "es": "nachsichtig = indulgente.",
+   "de": "nachsichtig = tolerant.",
+   "en": "lenient."
+  },
+  "translation": {
+   "es": "El profesor fue indulgente con el alumno que había estado enfermo.",
+   "en": "The teacher was lenient with the student who had been ill."
+  },
+  "options": [
+   "nachsichtig",
+   "umsichtig",
+   "absichtlich"
+  ]
+ },
+ {
+  "id": "c2-1ec8598512cb",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Bedeutungsunterschiede",
+  "sentence": "Er hat die Vase ___ fallen lassen, um mich zu ärgern.",
+  "answer": "absichtlich",
+  "explanation": {
+   "es": "absichtlich = a propósito.",
+   "de": "absichtlich = mit Absicht.",
+   "en": "on purpose."
+  },
+  "translation": {
+   "es": "Dejó caer el jarrón a propósito para molestarme.",
+   "en": "He dropped the vase on purpose to annoy me."
+  },
+  "options": [
+   "absichtlich",
+   "versehentlich",
+   "nachsichtig"
+  ]
+ },
+ {
+  "id": "c2-266d2958da78",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Bedeutungsunterschiede",
+  "sentence": "Entschuldigung, das war keine Absicht, das ist ___ passiert. (sin querer)",
+  "answer": "versehentlich",
+  "explanation": {
+   "es": "versehentlich = sin querer.",
+   "de": "aus Versehen.",
+   "en": "by accident."
+  },
+  "translation": {
+   "es": "Perdón, no fue a propósito, pasó sin querer.",
+   "en": "Sorry, I didn't mean to; it happened by accident."
+  },
+  "alternatives": [
+   "aus Versehen"
+  ]
+ },
+ {
+  "id": "c2-3365d71d1218",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Behördensprache",
+  "sentence": "Der Antrag ist bis zum 30. Juni ___.",
+  "answer": "einzureichen",
+  "explanation": {
+   "es": "sein + zu + infinitivo = debe + pasiva.",
+   "de": "ist einzureichen = muss eingereicht werden.",
+   "en": "must be submitted."
+  },
+  "translation": {
+   "es": "La solicitud debe presentarse antes del 30 de junio.",
+   "en": "The application must be submitted by 30 June."
+  },
+  "options": [
+   "einzureichen",
+   "einreichen",
+   "eingereicht"
+  ]
+ },
+ {
+  "id": "c2-e4c0438baa29",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Behördensprache",
+  "sentence": "Bei Nichtbeachtung wird ein Bußgeld ___.",
+  "answer": "erhoben",
+  "explanation": {
+   "es": "ein Bußgeld erheben = imponer una multa.",
+   "de": "Bußgeld erheben.",
+   "en": "impose a fine."
+  },
+  "translation": {
+   "es": "En caso de incumplimiento se impone una multa.",
+   "en": "Failure to comply will result in a fine."
+  },
+  "options": [
+   "erhoben",
+   "gehoben",
+   "behoben"
+  ]
+ },
+ {
+  "id": "c2-8bb1dea5a1d0",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Behördensprache",
+  "sentence": "Die Unterlagen sind ___ beizufügen.",
+  "answer": "vollständig",
+  "explanation": {
+   "es": "vollständig = completo.",
+   "de": "vollständig.",
+   "en": "complete."
+  },
+  "translation": {
+   "es": "La documentación debe adjuntarse completa.",
+   "en": "All documents must be enclosed in full."
+  },
+  "options": [
+   "vollständig",
+   "völlig",
+   "vollendet"
+  ]
+ },
+ {
+  "id": "c2-14372bd041bb",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Behördensprache",
+  "sentence": "___ Ihres Schreibens vom 3. Mai teilen wir mit …",
+  "answer": "Bezüglich",
+  "explanation": {
+   "es": "bezüglich + genitivo = con respecto a.",
+   "de": "bezüglich + Genitiv.",
+   "en": "regarding."
+  },
+  "translation": {
+   "es": "Con respecto a su escrito del 3 de mayo, le comunicamos…",
+   "en": "Regarding your letter of 3 May, we inform you…"
+  },
+  "options": [
+   "Bezüglich",
+   "Bezogen",
+   "Beziehend"
+  ]
+ },
+ {
+  "id": "c2-cbe576ff1f6e",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Behördensprache",
+  "sentence": "Der Bescheid ist ab sofort ___.",
+  "answer": "rechtskräftig",
+  "explanation": {
+   "es": "rechtskräftig = firme (jurídicamente).",
+   "de": "rechtskräftig = gültig.",
+   "en": "legally binding."
+  },
+  "translation": {
+   "es": "La resolución es firme a partir de ahora.",
+   "en": "The decision is legally binding with immediate effect."
+  },
+  "options": [
+   "rechtskräftig",
+   "rechtlich",
+   "rechtzeitig"
+  ]
+ },
+ {
+  "id": "c2-dfb97c015bc7",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Behördensprache",
+  "sentence": "Gegen diesen Bescheid kann ___ eingelegt werden.",
+  "answer": "Widerspruch",
+  "explanation": {
+   "es": "Widerspruch einlegen = recurrir.",
+   "de": "Widerspruch einlegen.",
+   "en": "lodge an objection."
+  },
+  "translation": {
+   "es": "Contra esta resolución se puede presentar recurso.",
+   "en": "An objection may be lodged against this decision."
+  },
+  "options": [
+   "Widerspruch",
+   "Widerstand",
+   "Widerruf"
+  ]
+ },
+ {
+  "id": "c2-a8d7086c68a3",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Behördensprache",
+  "sentence": "Die Zahlung ___ per Überweisung. (Nominalstil: hacerse)",
+  "answer": "erfolgt",
+  "explanation": {
+   "es": "erfolgen = efectuarse.",
+   "de": "erfolgen.",
+   "en": "take place."
+  },
+  "translation": {
+   "es": "El pago se efectúa por transferencia.",
+   "en": "Payment is made by bank transfer."
+  }
+ },
+ {
+  "id": "c2-d966fa8d49b9",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Sprichwörter",
+  "sentence": "Wer A sagt, muss auch ___ sagen.",
+  "answer": "B",
+  "explanation": {
+   "es": "Quien empieza algo debe terminarlo.",
+   "de": "Konsequent sein.",
+   "en": "In for a penny, in for a pound."
+  },
+  "translation": {
+   "es": "Quien dice A tiene que decir B.",
+   "en": "If you say A, you have to say B."
+  },
+  "options": [
+   "B",
+   "Z",
+   "C"
+  ]
+ },
+ {
+  "id": "c2-11b3a527f67f",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Sprichwörter",
+  "sentence": "Der Apfel fällt nicht weit vom ___.",
+  "answer": "Stamm",
+  "explanation": {
+   "es": "De tal palo, tal astilla.",
+   "de": "Kinder ähneln Eltern.",
+   "en": "The apple doesn't fall far from the tree."
+  },
+  "translation": {
+   "es": "De tal palo, tal astilla.",
+   "en": "The apple doesn't fall far from the tree."
+  },
+  "options": [
+   "Stamm",
+   "Baum",
+   "Ast"
+  ]
+ },
+ {
+  "id": "c2-948750de62d2",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Sprichwörter",
+  "sentence": "Morgenstund hat Gold im ___.",
+  "answer": "Mund",
+  "explanation": {
+   "es": "A quien madruga, Dios le ayuda.",
+   "de": "früh aufstehen lohnt sich.",
+   "en": "The early bird catches the worm."
+  },
+  "translation": {
+   "es": "A quien madruga, Dios le ayuda.",
+   "en": "The early bird catches the worm."
+  },
+  "options": [
+   "Mund",
+   "Hand",
+   "Bauch"
+  ]
+ },
+ {
+  "id": "c2-0ee5d1ade65f",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Sprichwörter",
+  "sentence": "Was Hänschen nicht lernt, lernt Hans ___.",
+  "answer": "nimmermehr",
+  "explanation": {
+   "es": "Lo que no se aprende de joven no se aprende nunca.",
+   "de": "früh lernen.",
+   "en": "You can't teach an old dog new tricks."
+  },
+  "translation": {
+   "es": "Lo que no aprende Juanito no lo aprende Juan.",
+   "en": "What little Hans doesn't learn, Hans will never learn."
+  },
+  "options": [
+   "nimmermehr",
+   "niemals",
+   "nie mal"
+  ]
+ },
+ {
+  "id": "c2-6366a3842728",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Sprichwörter",
+  "sentence": "Lügen haben kurze ___.",
+  "answer": "Beine",
+  "explanation": {
+   "es": "Se pilla antes a un mentiroso que a un cojo.",
+   "de": "Lügen fliegen auf.",
+   "en": "Lies don't get far."
+  },
+  "translation": {
+   "es": "Las mentiras tienen las patas cortas.",
+   "en": "Lies have short legs."
+  },
+  "options": [
+   "Beine",
+   "Arme",
+   "Haare"
+  ]
+ },
+ {
+  "id": "c2-8ce0a146a9cd",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Sprichwörter",
+  "sentence": "Aller Anfang ist ___.",
+  "answer": "schwer",
+  "explanation": {
+   "es": "Todo comienzo es difícil.",
+   "de": "Anfänge sind schwer.",
+   "en": "Every beginning is hard."
+  },
+  "translation": {
+   "es": "Todo comienzo es difícil.",
+   "en": "All beginnings are hard."
+  },
+  "options": [
+   "schwer",
+   "leicht",
+   "schön"
+  ]
+ },
+ {
+  "id": "c2-a5839f99248e",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Sprichwörter",
+  "sentence": "Übung macht den ___.",
+  "answer": "Meister",
+  "explanation": {
+   "es": "La práctica hace al maestro.",
+   "de": "Übung macht den Meister.",
+   "en": "Practice makes perfect."
+  },
+  "translation": {
+   "es": "La práctica hace al maestro.",
+   "en": "Practice makes perfect."
+  },
+  "options": [
+   "Meister",
+   "Lehrer",
+   "Sieger"
+  ]
+ },
+ {
+  "id": "c2-46064eaa4b6d",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Sprichwörter",
+  "sentence": "Ende gut, alles ___.",
+  "answer": "gut",
+  "explanation": {
+   "es": "Bien está lo que bien acaba.",
+   "de": "Ende gut, alles gut.",
+   "en": "All's well that ends well."
+  },
+  "translation": {
+   "es": "Bien está lo que bien acaba.",
+   "en": "All's well that ends well."
+  }
+ },
+ {
+  "id": "c2-d63b072e9d99",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Regionale Varianten",
+  "sentence": "In Österreich sagt man „Paradeiser“ statt ___.",
+  "answer": "Tomate",
+  "explanation": {
+   "es": "Paradeiser = tomate (Austria).",
+   "de": "österreichisch.",
+   "en": "Austrian."
+  },
+  "translation": {
+   "es": "En Austria se dice «Paradeiser» en vez de tomate.",
+   "en": "In Austria they say \"Paradeiser\" instead of tomato."
+  },
+  "options": [
+   "Tomate",
+   "Kartoffel",
+   "Paprika"
+  ]
+ },
+ {
+  "id": "c2-dc11a70e942d",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Regionale Varianten",
+  "sentence": "In der Schweiz sagt man „Velo“ statt ___.",
+  "answer": "Fahrrad",
+  "explanation": {
+   "es": "Velo = bicicleta (Suiza).",
+   "de": "schweizerisch.",
+   "en": "Swiss."
+  },
+  "translation": {
+   "es": "En Suiza se dice «Velo» en vez de bicicleta.",
+   "en": "In Switzerland they say \"Velo\" instead of bicycle."
+  },
+  "options": [
+   "Fahrrad",
+   "Auto",
+   "Motorrad"
+  ]
+ },
+ {
+  "id": "c2-7d17ba26aca3",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Regionale Varianten",
+  "sentence": "Österreichisch „Jänner“ ist der Monat ___.",
+  "answer": "Januar",
+  "explanation": {
+   "es": "Jänner = enero.",
+   "de": "Jänner = Januar.",
+   "en": "January."
+  },
+  "translation": {
+   "es": "En austriaco, «Jänner» es enero.",
+   "en": "Austrian \"Jänner\" means January."
+  },
+  "options": [
+   "Januar",
+   "Juni",
+   "Juli"
+  ]
+ },
+ {
+  "id": "c2-4f2f96e907a1",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Regionale Varianten",
+  "sentence": "In Süddeutschland grüßt man oft mit „Grüß ___“.",
+  "answer": "Gott",
+  "explanation": {
+   "es": "Grüß Gott = saludo en el sur.",
+   "de": "süddeutsch.",
+   "en": "Southern German greeting."
+  },
+  "translation": {
+   "es": "En el sur de Alemania se saluda con «Grüß Gott».",
+   "en": "In southern Germany people often greet with \"Grüß Gott\"."
+  },
+  "options": [
+   "Gott",
+   "dich",
+   "Tag"
+  ]
+ },
+ {
+  "id": "c2-74465d333b49",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Regionale Varianten",
+  "sentence": "Ein „Brötchen“ heißt in Bayern oft ___.",
+  "answer": "Semmel",
+  "explanation": {
+   "es": "Semmel (Baviera/Austria); Schrippe (Berlín).",
+   "de": "Semmel = Bayern.",
+   "en": "Semmel = Bavaria."
+  },
+  "translation": {
+   "es": "Un panecillo en Baviera suele llamarse «Semmel».",
+   "en": "A bread roll is often called \"Semmel\" in Bavaria."
+  },
+  "options": [
+   "Semmel",
+   "Schrippe",
+   "Weck"
+  ]
+ },
+ {
+  "id": "c2-b58e9319c04a",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Literarische Sprache",
+  "sentence": "Es ___ einmal ein König.",
+  "answer": "war",
+  "explanation": {
+   "es": "Comienzo de cuento: Es war einmal.",
+   "de": "Märchenanfang.",
+   "en": "Once upon a time."
+  },
+  "translation": {
+   "es": "Érase una vez un rey.",
+   "en": "Once upon a time there was a king."
+  },
+  "options": [
+   "war",
+   "ist",
+   "wäre"
+  ]
+ },
+ {
+  "id": "c2-b8c0b056bdfe",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Literarische Sprache",
+  "sentence": "Und wenn sie nicht gestorben sind, dann ___ sie noch heute.",
+  "answer": "leben",
+  "explanation": {
+   "es": "Final de cuento clásico.",
+   "de": "Märchenende.",
+   "en": "Fairy-tale ending."
+  },
+  "translation": {
+   "es": "…y vivieron felices y comieron perdices.",
+   "en": "…and they lived happily ever after."
+  },
+  "options": [
+   "leben",
+   "lebten",
+   "lebe"
+  ]
+ },
+ {
+  "id": "c2-c631c653a027",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Literarische Sprache",
+  "sentence": "Kaum ___ er das Haus betreten, als das Telefon klingelte.",
+  "answer": "hatte",
+  "explanation": {
+   "es": "Kaum hatte … als = apenas había … cuando.",
+   "de": "kaum … als.",
+   "en": "Hardly had … when."
+  },
+  "translation": {
+   "es": "Apenas había entrado en la casa cuando sonó el teléfono.",
+   "en": "Hardly had he entered the house when the phone rang."
+  },
+  "options": [
+   "hatte",
+   "war",
+   "habe"
+  ]
+ },
+ {
+  "id": "c2-87b19d9b2c6d",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Literarische Sprache",
+  "sentence": "Ihr Antlitz ___ vor Freude.",
+  "answer": "strahlte",
+  "explanation": {
+   "es": "das Antlitz (literario) = el rostro.",
+   "de": "Antlitz = Gesicht (gehoben).",
+   "en": "countenance."
+  },
+  "translation": {
+   "es": "Su rostro resplandecía de alegría.",
+   "en": "Her face shone with joy."
+  },
+  "options": [
+   "strahlte",
+   "strahlen",
+   "gestrahlt"
+  ]
+ },
+ {
+  "id": "c2-ad3a13817d96",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Literarische Sprache",
+  "sentence": "Er schritt ___ durch den Saal.",
+  "answer": "gemessenen Schrittes",
+  "explanation": {
+   "es": "Genitivo adverbial: gemessenen Schrittes.",
+   "de": "adverbialer Genitiv.",
+   "en": "Adverbial genitive."
+  },
+  "translation": {
+   "es": "Cruzó la sala con paso mesurado.",
+   "en": "He strode through the hall with measured steps."
+  },
+  "options": [
+   "gemessenen Schrittes",
+   "gemessene Schritte",
+   "mit gemessenem Schritte"
+  ]
+ },
+ {
+  "id": "c2-4869258e3993",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Literarische Sprache",
+  "sentence": "___ Herzens nahm sie Abschied.",
+  "answer": "Schweren",
+  "explanation": {
+   "es": "Genitivo adverbial: schweren Herzens = con el corazón encogido.",
+   "de": "schweren Herzens.",
+   "en": "with a heavy heart."
+  },
+  "translation": {
+   "es": "Se despidió con el corazón encogido.",
+   "en": "With a heavy heart she said goodbye."
+  },
+  "options": [
+   "Schweren",
+   "Schwerer",
+   "Schweres"
+  ]
+ },
+ {
+  "id": "c2-ee248d746776",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Konjunktiv gehoben",
+  "sentence": "Es lebe die ___!",
+  "answer": "Freiheit",
+  "explanation": {
+   "es": "Konjunktiv I deseo: Es lebe … = ¡Viva …!",
+   "de": "Wunsch: Es lebe …",
+   "en": "Long live …"
+  },
+  "translation": {
+   "es": "¡Viva la libertad!",
+   "en": "Long live freedom!"
+  },
+  "options": [
+   "Freiheit",
+   "Freiheiten",
+   "Freie"
+  ]
+ },
+ {
+  "id": "c2-0d81d4cd1d45",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Konjunktiv gehoben",
+  "sentence": "Man ___ 200 g Mehl und zwei Eier. (Rezept)",
+  "answer": "nehme",
+  "explanation": {
+   "es": "Receta antigua: Konjunktiv I (man nehme).",
+   "de": "Rezeptsprache: man nehme.",
+   "en": "Recipe style: take."
+  },
+  "translation": {
+   "es": "Tómense 200 g de harina y dos huevos.",
+   "en": "Take 200 g of flour and two eggs."
+  },
+  "options": [
+   "nehme",
+   "nimmt",
+   "nähme"
+  ]
+ },
+ {
+  "id": "c2-0310e1d96d8d",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Konjunktiv gehoben",
+  "sentence": "Er tat, als ___ er nichts gehört.",
+  "answer": "hätte",
+  "explanation": {
+   "es": "als + Konj. II = como si.",
+   "de": "als ob/als + Konjunktiv II.",
+   "en": "as if."
+  },
+  "translation": {
+   "es": "Hizo como si no hubiera oído nada.",
+   "en": "He acted as if he hadn't heard anything."
+  },
+  "options": [
+   "hätte",
+   "habe",
+   "hat"
+  ]
+ },
+ {
+  "id": "c2-1aa07b6a472e",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Konjunktiv gehoben",
+  "sentence": "Sie sieht aus, als ___ sie nicht geschlafen.",
+  "answer": "hätte",
+  "explanation": {
+   "es": "als + verbo directo + Konj. II.",
+   "de": "als + Konj. II, Verb direkt.",
+   "en": "as if."
+  },
+  "translation": {
+   "es": "Parece como si no hubiera dormido.",
+   "en": "She looks as if she hadn't slept."
+  },
+  "options": [
+   "hätte",
+   "wäre",
+   "habe gehabt"
+  ]
+ },
+ {
+  "id": "c2-59281ea395d0",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Konjunktiv gehoben",
+  "sentence": "___ dem, wie es wolle: Wir machen weiter.",
+  "answer": "Sei",
+  "explanation": {
+   "es": "Sei dem, wie es wolle = sea como sea.",
+   "de": "wie auch immer.",
+   "en": "be that as it may."
+  },
+  "translation": {
+   "es": "Sea como sea, seguimos.",
+   "en": "Be that as it may, we'll carry on."
+  },
+  "options": [
+   "Sei",
+   "Ist",
+   "Wäre"
+  ]
+ },
+ {
+  "id": "c2-a3a0dc9181c6",
+  "level": "C2",
+  "kind": "order",
+  "topic": "Konjunktiv gehoben",
+  "sentence": "",
+  "answer": "Er redet, als ob er alles wüsste.",
+  "explanation": {
+   "es": "als ob + Konj. II al final.",
+   "de": "als ob + Konjunktiv II.",
+   "en": "as if + subjunctive."
+  },
+  "translation": {
+   "es": "Habla como si lo supiera todo.",
+   "en": "He talks as if he knew everything."
+  },
+  "options": [
+   "als ob",
+   "Er redet",
+   "er",
+   "alles wüsste"
+  ]
+ },
+ {
+  "id": "c2-9ca4e5fa546e",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Stilebenen",
+  "sentence": "Umgangssprachlich: „Ich bin total ___.“ (= sehr müde)",
+  "answer": "platt",
+  "explanation": {
+   "es": "platt sein (coloquial) = agotado.",
+   "de": "platt = erschöpft.",
+   "en": "knackered."
+  },
+  "translation": {
+   "es": "Estoy hecha polvo.",
+   "en": "I'm knackered."
+  },
+  "options": [
+   "platt",
+   "flach",
+   "eben"
+  ]
+ },
+ {
+  "id": "c2-9637b8a0e7e2",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Stilebenen",
+  "sentence": "Gehoben für „sterben“: ___",
+  "answer": "entschlafen",
+  "explanation": {
+   "es": "entschlafen (elevado) = fallecer.",
+   "de": "entschlafen = gehoben.",
+   "en": "pass away."
+  },
+  "translation": {
+   "es": "fallecer",
+   "en": "pass away"
+  },
+  "options": [
+   "entschlafen",
+   "einschlafen",
+   "ausschlafen"
+  ]
+ },
+ {
+  "id": "c2-338d93c4fb60",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Stilebenen",
+  "sentence": "Umgangssprachlich: „Das ist echt ___!“ (= sehr gut)",
+  "answer": "geil",
+  "explanation": {
+   "es": "geil (juvenil) = genial.",
+   "de": "geil = jugendsprachlich.",
+   "en": "awesome (slang)."
+  },
+  "translation": {
+   "es": "¡Está genial!",
+   "en": "That's awesome!"
+  },
+  "options": [
+   "geil",
+   "heiß",
+   "scharf an"
+  ]
+ },
+ {
+  "id": "c2-7e1571a68bc9",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Stilebenen",
+  "sentence": "Gehoben für „kaufen“: ___",
+  "answer": "erwerben",
+  "explanation": {
+   "es": "erwerben = adquirir.",
+   "de": "erwerben.",
+   "en": "acquire."
+  },
+  "translation": {
+   "es": "adquirir",
+   "en": "acquire"
+  },
+  "options": [
+   "erwerben",
+   "erben",
+   "werben"
+  ]
+ },
+ {
+  "id": "c2-dc25fc6b15d8",
+  "level": "C2",
+  "kind": "choice",
+  "topic": "Stilebenen",
+  "sentence": "Umgangssprachlich: „Ich hab keinen ___.“ (= keine Lust)",
+  "answer": "Bock",
+  "explanation": {
+   "es": "keinen Bock haben = no tener ganas.",
+   "de": "keinen Bock.",
+   "en": "can't be bothered."
+  },
+  "translation": {
+   "es": "No me da la gana.",
+   "en": "I can't be bothered."
+  },
+  "options": [
+   "Bock",
+   "Hirsch",
+   "Hund"
+  ]
+ },
+ {
   "id": "c2-ed80c94a1e4f",
   "level": "C2",
   "kind": "choice",
