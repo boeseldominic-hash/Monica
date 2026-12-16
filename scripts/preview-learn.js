@@ -60,6 +60,8 @@
   const start = () => {
     const seen = new Set(load().seen);
     items = L.ex.filter((e) => !seen.has(e.id));
+    for (let k = items.length - 1; k > 0; k--) { const j = Math.floor(Math.random() * (k + 1)); [items[k], items[j]] = [items[j], items[k]]; }
+    items = items.slice(0, 6);
     i = 0; results = [];
     if (!items.length) return emptyView();
     view();

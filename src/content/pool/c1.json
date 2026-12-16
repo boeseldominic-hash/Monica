@@ -1,1 +1,2821 @@
-[]
+[
+ {
+  "id": "c1-dfd2b056ae93",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Nominalstil",
+  "sentence": "Nach der ___ des Vertrags begann die Zusammenarbeit.",
+  "answer": "Unterzeichnung",
+  "explanation": {
+   "es": "Estilo nominal: unterzeichnen → die Unterzeichnung.",
+   "de": "Nominalstil: unterzeichnen → die Unterzeichnung.",
+   "en": "Nominal style: unterzeichnen → die Unterzeichnung."
+  },
+  "translation": {
+   "es": "Tras la firma del contrato comenzó la colaboración.",
+   "en": "After the contract was signed, the cooperation began."
+  },
+  "options": [
+   "Unterzeichnung",
+   "Unterzeichnen",
+   "Unterzeichnete"
+  ]
+ },
+ {
+  "id": "c1-84a016d4a1ec",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Nominalstil",
+  "sentence": "Bei ___ der Grenzwerte wird eine Strafe fällig.",
+  "answer": "Überschreitung",
+  "explanation": {
+   "es": "bei + sustantivo: die Überschreitung (de überschreiten).",
+   "de": "bei + Nomen: die Überschreitung.",
+   "en": "bei + noun: die Überschreitung."
+  },
+  "translation": {
+   "es": "Si se superan los valores límite, se cobra una multa.",
+   "en": "If the limits are exceeded, a fine is due."
+  },
+  "options": [
+   "Überschreitung",
+   "Überschreiten",
+   "überschritten"
+  ]
+ },
+ {
+  "id": "c1-123c5fd2c2bb",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Nominalstil",
+  "sentence": "Wegen der ___ des Flughafens fielen alle Flüge aus.",
+  "answer": "Schließung",
+  "explanation": {
+   "es": "schließen (un lugar) → die Schließung.",
+   "de": "schließen → die Schließung.",
+   "en": "schließen (a place) → die Schließung."
+  },
+  "translation": {
+   "es": "Por el cierre del aeropuerto se cancelaron todos los vuelos.",
+   "en": "Because the airport was closed, all flights were cancelled."
+  },
+  "options": [
+   "Schließung",
+   "Schließen",
+   "Schluss"
+  ]
+ },
+ {
+  "id": "c1-e2fb1246a625",
+  "level": "C1",
+  "kind": "gap",
+  "topic": "Nominalstil",
+  "sentence": "Die ___ der Mieten belastet viele Familien.",
+  "answer": "Erhöhung",
+  "explanation": {
+   "es": "erhöhen → die Erhöhung.",
+   "de": "erhöhen → die Erhöhung.",
+   "en": "erhöhen → die Erhöhung."
+  },
+  "translation": {
+   "es": "El aumento de las rentas afecta a muchas familias.",
+   "en": "The rise in rents is a burden on many families."
+  },
+  "hint": "erhöhen"
+ },
+ {
+  "id": "c1-340147f06eff",
+  "level": "C1",
+  "kind": "gap",
+  "topic": "Nominalstil",
+  "sentence": "Vor der ___ des Gesetzes gab es lange Debatten.",
+  "answer": "Verabschiedung",
+  "explanation": {
+   "es": "verabschieden → die Verabschiedung.",
+   "de": "verabschieden → die Verabschiedung.",
+   "en": "verabschieden → die Verabschiedung."
+  },
+  "translation": {
+   "es": "Antes de aprobarse la ley hubo largos debates.",
+   "en": "Before the law was passed there were long debates."
+  },
+  "hint": "verabschieden"
+ },
+ {
+  "id": "c1-a7531c142e24",
+  "level": "C1",
+  "kind": "gap",
+  "topic": "Nominalstil",
+  "sentence": "Die ___ neuer Lehrkräfte ist dringend nötig.",
+  "answer": "Einstellung",
+  "explanation": {
+   "es": "einstellen (contratar) → die Einstellung.",
+   "de": "einstellen → die Einstellung.",
+   "en": "einstellen (hire) → die Einstellung."
+  },
+  "translation": {
+   "es": "Es urgente contratar a nuevos docentes.",
+   "en": "Hiring new teachers is urgently needed."
+  },
+  "hint": "einstellen"
+ },
+ {
+  "id": "c1-9e3389ee918c",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Nominalstil",
+  "sentence": "Zur ___ der Luftqualität werden Fahrverbote eingeführt.",
+  "answer": "Verbesserung",
+  "explanation": {
+   "es": "zur + sustantivo para expresar finalidad: zur Verbesserung.",
+   "de": "zur + Nomen drückt den Zweck aus.",
+   "en": "zur + noun expresses purpose."
+  },
+  "translation": {
+   "es": "Para mejorar la calidad del aire se introducen prohibiciones de circulación.",
+   "en": "Driving bans are being introduced to improve air quality."
+  },
+  "options": [
+   "Verbesserung",
+   "Verbessern",
+   "Besserung"
+  ]
+ },
+ {
+  "id": "c1-823d7c38023a",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Nominalstil",
+  "sentence": "Trotz ___ Warnungen der Experten wurde gebaut.",
+  "answer": "der",
+  "explanation": {
+   "es": "trotz + genitivo plural: der Warnungen.",
+   "de": "trotz + Genitiv Plural: der Warnungen.",
+   "en": "trotz + genitive plural: der Warnungen."
+  },
+  "translation": {
+   "es": "A pesar de las advertencias de los expertos, se construyó.",
+   "en": "Despite the experts' warnings, construction went ahead."
+  },
+  "options": [
+   "der",
+   "den",
+   "die"
+  ]
+ },
+ {
+  "id": "c1-d16ce58c41cf",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Nominalstil",
+  "sentence": "Mit ___ des Projekts ist Frau Ruiz beauftragt.",
+  "answer": "der Leitung",
+  "explanation": {
+   "es": "leiten → die Leitung; mit + dativo: mit der Leitung.",
+   "de": "leiten → die Leitung; mit + Dativ.",
+   "en": "leiten → die Leitung; mit + dative."
+  },
+  "translation": {
+   "es": "La Sra. Ruiz está a cargo de dirigir el proyecto.",
+   "en": "Ms Ruiz is in charge of managing the project."
+  },
+  "options": [
+   "der Leitung",
+   "dem Leiten",
+   "der Leiten"
+  ]
+ },
+ {
+  "id": "c1-9be509e15ff0",
+  "level": "C1",
+  "kind": "order",
+  "topic": "Nominalstil",
+  "sentence": "",
+  "answer": "Die Anmeldung erfolgt ausschließlich online.",
+  "explanation": {
+   "es": "Estilo administrativo: sustantivo + erfolgen.",
+   "de": "Behördensprache: Nomen + erfolgen.",
+   "en": "Official style: noun + erfolgen."
+  },
+  "translation": {
+   "es": "La inscripción se hace exclusivamente en línea.",
+   "en": "Registration takes place online only."
+  },
+  "options": [
+   "erfolgt",
+   "Die Anmeldung",
+   "online",
+   "ausschließlich"
+  ],
+  "alternatives": [
+   "Ausschließlich online erfolgt die Anmeldung."
+  ]
+ },
+ {
+  "id": "c1-79981f51bbb0",
+  "level": "C1",
+  "kind": "order",
+  "topic": "Nominalstil",
+  "sentence": "",
+  "answer": "Die Rückgabe ist nach Ablauf der Frist nicht mehr möglich.",
+  "explanation": {
+   "es": "nach Ablauf + genitivo = una vez vencido.",
+   "de": "nach Ablauf + Genitiv = wenn die Zeit vorbei ist.",
+   "en": "nach Ablauf + genitive = once expired."
+  },
+  "translation": {
+   "es": "La devolución ya no es posible una vez vencido el plazo.",
+   "en": "Returns are no longer possible once the deadline has passed."
+  },
+  "options": [
+   "nach Ablauf",
+   "Die Rückgabe",
+   "ist",
+   "der Frist",
+   "nicht mehr möglich"
+  ],
+  "alternatives": [
+   "Nach Ablauf der Frist ist die Rückgabe nicht mehr möglich."
+  ]
+ },
+ {
+  "id": "c1-f8bcb53a9ce5",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Nominalstil",
+  "sentence": "Verbal: „Weil es stark regnete, …“ – Nominal: „___ des starken Regens …“",
+  "answer": "Wegen",
+  "explanation": {
+   "es": "weil + oración → wegen + genitivo.",
+   "de": "weil + Satz → wegen + Genitiv.",
+   "en": "weil + clause → wegen + genitive."
+  },
+  "translation": {
+   "es": "Debido a la fuerte lluvia…",
+   "en": "Because of the heavy rain…"
+  },
+  "options": [
+   "Wegen",
+   "Weil",
+   "Deswegen"
+  ]
+ },
+ {
+  "id": "c1-80e142fa1d9f",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Nominalstil",
+  "sentence": "Verbal: „Bevor man abreist, …“ – Nominal: „___ der Abreise …“",
+  "answer": "Vor",
+  "explanation": {
+   "es": "bevor + oración → vor + dativo.",
+   "de": "bevor + Satz → vor + Dativ.",
+   "en": "bevor + clause → vor + dative."
+  },
+  "translation": {
+   "es": "Antes de la partida…",
+   "en": "Before departure…"
+  },
+  "options": [
+   "Vor",
+   "Bevor",
+   "Nach"
+  ]
+ },
+ {
+  "id": "c1-c722cae8666a",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Nominalstil",
+  "sentence": "Verbal: „Während wir arbeiten, …“ – Nominal: „___ der Arbeit …“",
+  "answer": "Während",
+  "explanation": {
+   "es": "während + genitivo (también: bei der Arbeit).",
+   "de": "während + Genitiv (auch: bei der Arbeit).",
+   "en": "während + genitive (also: bei der Arbeit)."
+  },
+  "translation": {
+   "es": "Durante el trabajo…",
+   "en": "During work…"
+  },
+  "options": [
+   "Während",
+   "Bei",
+   "Seit"
+  ],
+  "alternatives": [
+   "Bei"
+  ]
+ },
+ {
+  "id": "c1-f8d17a9be5f0",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Nominalstil",
+  "sentence": "Verbal: „Obwohl er krank war, …“ – Nominal: „___ seiner Krankheit …“",
+  "answer": "Trotz",
+  "explanation": {
+   "es": "obwohl + oración → trotz + genitivo.",
+   "de": "obwohl + Satz → trotz + Genitiv.",
+   "en": "obwohl + clause → trotz + genitive."
+  },
+  "translation": {
+   "es": "A pesar de su enfermedad…",
+   "en": "Despite his illness…"
+  },
+  "options": [
+   "Trotz",
+   "Wegen",
+   "Obwohl"
+  ]
+ },
+ {
+  "id": "c1-10c3ab883267",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Nominalstil",
+  "sentence": "Verbal: „Wenn das Wetter schlecht ist, …“ – Nominal: „___ schlechtem Wetter …“",
+  "answer": "Bei",
+  "explanation": {
+   "es": "wenn (condición) → bei + dativo.",
+   "de": "wenn → bei + Dativ.",
+   "en": "wenn (condition) → bei + dative."
+  },
+  "translation": {
+   "es": "Con mal tiempo…",
+   "en": "In bad weather…"
+  },
+  "options": [
+   "Bei",
+   "Wegen",
+   "Ohne"
+  ]
+ },
+ {
+  "id": "c1-ff0d476e8a15",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Nominalstil",
+  "sentence": "Verbal: „Damit die Kosten sinken, …“ – Nominal: „Zur ___ der Kosten …“",
+  "answer": "Senkung",
+  "explanation": {
+   "es": "senken (bajar algo) → die Senkung.",
+   "de": "senken → die Senkung.",
+   "en": "senken (lower) → die Senkung."
+  },
+  "translation": {
+   "es": "Para reducir los costos…",
+   "en": "To reduce costs…"
+  },
+  "options": [
+   "Senkung",
+   "Sinkung",
+   "Senken"
+  ]
+ },
+ {
+  "id": "c1-12f03662a65b",
+  "level": "C1",
+  "kind": "gap",
+  "topic": "Nominalstil",
+  "sentence": "Die ___ der Ergebnisse erfolgt am Freitag.",
+  "answer": "Veröffentlichung",
+  "explanation": {
+   "es": "veröffentlichen → die Veröffentlichung.",
+   "de": "veröffentlichen → die Veröffentlichung.",
+   "en": "veröffentlichen → die Veröffentlichung."
+  },
+  "translation": {
+   "es": "Los resultados se publican el viernes.",
+   "en": "The results will be published on Friday."
+  },
+  "hint": "veröffentlichen"
+ },
+ {
+  "id": "c1-166ace7fb5b1",
+  "level": "C1",
+  "kind": "gap",
+  "topic": "Nominalstil",
+  "sentence": "Für die ___ des Antrags brauchen wir Ihren Pass.",
+  "answer": "Bearbeitung",
+  "explanation": {
+   "es": "bearbeiten → die Bearbeitung.",
+   "de": "bearbeiten → die Bearbeitung.",
+   "en": "bearbeiten → die Bearbeitung."
+  },
+  "translation": {
+   "es": "Para tramitar la solicitud necesitamos su pasaporte.",
+   "en": "We need your passport to process the application."
+  },
+  "hint": "bearbeiten"
+ },
+ {
+  "id": "c1-067a22ec1048",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Partizipialattribute",
+  "sentence": "Die seit Jahren ___ Reform tritt endlich in Kraft.",
+  "answer": "geplante",
+  "explanation": {
+   "es": "Participio II (pasivo): la reforma que ha sido planeada.",
+   "de": "Partizip II (passiv): die Reform, die geplant wurde.",
+   "en": "Past participle (passive): the reform that was planned."
+  },
+  "translation": {
+   "es": "La reforma planeada desde hace años por fin entra en vigor.",
+   "en": "The reform planned for years is finally coming into force."
+  },
+  "options": [
+   "geplante",
+   "planende",
+   "geplant"
+  ]
+ },
+ {
+  "id": "c1-27d0b35cfc3e",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Partizipialattribute",
+  "sentence": "Die ständig ___ Preise machen vielen Sorgen.",
+  "answer": "steigenden",
+  "explanation": {
+   "es": "Participio I (activo, simultáneo) + -en tras artículo plural.",
+   "de": "Partizip I (aktiv, gleichzeitig) + -en.",
+   "en": "Present participle (active) + -en after plural article."
+  },
+  "translation": {
+   "es": "Los precios en constante aumento preocupan a muchos.",
+   "en": "Constantly rising prices worry many people."
+  },
+  "options": [
+   "steigenden",
+   "gestiegenen",
+   "steigende"
+  ]
+ },
+ {
+  "id": "c1-4c18bd8e9c87",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Partizipialattribute",
+  "sentence": "Der im Mai ___ Bericht enthält neue Zahlen.",
+  "answer": "veröffentlichte",
+  "explanation": {
+   "es": "Participio II: el informe que fue publicado en mayo.",
+   "de": "Partizip II: der Bericht, der im Mai veröffentlicht wurde.",
+   "en": "Past participle: the report published in May."
+  },
+  "translation": {
+   "es": "El informe publicado en mayo contiene cifras nuevas.",
+   "en": "The report published in May contains new figures."
+  },
+  "options": [
+   "veröffentlichte",
+   "veröffentlichende",
+   "veröffentlicht"
+  ]
+ },
+ {
+  "id": "c1-416cb891ef62",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Partizipialattribute",
+  "sentence": "Die im Ausland ___ Studierenden erhalten ein Stipendium.",
+  "answer": "lebenden",
+  "explanation": {
+   "es": "Participio I: los estudiantes que viven en el extranjero.",
+   "de": "Partizip I: die Studierenden, die im Ausland leben.",
+   "en": "Present participle: the students who live abroad."
+  },
+  "translation": {
+   "es": "Los estudiantes que viven en el extranjero reciben una beca.",
+   "en": "Students living abroad receive a scholarship."
+  },
+  "options": [
+   "lebenden",
+   "gelebten",
+   "lebende"
+  ]
+ },
+ {
+  "id": "c1-86fe4eab5c0c",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Partizipialattribute",
+  "sentence": "Das von der Firma ___ Produkt ist umweltfreundlich.",
+  "answer": "entwickelte",
+  "explanation": {
+   "es": "von + participio II: el producto desarrollado por la empresa.",
+   "de": "von + Partizip II: das Produkt, das entwickelt wurde.",
+   "en": "von + past participle: the product developed by the company."
+  },
+  "translation": {
+   "es": "El producto desarrollado por la empresa es ecológico.",
+   "en": "The product developed by the company is eco-friendly."
+  },
+  "options": [
+   "entwickelte",
+   "entwickelnde",
+   "entwickelten"
+  ]
+ },
+ {
+  "id": "c1-42ce569f0431",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Partizipialattribute",
+  "sentence": "Wir suchen eine gut Deutsch ___ Assistentin.",
+  "answer": "sprechende",
+  "explanation": {
+   "es": "Participio I activo: una asistente que habla bien alemán.",
+   "de": "Partizip I: eine Assistentin, die gut Deutsch spricht.",
+   "en": "Present participle: an assistant who speaks German well."
+  },
+  "translation": {
+   "es": "Buscamos una asistente que hable bien alemán.",
+   "en": "We are looking for an assistant who speaks good German."
+  },
+  "options": [
+   "sprechende",
+   "gesprochene",
+   "sprechend"
+  ]
+ },
+ {
+  "id": "c1-b63f1abb62bd",
+  "level": "C1",
+  "kind": "gap",
+  "topic": "Partizipialattribute",
+  "sentence": "Die bis Freitag ___ Unterlagen bitte per E-Mail schicken.",
+  "answer": "einzureichenden",
+  "explanation": {
+   "es": "zu + participio I = que deben entregarse: einzureichenden.",
+   "de": "Gerundivum: die Unterlagen, die eingereicht werden müssen.",
+   "en": "Gerundive: the documents that must be submitted."
+  },
+  "translation": {
+   "es": "Por favor, envíen por correo los documentos que deben entregarse antes del viernes.",
+   "en": "Please e-mail the documents to be submitted by Friday."
+  },
+  "hint": "einreichen"
+ },
+ {
+  "id": "c1-ec82ded19892",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Partizipialattribute",
+  "sentence": "Die nicht zu ___ Folgen des Klimawandels sind enorm.",
+  "answer": "unterschätzenden",
+  "explanation": {
+   "es": "zu + participio I = que no deben subestimarse.",
+   "de": "Gerundivum: Folgen, die man nicht unterschätzen darf.",
+   "en": "Gerundive: consequences not to be underestimated."
+  },
+  "translation": {
+   "es": "Las consecuencias del cambio climático, que no deben subestimarse, son enormes.",
+   "en": "The not-to-be-underestimated effects of climate change are huge."
+  },
+  "options": [
+   "unterschätzenden",
+   "unterschätzten",
+   "unterschätzen"
+  ]
+ },
+ {
+  "id": "c1-85d5e3163486",
+  "level": "C1",
+  "kind": "order",
+  "topic": "Partizipialattribute",
+  "sentence": "",
+  "answer": "Ich habe die gestern gekaufte Zeitung verloren.",
+  "explanation": {
+   "es": "El atributo va entre artículo y sustantivo: die gestern gekaufte Zeitung.",
+   "de": "Das Attribut steht zwischen Artikel und Nomen.",
+   "en": "The attribute goes between article and noun."
+  },
+  "translation": {
+   "es": "Perdí el periódico que compré ayer.",
+   "en": "I lost the newspaper I bought yesterday."
+  },
+  "options": [
+   "die",
+   "gestern",
+   "Ich habe",
+   "gekaufte",
+   "Zeitung",
+   "verloren"
+  ]
+ },
+ {
+  "id": "c1-4448618a11ab",
+  "level": "C1",
+  "kind": "order",
+  "topic": "Partizipialattribute",
+  "sentence": "",
+  "answer": "Der um zwei Stunden verspätete Zug kommt gleich an.",
+  "explanation": {
+   "es": "Artículo + complementos + participio + sustantivo.",
+   "de": "Artikel + Ergänzungen + Partizip + Nomen.",
+   "en": "Article + extras + participle + noun."
+  },
+  "translation": {
+   "es": "El tren con dos horas de retraso llega enseguida.",
+   "en": "The train delayed by two hours is about to arrive."
+  },
+  "options": [
+   "Der",
+   "Zug",
+   "verspätete",
+   "um zwei Stunden",
+   "kommt",
+   "gleich an"
+  ]
+ },
+ {
+  "id": "c1-75d514d7f59a",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Partizipialattribute",
+  "sentence": "Auflösung: „die in Berlin lebende Autorin“ = die Autorin, ___ in Berlin lebt.",
+  "answer": "die",
+  "explanation": {
+   "es": "Pronombre relativo nominativo femenino: die.",
+   "de": "Relativpronomen Nominativ feminin: die.",
+   "en": "Relative pronoun, nominative feminine: die."
+  },
+  "translation": {
+   "es": "la autora que vive en Berlín",
+   "en": "the author who lives in Berlin"
+  },
+  "options": [
+   "die",
+   "der",
+   "welcher"
+  ]
+ },
+ {
+  "id": "c1-0966a249b035",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Partizipialattribute",
+  "sentence": "Auflösung: „das renovierte Haus“ = das Haus, das renoviert ___.",
+  "answer": "wurde",
+  "explanation": {
+   "es": "Participio II de verbo transitivo = sentido pasivo: renoviert wurde.",
+   "de": "Partizip II = Passiv: renoviert wurde.",
+   "en": "Past participle = passive: renoviert wurde."
+  },
+  "translation": {
+   "es": "la casa que fue renovada",
+   "en": "the house that was renovated"
+  },
+  "options": [
+   "wurde",
+   "hat",
+   "ist"
+  ],
+  "alternatives": [
+   "worden ist"
+  ]
+ },
+ {
+  "id": "c1-66b4d4068a7c",
+  "level": "C1",
+  "kind": "gap",
+  "topic": "Konjunktiv I",
+  "sentence": "Die Ministerin erklärte, sie ___ keine Kenntnis davon.",
+  "answer": "habe",
+  "explanation": {
+   "es": "Discurso indirecto: Konjunktiv I de haben → sie habe.",
+   "de": "Indirekte Rede: sie habe.",
+   "en": "Reported speech: sie habe."
+  },
+  "translation": {
+   "es": "La ministra declaró que no tenía conocimiento de ello.",
+   "en": "The minister stated that she had no knowledge of it."
+  },
+  "hint": "haben"
+ },
+ {
+  "id": "c1-1df9a1f35a14",
+  "level": "C1",
+  "kind": "gap",
+  "topic": "Konjunktiv I",
+  "sentence": "Laut Polizei ___ der Täter noch flüchtig.",
+  "answer": "sei",
+  "explanation": {
+   "es": "Konjunktiv I de sein: er sei.",
+   "de": "Konjunktiv I von sein: er sei.",
+   "en": "Konjunktiv I of sein: er sei."
+  },
+  "translation": {
+   "es": "Según la policía, el autor sigue prófugo.",
+   "en": "According to the police, the perpetrator is still at large."
+  },
+  "hint": "sein"
+ },
+ {
+  "id": "c1-0b8b9c4247a5",
+  "level": "C1",
+  "kind": "gap",
+  "topic": "Konjunktiv I",
+  "sentence": "Der Sprecher sagte, das Unternehmen ___ 200 Stellen.",
+  "answer": "streiche",
+  "explanation": {
+   "es": "Konjunktiv I: raíz + -e: es streiche.",
+   "de": "Konjunktiv I: Stamm + -e.",
+   "en": "Konjunktiv I: stem + -e."
+  },
+  "translation": {
+   "es": "El portavoz dijo que la empresa recortaría 200 puestos.",
+   "en": "The spokesperson said the company would cut 200 jobs."
+  },
+  "hint": "streichen"
+ },
+ {
+  "id": "c1-9c8aec522427",
+  "level": "C1",
+  "kind": "gap",
+  "topic": "Konjunktiv I",
+  "sentence": "Sie behauptete, sie ___ den Brief nie bekommen.",
+  "answer": "habe",
+  "explanation": {
+   "es": "Pasado en discurso indirecto: habe + participio.",
+   "de": "Vergangenheit in indirekter Rede: habe + Partizip.",
+   "en": "Past in reported speech: habe + participle."
+  },
+  "translation": {
+   "es": "Afirmó que nunca había recibido la carta.",
+   "en": "She claimed she had never received the letter."
+  },
+  "hint": "haben"
+ },
+ {
+  "id": "c1-3cd69fbce805",
+  "level": "C1",
+  "kind": "gap",
+  "topic": "Konjunktiv I",
+  "sentence": "Er meinte, er ___ morgen früher kommen.",
+  "answer": "könne",
+  "explanation": {
+   "es": "Konjunktiv I de können: er könne.",
+   "de": "Konjunktiv I von können: er könne.",
+   "en": "Konjunktiv I of können: er könne."
+  },
+  "translation": {
+   "es": "Dijo que mañana podría venir antes.",
+   "en": "He said he could come earlier tomorrow."
+  },
+  "hint": "können"
+ },
+ {
+  "id": "c1-07b55ad5f91f",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Konjunktiv I",
+  "sentence": "Die Experten sagen, die Preise ___ weiter steigen.",
+  "answer": "würden",
+  "explanation": {
+   "es": "Con «sie» plural el Konjunktiv I (werden) coincide con el indicativo, así que se usa würden.",
+   "de": "Konjunktiv I = Indikativ (sie werden) → Ersatz mit würden.",
+   "en": "Konjunktiv I equals the indicative here, so würden replaces it."
+  },
+  "translation": {
+   "es": "Los expertos dicen que los precios seguirán subiendo.",
+   "en": "Experts say prices will keep rising."
+  },
+  "options": [
+   "würden",
+   "werden",
+   "wären"
+  ]
+ },
+ {
+  "id": "c1-e9a98db66f2d",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Konjunktiv I",
+  "sentence": "Die Eltern sagten, sie ___ keine Zeit.",
+  "answer": "hätten",
+  "explanation": {
+   "es": "Konjunktiv I «sie haben» = indicativo → se usa Konjunktiv II: hätten.",
+   "de": "Konjunktiv I = Indikativ → Ersatzform Konjunktiv II: hätten.",
+   "en": "Konjunktiv I equals the indicative → use Konjunktiv II: hätten."
+  },
+  "translation": {
+   "es": "Los padres dijeron que no tenían tiempo.",
+   "en": "The parents said they had no time."
+  },
+  "options": [
+   "haben",
+   "hätten",
+   "habe"
+  ]
+ },
+ {
+  "id": "c1-19d53b766db6",
+  "level": "C1",
+  "kind": "gap",
+  "topic": "Konjunktiv I",
+  "sentence": "Der Arzt meinte, ich ___ mehr schlafen.",
+  "answer": "solle",
+  "explanation": {
+   "es": "Konjunktiv I de sollen con ich: solle.",
+   "de": "Konjunktiv I von sollen: ich solle.",
+   "en": "Konjunktiv I of sollen: ich solle."
+  },
+  "translation": {
+   "es": "El médico dijo que debería dormir más.",
+   "en": "The doctor said I should sleep more."
+  },
+  "hint": "sollen"
+ },
+ {
+  "id": "c1-5b9d664cd659",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Konjunktiv I",
+  "sentence": "Der Zeuge gab an, er ___ nichts gesehen.",
+  "answer": "habe",
+  "explanation": {
+   "es": "En la prensa se usa Konjunktiv I para marcar distancia: er habe.",
+   "de": "In Berichten: Konjunktiv I zeigt Distanz: er habe.",
+   "en": "In reports, Konjunktiv I shows distance: er habe."
+  },
+  "translation": {
+   "es": "El testigo declaró que no había visto nada.",
+   "en": "The witness stated he had seen nothing."
+  },
+  "options": [
+   "habe",
+   "hat",
+   "hatte"
+  ]
+ },
+ {
+  "id": "c1-3267e0689a71",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Konjunktiv I",
+  "sentence": "Sie fragte, ob er Zeit ___.",
+  "answer": "habe",
+  "explanation": {
+   "es": "Pregunta indirecta en estilo formal: ob er Zeit habe.",
+   "de": "Indirekte Frage, formell: ob er Zeit habe.",
+   "en": "Formal indirect question: ob er Zeit habe."
+  },
+  "translation": {
+   "es": "Ella preguntó si él tenía tiempo.",
+   "en": "She asked whether he had time."
+  },
+  "options": [
+   "habe",
+   "hat",
+   "haben"
+  ],
+  "alternatives": [
+   "hätte"
+  ]
+ },
+ {
+  "id": "c1-fb32f0b5c7cc",
+  "level": "C1",
+  "kind": "gap",
+  "topic": "Konjunktiv I",
+  "sentence": "Der Trainer betonte, die Mannschaft ___ gut vorbereitet.",
+  "answer": "sei",
+  "explanation": {
+   "es": "Konjunktiv I de sein: sie sei.",
+   "de": "Konjunktiv I von sein: sie sei.",
+   "en": "Konjunktiv I of sein: sie sei."
+  },
+  "translation": {
+   "es": "El entrenador subrayó que el equipo estaba bien preparado.",
+   "en": "The coach stressed that the team was well prepared."
+  },
+  "hint": "sein"
+ },
+ {
+  "id": "c1-917883b38073",
+  "level": "C1",
+  "kind": "gap",
+  "topic": "Konjunktiv I",
+  "sentence": "Man sagt, der Präsident ___ zurücktreten.",
+  "answer": "wolle",
+  "explanation": {
+   "es": "Konjunktiv I de wollen: er wolle.",
+   "de": "Konjunktiv I von wollen: er wolle.",
+   "en": "Konjunktiv I of wollen: er wolle."
+  },
+  "translation": {
+   "es": "Se dice que el presidente quiere renunciar.",
+   "en": "It is said that the president wants to resign."
+  },
+  "hint": "wollen"
+ },
+ {
+  "id": "c1-60921a46fcbd",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Passiv-Ersatzformen",
+  "sentence": "Diese Aufgabe ist bis Montag zu ___.",
+  "answer": "erledigen",
+  "explanation": {
+   "es": "sein + zu + infinitivo = tiene que hacerse.",
+   "de": "sein + zu + Infinitiv = muss gemacht werden.",
+   "en": "sein + zu + infinitive = must be done."
+  },
+  "translation": {
+   "es": "Esta tarea debe hacerse antes del lunes.",
+   "en": "This task must be done by Monday."
+  },
+  "options": [
+   "erledigen",
+   "erledigt",
+   "erledigend"
+  ]
+ },
+ {
+  "id": "c1-53d80376d0ff",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Passiv-Ersatzformen",
+  "sentence": "Der Text lässt sich leicht ___.",
+  "answer": "übersetzen",
+  "explanation": {
+   "es": "sich lassen + infinitivo = se puede hacer.",
+   "de": "sich lassen + Infinitiv = kann gemacht werden.",
+   "en": "sich lassen + infinitive = can be done."
+  },
+  "translation": {
+   "es": "El texto se puede traducir fácilmente.",
+   "en": "The text can be translated easily."
+  },
+  "options": [
+   "übersetzen",
+   "übersetzt",
+   "zu übersetzen"
+  ]
+ },
+ {
+  "id": "c1-9afa80767bc6",
+  "level": "C1",
+  "kind": "gap",
+  "topic": "Passiv-Ersatzformen",
+  "sentence": "Das Wasser ist nicht ___. (man kann es nicht trinken)",
+  "answer": "trinkbar",
+  "explanation": {
+   "es": "-bar = se puede: trinkbar.",
+   "de": "-bar = kann gemacht werden: trinkbar.",
+   "en": "-bar = can be done: trinkbar."
+  },
+  "translation": {
+   "es": "El agua no es potable.",
+   "en": "The water is not drinkable."
+  },
+  "hint": "trinken"
+ },
+ {
+  "id": "c1-4c58f3876c58",
+  "level": "C1",
+  "kind": "gap",
+  "topic": "Passiv-Ersatzformen",
+  "sentence": "Seine Schrift ist kaum ___. (man kann sie kaum lesen)",
+  "answer": "lesbar",
+  "explanation": {
+   "es": "-bar: lesbar = legible.",
+   "de": "-bar: lesbar.",
+   "en": "-bar: lesbar = legible."
+  },
+  "translation": {
+   "es": "Su letra apenas se puede leer.",
+   "en": "His handwriting is barely legible."
+  },
+  "hint": "lesen"
+ },
+ {
+  "id": "c1-649bd2796dc6",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Passiv-Ersatzformen",
+  "sentence": "Die Lösung ___ sich schnell finden.",
+  "answer": "ließ",
+  "explanation": {
+   "es": "sich lassen en pasado: ließ sich finden.",
+   "de": "sich lassen im Präteritum: ließ sich.",
+   "en": "sich lassen in the past: ließ sich."
+  },
+  "translation": {
+   "es": "La solución se encontró rápidamente.",
+   "en": "The solution could be found quickly."
+  },
+  "options": [
+   "ließ",
+   "wurde",
+   "war"
+  ]
+ },
+ {
+  "id": "c1-a8961480b90e",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Passiv-Ersatzformen",
+  "sentence": "Der Antrag ___ bis Ende März zu stellen.",
+  "answer": "ist",
+  "explanation": {
+   "es": "sein + zu = obligación (pasiva).",
+   "de": "sein + zu = Notwendigkeit.",
+   "en": "sein + zu = obligation."
+  },
+  "translation": {
+   "es": "La solicitud debe presentarse antes de finales de marzo.",
+   "en": "The application must be submitted by the end of March."
+  },
+  "options": [
+   "ist",
+   "hat",
+   "wird"
+  ]
+ },
+ {
+  "id": "c1-cd7dd9c5f40a",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Passiv-Ersatzformen",
+  "sentence": "Das Problem ___ sich nicht leicht lösen.",
+  "answer": "lässt",
+  "explanation": {
+   "es": "sich lassen + infinitivo.",
+   "de": "sich lassen + Infinitiv.",
+   "en": "sich lassen + infinitive."
+  },
+  "translation": {
+   "es": "El problema no se resuelve fácilmente.",
+   "en": "The problem can't easily be solved."
+  },
+  "options": [
+   "lässt",
+   "ist",
+   "wird"
+  ]
+ },
+ {
+  "id": "c1-2d1c718736e8",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Passiv-Ersatzformen",
+  "sentence": "Dieser Fehler ist ___. (man kann ihn vermeiden)",
+  "answer": "vermeidbar",
+  "explanation": {
+   "es": "-bar: vermeidbar = evitable.",
+   "de": "-bar: vermeidbar.",
+   "en": "-bar: vermeidbar = avoidable."
+  },
+  "translation": {
+   "es": "Este error es evitable.",
+   "en": "This mistake is avoidable."
+  },
+  "options": [
+   "vermeidbar",
+   "vermeidlich",
+   "vermieden"
+  ]
+ },
+ {
+  "id": "c1-3e157d924f02",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Passiv-Ersatzformen",
+  "sentence": "Hier ___ man nicht parken. (= Hier darf nicht geparkt werden.)",
+  "answer": "darf",
+  "explanation": {
+   "es": "man + verbo modal = alternativa a la pasiva.",
+   "de": "man + Modalverb ersetzt das Passiv.",
+   "en": "man + modal replaces the passive."
+  },
+  "translation": {
+   "es": "Aquí no se puede estacionar.",
+   "en": "Parking is not allowed here."
+  },
+  "options": [
+   "darf",
+   "muss",
+   "lässt"
+  ]
+ },
+ {
+  "id": "c1-c49a2a9043fb",
+  "level": "C1",
+  "kind": "order",
+  "topic": "Passiv-Ersatzformen",
+  "sentence": "",
+  "answer": "Das Fenster lässt sich nicht öffnen.",
+  "explanation": {
+   "es": "sich lassen + infinitivo al final.",
+   "de": "sich lassen + Infinitiv am Ende.",
+   "en": "sich lassen + infinitive at the end."
+  },
+  "translation": {
+   "es": "La ventana no se puede abrir.",
+   "en": "The window won't open."
+  },
+  "options": [
+   "sich",
+   "Das Fenster",
+   "nicht",
+   "lässt",
+   "öffnen"
+  ]
+ },
+ {
+  "id": "c1-1fb8c6d6c1f7",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Wir müssen bald eine Entscheidung ___.",
+  "answer": "treffen",
+  "explanation": {
+   "es": "eine Entscheidung treffen = tomar una decisión.",
+   "de": "eine Entscheidung treffen = entscheiden.",
+   "en": "eine Entscheidung treffen = to make a decision."
+  },
+  "translation": {
+   "es": "Pronto tenemos que tomar una decisión.",
+   "en": "We have to make a decision soon."
+  },
+  "options": [
+   "treffen",
+   "machen",
+   "tun"
+  ]
+ },
+ {
+  "id": "c1-9481c7027e3b",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Die Firma stellt den Mitarbeitern Laptops zur ___.",
+  "answer": "Verfügung",
+  "explanation": {
+   "es": "zur Verfügung stellen = poner a disposición.",
+   "de": "zur Verfügung stellen = geben, bereitstellen.",
+   "en": "zur Verfügung stellen = to provide."
+  },
+  "translation": {
+   "es": "La empresa pone laptops a disposición de los empleados.",
+   "en": "The company provides laptops for its staff."
+  },
+  "options": [
+   "Verfügung",
+   "Verwendung",
+   "Hilfe"
+  ]
+ },
+ {
+  "id": "c1-8f10d2f23a43",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Das Thema wird morgen zur Sprache ___.",
+  "answer": "kommen",
+  "explanation": {
+   "es": "zur Sprache kommen = mencionarse, tratarse.",
+   "de": "zur Sprache kommen = besprochen werden.",
+   "en": "zur Sprache kommen = to be discussed."
+  },
+  "translation": {
+   "es": "El tema se tratará mañana.",
+   "en": "The topic will come up tomorrow."
+  },
+  "options": [
+   "kommen",
+   "gehen",
+   "stehen"
+  ]
+ },
+ {
+  "id": "c1-12af6d595521",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Er hat großen Einfluss auf die Entscheidung ___.",
+  "answer": "genommen",
+  "explanation": {
+   "es": "Einfluss nehmen auf = influir en.",
+   "de": "Einfluss nehmen auf = beeinflussen.",
+   "en": "Einfluss nehmen auf = to influence."
+  },
+  "translation": {
+   "es": "Él influyó mucho en la decisión.",
+   "en": "He had a big influence on the decision."
+  },
+  "options": [
+   "genommen",
+   "gemacht",
+   "gegeben"
+  ]
+ },
+ {
+  "id": "c1-6c7990bdc35e",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Der Plan wurde endlich in die Tat ___.",
+  "answer": "umgesetzt",
+  "explanation": {
+   "es": "in die Tat umsetzen = llevar a cabo.",
+   "de": "in die Tat umsetzen = realisieren.",
+   "en": "in die Tat umsetzen = to put into practice."
+  },
+  "translation": {
+   "es": "El plan por fin se llevó a cabo.",
+   "en": "The plan was finally put into action."
+  },
+  "options": [
+   "umgesetzt",
+   "gestellt",
+   "gebracht"
+  ]
+ },
+ {
+  "id": "c1-59eb25345817",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Können Sie bitte zu dem Vorwurf Stellung ___?",
+  "answer": "nehmen",
+  "explanation": {
+   "es": "Stellung nehmen = opinar, pronunciarse.",
+   "de": "Stellung nehmen = sich äußern.",
+   "en": "Stellung nehmen = to comment on."
+  },
+  "translation": {
+   "es": "¿Puede pronunciarse sobre la acusación?",
+   "en": "Could you please comment on the accusation?"
+  },
+  "options": [
+   "nehmen",
+   "geben",
+   "machen"
+  ]
+ },
+ {
+  "id": "c1-31cacd777d95",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Die Maschine wird nächste Woche in Betrieb ___.",
+  "answer": "genommen",
+  "explanation": {
+   "es": "in Betrieb nehmen = poner en funcionamiento.",
+   "de": "in Betrieb nehmen = starten.",
+   "en": "in Betrieb nehmen = to put into operation."
+  },
+  "translation": {
+   "es": "La máquina se pondrá en marcha la próxima semana.",
+   "en": "The machine will be put into operation next week."
+  },
+  "options": [
+   "genommen",
+   "gesetzt",
+   "gestellt"
+  ]
+ },
+ {
+  "id": "c1-6c7b07ec9867",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Die Regierung hat neue Maßnahmen in Kraft ___.",
+  "answer": "gesetzt",
+  "explanation": {
+   "es": "in Kraft setzen = poner en vigor.",
+   "de": "in Kraft setzen = gültig machen.",
+   "en": "in Kraft setzen = to put into force."
+  },
+  "translation": {
+   "es": "El gobierno puso en vigor nuevas medidas.",
+   "en": "The government has put new measures into force."
+  },
+  "options": [
+   "gesetzt",
+   "gestellt",
+   "genommen"
+  ]
+ },
+ {
+  "id": "c1-3522ede61f2c",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Wir haben das Problem in ___ genommen.",
+  "answer": "Angriff",
+  "explanation": {
+   "es": "in Angriff nehmen = abordar.",
+   "de": "in Angriff nehmen = beginnen, anpacken.",
+   "en": "in Angriff nehmen = to tackle."
+  },
+  "translation": {
+   "es": "Abordamos el problema.",
+   "en": "We have tackled the problem."
+  },
+  "options": [
+   "Angriff",
+   "Arbeit",
+   "Hand"
+  ]
+ },
+ {
+  "id": "c1-961b8f34c02e",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Der Vorschlag stieß auf große ___.",
+  "answer": "Kritik",
+  "explanation": {
+   "es": "auf Kritik stoßen = recibir críticas (también: auf Zustimmung stoßen).",
+   "de": "auf Kritik stoßen = kritisiert werden.",
+   "en": "auf Kritik stoßen = to meet with criticism."
+  },
+  "translation": {
+   "es": "La propuesta recibió muchas críticas.",
+   "en": "The proposal met with a lot of criticism."
+  },
+  "options": [
+   "Kritik",
+   "Zustimmung",
+   "Frage"
+  ],
+  "alternatives": [
+   "Zustimmung"
+  ]
+ },
+ {
+  "id": "c1-9779b1223ac7",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Bitte nehmen Sie Rücksicht ___ die Nachbarn.",
+  "answer": "auf",
+  "explanation": {
+   "es": "Rücksicht nehmen auf + acusativo = tener consideración con.",
+   "de": "Rücksicht nehmen auf + Akkusativ.",
+   "en": "Rücksicht nehmen auf + accusative = to be considerate of."
+  },
+  "translation": {
+   "es": "Por favor, tenga consideración con los vecinos.",
+   "en": "Please be considerate of the neighbours."
+  },
+  "options": [
+   "auf",
+   "an",
+   "für"
+  ]
+ },
+ {
+  "id": "c1-ed7e37880d8c",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Der Gutachter hat das Gebäude in ___ genommen.",
+  "answer": "Augenschein",
+  "explanation": {
+   "es": "in Augenschein nehmen = examinar de cerca.",
+   "de": "in Augenschein nehmen = genau ansehen.",
+   "en": "in Augenschein nehmen = to inspect."
+  },
+  "translation": {
+   "es": "El perito examinó el edificio de cerca.",
+   "en": "The surveyor inspected the building closely."
+  },
+  "options": [
+   "Untersuchung",
+   "Betracht",
+   "Augenschein"
+  ]
+ },
+ {
+  "id": "c1-158054dec938",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Wir verschieben das Treffen, ___ alle zustimmen.",
+  "answer": "sofern",
+  "explanation": {
+   "es": "sofern = siempre que, en caso de que.",
+   "de": "sofern = falls, unter der Bedingung.",
+   "en": "sofern = provided that."
+  },
+  "translation": {
+   "es": "Posponemos la reunión siempre que todos estén de acuerdo.",
+   "en": "We'll postpone the meeting provided everyone agrees."
+  },
+  "options": [
+   "sofern",
+   "sodass",
+   "obwohl"
+  ]
+ },
+ {
+  "id": "c1-20e49ca8bf26",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Ich bleibe heute zu Hause, ___ es mir nicht gut geht.",
+  "answer": "zumal",
+  "explanation": {
+   "es": "zumal = sobre todo porque (razón adicional).",
+   "de": "zumal = besonders weil.",
+   "en": "zumal = especially since."
+  },
+  "translation": {
+   "es": "Hoy me quedo en casa, sobre todo porque no me siento bien.",
+   "en": "I'm staying home today, especially since I'm not feeling well."
+  },
+  "options": [
+   "zumal",
+   "sodass",
+   "sofern"
+  ]
+ },
+ {
+  "id": "c1-d7c433eda3c5",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Er hat recht, ___ die Zahlen stimmen.",
+  "answer": "insofern als",
+  "explanation": {
+   "es": "insofern als = en la medida en que.",
+   "de": "insofern als = in dem Maße, wie.",
+   "en": "insofern als = insofar as."
+  },
+  "translation": {
+   "es": "Tiene razón en la medida en que las cifras son correctas.",
+   "en": "He is right insofar as the figures are correct."
+  },
+  "options": [
+   "insofern als",
+   "sodass",
+   "obgleich"
+  ]
+ },
+ {
+  "id": "c1-38ec4e58a089",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Sie lernt fleißig, ___ sie die Prüfung besteht.",
+  "answer": "damit",
+  "explanation": {
+   "es": "damit = para que (finalidad).",
+   "de": "damit = Zweck.",
+   "en": "damit = so that (purpose)."
+  },
+  "translation": {
+   "es": "Estudia mucho para aprobar el examen.",
+   "en": "She studies hard so that she passes the exam."
+  },
+  "options": [
+   "damit",
+   "sodass",
+   "indem"
+  ]
+ },
+ {
+  "id": "c1-5bbc659c6b95",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "___ er viel arbeitet, verdient er wenig.",
+  "answer": "Obgleich",
+  "explanation": {
+   "es": "obgleich = aunque (más formal que obwohl).",
+   "de": "obgleich = obwohl (gehoben).",
+   "en": "obgleich = although (formal)."
+  },
+  "translation": {
+   "es": "Aunque trabaja mucho, gana poco.",
+   "en": "Although he works a lot, he earns little."
+  },
+  "options": [
+   "Obgleich",
+   "Sofern",
+   "Zumal"
+  ],
+  "alternatives": [
+   "Obwohl"
+  ]
+ },
+ {
+  "id": "c1-a2625288771c",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Je länger ich in Berlin lebe, ___ besser gefällt es mir.",
+  "answer": "desto",
+  "explanation": {
+   "es": "je … desto (umso) = cuanto más … más.",
+   "de": "je … desto/umso.",
+   "en": "je … desto = the more … the more."
+  },
+  "translation": {
+   "es": "Cuanto más tiempo vivo en Berlín, más me gusta.",
+   "en": "The longer I live in Berlin, the more I like it."
+  },
+  "options": [
+   "desto",
+   "als",
+   "so"
+  ],
+  "alternatives": [
+   "umso"
+  ]
+ },
+ {
+  "id": "c1-a95f0e42a194",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Er erreichte das Ziel, ___ er jeden Tag trainierte.",
+  "answer": "indem",
+  "explanation": {
+   "es": "indem = mediante (cómo se logra algo).",
+   "de": "indem = auf diese Weise.",
+   "en": "indem = by (doing)."
+  },
+  "translation": {
+   "es": "Alcanzó la meta entrenando cada día.",
+   "en": "He reached the goal by training every day."
+  },
+  "options": [
+   "indem",
+   "sodass",
+   "damit"
+  ]
+ },
+ {
+  "id": "c1-10cb5415744f",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Es regnete stark, ___ das Spiel abgesagt wurde.",
+  "answer": "sodass",
+  "explanation": {
+   "es": "sodass = de modo que (consecuencia).",
+   "de": "sodass = Folge.",
+   "en": "sodass = so that (result)."
+  },
+  "translation": {
+   "es": "Llovió tanto que se canceló el partido.",
+   "en": "It rained so heavily that the match was cancelled."
+  },
+  "options": [
+   "sodass",
+   "damit",
+   "indem"
+  ]
+ },
+ {
+  "id": "c1-6e1747a67181",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Das Angebot ist günstig, ___ es hat einen Haken.",
+  "answer": "allerdings",
+  "explanation": {
+   "es": "allerdings = sin embargo, aunque.",
+   "de": "allerdings = jedoch.",
+   "en": "allerdings = however."
+  },
+  "translation": {
+   "es": "La oferta es barata; sin embargo, tiene una trampa.",
+   "en": "The offer is cheap; however, there's a catch."
+  },
+  "options": [
+   "allerdings",
+   "zwar",
+   "daher"
+  ]
+ },
+ {
+  "id": "c1-c11a12bd2a9c",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Die Lage ist ernst, ___ kein Grund zur Panik.",
+  "answer": "jedoch",
+  "explanation": {
+   "es": "jedoch = sin embargo (contraste).",
+   "de": "jedoch = aber (gehoben).",
+   "en": "jedoch = however."
+  },
+  "translation": {
+   "es": "La situación es seria, pero no hay motivo de pánico.",
+   "en": "The situation is serious, but there's no reason to panic."
+  },
+  "options": [
+   "jedoch",
+   "deshalb",
+   "sodass"
+  ]
+ },
+ {
+  "id": "c1-efb358d011c3",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Konnektoren",
+  "sentence": "Wir fahren morgen, es ___ denn, es schneit.",
+  "answer": "sei",
+  "explanation": {
+   "es": "es sei denn = a menos que.",
+   "de": "es sei denn = außer wenn.",
+   "en": "es sei denn = unless."
+  },
+  "translation": {
+   "es": "Viajamos mañana, a menos que nieve.",
+   "en": "We're leaving tomorrow unless it snows."
+  },
+  "options": [
+   "sei",
+   "wäre",
+   "ist"
+  ]
+ },
+ {
+  "id": "c1-f6011b1b2a99",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Gehobene Präpositionen",
+  "sentence": "___ der hohen Nachfrage wurde die Produktion erhöht.",
+  "answer": "Angesichts",
+  "explanation": {
+   "es": "angesichts + genitivo = ante, en vista de.",
+   "de": "angesichts + Genitiv = wegen, im Hinblick auf.",
+   "en": "angesichts + genitive = in view of."
+  },
+  "translation": {
+   "es": "Ante la alta demanda se aumentó la producción.",
+   "en": "In view of the high demand, production was increased."
+  },
+  "options": [
+   "Angesichts",
+   "Ungeachtet",
+   "Mangels"
+  ],
+  "alternatives": [
+   "Aufgrund"
+  ]
+ },
+ {
+  "id": "c1-34e82cdf2db5",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Gehobene Präpositionen",
+  "sentence": "___ der Kosten gibt es noch Fragen.",
+  "answer": "Hinsichtlich",
+  "explanation": {
+   "es": "hinsichtlich + genitivo = en cuanto a.",
+   "de": "hinsichtlich + Genitiv = was … betrifft.",
+   "en": "hinsichtlich + genitive = regarding."
+  },
+  "translation": {
+   "es": "En cuanto a los costos, aún hay preguntas.",
+   "en": "There are still questions regarding the costs."
+  },
+  "options": [
+   "Hinsichtlich",
+   "Mangels",
+   "Infolge"
+  ],
+  "alternatives": [
+   "Bezüglich"
+  ]
+ },
+ {
+  "id": "c1-c98d475f61c9",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Gehobene Präpositionen",
+  "sentence": "___ Beweisen wurde der Mann freigelassen.",
+  "answer": "Mangels",
+  "explanation": {
+   "es": "mangels = por falta de.",
+   "de": "mangels = weil … fehlt.",
+   "en": "mangels = for lack of."
+  },
+  "translation": {
+   "es": "Por falta de pruebas, el hombre fue liberado.",
+   "en": "For lack of evidence, the man was released."
+  },
+  "options": [
+   "Mangels",
+   "Angesichts",
+   "Zwecks"
+  ]
+ },
+ {
+  "id": "c1-463fb89e9df7",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Gehobene Präpositionen",
+  "sentence": "___ aller Warnungen fuhr er weiter.",
+  "answer": "Ungeachtet",
+  "explanation": {
+   "es": "ungeachtet + genitivo = sin hacer caso de.",
+   "de": "ungeachtet + Genitiv = trotz.",
+   "en": "ungeachtet + genitive = regardless of."
+  },
+  "translation": {
+   "es": "Sin hacer caso a las advertencias, siguió manejando.",
+   "en": "Regardless of all warnings, he drove on."
+  },
+  "options": [
+   "Ungeachtet",
+   "Infolge",
+   "Zwecks"
+  ]
+ },
+ {
+  "id": "c1-5c239d401ebc",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Gehobene Präpositionen",
+  "sentence": "___ des Unfalls war die Straße gesperrt.",
+  "answer": "Infolge",
+  "explanation": {
+   "es": "infolge + genitivo = a consecuencia de.",
+   "de": "infolge + Genitiv = als Folge von.",
+   "en": "infolge + genitive = as a result of."
+  },
+  "translation": {
+   "es": "A consecuencia del accidente, la calle estaba cerrada.",
+   "en": "As a result of the accident, the road was closed."
+  },
+  "options": [
+   "Infolge",
+   "Zwecks",
+   "Mangels"
+  ],
+  "alternatives": [
+   "Aufgrund",
+   "Wegen"
+  ]
+ },
+ {
+  "id": "c1-32d0c27de2fd",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Gehobene Präpositionen",
+  "sentence": "Sie kam ___ einer Besprechung nach München.",
+  "answer": "zwecks",
+  "explanation": {
+   "es": "zwecks + genitivo = con el fin de (burocrático).",
+   "de": "zwecks + Genitiv = zum Zweck.",
+   "en": "zwecks + genitive = for the purpose of."
+  },
+  "translation": {
+   "es": "Vino a Múnich con motivo de una reunión.",
+   "en": "She came to Munich for a meeting."
+  },
+  "options": [
+   "zwecks",
+   "mangels",
+   "angesichts"
+  ]
+ },
+ {
+  "id": "c1-49337c832bb7",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Gehobene Präpositionen",
+  "sentence": "___ seiner Erfahrung bekam er die Stelle.",
+  "answer": "Aufgrund",
+  "explanation": {
+   "es": "aufgrund + genitivo = debido a.",
+   "de": "aufgrund + Genitiv = wegen.",
+   "en": "aufgrund + genitive = due to."
+  },
+  "translation": {
+   "es": "Debido a su experiencia obtuvo el puesto.",
+   "en": "Because of his experience he got the job."
+  },
+  "options": [
+   "Aufgrund",
+   "Mangels",
+   "Ungeachtet"
+  ],
+  "alternatives": [
+   "Dank",
+   "Wegen"
+  ]
+ },
+ {
+  "id": "c1-a3f35a0d06d0",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Gehobene Präpositionen",
+  "sentence": "Das Museum liegt ___ des Stadtzentrums.",
+  "answer": "außerhalb",
+  "explanation": {
+   "es": "außerhalb + genitivo = fuera de.",
+   "de": "außerhalb + Genitiv.",
+   "en": "außerhalb + genitive = outside."
+  },
+  "translation": {
+   "es": "El museo está fuera del centro.",
+   "en": "The museum is outside the city centre."
+  },
+  "options": [
+   "außerhalb",
+   "mangels",
+   "zwecks"
+  ]
+ },
+ {
+  "id": "c1-400d81f3bd1b",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Gehobene Präpositionen",
+  "sentence": "___ des Projekts arbeiten zehn Personen.",
+  "answer": "Innerhalb",
+  "explanation": {
+   "es": "innerhalb + genitivo = dentro de.",
+   "de": "innerhalb + Genitiv.",
+   "en": "innerhalb + genitive = within."
+  },
+  "translation": {
+   "es": "Dentro del proyecto trabajan diez personas.",
+   "en": "Ten people are working within the project."
+  },
+  "options": [
+   "Innerhalb",
+   "Außerhalb",
+   "Oberhalb"
+  ]
+ },
+ {
+  "id": "c1-57e28513b7f3",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Gehobene Präpositionen",
+  "sentence": "___ der neuen Regeln müssen alle Masken tragen.",
+  "answer": "Gemäß",
+  "explanation": {
+   "es": "gemäß = conforme a.",
+   "de": "gemäß = entsprechend.",
+   "en": "gemäß = according to."
+  },
+  "translation": {
+   "es": "Conforme a las nuevas reglas, todos deben usar cubrebocas.",
+   "en": "According to the new rules, everyone has to wear masks."
+  },
+  "options": [
+   "Gemäß",
+   "Mangels",
+   "Infolge"
+  ],
+  "alternatives": [
+   "Laut"
+  ]
+ },
+ {
+  "id": "c1-3ff5404097cd",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Die Firma will 300 Mitarbeiter ___.",
+  "answer": "entlassen",
+  "explanation": {
+   "es": "entlassen = despedir.",
+   "de": "entlassen = kündigen.",
+   "en": "entlassen = to dismiss."
+  },
+  "translation": {
+   "es": "La empresa quiere despedir a 300 empleados.",
+   "en": "The company wants to lay off 300 employees."
+  },
+  "options": [
+   "entlassen",
+   "verlassen",
+   "belassen"
+  ]
+ },
+ {
+  "id": "c1-aaea967c1ab5",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Wir müssen den Termin leider ___.",
+  "answer": "verschieben",
+  "explanation": {
+   "es": "verschieben = posponer.",
+   "de": "verschieben = auf später legen.",
+   "en": "verschieben = to postpone."
+  },
+  "translation": {
+   "es": "Lamentablemente tenemos que posponer la cita.",
+   "en": "Unfortunately we have to postpone the appointment."
+  },
+  "options": [
+   "verschieben",
+   "beschieben",
+   "entschieben"
+  ]
+ },
+ {
+  "id": "c1-0d45ae8159f8",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Er hat sich bei ihr für die Verspätung ___.",
+  "answer": "entschuldigt",
+  "explanation": {
+   "es": "sich entschuldigen = disculparse.",
+   "de": "sich entschuldigen = um Verzeihung bitten.",
+   "en": "sich entschuldigen = to apologise."
+  },
+  "translation": {
+   "es": "Se disculpó con ella por el retraso.",
+   "en": "He apologised to her for being late."
+  },
+  "options": [
+   "entschuldigt",
+   "beschuldigt",
+   "verschuldet"
+  ]
+ },
+ {
+  "id": "c1-a08770f002ed",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Man hat ihn des Diebstahls ___.",
+  "answer": "beschuldigt",
+  "explanation": {
+   "es": "beschuldigen + genitivo = acusar de.",
+   "de": "beschuldigen = vorwerfen.",
+   "en": "beschuldigen = to accuse."
+  },
+  "translation": {
+   "es": "Lo acusaron de robo.",
+   "en": "He was accused of theft."
+  },
+  "options": [
+   "beschuldigt",
+   "entschuldigt",
+   "verschuldet"
+  ]
+ },
+ {
+  "id": "c1-1c64a3ace562",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Das Gerät ist leider ___. Wir brauchen ein neues.",
+  "answer": "unbrauchbar",
+  "explanation": {
+   "es": "un- + -bar = no se puede usar.",
+   "de": "unbrauchbar = man kann es nicht benutzen.",
+   "en": "unbrauchbar = unusable."
+  },
+  "translation": {
+   "es": "Lamentablemente el aparato no sirve. Necesitamos uno nuevo.",
+   "en": "The device is unusable. We need a new one."
+  },
+  "options": [
+   "unbrauchbar",
+   "missbraucht",
+   "verbraucht"
+  ]
+ },
+ {
+  "id": "c1-30169c68a664",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Das war ein ___ – ich wollte dich nicht kränken.",
+  "answer": "Missverständnis",
+  "explanation": {
+   "es": "miss- = mal: Missverständnis = malentendido.",
+   "de": "miss- = falsch.",
+   "en": "miss- = wrongly: misunderstanding."
+  },
+  "translation": {
+   "es": "Fue un malentendido; no quería ofenderte.",
+   "en": "That was a misunderstanding – I didn't mean to hurt you."
+  },
+  "options": [
+   "Missverständnis",
+   "Unverständnis",
+   "Verständnis"
+  ]
+ },
+ {
+  "id": "c1-aa7ca0039346",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Die Preise sind ___ gestiegen.",
+  "answer": "erheblich",
+  "explanation": {
+   "es": "erheblich = considerablemente.",
+   "de": "erheblich = deutlich.",
+   "en": "erheblich = considerably."
+  },
+  "translation": {
+   "es": "Los precios han subido considerablemente.",
+   "en": "Prices have risen considerably."
+  },
+  "options": [
+   "erheblich",
+   "erhebend",
+   "erhoben"
+  ]
+ },
+ {
+  "id": "c1-9d26b1996c4c",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Bitte ___ Sie das Formular vollständig.",
+  "answer": "ausfüllen",
+  "explanation": {
+   "es": "ein Formular ausfüllen = llenar un formulario.",
+   "de": "ein Formular ausfüllen.",
+   "en": "ein Formular ausfüllen = fill in a form."
+  },
+  "translation": {
+   "es": "Por favor, llene el formulario completo.",
+   "en": "Please fill in the form completely."
+  },
+  "options": [
+   "ausfüllen",
+   "erfüllen",
+   "befüllen"
+  ]
+ },
+ {
+  "id": "c1-6a301f558214",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Sie hat sich ihren Traum endlich ___.",
+  "answer": "erfüllt",
+  "explanation": {
+   "es": "sich einen Traum erfüllen = cumplir un sueño.",
+   "de": "sich einen Traum erfüllen.",
+   "en": "to fulfil a dream."
+  },
+  "translation": {
+   "es": "Por fin cumplió su sueño.",
+   "en": "She finally fulfilled her dream."
+  },
+  "options": [
+   "erfüllt",
+   "ausgefüllt",
+   "befüllt"
+  ]
+ },
+ {
+  "id": "c1-b23d00eb5160",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Kollokationen",
+  "sentence": "Die Regierung will die Arbeitslosigkeit ___.",
+  "answer": "bekämpfen",
+  "explanation": {
+   "es": "Arbeitslosigkeit bekämpfen = combatir el desempleo.",
+   "de": "Arbeitslosigkeit bekämpfen.",
+   "en": "to fight unemployment."
+  },
+  "translation": {
+   "es": "El gobierno quiere combatir el desempleo.",
+   "en": "The government wants to fight unemployment."
+  },
+  "options": [
+   "bekämpfen",
+   "bekriegen",
+   "beschädigen"
+  ]
+ },
+ {
+  "id": "c1-773b4e967998",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Kollokationen",
+  "sentence": "Bitte ___ Sie die Fristen ein.",
+  "answer": "halten",
+  "explanation": {
+   "es": "Fristen einhalten = cumplir los plazos.",
+   "de": "Fristen einhalten.",
+   "en": "to meet deadlines."
+  },
+  "translation": {
+   "es": "Por favor, cumpla con los plazos.",
+   "en": "Please meet the deadlines."
+  },
+  "options": [
+   "halten",
+   "stellen",
+   "setzen"
+  ]
+ },
+ {
+  "id": "c1-b22aa47755d7",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Kollokationen",
+  "sentence": "Er hat einen großen Fehler ___.",
+  "answer": "begangen",
+  "explanation": {
+   "es": "einen Fehler begehen (formal) / machen.",
+   "de": "einen Fehler begehen (gehoben) oder machen.",
+   "en": "to commit / make a mistake."
+  },
+  "translation": {
+   "es": "Cometió un gran error.",
+   "en": "He made a big mistake."
+  },
+  "options": [
+   "begangen",
+   "gemacht",
+   "getan"
+  ],
+  "alternatives": [
+   "gemacht"
+  ]
+ },
+ {
+  "id": "c1-10088fbd64f3",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Kollokationen",
+  "sentence": "Das Projekt hat hohe Kosten ___.",
+  "answer": "verursacht",
+  "explanation": {
+   "es": "Kosten verursachen = generar costos.",
+   "de": "Kosten verursachen.",
+   "en": "to cause costs."
+  },
+  "translation": {
+   "es": "El proyecto generó altos costos.",
+   "en": "The project caused high costs."
+  },
+  "options": [
+   "verursacht",
+   "bewirkt",
+   "gemacht"
+  ]
+ },
+ {
+  "id": "c1-ae13d626d880",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Kollokationen",
+  "sentence": "Wir müssen Rücksicht auf ältere Menschen ___.",
+  "answer": "nehmen",
+  "explanation": {
+   "es": "Rücksicht nehmen = tener consideración.",
+   "de": "Rücksicht nehmen.",
+   "en": "to show consideration."
+  },
+  "translation": {
+   "es": "Debemos tener consideración con las personas mayores.",
+   "en": "We must be considerate of older people."
+  },
+  "options": [
+   "nehmen",
+   "geben",
+   "haben"
+  ]
+ },
+ {
+  "id": "c1-60fad210892f",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Kollokationen",
+  "sentence": "Die Studie ___ zu überraschenden Ergebnissen.",
+  "answer": "kam",
+  "explanation": {
+   "es": "zu einem Ergebnis kommen = llegar a un resultado.",
+   "de": "zu einem Ergebnis kommen.",
+   "en": "to reach a result."
+  },
+  "translation": {
+   "es": "El estudio llegó a resultados sorprendentes.",
+   "en": "The study reached surprising results."
+  },
+  "options": [
+   "kam",
+   "machte",
+   "gab"
+  ]
+ },
+ {
+  "id": "c1-3734f67d4baa",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Kollokationen",
+  "sentence": "Er ___ einen Antrag auf Elterngeld.",
+  "answer": "stellte",
+  "explanation": {
+   "es": "einen Antrag stellen = presentar una solicitud.",
+   "de": "einen Antrag stellen.",
+   "en": "to submit an application."
+  },
+  "translation": {
+   "es": "Presentó una solicitud de subsidio parental.",
+   "en": "He applied for parental allowance."
+  },
+  "options": [
+   "stellte",
+   "machte",
+   "legte"
+  ]
+ },
+ {
+  "id": "c1-14b37fb619b5",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Kollokationen",
+  "sentence": "Die Firma ___ große Gewinne.",
+  "answer": "erzielte",
+  "explanation": {
+   "es": "Gewinne erzielen = obtener ganancias.",
+   "de": "Gewinne erzielen (gehoben).",
+   "en": "to achieve profits."
+  },
+  "translation": {
+   "es": "La empresa obtuvo grandes ganancias.",
+   "en": "The company made large profits."
+  },
+  "options": [
+   "erzielte",
+   "machte",
+   "gewann"
+  ],
+  "alternatives": [
+   "machte"
+  ]
+ },
+ {
+  "id": "c1-8ba0e9c343c7",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Kollokationen",
+  "sentence": "Wir sollten die Gelegenheit ___.",
+  "answer": "nutzen",
+  "explanation": {
+   "es": "die Gelegenheit nutzen/ergreifen = aprovechar la oportunidad.",
+   "de": "die Gelegenheit nutzen.",
+   "en": "to seize the opportunity."
+  },
+  "translation": {
+   "es": "Deberíamos aprovechar la oportunidad.",
+   "en": "We should seize the opportunity."
+  },
+  "options": [
+   "nutzen",
+   "nehmen",
+   "fassen"
+  ],
+  "alternatives": [
+   "ergreifen"
+  ]
+ },
+ {
+  "id": "c1-122a357144ec",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Kollokationen",
+  "sentence": "Die Ärztin ___ eine Diagnose.",
+  "answer": "stellte",
+  "explanation": {
+   "es": "eine Diagnose stellen = diagnosticar.",
+   "de": "eine Diagnose stellen.",
+   "en": "to make a diagnosis."
+  },
+  "translation": {
+   "es": "La médica hizo un diagnóstico.",
+   "en": "The doctor made a diagnosis."
+  },
+  "options": [
+   "stellte",
+   "machte",
+   "gab"
+  ]
+ },
+ {
+  "id": "c1-3e4f8b145cb8",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Verben mit Präpositionen",
+  "sentence": "Die Studie beruht ___ Daten aus zehn Ländern.",
+  "answer": "auf",
+  "explanation": {
+   "es": "beruhen auf + dativo = basarse en.",
+   "de": "beruhen auf + Dativ.",
+   "en": "beruhen auf = to be based on."
+  },
+  "translation": {
+   "es": "El estudio se basa en datos de diez países.",
+   "en": "The study is based on data from ten countries."
+  },
+  "options": [
+   "auf",
+   "an",
+   "in"
+  ]
+ },
+ {
+  "id": "c1-ef9185ebead6",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Verben mit Präpositionen",
+  "sentence": "Der Erfolg hängt ___ vielen Faktoren ab.",
+  "answer": "von",
+  "explanation": {
+   "es": "abhängen von = depender de.",
+   "de": "abhängen von + Dativ.",
+   "en": "abhängen von = to depend on."
+  },
+  "translation": {
+   "es": "El éxito depende de muchos factores.",
+   "en": "Success depends on many factors."
+  },
+  "options": [
+   "von",
+   "an",
+   "mit"
+  ]
+ },
+ {
+  "id": "c1-e19dd3f73138",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Verben mit Präpositionen",
+  "sentence": "Er verzichtet ___ Zucker.",
+  "answer": "auf",
+  "explanation": {
+   "es": "verzichten auf = renunciar a.",
+   "de": "verzichten auf + Akkusativ.",
+   "en": "verzichten auf = to do without."
+  },
+  "translation": {
+   "es": "Él renuncia al azúcar.",
+   "en": "He does without sugar."
+  },
+  "options": [
+   "auf",
+   "an",
+   "von"
+  ]
+ },
+ {
+  "id": "c1-144cdafdc2c5",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Verben mit Präpositionen",
+  "sentence": "Die Kosten belaufen sich ___ 5.000 Euro.",
+  "answer": "auf",
+  "explanation": {
+   "es": "sich belaufen auf = ascender a.",
+   "de": "sich belaufen auf + Akkusativ.",
+   "en": "to amount to."
+  },
+  "translation": {
+   "es": "Los costos ascienden a 5.000 euros.",
+   "en": "The costs amount to 5,000 euros."
+  },
+  "options": [
+   "auf",
+   "an",
+   "zu"
+  ]
+ },
+ {
+  "id": "c1-262d8e3ea627",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Verben mit Präpositionen",
+  "sentence": "Wir haben uns ___ den Vorschlag geeinigt.",
+  "answer": "auf",
+  "explanation": {
+   "es": "sich einigen auf = ponerse de acuerdo en.",
+   "de": "sich einigen auf + Akkusativ.",
+   "en": "to agree on."
+  },
+  "translation": {
+   "es": "Nos pusimos de acuerdo sobre la propuesta.",
+   "en": "We agreed on the proposal."
+  },
+  "options": [
+   "auf",
+   "über",
+   "mit"
+  ]
+ },
+ {
+  "id": "c1-088fac74c4d8",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Verben mit Präpositionen",
+  "sentence": "Das Buch handelt ___ einer Familie in Chiapas.",
+  "answer": "von",
+  "explanation": {
+   "es": "handeln von = tratar de.",
+   "de": "handeln von + Dativ.",
+   "en": "handeln von = to be about."
+  },
+  "translation": {
+   "es": "El libro trata de una familia en Chiapas.",
+   "en": "The book is about a family in Chiapas."
+  },
+  "options": [
+   "von",
+   "über",
+   "um"
+  ]
+ },
+ {
+  "id": "c1-7e7fdc9e61dd",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Verben mit Präpositionen",
+  "sentence": "Es handelt sich ___ ein Missverständnis.",
+  "answer": "um",
+  "explanation": {
+   "es": "es handelt sich um = se trata de.",
+   "de": "es handelt sich um + Akkusativ.",
+   "en": "it is a matter of."
+  },
+  "translation": {
+   "es": "Se trata de un malentendido.",
+   "en": "It's a misunderstanding."
+  },
+  "options": [
+   "um",
+   "von",
+   "über"
+  ]
+ },
+ {
+  "id": "c1-5801cf5464c4",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Verben mit Präpositionen",
+  "sentence": "Sie hat ___ der Konferenz teilgenommen.",
+  "answer": "an",
+  "explanation": {
+   "es": "teilnehmen an + dativo = participar en.",
+   "de": "teilnehmen an + Dativ.",
+   "en": "to take part in."
+  },
+  "translation": {
+   "es": "Participó en la conferencia.",
+   "en": "She took part in the conference."
+  },
+  "options": [
+   "an",
+   "bei",
+   "in"
+  ]
+ },
+ {
+  "id": "c1-9ecd0543fd98",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Verben mit Präpositionen",
+  "sentence": "Ich zweifle ___ seiner Ehrlichkeit.",
+  "answer": "an",
+  "explanation": {
+   "es": "zweifeln an + dativo = dudar de.",
+   "de": "zweifeln an + Dativ.",
+   "en": "to doubt."
+  },
+  "translation": {
+   "es": "Dudo de su honestidad.",
+   "en": "I doubt his honesty."
+  },
+  "options": [
+   "an",
+   "über",
+   "von"
+  ]
+ },
+ {
+  "id": "c1-2cd6b0653c68",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Verben mit Präpositionen",
+  "sentence": "Die Kommission besteht ___ zwölf Mitgliedern.",
+  "answer": "aus",
+  "explanation": {
+   "es": "bestehen aus = consistir en / estar compuesto de.",
+   "de": "bestehen aus + Dativ.",
+   "en": "to consist of."
+  },
+  "translation": {
+   "es": "La comisión está compuesta por doce miembros.",
+   "en": "The commission consists of twelve members."
+  },
+  "options": [
+   "aus",
+   "von",
+   "in"
+  ]
+ },
+ {
+  "id": "c1-279fd70db5ca",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Verben mit Präpositionen",
+  "sentence": "Er bestand ___ einer Entschuldigung.",
+  "answer": "auf",
+  "explanation": {
+   "es": "bestehen auf = insistir en.",
+   "de": "bestehen auf + Dativ = fordern.",
+   "en": "to insist on."
+  },
+  "translation": {
+   "es": "Insistió en recibir una disculpa.",
+   "en": "He insisted on an apology."
+  },
+  "options": [
+   "auf",
+   "aus",
+   "in"
+  ]
+ },
+ {
+  "id": "c1-537c4d7057d8",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Modalpartikeln",
+  "sentence": "Das ist ___ unglaublich!",
+  "answer": "ja",
+  "explanation": {
+   "es": "ja expresa sorpresa.",
+   "de": "ja drückt Erstaunen aus.",
+   "en": "ja expresses surprise."
+  },
+  "translation": {
+   "es": "¡Esto es increíble!",
+   "en": "That's incredible!"
+  },
+  "options": [
+   "ja",
+   "doch",
+   "mal"
+  ]
+ },
+ {
+  "id": "c1-499482edfc9b",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Modalpartikeln",
+  "sentence": "Ruf mich ___ an, wenn du Zeit hast.",
+  "answer": "mal",
+  "explanation": {
+   "es": "mal suaviza una petición.",
+   "de": "mal macht eine Bitte freundlicher.",
+   "en": "mal softens a request."
+  },
+  "translation": {
+   "es": "Llámame cuando tengas tiempo.",
+   "en": "Give me a call when you have time."
+  },
+  "options": [
+   "mal",
+   "ja",
+   "eben"
+  ]
+ },
+ {
+  "id": "c1-eb01b433b6ee",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Modalpartikeln",
+  "sentence": "Du weißt ___, dass ich keine Zeit habe!",
+  "answer": "doch",
+  "explanation": {
+   "es": "doch recuerda algo que el otro ya sabe.",
+   "de": "doch erinnert an Bekanntes.",
+   "en": "doch reminds someone of something known."
+  },
+  "translation": {
+   "es": "¡Ya sabes que no tengo tiempo!",
+   "en": "You know I don't have time!"
+  },
+  "options": [
+   "doch",
+   "mal",
+   "etwa"
+  ]
+ },
+ {
+  "id": "c1-da385b18cb8f",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Modalpartikeln",
+  "sentence": "Hast du ___ keinen Hunger? Das wundert mich.",
+  "answer": "etwa",
+  "explanation": {
+   "es": "etwa en preguntas: sorpresa, se esperaba lo contrario.",
+   "de": "etwa in Fragen: Erstaunen.",
+   "en": "etwa in questions: surprise."
+  },
+  "translation": {
+   "es": "¿Acaso no tienes hambre? Me extraña.",
+   "en": "Aren't you hungry? That surprises me."
+  },
+  "options": [
+   "etwa",
+   "mal",
+   "ja"
+  ]
+ },
+ {
+  "id": "c1-8997a3022fcc",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Modalpartikeln",
+  "sentence": "Das ist ___ so. Daran kann man nichts ändern.",
+  "answer": "eben",
+  "explanation": {
+   "es": "eben/halt = así es, resignación.",
+   "de": "eben/halt = so ist es nun mal.",
+   "en": "eben/halt = that's just how it is."
+  },
+  "translation": {
+   "es": "Así es. No se puede cambiar.",
+   "en": "That's just how it is. Nothing can be done."
+  },
+  "options": [
+   "eben",
+   "etwa",
+   "mal"
+  ],
+  "alternatives": [
+   "halt"
+  ]
+ },
+ {
+  "id": "c1-2c512ca12d10",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Modalpartikeln",
+  "sentence": "Wie heißt du ___?",
+  "answer": "denn",
+  "explanation": {
+   "es": "denn hace la pregunta más natural y amable.",
+   "de": "denn macht Fragen freundlicher.",
+   "en": "denn makes questions sound friendlier."
+  },
+  "translation": {
+   "es": "¿Y cómo te llamas?",
+   "en": "So what's your name?"
+  },
+  "options": [
+   "denn",
+   "doch",
+   "mal"
+  ]
+ },
+ {
+  "id": "c1-f1f9247d4a08",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Konditionalsätze",
+  "sentence": "___ du Hilfe brauchen, ruf mich an.",
+  "answer": "Solltest",
+  "explanation": {
+   "es": "Sollte + inicio de frase = si por casualidad.",
+   "de": "Sollte am Satzanfang = falls.",
+   "en": "Sollte at the start = should you."
+  },
+  "translation": {
+   "es": "Si llegas a necesitar ayuda, llámame.",
+   "en": "Should you need help, call me."
+  },
+  "options": [
+   "Solltest",
+   "Wenn",
+   "Würdest"
+  ]
+ },
+ {
+  "id": "c1-f97fc7ab794d",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Konditionalsätze",
+  "sentence": "___ ich das gewusst, wäre ich gekommen.",
+  "answer": "Hätte",
+  "explanation": {
+   "es": "Condicional sin wenn: el verbo va al principio.",
+   "de": "Ohne wenn: Verb an erster Stelle.",
+   "en": "Without wenn: the verb goes first."
+  },
+  "translation": {
+   "es": "Si lo hubiera sabido, habría venido.",
+   "en": "Had I known, I would have come."
+  },
+  "options": [
+   "Hätte",
+   "Wenn",
+   "Wäre"
+  ]
+ },
+ {
+  "id": "c1-143af7e809bf",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Konditionalsätze",
+  "sentence": "___ das Wetter schön, gehen wir wandern.",
+  "answer": "Ist",
+  "explanation": {
+   "es": "Condición con verbo en primera posición.",
+   "de": "Bedingung mit Verb auf Position 1.",
+   "en": "Condition with the verb in first position."
+  },
+  "translation": {
+   "es": "Si hace buen tiempo, vamos de excursión.",
+   "en": "If the weather is nice, we'll go hiking."
+  },
+  "options": [
+   "Ist",
+   "Wenn",
+   "Wird"
+  ]
+ },
+ {
+  "id": "c1-f3714267883f",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Konditionalsätze",
+  "sentence": "___ es morgen regnen, fällt das Fest aus.",
+  "answer": "Sollte",
+  "explanation": {
+   "es": "Sollte = en caso de que.",
+   "de": "Sollte = falls.",
+   "en": "Sollte = in case."
+  },
+  "translation": {
+   "es": "Si mañana llueve, se cancela la fiesta.",
+   "en": "Should it rain tomorrow, the party is off."
+  },
+  "options": [
+   "Sollte",
+   "Würde",
+   "Hätte"
+  ]
+ },
+ {
+  "id": "c1-fa88f0d066b3",
+  "level": "C1",
+  "kind": "choice",
+  "topic": "Konditionalsätze",
+  "sentence": "___ sie früher losgefahren, hätte sie den Zug erreicht.",
+  "answer": "Wäre",
+  "explanation": {
+   "es": "losfahren va con sein: wäre … losgefahren.",
+   "de": "losfahren mit sein: wäre.",
+   "en": "losfahren takes sein: wäre."
+  },
+  "translation": {
+   "es": "Si hubiera salido antes, habría alcanzado el tren.",
+   "en": "Had she left earlier, she would have caught the train."
+  },
+  "options": [
+   "Wäre",
+   "Hätte",
+   "Würde"
+  ]
+ },
+ {
+  "id": "c1-022460ed2c5b",
+  "level": "C1",
+  "kind": "order",
+  "topic": "Konditionalsätze",
+  "sentence": "",
+  "answer": "Hätten wir mehr Zeit gehabt, hätten wir das Museum besucht.",
+  "explanation": {
+   "es": "Condicional sin wenn: verbo al principio en ambas partes.",
+   "de": "Ohne wenn: Verb am Anfang.",
+   "en": "Without wenn: verb at the start."
+  },
+  "translation": {
+   "es": "Si hubiéramos tenido más tiempo, habríamos visitado el museo.",
+   "en": "Had we had more time, we would have visited the museum."
+  },
+  "options": [
+   "hätten wir",
+   "das Museum",
+   "Hätten wir",
+   "besucht.",
+   "mehr Zeit",
+   "gehabt,"
+  ]
+ }
+]
