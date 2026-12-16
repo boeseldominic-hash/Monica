@@ -6,7 +6,7 @@
 export type LegalDoc = { title: string; updated: string; intro: string; sections: { h: string; p: string[] }[] };
 type Loc = "es" | "de" | "en";
 
-const RESPONSABLE = "[Nombre completo de Monica], [domicilio], boeseldominic@outlook.de";
+const RESPONSABLE = "Karla Monica Perez Cruz, Tlaxcala, Tlaxcala, México, boeseldominic@outlook.de";
 
 export const privacy: Record<Loc, LegalDoc> = {
   es: {
