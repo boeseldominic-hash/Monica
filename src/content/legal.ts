@@ -6,7 +6,7 @@
 export type LegalDoc = { title: string; updated: string; intro: string; sections: { h: string; p: string[] }[] };
 type Loc = "es" | "de" | "en";
 
-const RESPONSABLE = "[Nombre completo de Monica], [domicilio], [correo de contacto]";
+const RESPONSABLE = "[Nombre completo de Monica], [domicilio], boeseldominic@outlook.de";
 
 export const privacy: Record<Loc, LegalDoc> = {
   es: {
@@ -30,7 +30,7 @@ export const privacy: Record<Loc, LegalDoc> = {
         h: "Finalidades",
         p: [
           "Finalidades necesarias: crear y administrar tu cuenta, agendar y dar clases por Google Meet, cobrar clases y suscripciones, darte acceso a la plataforma de ejercicios y guardar tu progreso, y enviarte avisos sobre tus clases y pagos.",
-          "Finalidades adicionales: enviarte novedades y ofertas. Puedes negarte en cualquier momento escribiendo a [correo de contacto] o con el enlace de cada correo.",
+          "Finalidades adicionales: enviarte novedades y ofertas. Puedes negarte en cualquier momento escribiendo a boeseldominic@outlook.de o con el enlace de cada correo.",
         ],
       },
       {
@@ -43,7 +43,7 @@ export const privacy: Record<Loc, LegalDoc> = {
       {
         h: "Tus derechos ARCO",
         p: [
-          "Puedes acceder a tus datos, rectificarlos, cancelarlos u oponerte a su uso, así como revocar tu consentimiento. Escribe a [correo de contacto] con tu nombre, el derecho que quieres ejercer y una copia de una identificación. Te respondemos en un máximo de 20 días hábiles.",
+          "Puedes acceder a tus datos, rectificarlos, cancelarlos u oponerte a su uso, así como revocar tu consentimiento. Escribe a boeseldominic@outlook.de con tu nombre, el derecho que quieres ejercer y una copia de una identificación. Te respondemos en un máximo de 20 días hábiles.",
         ],
       },
       {
@@ -77,7 +77,7 @@ export const privacy: Record<Loc, LegalDoc> = {
         h: "Zwecke",
         p: [
           "Notwendige Zwecke: dein Konto anlegen und verwalten, Stunden per Google Meet planen und geben, Stunden und Abos abrechnen, dir Zugang zur Übungsplattform geben und deinen Fortschritt speichern, dich über Stunden und Zahlungen informieren.",
-          "Zusätzliche Zwecke: Neuigkeiten und Angebote per E-Mail. Du kannst jederzeit widersprechen, per E-Mail an [Kontakt-E-Mail] oder über den Link in jeder E-Mail.",
+          "Zusätzliche Zwecke: Neuigkeiten und Angebote per E-Mail. Du kannst jederzeit widersprechen, per E-Mail an boeseldominic@outlook.de oder über den Link in jeder E-Mail.",
         ],
       },
       {
@@ -90,7 +90,7 @@ export const privacy: Record<Loc, LegalDoc> = {
       {
         h: "Deine Rechte (ARCO)",
         p: [
-          "Du kannst Auskunft verlangen, Daten berichtigen oder löschen lassen, der Nutzung widersprechen und deine Einwilligung widerrufen. Schreib an [Kontakt-E-Mail] mit deinem Namen, dem gewünschten Recht und einer Kopie eines Ausweises. Wir antworten innerhalb von höchstens 20 Werktagen.",
+          "Du kannst Auskunft verlangen, Daten berichtigen oder löschen lassen, der Nutzung widersprechen und deine Einwilligung widerrufen. Schreib an boeseldominic@outlook.de mit deinem Namen, dem gewünschten Recht und einer Kopie eines Ausweises. Wir antworten innerhalb von höchstens 20 Werktagen.",
         ],
       },
       { h: "Cookies", p: ["Wir nutzen nur notwendige Cookies, um dich angemeldet zu halten und deine Sprache zu speichern. Keine Werbe-Cookies."] },
@@ -118,7 +118,7 @@ export const privacy: Record<Loc, LegalDoc> = {
         h: "Purposes",
         p: [
           "Necessary purposes: creating and managing your account, scheduling and teaching lessons on Google Meet, charging for lessons and subscriptions, giving you access to the practice platform and saving your progress, and notifying you about lessons and payments.",
-          "Additional purposes: news and offers by email. You can opt out at any time by writing to [contact email] or using the link in each email.",
+          "Additional purposes: news and offers by email. You can opt out at any time by writing to boeseldominic@outlook.de or using the link in each email.",
         ],
       },
       {
@@ -131,7 +131,7 @@ export const privacy: Record<Loc, LegalDoc> = {
       {
         h: "Your ARCO rights",
         p: [
-          "You can access, rectify or delete your data, object to its use and withdraw your consent. Write to [contact email] with your name, the right you want to exercise and a copy of an ID. We reply within 20 business days at most.",
+          "You can access, rectify or delete your data, object to its use and withdraw your consent. Write to boeseldominic@outlook.de with your name, the right you want to exercise and a copy of an ID. We reply within 20 business days at most.",
         ],
       },
       { h: "Cookies", p: ["We only use necessary cookies to keep you logged in and remember your language. No advertising cookies."] },
@@ -190,7 +190,7 @@ export const terms: Record<Loc, LegalDoc> = {
         h: "Ley aplicable",
         p: ["Estos términos se rigen por las leyes de México. Para cualquier controversia son competentes los tribunales de Tlaxcala, Tlaxcala."],
       },
-      { h: "Contacto", p: ["Para dudas o quejas escribe a [correo de contacto]."] },
+      { h: "Contacto", p: ["Para dudas o quejas escribe a boeseldominic@outlook.de."] },
     ],
   },
   de: {
@@ -225,7 +225,7 @@ export const terms: Record<Loc, LegalDoc> = {
       { h: "Erstattungen", p: ["Nicht genutzte Stunden eines Pakets werden auf Wunsch innerhalb von 14 Tagen nach dem Kauf erstattet. Bereits begonnene Abo-Zeiträume werden nicht erstattet."] },
       { h: "Nutzung der Plattform", p: ["Dein Konto ist persönlich. Materialien und Übungen sind für dein Lernen bestimmt und dürfen nicht kopiert oder verkauft werden."] },
       { h: "Anwendbares Recht", p: ["Es gilt mexikanisches Recht. Zuständig sind die Gerichte in Tlaxcala, Tlaxcala."] },
-      { h: "Kontakt", p: ["Bei Fragen oder Beschwerden schreib an [Kontakt-E-Mail]."] },
+      { h: "Kontakt", p: ["Bei Fragen oder Beschwerden schreib an boeseldominic@outlook.de."] },
     ],
   },
   en: {
@@ -260,7 +260,7 @@ export const terms: Record<Loc, LegalDoc> = {
       { h: "Refunds", p: ["Unused lessons from a package are refunded on request within 14 days of purchase. Subscription periods that have already started are not refunded."] },
       { h: "Use of the platform", p: ["Your account is personal. Materials and exercises are for your own learning and may not be copied or sold."] },
       { h: "Governing law", p: ["These terms are governed by the laws of Mexico. The courts of Tlaxcala, Tlaxcala have jurisdiction."] },
-      { h: "Contact", p: ["For questions or complaints write to [contact email]."] },
+      { h: "Contact", p: ["For questions or complaints write to boeseldominic@outlook.de."] },
     ],
   },
 };
