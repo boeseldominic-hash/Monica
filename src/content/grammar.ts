@@ -354,6 +354,218 @@ export const grammarTopics: GrammarTopic[] = [
       en: "It matches the Spanish conditional and imperfect subjunctive: “Wenn ich Zeit hätte” = “si tuviera tiempo”.",
     },
   },
+  {
+    slug: "nominalstil",
+    level: "C1",
+    title: { es: "Estilo nominal", de: "Nominalstil", en: "Nominal style" },
+    summary: {
+      es: "Cómo convertir oraciones en sustantivos, como en periódicos y textos académicos.",
+      de: "Aus Sätzen werden Nomen: typisch für Zeitungen und Fachtexte.",
+      en: "Turning clauses into nouns, as newspapers and academic texts do.",
+    },
+    rule: {
+      es: "En textos formales, los verbos se convierten en sustantivos (einführen → die Einführung) y las conjunciones en preposiciones: weil → wegen, wenn → bei, nachdem → nach, obwohl → trotz, um … zu → zu. El sujeto pasa a genitivo o a von.",
+      de: "In formellen Texten werden Verben zu Nomen (einführen → die Einführung) und Konjunktionen zu Präpositionen: weil → wegen, wenn → bei, nachdem → nach, obwohl → trotz, um … zu → zu. Das Subjekt wird zum Genitiv oder zu von.",
+      en: "In formal texts verbs become nouns (einführen → die Einführung) and conjunctions become prepositions: weil → wegen, wenn → bei, nachdem → nach, obwohl → trotz, um … zu → zu. The subject turns into a genitive or a von phrase.",
+    },
+    table: {
+      head: ["Verbalstil", "Nominalstil"],
+      rows: [
+        ["weil es [v:regnet]", "[v:wegen] [m:des] Regens"],
+        ["wenn man Sport [v:treibt]", "[v:beim] Sporttreiben"],
+        ["nachdem er [v:angekommen] war", "[v:nach] seiner Ankunft"],
+        ["obwohl es kalt [v:war]", "[v:trotz] [f:der] Kälte"],
+        ["um Geld zu [v:sparen]", "[v:zum] Geldsparen"],
+      ],
+    },
+    examples: [
+      { de: "Die [v:Einführung] der neuen Regeln dauerte zwei Jahre.", note: { es: "einführen → die Einführung (+ genitivo).", de: "einführen → die Einführung (+ Genitiv).", en: "einführen → die Einführung (+ genitive)." } },
+      { de: "[v:Nach] Abschluss des Studiums zog sie nach Wien.", note: { es: "= Nachdem sie das Studium abgeschlossen hatte, …", de: "= Nachdem sie das Studium abgeschlossen hatte, …", en: "= Nachdem sie das Studium abgeschlossen hatte, …" } },
+      { de: "[v:Wegen] der hohen Kosten wurde das Projekt gestoppt.", note: { es: "= Weil die Kosten hoch waren, …", de: "= Weil die Kosten hoch waren, …", en: "= Weil die Kosten hoch waren, …" } },
+      { de: "[v:Zur] Verbesserung der Aussprache übt er täglich.", note: { es: "= Um die Aussprache zu verbessern, …", de: "= Um die Aussprache zu verbessern, …", en: "= Um die Aussprache zu verbessern, …" } },
+    ],
+    tip: {
+      es: "El español también lo hace („la implementación de…“), pero el alemán mucho más. Al leer, vuelve a convertir el sustantivo en verbo y la frase se entiende de inmediato.",
+      de: "Auch das Spanische kennt das („la implementación de…“), aber das Deutsche viel häufiger. Beim Lesen hilft es, das Nomen zurück in ein Verb zu verwandeln.",
+      en: "Spanish does this too (“la implementación de…”), but German far more often. When reading, turn the noun back into a verb and the sentence becomes clear.",
+    },
+  },
+  {
+    slug: "partizipialattribute",
+    level: "C1",
+    title: { es: "Atributos con participio", de: "Partizipialattribute", en: "Participial attributes" },
+    summary: {
+      es: "Oraciones de relativo comprimidas delante del sustantivo.",
+      de: "Relativsätze, verdichtet vor dem Nomen.",
+      en: "Relative clauses compressed in front of the noun.",
+    },
+    rule: {
+      es: "En vez de una oración de relativo, el alemán formal pone un participio con sus complementos entre el artículo y el sustantivo. El Partizip I (-end) es activo y simultáneo; el Partizip II es pasivo o terminado. El participio lleva terminación de adjetivo.",
+      de: "Statt eines Relativsatzes setzt formelles Deutsch ein Partizip mit seinen Ergänzungen zwischen Artikel und Nomen. Partizip I (-end) ist aktiv und gleichzeitig, Partizip II passiv oder abgeschlossen. Das Partizip bekommt eine Adjektivendung.",
+      en: "Instead of a relative clause, formal German puts a participle and its additions between the article and the noun. Partizip I (-end) is active and simultaneous; Partizip II is passive or completed. The participle takes an adjective ending.",
+    },
+    table: {
+      head: ["Relativsatz", "Partizipialattribut"],
+      rows: [
+        ["das Kind, das [v:schläft]", "das [v:schlafende] Kind"],
+        ["der Brief, der gestern [v:geschrieben] wurde", "der gestern [v:geschriebene] Brief"],
+        ["die Preise, die ständig [v:steigen]", "die ständig [v:steigenden] Preise"],
+      ],
+    },
+    examples: [
+      { de: "Die [v:wachsende] Zahl der Studierenden ist ein Problem.", note: { es: "Partizip I: la cifra que crece.", de: "Partizip I: die Zahl, die wächst.", en: "Partizip I: the number that is growing." } },
+      { de: "Der von Monica [v:korrigierte] Text hat keine Fehler mehr.", note: { es: "Partizip II pasivo: el texto que Monica corrigió.", de: "Partizip II passiv: der Text, den Monica korrigiert hat.", en: "Passive Partizip II: the text Monica corrected." } },
+      { de: "Die im letzten Jahr [v:eröffnete] Bibliothek ist sehr beliebt.", note: { es: "Los complementos van antes del participio.", de: "Ergänzungen stehen vor dem Partizip.", en: "Additions go before the participle." } },
+      { de: "Das ist eine nicht zu [v:unterschätzende] Gefahr.", note: { es: "zu + Partizip I = que no se debe subestimar.", de: "zu + Partizip I = die man nicht unterschätzen darf.", en: "zu + Partizip I = that must not be underestimated." } },
+    ],
+    tip: {
+      es: "Lee del artículo directo al sustantivo („die … Bibliothek“) y luego lee el centro de atrás hacia adelante.",
+      de: "Lies vom Artikel direkt zum Nomen („die … Bibliothek“) und dann die Mitte von hinten nach vorn.",
+      en: "Read from the article straight to the noun (“die … Bibliothek”), then read the middle from back to front.",
+    },
+  },
+  {
+    slug: "konjunktiv-i",
+    level: "C1",
+    title: { es: "Konjunktiv I: estilo indirecto", de: "Konjunktiv I: indirekte Rede", en: "Konjunktiv I: reported speech" },
+    summary: {
+      es: "Así citan las noticias lo que alguien dijo.",
+      de: "So geben Nachrichten wieder, was jemand gesagt hat.",
+      en: "How the news reports what someone said.",
+    },
+    rule: {
+      es: "Se forma con la raíz del infinitivo + -e: er sage, er habe, er könne. sein es irregular: er sei. Si la forma es igual al indicativo (ich habe, wir haben, sie haben), se usa el Konjunktiv II (hätten) o würde + infinitivo.",
+      de: "Gebildet aus dem Infinitivstamm + -e: er sage, er habe, er könne. sein ist unregelmäßig: er sei. Ist die Form gleich wie der Indikativ (ich habe, wir haben, sie haben), nimmt man Konjunktiv II (hätten) oder würde + Infinitiv.",
+      en: "Formed from the infinitive stem + -e: er sage, er habe, er könne. sein is irregular: er sei. If the form matches the indicative (ich habe, wir haben, sie haben), use Konjunktiv II (hätten) or würde + infinitive.",
+    },
+    table: {
+      head: ["", "sein", "haben", "können", "sagen"],
+      rows: [
+        ["ich", "sei", "hätte", "könne", "würde sagen"],
+        ["er / sie / es", "[v:sei]", "[v:habe]", "[v:könne]", "[v:sage]"],
+        ["sie (Plural)", "seien", "hätten", "könnten", "würden sagen"],
+      ],
+    },
+    examples: [
+      { de: "Der Minister sagte, er [v:sei] mit dem Ergebnis zufrieden.", note: { es: "Dijo que estaba contento.", de: "Er sagte: „Ich bin zufrieden.“", en: "He said he was satisfied." } },
+      { de: "Laut Polizei [v:habe] es keine Verletzten gegeben.", note: { es: "La periodista no lo afirma: lo cita.", de: "Die Zeitung behauptet es nicht selbst, sie zitiert.", en: "The paper doesn't claim it; it quotes." } },
+      { de: "Sie erklärte, sie [v:könne] morgen nicht kommen.", note: { es: "können → sie könne.", de: "können → sie könne.", en: "können → sie könne." } },
+      { de: "Experten meinen, die Preise [v:würden] weiter [v:steigen].", note: { es: "„sie steigen“ es igual al indicativo: würde.", de: "„sie steigen“ wäre gleich wie Indikativ: würde.", en: "“sie steigen” matches the indicative: use würde." } },
+    ],
+    tip: {
+      es: "El Konjunktiv I marca distancia: no es un hecho, es lo que alguien dijo. Por eso lo verás sobre todo en la tercera persona y en las noticias.",
+      de: "Der Konjunktiv I zeigt Distanz: Es ist keine Tatsache, sondern eine Aussage. Deshalb siehst du ihn vor allem in der 3. Person und in Nachrichten.",
+      en: "Konjunktiv I signals distance: it's not a fact, it's what someone said. That's why you mainly see it in the third person and in the news.",
+    },
+  },
+  {
+    slug: "passiv-ersatzformen",
+    level: "C1",
+    title: { es: "Alternativas a la voz pasiva", de: "Passiv-Ersatzformen", en: "Alternatives to the passive" },
+    summary: {
+      es: "sich lassen, sein + zu, -bar y man.",
+      de: "sich lassen, sein + zu, -bar und man.",
+      en: "sich lassen, sein + zu, -bar and man.",
+    },
+    rule: {
+      es: "Un pasivo con verbo modal (kann gelöst werden) se puede decir de forma más elegante: sich lassen + infinitivo (se puede), sein + zu + infinitivo (se puede o se debe), adjetivos en -bar o -lich (posible), o simplemente man.",
+      de: "Ein Passiv mit Modalverb (kann gelöst werden) lässt sich eleganter ausdrücken: sich lassen + Infinitiv (Möglichkeit), sein + zu + Infinitiv (Möglichkeit oder Pflicht), Adjektive auf -bar oder -lich (Möglichkeit) oder einfach man.",
+      en: "A passive with a modal (kann gelöst werden) can be said more elegantly: sich lassen + infinitive (can be), sein + zu + infinitive (can or must be), adjectives in -bar or -lich (possible), or simply man.",
+    },
+    table: {
+      head: ["Passiv mit Modalverb", "Ersatzform"],
+      rows: [
+        ["Das Problem [v:kann gelöst werden].", "Das Problem [v:lässt sich lösen]."],
+        ["Das Problem [v:kann gelöst werden].", "Das Problem [v:ist lösbar]."],
+        ["Der Antrag [v:muss] bis Freitag [v:abgegeben werden].", "Der Antrag [v:ist] bis Freitag [v:abzugeben]."],
+      ],
+    },
+    examples: [
+      { de: "Die Tür [v:lässt sich] nicht [v:öffnen].", note: { es: "La puerta no se puede abrir.", de: "= Die Tür kann nicht geöffnet werden.", en: "The door can't be opened." } },
+      { de: "Die Hausaufgaben [v:sind] bis Montag [v:zu erledigen].", note: { es: "Obligación: se tienen que hacer.", de: "Pflicht: müssen erledigt werden.", en: "Obligation: must be done." } },
+      { de: "Seine Schrift ist kaum [v:lesbar].", note: { es: "-bar = que se puede (legible).", de: "-bar = kann man (lesen).", en: "-bar = can be (legible)." } },
+      { de: "Hier [v:spricht man] Spanisch.", note: { es: "Aquí se habla español.", de: "man ersetzt das Passiv.", en: "Spanish is spoken here." } },
+    ],
+    tip: {
+      es: "Piensa en el „se“ del español: „se puede resolver“ = lässt sich lösen, „se habla“ = man spricht.",
+      de: "Denk an das spanische „se“: „se puede resolver“ = lässt sich lösen, „se habla“ = man spricht.",
+      en: "Think of the Spanish “se”: “se puede resolver” = lässt sich lösen, “se habla” = man spricht.",
+    },
+  },
+  {
+    slug: "funktionsverbgefuege",
+    level: "C2",
+    title: { es: "Verbos funcionales", de: "Funktionsverbgefüge", en: "Light verb constructions" },
+    summary: {
+      es: "Combinaciones fijas como „eine Entscheidung treffen“.",
+      de: "Feste Verbindungen wie „eine Entscheidung treffen“.",
+      en: "Fixed combinations like “eine Entscheidung treffen”.",
+    },
+    rule: {
+      es: "Un sustantivo y un verbo „vacío“ (bringen, kommen, stellen, treffen, üben) forman una unidad fija que reemplaza a un verbo simple. El significado está en el sustantivo. Son típicos del lenguaje oficial, periodístico y académico.",
+      de: "Ein Nomen und ein bedeutungsarmes Verb (bringen, kommen, stellen, treffen, üben) bilden eine feste Einheit, die ein einfaches Verb ersetzt. Die Bedeutung steckt im Nomen. Typisch für Amts-, Zeitungs- und Fachsprache.",
+      en: "A noun plus a “light” verb (bringen, kommen, stellen, treffen, üben) form a fixed unit that replaces a simple verb. The meaning sits in the noun. Typical of official, journalistic and academic language.",
+    },
+    table: {
+      head: ["Funktionsverbgefüge", "einfaches Verb"],
+      rows: [
+        ["eine Entscheidung [v:treffen]", "entscheiden"],
+        ["zur Verfügung [v:stellen]", "bereitstellen"],
+        ["Kritik [v:üben]", "kritisieren"],
+        ["zum Ausdruck [v:bringen]", "ausdrücken"],
+        ["in Kraft [v:treten]", "gültig werden"],
+        ["in Frage [v:kommen]", "möglich sein"],
+      ],
+    },
+    examples: [
+      { de: "Die Regierung [v:hat] eine Entscheidung [v:getroffen].", note: { es: "tomar una decisión: ¡treffen, no nehmen!", de: "= Die Regierung hat entschieden.", en: "make a decision: treffen, not machen!" } },
+      { de: "Das Gesetz [v:tritt] im Januar in Kraft.", note: { es: "entrar en vigor.", de: "= wird im Januar gültig.", en: "comes into force." } },
+      { de: "Die Firma [v:stellt] den Mitarbeitern Laptops zur Verfügung.", note: { es: "poner a disposición.", de: "= gibt den Mitarbeitern Laptops.", en: "provides laptops to staff." } },
+      { de: "Diese Lösung [v:kommt] für uns nicht in Frage.", note: { es: "no es una opción para nosotros.", de: "= ist für uns nicht möglich.", en: "is out of the question for us." } },
+    ],
+    tip: {
+      es: "Apréndelos como bloques, igual que en español: „tomar una decisión“ es „eine Entscheidung treffen“, nunca „nehmen“.",
+      de: "Lerne sie als Block, wie im Spanischen: „tomar una decisión“ heißt „eine Entscheidung treffen“, nie „nehmen“.",
+      en: "Learn them as blocks: “make a decision” is “eine Entscheidung treffen”, never “machen” or “nehmen”.",
+    },
+  },
+  {
+    slug: "modalpartikeln",
+    level: "C2",
+    title: { es: "Partículas modales", de: "Modalpartikeln", en: "Modal particles" },
+    summary: {
+      es: "doch, ja, mal, denn, halt: las palabras pequeñas que dan el tono.",
+      de: "doch, ja, mal, denn, halt: kleine Wörter, die den Ton machen.",
+      en: "doch, ja, mal, denn, halt: small words that set the tone.",
+    },
+    rule: {
+      es: "Las partículas modales no cambian el contenido, sino la actitud: sorpresa, amabilidad, impaciencia o resignación. Van en el medio de la oración, sin acento, y casi nunca se traducen palabra por palabra. Hacen que tu alemán suene natural.",
+      de: "Modalpartikeln ändern nicht den Inhalt, sondern die Haltung: Überraschung, Freundlichkeit, Ungeduld oder Resignation. Sie stehen unbetont im Mittelfeld und lassen sich fast nie wörtlich übersetzen. Mit ihnen klingt dein Deutsch natürlich.",
+      en: "Modal particles don't change the content, only the attitude: surprise, friendliness, impatience or resignation. They sit unstressed in the middle of the sentence and almost never translate word for word. They make your German sound natural.",
+    },
+    table: {
+      head: ["Partikel", "Wirkung", "Beispiel"],
+      rows: [
+        ["doch", "Aufforderung, Widerspruch", "Komm [v:doch] mit!"],
+        ["mal", "macht Bitten weicher", "Kannst du [v:mal] helfen?"],
+        ["ja", "Bekanntes, Überraschung", "Das ist [v:ja] toll!"],
+        ["denn", "Interesse in Fragen", "Wo wohnst du [v:denn]?"],
+        ["halt / eben", "es ist nun mal so", "Das ist [v:halt] so."],
+        ["wohl", "Vermutung", "Er ist [v:wohl] krank."],
+      ],
+    },
+    examples: [
+      { de: "Setz dich [v:doch]!", note: { es: "¡Siéntate, anda! (invitación amable).", de: "Freundliche Einladung.", en: "Do sit down! (friendly)." } },
+      { de: "Das habe ich dir [v:ja] gesagt.", note: { es: "Ya te lo había dicho (lo sabes).", de: "Das weißt du eigentlich schon.", en: "I did tell you (you know that)." } },
+      { de: "Was ist [v:denn] los?", note: { es: "¿Pues qué pasa? (interés).", de: "Interesse, Anteilnahme.", en: "What's up, then? (interest)." } },
+      { de: "Dann nehmen wir [v:eben] den Bus.", note: { es: "Pues tomamos el autobús, ni modo.", de: "Resignation: Es geht nicht anders.", en: "Then we'll just take the bus." } },
+    ],
+    tip: {
+      es: "En México usamos „pues“, „ándale“ o „ni modo“ para lo mismo. „Ni modo“ es casi exactamente „halt“: „Ist halt so.“",
+      de: "Im mexikanischen Spanisch übernehmen „pues“, „ándale“ oder „ni modo“ diese Rolle. „Ni modo“ ist fast genau „halt“: „Ist halt so.“",
+      en: "Mexican Spanish uses “pues”, “ándale” or “ni modo” for this. “Ni modo” is almost exactly “halt”: “Ist halt so.”",
+    },
+  },
 ];
 
 export function getTopic(slug: string) {
