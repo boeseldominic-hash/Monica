@@ -1800,6 +1800,1723 @@
   ]
  },
  {
+  "id": "b1-e3b8aac5e630",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "n-Deklination",
+  "sentence": "Ich habe den ___ nach dem Weg gefragt.",
+  "answer": "Polizisten",
+  "explanation": {
+   "es": "n-Deklination: der Polizist → den Polizisten.",
+   "de": "n-Deklination: -en.",
+   "en": "weak noun: -en."
+  },
+  "translation": {
+   "es": "Le pregunté el camino al policía.",
+   "en": "I asked the policeman the way."
+  },
+  "options": [
+   "Polizisten",
+   "Polizist",
+   "Polizists"
+  ]
+ },
+ {
+  "id": "b1-c2d5318aefd8",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "n-Deklination",
+  "sentence": "Kennst du den neuen ___?",
+  "answer": "Kollegen",
+  "explanation": {
+   "es": "der Kollege → den Kollegen.",
+   "de": "n-Deklination: -n.",
+   "en": "weak noun: -n."
+  },
+  "translation": {
+   "es": "¿Conoces al nuevo colega?",
+   "en": "Do you know the new colleague?"
+  },
+  "options": [
+   "Kollegen",
+   "Kollege",
+   "Kolleges"
+  ]
+ },
+ {
+  "id": "b1-ba24b3ab31ce",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "n-Deklination",
+  "sentence": "Wir helfen dem ___.",
+  "answer": "Jungen",
+  "explanation": {
+   "es": "der Junge → dem Jungen.",
+   "de": "n-Deklination.",
+   "en": "weak noun."
+  },
+  "translation": {
+   "es": "Ayudamos al chico.",
+   "en": "We help the boy."
+  },
+  "options": [
+   "Jungen",
+   "Junge",
+   "Junges"
+  ]
+ },
+ {
+  "id": "b1-261469ba45ff",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "n-Deklination",
+  "sentence": "Das ist das Auto des ___.",
+  "answer": "Nachbarn",
+  "explanation": {
+   "es": "der Nachbar → des Nachbarn.",
+   "de": "n-Deklination.",
+   "en": "weak noun."
+  },
+  "translation": {
+   "es": "Es el carro del vecino.",
+   "en": "That's the neighbour's car."
+  },
+  "options": [
+   "Nachbarn",
+   "Nachbar",
+   "Nachbars"
+  ]
+ },
+ {
+  "id": "b1-8a5538cf3484",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "n-Deklination",
+  "sentence": "Der Arzt untersucht den ___.",
+  "answer": "Patienten",
+  "explanation": {
+   "es": "der Patient → den Patienten.",
+   "de": "n-Deklination.",
+   "en": "weak noun."
+  },
+  "translation": {
+   "es": "El médico examina al paciente.",
+   "en": "The doctor examines the patient."
+  },
+  "options": [
+   "Patienten",
+   "Patient",
+   "Patients"
+  ]
+ },
+ {
+  "id": "b1-ec890a1b317c",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "n-Deklination",
+  "sentence": "Ich habe einen ___ aus Peru kennengelernt.",
+  "answer": "Studenten",
+  "explanation": {
+   "es": "der Student → einen Studenten.",
+   "de": "n-Deklination.",
+   "en": "weak noun."
+  },
+  "translation": {
+   "es": "Conocí a un estudiante de Perú.",
+   "en": "I met a student from Peru."
+  },
+  "options": [
+   "Studenten",
+   "Student",
+   "Students"
+  ]
+ },
+ {
+  "id": "b1-dfd53cd660bb",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "n-Deklination",
+  "sentence": "Wir sprechen mit dem ___.",
+  "answer": "Präsidenten",
+  "explanation": {
+   "es": "der Präsident → dem Präsidenten.",
+   "de": "n-Deklination.",
+   "en": "weak noun."
+  },
+  "translation": {
+   "es": "Hablamos con el presidente.",
+   "en": "We talk to the president."
+  },
+  "options": [
+   "Präsidenten",
+   "Präsident",
+   "Präsidents"
+  ]
+ },
+ {
+  "id": "b1-a3fdbbdbcff7",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "n-Deklination",
+  "sentence": "Hast du den ___ gesehen? Er ist so süß!",
+  "answer": "Bären",
+  "explanation": {
+   "es": "der Bär → den Bären.",
+   "de": "n-Deklination.",
+   "en": "weak noun."
+  },
+  "translation": {
+   "es": "¿Viste al oso? ¡Es tan lindo!",
+   "en": "Did you see the bear? It's so cute!"
+  },
+  "options": [
+   "Bären",
+   "Bär",
+   "Bärs"
+  ]
+ },
+ {
+  "id": "b1-ab5d2267ed04",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "n-Deklination",
+  "sentence": "Ich danke dem ___ für seine Hilfe.",
+  "answer": "Herrn",
+  "explanation": {
+   "es": "der Herr → dem Herrn.",
+   "de": "n-Deklination: Herrn.",
+   "en": "weak noun: Herrn."
+  },
+  "translation": {
+   "es": "Le agradezco al señor su ayuda.",
+   "en": "I thank the gentleman for his help."
+  },
+  "options": [
+   "Herrn",
+   "Herr",
+   "Herrs"
+  ]
+ },
+ {
+  "id": "b1-906fa97e9413",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "n-Deklination",
+  "sentence": "Der Name des ___ ist Max.",
+  "answer": "Kunden",
+  "explanation": {
+   "es": "der Kunde → des Kunden.",
+   "de": "n-Deklination.",
+   "en": "weak noun."
+  },
+  "translation": {
+   "es": "El nombre del cliente es Max.",
+   "en": "The customer's name is Max."
+  },
+  "options": [
+   "Kunden",
+   "Kunde",
+   "Kundes"
+  ]
+ },
+ {
+  "id": "b1-f816ecaef956",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Futur",
+  "sentence": "Morgen ___ es regnen.",
+  "answer": "wird",
+  "explanation": {
+   "es": "Futur I: werden + infinitivo.",
+   "de": "Futur I: werden + Infinitiv.",
+   "en": "future: werden + infinitive."
+  },
+  "translation": {
+   "es": "Mañana lloverá.",
+   "en": "It will rain tomorrow."
+  },
+  "options": [
+   "wird",
+   "werdet",
+   "wurde"
+  ]
+ },
+ {
+  "id": "b1-bcf99c4ac705",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Futur",
+  "sentence": "Ich ___ dich nie vergessen.",
+  "answer": "werde",
+  "explanation": {
+   "es": "Promesa: werde.",
+   "de": "Versprechen: werde.",
+   "en": "promise: werde."
+  },
+  "translation": {
+   "es": "Nunca te olvidaré.",
+   "en": "I will never forget you."
+  },
+  "options": [
+   "werde",
+   "wird",
+   "würde"
+  ]
+ },
+ {
+  "id": "b1-b0c15c8a9fff",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Futur",
+  "sentence": "Er wird wohl krank ___.",
+  "answer": "sein",
+  "explanation": {
+   "es": "Suposición: wird wohl … sein.",
+   "de": "Vermutung: wird wohl … sein.",
+   "en": "assumption."
+  },
+  "translation": {
+   "es": "Seguramente está enfermo.",
+   "en": "He's probably ill."
+  },
+  "options": [
+   "sein",
+   "ist",
+   "gewesen"
+  ]
+ },
+ {
+  "id": "b1-9b76822a49a3",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Futur",
+  "sentence": "Wir ___ nächstes Jahr heiraten.",
+  "answer": "werden",
+  "explanation": {
+   "es": "werden + infinitivo.",
+   "de": "werden + Infinitiv.",
+   "en": "werden + infinitive."
+  },
+  "translation": {
+   "es": "El año que viene nos casaremos.",
+   "en": "We will get married next year."
+  },
+  "options": [
+   "werden",
+   "wird",
+   "würden"
+  ]
+ },
+ {
+  "id": "b1-9457854519d8",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Futur",
+  "sentence": "Du ___ sehen, alles wird gut.",
+  "answer": "wirst",
+  "explanation": {
+   "es": "werden: du wirst.",
+   "de": "du wirst.",
+   "en": "du wirst."
+  },
+  "translation": {
+   "es": "Ya verás, todo saldrá bien.",
+   "en": "You'll see, everything will be fine."
+  },
+  "options": [
+   "wirst",
+   "wird",
+   "würdest"
+  ]
+ },
+ {
+  "id": "b1-57f42a50c3e9",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Futur",
+  "sentence": "In zehn Jahren werden viele Autos elektrisch ___.",
+  "answer": "fahren",
+  "explanation": {
+   "es": "infinitivo al final.",
+   "de": "Infinitiv am Ende.",
+   "en": "infinitive last."
+  },
+  "translation": {
+   "es": "En diez años muchos carros serán eléctricos.",
+   "en": "In ten years many cars will be electric."
+  },
+  "options": [
+   "fahren",
+   "gefahren",
+   "fährt"
+  ]
+ },
+ {
+  "id": "b1-c9d45bfd79ae",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Futur",
+  "sentence": "Sie wird die Prüfung bestimmt ___.",
+  "answer": "bestehen",
+  "explanation": {
+   "es": "infinitivo al final.",
+   "de": "Infinitiv am Ende.",
+   "en": "infinitive last."
+  },
+  "translation": {
+   "es": "Seguro que aprobará el examen.",
+   "en": "She'll certainly pass the exam."
+  },
+  "options": [
+   "bestehen",
+   "bestanden",
+   "besteht"
+  ]
+ },
+ {
+  "id": "b1-51d4043d338f",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Futur",
+  "sentence": "Ihr ___ es nicht glauben!",
+  "answer": "werdet",
+  "explanation": {
+   "es": "werden: ihr werdet.",
+   "de": "ihr werdet.",
+   "en": "ihr werdet."
+  },
+  "translation": {
+   "es": "¡No lo van a creer!",
+   "en": "You won't believe it!"
+  },
+  "options": [
+   "werdet",
+   "werden",
+   "wird"
+  ]
+ },
+ {
+  "id": "b1-f7bc0b2fd929",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Partizipien",
+  "sentence": "Das ___ Kind schläft endlich. (llorar)",
+  "answer": "weinende",
+  "explanation": {
+   "es": "Partizip I (-end) = acción en curso.",
+   "de": "Partizip I = gleichzeitig.",
+   "en": "present participle = ongoing."
+  },
+  "translation": {
+   "es": "El niño que lloraba por fin duerme.",
+   "en": "The crying child is finally asleep."
+  },
+  "options": [
+   "weinende",
+   "geweinte",
+   "weinend"
+  ]
+ },
+ {
+  "id": "b1-5c2272b1636c",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Partizipien",
+  "sentence": "Ich kaufe nur ___ Brot. (hornear, ya hecho)",
+  "answer": "frisch gebackenes",
+  "explanation": {
+   "es": "Partizip II = acción terminada.",
+   "de": "Partizip II = abgeschlossen.",
+   "en": "past participle = completed."
+  },
+  "translation": {
+   "es": "Solo compro pan recién horneado.",
+   "en": "I only buy freshly baked bread."
+  },
+  "options": [
+   "frisch gebackenes",
+   "frisch backendes",
+   "frisch backen"
+  ]
+ },
+ {
+  "id": "b1-bbb00e826547",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Partizipien",
+  "sentence": "Das ___ Fenster lässt kalte Luft rein. (abrir)",
+  "answer": "geöffnete",
+  "explanation": {
+   "es": "Partizip II como adjetivo + terminación.",
+   "de": "Partizip II + Endung.",
+   "en": "past participle + ending."
+  },
+  "translation": {
+   "es": "La ventana abierta deja entrar aire frío.",
+   "en": "The open window lets in cold air."
+  },
+  "options": [
+   "geöffnete",
+   "öffnende",
+   "geöffnet"
+  ]
+ },
+ {
+  "id": "b1-e24da3ad5314",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Partizipien",
+  "sentence": "Sie hat ein ___ Gesicht. (reír)",
+  "answer": "lachendes",
+  "explanation": {
+   "es": "Partizip I + -es.",
+   "de": "Partizip I + Endung.",
+   "en": "present participle + ending."
+  },
+  "translation": {
+   "es": "Tiene una cara sonriente.",
+   "en": "She has a laughing face."
+  },
+  "options": [
+   "lachendes",
+   "gelachtes",
+   "lachend"
+  ]
+ },
+ {
+  "id": "b1-ba8936b1ecb3",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Partizipien",
+  "sentence": "Wir suchen den ___ Schlüssel. (perder)",
+  "answer": "verlorenen",
+  "explanation": {
+   "es": "Partizip II + -en.",
+   "de": "Partizip II + Endung.",
+   "en": "past participle + ending."
+  },
+  "translation": {
+   "es": "Buscamos la llave perdida.",
+   "en": "We're looking for the lost key."
+  },
+  "options": [
+   "verlorenen",
+   "verlierenden",
+   "verloren"
+  ]
+ },
+ {
+  "id": "b1-462abfd1e1b7",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Partizipien",
+  "sentence": "Die ___ Preise ärgern viele Leute. (subir)",
+  "answer": "steigenden",
+  "explanation": {
+   "es": "Partizip I: precios que suben (en curso).",
+   "de": "Partizip I.",
+   "en": "present participle."
+  },
+  "translation": {
+   "es": "Los precios en aumento molestan a mucha gente.",
+   "en": "Rising prices annoy many people."
+  },
+  "options": [
+   "steigenden",
+   "gestiegenen",
+   "steigend"
+  ]
+ },
+ {
+  "id": "b1-03355da991af",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Partizipien",
+  "sentence": "Das ist ein gut ___ Buch. (escribir)",
+  "answer": "geschriebenes",
+  "explanation": {
+   "es": "Partizip II + -es.",
+   "de": "Partizip II + Endung.",
+   "en": "past participle + ending."
+  },
+  "translation": {
+   "es": "Es un libro bien escrito.",
+   "en": "It's a well-written book."
+  },
+  "options": [
+   "geschriebenes",
+   "schreibendes",
+   "geschrieben"
+  ]
+ },
+ {
+  "id": "b1-6f4cabaf8a9c",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Partizipien",
+  "sentence": "Er sprach mit ___ Stimme. (temblar)",
+  "answer": "zitternder",
+  "explanation": {
+   "es": "Partizip I + -er (dativo fem.).",
+   "de": "Partizip I + Endung.",
+   "en": "present participle + ending."
+  },
+  "translation": {
+   "es": "Habló con voz temblorosa.",
+   "en": "He spoke in a trembling voice."
+  },
+  "options": [
+   "zitternder",
+   "gezitterter",
+   "zitternd"
+  ]
+ },
+ {
+  "id": "b1-f241e81f48a4",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Adjektivendungen",
+  "sentence": "Ich trinke gern schwarz___ Tee.",
+  "answer": "en",
+  "explanation": {
+   "es": "sin artículo, masc. acusativo: -en.",
+   "de": "ohne Artikel, mask. Akk.: -en.",
+   "en": "no article, masc. acc.: -en."
+  },
+  "translation": {
+   "es": "Me gusta el té negro.",
+   "en": "I like black tea."
+  }
+ },
+ {
+  "id": "b1-6db2bf9b4d2f",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Adjektivendungen",
+  "sentence": "Bei schlecht___ Wetter bleiben wir zu Hause.",
+  "answer": "em",
+  "explanation": {
+   "es": "sin artículo, neutro dativo: -em.",
+   "de": "ohne Artikel, Dativ neutral: -em.",
+   "en": "no article, neuter dative: -em."
+  },
+  "translation": {
+   "es": "Con mal tiempo nos quedamos en casa.",
+   "en": "In bad weather we stay at home."
+  }
+ },
+ {
+  "id": "b1-35d466ee307a",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Adjektivendungen",
+  "sentence": "Frisch___ Obst ist gesund.",
+  "answer": "es",
+  "explanation": {
+   "es": "sin artículo, neutro nominativo: -es.",
+   "de": "ohne Artikel, neutral: -es.",
+   "en": "no article, neuter: -es."
+  },
+  "translation": {
+   "es": "La fruta fresca es sana.",
+   "en": "Fresh fruit is healthy."
+  }
+ },
+ {
+  "id": "b1-548c5e19d2d2",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Adjektivendungen",
+  "sentence": "Mit groß___ Freude nehme ich die Einladung an.",
+  "answer": "er",
+  "explanation": {
+   "es": "sin artículo, fem. dativo: -er.",
+   "de": "ohne Artikel, Dativ feminin: -er.",
+   "en": "no article, fem. dative: -er."
+  },
+  "translation": {
+   "es": "Acepto la invitación con gran alegría.",
+   "en": "I accept the invitation with great pleasure."
+  }
+ },
+ {
+  "id": "b1-fafb25235688",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Adjektivendungen",
+  "sentence": "Hier gibt es billig___ Wohnungen.",
+  "answer": "e",
+  "explanation": {
+   "es": "sin artículo, plural acusativo: -e.",
+   "de": "ohne Artikel, Plural: -e.",
+   "en": "no article, plural: -e."
+  },
+  "translation": {
+   "es": "Aquí hay departamentos baratos.",
+   "en": "There are cheap flats here."
+  }
+ },
+ {
+  "id": "b1-90ed79738a29",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Adjektivendungen",
+  "sentence": "Lieb___ Grüße aus Berlin!",
+  "answer": "e",
+  "explanation": {
+   "es": "plural sin artículo: -e.",
+   "de": "Plural ohne Artikel: -e.",
+   "en": "plural, no article: -e."
+  },
+  "translation": {
+   "es": "¡Saludos cariñosos desde Berlín!",
+   "en": "Best wishes from Berlin!"
+  }
+ },
+ {
+  "id": "b1-a3a46451e2d3",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Adjektivendungen",
+  "sentence": "Wir suchen erfahren___ Mitarbeiter.",
+  "answer": "e",
+  "explanation": {
+   "es": "plural sin artículo: -e.",
+   "de": "Plural ohne Artikel: -e.",
+   "en": "plural, no article: -e."
+  },
+  "translation": {
+   "es": "Buscamos empleados con experiencia.",
+   "en": "We're looking for experienced staff."
+  }
+ },
+ {
+  "id": "b1-1e731a472765",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Adjektivendungen",
+  "sentence": "Ich esse gern scharf___ Essen.",
+  "answer": "es",
+  "explanation": {
+   "es": "neutro acusativo sin artículo: -es.",
+   "de": "neutral Akk. ohne Artikel: -es.",
+   "en": "neuter acc., no article: -es."
+  },
+  "translation": {
+   "es": "Me gusta la comida picante.",
+   "en": "I like spicy food."
+  }
+ },
+ {
+  "id": "b1-a41a2104f7cd",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Adjektivendungen",
+  "sentence": "Sie hat blau___ Augen.",
+  "answer": "e",
+  "explanation": {
+   "es": "plural sin artículo: -e.",
+   "de": "Plural: -e.",
+   "en": "plural: -e."
+  },
+  "translation": {
+   "es": "Tiene ojos azules.",
+   "en": "She has blue eyes."
+  }
+ },
+ {
+  "id": "b1-a1d020752491",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Adjektivendungen",
+  "sentence": "Bei gut___ Laune singt er.",
+  "answer": "er",
+  "explanation": {
+   "es": "fem. dativo sin artículo: -er.",
+   "de": "Dativ feminin: -er.",
+   "en": "fem. dative: -er."
+  },
+  "translation": {
+   "es": "Cuando está de buen humor, canta.",
+   "en": "When he's in a good mood, he sings."
+  }
+ },
+ {
+  "id": "b1-46cd586f1d93",
+  "level": "B1",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Ich schenke meiner Mutter einen Schal.",
+  "explanation": {
+   "es": "Orden: dativo antes de acusativo (sustantivos); pronombre acusativo antes de dativo.",
+   "de": "Dativ vor Akkusativ; Pronomen: Akkusativ vor Dativ.",
+   "en": "dative before accusative; pronouns: accusative first."
+  },
+  "translation": {
+   "es": "Le regalo una bufanda a mi mamá.",
+   "en": "I'm giving my mother a scarf."
+  },
+  "options": [
+   "Ich",
+   "schenke",
+   "einen",
+   "Schal",
+   "meiner",
+   "Mutter"
+  ]
+ },
+ {
+  "id": "b1-3a27579423ba",
+  "level": "B1",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Ich schenke ihn ihr zum Geburtstag.",
+  "explanation": {
+   "es": "Orden: dativo antes de acusativo (sustantivos); pronombre acusativo antes de dativo.",
+   "de": "Dativ vor Akkusativ; Pronomen: Akkusativ vor Dativ.",
+   "en": "dative before accusative; pronouns: accusative first."
+  },
+  "translation": {
+   "es": "Se la regalo por su cumpleaños.",
+   "en": "I'm giving it to her for her birthday."
+  },
+  "options": [
+   "Geburtstag",
+   "schenke",
+   "zum",
+   "ihn",
+   "Ich",
+   "ihr"
+  ]
+ },
+ {
+  "id": "b1-51b642ef58ea",
+  "level": "B1",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Er zeigt den Touristen die Altstadt.",
+  "explanation": {
+   "es": "Orden: dativo antes de acusativo (sustantivos); pronombre acusativo antes de dativo.",
+   "de": "Dativ vor Akkusativ; Pronomen: Akkusativ vor Dativ.",
+   "en": "dative before accusative; pronouns: accusative first."
+  },
+  "translation": {
+   "es": "Les enseña el centro histórico a los turistas.",
+   "en": "He shows the tourists the old town."
+  },
+  "options": [
+   "Touristen",
+   "den",
+   "Altstadt",
+   "Er",
+   "die",
+   "zeigt"
+  ]
+ },
+ {
+  "id": "b1-94d29d42566e",
+  "level": "B1",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Kannst du es mir erklären?",
+  "explanation": {
+   "es": "Orden: dativo antes de acusativo (sustantivos); pronombre acusativo antes de dativo.",
+   "de": "Dativ vor Akkusativ; Pronomen: Akkusativ vor Dativ.",
+   "en": "dative before accusative; pronouns: accusative first."
+  },
+  "translation": {
+   "es": "¿Me lo puedes explicar?",
+   "en": "Can you explain it to me?"
+  },
+  "options": [
+   "du",
+   "mir",
+   "Kannst",
+   "es",
+   "erklären"
+  ]
+ },
+ {
+  "id": "b1-98a5d4dca72f",
+  "level": "B1",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Sie hat mir gestern eine Nachricht geschickt.",
+  "explanation": {
+   "es": "Orden: dativo antes de acusativo (sustantivos); pronombre acusativo antes de dativo.",
+   "de": "Dativ vor Akkusativ; Pronomen: Akkusativ vor Dativ.",
+   "en": "dative before accusative; pronouns: accusative first."
+  },
+  "translation": {
+   "es": "Ayer me mandó un mensaje.",
+   "en": "She sent me a message yesterday."
+  },
+  "options": [
+   "Sie",
+   "mir",
+   "Nachricht",
+   "hat",
+   "geschickt",
+   "eine",
+   "gestern"
+  ]
+ },
+ {
+  "id": "b1-6757e46fd9ce",
+  "level": "B1",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Wir haben es ihm nicht gesagt.",
+  "explanation": {
+   "es": "Orden: dativo antes de acusativo (sustantivos); pronombre acusativo antes de dativo.",
+   "de": "Dativ vor Akkusativ; Pronomen: Akkusativ vor Dativ.",
+   "en": "dative before accusative; pronouns: accusative first."
+  },
+  "translation": {
+   "es": "No se lo dijimos.",
+   "en": "We didn't tell him."
+  },
+  "options": [
+   "nicht",
+   "ihm",
+   "haben",
+   "es",
+   "gesagt",
+   "Wir"
+  ]
+ },
+ {
+  "id": "b1-2c985439bd7a",
+  "level": "B1",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Bringst du mir bitte ein Glas Wasser?",
+  "explanation": {
+   "es": "Orden: dativo antes de acusativo (sustantivos); pronombre acusativo antes de dativo.",
+   "de": "Dativ vor Akkusativ; Pronomen: Akkusativ vor Dativ.",
+   "en": "dative before accusative; pronouns: accusative first."
+  },
+  "translation": {
+   "es": "¿Me traes un vaso de agua, por favor?",
+   "en": "Will you bring me a glass of water, please?"
+  },
+  "options": [
+   "du",
+   "ein",
+   "Glas",
+   "Bringst",
+   "Wasser",
+   "bitte",
+   "mir"
+  ]
+ },
+ {
+  "id": "b1-c4913ed25212",
+  "level": "B1",
+  "kind": "order",
+  "topic": "Satzbau",
+  "sentence": "",
+  "answer": "Der Kellner empfiehlt uns den Fisch.",
+  "explanation": {
+   "es": "Orden: dativo antes de acusativo (sustantivos); pronombre acusativo antes de dativo.",
+   "de": "Dativ vor Akkusativ; Pronomen: Akkusativ vor Dativ.",
+   "en": "dative before accusative; pronouns: accusative first."
+  },
+  "translation": {
+   "es": "El mesero nos recomienda el pescado.",
+   "en": "The waiter recommends the fish to us."
+  },
+  "options": [
+   "den",
+   "empfiehlt",
+   "uns",
+   "Kellner",
+   "Der",
+   "Fisch"
+  ]
+ },
+ {
+  "id": "b1-cf0b305b92d3",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Konjunktiv II",
+  "sentence": "Wenn ich Zeit ___, würde ich mehr lesen.",
+  "answer": "hätte",
+  "explanation": {
+   "es": "Konjunktiv II: hätte, wäre, würde, könnte, sollte …",
+   "de": "Konjunktiv II.",
+   "en": "subjunctive II."
+  },
+  "translation": {
+   "es": "Si tuviera tiempo, leería más.",
+   "en": "If I had time, I would read more."
+  },
+  "hint": "haben"
+ },
+ {
+  "id": "b1-dbc194dce1ea",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Konjunktiv II",
+  "sentence": "Wenn das Wetter besser ___, könnten wir grillen.",
+  "answer": "wäre",
+  "explanation": {
+   "es": "Konjunktiv II: hätte, wäre, würde, könnte, sollte …",
+   "de": "Konjunktiv II.",
+   "en": "subjunctive II."
+  },
+  "translation": {
+   "es": "Si el clima fuera mejor, podríamos asar carne.",
+   "en": "If the weather were better, we could barbecue."
+  },
+  "hint": "sein"
+ },
+ {
+  "id": "b1-09d7a391c7cb",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Konjunktiv II",
+  "sentence": "Ich ___ gern Pilot geworden.",
+  "answer": "wäre",
+  "explanation": {
+   "es": "Konjunktiv II: hätte, wäre, würde, könnte, sollte …",
+   "de": "Konjunktiv II.",
+   "en": "subjunctive II."
+  },
+  "translation": {
+   "es": "Me habría gustado ser piloto.",
+   "en": "I would have liked to become a pilot."
+  },
+  "hint": "sein"
+ },
+ {
+  "id": "b1-590ce450d00a",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Konjunktiv II",
+  "sentence": "Er ___ das nie gemacht, wenn er es gewusst hätte.",
+  "answer": "hätte",
+  "explanation": {
+   "es": "Konjunktiv II: hätte, wäre, würde, könnte, sollte …",
+   "de": "Konjunktiv II.",
+   "en": "subjunctive II."
+  },
+  "translation": {
+   "es": "Nunca lo habría hecho si lo hubiera sabido.",
+   "en": "He would never have done it had he known."
+  },
+  "hint": "haben"
+ },
+ {
+  "id": "b1-7e49382cefb3",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Konjunktiv II",
+  "sentence": "___ Sie mir bitte das Fenster öffnen?",
+  "answer": "Könnten",
+  "explanation": {
+   "es": "Konjunktiv II: hätte, wäre, würde, könnte, sollte …",
+   "de": "Konjunktiv II.",
+   "en": "subjunctive II."
+  },
+  "translation": {
+   "es": "¿Podría abrirme la ventana, por favor?",
+   "en": "Could you open the window for me, please?"
+  },
+  "hint": "können",
+  "alternatives": [
+   "Würden"
+  ]
+ },
+ {
+  "id": "b1-8353d5631736",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Konjunktiv II",
+  "sentence": "Du ___ mehr Sport machen. (consejo)",
+  "answer": "solltest",
+  "explanation": {
+   "es": "Konjunktiv II: hätte, wäre, würde, könnte, sollte …",
+   "de": "Konjunktiv II.",
+   "en": "subjunctive II."
+  },
+  "translation": {
+   "es": "Deberías hacer más deporte.",
+   "en": "You should do more sport."
+  },
+  "hint": "sollen"
+ },
+ {
+  "id": "b1-ab3a738e5634",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Konjunktiv II",
+  "sentence": "Wenn ich nur mehr Geld ___!",
+  "answer": "hätte",
+  "explanation": {
+   "es": "Konjunktiv II: hätte, wäre, würde, könnte, sollte …",
+   "de": "Konjunktiv II.",
+   "en": "subjunctive II."
+  },
+  "translation": {
+   "es": "¡Si tan solo tuviera más dinero!",
+   "en": "If only I had more money!"
+  },
+  "hint": "haben"
+ },
+ {
+  "id": "b1-80fbbb644abb",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Konjunktiv II",
+  "sentence": "Ich ___ an deiner Stelle den Job nehmen.",
+  "answer": "würde",
+  "explanation": {
+   "es": "Konjunktiv II: hätte, wäre, würde, könnte, sollte …",
+   "de": "Konjunktiv II.",
+   "en": "subjunctive II."
+  },
+  "translation": {
+   "es": "Yo en tu lugar aceptaría el trabajo.",
+   "en": "If I were you I'd take the job."
+  },
+  "hint": "werden"
+ },
+ {
+  "id": "b1-03ea9e3960ab",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Konjunktiv II",
+  "sentence": "Es ___ schön, wenn ihr kommen könntet.",
+  "answer": "wäre",
+  "explanation": {
+   "es": "Konjunktiv II: hätte, wäre, würde, könnte, sollte …",
+   "de": "Konjunktiv II.",
+   "en": "subjunctive II."
+  },
+  "translation": {
+   "es": "Sería bonito que pudieran venir.",
+   "en": "It would be nice if you could come."
+  },
+  "hint": "sein"
+ },
+ {
+  "id": "b1-ce7d98aa6c66",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Konjunktiv II",
+  "sentence": "Wenn wir den Bus genommen ___, wären wir pünktlich gewesen.",
+  "answer": "hätten",
+  "explanation": {
+   "es": "Konjunktiv II: hätte, wäre, würde, könnte, sollte …",
+   "de": "Konjunktiv II.",
+   "en": "subjunctive II."
+  },
+  "translation": {
+   "es": "Si hubiéramos tomado el autobús, habríamos llegado a tiempo.",
+   "en": "If we had taken the bus we would have been on time."
+  },
+  "hint": "haben"
+ },
+ {
+  "id": "b1-d1ebdc478005",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Konjunktiv II",
+  "sentence": "Er tut so, als ob er krank ___.",
+  "answer": "wäre",
+  "explanation": {
+   "es": "Konjunktiv II: hätte, wäre, würde, könnte, sollte …",
+   "de": "Konjunktiv II.",
+   "en": "subjunctive II."
+  },
+  "translation": {
+   "es": "Hace como si estuviera enfermo.",
+   "en": "He acts as if he were ill."
+  },
+  "hint": "sein"
+ },
+ {
+  "id": "b1-4163c270c5e5",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Konjunktiv II",
+  "sentence": "Ich ___ gern noch ein Stück Kuchen.",
+  "answer": "hätte",
+  "explanation": {
+   "es": "Konjunktiv II: hätte, wäre, würde, könnte, sollte …",
+   "de": "Konjunktiv II.",
+   "en": "subjunctive II."
+  },
+  "translation": {
+   "es": "Quisiera otro pedazo de pastel.",
+   "en": "I'd like another piece of cake."
+  },
+  "hint": "haben"
+ },
+ {
+  "id": "b1-6f8463f8a43b",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Relativsätze",
+  "sentence": "Der Zug, ___ um 8 Uhr fährt, ist voll.",
+  "answer": "der",
+  "explanation": {
+   "es": "Pronombre relativo según género, número y caso (y preposición).",
+   "de": "Relativpronomen nach Genus, Numerus, Kasus.",
+   "en": "relative pronoun by gender, number and case."
+  },
+  "translation": {
+   "es": "El tren que sale a las 8 está lleno.",
+   "en": "The train that leaves at 8 is full."
+  }
+ },
+ {
+  "id": "b1-147fc17f0801",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Relativsätze",
+  "sentence": "Die Wohnung, ___ wir gemietet haben, ist hell.",
+  "answer": "die",
+  "explanation": {
+   "es": "Pronombre relativo según género, número y caso (y preposición).",
+   "de": "Relativpronomen nach Genus, Numerus, Kasus.",
+   "en": "relative pronoun by gender, number and case."
+  },
+  "translation": {
+   "es": "El departamento que rentamos es luminoso.",
+   "en": "The flat we rented is bright."
+  }
+ },
+ {
+  "id": "b1-e96ad752869f",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Relativsätze",
+  "sentence": "Das Restaurant, in ___ wir essen, ist mexikanisch.",
+  "answer": "dem",
+  "explanation": {
+   "es": "Pronombre relativo según género, número y caso (y preposición).",
+   "de": "Relativpronomen nach Genus, Numerus, Kasus.",
+   "en": "relative pronoun by gender, number and case."
+  },
+  "translation": {
+   "es": "El restaurante en el que comemos es mexicano.",
+   "en": "The restaurant we're eating in is Mexican."
+  }
+ },
+ {
+  "id": "b1-ec09a5df776a",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Relativsätze",
+  "sentence": "Der Kollege, ___ ich vertraue, heißt Jan.",
+  "answer": "dem",
+  "explanation": {
+   "es": "Pronombre relativo según género, número y caso (y preposición).",
+   "de": "Relativpronomen nach Genus, Numerus, Kasus.",
+   "en": "relative pronoun by gender, number and case."
+  },
+  "translation": {
+   "es": "El colega en quien confío se llama Jan.",
+   "en": "The colleague I trust is called Jan."
+  }
+ },
+ {
+  "id": "b1-0e81a35cc264",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Relativsätze",
+  "sentence": "Die Freunde, ___ wir besuchen, wohnen in Köln.",
+  "answer": "die",
+  "explanation": {
+   "es": "Pronombre relativo según género, número y caso (y preposición).",
+   "de": "Relativpronomen nach Genus, Numerus, Kasus.",
+   "en": "relative pronoun by gender, number and case."
+  },
+  "translation": {
+   "es": "Los amigos que visitamos viven en Colonia.",
+   "en": "The friends we're visiting live in Cologne."
+  }
+ },
+ {
+  "id": "b1-b0b7dca992c9",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Relativsätze",
+  "sentence": "Die Kinder, mit ___ Milly spielt, lachen.",
+  "answer": "denen",
+  "explanation": {
+   "es": "Pronombre relativo según género, número y caso (y preposición).",
+   "de": "Relativpronomen nach Genus, Numerus, Kasus.",
+   "en": "relative pronoun by gender, number and case."
+  },
+  "translation": {
+   "es": "Los niños con los que juega Milly se ríen.",
+   "en": "The children Milly is playing with are laughing."
+  }
+ },
+ {
+  "id": "b1-476e2d76d8e8",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Relativsätze",
+  "sentence": "Der Autor, ___ Buch ich lese, kommt aus Chile.",
+  "answer": "dessen",
+  "explanation": {
+   "es": "Pronombre relativo según género, número y caso (y preposición).",
+   "de": "Relativpronomen nach Genus, Numerus, Kasus.",
+   "en": "relative pronoun by gender, number and case."
+  },
+  "translation": {
+   "es": "El autor cuyo libro leo es de Chile.",
+   "en": "The author whose book I'm reading is from Chile."
+  }
+ },
+ {
+  "id": "b1-616621fd0439",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Relativsätze",
+  "sentence": "Die Firma, für ___ ich arbeite, ist groß.",
+  "answer": "die",
+  "explanation": {
+   "es": "Pronombre relativo según género, número y caso (y preposición).",
+   "de": "Relativpronomen nach Genus, Numerus, Kasus.",
+   "en": "relative pronoun by gender, number and case."
+  },
+  "translation": {
+   "es": "La empresa para la que trabajo es grande.",
+   "en": "The company I work for is big."
+  }
+ },
+ {
+  "id": "b1-0f1a6be4fbac",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Relativsätze",
+  "sentence": "Der Film, über ___ alle sprechen, ist toll.",
+  "answer": "den",
+  "explanation": {
+   "es": "Pronombre relativo según género, número y caso (y preposición).",
+   "de": "Relativpronomen nach Genus, Numerus, Kasus.",
+   "en": "relative pronoun by gender, number and case."
+  },
+  "translation": {
+   "es": "La película de la que todos hablan es genial.",
+   "en": "The film everyone is talking about is great."
+  }
+ },
+ {
+  "id": "b1-28227436adb0",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Relativsätze",
+  "sentence": "Das Mädchen, ___ Mutter Ärztin ist, ist meine Freundin.",
+  "answer": "dessen",
+  "explanation": {
+   "es": "Pronombre relativo según género, número y caso (y preposición).",
+   "de": "Relativpronomen nach Genus, Numerus, Kasus.",
+   "en": "relative pronoun by gender, number and case."
+  },
+  "translation": {
+   "es": "La niña cuya mamá es médica es mi amiga.",
+   "en": "The girl whose mother is a doctor is my friend."
+  }
+ },
+ {
+  "id": "b1-0aeb989367a6",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Relativsätze",
+  "sentence": "Ich habe etwas gefunden, ___ dir gefallen wird.",
+  "answer": "was",
+  "explanation": {
+   "es": "Pronombre relativo según género, número y caso (y preposición).",
+   "de": "Relativpronomen nach Genus, Numerus, Kasus.",
+   "en": "relative pronoun by gender, number and case."
+  },
+  "translation": {
+   "es": "Encontré algo que te va a gustar.",
+   "en": "I found something you'll like."
+  }
+ },
+ {
+  "id": "b1-f354c173dacb",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Relativsätze",
+  "sentence": "Die Stadt, ___ ich geboren bin, liegt in Mexiko.",
+  "answer": "in der",
+  "explanation": {
+   "es": "Pronombre relativo según género, número y caso (y preposición).",
+   "de": "Relativpronomen nach Genus, Numerus, Kasus.",
+   "en": "relative pronoun by gender, number and case."
+  },
+  "translation": {
+   "es": "La ciudad donde nací está en México.",
+   "en": "The city I was born in is in Mexico."
+  },
+  "alternatives": [
+   "wo"
+  ]
+ },
+ {
+  "id": "b1-b1c24b53eadc",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Verben mit Präpositionen",
+  "sentence": "Ich warte schon seit einer Stunde ___ dich.",
+  "answer": "auf",
+  "explanation": {
+   "es": "Verbo con preposición fija.",
+   "de": "Verb mit fester Präposition.",
+   "en": "verb with fixed preposition."
+  },
+  "translation": {
+   "es": "Te espero desde hace una hora.",
+   "en": "I've been waiting for you for an hour."
+  }
+ },
+ {
+  "id": "b1-b35a39a0a28d",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Verben mit Präpositionen",
+  "sentence": "Sie denkt oft ___ ihre Heimat.",
+  "answer": "an",
+  "explanation": {
+   "es": "Verbo con preposición fija.",
+   "de": "Verb mit fester Präposition.",
+   "en": "verb with fixed preposition."
+  },
+  "translation": {
+   "es": "Piensa mucho en su tierra.",
+   "en": "She often thinks of her homeland."
+  }
+ },
+ {
+  "id": "b1-61ecbbb39210",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Verben mit Präpositionen",
+  "sentence": "Wir haben uns sehr ___ dein Geschenk gefreut.",
+  "answer": "über",
+  "explanation": {
+   "es": "Verbo con preposición fija.",
+   "de": "Verb mit fester Präposition.",
+   "en": "verb with fixed preposition."
+  },
+  "translation": {
+   "es": "Nos alegró mucho tu regalo.",
+   "en": "We were very pleased with your present."
+  }
+ },
+ {
+  "id": "b1-1e9dc23a5dbf",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Verben mit Präpositionen",
+  "sentence": "Er interessiert sich nicht ___ Fußball.",
+  "answer": "für",
+  "explanation": {
+   "es": "Verbo con preposición fija.",
+   "de": "Verb mit fester Präposition.",
+   "en": "verb with fixed preposition."
+  },
+  "translation": {
+   "es": "No le interesa el fútbol.",
+   "en": "He's not interested in football."
+  }
+ },
+ {
+  "id": "b1-10e1fbaaa340",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Verben mit Präpositionen",
+  "sentence": "Hast du Angst ___ Spinnen?",
+  "answer": "vor",
+  "explanation": {
+   "es": "Verbo con preposición fija.",
+   "de": "Verb mit fester Präposition.",
+   "en": "verb with fixed preposition."
+  },
+  "translation": {
+   "es": "¿Te dan miedo las arañas?",
+   "en": "Are you afraid of spiders?"
+  }
+ },
+ {
+  "id": "b1-67d663541261",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Verben mit Präpositionen",
+  "sentence": "Ich träume ___ einer Reise nach Japan.",
+  "answer": "von",
+  "explanation": {
+   "es": "Verbo con preposición fija.",
+   "de": "Verb mit fester Präposition.",
+   "en": "verb with fixed preposition."
+  },
+  "translation": {
+   "es": "Sueño con un viaje a Japón.",
+   "en": "I dream of a trip to Japan."
+  }
+ },
+ {
+  "id": "b1-ae42529c207a",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Verben mit Präpositionen",
+  "sentence": "Er hat sich ___ einen Job in Berlin beworben.",
+  "answer": "um",
+  "explanation": {
+   "es": "Verbo con preposición fija.",
+   "de": "Verb mit fester Präposition.",
+   "en": "verb with fixed preposition."
+  },
+  "translation": {
+   "es": "Se postuló a un trabajo en Berlín.",
+   "en": "He applied for a job in Berlin."
+  }
+ },
+ {
+  "id": "b1-d496374786e0",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Verben mit Präpositionen",
+  "sentence": "Das hängt ganz ___ dir ab.",
+  "answer": "von",
+  "explanation": {
+   "es": "Verbo con preposición fija.",
+   "de": "Verb mit fester Präposition.",
+   "en": "verb with fixed preposition."
+  },
+  "translation": {
+   "es": "Depende totalmente de ti.",
+   "en": "It depends entirely on you."
+  }
+ },
+ {
+  "id": "b1-dd9bce268a46",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Verben mit Präpositionen",
+  "sentence": "Ich kann mich nicht ___ den Lärm gewöhnen.",
+  "answer": "an",
+  "explanation": {
+   "es": "Verbo con preposición fija.",
+   "de": "Verb mit fester Präposition.",
+   "en": "verb with fixed preposition."
+  },
+  "translation": {
+   "es": "No me puedo acostumbrar al ruido.",
+   "en": "I can't get used to the noise."
+  }
+ },
+ {
+  "id": "b1-91ca4d249ad3",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Verben mit Präpositionen",
+  "sentence": "Sie kümmert sich ___ den Garten.",
+  "answer": "um",
+  "explanation": {
+   "es": "Verbo con preposición fija.",
+   "de": "Verb mit fester Präposition.",
+   "en": "verb with fixed preposition."
+  },
+  "translation": {
+   "es": "Ella se encarga del jardín.",
+   "en": "She looks after the garden."
+  }
+ },
+ {
+  "id": "b1-52636f83f9a0",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Verben mit Präpositionen",
+  "sentence": "Wir nehmen ___ dem Kurs teil.",
+  "answer": "an",
+  "explanation": {
+   "es": "Verbo con preposición fija.",
+   "de": "Verb mit fester Präposition.",
+   "en": "verb with fixed preposition."
+  },
+  "translation": {
+   "es": "Participamos en el curso.",
+   "en": "We're taking part in the course."
+  }
+ },
+ {
+  "id": "b1-4c48fb9068f7",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Verben mit Präpositionen",
+  "sentence": "Er bedankt sich ___ die Einladung.",
+  "answer": "für",
+  "explanation": {
+   "es": "Verbo con preposición fija.",
+   "de": "Verb mit fester Präposition.",
+   "en": "verb with fixed preposition."
+  },
+  "translation": {
+   "es": "Agradece la invitación.",
+   "en": "He thanks you for the invitation."
+  }
+ },
+ {
+  "id": "b1-e9d1f30e84d4",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Passiv",
+  "sentence": "Die Kirche ___ im 16. Jahrhundert gebaut.",
+  "answer": "wurde",
+  "explanation": {
+   "es": "Pasiva: werden + participio.",
+   "de": "Passiv: werden + Partizip II.",
+   "en": "passive: werden + participle."
+  },
+  "translation": {
+   "es": "La iglesia fue construida en el siglo XVI.",
+   "en": "The church was built in the 16th century."
+  },
+  "hint": "werden (Präteritum)"
+ },
+ {
+  "id": "b1-0b07e33c5301",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Passiv",
+  "sentence": "Bei uns ___ viel gelacht.",
+  "answer": "wird",
+  "explanation": {
+   "es": "Pasiva: werden + participio.",
+   "de": "Passiv: werden + Partizip II.",
+   "en": "passive: werden + participle."
+  },
+  "translation": {
+   "es": "En nuestra casa se ríe mucho.",
+   "en": "There's a lot of laughing at our place."
+  },
+  "hint": "werden (Präsens)"
+ },
+ {
+  "id": "b1-625d3fc6ba03",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Passiv",
+  "sentence": "Das Paket ist gestern ___ worden.",
+  "answer": "geliefert",
+  "explanation": {
+   "es": "Pasiva: werden + participio.",
+   "de": "Passiv: werden + Partizip II.",
+   "en": "passive: werden + participle."
+  },
+  "translation": {
+   "es": "El paquete fue entregado ayer.",
+   "en": "The parcel was delivered yesterday."
+  },
+  "hint": "liefern"
+ },
+ {
+  "id": "b1-c89389041bfd",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Passiv",
+  "sentence": "Die Hausaufgaben müssen bis morgen ___ werden.",
+  "answer": "gemacht",
+  "explanation": {
+   "es": "Pasiva: werden + participio.",
+   "de": "Passiv: werden + Partizip II.",
+   "en": "passive: werden + participle."
+  },
+  "translation": {
+   "es": "La tarea tiene que estar hecha para mañana.",
+   "en": "The homework must be done by tomorrow."
+  },
+  "hint": "machen"
+ },
+ {
+  "id": "b1-de436053ca8a",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Passiv",
+  "sentence": "Der Patient ___ gerade operiert.",
+  "answer": "wird",
+  "explanation": {
+   "es": "Pasiva: werden + participio.",
+   "de": "Passiv: werden + Partizip II.",
+   "en": "passive: werden + participle."
+  },
+  "translation": {
+   "es": "El paciente está siendo operado.",
+   "en": "The patient is being operated on."
+  },
+  "hint": "werden (Präsens)"
+ },
+ {
+  "id": "b1-71aa5d5848bb",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Passiv",
+  "sentence": "Wann ___ das Rathaus renoviert?",
+  "answer": "wurde",
+  "explanation": {
+   "es": "Pasiva: werden + participio.",
+   "de": "Passiv: werden + Partizip II.",
+   "en": "passive: werden + participle."
+  },
+  "translation": {
+   "es": "¿Cuándo fue renovado el ayuntamiento?",
+   "en": "When was the town hall renovated?"
+  },
+  "hint": "werden (Präteritum)"
+ },
+ {
+  "id": "b1-24a3b4a20268",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Passiv",
+  "sentence": "In Mexiko ___ Spanisch gesprochen.",
+  "answer": "wird",
+  "explanation": {
+   "es": "Pasiva: werden + participio.",
+   "de": "Passiv: werden + Partizip II.",
+   "en": "passive: werden + participle."
+  },
+  "translation": {
+   "es": "En México se habla español.",
+   "en": "Spanish is spoken in Mexico."
+  },
+  "hint": "werden (Präsens)"
+ },
+ {
+  "id": "b1-a5d4e90229a7",
+  "level": "B1",
+  "kind": "gap",
+  "topic": "Passiv",
+  "sentence": "Die Gäste werden vom Chef persönlich ___.",
+  "answer": "begrüßt",
+  "explanation": {
+   "es": "Pasiva: werden + participio.",
+   "de": "Passiv: werden + Partizip II.",
+   "en": "passive: werden + participle."
+  },
+  "translation": {
+   "es": "Los invitados son recibidos por el jefe en persona.",
+   "en": "The guests are greeted personally by the boss."
+  },
+  "hint": "begrüßen"
+ },
+ {
   "id": "b1-1b030974bb53",
   "level": "B1",
   "kind": "choice",
@@ -8723,5 +10440,1061 @@
    "en": "She brought me a cup of tea."
   },
   "hint": "bringen"
+ },
+ {
+  "id": "b1-1319d5a82dee",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "erklären → die ___",
+  "answer": "Erklärung",
+  "explanation": {
+   "es": "verbo + -ung = sustantivo femenino.",
+   "de": "Verb + -ung.",
+   "en": "verb + -ung."
+  },
+  "translation": {
+   "es": "explicación",
+   "en": "explanation"
+  },
+  "options": [
+   "Erklärung",
+   "Erklärheit",
+   "Erklärkeit"
+  ]
+ },
+ {
+  "id": "b1-92eaa4f846d4",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "krank → die ___",
+  "answer": "Krankheit",
+  "explanation": {
+   "es": "adjetivo + -heit.",
+   "de": "Adjektiv + -heit.",
+   "en": "adjective + -heit."
+  },
+  "translation": {
+   "es": "enfermedad",
+   "en": "illness"
+  },
+  "options": [
+   "Krankheit",
+   "Krankung",
+   "Krankkeit"
+  ]
+ },
+ {
+  "id": "b1-2d1d689e465d",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "ehrlich → die ___",
+  "answer": "Ehrlichkeit",
+  "explanation": {
+   "es": "adjetivo en -lich + -keit.",
+   "de": "-lich + -keit.",
+   "en": "-lich + -keit."
+  },
+  "translation": {
+   "es": "honestidad",
+   "en": "honesty"
+  },
+  "options": [
+   "Ehrlichkeit",
+   "Ehrlichheit",
+   "Ehrlichung"
+  ]
+ },
+ {
+  "id": "b1-4e15f10eb2e9",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Freund → ___ (adjetivo)",
+  "answer": "freundlich",
+  "explanation": {
+   "es": "sustantivo + -lich.",
+   "de": "Nomen + -lich.",
+   "en": "noun + -lich."
+  },
+  "translation": {
+   "es": "amable",
+   "en": "friendly"
+  },
+  "options": [
+   "freundlich",
+   "freundig",
+   "freundbar"
+  ]
+ },
+ {
+  "id": "b1-05acea3e0b29",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "essen → ___ (que se puede comer)",
+  "answer": "essbar",
+  "explanation": {
+   "es": "verbo + -bar = que se puede.",
+   "de": "Verb + -bar = kann man.",
+   "en": "verb + -bar = -able."
+  },
+  "translation": {
+   "es": "comestible",
+   "en": "edible"
+  },
+  "options": [
+   "essbar",
+   "esslich",
+   "essig"
+  ]
+ },
+ {
+  "id": "b1-3eab55d71f5e",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Arbeit → ___ (sin trabajo)",
+  "answer": "arbeitslos",
+  "explanation": {
+   "es": "-los = sin.",
+   "de": "-los = ohne.",
+   "en": "-los = -less."
+  },
+  "translation": {
+   "es": "desempleado",
+   "en": "unemployed"
+  },
+  "options": [
+   "arbeitslos",
+   "arbeitsfrei",
+   "unarbeit"
+  ]
+ },
+ {
+  "id": "b1-2547101c8408",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "glücklich → ___ (lo contrario)",
+  "answer": "unglücklich",
+  "explanation": {
+   "es": "un- = contrario.",
+   "de": "un- = Gegenteil.",
+   "en": "un- = opposite."
+  },
+  "translation": {
+   "es": "infeliz",
+   "en": "unhappy"
+  },
+  "options": [
+   "unglücklich",
+   "nichtglücklich",
+   "missglücklich"
+  ]
+ },
+ {
+  "id": "b1-3b7b1b293f6c",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Sonne → ___ (adjetivo)",
+  "answer": "sonnig",
+  "explanation": {
+   "es": "sustantivo + -ig.",
+   "de": "Nomen + -ig.",
+   "en": "noun + -ig."
+  },
+  "translation": {
+   "es": "soleado",
+   "en": "sunny"
+  },
+  "options": [
+   "sonnig",
+   "sonnlich",
+   "sonnbar"
+  ]
+ },
+ {
+  "id": "b1-65d9d189cf12",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "lesen → der ___ (persona)",
+  "answer": "Leser",
+  "explanation": {
+   "es": "verbo + -er = persona.",
+   "de": "Verb + -er = Person.",
+   "en": "verb + -er = person."
+  },
+  "translation": {
+   "es": "lector",
+   "en": "reader"
+  },
+  "options": [
+   "Leser",
+   "Lesung",
+   "Lesheit"
+  ]
+ },
+ {
+  "id": "b1-3c46ce5508e3",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "entscheiden → die ___",
+  "answer": "Entscheidung",
+  "explanation": {
+   "es": "verbo + -ung.",
+   "de": "Verb + -ung.",
+   "en": "verb + -ung."
+  },
+  "translation": {
+   "es": "decisión",
+   "en": "decision"
+  },
+  "options": [
+   "Entscheidung",
+   "Entscheidheit",
+   "Entscheid"
+  ]
+ },
+ {
+  "id": "b1-40b995aa9151",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "gesund → die ___",
+  "answer": "Gesundheit",
+  "explanation": {
+   "es": "adjetivo + -heit.",
+   "de": "Adjektiv + -heit.",
+   "en": "adjective + -heit."
+  },
+  "translation": {
+   "es": "salud",
+   "en": "health"
+  },
+  "options": [
+   "Gesundheit",
+   "Gesundung",
+   "Gesundkeit"
+  ]
+ },
+ {
+  "id": "b1-328c09666b4f",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Gefahr → ___ (adjetivo)",
+  "answer": "gefährlich",
+  "explanation": {
+   "es": "Gefahr + -lich (con diéresis).",
+   "de": "gefährlich.",
+   "en": "dangerous."
+  },
+  "translation": {
+   "es": "peligroso",
+   "en": "dangerous"
+  },
+  "options": [
+   "gefährlich",
+   "gefahrig",
+   "gefahrbar"
+  ]
+ },
+ {
+  "id": "b1-39e9d347ea94",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "lösen → die ___",
+  "answer": "Lösung",
+  "explanation": {
+   "es": "verbo + -ung.",
+   "de": "Verb + -ung.",
+   "en": "verb + -ung."
+  },
+  "translation": {
+   "es": "solución",
+   "en": "solution"
+  },
+  "options": [
+   "Lösung",
+   "Lösheit",
+   "Löser"
+  ]
+ },
+ {
+  "id": "b1-79f230202c33",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "pünktlich → die ___",
+  "answer": "Pünktlichkeit",
+  "explanation": {
+   "es": "-lich + -keit.",
+   "de": "-lich + -keit.",
+   "en": "-lich + -keit."
+  },
+  "translation": {
+   "es": "puntualidad",
+   "en": "punctuality"
+  },
+  "options": [
+   "Pünktlichkeit",
+   "Pünktlichheit",
+   "Pünktung"
+  ]
+ },
+ {
+  "id": "b1-da2393c5cab9",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "verstehen → ___ (que se entiende)",
+  "answer": "verständlich",
+  "explanation": {
+   "es": "verständlich = comprensible.",
+   "de": "verständlich.",
+   "en": "understandable."
+  },
+  "translation": {
+   "es": "comprensible",
+   "en": "understandable"
+  },
+  "options": [
+   "verständlich",
+   "verstehbar",
+   "verstandig"
+  ]
+ },
+ {
+  "id": "b1-b6cda5d409fe",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Hilfe → ___ (sin ayuda)",
+  "answer": "hilflos",
+  "explanation": {
+   "es": "-los = sin.",
+   "de": "-los.",
+   "en": "-less."
+  },
+  "translation": {
+   "es": "indefenso",
+   "en": "helpless"
+  },
+  "options": [
+   "hilflos",
+   "hilfreich",
+   "hilfig"
+  ]
+ },
+ {
+  "id": "b1-73dce118ddb7",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Hilfe → ___ (que ayuda)",
+  "answer": "hilfreich",
+  "explanation": {
+   "es": "-reich = lleno de.",
+   "de": "-reich.",
+   "en": "-ful."
+  },
+  "translation": {
+   "es": "útil",
+   "en": "helpful"
+  },
+  "options": [
+   "hilfreich",
+   "hilflos",
+   "hilfbar"
+  ]
+ },
+ {
+  "id": "b1-d3fd51c56437",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Sport → der ___ (persona)",
+  "answer": "Sportler",
+  "explanation": {
+   "es": "-ler = persona.",
+   "de": "-ler = Person.",
+   "en": "-ler = person."
+  },
+  "translation": {
+   "es": "deportista",
+   "en": "athlete"
+  },
+  "options": [
+   "Sportler",
+   "Sportung",
+   "Sportheit"
+  ]
+ },
+ {
+  "id": "b1-91ff204b243d",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Briefe",
+  "sentence": "Sehr ___ Frau Weber,",
+  "answer": "geehrte",
+  "explanation": {
+   "es": "Saludo formal.",
+   "de": "formelle Anrede.",
+   "en": "formal greeting."
+  },
+  "translation": {
+   "es": "Estimada señora Weber:",
+   "en": "Dear Ms Weber,"
+  },
+  "options": [
+   "geehrte",
+   "liebe",
+   "hallo"
+  ]
+ },
+ {
+  "id": "b1-9d9f5c64961e",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Briefe",
+  "sentence": "Sehr geehrter Herr Müller, vielen Dank für Ihre ___ vom 3. Mai.",
+  "answer": "E-Mail",
+  "explanation": {
+   "es": "Agradecer el mensaje.",
+   "de": "Dank für die E-Mail.",
+   "en": "thanks for your e-mail."
+  },
+  "translation": {
+   "es": "Gracias por su correo del 3 de mayo.",
+   "en": "Thank you for your e-mail of 3 May."
+  },
+  "options": [
+   "E-Mail",
+   "Mail-E",
+   "Mailung"
+  ]
+ },
+ {
+  "id": "b1-d60b8fd49058",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Briefe",
+  "sentence": "Ich schreibe Ihnen, ___ ich mich über den Service beschweren möchte.",
+  "answer": "weil",
+  "explanation": {
+   "es": "weil + verbo al final.",
+   "de": "weil + Verb am Ende.",
+   "en": "because."
+  },
+  "translation": {
+   "es": "Le escribo porque quiero quejarme del servicio.",
+   "en": "I'm writing because I want to complain about the service."
+  },
+  "options": [
+   "weil",
+   "denn",
+   "deshalb"
+  ]
+ },
+ {
+  "id": "b1-7171ef55eb20",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Briefe",
+  "sentence": "Ich ___ mich sehr über Ihre Antwort freuen.",
+  "answer": "würde",
+  "explanation": {
+   "es": "Fórmula cortés: Ich würde mich freuen.",
+   "de": "höflich: Ich würde mich freuen.",
+   "en": "polite: I would be pleased."
+  },
+  "translation": {
+   "es": "Me alegraría mucho recibir su respuesta.",
+   "en": "I would be very pleased to hear from you."
+  },
+  "options": [
+   "würde",
+   "werde",
+   "wurde"
+  ]
+ },
+ {
+  "id": "b1-106030de32a0",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Briefe",
+  "sentence": "Mit freundlichen ___",
+  "answer": "Grüßen",
+  "explanation": {
+   "es": "Cierre formal: Mit freundlichen Grüßen.",
+   "de": "formeller Gruß.",
+   "en": "Kind regards."
+  },
+  "translation": {
+   "es": "Atentamente",
+   "en": "Kind regards"
+  },
+  "options": [
+   "Grüßen",
+   "Grüße",
+   "Gruß"
+  ]
+ },
+ {
+  "id": "b1-426a701466cb",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Briefe",
+  "sentence": "Liebe Anna, ___ Dank für deine Einladung!",
+  "answer": "vielen",
+  "explanation": {
+   "es": "vielen Dank.",
+   "de": "vielen Dank.",
+   "en": "many thanks."
+  },
+  "translation": {
+   "es": "¡Querida Anna, muchas gracias por tu invitación!",
+   "en": "Dear Anna, many thanks for your invitation!"
+  },
+  "options": [
+   "vielen",
+   "viel",
+   "viele"
+  ]
+ },
+ {
+  "id": "b1-a048c62d5706",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Briefe",
+  "sentence": "Im ___ sende ich Ihnen meine Zeugnisse.",
+  "answer": "Anhang",
+  "explanation": {
+   "es": "im Anhang = adjunto.",
+   "de": "im Anhang.",
+   "en": "attached."
+  },
+  "translation": {
+   "es": "Adjunto le envío mis certificados.",
+   "en": "Please find my certificates attached."
+  },
+  "options": [
+   "Anhang",
+   "Anfang",
+   "Angebot"
+  ]
+ },
+ {
+  "id": "b1-cf02237bc486",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Briefe",
+  "sentence": "Ich bitte um eine kurze ___.",
+  "answer": "Rückmeldung",
+  "explanation": {
+   "es": "Rückmeldung = respuesta.",
+   "de": "Rückmeldung.",
+   "en": "reply."
+  },
+  "translation": {
+   "es": "Le pido una breve respuesta.",
+   "en": "I would appreciate a brief reply."
+  },
+  "options": [
+   "Rückmeldung",
+   "Rückfahrt",
+   "Rückseite"
+  ]
+ },
+ {
+  "id": "b1-12aa42971020",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Briefe",
+  "sentence": "Leider kann ich an dem Termin nicht ___.",
+  "answer": "teilnehmen",
+  "explanation": {
+   "es": "teilnehmen = asistir.",
+   "de": "teilnehmen.",
+   "en": "attend."
+  },
+  "translation": {
+   "es": "Lamentablemente no puedo asistir a la cita.",
+   "en": "Unfortunately I can't attend."
+  },
+  "options": [
+   "teilnehmen",
+   "teilen",
+   "nehmen teil"
+  ]
+ },
+ {
+  "id": "b1-7e442783bd2e",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Briefe",
+  "sentence": "Viele ___ an deine Familie!",
+  "answer": "Grüße",
+  "explanation": {
+   "es": "Viele Grüße = muchos saludos.",
+   "de": "Viele Grüße.",
+   "en": "best wishes."
+  },
+  "translation": {
+   "es": "¡Saludos a tu familia!",
+   "en": "Best wishes to your family!"
+  },
+  "options": [
+   "Grüße",
+   "Grüßen",
+   "Gruße"
+  ]
+ },
+ {
+  "id": "b1-f00ddd79c24f",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Briefe",
+  "sentence": "Für Rückfragen stehe ich Ihnen gern zur ___.",
+  "answer": "Verfügung",
+  "explanation": {
+   "es": "zur Verfügung stehen = estar a disposición.",
+   "de": "zur Verfügung.",
+   "en": "at your disposal."
+  },
+  "translation": {
+   "es": "Quedo a su disposición para cualquier pregunta.",
+   "en": "I am at your disposal for any questions."
+  },
+  "options": [
+   "Verfügung",
+   "Verbindung",
+   "Verwendung"
+  ]
+ },
+ {
+  "id": "b1-0a60161275ed",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Briefe",
+  "sentence": "Hiermit ___ ich meinen Vertrag zum 31. März.",
+  "answer": "kündige",
+  "explanation": {
+   "es": "kündigen = cancelar.",
+   "de": "kündigen.",
+   "en": "cancel."
+  },
+  "translation": {
+   "es": "Por la presente cancelo mi contrato al 31 de marzo.",
+   "en": "I hereby cancel my contract as of 31 March."
+  },
+  "options": [
+   "kündige",
+   "kündigt",
+   "künde"
+  ]
+ },
+ {
+  "id": "b1-3bc363a090fe",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Meinung",
+  "sentence": "Meiner ___ nach ist das eine gute Idee.",
+  "answer": "Meinung",
+  "explanation": {
+   "es": "meiner Meinung nach = en mi opinión.",
+   "de": "meiner Meinung nach.",
+   "en": "in my opinion."
+  },
+  "translation": {
+   "es": "En mi opinión es una buena idea.",
+   "en": "In my opinion that's a good idea."
+  },
+  "options": [
+   "Meinung",
+   "Meine",
+   "Meinen"
+  ]
+ },
+ {
+  "id": "b1-ec293e897187",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Meinung",
+  "sentence": "Ich bin ___ Meinung, dass wir mehr Radwege brauchen.",
+  "answer": "der",
+  "explanation": {
+   "es": "der Meinung sein, dass …",
+   "de": "der Meinung sein.",
+   "en": "be of the opinion."
+  },
+  "translation": {
+   "es": "Opino que necesitamos más ciclovías.",
+   "en": "I believe we need more cycle paths."
+  },
+  "options": [
+   "der",
+   "die",
+   "einer"
+  ]
+ },
+ {
+  "id": "b1-6873a78e75c6",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Meinung",
+  "sentence": "Da bin ich ganz ___ Meinung.",
+  "answer": "deiner",
+  "explanation": {
+   "es": "deiner Meinung sein = estar de acuerdo.",
+   "de": "deiner Meinung.",
+   "en": "agree with you."
+  },
+  "translation": {
+   "es": "Estoy totalmente de acuerdo contigo.",
+   "en": "I completely agree with you."
+  },
+  "options": [
+   "deiner",
+   "dein",
+   "deine"
+  ]
+ },
+ {
+  "id": "b1-30a64b5e67dd",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Meinung",
+  "sentence": "Ich sehe das ___. Ich glaube, das ist falsch.",
+  "answer": "anders",
+  "explanation": {
+   "es": "anders sehen = verlo distinto.",
+   "de": "anders sehen.",
+   "en": "see differently."
+  },
+  "translation": {
+   "es": "Yo lo veo distinto.",
+   "en": "I see it differently."
+  },
+  "options": [
+   "anders",
+   "andere",
+   "anderen"
+  ]
+ },
+ {
+  "id": "b1-ac06a8e18986",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Meinung",
+  "sentence": "Einerseits ist das Auto praktisch, ___ ist es teuer.",
+  "answer": "andererseits",
+  "explanation": {
+   "es": "einerseits … andererseits = por un lado … por otro.",
+   "de": "einerseits … andererseits.",
+   "en": "on the one hand … on the other."
+  },
+  "translation": {
+   "es": "Por un lado el carro es práctico, por otro es caro.",
+   "en": "On the one hand the car is practical, on the other it's expensive."
+  },
+  "options": [
+   "andererseits",
+   "anderseits nicht",
+   "einerseits"
+  ]
+ },
+ {
+  "id": "b1-516f98f9bc10",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Meinung",
+  "sentence": "Ein ___ ist, dass man viel Zeit spart.",
+  "answer": "Vorteil",
+  "explanation": {
+   "es": "Vorteil = ventaja.",
+   "de": "Vorteil.",
+   "en": "advantage."
+  },
+  "translation": {
+   "es": "Una ventaja es que se ahorra tiempo.",
+   "en": "One advantage is that you save time."
+  },
+  "options": [
+   "Vorteil",
+   "Vorwand",
+   "Vorort"
+  ]
+ },
+ {
+  "id": "b1-963864f9898f",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Meinung",
+  "sentence": "Ein großer ___ ist der Preis.",
+  "answer": "Nachteil",
+  "explanation": {
+   "es": "Nachteil = desventaja.",
+   "de": "Nachteil.",
+   "en": "disadvantage."
+  },
+  "translation": {
+   "es": "Una gran desventaja es el precio.",
+   "en": "A big disadvantage is the price."
+  },
+  "options": [
+   "Nachteil",
+   "Nachtisch",
+   "Nachbar"
+  ]
+ },
+ {
+  "id": "b1-7e2af6f5c3e6",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Meinung",
+  "sentence": "Ich ___ davon überzeugt, dass es klappt.",
+  "answer": "bin",
+  "explanation": {
+   "es": "überzeugt sein = estar convencido.",
+   "de": "überzeugt sein.",
+   "en": "be convinced."
+  },
+  "translation": {
+   "es": "Estoy convencido de que funcionará.",
+   "en": "I'm convinced it will work."
+  },
+  "options": [
+   "bin",
+   "habe",
+   "werde"
+  ]
+ },
+ {
+  "id": "b1-1154a6049b1e",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Meinung",
+  "sentence": "Das stimmt, ___ man muss auch an die Kosten denken.",
+  "answer": "aber",
+  "explanation": {
+   "es": "aber = pero.",
+   "de": "aber.",
+   "en": "but."
+  },
+  "translation": {
+   "es": "Es cierto, pero también hay que pensar en los costos.",
+   "en": "That's true, but you also have to think of the costs."
+  },
+  "options": [
+   "aber",
+   "sondern",
+   "denn"
+  ]
+ },
+ {
+  "id": "b1-2d5b021515ee",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Meinung",
+  "sentence": "Ich finde es ___, dass viele Menschen kein Wasser haben.",
+  "answer": "schlimm",
+  "explanation": {
+   "es": "Ich finde es + adjetivo.",
+   "de": "Ich finde es schlimm.",
+   "en": "I find it terrible."
+  },
+  "translation": {
+   "es": "Me parece terrible que tanta gente no tenga agua.",
+   "en": "I think it's terrible that many people have no water."
+  },
+  "options": [
+   "schlimm",
+   "schlimmer",
+   "schlimmste"
+  ]
+ },
+ {
+  "id": "b1-5aa3907b5e38",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Umwelt",
+  "sentence": "Wir sollten mehr ___ Energie nutzen, zum Beispiel Sonne und Wind.",
+  "answer": "erneuerbare",
+  "explanation": {
+   "es": "erneuerbare = renovable.",
+   "de": "Das passende Wort ist „erneuerbare“.",
+   "en": "erneuerbare = renewable."
+  },
+  "translation": {
+   "es": "Deberíamos usar más energías renovables.",
+   "en": "We should use more renewable energy."
+  },
+  "options": [
+   "erneuerbare",
+   "erneuerte",
+   "erneuernde"
+  ]
+ },
+ {
+  "id": "b1-c4b0bda96df4",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Umwelt",
+  "sentence": "Der ___ führt zu mehr Hitze und Stürmen.",
+  "answer": "Klimawandel",
+  "explanation": {
+   "es": "Klimawandel = cambio climático.",
+   "de": "Das passende Wort ist „Klimawandel“.",
+   "en": "Klimawandel = climate change."
+  },
+  "translation": {
+   "es": "El cambio climático produce más calor y tormentas.",
+   "en": "Climate change leads to more heat and storms."
+  },
+  "options": [
+   "Klimawandel",
+   "Klimaanlage",
+   "Klimaschutz"
+  ]
+ },
+ {
+  "id": "b1-8e4f59967e67",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Umwelt",
+  "sentence": "Plastik im Meer ist ein großes ___.",
+  "answer": "Problem",
+  "explanation": {
+   "es": "Problem = problema.",
+   "de": "Das passende Wort ist „Problem“.",
+   "en": "Problem = problem."
+  },
+  "translation": {
+   "es": "El plástico en el mar es un gran problema.",
+   "en": "Plastic in the sea is a big problem."
+  },
+  "options": [
+   "Problem",
+   "Programm",
+   "Produkt"
+  ]
+ },
+ {
+  "id": "b1-ebc221ce37fc",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Umwelt",
+  "sentence": "Die Luft in der Großstadt ist oft ___.",
+  "answer": "verschmutzt",
+  "explanation": {
+   "es": "verschmutzt = contaminado.",
+   "de": "Das passende Wort ist „verschmutzt“.",
+   "en": "verschmutzt = polluted."
+  },
+  "translation": {
+   "es": "El aire en la gran ciudad suele estar contaminado.",
+   "en": "The air in big cities is often polluted."
+  },
+  "options": [
+   "verschmutzt",
+   "verschwunden",
+   "verschlossen"
+  ]
+ },
+ {
+  "id": "b1-195b309c9337",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Umwelt",
+  "sentence": "Ich kaufe Obst aus der Region, um ___ zu vermeiden.",
+  "answer": "Transportwege",
+  "explanation": {
+   "es": "Transportwege = rutas de transporte.",
+   "de": "Das passende Wort ist „Transportwege“.",
+   "en": "Transportwege = transport routes."
+  },
+  "translation": {
+   "es": "Compro fruta local para evitar transportes largos.",
+   "en": "I buy regional fruit to avoid transport."
+  },
+  "options": [
+   "Transportwege",
+   "Tankstellen",
+   "Tagesausflüge"
+  ]
+ },
+ {
+  "id": "b1-8a5811245849",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Umwelt",
+  "sentence": "Altes Papier wird ___ und wieder benutzt.",
+  "answer": "recycelt",
+  "explanation": {
+   "es": "recycelt = reciclado.",
+   "de": "Das passende Wort ist „recycelt“.",
+   "en": "recycelt = recycled."
+  },
+  "translation": {
+   "es": "El papel viejo se recicla.",
+   "en": "Old paper is recycled."
+  },
+  "options": [
+   "recycelt",
+   "repariert",
+   "reserviert"
+  ]
+ },
+ {
+  "id": "b1-db01ed892b4d",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Umwelt",
+  "sentence": "Viele Tierarten sind vom ___ bedroht.",
+  "answer": "Aussterben",
+  "explanation": {
+   "es": "Aussterben = extinción.",
+   "de": "Das passende Wort ist „Aussterben“.",
+   "en": "Aussterben = extinction."
+  },
+  "translation": {
+   "es": "Muchas especies están en peligro de extinción.",
+   "en": "Many species are threatened with extinction."
+  },
+  "options": [
+   "Aussterben",
+   "Ausschlafen",
+   "Aussteigen"
+  ]
+ },
+ {
+  "id": "b1-edde84c37627",
+  "level": "B1",
+  "kind": "choice",
+  "topic": "Umwelt",
+  "sentence": "Mit dem Fahrrad spart man ___ und Geld.",
+  "answer": "Energie",
+  "explanation": {
+   "es": "Energie = energía.",
+   "de": "Das passende Wort ist „Energie“.",
+   "en": "Energie = energy."
+  },
+  "translation": {
+   "es": "En bici se ahorra energía y dinero.",
+   "en": "By bike you save energy and money."
+  },
+  "options": [
+   "Energie",
+   "Erdbeeren",
+   "Erinnerungen"
+  ]
  }
 ]
