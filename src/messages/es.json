@@ -315,7 +315,9 @@
     "kinds": {
       "choice": "Elige la opción correcta.",
       "gap": "Escribe la palabra que falta.",
-      "order": "Ordena las palabras."
+      "order": "Ordena las palabras.",
+      "match": "Une cada palabra alemana con su traducción.",
+      "reading": "Lee el texto y elige la respuesta correcta."
     },
     "check": "Comprobar",
     "next": "Siguiente",
@@ -352,6 +354,9 @@
     "resetScore": "Borrar mi puntuación",
     "resetConfirm": "¿Seguro? Se borrarán tus puntos, tu archivo y tu progreso.",
     "resetYes": "Sí, borrar",
-    "resetNo": "Cancelar"
+    "resetNo": "Cancelar",
+    "matchHelp": "Toca una palabra alemana y después su traducción. Toca una pareja para deshacerla.",
+    "readText": "Texto",
+    "question": "Pregunta"
   }
 }

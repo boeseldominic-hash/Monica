@@ -315,7 +315,9 @@
     "kinds": {
       "choice": "Wähle die richtige Antwort.",
       "gap": "Schreib das fehlende Wort.",
-      "order": "Bring die Wörter in die richtige Reihenfolge."
+      "order": "Bring die Wörter in die richtige Reihenfolge.",
+      "match": "Ordne jedem deutschen Wort die Übersetzung zu.",
+      "reading": "Lies den Text und wähle die richtige Antwort."
     },
     "check": "Prüfen",
     "next": "Weiter",
@@ -352,6 +354,9 @@
     "resetScore": "Meinen Punktestand löschen",
     "resetConfirm": "Sicher? Punkte, Archiv und Fortschritt werden gelöscht.",
     "resetYes": "Ja, löschen",
-    "resetNo": "Abbrechen"
+    "resetNo": "Abbrechen",
+    "matchHelp": "Tippe ein deutsches Wort an und dann die passende Übersetzung. Ein Paar antippen, um es zu lösen.",
+    "readText": "Text",
+    "question": "Frage"
   }
 }

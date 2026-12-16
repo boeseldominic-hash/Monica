@@ -7,7 +7,9 @@ import b1 from "@/content/pool/b1.json";
 import b2 from "@/content/pool/b2.json";
 import c1 from "@/content/pool/c1.json";
 import c2 from "@/content/pool/c2.json";
-import { ROUND_SIZE, type Exercise } from "./types";
+import vocab from "@/content/pool/vokabeln.json";
+import texte from "@/content/pool/texte.json";
+import { MATCH_SEP, ROUND_SIZE, type Exercise } from "./types";
 import { fromId, generate, templatesFor } from "@/lib/generator/templates";
 
 /**
@@ -17,18 +19,75 @@ import { fromId, generate, templatesFor } from "@/lib/generator/templates";
 const GENERATED = [a1, a2, b1, b2, c1, c2].flat() as PoolItem[];
 const ALL: PoolItem[] = [...BANK.map((b) => ({ ...b, id: `bank-${b.id}` })), ...GENERATED];
 const BY_ID = new Map(ALL.map((p) => [p.id, p]));
+const VOCAB = vocab as unknown as Record<Level, [string, string, string][]>;
+const TEXTS = texte as unknown as Record<string, { level: Level; title: string; text: string }>;
+const MATCH_PAIRS = 5;
 
 export function poolSize(level: Level) {
-  return templatesFor(level).length ? Infinity : ALL.filter((p) => p.level === level).length;
+  return templatesFor(level).length ? Infinity : ALL.filter((p) => p.level === level && p.kind !== "reading").length;
 }
 
 export function poolItem(id: string) {
-  return BY_ID.get(id) ?? (id.startsWith("g-") ? fromId(id) : null);
+  return BY_ID.get(id) ?? (id.startsWith("g-") ? fromId(id) : id.startsWith("m-") ? matchFromId(id) : null);
+}
+
+/**
+ * Zuordnen-Übung aus 5 Wörtern der Vokabelliste. Die ID enthält die Positionen in der Liste
+ * (Reihenfolge = rechte Spalte); links stehen die deutschen Wörter nach Position sortiert.
+ */
+function matchItem(level: Level, idx: number[]): PoolItem | null {
+  const list = VOCAB[level] ?? [];
+  if (idx.length !== MATCH_PAIRS || new Set(idx).size !== idx.length || idx.some((i) => !list[i])) return null;
+  const pairs = idx.map((i) => ({ de: list[i][0], es: list[i][1], en: list[i][2] }));
+  const left = [...idx].sort((a, b) => a - b).map((i) => list[i][0]);
+  const show = (l: "es" | "en") => pairs.map((p) => `${p.de} = ${p[l]}`).join(" · ");
+  return {
+    id: `m-${level}-${idx.join(".")}`,
+    level,
+    kind: "match",
+    topic: "Wortschatz",
+    sentence: "",
+    options: left,
+    answer: pairs.map((p) => p.de).join(MATCH_SEP),
+    pairs,
+    explanation: { es: show("es"), de: show("en"), en: show("en") },
+    translation: { es: "", en: "" },
+  };
+}
+
+function matchFromId(id: string) {
+  const m = /^m-([A-C][12])-([\d.]+)$/.exec(id);
+  return m ? matchItem(m[1] as Level, m[2].split(".").map(Number)) : null;
+}
+
+function randomMatch(level: Level, seen: Set<string>): PoolItem | null {
+  const n = (VOCAB[level] ?? []).length;
+  if (n < MATCH_PAIRS) return null;
+  for (let tries = 0; tries < 20; tries++) {
+    const idx = shuffle([...Array(n).keys()]).slice(0, MATCH_PAIRS);
+    // rechte Spalte darf nicht zufällig gleich sortiert sein wie die linke
+    if (idx.every((v, i) => i === 0 || idx[i - 1] < v)) continue;
+    const item = matchItem(level, idx);
+    if (item && !seen.has(item.id)) return item;
+  }
+  return null;
+}
+
+/** Zwei noch nicht gelöste Fragen zu einem Lesetext; Texte mit den meisten offenen Fragen zuerst. */
+function drawReading(level: Level, seen: Set<string>, count = 2): PoolItem[] {
+  const open = new Map<string, PoolItem[]>();
+  for (const p of ALL) {
+    if (p.level !== level || p.kind !== "reading" || !p.passage || seen.has(p.id)) continue;
+    open.set(p.passage, [...(open.get(p.passage) ?? []), p]);
+  }
+  const groups = shuffle([...open.values()].filter((g) => g.length >= count)).sort((a, b) => b.length - a.length);
+  return groups.length ? groups[0].slice(0, count) : [];
 }
 
 type Locale = "es" | "de" | "en";
 
 export function localize(p: PoolItem, locale: Locale, instructions: Record<Exercise["kind"], string>): Exercise {
+  const text = p.passage ? TEXTS[p.passage] : undefined;
   return {
     id: p.id,
     level: p.level,
@@ -42,31 +101,46 @@ export function localize(p: PoolItem, locale: Locale, instructions: Record<Exerc
     alternatives: p.alternatives ?? [],
     explanation: p.explanation[locale],
     translation: locale === "de" ? "" : p.translation[locale],
+    ...(p.pairs ? { right: p.pairs.map((x) => x[locale === "de" ? "en" : locale]) } : {}),
+    ...(text && p.passage ? { passage: { id: p.passage, title: text.title, text: text.text } } : {}),
   };
 }
 
 /**
- * Zieht eine Runde: etwa die Hälfte handgeschriebene Übungen (solange vorhanden),
- * der Rest kommt frisch aus dem Regel-Generator (A1 bis B2, unbegrenzt).
+ * Zieht eine Runde (6 Übungen), ohne KI und ohne laufende Kosten:
+ * - A1 bis B2: 2 handgeschriebene, 1 Zuordnen, 2 Fragen zu einem Lesetext, 1 aus dem Regel-Generator
+ * - C1, C2: 3 handgeschriebene, 1 Zuordnen, 2 Fragen zu einem Lesetext
+ * Fehlt etwas (z. B. alle Texte gelöst), wird mit handgeschriebenen Übungen aufgefüllt.
+ * Der Lesetext steht immer am Ende der Runde, damit beide Fragen direkt hintereinander kommen.
  */
 export function drawRound(level: Level, seen: Set<string>, size = ROUND_SIZE): PoolItem[] {
   const templates = templatesFor(level);
-  const handCount = templates.length ? Math.ceil(size / 2) : size;
-  const hand = drawHand(level, seen, handCount);
-  const out = [...hand];
-  const ids = new Set(out.map((p) => p.id));
-  for (let tries = 0; out.length < size && templates.length && tries < size * 20; tries++) {
-    const t = templates[(out.length + tries) % templates.length];
-    const g = generate(t);
+  const reading = drawReading(level, seen);
+  const match = randomMatch(level, seen);
+  const genWanted = templates.length ? 1 : 0;
+  const fixed = reading.length + (match ? 1 : 0);
+  const gen: PoolItem[] = [];
+  const ids = new Set<string>();
+  for (let tries = 0; gen.length < Math.min(genWanted, size - fixed) && tries < 40; tries++) {
+    const g = generate(templates[(gen.length + tries) % templates.length]);
     if (seen.has(g.id) || ids.has(g.id)) continue;
     ids.add(g.id);
-    out.push(g);
+    gen.push(g);
   }
-  return shuffle(out);
+  const hand = drawHand(level, seen, Math.max(size - fixed - gen.length, 0));
+  const head = shuffle([...hand, ...gen, ...(match ? [match] : [])]);
+  // reicht der Vorrat nicht, mit Generator auffüllen
+  for (let tries = 0; head.length + reading.length < size && templates.length && tries < size * 20; tries++) {
+    const g = generate(templates[tries % templates.length]);
+    if (seen.has(g.id) || ids.has(g.id)) continue;
+    ids.add(g.id);
+    head.push(g);
+  }
+  return [...head, ...reading];
 }
 
 function drawHand(level: Level, seen: Set<string>, size: number): PoolItem[] {
-  const fresh = ALL.filter((p) => p.level === level && !seen.has(p.id));
+  const fresh = ALL.filter((p) => p.level === level && p.kind !== "reading" && !seen.has(p.id));
   shuffle(fresh);
   const picked: PoolItem[] = [];
   const topics = new Set<string>();

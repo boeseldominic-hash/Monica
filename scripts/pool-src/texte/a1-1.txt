@@ -1,0 +1,71 @@
+# A1 – Lesetexte. Format siehe scripts/build-pool.py
+## Eine Nachricht von Lena
+Hallo Tom,
+ich bin heute nicht im Büro. Ich bin krank und bleibe zu Hause. Kannst du bitte um 10 Uhr mit Herrn Weber sprechen? Er wartet im Café am Bahnhof. Morgen bin ich wieder da.
+Danke und viele Grüße
+Lena
+? Warum ist Lena nicht im Büro? | Sie ist krank. | Sie ist im Urlaub. | Sie ist im Café. | Sie hat keine Zeit. | Sie ist krank. | Dice: "Ich bin krank." | Im Text steht: „Ich bin krank.“ | She writes: "Ich bin krank."
+? Wo wartet Herr Weber? | Im Büro. | Im Café am Bahnhof. | Zu Hause. | Im Bahnhof. | Im Café am Bahnhof. | "Er wartet im Café am Bahnhof." | „Er wartet im Café am Bahnhof.“ | "He is waiting in the café at the station."
+? Wann ist das Treffen mit Herrn Weber? | Um 9 Uhr. | Um 10 Uhr. | Morgen. | Am Abend. | Um 10 Uhr. | "um 10 Uhr" = a las 10. | Tom soll um 10 Uhr mit ihm sprechen. | "um 10 Uhr" = at 10 o'clock.
+? Wann kommt Lena wieder ins Büro? | Heute. | Morgen. | Nächste Woche. | Am Montag. | Morgen. | "Morgen bin ich wieder da." | „Morgen bin ich wieder da.“ | "I'll be back tomorrow."
+## Wohnung zu vermieten
+Schöne Wohnung in Köln, 2 Zimmer, Küche, Bad, Balkon. Die Wohnung ist 55 Quadratmeter groß und liegt im 3. Stock. Es gibt keinen Aufzug. Die Miete ist 650 Euro im Monat. Der Bahnhof ist nur fünf Minuten zu Fuß. Haustiere sind kein Problem. Bitte rufen Sie an: 0221 456789, Montag bis Freitag von 9 bis 17 Uhr.
+? Wie viele Zimmer hat die Wohnung? | Ein Zimmer. | Zwei Zimmer. | Drei Zimmer. | Fünf Zimmer. | Zwei Zimmer. | "2 Zimmer" = dos habitaciones. | Im Text: „2 Zimmer“. | "2 Zimmer" = two rooms.
+? Was gibt es im Haus nicht? | Einen Balkon. | Ein Bad. | Einen Aufzug. | Eine Küche. | Einen Aufzug. | "Es gibt keinen Aufzug." = no hay elevador. | „Es gibt keinen Aufzug.“ | "There is no lift."
+? Darf man einen Hund in der Wohnung haben? | Ja, das ist kein Problem. | Nein, das ist verboten. | Nur eine Katze. | Das steht nicht im Text. | Ja, das ist kein Problem. | "Haustiere sind kein Problem." | „Haustiere sind kein Problem.“ | "Pets are no problem."
+? Wann kann man anrufen? | Jeden Tag. | Am Wochenende. | Montag bis Freitag. | Nur am Abend. | Montag bis Freitag. | De lunes a viernes, de 9 a 17 h. | Montag bis Freitag von 9 bis 17 Uhr. | Monday to Friday, 9 to 5.
+## Mein Tag
+Ich heiße Carlos und ich komme aus Mexiko. Jetzt wohne ich in Berlin. Ich stehe jeden Tag um sieben Uhr auf. Zum Frühstück trinke ich Kaffee und esse ein Brot mit Käse. Um acht Uhr fahre ich mit dem Fahrrad zur Arbeit. Ich arbeite in einem Hotel an der Rezeption. Am Abend lerne ich Deutsch. Am Wochenende spiele ich Fußball mit Freunden.
+? Wo wohnt Carlos jetzt? | In Mexiko. | In Berlin. | In einem Hotel. | Bei Freunden. | In Berlin. | "Jetzt wohne ich in Berlin." | „Jetzt wohne ich in Berlin.“ | "Now I live in Berlin."
+? Wie fährt Carlos zur Arbeit? | Mit dem Bus. | Mit dem Auto. | Mit dem Fahrrad. | Zu Fuß. | Mit dem Fahrrad. | "fahre ich mit dem Fahrrad" = voy en bici. | Er fährt mit dem Fahrrad. | He cycles to work.
+? Was isst Carlos zum Frühstück? | Ein Brot mit Käse. | Ein Ei. | Obst. | Nichts. | Ein Brot mit Käse. | Come pan con queso. | „ein Brot mit Käse“. | He eats bread with cheese.
+? Was macht Carlos am Wochenende? | Er arbeitet. | Er lernt Deutsch. | Er spielt Fußball. | Er fährt nach Mexiko. | Er spielt Fußball. | Juega fútbol con amigos. | Er spielt Fußball mit Freunden. | He plays football with friends.
+## Im Supermarkt
+Achtung, liebe Kundinnen und Kunden! Heute haben wir ein Sonderangebot: Ein Kilo Äpfel kostet nur 1,50 Euro. Die Bananen kosten heute 99 Cent. Brot und Brötchen gibt es frisch bis 20 Uhr. Unser Supermarkt ist heute bis 22 Uhr geöffnet. Am Sonntag ist der Supermarkt geschlossen.
+? Wie viel kostet ein Kilo Äpfel heute? | 99 Cent. | 1,50 Euro. | 2 Euro. | 20 Euro. | 1,50 Euro. | "Ein Kilo Äpfel kostet nur 1,50 Euro." | Ein Kilo Äpfel kostet 1,50 Euro. | A kilo of apples costs 1.50 euros.
+? Bis wann ist der Supermarkt heute offen? | Bis 20 Uhr. | Bis 22 Uhr. | Bis 18 Uhr. | Den ganzen Tag. | Bis 22 Uhr. | "bis 22 Uhr geöffnet" = abierto hasta las 22. | „bis 22 Uhr geöffnet“. | "open until 10 pm".
+? Was gibt es frisch bis 20 Uhr? | Äpfel. | Bananen. | Brot und Brötchen. | Milch. | Brot und Brötchen. | Pan y panecillos frescos hasta las 20 h. | „Brot und Brötchen gibt es frisch bis 20 Uhr.“ | Fresh bread and rolls until 8 pm.
+? Wann ist der Supermarkt geschlossen? | Am Samstag. | Am Sonntag. | Am Montag. | Heute. | Am Sonntag. | "Am Sonntag ist der Supermarkt geschlossen." | „Am Sonntag ist der Supermarkt geschlossen.“ | Closed on Sunday.
+## Einladung zur Party
+Liebe Maria,
+am Samstag habe ich Geburtstag und ich mache eine Party. Die Party beginnt um 19 Uhr bei mir zu Hause, in der Gartenstraße 12. Ich koche Tacos und mein Bruder macht Musik. Bitte bring etwas zu trinken mit. Kannst du kommen? Schreib mir bitte bis Donnerstag.
+Liebe Grüße, Sofia
+? Warum macht Sofia eine Party? | Sie hat Geburtstag. | Sie hat eine neue Wohnung. | Ihr Bruder kommt. | Sie heiratet. | Sie hat Geburtstag. | "am Samstag habe ich Geburtstag". | Sie hat am Samstag Geburtstag. | It's her birthday on Saturday.
+? Wo ist die Party? | Im Restaurant. | Bei Sofia zu Hause. | Bei Maria. | Im Garten vom Bruder. | Bei Sofia zu Hause. | "bei mir zu Hause, in der Gartenstraße 12". | Die Party ist bei Sofia zu Hause. | At Sofia's home.
+? Was soll Maria mitbringen? | Tacos. | Musik. | Etwas zu trinken. | Ein Geschenk. | Etwas zu trinken. | "Bitte bring etwas zu trinken mit." | „Bitte bring etwas zu trinken mit.“ | "Please bring something to drink."
+? Bis wann soll Maria antworten? | Bis Samstag. | Bis Donnerstag. | Bis Freitag. | Bis heute. | Bis Donnerstag. | "Schreib mir bitte bis Donnerstag." | „Schreib mir bitte bis Donnerstag.“ | "Write to me by Thursday."
+## Der Deutschkurs
+Der Deutschkurs A1 beginnt am 3. März. Der Kurs ist dreimal pro Woche: Montag, Mittwoch und Freitag von 18 bis 20 Uhr. Die Lehrerin heißt Frau Schmidt. Im Kurs sind zwölf Personen aus acht Ländern. Das Buch kostet 25 Euro. Der Kurs ist im Raum 104 im ersten Stock.
+? Wie oft pro Woche ist der Kurs? | Einmal. | Zweimal. | Dreimal. | Jeden Tag. | Dreimal. | Lunes, miércoles y viernes. | Montag, Mittwoch und Freitag: dreimal. | Three times: Mon, Wed, Fri.
+? Wie lange dauert eine Kursstunde? | Eine Stunde. | Zwei Stunden. | Drei Stunden. | 30 Minuten. | Zwei Stunden. | De 18 a 20 h = dos horas. | Von 18 bis 20 Uhr: zwei Stunden. | 6 to 8 pm = two hours.
+? Wie viele Personen lernen im Kurs? | Acht. | Zwölf. | 25. | 104. | Zwölf. | "zwölf Personen aus acht Ländern". | Zwölf Personen; acht ist die Zahl der Länder. | Twelve people; eight is the number of countries.
+? Wo ist der Kurs? | Im Erdgeschoss. | Im ersten Stock. | Im Raum 25. | Bei Frau Schmidt. | Im ersten Stock. | "Raum 104 im ersten Stock". | Im Raum 104 im ersten Stock. | Room 104 on the first floor.
+## Das Wetter am Wochenende
+Am Samstag scheint in ganz Deutschland die Sonne. Es wird warm, bis 25 Grad. Am Sonntag kommen Wolken aus dem Westen. Am Nachmittag regnet es im Norden, zum Beispiel in Hamburg. Im Süden, in München, bleibt es trocken, aber es ist nur 18 Grad warm. Nehmen Sie am Sonntag eine Jacke mit!
+? Wie ist das Wetter am Samstag? | Es regnet. | Es ist sonnig und warm. | Es schneit. | Es ist kalt. | Es ist sonnig und warm. | Sol y hasta 25 grados. | Die Sonne scheint, bis 25 Grad. | Sunny, up to 25 degrees.
+? Wo regnet es am Sonntag? | In München. | Im Norden. | Im Süden. | Überall. | Im Norden. | "regnet es im Norden, zum Beispiel in Hamburg". | Im Norden regnet es. | It rains in the north.
+? Wie warm ist es am Sonntag in München? | 25 Grad. | 18 Grad. | 8 Grad. | 30 Grad. | 18 Grad. | "nur 18 Grad warm". | In München ist es 18 Grad warm. | 18 degrees in Munich.
+? Was soll man am Sonntag mitnehmen? | Einen Regenschirm. | Eine Jacke. | Eine Sonnenbrille. | Ein Buch. | Eine Jacke. | "Nehmen Sie am Sonntag eine Jacke mit!" | „Nehmen Sie eine Jacke mit!“ | "Take a jacket!"
+## Beim Arzt
+Praxis Dr. Becker. Unsere Sprechzeiten: Montag bis Donnerstag von 8 bis 12 Uhr und von 15 bis 18 Uhr. Freitag nur von 8 bis 12 Uhr. Bitte bringen Sie Ihre Versichertenkarte mit. Ohne Termin müssen Sie oft lange warten. Termine bekommen Sie am Telefon oder online. Im Notfall rufen Sie bitte 112 an.
+? Wann ist die Praxis am Freitagnachmittag geöffnet? | Von 15 bis 18 Uhr. | Gar nicht. | Von 8 bis 12 Uhr. | Den ganzen Tag. | Gar nicht. | El viernes solo abre de 8 a 12. | Freitag nur vormittags, nachmittags ist sie zu. | Friday mornings only, closed in the afternoon.
+? Was soll man mitbringen? | Einen Termin. | Die Versichertenkarte. | Geld. | Ein Foto. | Die Versichertenkarte. | "Bitte bringen Sie Ihre Versichertenkarte mit." | Man soll die Versichertenkarte mitbringen. | Bring your insurance card.
+? Was passiert ohne Termin? | Man darf nicht kommen. | Man muss oft lange warten. | Man muss mehr bezahlen. | Man kommt sofort dran. | Man muss oft lange warten. | Sin cita a menudo hay que esperar mucho. | „Ohne Termin müssen Sie oft lange warten.“ | Without an appointment you often wait long.
+? Was macht man im Notfall? | Man schreibt eine E-Mail. | Man ruft 112 an. | Man wartet bis Montag. | Man geht online. | Man ruft 112 an. | En una emergencia: 112. | Im Notfall 112 anrufen. | In an emergency call 112.
+## Familie Huber
+Das ist Familie Huber. Peter Huber ist 42 Jahre alt und arbeitet als Koch. Seine Frau Anna ist Lehrerin. Sie haben zwei Kinder: Jonas ist zehn und Mia ist sechs. Mia geht noch nicht in die Schule, sie geht in den Kindergarten. Die Familie hat auch einen Hund. Er heißt Bello und ist schon zwölf Jahre alt. Die Hubers wohnen in einem Haus mit Garten in Graz.
+? Was ist Peter von Beruf? | Lehrer. | Koch. | Arzt. | Verkäufer. | Koch. | "arbeitet als Koch" = trabaja de cocinero. | Peter arbeitet als Koch. | Peter works as a cook.
+? Wer geht in den Kindergarten? | Jonas. | Mia. | Anna. | Bello. | Mia. | Mia tiene seis años y va al kínder. | Mia geht in den Kindergarten. | Mia goes to kindergarten.
+? Wie alt ist der Hund? | Sechs Jahre. | Zehn Jahre. | Zwölf Jahre. | 42 Jahre. | Zwölf Jahre. | "schon zwölf Jahre alt". | Bello ist zwölf Jahre alt. | Bello is twelve.
+? Wo wohnt die Familie? | In einer Wohnung in Wien. | In einem Haus in Graz. | Bei den Großeltern. | In einem Hotel. | In einem Haus in Graz. | "in einem Haus mit Garten in Graz". | Sie wohnen in einem Haus in Graz. | In a house in Graz.
+## Im Restaurant
+Kellner: Guten Abend! Was möchten Sie trinken?
+Gast: Ich nehme ein Mineralwasser, bitte.
+Kellner: Und was möchten Sie essen?
+Gast: Ich hätte gern die Gemüsesuppe und dann den Fisch mit Reis.
+Kellner: Der Fisch ist leider aus. Wir haben noch Hähnchen mit Kartoffeln.
+Gast: Gut, dann nehme ich das Hähnchen. Und danach einen Kaffee.
+? Was trinkt der Gast? | Einen Kaffee und Wein. | Ein Mineralwasser. | Einen Tee. | Saft. | Ein Mineralwasser. | Pide un agua mineral (y café al final). | Er nimmt ein Mineralwasser. | He orders a mineral water.
+? Warum isst der Gast keinen Fisch? | Er mag keinen Fisch. | Es gibt keinen Fisch mehr. | Der Fisch ist zu teuer. | Er ist allergisch. | Es gibt keinen Fisch mehr. | "Der Fisch ist leider aus." = ya no hay. | „Der Fisch ist leider aus“ = es gibt keinen mehr. | "The fish is sold out."
+? Was isst der Gast als Hauptgericht? | Fisch mit Reis. | Hähnchen mit Kartoffeln. | Gemüsesuppe. | Nur Suppe. | Hähnchen mit Kartoffeln. | Toma el pollo con papas. | Er nimmt das Hähnchen mit Kartoffeln. | He takes the chicken with potatoes.
+? Was möchte der Gast am Ende? | Die Rechnung. | Einen Kaffee. | Ein Dessert. | Noch ein Wasser. | Einen Kaffee. | "Und danach einen Kaffee." | „Und danach einen Kaffee.“ | "And then a coffee."

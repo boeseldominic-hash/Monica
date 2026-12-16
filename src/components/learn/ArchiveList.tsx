@@ -46,14 +46,20 @@ export function ArchiveList({ items }: { items: ArchiveItem[] | null }) {
                 </span>
               </div>
               <p className="mt-3 font-display text-xl font-bold">
-                {a.ex.kind === "order" ? a.ex.answer : a.ex.sentence.replace("___", `[${a.ex.answer}]`)}
+                {a.ex.kind === "order"
+                  ? a.ex.answer
+                  : a.ex.kind === "match"
+                    ? a.ex.explanation
+                    : a.ex.kind === "reading"
+                      ? `${a.ex.passage?.title ?? ""}: ${a.ex.sentence} → ${a.ex.answer}`
+                      : a.ex.sentence.replace("___", `[${a.ex.answer}]`)}
               </p>
-              {!a.correct && (
+              {!a.correct && a.ex.kind !== "match" && (
                 <p className="mt-1 text-sm">
                   {t("yourAnswer")}: <span className="font-semibold line-through decoration-coral decoration-2">{a.given}</span>
                 </p>
               )}
-              <p className="mt-2 text-sm text-ink-soft">{a.ex.explanation}</p>
+              {a.ex.kind !== "match" && <p className="mt-2 text-sm text-ink-soft">{a.ex.explanation}</p>}
               {a.ex.translation && <p className="mt-1 text-sm text-ink-soft italic">{a.ex.translation}</p>}
             </li>
           ))}

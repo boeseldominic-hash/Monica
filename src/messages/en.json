@@ -315,7 +315,9 @@
     "kinds": {
       "choice": "Choose the correct answer.",
       "gap": "Type the missing word.",
-      "order": "Put the words in the right order."
+      "order": "Put the words in the right order.",
+      "match": "Match each German word with its translation.",
+      "reading": "Read the text and choose the correct answer."
     },
     "check": "Check",
     "next": "Next",
@@ -352,6 +354,9 @@
     "resetScore": "Delete my score",
     "resetConfirm": "Are you sure? Your points, archive and progress will be deleted.",
     "resetYes": "Yes, delete",
-    "resetNo": "Cancel"
+    "resetNo": "Cancel",
+    "matchHelp": "Tap a German word, then its translation. Tap a pair to undo it.",
+    "readText": "Text",
+    "question": "Question"
   }
 }

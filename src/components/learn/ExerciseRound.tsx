@@ -5,7 +5,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { PixelSchnauzer } from "@/components/PixelSchnauzer";
-import { isCorrect, PERFECT_BONUS, pointsFor, type Exercise } from "@/lib/exercises/types";
+import { isCorrect, MATCH_SEP, PERFECT_BONUS, pointsFor, type Exercise } from "@/lib/exercises/types";
 import { forgetSeen, loadProgress, saveRound, type ArchiveEntry } from "@/lib/exercises/local";
 import type { Level } from "@/content/grammar";
 
@@ -153,7 +153,7 @@ export function ExerciseRound({ level }: { level: Level }) {
                 role="status"
               >
                 <p className="font-display text-xl font-bold">{lastCorrect ? t("correct") : t("wrong")}</p>
-                {!lastCorrect && (
+                {!lastCorrect && current.kind !== "match" && (
                   <p className="mt-1">
                     {t("solution")}: <strong>{current.answer}</strong>
                   </p>
@@ -230,7 +230,40 @@ function ExerciseCard({ ex, locked, onAnswer }: { ex: Exercise; locked: boolean;
         <p className="text-sm font-bold text-ink-soft">{ex.instruction}</p>
       </div>
 
-      {ex.kind !== "order" && (
+      {ex.kind === "reading" && ex.passage && (
+        <>
+          <article className="mt-5 max-h-[22rem] overflow-y-auto rounded-2xl border-2 border-ink bg-cream p-5">
+            <h3 className="font-display text-xl font-bold">{ex.passage.title}</h3>
+            {ex.passage.text.split(/\n\s*\n/).map((para, i) => (
+              <p key={i} className="mt-3 whitespace-pre-line leading-relaxed">{para}</p>
+            ))}
+          </article>
+          <p className="mt-5 font-display text-xl font-bold leading-snug sm:text-2xl">{ex.sentence}</p>
+          <div className="mt-4 grid gap-3">
+            {ex.options.map((o, i) => {
+              const state = !locked ? "" : o === ex.answer ? "bg-mint-soft" : o === given ? "bg-coral-soft" : "opacity-60";
+              return (
+                <button
+                  key={o}
+                  disabled={locked}
+                  onClick={() => {
+                    setGiven(o);
+                    onAnswer(o);
+                  }}
+                  className={`btn btn-light justify-start !rounded-2xl text-left ${state}`}
+                >
+                  <span className="mr-2 font-display font-bold">{"abcd"[i]})</span>
+                  {o}
+                </button>
+              );
+            })}
+          </div>
+        </>
+      )}
+
+      {ex.kind === "match" && <MatchBoard ex={ex} locked={locked} onAnswer={onAnswer} />}
+
+      {(ex.kind === "choice" || ex.kind === "gap") && (
         <p className="mt-5 font-display text-2xl font-bold leading-relaxed sm:text-3xl">
           {before}
           <span className="mx-1 inline-block min-w-20 border-b-4 border-dashed border-coral px-1 text-center text-coral">
@@ -342,6 +375,103 @@ function ExerciseCard({ ex, locked, onAnswer }: { ex: Exercise; locked: boolean;
               {t("yourAnswer")}: <span className="font-semibold text-ink">{given}</span>
             </p>
           )}
+        </div>
+      )}
+    </div>
+  );
+}
+
+const PAIR_COLORS = ["bg-sun", "bg-sky-soft", "bg-mint-soft", "bg-coral-soft", "bg-sun-soft"];
+
+/** Zuordnen: deutsches Wort antippen, dann die Übersetzung. Antwort = deutsche Wörter in der Reihenfolge der rechten Spalte. */
+function MatchBoard({ ex, locked, onAnswer }: { ex: Exercise; locked: boolean; onAnswer: (given: string) => void }) {
+  const t = useTranslations("learn");
+  const right = ex.right ?? [];
+  const [sel, setSel] = useState<number | null>(null);
+  // pairs[r] = Index des deutschen Worts, das der Übersetzung r zugeordnet ist
+  const [pairs, setPairs] = useState<(number | null)[]>(() => right.map(() => null));
+  const solution = ex.answer.split(MATCH_SEP);
+
+  useEffect(() => {
+    setSel(null);
+    setPairs((ex.right ?? []).map(() => null));
+  }, [ex.id, ex.right]);
+
+  const colorOfLeft = (l: number) => {
+    const r = pairs.indexOf(l);
+    return r >= 0 ? PAIR_COLORS[r % PAIR_COLORS.length] : "";
+  };
+  const pickRight = (r: number) => {
+    if (locked) return;
+    if (sel === null) {
+      if (pairs[r] !== null) setPairs(pairs.map((p, i) => (i === r ? null : p)));
+      return;
+    }
+    setPairs(pairs.map((p, i) => (i === r ? sel : p === sel ? null : p)));
+    setSel(null);
+  };
+  const pickLeft = (l: number) => {
+    if (locked) return;
+    const r = pairs.indexOf(l);
+    if (r >= 0) {
+      setPairs(pairs.map((p, i) => (i === r ? null : p)));
+      setSel(null);
+    } else setSel(sel === l ? null : l);
+  };
+  const complete = pairs.every((p) => p !== null);
+
+  return (
+    <div className="mt-5">
+      <p className="text-sm text-ink-soft">{t("matchHelp")}</p>
+      <div className="mt-4 grid grid-cols-2 gap-3 sm:gap-6">
+        <div className="grid content-start gap-2">
+          {ex.options.map((w, l) => (
+            <button
+              key={w}
+              disabled={locked}
+              data-left={l}
+              onClick={() => pickLeft(l)}
+              className={`rounded-2xl border-2 border-ink px-3 py-2.5 text-left font-semibold ${colorOfLeft(l) || "bg-paper"} ${
+                sel === l ? "ring-4 ring-coral" : ""
+              }`}
+            >
+              {w}
+            </button>
+          ))}
+        </div>
+        <div className="grid content-start gap-2">
+          {right.map((w, r) => {
+            const p = pairs[r];
+            const ok = locked && p !== null && ex.options[p] === solution[r];
+            const state = locked ? (ok ? "bg-mint-soft" : "bg-coral-soft") : p !== null ? PAIR_COLORS[r % PAIR_COLORS.length] : "bg-cream";
+            return (
+              <button
+                key={w}
+                disabled={locked}
+                data-right={r}
+                onClick={() => pickRight(r)}
+                className={`rounded-2xl border-2 border-ink px-3 py-2.5 text-left ${state}`}
+              >
+                <span className="block">{w}</span>
+                {p !== null && !locked && <span className="block text-xs font-bold text-ink-soft">↔ {ex.options[p]}</span>}
+                {locked && (
+                  <span className="block text-xs font-bold">
+                    {ok ? `✓ ${solution[r]}` : `✗ ${p !== null ? ex.options[p] : "–"} → ${solution[r]}`}
+                  </span>
+                )}
+              </button>
+            );
+          })}
+        </div>
+      </div>
+      {!locked && (
+        <div className="mt-5 flex gap-3">
+          <button className="btn btn-primary" disabled={!complete} onClick={() => onAnswer(pairs.map((p) => (p === null ? "" : ex.options[p])).join(MATCH_SEP))}>
+            {t("check")}
+          </button>
+          <button className="btn btn-light" disabled={pairs.every((p) => p === null)} onClick={() => setPairs(right.map(() => null))}>
+            {t("clear")}
+          </button>
         </div>
       )}
     </div>

@@ -9,7 +9,7 @@ import type { Level, L } from "./grammar";
 export type PoolItem = {
   id: string;
   level: Level;
-  kind: "choice" | "gap" | "order";
+  kind: "choice" | "gap" | "order" | "match" | "reading";
   topic: string;
   sentence: string;
   hint?: string;
@@ -18,6 +18,10 @@ export type PoolItem = {
   alternatives?: string[];
   explanation: L;
   translation: { es: string; en: string };
+  /** match: Wortpaare in der Reihenfolge der rechten Spalte */
+  pairs?: { de: string; es: string; en: string }[];
+  /** reading: ID des Lesetexts (src/content/pool/texte.json) */
+  passage?: string;
 };
 
 export const BANK: PoolItem[] = [
