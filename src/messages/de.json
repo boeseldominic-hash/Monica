@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "title": "Deutsch con Monica · Deutschunterricht für Spanischsprachige",
+    "description": "Deutsch lernen mit Monica: Einzelunterricht per Google Meet, Erklärungen auf Spanisch und eine Übungsplattform von A1 bis C2."
+  },
+  "nav": {
+    "about": "Monica",
+    "method": "So funktioniert's",
+    "levels": "Niveaus",
+    "portal": "Plattform",
+    "pricing": "Preise",
+    "faq": "Fragen",
+    "login": "Anmelden",
+    "cta": "Probestunde",
+    "language": "Sprache",
+    "menu": "Menü"
+  },
+  "hero": {
+    "eyebrow": "Deutschunterricht für Spanischsprachige",
+    "titleA": "Lerne Deutsch",
+    "titleB": "mit jemandem, der es selbst gelernt hat.",
+    "subtitle": "Ich bin Monica, Mexikanerin und Deutschlehrerin. Ich erkläre dir Deutsch in deiner Sprache, mit Geduld, Humor und einem klaren Plan von A1 bis C2.",
+    "cta": "Probestunde buchen",
+    "secondary": "So funktioniert's",
+    "badges": ["Einzelunterricht per Google Meet", "Erklärungen auf Spanisch", "Übungen von A1 bis C2"],
+    "photo": "Foto von Monica"
+  },
+  "about": {
+    "kicker": "Hallo, ich bin Monica",
+    "title": "Ich weiß, wo dein Deutsch hängt, weil ich selbst dort war.",
+    "p1": "Ich bin in Mexiko geboren und habe Deutsch gelernt wie du: zwischen Artikeln ohne erkennbare Logik, Fällen, die alles verändern, und endlos langen Wörtern. Deshalb weiß ich genau, was Spanischsprachigen schwerfällt und wie man es löst.",
+    "p2": "Mein Unterricht ist persönlich, strukturiert und macht Spaß, und er richtet sich immer nach deinem Ziel: reisen, studieren, arbeiten oder in einem deutschsprachigen Land leben.",
+    "facts": [
+      { "title": "Mexikanerin", "text": "Ich verstehe deine Sprache und deine Denkweise." },
+      { "title": "Drei Sprachen", "text": "Unterricht auf Spanisch, Deutsch oder Englisch." },
+      { "title": "Persönlicher Plan", "text": "Ein klarer Weg von A1 bis C2." }
+    ]
+  },
+  "method": {
+    "kicker": "So funktioniert's",
+    "title": "Von der ersten Stunde bis zum sicheren Sprechen",
+    "steps": [
+      { "title": "Probestunde", "text": "30 Minuten, um uns kennenzulernen, dein Niveau zu sehen und dein Ziel festzulegen." },
+      { "title": "Dein Plan", "text": "Ich stelle dir einen Weg nach Niveaus zusammen, mit klaren Themen und Zielen." },
+      { "title": "Live-Unterricht", "text": "Einzelstunden per Google Meet, gebucht in deiner eigenen Zeitzone." },
+      { "title": "Üben zwischen den Stunden", "text": "Jeden Tag neue Übungen auf der Plattform, mit deinem Schnauzer an deiner Seite." }
+    ]
+  },
+  "levels": {
+    "kicker": "Lehrstruktur",
+    "title": "Dein Weg von A1 bis C2",
+    "subtitle": "Nach dem Gemeinsamen Europäischen Referenzrahmen. Jedes Niveau hat klare Themen und passende Übungen.",
+    "items": [
+      { "code": "A1", "name": "Anfänger", "text": "Begrüßen, dich vorstellen, der/die/das, Präsens und Alltag." },
+      { "code": "A2", "name": "Grundlagen", "text": "Perfekt, Akkusativ und Dativ, Modalverben, Tagesablauf und Pläne." },
+      { "code": "B1", "name": "Mittelstufe", "text": "Nebensätze, Präpositionen und Präteritum. Du kommst im Job und auf Reisen zurecht." },
+      { "code": "B2", "name": "Gute Mittelstufe", "text": "Adjektivendungen, Konjunktiv II, Passiv. Du diskutierst und sprichst flüssig." },
+      { "code": "C1", "name": "Fortgeschritten", "text": "Aktuelle Texte, Nominalstil und Nuancen für Studium und Beruf." },
+      { "code": "C2", "name": "Meisterschaft", "text": "Aktuelle Artikel analysieren, Stil und fast muttersprachliche Präzision." }
+    ]
+  },
+  "portal": {
+    "kicker": "Übungsplattform",
+    "title": "Für die Tage ohne Unterricht",
+    "subtitle": "Übungen, die sich nie wiederholen, mit Punkten, Serien und einem Pixel-Schnauzer, der mit dir feiert.",
+    "features": [
+      { "title": "Unendlich viele Übungen", "text": "Für dein Niveau erzeugt: Artikel, Endungen, Fälle und Verben. Nie zweimal dieselbe Frage." },
+      { "title": "Punkte und Serien", "text": "Jede Antwort zählt. Sieh deinen Fortschritt pro Thema und halte deine Tagesserie." },
+      { "title": "Lernarchiv", "text": "Schau dir alles Gelöste noch einmal an, mit Lösung und Erklärung." },
+      { "title": "Grammatikportal", "text": "Klare Regeln mit farbigen Beispielen, von Monica geprüft." }
+    ],
+    "soon": "Bald verfügbar",
+    "demoQuestion": "Ich gebe ___ Hund einen Knochen.",
+    "demoOptions": ["der", "dem", "den"],
+    "demoCorrect": "Richtig! Dativ: dem Hund. +10 Punkte",
+    "demoWrong": "Fast. Nach „geben“ steht die Person im Dativ: dem Hund.",
+    "demoTry": "Probier's aus:"
+  },
+  "pricing": {
+    "kicker": "Preise",
+    "title": "Klare Preise in US-Dollar",
+    "subtitle": "Du bezahlst direkt auf der Seite. Ohne Vermittler, ohne Überraschungen.",
+    "trial": "Probestunde",
+    "trialNote": "30 Min. · wird beim ersten Paket angerechnet",
+    "single": "Einzelstunde",
+    "singleNote": "60 Min. per Google Meet",
+    "pack5": "5er-Paket",
+    "pack10": "10er-Paket",
+    "perLesson": "{price} USD pro Stunde",
+    "portal": "Übungsplattform",
+    "perMonth": "/Monat",
+    "yearly": "oder {price} USD im Jahr",
+    "included": "Inklusive, solange ein Paket läuft",
+    "popular": "Beliebt",
+    "choose": "Auswählen"
+  },
+  "faq": {
+    "kicker": "Fragen",
+    "title": "Was alle wissen wollen",
+    "items": [
+      { "q": "Muss ich schon Deutsch können?", "a": "Nein. Wir fangen bei null an, wenn nötig, und ich erkläre dir alles auf Spanisch." },
+      { "q": "Wie läuft der Unterricht ab?", "a": "Einzeln per Google Meet. Den Link bekommst du bei der Buchung, dazu eine Erinnerung vor der Stunde." },
+      { "q": "In welcher Zeitzone unterrichtest du?", "a": "Du buchst in deiner eigenen Zeitzone, der Kalender rechnet automatisch um." },
+      { "q": "Kann ich die Plattform ohne Unterricht nutzen?", "a": "Ja, das Monatsabo funktioniert eigenständig. Mit einem Stundenpaket ist es inklusive." },
+      { "q": "Kann ich das Abo kündigen?", "a": "Ja, jederzeit mit einem Klick in deinem Konto." }
+    ]
+  },
+  "cta": {
+    "title": "Fangen wir an?",
+    "text": "Buch deine Probestunde, und in 30 Minuten kennst du dein Niveau und deinen nächsten Schritt.",
+    "button": "Probestunde buchen"
+  },
+  "footer": {
+    "tagline": "Deutsch mit mexikanischem Herz.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "grammar": "Grammatik",
+    "rights": "Alle Rechte vorbehalten."
+  },
+  "dog": {
+    "name": "Max",
+    "bubbles": ["Hallo!", "Wuff! Üben wir?", "der, die, das… du schaffst das!", "¡Hola, Freund!"]
+  },
+  "auth": {
+    "title": "Anmelden",
+    "subtitle": "Wir schicken dir einen Zauberlink per E-Mail. Ohne Passwort.",
+    "email": "Deine E-Mail",
+    "send": "Link senden",
+    "sending": "Wird gesendet…",
+    "sent": "Fertig! Schau in dein Postfach und öffne den Link.",
+    "error": "Etwas ist schiefgelaufen. Bitte versuch es noch einmal.",
+    "notConfigured": "Die Anmeldung ist noch nicht aktiv. Bald kannst du hier dein Konto anlegen.",
+    "logout": "Abmelden"
+  },
+  "area": {
+    "studentTitle": "Dein Bereich",
+    "adminTitle": "Monicas Übersicht",
+    "portalTitle": "Übungsplattform",
+    "grammarTitle": "Grammatikportal",
+    "grammarText": "Wir bereiten die ersten Seiten vor: Artikel, Fälle, Endungen und vieles mehr.",
+    "preview": "Vorschau: Dieser Bereich wird in der nächsten Phase aktiviert.",
+    "needLogin": "Bitte melde dich an.",
+    "forbidden": "Dieser Bereich ist nur für Monica.",
+    "subscribe": "Aktiviere dein Abo, um zu üben.",
+    "hello": "Hallo, {name}",
+    "student": ["Nächste Stunde", "Deine Punkte", "Dein Niveau"],
+    "admin": ["Einnahmen im Monat", "Schüler", "Kalender"],
+    "back": "Zur Startseite"
+  }
+}

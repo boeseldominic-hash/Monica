@@ -1,0 +1,33 @@
+"use client";
+
+import { useLocale, useTranslations } from "next-intl";
+import { usePathname, useRouter } from "@/i18n/navigation";
+import { routing, type Locale } from "@/i18n/routing";
+
+const LABELS: Record<Locale, string> = { es: "ES", de: "DE", en: "EN" };
+const NAMES: Record<Locale, string> = { es: "Español", de: "Deutsch", en: "English" };
+
+export function LanguageSwitcher() {
+  const t = useTranslations("nav");
+  const locale = useLocale() as Locale;
+  const pathname = usePathname();
+  const router = useRouter();
+
+  return (
+    <div role="group" aria-label={t("language")} className="flex rounded-full border-2 border-ink bg-paper p-0.5 text-xs font-bold">
+      {routing.locales.map((l) => (
+        <button
+          key={l}
+          type="button"
+          lang={l}
+          title={NAMES[l]}
+          aria-pressed={l === locale}
+          onClick={() => router.replace(pathname, { locale: l })}
+          className={`rounded-full px-2.5 py-1 transition-colors ${l === locale ? "bg-ink text-cream" : "hover:bg-sun-soft"}`}
+        >
+          {LABELS[l]}
+        </button>
+      ))}
+    </div>
+  );
+}
