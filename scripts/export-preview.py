@@ -32,6 +32,8 @@ for loc, fname in FILES.items():
         css += css_cache[href]
     html = re.sub(r"<script\b[^>]*>.*?</script>", "", html, flags=re.S)
     html = re.sub(r"<link[^>]+(?:stylesheet|preload|modulepreload)[^>]*>", "", html)
+    html = re.sub(r'srcSet="[^"]*"|srcset="[^"]*"', "", html)
+    html = re.sub(r'src="/_next/image\?url=%2F([^&"]+)[^"]*"', lambda m: f'src="{m.group(1)}"', html)
     html = html.replace('style="opacity:0.001;transform:translateY(28px)"', "")
     for l2, f2 in FILES.items():
         html = html.replace(f'href="/{loc}#', 'href="#') if l2 == loc else html

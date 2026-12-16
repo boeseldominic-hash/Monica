@@ -80,7 +80,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               </ul>
             </Reveal>
             <Reveal delay={0.15} className="relative mx-auto w-full max-w-md">
-              <MonicaPhoto label={t("hero.photo")} />
+              <MonicaPhoto label={t("hero.photo")} src="/monica.jpg" />
               <div className="absolute -bottom-10 -left-8 sm:-left-16">
                 <PixelSchnauzer size={200} bubbles={bubbles} label={t("dog.name")} />
               </div>

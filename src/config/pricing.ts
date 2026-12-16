@@ -1,4 +1,4 @@
-// VORSCHLAG, noch nicht von Dominic und Monica bestätigt.
+// Von Dominic bestätigt am 2026-12-16.
 // Dominics ursprüngliche Preise: Stunde 20 USD, Lernportal 10 USD/Monat.
 export const pricing = {
   currency: "USD",
