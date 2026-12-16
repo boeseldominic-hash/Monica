@@ -288,6 +288,7 @@
         "text": "Simulacros por módulo (Lesen, Hören, Schreiben, Sprechen) para tu certificado."
       }
     ],
-    "price": "{price} USD/mes"
+    "price": "+{price} USD/mes",
+    "total": "Total con la plataforma: {total} USD/mes"
   }
 }

@@ -288,6 +288,7 @@
         "text": "Mock exams for reading, listening, writing and speaking on the way to your certificate."
       }
     ],
-    "price": "{price} USD/month"
+    "price": "+{price} USD/month",
+    "total": "Total with the platform: {total} USD/month"
   }
 }

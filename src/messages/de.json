@@ -288,6 +288,7 @@
         "text": "Probeprüfungen für Lesen, Hören, Schreiben und Sprechen auf dem Weg zum Zertifikat."
       }
     ],
-    "price": "{price} USD/Monat"
+    "price": "+{price} USD/Monat",
+    "total": "Gesamt mit Plattform: {total} USD/Monat"
   }
 }
