@@ -161,7 +161,13 @@
     "yearly": "oder {price} USD im Jahr",
     "included": "Inklusive, solange ein Paket läuft",
     "popular": "Beliebt",
-    "choose": "Auswählen"
+    "choose": "Auswählen",
+    "nativeKicker": "Sprechpraxis",
+    "nativeTitle": "Deutsch sprechen mit Dominic, Muttersprachler",
+    "nativeText": "Dominic ist Monicas Mann und spricht Deutsch als Muttersprache. Er ist kein Lehrer: Bei ihm gibt es keine Grammatik und keine Übungen, nur freies Gespräch, damit du lockerer sprichst und echtes Deutsch hörst, auf jedem Niveau.",
+    "nativeNote": "60 Min. Gespräch per Google Meet",
+    "nativeCta": "Gespräch buchen",
+    "perHour": "/Stunde"
   },
   "faq": {
     "kicker": "Fragen",
@@ -173,7 +179,7 @@
       },
       {
         "q": "Unterrichtest du alle Niveaus?",
-        "a": "Live-Unterricht gebe ich von A1 bis B1. Für B2, C1 und C2 gibt es die Übungsplattform mit aktuellen Texten und anspruchsvollen Themen."
+        "a": "Live-Unterricht gebe ich von A1 bis B1. Für B2, C1 und C2 gibt es die Übungsplattform mit aktuellen Texten und anspruchsvollen Themen. Zum Sprechenüben kannst du ein Gespräch mit Dominic buchen, einem deutschen Muttersprachler (ohne Grammatik, nur Sprechen)."
       },
       {
         "q": "Wie läuft der Unterricht ab?",

@@ -161,7 +161,13 @@
     "yearly": "o {price} USD al año",
     "included": "Incluida mientras tengas un paquete activo",
     "popular": "Más popular",
-    "choose": "Elegir"
+    "choose": "Elegir",
+    "nativeKicker": "Práctica de conversación",
+    "nativeTitle": "Habla alemán con Dominic, hablante nativo",
+    "nativeText": "Dominic es el esposo de Monica y su lengua materna es el alemán. No es profesor: con él no hay gramática ni ejercicios, solo conversación libre para ganar soltura y escuchar alemán real, en cualquier nivel.",
+    "nativeNote": "60 min de conversación por Google Meet",
+    "nativeCta": "Reservar conversación",
+    "perHour": "/hora"
   },
   "faq": {
     "kicker": "Preguntas",
@@ -173,7 +179,7 @@
       },
       {
         "q": "¿Das clases en todos los niveles?",
-        "a": "Doy clases en vivo de A1 a B1. Para B2, C1 y C2 tienes la plataforma de ejercicios, con textos actuales y temas avanzados."
+        "a": "Doy clases en vivo de A1 a B1. Para B2, C1 y C2 tienes la plataforma de ejercicios, con textos actuales y temas avanzados. Si quieres practicar la conversación, puedes reservar una sesión de conversación con Dominic, hablante nativo (sin gramática, solo hablar)."
       },
       {
         "q": "¿Cómo son las clases?",

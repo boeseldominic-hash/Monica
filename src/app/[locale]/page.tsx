@@ -7,7 +7,7 @@ import { ExerciseDemo } from "@/components/ExerciseDemo";
 import { MonicaPhoto } from "@/components/MonicaPhoto";
 import { WordMarquee } from "@/components/WordMarquee";
 import { pricing } from "@/config/pricing";
-import { bookingUrl } from "@/config/site";
+import { bookingUrl, nativeBookingUrl } from "@/config/site";
 
 type Item = { title: string; text: string };
 type Level = { code: string; name: string; text: string };
@@ -268,6 +268,28 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               />
               <PriceCard title={t("pricing.pack10")} price={pricing.pack10} note={t("pricing.perLesson", { price: pricing.pack10 / 10 })} color="bg-paper" cta={t("pricing.choose")} />
             </div>
+            <Reveal delay={0.05}>
+              <div className="card mt-8 flex flex-col items-start gap-6 bg-sky-soft p-7 md:flex-row md:items-center">
+                <span className="flex size-16 shrink-0 items-center justify-center rounded-full border-2 border-ink bg-paper font-display text-2xl font-bold" aria-hidden>
+                  DE
+                </span>
+                <div className="flex-1">
+                  <p className="text-xs font-bold uppercase tracking-widest text-ink-soft">{t("pricing.nativeKicker")}</p>
+                  <h3 className="mt-1 font-display text-2xl font-bold">{t("pricing.nativeTitle")}</h3>
+                  <p className="mt-2 max-w-2xl text-ink-soft">{t("pricing.nativeText")}</p>
+                  <p className="mt-2 text-sm font-bold">{t("pricing.nativeNote")}</p>
+                </div>
+                <div className="flex flex-col items-start gap-3 md:items-end">
+                  <p className="font-display text-5xl font-bold">
+                    {pricing.native}
+                    <span className="text-lg font-bold text-ink-soft"> USD{t("pricing.perHour")}</span>
+                  </p>
+                  <a href={nativeBookingUrl} className="btn btn-light">
+                    {t("pricing.nativeCta")}
+                  </a>
+                </div>
+              </div>
+            </Reveal>
             <Reveal delay={0.1}>
               <div className="card mt-8 flex flex-col items-start gap-6 bg-ink p-7 text-cream sm:flex-row sm:items-center">
                 <PixelSchnauzer size={90} />

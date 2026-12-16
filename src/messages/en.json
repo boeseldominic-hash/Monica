@@ -161,7 +161,13 @@
     "yearly": "or {price} USD per year",
     "included": "Included while you have an active package",
     "popular": "Most popular",
-    "choose": "Choose"
+    "choose": "Choose",
+    "nativeKicker": "Speaking practice",
+    "nativeTitle": "Speak German with Dominic, a native speaker",
+    "nativeText": "Dominic is Monica's husband and a native German speaker. He isn't a teacher: there's no grammar and no exercises, just free conversation to build fluency and hear real German, at any level.",
+    "nativeNote": "60 min of conversation on Google Meet",
+    "nativeCta": "Book a conversation",
+    "perHour": "/hour"
   },
   "faq": {
     "kicker": "FAQ",
@@ -173,7 +179,7 @@
       },
       {
         "q": "Do you teach every level?",
-        "a": "I give live lessons from A1 to B1. For B2, C1 and C2 there's the practice platform, with current texts and advanced topics."
+        "a": "I give live lessons from A1 to B1. For B2, C1 and C2 there's the practice platform, with current texts and advanced topics. For speaking practice you can book a conversation session with Dominic, a native German speaker (no grammar, just talking)."
       },
       {
         "q": "What are the lessons like?",

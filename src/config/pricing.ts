@@ -6,6 +6,7 @@ export const pricing = {
   single: 25, // Einzelstunde 60 Min.
   pack5: 110,
   pack10: 200,
+  native: 35, // Sprechpraxis mit Dominic (Muttersprachler, kein Lehrer, keine Grammatik), 60 Min. (Dominic 2026-12-16)
   portalMonthly: 10,
   portalYearly: 90,
   // Zusatzmodule pro Monat, zusätzlich zum Plattform-Abo (von Dominic bestätigt 2026-12-16)
