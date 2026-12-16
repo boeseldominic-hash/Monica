@@ -11,7 +11,7 @@ const RESPONSABLE = "[Nombre completo de Monica], [domicilio], boeseldominic@out
 export const privacy: Record<Loc, LegalDoc> = {
   es: {
     title: "Aviso de privacidad",
-    updated: "Última actualización: [fecha de publicación]",
+    updated: "Última actualización: 16 de diciembre de 2026",
     intro:
       "Este aviso explica qué datos personales recabamos en deutschconmonica.com, para qué los usamos y cómo puedes ejercer tus derechos, conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares.",
     sections: [
@@ -58,7 +58,7 @@ export const privacy: Record<Loc, LegalDoc> = {
   },
   de: {
     title: "Datenschutzhinweis",
-    updated: "Stand: [Veröffentlichungsdatum]",
+    updated: "Stand: 16.12.2026",
     intro:
       "Dieser Hinweis erklärt, welche personenbezogenen Daten wir auf deutschconmonica.com erheben, wofür wir sie nutzen und wie du deine Rechte ausübst, nach dem mexikanischen Datenschutzgesetz (LFPDPPP). Rechtlich maßgeblich ist die spanische Fassung.",
     sections: [
@@ -99,7 +99,7 @@ export const privacy: Record<Loc, LegalDoc> = {
   },
   en: {
     title: "Privacy notice",
-    updated: "Last updated: [publication date]",
+    updated: "Last updated: 16 December 2026",
     intro:
       "This notice explains which personal data we collect on deutschconmonica.com, what we use it for and how you can exercise your rights, under Mexico's Federal Law on the Protection of Personal Data Held by Private Parties (LFPDPPP). The Spanish version is legally binding.",
     sections: [
@@ -143,7 +143,7 @@ export const privacy: Record<Loc, LegalDoc> = {
 export const terms: Record<Loc, LegalDoc> = {
   es: {
     title: "Términos y condiciones",
-    updated: "Última actualización: [fecha de publicación]",
+    updated: "Última actualización: 16 de diciembre de 2026",
     intro: `Estos términos regulan el uso de deutschconmonica.com y la contratación de clases y suscripciones con ${RESPONSABLE}. Al reservar o suscribirte los aceptas.`,
     sections: [
       {
@@ -195,7 +195,7 @@ export const terms: Record<Loc, LegalDoc> = {
   },
   de: {
     title: "Nutzungsbedingungen",
-    updated: "Stand: [Veröffentlichungsdatum]",
+    updated: "Stand: 16.12.2026",
     intro: `Diese Bedingungen regeln die Nutzung von deutschconmonica.com und die Buchung von Stunden und Abos bei ${RESPONSABLE}. Mit einer Buchung oder einem Abo stimmst du ihnen zu. Rechtlich maßgeblich ist die spanische Fassung.`,
     sections: [
       {
@@ -230,7 +230,7 @@ export const terms: Record<Loc, LegalDoc> = {
   },
   en: {
     title: "Terms and conditions",
-    updated: "Last updated: [publication date]",
+    updated: "Last updated: 16 December 2026",
     intro: `These terms govern the use of deutschconmonica.com and the purchase of lessons and subscriptions from ${RESPONSABLE}. By booking or subscribing you accept them. The Spanish version is legally binding.`,
     sections: [
       {
