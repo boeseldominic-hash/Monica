@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { Link } from "@/i18n/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -202,9 +203,9 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                   </Reveal>
                 ))}
               </div>
-              <p className="mt-6 inline-block rounded-full border-2 border-dashed border-ink px-3 py-1 font-pixel text-sm">
-                {t("portal.soon")}
-              </p>
+              <Link href="/lernen" className="btn btn-primary mt-8">
+                {t("portal.open")} →
+              </Link>
             </div>
             <Reveal delay={0.1}>
               <ExerciseDemo

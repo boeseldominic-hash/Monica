@@ -143,7 +143,8 @@
     ],
     "demoCorrect": "Richtig! Dativ: dem Hund. +10 Punkte",
     "demoWrong": "Falsch. Nach „geben“ steht die Person im Dativ: dem Hund.",
-    "demoTry": "Probier's aus:"
+    "demoTry": "Probier's aus:",
+    "open": "Plattform ausprobieren"
   },
   "pricing": {
     "kicker": "Preise",
@@ -209,7 +210,8 @@
     "privacy": "Datenschutz",
     "terms": "Nutzungsbedingungen",
     "grammar": "Grammatik",
-    "rights": "Alle Rechte vorbehalten."
+    "rights": "Alle Rechte vorbehalten.",
+    "platform": "Übungsplattform"
   },
   "dog": {
     "name": "Milly",
@@ -296,5 +298,56 @@
     ],
     "price": "+{price} USD/Monat",
     "total": "Gesamt mit Plattform: {total} USD/Monat"
+  },
+  "learn": {
+    "title": "Übungsplattform",
+    "subtitle": "Wähle dein Niveau. Milly stellt dir in jeder Runde neue Übungen zusammen, nie dieselben.",
+    "points": "Punkte",
+    "answered": "Beantwortet",
+    "accuracy": "Richtig",
+    "chooseLevel": "Wähle dein Niveau",
+    "start": "Runde starten",
+    "archive": "Dein Archiv",
+    "archiveText": "Alle gelösten Übungen mit Lösung und Erklärung.",
+    "archiveTitle": "Übungsarchiv",
+    "archiveEmpty": "Hier ist noch nichts. Löse deine erste Runde.",
+    "allLevels": "Alle",
+    "kinds": {
+      "choice": "Wähle die richtige Antwort.",
+      "gap": "Schreib das fehlende Wort.",
+      "order": "Bring die Wörter in die richtige Reihenfolge."
+    },
+    "check": "Prüfen",
+    "next": "Weiter",
+    "finish": "Ergebnis ansehen",
+    "correct": "Richtig!",
+    "wrong": "Falsch.",
+    "solution": "Lösung",
+    "yourAnswer": "Deine Antwort",
+    "typeHere": "Hier schreiben…",
+    "tapWords": "Tippe die Wörter in der richtigen Reihenfolge an.",
+    "clear": "Löschen",
+    "roundDone": "Runde geschafft!",
+    "roundScore": "{correct} von {total} richtig",
+    "pointsEarned": "+{points} Punkte",
+    "perfect": "Perfekte Runde! +{bonus} Bonuspunkte",
+    "again": "Noch eine Runde",
+    "back": "Zurück zu den Niveaus",
+    "loading": "Milly sucht neue Übungen…",
+    "previewNote": "Vorschau: Du siehst Beispielübungen, und dein Fortschritt bleibt nur in diesem Browser. Mit Konto erstellt Claude in jeder Runde neue Übungen.",
+    "bankDone": "Du hast alle Beispielübungen dieses Niveaus gelöst.",
+    "resetBank": "Von vorn beginnen",
+    "error": "Da ist etwas schiefgelaufen. Versuch es noch einmal.",
+    "limit": "Für heute hast du schon sehr viel geübt. Morgen gibt es mehr!",
+    "translation": "Übersetzung",
+    "progress": "Übung {n} von {total}",
+    "levelNames": {
+      "A1": "Anfänger",
+      "A2": "Grundlagen",
+      "B1": "Mittelstufe",
+      "B2": "Gute Mittelstufe",
+      "C1": "Fortgeschritten",
+      "C2": "Experte"
+    }
   }
 }

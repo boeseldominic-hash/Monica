@@ -143,7 +143,8 @@
     ],
     "demoCorrect": "¡Correcto! Dativo: dem Hund. +10 puntos",
     "demoWrong": "Incorrecto. Después de „geben“ la persona va en dativo: dem Hund.",
-    "demoTry": "Pruébalo:"
+    "demoTry": "Pruébalo:",
+    "open": "Probar la plataforma"
   },
   "pricing": {
     "kicker": "Precios",
@@ -209,7 +210,8 @@
     "privacy": "Aviso de privacidad",
     "terms": "Términos y condiciones",
     "grammar": "Gramática",
-    "rights": "Todos los derechos reservados."
+    "rights": "Todos los derechos reservados.",
+    "platform": "Plataforma"
   },
   "dog": {
     "name": "Milly",
@@ -296,5 +298,56 @@
     ],
     "price": "+{price} USD/mes",
     "total": "Total con la plataforma: {total} USD/mes"
+  },
+  "learn": {
+    "title": "Plataforma de ejercicios",
+    "subtitle": "Elige tu nivel. Milly te prepara ejercicios nuevos en cada ronda, nunca los mismos.",
+    "points": "Puntos",
+    "answered": "Respondidas",
+    "accuracy": "Aciertos",
+    "chooseLevel": "Elige tu nivel",
+    "start": "Empezar ronda",
+    "archive": "Tu archivo",
+    "archiveText": "Todos tus ejercicios resueltos, con la solución y la explicación.",
+    "archiveTitle": "Archivo de ejercicios",
+    "archiveEmpty": "Todavía no hay nada aquí. Resuelve tu primera ronda.",
+    "allLevels": "Todos",
+    "kinds": {
+      "choice": "Elige la opción correcta.",
+      "gap": "Escribe la palabra que falta.",
+      "order": "Ordena las palabras."
+    },
+    "check": "Comprobar",
+    "next": "Siguiente",
+    "finish": "Ver resultado",
+    "correct": "¡Correcto!",
+    "wrong": "Incorrecto.",
+    "solution": "Solución",
+    "yourAnswer": "Tu respuesta",
+    "typeHere": "Escribe aquí…",
+    "tapWords": "Toca las palabras en orden.",
+    "clear": "Borrar",
+    "roundDone": "¡Ronda terminada!",
+    "roundScore": "{correct} de {total} correctas",
+    "pointsEarned": "+{points} puntos",
+    "perfect": "¡Ronda perfecta! +{bonus} puntos extra",
+    "again": "Otra ronda",
+    "back": "Volver a los niveles",
+    "loading": "Milly está buscando ejercicios nuevos…",
+    "previewNote": "Vista previa: ves ejercicios de ejemplo y tu progreso se guarda solo en este navegador. Con tu cuenta, Claude crea ejercicios nuevos en cada ronda.",
+    "bankDone": "Ya resolviste todos los ejercicios de ejemplo de este nivel.",
+    "resetBank": "Empezar de nuevo",
+    "error": "Algo salió mal. Inténtalo otra vez.",
+    "limit": "Por hoy ya hiciste muchísimos ejercicios. ¡Mañana hay más!",
+    "translation": "Traducción",
+    "progress": "Ejercicio {n} de {total}",
+    "levelNames": {
+      "A1": "Principiante",
+      "A2": "Básico",
+      "B1": "Intermedio",
+      "B2": "Intermedio alto",
+      "C1": "Avanzado",
+      "C2": "Experto"
+    }
   }
 }

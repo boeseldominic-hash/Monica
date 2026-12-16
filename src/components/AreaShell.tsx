@@ -8,10 +8,23 @@ import { bookingUrl } from "@/config/site";
 import type { Access } from "@/lib/auth";
 
 /** Rahmen für Konto-Bereiche; zeigt Hinweise statt Inhalt, wenn der Zugang fehlt. */
-export async function AreaShell({ title, access, children }: { title: string; access: Access; children?: ReactNode }) {
+export async function AreaShell({
+  title,
+  subtitle,
+  access,
+  allowPreview = false,
+  children,
+}: {
+  title: string;
+  subtitle?: string;
+  access: Access;
+  /** Im Vorschau-Modus (ohne Supabase) trotzdem den Inhalt zeigen. */
+  allowPreview?: boolean;
+  children?: ReactNode;
+}) {
   const t = await getTranslations("area");
   const notice =
-    access === "preview" ? t("preview")
+    access === "preview" ? (allowPreview ? null : t("preview"))
     : access === "login" ? t("needLogin")
     : access === "forbidden" ? t("forbidden")
     : access === "subscribe" ? t("subscribe")
@@ -23,6 +36,7 @@ export async function AreaShell({ title, access, children }: { title: string; ac
       <main className="dotted-bg min-h-[70vh]">
         <div className="mx-auto max-w-5xl px-5 py-16">
           <h1 className="font-display text-5xl font-bold">{title}</h1>
+          {subtitle && <p className="mt-3 max-w-2xl text-lg text-ink-soft">{subtitle}</p>}
           {notice ? (
             <div className="card mt-10 flex flex-col items-center gap-6 p-10 text-center sm:flex-row sm:text-left">
               <PixelSchnauzer size={140} mood={access === "preview" ? "sleep" : "idle"} />

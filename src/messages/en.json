@@ -143,7 +143,8 @@
     ],
     "demoCorrect": "Correct! Dative: dem Hund. +10 points",
     "demoWrong": "Incorrect. After “geben” the person takes the dative: dem Hund.",
-    "demoTry": "Try it:"
+    "demoTry": "Try it:",
+    "open": "Try the platform"
   },
   "pricing": {
     "kicker": "Pricing",
@@ -209,7 +210,8 @@
     "privacy": "Privacy notice",
     "terms": "Terms and conditions",
     "grammar": "Grammar",
-    "rights": "All rights reserved."
+    "rights": "All rights reserved.",
+    "platform": "Practice platform"
   },
   "dog": {
     "name": "Milly",
@@ -296,5 +298,56 @@
     ],
     "price": "+{price} USD/month",
     "total": "Total with the platform: {total} USD/month"
+  },
+  "learn": {
+    "title": "Practice platform",
+    "subtitle": "Pick your level. Milly puts together new exercises every round, never the same ones.",
+    "points": "Points",
+    "answered": "Answered",
+    "accuracy": "Correct",
+    "chooseLevel": "Pick your level",
+    "start": "Start round",
+    "archive": "Your archive",
+    "archiveText": "Every exercise you've solved, with solution and explanation.",
+    "archiveTitle": "Exercise archive",
+    "archiveEmpty": "Nothing here yet. Solve your first round.",
+    "allLevels": "All",
+    "kinds": {
+      "choice": "Choose the correct answer.",
+      "gap": "Type the missing word.",
+      "order": "Put the words in the right order."
+    },
+    "check": "Check",
+    "next": "Next",
+    "finish": "See result",
+    "correct": "Correct!",
+    "wrong": "Incorrect.",
+    "solution": "Solution",
+    "yourAnswer": "Your answer",
+    "typeHere": "Type here…",
+    "tapWords": "Tap the words in the right order.",
+    "clear": "Clear",
+    "roundDone": "Round complete!",
+    "roundScore": "{correct} of {total} correct",
+    "pointsEarned": "+{points} points",
+    "perfect": "Perfect round! +{bonus} bonus points",
+    "again": "Another round",
+    "back": "Back to levels",
+    "loading": "Milly is fetching new exercises…",
+    "previewNote": "Preview: you see sample exercises and your progress stays in this browser only. With an account, Claude creates new exercises every round.",
+    "bankDone": "You've solved all sample exercises for this level.",
+    "resetBank": "Start over",
+    "error": "Something went wrong. Please try again.",
+    "limit": "You've practised a lot today. More tomorrow!",
+    "translation": "Translation",
+    "progress": "Exercise {n} of {total}",
+    "levelNames": {
+      "A1": "Beginner",
+      "A2": "Elementary",
+      "B1": "Intermediate",
+      "B2": "Upper intermediate",
+      "C1": "Advanced",
+      "C2": "Expert"
+    }
   }
 }

@@ -11,7 +11,11 @@ out.mkdir(parents=True, exist_ok=True)
 LOCALES = ["es", "de", "en"]
 src = pathlib.Path(__file__).parent.parent / "src/content/grammar.ts"
 SLUGS = re.findall(r'^    slug: "([^"]+)"', src.read_text(), flags=re.M)
-PAGES = ["", "grammatik", "datenschutz", "agb"] + [f"grammatik/{s}" for s in SLUGS]
+LEVELS = ["a1", "a2", "b1", "b2", "c1", "c2"]
+LEARN = ["lernen", "lernen/archiv"] + [f"lernen/ueben/{l}" for l in LEVELS]
+PAGES = ["", "grammatik", "datenschutz", "agb"] + [f"grammatik/{s}" for s in SLUGS] + LEARN
+MESSAGES = {l: json.loads((pathlib.Path(__file__).parent.parent / f"src/messages/{l}.json").read_text())["learn"] for l in LOCALES}
+LEARN_JS = (pathlib.Path(__file__).parent / "preview-learn.js").read_text()
 
 def fname(loc, page):
     if loc == "es" and page == "":
@@ -39,6 +43,11 @@ if(dog){dog.classList.remove('dog-happy');void dog.offsetWidth;if(r)dog.classLis
 
 def get(path):
     return urllib.request.urlopen(base + path).read().decode()
+
+def round_items(level, loc):
+    req = urllib.request.Request(base + "/api/lernen/runde", data=json.dumps({"level": level.upper(), "locale": loc}).encode(),
+                                 headers={"content-type": "application/json"})
+    return json.loads(urllib.request.urlopen(req).read())["exercises"]
 
 css_cache = {}
 for loc in LOCALES:
@@ -70,6 +79,11 @@ for loc in LOCALES:
                   "b.addEventListener('click',()=>location.href=m[b.lang]));}</script>") % json.dumps(switch) + DEMO
         html = html.replace("</title>", "</title>" + SEARCH, 1)
         html = html.replace("</head>", FONTS + f"<style>{css}</style></head>", 1)
+        if page in LEARN:
+            data = {"t": MESSAGES[loc], "links": {"dash": fname(loc, "lernen"), "archive": fname(loc, "lernen/archiv")}}
+            if page.startswith("lernen/ueben/"):
+                data["ex"] = round_items(page.rsplit("/", 1)[1], loc)
+            script += "<script>window.LEARN=%s;</script><script>%s</script>" % (json.dumps(data, ensure_ascii=False).replace("</", "<\\/"), LEARN_JS)
         html = html.replace("</body>", script + "</body>", 1)
         (out / fname(loc, page)).write_text(html)
 print(len(LOCALES) * len(PAGES), "Seiten")
