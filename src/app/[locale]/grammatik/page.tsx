@@ -31,7 +31,7 @@ export default async function GrammarIndex({ params }: { params: Promise<{ local
           {levels.map((lv) => (
             <section key={lv} className="mt-14">
               <h2 className="flex items-center gap-3 font-display text-2xl font-semibold">
-                <span className={`grid h-11 w-11 place-items-center rounded-xl border-2 border-ink font-pixel text-lg ${LEVEL_BG[lv]}`}>{lv}</span>
+                <span className={`grid h-11 w-11 place-items-center rounded-xl border-2 border-ink font-display text-lg font-bold ${LEVEL_BG[lv]}`}>{lv}</span>
               </h2>
               <div className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
                 {grammarTopics

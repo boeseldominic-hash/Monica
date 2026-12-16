@@ -40,7 +40,7 @@ export default async function GrammarTopicPage({ params }: { params: Promise<{ l
         <article className="mx-auto max-w-4xl px-5 py-14">
           <Link href="/grammatik" className="font-semibold text-ink-soft hover:text-coral">← {t("back")}</Link>
           <div className="mt-6 flex items-center gap-3">
-            <span className="rounded-full border-2 border-ink bg-sun px-3 py-0.5 font-pixel text-sm">{topic.level}</span>
+            <span className="rounded-full border-2 border-ink bg-sun px-3 py-0.5 font-display text-sm font-bold">{topic.level}</span>
             <span className="text-sm text-ink-soft">{t("draft")}</span>
           </div>
           <h1 className="mt-4 font-display text-5xl font-semibold sm:text-6xl">{topic.title[l]}</h1>

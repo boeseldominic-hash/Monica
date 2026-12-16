@@ -129,7 +129,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               {steps.map((s, i) => (
                 <Reveal key={s.title} delay={i * 0.08}>
                   <li className="card relative h-full p-6 pt-10">
-                    <span className="absolute -top-6 left-6 grid h-12 w-12 place-items-center rounded-full border-2 border-ink bg-coral font-pixel text-xl text-white shadow-[3px_3px_0_0_var(--color-ink)]">
+                    <span className="absolute -top-6 left-6 grid h-12 w-12 place-items-center rounded-full border-2 border-ink bg-coral font-display text-xl font-bold text-white shadow-[3px_3px_0_0_var(--color-ink)]">
                       {i + 1}
                     </span>
                     <h3 className="font-display text-xl font-bold">{s.title}</h3>
@@ -152,7 +152,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                 <Reveal key={l.code} delay={(i % 3) * 0.08}>
                   <article className="card group h-full p-6 transition-transform hover:-translate-y-1 hover:rotate-[-0.6deg]">
                     <div className="flex items-center gap-4">
-                      <span className={`grid h-16 w-16 place-items-center rounded-2xl border-2 border-ink font-pixel text-3xl ${LEVEL_COLORS[i]}`}>
+                      <span className={`grid h-16 w-16 place-items-center rounded-2xl border-2 border-ink font-display text-3xl font-bold ${LEVEL_COLORS[i]}`}>
                         {l.code}
                       </span>
                       <div>
