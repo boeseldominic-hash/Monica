@@ -263,7 +263,7 @@
     "rule": "The rule",
     "examples": "Examples",
     "tip": "Monica's tip",
-    "practice": "Practise this topic",
+    "practice": "Practise level",
     "practiceSoon": "Exercises arrive with the platform",
     "back": "All topics",
     "legend": {
@@ -273,7 +273,36 @@
       "p": "plural",
       "v": "verb or ending"
     },
-    "draft": "Draft: Monica is still reviewing this page."
+    "draft": "Draft: Monica is still reviewing this page.",
+    "filterLevel": "Level",
+    "filterTopic": "Topic",
+    "all": "All",
+    "count": "{n} topics",
+    "empty": "No topics for this selection yet.",
+    "categories": {
+      "nomen": "Nouns & cases",
+      "verben": "Verbs & tenses",
+      "pronomen": "Pronouns & determiners",
+      "adjektive": "Adjectives",
+      "praepositionen": "Prepositions",
+      "satz": "Word order",
+      "stil": "Style & expression"
+    },
+    "millyHello": "Hi! I'm Milly. I'll explain it step by step.",
+    "what": "What is it?",
+    "steps": "How to form it",
+    "step": "Step",
+    "mistake": "Typical mistake",
+    "wrong": "Wrong",
+    "right": "Right",
+    "quiz": "Mini quiz",
+    "quizIntro": "Test yourself: pick the right answer.",
+    "correct": "Correct!",
+    "incorrect": "Not quite.",
+    "score": "{n} of {total} correct",
+    "retry": "Try again",
+    "perfect": "Woof! All correct.",
+    "levelLabel": "Level {level}"
   },
   "modules": {
     "kicker": "Extra modules",

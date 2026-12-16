@@ -263,7 +263,7 @@
     "rule": "Die Regel",
     "examples": "Beispiele",
     "tip": "Monicas Tipp",
-    "practice": "Dieses Thema üben",
+    "practice": "Üben auf Niveau",
     "practiceSoon": "Übungen kommen mit der Lernplattform",
     "back": "Alle Themen",
     "legend": {
@@ -273,7 +273,36 @@
       "p": "Plural",
       "v": "Verb oder Endung"
     },
-    "draft": "Entwurf: Monica prüft diese Seite noch."
+    "draft": "Entwurf: Monica prüft diese Seite noch.",
+    "filterLevel": "Niveau",
+    "filterTopic": "Thema",
+    "all": "Alle",
+    "count": "{n} Themen",
+    "empty": "Für diese Auswahl gibt es noch kein Thema.",
+    "categories": {
+      "nomen": "Nomen & Fälle",
+      "verben": "Verben & Zeiten",
+      "pronomen": "Pronomen & Artikelwörter",
+      "adjektive": "Adjektive",
+      "praepositionen": "Präpositionen",
+      "satz": "Satzbau",
+      "stil": "Stil & Ausdruck"
+    },
+    "millyHello": "Hallo! Ich bin Milly. Ich erkläre dir das Schritt für Schritt.",
+    "what": "Was ist das?",
+    "steps": "So bildest du es",
+    "step": "Schritt",
+    "mistake": "Typischer Fehler",
+    "wrong": "Falsch",
+    "right": "Richtig",
+    "quiz": "Mini-Test",
+    "quizIntro": "Teste dich: Wähle die richtige Antwort.",
+    "correct": "Richtig!",
+    "incorrect": "Nicht ganz.",
+    "score": "{n} von {total} richtig",
+    "retry": "Nochmal",
+    "perfect": "Wuff! Alles richtig.",
+    "levelLabel": "Niveau {level}"
   },
   "modules": {
     "kicker": "Zusatzmodule",

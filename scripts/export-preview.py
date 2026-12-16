@@ -9,13 +9,14 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 base, out = sys.argv[1].rstrip("/"), pathlib.Path(sys.argv[2])
 out.mkdir(parents=True, exist_ok=True)
 LOCALES = ["es", "de", "en"]
-src = pathlib.Path(__file__).parent.parent / "src/content/grammar.ts"
-SLUGS = re.findall(r'^    slug: "([^"]+)"', src.read_text(), flags=re.M)
+content = pathlib.Path(__file__).parent.parent / "src/content"
+SLUGS = [s for f in ("grammar.ts", "grammar-extra.ts") for s in re.findall(r'^    slug: "([^"]+)"', (content / f).read_text(), flags=re.M)]
 LEVELS = ["a1", "a2", "b1", "b2", "c1", "c2"]
 LEARN = ["lernen", "lernen/archiv", "lernen/module"] + [f"lernen/ueben/{l}" for l in LEVELS]
 PAGES = ["", "grammatik", "datenschutz", "agb"] + [f"grammatik/{s}" for s in SLUGS] + LEARN
 MESSAGES = {l: json.loads((pathlib.Path(__file__).parent.parent / f"src/messages/{l}.json").read_text())["learn"] for l in LOCALES}
 LEARN_JS = (pathlib.Path(__file__).parent / "preview-learn.js").read_text()
+GRAMMAR_JS = (pathlib.Path(__file__).parent / "preview-grammar.js").read_text()
 
 def fname(loc, page):
     if loc == "es" and page == "":
@@ -92,6 +93,8 @@ for loc in LOCALES:
             if page.startswith("lernen/ueben/"):
                 data["rounds"] = round_items(page.rsplit("/", 1)[1], loc)
             script += "<script>window.LEARN=%s;</script><script>%s</script>" % (json.dumps(data, ensure_ascii=False).replace("</", "<\\/"), LEARN_JS)
+        if page.startswith("grammatik"):
+            script += "<script>%s</script>" % GRAMMAR_JS
         html = html.replace("</body>", script + "</body>", 1)
         (out / fname(loc, page)).write_text(html)
 print(len(LOCALES) * len(PAGES), "Seiten")

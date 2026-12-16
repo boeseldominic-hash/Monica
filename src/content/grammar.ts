@@ -4,10 +4,25 @@
  *   [m:..] maskulin (blau)  [f:..] feminin (koralle)  [n:..] neutral (mint)
  *   [p:..] Plural (lila)    [v:..] Verb oder Endung (gelb)
  */
+import { LESSONS } from "./grammar-lessons";
+import { EXTRA_TOPICS } from "./grammar-extra";
+
 export type L = { es: string; de: string; en: string };
 export type Level = "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
 
-export type GrammarTopic = {
+export type GrammarCategory = "nomen" | "verben" | "satz" | "adjektive" | "praepositionen" | "pronomen" | "stil";
+export const CATEGORIES: GrammarCategory[] = ["nomen", "verben", "pronomen", "adjektive", "praepositionen", "satz", "stil"];
+
+/** Milly erklärt: Was ist das? Wie bildet man es? Typischer Fehler, Mini-Test. */
+export type GrammarLesson = {
+  category: GrammarCategory;
+  what: L;
+  steps: L[];
+  mistake?: { wrong: string; right: string; why: L };
+  quiz: { q: string; options: string[]; answer: string; why: L }[];
+};
+
+export type GrammarTopic = Partial<GrammarLesson> & {
   slug: string;
   level: Level;
   title: L;
@@ -18,7 +33,7 @@ export type GrammarTopic = {
   tip: L;
 };
 
-export const grammarTopics: GrammarTopic[] = [
+const BASE_TOPICS: GrammarTopic[] = [
   {
     slug: "artikel",
     level: "A1",
@@ -742,6 +757,13 @@ export const grammarTopics: GrammarTopic[] = [
     },
   },
 ];
+
+const LEVEL_ORDER: Level[] = ["A1", "A2", "B1", "B2", "C1", "C2"];
+
+/** Alle Themen, nach Niveau sortiert, mit Millys Lektion (falls vorhanden). */
+export const grammarTopics: GrammarTopic[] = [...BASE_TOPICS, ...EXTRA_TOPICS]
+  .map((t) => ({ ...LESSONS[t.slug], ...t }))
+  .sort((a, b) => LEVEL_ORDER.indexOf(a.level) - LEVEL_ORDER.indexOf(b.level));
 
 export function getTopic(slug: string) {
   return grammarTopics.find((t) => t.slug === slug);

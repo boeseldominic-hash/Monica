@@ -263,7 +263,7 @@
     "rule": "La regla",
     "examples": "Ejemplos",
     "tip": "Truco de Monica",
-    "practice": "Practicar este tema",
+    "practice": "Practicar nivel",
     "practiceSoon": "Los ejercicios llegan con la plataforma",
     "back": "Todos los temas",
     "legend": {
@@ -273,7 +273,36 @@
       "p": "plural",
       "v": "verbo o terminación"
     },
-    "draft": "Borrador: Monica todavía revisa esta página."
+    "draft": "Borrador: Monica todavía revisa esta página.",
+    "filterLevel": "Nivel",
+    "filterTopic": "Tema",
+    "all": "Todos",
+    "count": "{n} temas",
+    "empty": "Todavía no hay temas para esta selección.",
+    "categories": {
+      "nomen": "Sustantivos y casos",
+      "verben": "Verbos y tiempos",
+      "pronomen": "Pronombres y determinantes",
+      "adjektive": "Adjetivos",
+      "praepositionen": "Preposiciones",
+      "satz": "Orden de la oración",
+      "stil": "Estilo y expresión"
+    },
+    "millyHello": "¡Hola! Soy Milly. Te lo explico paso a paso.",
+    "what": "¿Qué es?",
+    "steps": "Cómo se forma",
+    "step": "Paso",
+    "mistake": "Error típico",
+    "wrong": "Incorrecto",
+    "right": "Correcto",
+    "quiz": "Mini test",
+    "quizIntro": "Ponte a prueba: elige la respuesta correcta.",
+    "correct": "¡Correcto!",
+    "incorrect": "No exactamente.",
+    "score": "{n} de {total} correctas",
+    "retry": "Otra vez",
+    "perfect": "¡Guau! Todo correcto.",
+    "levelLabel": "Nivel {level}"
   },
   "modules": {
     "kicker": "Módulos especiales",
