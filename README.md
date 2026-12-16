@@ -20,11 +20,16 @@ Ohne Supabase-Werte läuft die Seite im Vorschau-Modus (Login und Konto-Bereiche
 ## Lernplattform (Phase 2)
 
 - Seiten: `/lernen` (Punkte, Niveauwahl), `/lernen/ueben/[a1–c2]` (Runde mit 6 Übungen), `/lernen/archiv`.
-- Übungen erzeugt Claude (`src/lib/exercises/generate.ts`, Modell `claude-opus-5-5`, strukturierte Ausgabe).
-  Jede Übung bekommt einen Fingerabdruck (`exercises.fingerprint`, eindeutig), und die letzten Sätze einer Person
-  gehen als Sperrliste in die Anfrage. So wiederholt sich nichts.
-- Ohne `ANTHROPIC_API_KEY` gibt es 36 Beispielübungen (`src/content/exercise-bank.ts`).
-  Ohne Supabase bleibt der Fortschritt im Browser (localStorage).
-- Punkte rechnet der Server neu (`/api/lernen/ergebnis`): 10 Punkte pro richtiger Antwort, +2 je Niveau, +10 für eine perfekte Runde.
-- Tageslimit: 150 neue Übungen pro Person (`DAILY_LIMIT`), damit die API-Kosten planbar bleiben.
-- Datenbank: `supabase/migrations/0002_exercises.sql` ausführen. Server braucht `SUPABASE_SERVICE_ROLE_KEY`.
+- **Keine laufenden KI-Kosten:** Runden kommen aus einem festen Übungsvorrat (`src/content/pool/*.json` plus
+  36 handgeschriebene Beispiele in `src/content/exercise-bank.ts`). Gelöste Übungen bekommt dieselbe Person nicht wieder.
+- Vorrat einmalig erzeugen (Batch-API, halber Preis, ca. 45 USD für rund 8.600 Übungen):
+  ```
+  ant auth login        # oder ANTHROPIC_API_KEY setzen
+  node scripts/generate-pool.mts plan
+  node scripts/generate-pool.mts submit
+  node scripts/generate-pool.mts collect   # nach 1 bis 24 Stunden
+  ```
+  Das Skript prüft jede Übung, verwirft Doppelte und hängt neue an die JSON-Dateien an. Später nachlegen geht genauso.
+- Punkte rechnet der Server neu (`/api/lernen/ergebnis`): 10 pro richtiger Antwort, +2 je Niveau, +10 für eine perfekte Runde.
+- Ohne Supabase bleibt der Fortschritt im Browser (localStorage). Mit Supabase: `supabase/migrations/0002_attempts.sql`
+  ausführen; der Server braucht `SUPABASE_SERVICE_ROLE_KEY`.

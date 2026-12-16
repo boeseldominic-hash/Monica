@@ -1,12 +1,12 @@
 /**
- * Feste Beispielübungen. Sie werden genutzt, solange kein Claude-API-Schlüssel eingerichtet ist
- * (Vorschau), und als Notfallreserve, falls die Erzeugung scheitert.
+ * Handgeschriebene Beispielübungen. Sie gehören zum Übungsvorrat (siehe src/lib/exercises/pool.ts).
+ * Der große Vorrat entsteht einmalig mit scripts/generate-pool.mts.
  * Entwurf: Monica sollte die Sätze prüfen.
  */
 import type { Level, L } from "./grammar";
-import type { Exercise } from "@/lib/exercises/types";
 
-type BankItem = {
+/** Format jeder Übung im Vorrat (dreisprachige Erklärung, Übersetzung ES/EN). */
+export type PoolItem = {
   id: string;
   level: Level;
   kind: "choice" | "gap" | "order";
@@ -20,7 +20,7 @@ type BankItem = {
   translation: { es: string; en: string };
 };
 
-const BANK: BankItem[] = [
+export const BANK: PoolItem[] = [
   // A1
   {
     id: "a1-1", level: "A1", kind: "choice", topic: "Artikel",
@@ -249,25 +249,3 @@ const BANK: BankItem[] = [
     translation: { es: "Es rico, pero no es feliz.", en: "He's rich, yet not happy." },
   },
 ];
-
-/** Beispielübungen eines Niveaus in der Sprache des Lernenden. */
-export function bankExercises(level: Level, locale: "es" | "de" | "en", instructions: Record<Exercise["kind"], string>): Exercise[] {
-  return BANK.filter((b) => b.level === level).map((b) => ({
-    id: `bank-${b.id}`,
-    level: b.level,
-    kind: b.kind,
-    topic: b.topic,
-    instruction: instructions[b.kind],
-    sentence: b.sentence,
-    hint: b.hint ?? "",
-    options: b.options ?? [],
-    answer: b.answer,
-    alternatives: b.alternatives ?? [],
-    explanation: b.explanation[locale],
-    translation: locale === "de" ? "" : b.translation[locale],
-  }));
-}
-
-export function bankExercise(id: string) {
-  return BANK.find((b) => `bank-${b.id}` === id) ?? null;
-}

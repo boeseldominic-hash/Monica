@@ -1,17 +1,16 @@
 import { NextResponse } from "next/server";
 import { getTranslations } from "next-intl/server";
 import { checkAccess } from "@/lib/auth";
-import { bankExercises } from "@/content/exercise-bank";
-import { generateRound, isGeneratorConfigured, MODEL } from "@/lib/exercises/generate";
-import { createdToday, DAILY_LIMIT, recentSentences, saveExercises } from "@/lib/exercises/store";
-import { LEVELS, type Exercise } from "@/lib/exercises/types";
+import { drawRound, localize, poolSize } from "@/lib/exercises/pool";
+import { LEVELS } from "@/lib/exercises/types";
+import { createAdminClient } from "@/lib/supabase/admin";
 import type { Level } from "@/content/grammar";
 
 export const dynamic = "force-dynamic";
 
-type Body = { level?: string; locale?: string; seen?: string[]; recent?: string[] };
+type Body = { level?: string; locale?: string; seen?: string[]; size?: number };
 
-/** Liefert eine neue Übungsrunde: von Claude erzeugt oder, ohne API-Schlüssel, aus den Beispielübungen. */
+/** Liefert eine Runde aus dem Übungsvorrat. Keine KI, keine Kosten. Gelöste Übungen kommen nicht wieder. */
 export async function POST(req: Request) {
   const body = (await req.json().catch(() => ({}))) as Body;
   const level = LEVELS.find((l) => l === body.level) as Level | undefined;
@@ -22,29 +21,18 @@ export async function POST(req: Request) {
   if (access === "login") return NextResponse.json({ error: "login" }, { status: 401 });
   if (access === "subscribe" || access === "forbidden") return NextResponse.json({ error: "subscribe" }, { status: 403 });
 
-  const mode = viewer ? "account" : "preview";
+  // Mit Konto zählt, was in der Datenbank steht; in der Vorschau, was der Browser schickt.
+  let seen = new Set((body.seen ?? []).filter((s) => typeof s === "string"));
+  const db = createAdminClient();
+  if (viewer && db) {
+    const { data } = await db.from("attempts").select("exercise_id").eq("user_id", viewer.id).eq("level", level);
+    seen = new Set((data ?? []).map((r) => r.exercise_id as string));
+  }
+
   const t = await getTranslations({ locale, namespace: "learn" });
   const instructions = { choice: t("kinds.choice"), gap: t("kinds.gap"), order: t("kinds.order") };
-
-  const fromBank = (reason: "bank" | "fallback") => {
-    const seen = new Set(body.seen ?? []);
-    const items = bankExercises(level, locale, instructions).filter((e) => !seen.has(e.id));
-    return NextResponse.json({ mode, source: reason, exercises: items });
-  };
-
-  if (!isGeneratorConfigured) return fromBank("bank");
-
-  try {
-    if (viewer && (await createdToday(viewer.id)) >= DAILY_LIMIT) {
-      return NextResponse.json({ error: "limit" }, { status: 429 });
-    }
-    const avoid = viewer ? await recentSentences(viewer.id, level) : (body.recent ?? []).slice(0, 40);
-    const items = await generateRound({ level, locale, avoid });
-    const exercises: Exercise[] = await saveExercises({ userId: viewer?.id ?? null, level, locale, model: MODEL, items });
-    if (exercises.length === 0) return fromBank("fallback");
-    return NextResponse.json({ mode, source: "claude", exercises });
-  } catch (err) {
-    console.error("Übungen konnten nicht erzeugt werden", err);
-    return fromBank("fallback");
-  }
+  // size nur für den Export der statischen Vorschau (ohne Konto)
+  const size = !viewer && typeof body.size === "number" ? Math.min(Math.max(body.size, 1), 60) : undefined;
+  const exercises = drawRound(level, seen, size).map((p) => localize(p, locale, instructions));
+  return NextResponse.json({ mode: viewer ? "account" : "preview", total: poolSize(level), exercises });
 }

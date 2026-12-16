@@ -45,7 +45,7 @@ def get(path):
     return urllib.request.urlopen(base + path).read().decode()
 
 def round_items(level, loc):
-    req = urllib.request.Request(base + "/api/lernen/runde", data=json.dumps({"level": level.upper(), "locale": loc}).encode(),
+    req = urllib.request.Request(base + "/api/lernen/runde", data=json.dumps({"level": level.upper(), "locale": loc, "size": 60}).encode(),
                                  headers={"content-type": "application/json"})
     return json.loads(urllib.request.urlopen(req).read())["exercises"]
 

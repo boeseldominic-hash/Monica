@@ -3,18 +3,11 @@ import { AreaShell } from "@/components/AreaShell";
 import { ArchiveList, type ArchiveItem } from "@/components/learn/ArchiveList";
 import { checkAccess } from "@/lib/auth";
 import { createClient } from "@/lib/supabase/server";
-import type { ExerciseContent } from "@/lib/exercises/types";
-import type { Level } from "@/content/grammar";
+import { localize, poolItem } from "@/lib/exercises/pool";
 
 export const dynamic = "force-dynamic";
 
-type Row = {
-  answer: string;
-  correct: boolean;
-  points: number;
-  created_at: string;
-  exercises: { id: string; level: Level; content: ExerciseContent } | null;
-};
+type Row = { exercise_id: string; answer: string; correct: boolean; points: number; created_at: string };
 
 export default async function ArchivePage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -27,20 +20,17 @@ export default async function ArchivePage({ params }: { params: Promise<{ locale
     const supabase = await createClient();
     const { data } = await supabase
       .from("attempts")
-      .select("answer, correct, points, created_at, exercises(id, level, content)")
+      .select("exercise_id, answer, correct, points, created_at")
       .eq("user_id", viewer.id)
       .order("created_at", { ascending: false })
       .limit(300)
       .returns<Row[]>();
-    items = (data ?? [])
-      .filter((r) => r.exercises)
-      .map((r) => ({
-        ex: { ...r.exercises!.content, id: r.exercises!.id, level: r.exercises!.level },
-        given: r.answer,
-        correct: r.correct,
-        points: r.points,
-        at: r.created_at,
-      }));
+    const loc = locale as "es" | "de" | "en";
+    const instructions = { choice: t("kinds.choice"), gap: t("kinds.gap"), order: t("kinds.order") };
+    items = (data ?? []).flatMap((r) => {
+      const p = poolItem(r.exercise_id);
+      return p ? [{ ex: localize(p, loc, instructions), given: r.answer, correct: r.correct, points: r.points, at: r.created_at }] : [];
+    });
   }
 
   return (

@@ -29,11 +29,10 @@ export function ExerciseRound({ level }: { level: Level }) {
     setEarned(0);
     try {
       const p = loadProgress();
-      const recent = p.archive.filter((a) => a.ex.level === level).slice(0, 40).map((a) => `${a.ex.sentence} → ${a.ex.answer}`);
       const res = await fetch("/api/lernen/runde", {
         method: "POST",
         headers: { "content-type": "application/json" },
-        body: JSON.stringify({ level, locale, seen: p.seen, recent }),
+        body: JSON.stringify({ level, locale, seen: p.seen }),
       });
       if (res.status === 429) return setPhase("limit");
       if (!res.ok) return setPhase("error");
@@ -102,15 +101,17 @@ export function ExerciseRound({ level }: { level: Level }) {
         <Centered mood="happy">
           <p className="font-display text-xl font-bold">{t("bankDone")}</p>
           <div className="mt-5 flex flex-wrap justify-center gap-3">
-            <button
-              onClick={() => {
-                forgetSeen(level);
-                load();
-              }}
-              className="btn btn-primary"
-            >
-              {t("resetBank")}
-            </button>
+            {mode === "preview" && (
+              <button
+                onClick={() => {
+                  forgetSeen(level);
+                  load();
+                }}
+                className="btn btn-primary"
+              >
+                {t("resetBank")}
+              </button>
+            )}
             <Link href="/lernen" className="btn btn-light">{t("back")}</Link>
           </div>
         </Centered>
