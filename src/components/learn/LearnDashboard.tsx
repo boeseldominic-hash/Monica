@@ -13,6 +13,7 @@ const COLORS = ["bg-mint-soft", "bg-sun-soft", "bg-sky-soft", "bg-coral-soft", "
 /** Startseite der Lernplattform: Punkte, Niveauwahl, Archiv. */
 export function LearnDashboard({ stats, preview }: { stats: Stats | null; preview: boolean }) {
   const t = useTranslations("learn");
+  const h = useTranslations("learnHub");
   const [s, setS] = useState<Stats>(stats ?? { points: 0, answered: 0, correct: 0 });
 
   useEffect(() => {
@@ -89,14 +90,24 @@ export function LearnDashboard({ stats, preview }: { stats: Stats | null; previe
         </div>
       </section>
 
-      <Link href="/lernen/archiv" className="card flex items-center justify-between gap-4 bg-paper p-6 hover:bg-sun-soft">
-        <span>
-          <span className="block font-display text-2xl font-bold">{t("archive")}</span>
-          <span className="text-ink-soft">{t("archiveText")}</span>
-        </span>
-        <span className="font-display text-3xl" aria-hidden>→</span>
-      </Link>
+      <div className="grid gap-5 md:grid-cols-3">
+        <HubCard href="/grammatik" title={h("grammarTitle")} text={h("grammarText")} color="bg-sky-soft" />
+        <HubCard href="/lernen/module" title={h("modulesTitle")} text={h("modulesText")} color="bg-coral-soft" />
+        <HubCard href="/lernen/archiv" title={t("archive")} text={t("archiveText")} color="bg-paper" />
+      </div>
     </div>
+  );
+}
+
+function HubCard({ href, title, text, color }: { href: "/grammatik" | "/lernen/module" | "/lernen/archiv"; title: string; text: string; color: string }) {
+  return (
+    <Link href={href} className={`card flex items-center justify-between gap-4 p-6 transition-transform hover:-translate-y-1 ${color}`}>
+      <span>
+        <span className="block font-display text-2xl font-bold">{title}</span>
+        <span className="text-ink-soft">{text}</span>
+      </span>
+      <span className="font-display text-3xl" aria-hidden>→</span>
+    </Link>
   );
 }
 

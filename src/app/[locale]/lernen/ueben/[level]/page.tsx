@@ -15,7 +15,7 @@ export default async function PracticePage({ params }: { params: Promise<{ local
   const t = await getTranslations("learn");
   const { access } = await checkAccess("portal");
   return (
-    <AreaShell title={`${level} · ${t(`levelNames.${level}`)}`} access={access} allowPreview>
+    <AreaShell title={`${level} · ${t(`levelNames.${level}`)}`} access={access} allowPreview learnNav>
       <ExerciseRound level={level} />
     </AreaShell>
   );

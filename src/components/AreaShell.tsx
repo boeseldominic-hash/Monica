@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import { getTranslations } from "next-intl/server";
 import { Header } from "./Header";
 import { Footer } from "./Footer";
+import { LearnNav } from "./LearnNav";
 import { PixelSchnauzer } from "./PixelSchnauzer";
 import { Link } from "@/i18n/navigation";
 import { bookingUrl } from "@/config/site";
@@ -13,6 +14,7 @@ export async function AreaShell({
   subtitle,
   access,
   allowPreview = false,
+  learnNav = false,
   children,
 }: {
   title: string;
@@ -20,6 +22,8 @@ export async function AreaShell({
   access: Access;
   /** Im Vorschau-Modus (ohne Supabase) trotzdem den Inhalt zeigen. */
   allowPreview?: boolean;
+  /** Unternavigation der Lernplattform anzeigen. */
+  learnNav?: boolean;
   children?: ReactNode;
 }) {
   const t = await getTranslations("area");
@@ -33,9 +37,10 @@ export async function AreaShell({
   return (
     <>
       <Header bookingUrl={bookingUrl} />
+      {learnNav && <LearnNav />}
       <main className="dotted-bg min-h-[70vh]">
         <div className="mx-auto max-w-5xl px-5 py-16">
-          <h1 className="font-display text-5xl font-bold">{title}</h1>
+          <h1 className="break-words font-display text-4xl font-bold sm:text-5xl">{title}</h1>
           {subtitle && <p className="mt-3 max-w-2xl text-lg text-ink-soft">{subtitle}</p>}
           {notice ? (
             <div className="card mt-10 flex flex-col items-center gap-6 p-10 text-center sm:flex-row sm:text-left">

@@ -15,7 +15,8 @@
     "language": "Idioma",
     "menu": "Menú",
     "grammar": "Gramática",
-    "modules": "Módulos"
+    "modules": "Módulos",
+    "platform": "Plataforma de aprendizaje"
   },
   "hero": {
     "eyebrow": "Clases de alemán para hispanohablantes",
@@ -358,5 +359,24 @@
     "matchHelp": "Toca una palabra alemana y después su traducción. Toca una pareja para deshacerla.",
     "readText": "Texto",
     "question": "Pregunta"
+  },
+  "learnNav": {
+    "practice": "Ejercicios",
+    "grammar": "Gramática",
+    "modules": "Módulos",
+    "archive": "Archivo",
+    "login": "Entrar",
+    "label": "Plataforma"
+  },
+  "learnModules": {
+    "title": "Módulos adicionales",
+    "subtitle": "Vocabulario especializado y ejercicios propios para tu profesión o tu examen. Se contratan además de la plataforma.",
+    "soon": "Disponible pronto"
+  },
+  "learnHub": {
+    "grammarTitle": "Gramática",
+    "grammarText": "Todos los temas de A1 a C2 con explicaciones y ejemplos.",
+    "modulesTitle": "Módulos",
+    "modulesText": "Medicina, ingeniería, derecho y preparación Goethe."
   }
 }

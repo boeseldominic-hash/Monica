@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Header } from "@/components/Header";
+import { LearnNav } from "@/components/LearnNav";
 import { Footer } from "@/components/Footer";
 import { PixelSchnauzer } from "@/components/PixelSchnauzer";
 import { Marked, LEGEND, legendClass } from "@/components/Marked";
@@ -36,6 +37,7 @@ export default async function GrammarTopicPage({ params }: { params: Promise<{ l
   return (
     <>
       <Header bookingUrl={bookingUrl} />
+      <LearnNav />
       <main className="dotted-bg">
         <article className="mx-auto max-w-4xl px-5 py-14">
           <Link href="/grammatik" className="font-semibold text-ink-soft hover:text-coral">← {t("back")}</Link>

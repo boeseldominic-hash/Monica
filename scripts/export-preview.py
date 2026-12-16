@@ -12,7 +12,7 @@ LOCALES = ["es", "de", "en"]
 src = pathlib.Path(__file__).parent.parent / "src/content/grammar.ts"
 SLUGS = re.findall(r'^    slug: "([^"]+)"', src.read_text(), flags=re.M)
 LEVELS = ["a1", "a2", "b1", "b2", "c1", "c2"]
-LEARN = ["lernen", "lernen/archiv"] + [f"lernen/ueben/{l}" for l in LEVELS]
+LEARN = ["lernen", "lernen/archiv", "lernen/module"] + [f"lernen/ueben/{l}" for l in LEVELS]
 PAGES = ["", "grammatik", "datenschutz", "agb"] + [f"grammatik/{s}" for s in SLUGS] + LEARN
 MESSAGES = {l: json.loads((pathlib.Path(__file__).parent.parent / f"src/messages/{l}.json").read_text())["learn"] for l in LOCALES}
 LEARN_JS = (pathlib.Path(__file__).parent / "preview-learn.js").read_text()

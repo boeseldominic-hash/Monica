@@ -15,7 +15,8 @@
     "language": "Language",
     "menu": "Menu",
     "grammar": "Grammar",
-    "modules": "Modules"
+    "modules": "Modules",
+    "platform": "Learning platform"
   },
   "hero": {
     "eyebrow": "German lessons for Spanish speakers",
@@ -358,5 +359,24 @@
     "matchHelp": "Tap a German word, then its translation. Tap a pair to undo it.",
     "readText": "Text",
     "question": "Question"
+  },
+  "learnNav": {
+    "practice": "Practice",
+    "grammar": "Grammar",
+    "modules": "Modules",
+    "archive": "Archive",
+    "login": "Log in",
+    "label": "Platform"
+  },
+  "learnModules": {
+    "title": "Add-on modules",
+    "subtitle": "Specialist vocabulary and dedicated exercises for your job or exam. Booked on top of the platform.",
+    "soon": "Coming soon"
+  },
+  "learnHub": {
+    "grammarTitle": "Grammar",
+    "grammarText": "Every topic from A1 to C2 with explanations and examples.",
+    "modulesTitle": "Modules",
+    "modulesText": "Medicine, engineering, law and Goethe exam prep."
   }
 }

@@ -34,7 +34,7 @@ export default async function ArchivePage({ params }: { params: Promise<{ locale
   }
 
   return (
-    <AreaShell title={t("archiveTitle")} subtitle={t("archiveText")} access={access} allowPreview>
+    <AreaShell title={t("archiveTitle")} subtitle={t("archiveText")} access={access} allowPreview learnNav>
       <ArchiveList items={items} />
     </AreaShell>
   );

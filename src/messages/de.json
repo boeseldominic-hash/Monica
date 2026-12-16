@@ -15,7 +15,8 @@
     "language": "Sprache",
     "menu": "Menü",
     "grammar": "Grammatik",
-    "modules": "Module"
+    "modules": "Module",
+    "platform": "Lernplattform"
   },
   "hero": {
     "eyebrow": "Deutschunterricht für Spanischsprachige",
@@ -358,5 +359,24 @@
     "matchHelp": "Tippe ein deutsches Wort an und dann die passende Übersetzung. Ein Paar antippen, um es zu lösen.",
     "readText": "Text",
     "question": "Frage"
+  },
+  "learnNav": {
+    "practice": "Üben",
+    "grammar": "Grammatik",
+    "modules": "Module",
+    "archive": "Archiv",
+    "login": "Anmelden",
+    "label": "Lernplattform"
+  },
+  "learnModules": {
+    "title": "Zusatzmodule",
+    "subtitle": "Fachwortschatz und eigene Übungen für deinen Beruf oder deine Prüfung. Sie werden zusätzlich zur Plattform gebucht.",
+    "soon": "Bald verfügbar"
+  },
+  "learnHub": {
+    "grammarTitle": "Grammatik",
+    "grammarText": "Alle Themen von A1 bis C2 mit Erklärungen und Beispielen.",
+    "modulesTitle": "Module",
+    "modulesText": "Medizin, Technik, Recht und Goethe-Vorbereitung."
   }
 }

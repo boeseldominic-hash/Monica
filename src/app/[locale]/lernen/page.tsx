@@ -21,7 +21,7 @@ export default async function PortalPage({ params }: { params: Promise<{ locale:
   }
 
   return (
-    <AreaShell title={t("title")} subtitle={t("subtitle")} access={access} allowPreview>
+    <AreaShell title={t("title")} subtitle={t("subtitle")} access={access} allowPreview learnNav>
       <LearnDashboard stats={stats} preview={access === "preview"} />
     </AreaShell>
   );
