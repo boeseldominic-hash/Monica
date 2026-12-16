@@ -196,7 +196,7 @@ export function PixelSchnauzer({
         </svg>
       </button>
       {current === "sleep" && (
-        <span className="absolute -top-2 right-0 font-pixel text-lg text-ink-soft animate-float">z Z</span>
+        <svg aria-hidden viewBox="0 0 11 8" className="absolute -top-6 right-0 h-8 w-auto animate-float fill-ink-soft" shapeRendering="crispEdges"><rect x="0" y="4" width="1" height="1" /><rect x="0" y="7" width="1" height="1" /><rect x="1" y="4" width="1" height="1" /><rect x="1" y="6" width="1" height="1" /><rect x="1" y="7" width="1" height="1" /><rect x="2" y="4" width="1" height="1" /><rect x="2" y="5" width="1" height="1" /><rect x="2" y="7" width="1" height="1" /><rect x="3" y="4" width="1" height="1" /><rect x="3" y="7" width="1" height="1" /><rect x="6" y="0" width="1" height="1" /><rect x="6" y="4" width="1" height="1" /><rect x="7" y="0" width="1" height="1" /><rect x="7" y="3" width="1" height="1" /><rect x="7" y="4" width="1" height="1" /><rect x="8" y="0" width="1" height="1" /><rect x="8" y="2" width="1" height="1" /><rect x="8" y="4" width="1" height="1" /><rect x="9" y="0" width="1" height="1" /><rect x="9" y="1" width="1" height="1" /><rect x="9" y="4" width="1" height="1" /><rect x="10" y="0" width="1" height="1" /><rect x="10" y="4" width="1" height="1" /></svg>
       )}
     </div>
   );
