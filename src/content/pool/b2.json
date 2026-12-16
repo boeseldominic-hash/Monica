@@ -11849,5 +11849,1325 @@
    "zu",
    "ist"
   ]
+ },
+ {
+  "id": "b2-eba382937a8e",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Temporalsätze",
+  "sentence": "___ ich ein Kind war, wohnten wir auf dem Land.",
+  "answer": "Als",
+  "explanation": {
+   "es": "als = una vez en el pasado; wenn = repetido/futuro; wann = pregunta.",
+   "de": "als = einmal in der Vergangenheit; wenn = wiederholt/Zukunft; wann = Frage.",
+   "en": "als = once in the past; wenn = repeated/future; wann = question."
+  },
+  "translation": {
+   "es": "Cuando era niño, vivíamos en el campo.",
+   "en": "When I was a child we lived in the country."
+  },
+  "options": [
+   "Als",
+   "Wenn",
+   "Wann"
+  ]
+ },
+ {
+  "id": "b2-fe3b9cf4bf5b",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Temporalsätze",
+  "sentence": "___ ich nach Berlin fahre, besuche ich meine Tante.",
+  "answer": "Wenn",
+  "explanation": {
+   "es": "als = una vez en el pasado; wenn = repetido/futuro; wann = pregunta.",
+   "de": "als = einmal in der Vergangenheit; wenn = wiederholt/Zukunft; wann = Frage.",
+   "en": "als = once in the past; wenn = repeated/future; wann = question."
+  },
+  "translation": {
+   "es": "Cada vez que voy a Berlín visito a mi tía.",
+   "en": "Whenever I go to Berlin I visit my aunt."
+  },
+  "options": [
+   "Wenn",
+   "Als",
+   "Wann"
+  ]
+ },
+ {
+  "id": "b2-fe6c7a2bb599",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Temporalsätze",
+  "sentence": "Ich weiß nicht, ___ der Film beginnt.",
+  "answer": "wann",
+  "explanation": {
+   "es": "als = una vez en el pasado; wenn = repetido/futuro; wann = pregunta.",
+   "de": "als = einmal in der Vergangenheit; wenn = wiederholt/Zukunft; wann = Frage.",
+   "en": "als = once in the past; wenn = repeated/future; wann = question."
+  },
+  "translation": {
+   "es": "No sé cuándo empieza la película.",
+   "en": "I don't know when the film starts."
+  },
+  "options": [
+   "wann",
+   "wenn",
+   "als"
+  ]
+ },
+ {
+  "id": "b2-28795963ebeb",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Temporalsätze",
+  "sentence": "___ er die Prüfung bestanden hatte, feierte er.",
+  "answer": "Nachdem",
+  "explanation": {
+   "es": "als = una vez en el pasado; wenn = repetido/futuro; wann = pregunta.",
+   "de": "als = einmal in der Vergangenheit; wenn = wiederholt/Zukunft; wann = Frage.",
+   "en": "als = once in the past; wenn = repeated/future; wann = question."
+  },
+  "translation": {
+   "es": "Después de aprobar el examen, celebró.",
+   "en": "After he had passed the exam he celebrated."
+  },
+  "options": [
+   "Nachdem",
+   "Bevor",
+   "Seit"
+  ]
+ },
+ {
+  "id": "b2-1ccbd39dd193",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Temporalsätze",
+  "sentence": "___ du gehst, mach bitte das Licht aus.",
+  "answer": "Bevor",
+  "explanation": {
+   "es": "als = una vez en el pasado; wenn = repetido/futuro; wann = pregunta.",
+   "de": "als = einmal in der Vergangenheit; wenn = wiederholt/Zukunft; wann = Frage.",
+   "en": "als = once in the past; wenn = repeated/future; wann = question."
+  },
+  "translation": {
+   "es": "Antes de irte, apaga la luz por favor.",
+   "en": "Before you leave, please turn off the light."
+  },
+  "options": [
+   "Bevor",
+   "Nachdem",
+   "Seitdem"
+  ]
+ },
+ {
+  "id": "b2-5cef503a8e4a",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Temporalsätze",
+  "sentence": "___ sie in Mexiko lebt, spricht sie gut Spanisch.",
+  "answer": "Seit",
+  "explanation": {
+   "es": "als = una vez en el pasado; wenn = repetido/futuro; wann = pregunta.",
+   "de": "als = einmal in der Vergangenheit; wenn = wiederholt/Zukunft; wann = Frage.",
+   "en": "als = once in the past; wenn = repeated/future; wann = question."
+  },
+  "translation": {
+   "es": "Desde que vive en México habla bien español.",
+   "en": "Since she has lived in Mexico she speaks good Spanish."
+  },
+  "options": [
+   "Seit",
+   "Bis",
+   "Bevor"
+  ]
+ },
+ {
+  "id": "b2-1f1cfd915a39",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Temporalsätze",
+  "sentence": "Bleib bitte im Auto, ___ ich zurückkomme.",
+  "answer": "bis",
+  "explanation": {
+   "es": "als = una vez en el pasado; wenn = repetido/futuro; wann = pregunta.",
+   "de": "als = einmal in der Vergangenheit; wenn = wiederholt/Zukunft; wann = Frage.",
+   "en": "als = once in the past; wenn = repeated/future; wann = question."
+  },
+  "translation": {
+   "es": "Quédate en el coche hasta que vuelva.",
+   "en": "Stay in the car until I come back."
+  },
+  "options": [
+   "bis",
+   "seit",
+   "während"
+  ]
+ },
+ {
+  "id": "b2-5d4ea230661d",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Temporalsätze",
+  "sentence": "___ ich koche, deckst du den Tisch.",
+  "answer": "Während",
+  "explanation": {
+   "es": "als = una vez en el pasado; wenn = repetido/futuro; wann = pregunta.",
+   "de": "als = einmal in der Vergangenheit; wenn = wiederholt/Zukunft; wann = Frage.",
+   "en": "als = once in the past; wenn = repeated/future; wann = question."
+  },
+  "translation": {
+   "es": "Mientras cocino, tú pones la mesa.",
+   "en": "While I cook, you set the table."
+  },
+  "options": [
+   "Während",
+   "Bis",
+   "Nachdem"
+  ]
+ },
+ {
+  "id": "b2-b3778fa9cc67",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Temporalsätze",
+  "sentence": "___ der Unterricht vorbei war, gingen alle nach Hause.",
+  "answer": "Sobald",
+  "explanation": {
+   "es": "als = una vez en el pasado; wenn = repetido/futuro; wann = pregunta.",
+   "de": "als = einmal in der Vergangenheit; wenn = wiederholt/Zukunft; wann = Frage.",
+   "en": "als = once in the past; wenn = repeated/future; wann = question."
+  },
+  "translation": {
+   "es": "En cuanto terminó la clase, todos se fueron a casa.",
+   "en": "As soon as class was over everyone went home."
+  },
+  "options": [
+   "Sobald",
+   "Seit",
+   "Bevor"
+  ]
+ },
+ {
+  "id": "b2-4bfeb0b46e05",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Temporalsätze",
+  "sentence": "Jedes Mal, ___ ich ihn sehe, lacht er.",
+  "answer": "wenn",
+  "explanation": {
+   "es": "als = una vez en el pasado; wenn = repetido/futuro; wann = pregunta.",
+   "de": "als = einmal in der Vergangenheit; wenn = wiederholt/Zukunft; wann = Frage.",
+   "en": "als = once in the past; wenn = repeated/future; wann = question."
+  },
+  "translation": {
+   "es": "Cada vez que lo veo, se ríe.",
+   "en": "Every time I see him he laughs."
+  },
+  "options": [
+   "wenn",
+   "als",
+   "wann"
+  ]
+ },
+ {
+  "id": "b2-ac9bce24827f",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Temporalsätze",
+  "sentence": "___ wir am Bahnhof ankamen, war der Zug schon weg.",
+  "answer": "Als",
+  "explanation": {
+   "es": "als = una vez en el pasado; wenn = repetido/futuro; wann = pregunta.",
+   "de": "als = einmal in der Vergangenheit; wenn = wiederholt/Zukunft; wann = Frage.",
+   "en": "als = once in the past; wenn = repeated/future; wann = question."
+  },
+  "translation": {
+   "es": "Cuando llegamos a la estación, el tren ya se había ido.",
+   "en": "When we got to the station the train had already gone."
+  },
+  "options": [
+   "Als",
+   "Wenn",
+   "Wann"
+  ]
+ },
+ {
+  "id": "b2-384fe169c492",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Temporalsätze",
+  "sentence": "Solange es regnet, ___ wir drinnen.",
+  "answer": "bleiben",
+  "explanation": {
+   "es": "als = una vez en el pasado; wenn = repetido/futuro; wann = pregunta.",
+   "de": "als = einmal in der Vergangenheit; wenn = wiederholt/Zukunft; wann = Frage.",
+   "en": "als = once in the past; wenn = repeated/future; wann = question."
+  },
+  "translation": {
+   "es": "Mientras llueva, nos quedamos adentro.",
+   "en": "As long as it rains we'll stay inside."
+  },
+  "options": [
+   "bleiben",
+   "blieben",
+   "bleibt"
+  ]
+ },
+ {
+  "id": "b2-d4ce1c4bf8bc",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Konjunktiv II",
+  "sentence": "Wenn ich früher aufgestanden ___, hätte ich den Bus erreicht.",
+  "answer": "wäre",
+  "explanation": {
+   "es": "Konjunktiv II pasado: hätte/wäre + participio.",
+   "de": "Konjunktiv II Vergangenheit: hätte/wäre + Partizip II.",
+   "en": "past subjunctive II: hätte/wäre + past participle."
+  },
+  "translation": {
+   "es": "Si me hubiera levantado antes, habría alcanzado el autobús.",
+   "en": "If I had got up earlier I would have caught the bus."
+  },
+  "hint": "sein"
+ },
+ {
+  "id": "b2-af671487f799",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Konjunktiv II",
+  "sentence": "Wenn du mich gefragt ___, hätte ich dir geholfen.",
+  "answer": "hättest",
+  "explanation": {
+   "es": "Konjunktiv II pasado: hätte/wäre + participio.",
+   "de": "Konjunktiv II Vergangenheit: hätte/wäre + Partizip II.",
+   "en": "past subjunctive II: hätte/wäre + past participle."
+  },
+  "translation": {
+   "es": "Si me hubieras preguntado, te habría ayudado.",
+   "en": "If you had asked me I would have helped you."
+  },
+  "hint": "haben"
+ },
+ {
+  "id": "b2-0c0afd51e379",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Konjunktiv II",
+  "sentence": "Ohne deine Hilfe ___ ich es nicht geschafft.",
+  "answer": "hätte",
+  "explanation": {
+   "es": "Konjunktiv II pasado: hätte/wäre + participio.",
+   "de": "Konjunktiv II Vergangenheit: hätte/wäre + Partizip II.",
+   "en": "past subjunctive II: hätte/wäre + past participle."
+  },
+  "translation": {
+   "es": "Sin tu ayuda no lo habría logrado.",
+   "en": "Without your help I wouldn't have managed it."
+  },
+  "hint": "haben"
+ },
+ {
+  "id": "b2-6e21e188bde6",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Konjunktiv II",
+  "sentence": "Wir ___ fast den Flug verpasst.",
+  "answer": "hätten",
+  "explanation": {
+   "es": "Konjunktiv II pasado: hätte/wäre + participio.",
+   "de": "Konjunktiv II Vergangenheit: hätte/wäre + Partizip II.",
+   "en": "past subjunctive II: hätte/wäre + past participle."
+  },
+  "translation": {
+   "es": "Casi perdemos el vuelo.",
+   "en": "We almost missed the flight."
+  },
+  "hint": "haben"
+ },
+ {
+  "id": "b2-836477359d21",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Konjunktiv II",
+  "sentence": "Er ___ besser zu Hause geblieben.",
+  "answer": "wäre",
+  "explanation": {
+   "es": "Konjunktiv II pasado: hätte/wäre + participio.",
+   "de": "Konjunktiv II Vergangenheit: hätte/wäre + Partizip II.",
+   "en": "past subjunctive II: hätte/wäre + past participle."
+  },
+  "translation": {
+   "es": "Habría sido mejor que se quedara en casa.",
+   "en": "He would have been better off staying at home."
+  },
+  "hint": "sein"
+ },
+ {
+  "id": "b2-189e9c542afb",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Konjunktiv II",
+  "sentence": "Das ___ ich nie gedacht!",
+  "answer": "hätte",
+  "explanation": {
+   "es": "Konjunktiv II pasado: hätte/wäre + participio.",
+   "de": "Konjunktiv II Vergangenheit: hätte/wäre + Partizip II.",
+   "en": "past subjunctive II: hätte/wäre + past participle."
+  },
+  "translation": {
+   "es": "¡Nunca lo habría pensado!",
+   "en": "I would never have thought that!"
+  },
+  "hint": "haben"
+ },
+ {
+  "id": "b2-f76a88c42c0f",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Konjunktiv II",
+  "sentence": "Wenn sie das gewusst ___, wäre sie nicht gekommen.",
+  "answer": "hätte",
+  "explanation": {
+   "es": "Konjunktiv II pasado: hätte/wäre + participio.",
+   "de": "Konjunktiv II Vergangenheit: hätte/wäre + Partizip II.",
+   "en": "past subjunctive II: hätte/wäre + past participle."
+  },
+  "translation": {
+   "es": "Si lo hubiera sabido, no habría venido.",
+   "en": "If she had known, she wouldn't have come."
+  },
+  "hint": "haben"
+ },
+ {
+  "id": "b2-359728aad45d",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Konjunktiv II",
+  "sentence": "Du hättest mich anrufen ___.",
+  "answer": "sollen",
+  "explanation": {
+   "es": "Konjunktiv II pasado: hätte/wäre + participio.",
+   "de": "Konjunktiv II Vergangenheit: hätte/wäre + Partizip II.",
+   "en": "past subjunctive II: hätte/wäre + past participle."
+  },
+  "translation": {
+   "es": "Deberías haberme llamado.",
+   "en": "You should have called me."
+  },
+  "hint": "sollen"
+ },
+ {
+  "id": "b2-628882ade27a",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Konjunktiv II",
+  "sentence": "Fast ___ ich vergessen, dir zu gratulieren.",
+  "answer": "hätte",
+  "explanation": {
+   "es": "Konjunktiv II pasado: hätte/wäre + participio.",
+   "de": "Konjunktiv II Vergangenheit: hätte/wäre + Partizip II.",
+   "en": "past subjunctive II: hätte/wäre + past participle."
+  },
+  "translation": {
+   "es": "Casi olvido felicitarte.",
+   "en": "I almost forgot to congratulate you."
+  },
+  "hint": "haben"
+ },
+ {
+  "id": "b2-d03075e95995",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Konjunktiv II",
+  "sentence": "Wenn der Zug pünktlich gewesen ___, wären wir rechtzeitig da gewesen.",
+  "answer": "wäre",
+  "explanation": {
+   "es": "Konjunktiv II pasado: hätte/wäre + participio.",
+   "de": "Konjunktiv II Vergangenheit: hätte/wäre + Partizip II.",
+   "en": "past subjunctive II: hätte/wäre + past participle."
+  },
+  "translation": {
+   "es": "Si el tren hubiera sido puntual, habríamos llegado a tiempo.",
+   "en": "If the train had been on time we would have been there in time."
+  },
+  "hint": "sein"
+ },
+ {
+  "id": "b2-5bca1d26f3c0",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Konjunktiv II",
+  "sentence": "Ich wäre gern mitgekommen, aber ich ___ arbeiten müssen.",
+  "answer": "hätte",
+  "explanation": {
+   "es": "Konjunktiv II pasado: hätte/wäre + participio.",
+   "de": "Konjunktiv II Vergangenheit: hätte/wäre + Partizip II.",
+   "en": "past subjunctive II: hätte/wäre + past participle."
+  },
+  "translation": {
+   "es": "Me habría gustado ir, pero tenía que trabajar.",
+   "en": "I'd have liked to come, but I had to work."
+  },
+  "hint": "haben"
+ },
+ {
+  "id": "b2-087cffbf55ad",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Konjunktiv II",
+  "sentence": "An deiner Stelle ___ ich das nicht gesagt.",
+  "answer": "hätte",
+  "explanation": {
+   "es": "Konjunktiv II pasado: hätte/wäre + participio.",
+   "de": "Konjunktiv II Vergangenheit: hätte/wäre + Partizip II.",
+   "en": "past subjunctive II: hätte/wäre + past participle."
+  },
+  "translation": {
+   "es": "En tu lugar, yo no lo habría dicho.",
+   "en": "In your place I wouldn't have said that."
+  },
+  "hint": "haben"
+ },
+ {
+  "id": "b2-d78617fbc6df",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb",
+  "sentence": "Die neue Regel tritt im Januar in ___.",
+  "answer": "Kraft",
+  "explanation": {
+   "es": "in Kraft treten = entrar en vigor.",
+   "de": "in Kraft treten = gültig werden.",
+   "en": "come into force."
+  },
+  "translation": {
+   "es": "La nueva regla entra en vigor en enero.",
+   "en": "The new rule comes into force in January."
+  },
+  "options": [
+   "Kraft",
+   "Macht",
+   "Gang"
+  ]
+ },
+ {
+  "id": "b2-b4bd690d8adc",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb",
+  "sentence": "Bis Freitag muss der Vorstand eine Entscheidung ___.",
+  "answer": "treffen",
+  "explanation": {
+   "es": "eine Entscheidung treffen = tomar una decisión.",
+   "de": "eine Entscheidung treffen = entscheiden.",
+   "en": "make a decision."
+  },
+  "translation": {
+   "es": "La junta tiene que tomar una decisión antes del viernes.",
+   "en": "The board must make a decision by Friday."
+  },
+  "options": [
+   "treffen",
+   "machen",
+   "stellen"
+  ]
+ },
+ {
+  "id": "b2-c2803bb7e0ad",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb",
+  "sentence": "Der Plan wurde in die Tat ___.",
+  "answer": "umgesetzt",
+  "explanation": {
+   "es": "in die Tat umsetzen = llevar a cabo.",
+   "de": "in die Tat umsetzen = realisieren.",
+   "en": "put into practice."
+  },
+  "translation": {
+   "es": "El plan se llevó a cabo.",
+   "en": "The plan was put into practice."
+  },
+  "options": [
+   "umgesetzt",
+   "umgestellt",
+   "umgezogen"
+  ]
+ },
+ {
+  "id": "b2-5164e1b83dd1",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb",
+  "sentence": "Er hat mir einen guten Rat ___.",
+  "answer": "gegeben",
+  "explanation": {
+   "es": "einen Rat geben = dar un consejo.",
+   "de": "einen Rat geben = raten.",
+   "en": "give advice."
+  },
+  "translation": {
+   "es": "Me dio un buen consejo.",
+   "en": "He gave me good advice."
+  },
+  "options": [
+   "gegeben",
+   "gemacht",
+   "getan"
+  ]
+ },
+ {
+  "id": "b2-8e6dee18ace6",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb",
+  "sentence": "Die Polizei hat Anzeige gegen ihn ___.",
+  "answer": "erstattet",
+  "explanation": {
+   "es": "Anzeige erstatten = denunciar.",
+   "de": "Anzeige erstatten = anzeigen.",
+   "en": "file a complaint."
+  },
+  "translation": {
+   "es": "La policía lo denunció.",
+   "en": "The police filed charges against him."
+  },
+  "options": [
+   "erstattet",
+   "erstellt",
+   "erteilt"
+  ]
+ },
+ {
+  "id": "b2-e1bddd8b67a6",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb",
+  "sentence": "Die Verhandlungen sind zum Abschluss ___.",
+  "answer": "gekommen",
+  "explanation": {
+   "es": "zum Abschluss kommen = concluir.",
+   "de": "zum Abschluss kommen = enden.",
+   "en": "come to a conclusion."
+  },
+  "translation": {
+   "es": "Las negociaciones han concluido.",
+   "en": "The negotiations have come to a conclusion."
+  },
+  "options": [
+   "gekommen",
+   "gegangen",
+   "gestellt"
+  ]
+ },
+ {
+  "id": "b2-76a810bd10d8",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb",
+  "sentence": "Sie hat großen Wert auf Pünktlichkeit ___.",
+  "answer": "gelegt",
+  "explanation": {
+   "es": "Wert legen auf = dar importancia a.",
+   "de": "Wert legen auf = wichtig finden.",
+   "en": "attach importance to."
+  },
+  "translation": {
+   "es": "Le da mucha importancia a la puntualidad.",
+   "en": "She attaches great importance to punctuality."
+  },
+  "options": [
+   "gelegt",
+   "gestellt",
+   "gesetzt"
+  ]
+ },
+ {
+  "id": "b2-8979743b73bf",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb",
+  "sentence": "Der Chef hat die Erlaubnis ___.",
+  "answer": "erteilt",
+  "explanation": {
+   "es": "Erlaubnis erteilen = dar permiso.",
+   "de": "Erlaubnis erteilen = erlauben.",
+   "en": "grant permission."
+  },
+  "translation": {
+   "es": "El jefe dio permiso.",
+   "en": "The boss granted permission."
+  },
+  "options": [
+   "erteilt",
+   "erstattet",
+   "erhoben"
+  ]
+ },
+ {
+  "id": "b2-bfb7b2b24ef8",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb",
+  "sentence": "Das Thema kommt morgen zur ___.",
+  "answer": "Sprache",
+  "explanation": {
+   "es": "zur Sprache kommen = tratarse (un tema).",
+   "de": "zur Sprache kommen = besprochen werden.",
+   "en": "be brought up."
+  },
+  "translation": {
+   "es": "El tema se tratará mañana.",
+   "en": "The topic will be raised tomorrow."
+  },
+  "options": [
+   "Sprache",
+   "Rede",
+   "Frage"
+  ]
+ },
+ {
+  "id": "b2-624ca13ae333",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb",
+  "sentence": "Die Kosten wurden in ___ gestellt.",
+  "answer": "Rechnung",
+  "explanation": {
+   "es": "in Rechnung stellen = facturar.",
+   "de": "in Rechnung stellen = berechnen.",
+   "en": "invoice."
+  },
+  "translation": {
+   "es": "Los costos se facturaron.",
+   "en": "The costs were invoiced."
+  },
+  "options": [
+   "Rechnung",
+   "Kasse",
+   "Zahlung"
+  ]
+ },
+ {
+  "id": "b2-8d48089eed15",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb",
+  "sentence": "Er hat die Gelegenheit beim Schopf ___.",
+  "answer": "gepackt",
+  "explanation": {
+   "es": "die Gelegenheit beim Schopf packen = aprovechar la oportunidad.",
+   "de": "die Gelegenheit beim Schopf packen = sofort nutzen.",
+   "en": "seize the opportunity."
+  },
+  "translation": {
+   "es": "Aprovechó la oportunidad.",
+   "en": "He seized the opportunity."
+  },
+  "options": [
+   "gepackt",
+   "gestellt",
+   "gelegt"
+  ]
+ },
+ {
+  "id": "b2-a61aa1a78c47",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb",
+  "sentence": "Ich möchte Ihnen meinen Dank ___.",
+  "answer": "aussprechen",
+  "explanation": {
+   "es": "den Dank aussprechen = expresar agradecimiento.",
+   "de": "Dank aussprechen = danken.",
+   "en": "express thanks."
+  },
+  "translation": {
+   "es": "Quisiera expresarle mi agradecimiento.",
+   "en": "I would like to express my thanks to you."
+  },
+  "options": [
+   "aussprechen",
+   "aussagen",
+   "ausreden"
+  ]
+ },
+ {
+  "id": "b2-53eb01979024",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Indirekte Fragen",
+  "sentence": "",
+  "answer": "Können Sie mir sagen, wo der Bahnhof ist?",
+  "explanation": {
+   "es": "Pregunta indirecta: palabra interrogativa/ob + verbo al final.",
+   "de": "Indirekte Frage: W-Wort/ob + Verb am Ende.",
+   "en": "indirect question: question word/ob + verb at the end."
+  },
+  "translation": {
+   "es": "¿Puede decirme dónde está la estación?",
+   "en": "Can you tell me where the station is?"
+  },
+  "options": [
+   "wo",
+   "Können",
+   "sagen,",
+   "mir",
+   "Bahnhof",
+   "ist?",
+   "der",
+   "Sie"
+  ]
+ },
+ {
+  "id": "b2-b27eec0f763f",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Indirekte Fragen",
+  "sentence": "",
+  "answer": "Ich weiß nicht, ob er heute kommt.",
+  "explanation": {
+   "es": "Pregunta indirecta: palabra interrogativa/ob + verbo al final.",
+   "de": "Indirekte Frage: W-Wort/ob + Verb am Ende.",
+   "en": "indirect question: question word/ob + verb at the end."
+  },
+  "translation": {
+   "es": "No sé si viene hoy.",
+   "en": "I don't know whether he's coming today."
+  },
+  "options": [
+   "kommt",
+   "nicht,",
+   "er",
+   "Ich",
+   "heute",
+   "ob",
+   "weiß"
+  ]
+ },
+ {
+  "id": "b2-b9ebd68de2e6",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Indirekte Fragen",
+  "sentence": "",
+  "answer": "Weißt du, wie spät es ist?",
+  "explanation": {
+   "es": "Pregunta indirecta: palabra interrogativa/ob + verbo al final.",
+   "de": "Indirekte Frage: W-Wort/ob + Verb am Ende.",
+   "en": "indirect question: question word/ob + verb at the end."
+  },
+  "translation": {
+   "es": "¿Sabes qué hora es?",
+   "en": "Do you know what time it is?"
+  },
+  "options": [
+   "wie",
+   "es",
+   "ist?",
+   "Weißt",
+   "spät",
+   "du,"
+  ]
+ },
+ {
+  "id": "b2-e81a37090527",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Indirekte Fragen",
+  "sentence": "",
+  "answer": "Sie fragt, warum wir so spät gekommen sind.",
+  "explanation": {
+   "es": "Pregunta indirecta: palabra interrogativa/ob + verbo al final.",
+   "de": "Indirekte Frage: W-Wort/ob + Verb am Ende.",
+   "en": "indirect question: question word/ob + verb at the end."
+  },
+  "translation": {
+   "es": "Pregunta por qué llegamos tan tarde.",
+   "en": "She's asking why we came so late."
+  },
+  "options": [
+   "Sie",
+   "wir",
+   "so",
+   "gekommen",
+   "fragt,",
+   "spät",
+   "warum",
+   "sind"
+  ]
+ },
+ {
+  "id": "b2-c38a8b5d7ce2",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Indirekte Fragen",
+  "sentence": "",
+  "answer": "Mich interessiert, was du davon hältst.",
+  "explanation": {
+   "es": "Pregunta indirecta: palabra interrogativa/ob + verbo al final.",
+   "de": "Indirekte Frage: W-Wort/ob + Verb am Ende.",
+   "en": "indirect question: question word/ob + verb at the end."
+  },
+  "translation": {
+   "es": "Me interesa qué opinas de eso.",
+   "en": "I'm interested in what you think of it."
+  },
+  "options": [
+   "davon",
+   "du",
+   "Mich",
+   "was",
+   "hältst",
+   "interessiert,"
+  ]
+ },
+ {
+  "id": "b2-e74611658945",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Indirekte Fragen",
+  "sentence": "",
+  "answer": "Ich habe keine Ahnung, wer das gemacht hat.",
+  "explanation": {
+   "es": "Pregunta indirecta: palabra interrogativa/ob + verbo al final.",
+   "de": "Indirekte Frage: W-Wort/ob + Verb am Ende.",
+   "en": "indirect question: question word/ob + verb at the end."
+  },
+  "translation": {
+   "es": "No tengo idea de quién lo hizo.",
+   "en": "I have no idea who did it."
+  },
+  "options": [
+   "habe",
+   "gemacht",
+   "wer",
+   "das",
+   "keine",
+   "Ich",
+   "hat",
+   "Ahnung,"
+  ]
+ },
+ {
+  "id": "b2-3ba80fa14c1d",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Indirekte Fragen",
+  "sentence": "",
+  "answer": "Darf ich fragen, wie viel das kostet?",
+  "explanation": {
+   "es": "Pregunta indirecta: palabra interrogativa/ob + verbo al final.",
+   "de": "Indirekte Frage: W-Wort/ob + Verb am Ende.",
+   "en": "indirect question: question word/ob + verb at the end."
+  },
+  "translation": {
+   "es": "¿Puedo preguntar cuánto cuesta?",
+   "en": "May I ask how much it costs?"
+  },
+  "options": [
+   "Darf",
+   "wie",
+   "das",
+   "ich",
+   "viel",
+   "kostet?",
+   "fragen,"
+  ]
+ },
+ {
+  "id": "b2-b6ce0d835ea8",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Indirekte Fragen",
+  "sentence": "",
+  "answer": "Er wollte wissen, wann der Kurs beginnt.",
+  "explanation": {
+   "es": "Pregunta indirecta: palabra interrogativa/ob + verbo al final.",
+   "de": "Indirekte Frage: W-Wort/ob + Verb am Ende.",
+   "en": "indirect question: question word/ob + verb at the end."
+  },
+  "translation": {
+   "es": "Quería saber cuándo empieza el curso.",
+   "en": "He wanted to know when the course starts."
+  },
+  "options": [
+   "beginnt",
+   "wann",
+   "wissen,",
+   "Kurs",
+   "Er",
+   "der",
+   "wollte"
+  ]
+ },
+ {
+  "id": "b2-fc9775b7d7fe",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Indirekte Fragen",
+  "sentence": "",
+  "answer": "Es ist unklar, ob das Konzert stattfindet.",
+  "explanation": {
+   "es": "Pregunta indirecta: palabra interrogativa/ob + verbo al final.",
+   "de": "Indirekte Frage: W-Wort/ob + Verb am Ende.",
+   "en": "indirect question: question word/ob + verb at the end."
+  },
+  "translation": {
+   "es": "No está claro si se realiza el concierto.",
+   "en": "It's unclear whether the concert will take place."
+  },
+  "options": [
+   "unklar,",
+   "Es",
+   "ob",
+   "stattfindet",
+   "das",
+   "ist",
+   "Konzert"
+  ]
+ },
+ {
+  "id": "b2-08cbeccd561d",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Indirekte Fragen",
+  "sentence": "",
+  "answer": "Wissen Sie, mit wem ich sprechen muss?",
+  "explanation": {
+   "es": "Pregunta indirecta: palabra interrogativa/ob + verbo al final.",
+   "de": "Indirekte Frage: W-Wort/ob + Verb am Ende.",
+   "en": "indirect question: question word/ob + verb at the end."
+  },
+  "translation": {
+   "es": "¿Sabe con quién tengo que hablar?",
+   "en": "Do you know who I need to speak to?"
+  },
+  "options": [
+   "sprechen",
+   "Sie,",
+   "wem",
+   "mit",
+   "muss?",
+   "Wissen",
+   "ich"
+  ]
+ },
+ {
+  "id": "b2-72ae657a4e94",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Indirekte Fragen",
+  "sentence": "",
+  "answer": "Ich frage mich, wohin er gefahren ist.",
+  "explanation": {
+   "es": "Pregunta indirecta: palabra interrogativa/ob + verbo al final.",
+   "de": "Indirekte Frage: W-Wort/ob + Verb am Ende.",
+   "en": "indirect question: question word/ob + verb at the end."
+  },
+  "translation": {
+   "es": "Me pregunto adónde se fue.",
+   "en": "I wonder where he went."
+  },
+  "options": [
+   "ist",
+   "gefahren",
+   "frage",
+   "mich,",
+   "wohin",
+   "er",
+   "Ich"
+  ]
+ },
+ {
+  "id": "b2-9d065995f8dc",
+  "level": "B2",
+  "kind": "order",
+  "topic": "Indirekte Fragen",
+  "sentence": "",
+  "answer": "Erzähl mir, wie dein Urlaub war!",
+  "explanation": {
+   "es": "Pregunta indirecta: palabra interrogativa/ob + verbo al final.",
+   "de": "Indirekte Frage: W-Wort/ob + Verb am Ende.",
+   "en": "indirect question: question word/ob + verb at the end."
+  },
+  "translation": {
+   "es": "¡Cuéntame cómo estuvieron tus vacaciones!",
+   "en": "Tell me how your holiday was!"
+  },
+  "options": [
+   "Erzähl",
+   "mir,",
+   "Urlaub",
+   "war!",
+   "dein",
+   "wie"
+  ]
+ },
+ {
+  "id": "b2-b2a1834f3992",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Reisen",
+  "sentence": "Unser Flug hat zwei Stunden ___.",
+  "answer": "Verspätung",
+  "explanation": {
+   "es": "Verspätung = retraso.",
+   "de": "Das passende Wort ist „Verspätung“.",
+   "en": "Verspätung = delay."
+  },
+  "translation": {
+   "es": "Nuestro vuelo tiene dos horas de retraso.",
+   "en": "Our flight is two hours late."
+  },
+  "options": [
+   "Verspätung",
+   "Verspannung",
+   "Verstopfung"
+  ]
+ },
+ {
+  "id": "b2-e34a662aaa26",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Reisen",
+  "sentence": "Bitte zeigen Sie Ihre ___ vor.",
+  "answer": "Bordkarte",
+  "explanation": {
+   "es": "Bordkarte = pase de abordar.",
+   "de": "Das passende Wort ist „Bordkarte“.",
+   "en": "Bordkarte = boarding pass."
+  },
+  "translation": {
+   "es": "Por favor muestre su pase de abordar.",
+   "en": "Please show your boarding pass."
+  },
+  "options": [
+   "Bordkarte",
+   "Bordstein",
+   "Bordell"
+  ]
+ },
+ {
+  "id": "b2-d61d8aff2b8e",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Reisen",
+  "sentence": "Auf der Autobahn gab es einen langen ___.",
+  "answer": "Stau",
+  "explanation": {
+   "es": "Stau = embotellamiento.",
+   "de": "Das passende Wort ist „Stau“.",
+   "en": "Stau = traffic jam."
+  },
+  "translation": {
+   "es": "En la autopista hubo un largo embotellamiento.",
+   "en": "There was a long traffic jam on the motorway."
+  },
+  "options": [
+   "Stau",
+   "Staub",
+   "Stall"
+  ]
+ },
+ {
+  "id": "b2-6acca75cf1ab",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Reisen",
+  "sentence": "In Mexiko braucht man für die Einreise einen gültigen ___.",
+  "answer": "Reisepass",
+  "explanation": {
+   "es": "Reisepass = pasaporte.",
+   "de": "Das passende Wort ist „Reisepass“.",
+   "en": "Reisepass = passport."
+  },
+  "translation": {
+   "es": "Para entrar a México se necesita un pasaporte válido.",
+   "en": "You need a valid passport to enter Mexico."
+  },
+  "options": [
+   "Reisepass",
+   "Reiseführer",
+   "Reisebus"
+  ]
+ },
+ {
+  "id": "b2-d7067ffe3aae",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Reisen",
+  "sentence": "Wir haben eine ___ mit Frühstück gebucht.",
+  "answer": "Übernachtung",
+  "explanation": {
+   "es": "Übernachtung = noche (de hotel).",
+   "de": "Das passende Wort ist „Übernachtung“.",
+   "en": "Übernachtung = overnight stay."
+  },
+  "translation": {
+   "es": "Reservamos una noche con desayuno.",
+   "en": "We booked a night with breakfast."
+  },
+  "options": [
+   "Übernachtung",
+   "Überraschung",
+   "Übertreibung"
+  ]
+ },
+ {
+  "id": "b2-3ed2e4ec215e",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Reisen",
+  "sentence": "Der Zug nach München fährt von ___ 4 ab.",
+  "answer": "Gleis",
+  "explanation": {
+   "es": "Gleis = andén.",
+   "de": "Das passende Wort ist „Gleis“.",
+   "en": "Gleis = platform."
+  },
+  "translation": {
+   "es": "El tren a Múnich sale del andén 4.",
+   "en": "The train to Munich leaves from platform 4."
+  },
+  "options": [
+   "Gleis",
+   "Glas",
+   "Gleich"
+  ]
+ },
+ {
+  "id": "b2-dfb0a9a2c3b1",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Reisen",
+  "sentence": "In Frankfurt müssen wir ___.",
+  "answer": "umsteigen",
+  "explanation": {
+   "es": "umsteigen = cambiar de tren/avión.",
+   "de": "Das passende Wort ist „umsteigen“.",
+   "en": "umsteigen = change."
+  },
+  "translation": {
+   "es": "En Fráncfort tenemos que transbordar.",
+   "en": "We have to change in Frankfurt."
+  },
+  "options": [
+   "umsteigen",
+   "umziehen",
+   "umkehren"
+  ]
+ },
+ {
+  "id": "b2-20363cc27655",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Reisen",
+  "sentence": "Das Gepäck darf nicht mehr als 23 Kilo ___.",
+  "answer": "wiegen",
+  "explanation": {
+   "es": "wiegen = pesar.",
+   "de": "Das passende Wort ist „wiegen“.",
+   "en": "wiegen = weigh."
+  },
+  "translation": {
+   "es": "El equipaje no puede pesar más de 23 kilos.",
+   "en": "Luggage may not weigh more than 23 kilos."
+  },
+  "options": [
+   "wiegen",
+   "wägen",
+   "wagen"
+  ]
+ },
+ {
+  "id": "b2-a7fcbba734b0",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Reisen",
+  "sentence": "Die ___ hat den Fahrer wegen zu schnellen Fahrens angehalten.",
+  "answer": "Polizei",
+  "explanation": {
+   "es": "Polizei = policía.",
+   "de": "Das passende Wort ist „Polizei“.",
+   "en": "Polizei = police."
+  },
+  "translation": {
+   "es": "La policía detuvo al conductor por exceso de velocidad.",
+   "en": "The police stopped the driver for speeding."
+  },
+  "options": [
+   "Polizei",
+   "Politik",
+   "Politur"
+  ]
+ },
+ {
+  "id": "b2-a5ca056cab1f",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Reisen",
+  "sentence": "Wir haben eine ___ durch die Altstadt gemacht.",
+  "answer": "Führung",
+  "explanation": {
+   "es": "Führung = visita guiada.",
+   "de": "Das passende Wort ist „Führung“.",
+   "en": "Führung = guided tour."
+  },
+  "translation": {
+   "es": "Hicimos una visita guiada por el centro histórico.",
+   "en": "We did a guided tour of the old town."
+  },
+  "options": [
+   "Führung",
+   "Fühlung",
+   "Füllung"
+  ]
+ },
+ {
+  "id": "b2-778525de8e4f",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Reisen",
+  "sentence": "Ich habe mein Zimmer mit Blick aufs Meer ___.",
+  "answer": "reserviert",
+  "explanation": {
+   "es": "reserviert = reservado.",
+   "de": "Das passende Wort ist „reserviert“.",
+   "en": "reserviert = booked."
+  },
+  "translation": {
+   "es": "Reservé mi habitación con vista al mar.",
+   "en": "I booked my room with a sea view."
+  },
+  "options": [
+   "reserviert",
+   "rasiert",
+   "resigniert"
+  ]
+ },
+ {
+  "id": "b2-def0368ffa37",
+  "level": "B2",
+  "kind": "choice",
+  "topic": "Wortschatz Reisen",
+  "sentence": "Vergiss nicht, die Fahrkarte zu ___.",
+  "answer": "entwerten",
+  "explanation": {
+   "es": "entwerten = validar.",
+   "de": "Das passende Wort ist „entwerten“.",
+   "en": "entwerten = validate."
+  },
+  "translation": {
+   "es": "No olvides validar el boleto.",
+   "en": "Don't forget to validate the ticket."
+  },
+  "options": [
+   "entwerten",
+   "entwerfen",
+   "entwickeln"
+  ]
  }
 ]
