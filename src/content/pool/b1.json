@@ -19474,5 +19474,965 @@
    "Erdbeeren",
    "Erinnerungen"
   ]
+ },
+ {
+  "id": "b1-r8f0ee79e780",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was gefällt den meisten Angestellten am Homeoffice?",
+  "options": [
+   "Dass sie keine Kollegen sehen.",
+   "Dass sie nicht zur Arbeit fahren müssen.",
+   "Dass sie mehr verdienen.",
+   "Dass sie abends arbeiten können."
+  ],
+  "answer": "Dass sie nicht zur Arbeit fahren müssen.",
+  "passage": "t-b1-90019d79e6",
+  "explanation": {
+   "es": "Valoran no tener el largo trayecto al trabajo.",
+   "de": "„dass der lange Weg zur Arbeit wegfällt“.",
+   "en": "They value not having to commute."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-rd7aee9bd673",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welches Problem haben fast 50 Prozent der Befragten?",
+  "options": [
+   "Sie haben keinen Computer.",
+   "Sie haben Streit mit der Familie.",
+   "Sie arbeiten zu wenig.",
+   "Sie fühlen sich manchmal allein."
+  ],
+  "answer": "Sie fühlen sich manchmal allein.",
+  "passage": "t-b1-90019d79e6",
+  "explanation": {
+   "es": "\"fühlt sich manchmal einsam\" = se siente solo.",
+   "de": "„einsam“ = allein, ohne Kontakt.",
+   "en": "\"einsam\" = lonely."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-r0343f950fdb",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was raten Experten?",
+  "options": [
+   "Nur im Büro zu arbeiten.",
+   "Am Küchentisch zu arbeiten.",
+   "Feste Arbeitszeiten und einen eigenen Arbeitsplatz.",
+   "Abends E-Mails zu lesen."
+  ],
+  "answer": "Feste Arbeitszeiten und einen eigenen Arbeitsplatz.",
+  "passage": "t-b1-90019d79e6",
+  "explanation": {
+   "es": "Horarios fijos y un lugar de trabajo propio.",
+   "de": "Experten empfehlen feste Zeiten und einen eigenen Platz.",
+   "en": "Fixed hours and a dedicated workspace."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-r51c7c0c203b",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was wünschen sich die meisten für die Zukunft?",
+  "options": [
+   "Nur noch Büro.",
+   "Eine Kombination aus Büro und Homeoffice.",
+   "Kürzere Arbeitstage.",
+   "Nur noch Homeoffice."
+  ],
+  "answer": "Eine Kombination aus Büro und Homeoffice.",
+  "passage": "t-b1-90019d79e6",
+  "explanation": {
+   "es": "Quieren una mezcla: 2–3 días en la oficina.",
+   "de": "„eine Mischung“ aus Büro und zu Hause.",
+   "en": "A mix of office and home."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-ra47ba7a5ebd",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist Gerdas Haltung zu Touristen allgemein?",
+  "options": [
+   "Sie ist selbst Touristin.",
+   "Sie findet Besucher grundsätzlich gut.",
+   "Sie will keine Touristen in der Stadt.",
+   "Sie arbeitet mit Touristen."
+  ],
+  "answer": "Sie findet Besucher grundsätzlich gut.",
+  "passage": "t-b1-ff4f5e3975",
+  "explanation": {
+   "es": "\"Natürlich freue ich mich, dass Menschen ... besuchen.\"",
+   "de": "Sie freut sich über Besucher, kritisiert aber die Folgen.",
+   "en": "She welcomes visitors but criticises the effects."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-rf01670f3875",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum ziehen junge Familien weg?",
+  "options": [
+   "Weil sie Touristen nicht mögen.",
+   "Weil es keine Schulen gibt.",
+   "Weil die Mieten zu hoch sind.",
+   "Weil es zu laut ist."
+  ],
+  "answer": "Weil die Mieten zu hoch sind.",
+  "passage": "t-b1-ff4f5e3975",
+  "explanation": {
+   "es": "Las rentas subieron tanto que deben irse.",
+   "de": "„Die Mieten sind so stark gestiegen, dass junge Familien wegziehen müssen.“",
+   "en": "Rents have risen too much."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-rae91182723d",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was schlägt Gerda vor?",
+  "options": [
+   "Familien sollen Ferienwohnungen vermieten.",
+   "Die Altstadt soll nachts schließen.",
+   "Touristen sollen mehr bezahlen.",
+   "Die Stadt soll weniger Ferienwohnungen erlauben."
+  ],
+  "answer": "Die Stadt soll weniger Ferienwohnungen erlauben.",
+  "passage": "t-b1-ff4f5e3975",
+  "explanation": {
+   "es": "Propone limitar los departamentos vacacionales.",
+   "de": "„die Zahl der Ferienwohnungen begrenzt“.",
+   "en": "Limit the number of holiday flats."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-re75004981df",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wovor hat Gerda Angst?",
+  "options": [
+   "Dass keine Touristen mehr kommen.",
+   "Dass in der Altstadt bald keine Bewohner mehr leben.",
+   "Dass sie umziehen muss.",
+   "Dass die Stadt zu teuer für Touristen wird."
+  ],
+  "answer": "Dass in der Altstadt bald keine Bewohner mehr leben.",
+  "passage": "t-b1-ff4f5e3975",
+  "explanation": {
+   "es": "Teme que solo queden turistas y no vecinos.",
+   "de": "„bald nur noch Touristen und keine Nachbarn mehr“.",
+   "en": "That only tourists will live there."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-ra7f3d3cf63e",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was bedeutet „ehrenamtlich“ im Text?",
+  "options": [
+   "Für die Stadt.",
+   "Nur am Wochenende.",
+   "Mit einem guten Gehalt.",
+   "Ohne Bezahlung."
+  ],
+  "answer": "Ohne Bezahlung.",
+  "passage": "t-b1-f1dcb86d81",
+  "explanation": {
+   "es": "El texto lo explica: \"also ohne Bezahlung\".",
+   "de": "„also ohne Bezahlung“ erklärt das Wort.",
+   "en": "Explained as \"without pay\"."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-r4d104454420",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was macht Sandra bei der „Tafel“?",
+  "options": [
+   "Sie arbeitet als Kassiererin.",
+   "Sie gibt Lebensmittel an arme Menschen weiter.",
+   "Sie kocht für Kinder.",
+   "Sie kauft Lebensmittel ein."
+  ],
+  "answer": "Sie gibt Lebensmittel an arme Menschen weiter.",
+  "passage": "t-b1-f1dcb86d81",
+  "explanation": {
+   "es": "Reparte alimentos a personas con poco dinero.",
+   "de": "Sie verteilt Lebensmittel an Menschen mit wenig Geld.",
+   "en": "She hands out food to people on low incomes."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-r180caca4b2a",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie fühlt sich Sandra heute bei ihrer Arbeit?",
+  "options": [
+   "Sie ist oft überfordert.",
+   "Sie bekommt viel zurück.",
+   "Sie langweilt sich.",
+   "Sie will bald aufhören."
+  ],
+  "answer": "Sie bekommt viel zurück.",
+  "passage": "t-b1-f1dcb86d81",
+  "explanation": {
+   "es": "\"die Arbeit gibt mir sehr viel zurück\".",
+   "de": "Die Arbeit gibt ihr viel.",
+   "en": "The work gives her a lot."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-rda5d33c8c24",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wen suchen viele Organisationen besonders?",
+  "options": [
+   "Junge Menschen.",
+   "Sportler.",
+   "Bankkaufleute.",
+   "Rentner."
+  ],
+  "answer": "Junge Menschen.",
+  "passage": "t-b1-f1dcb86d81",
+  "explanation": {
+   "es": "\"besonders junge Leute\".",
+   "de": "Sie suchen besonders junge Leute.",
+   "en": "Especially young people."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-r20fd353c594",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist ein „Flexitarier“?",
+  "options": [
+   "Jemand, der nur Fisch isst.",
+   "Jemand, der Fleisch verkauft.",
+   "Jemand, der nur ab und zu Fleisch isst.",
+   "Jemand, der nie Fleisch isst."
+  ],
+  "answer": "Jemand, der nur ab und zu Fleisch isst.",
+  "passage": "t-b1-0da237b66f",
+  "explanation": {
+   "es": "Come carne solo de vez en cuando.",
+   "de": "„nur selten Fleisch“.",
+   "en": "Someone who rarely eats meat."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-r63b619e755f",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welcher Grund wird im Text NICHT genannt?",
+  "options": [
+   "Der Preis.",
+   "Klima.",
+   "Tierwohl.",
+   "Gesundheit."
+  ],
+  "answer": "Der Preis.",
+  "passage": "t-b1-0da237b66f",
+  "explanation": {
+   "es": "El precio no se menciona.",
+   "de": "Gesundheit, Klima und Tierwohl werden genannt, der Preis nicht.",
+   "en": "Price isn't mentioned."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-r61d75ddbbf8",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie haben Supermärkte reagiert?",
+  "options": [
+   "Sie verkaufen weniger Fleisch.",
+   "Sie haben die Preise gesenkt.",
+   "Sie machen Werbung für Fleisch.",
+   "Sie bieten mehr vegetarische Produkte an."
+  ],
+  "answer": "Sie bieten mehr vegetarische Produkte an.",
+  "passage": "t-b1-0da237b66f",
+  "explanation": {
+   "es": "La oferta vegetariana creció mucho.",
+   "de": "Das Angebot an vegetarischen Produkten ist gewachsen.",
+   "en": "More vegetarian products."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-r17cf9629552",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was kritisieren manche Experten?",
+  "options": [
+   "Dass Vegetarier zu wenig essen.",
+   "Dass Ersatzprodukte nicht immer gesund sind.",
+   "Dass Fleisch zu teuer ist.",
+   "Dass es zu wenig Studien gibt."
+  ],
+  "answer": "Dass Ersatzprodukte nicht immer gesund sind.",
+  "passage": "t-b1-0da237b66f",
+  "explanation": {
+   "es": "Algunos sustitutos tienen mucha sal y aditivos.",
+   "de": "Ersatzprodukte sind „nicht automatisch gesünder“.",
+   "en": "Substitutes aren't automatically healthier."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-r18eacd76e47",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was gilt an der Schule seit diesem Jahr?",
+  "options": [
+   "Handys sind den ganzen Tag verboten.",
+   "Schüler dürfen kein Handy besitzen.",
+   "Handys sind nur in den Pausen erlaubt.",
+   "Handys sind nur im Unterricht verboten."
+  ],
+  "answer": "Handys sind den ganzen Tag verboten.",
+  "passage": "t-b1-476b02fe08",
+  "explanation": {
+   "es": "Prohibidos todo el día, también en los recreos.",
+   "de": "„während des ganzen Schultags verboten, auch in den Pausen“.",
+   "en": "Banned all day, including breaks."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-r11d245665a9",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum wurde die Regel eingeführt?",
+  "options": [
+   "Weil Handys gestohlen wurden.",
+   "Weil die Eltern es wollten.",
+   "Weil die Noten schlechter wurden.",
+   "Weil die Kinder in den Pausen kaum miteinander geredet haben."
+  ],
+  "answer": "Weil die Kinder in den Pausen kaum miteinander geredet haben.",
+  "passage": "t-b1-476b02fe08",
+  "explanation": {
+   "es": "Los niños casi no hablaban entre sí.",
+   "de": "Die Schulleiterin nennt fehlende Gespräche als Grund.",
+   "en": "Children hardly talked to each other."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-r3b80c79f15f",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was hat sich nach drei Monaten verändert?",
+  "options": [
+   "Die Schüler kommen später.",
+   "Die Schüler haben bessere Noten.",
+   "Die Schüler spielen wieder zusammen.",
+   "Es gibt mehr Streit."
+  ],
+  "answer": "Die Schüler spielen wieder zusammen.",
+  "passage": "t-b1-476b02fe08",
+  "explanation": {
+   "es": "Se vuelve a jugar fútbol en el patio.",
+   "de": "„Auf dem Schulhof wird wieder Fußball gespielt.“",
+   "en": "They play football again."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-rc0baee9bfac",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was kritisieren einige Eltern?",
+  "options": [
+   "Die Pausen sind zu kurz.",
+   "Sie können ihre Kinder im Notfall nicht erreichen.",
+   "Die Kinder lernen zu wenig.",
+   "Die Schränke sind zu klein."
+  ],
+  "answer": "Sie können ihre Kinder im Notfall nicht erreichen.",
+  "passage": "t-b1-476b02fe08",
+  "explanation": {
+   "es": "No pueden localizar a sus hijos en una emergencia.",
+   "de": "Sie beschweren sich über die Erreichbarkeit im Notfall.",
+   "en": "They can't reach their kids in an emergency."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-r54dac85d046",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum hat Herr Kaya früher lange gebraucht?",
+  "options": [
+   "Weil er weit laufen musste.",
+   "Wegen der vielen Staus.",
+   "Weil er langsam fährt.",
+   "Weil der Zug oft Verspätung hatte."
+  ],
+  "answer": "Wegen der vielen Staus.",
+  "passage": "t-b1-5125b451d1",
+  "explanation": {
+   "es": "Por los embotellamientos tardaba más de una hora.",
+   "de": "„wegen der Staus oft über eine Stunde“.",
+   "en": "Because of traffic jams."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-r4b5013e9be0",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum war er am Anfang skeptisch?",
+  "options": [
+   "Weil der Zug teuer ist.",
+   "Weil er sein Auto mag.",
+   "Weil er zum Bahnhof laufen muss.",
+   "Weil er nicht gern liest."
+  ],
+  "answer": "Weil er zum Bahnhof laufen muss.",
+  "passage": "t-b1-5125b451d1",
+  "explanation": {
+   "es": "Tiene que caminar diez minutos a la estación.",
+   "de": "Er muss zehn Minuten zum Bahnhof laufen.",
+   "en": "He has a ten-minute walk to the station."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-rd9bcaf3b291",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist ein Vorteil des Zuges für ihn?",
+  "options": [
+   "Er trifft Freunde.",
+   "Er kommt früher an.",
+   "Er hat einen festen Sitzplatz.",
+   "Er kann die Zeit nutzen."
+  ],
+  "answer": "Er kann die Zeit nutzen.",
+  "passage": "t-b1-5125b451d1",
+  "explanation": {
+   "es": "Puede leer o contestar correos.",
+   "de": "Er kann lesen oder E-Mails beantworten.",
+   "en": "He can read or do emails."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-r24603301d64",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie denkt er heute über das Auto?",
+  "options": [
+   "Er hat es verkauft, weil es kaputt war.",
+   "Er fährt am Wochenende Auto.",
+   "Er will wieder Auto fahren.",
+   "Er vermisst es nur selten und kurz."
+  ],
+  "answer": "Er vermisst es nur selten und kurz.",
+  "passage": "t-b1-5125b451d1",
+  "explanation": {
+   "es": "Solo piensa en él brevemente cuando hay retrasos.",
+   "de": "„Dann denkt er manchmal an sein Auto, aber nur kurz.“",
+   "en": "Only briefly when trains are late."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-re8cc680fb4c",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wer unterrichtet im Kurs?",
+  "options": [
+   "Die Enkel der Teilnehmer.",
+   "Lehrer aus dem Seniorenzentrum.",
+   "Schüler eines Gymnasiums.",
+   "Mitarbeiter einer Handyfirma."
+  ],
+  "answer": "Schüler eines Gymnasiums.",
+  "passage": "t-b1-804abd6fbc",
+  "explanation": {
+   "es": "Alumnos de noveno grado.",
+   "de": "Schülerinnen und Schüler der neunten Klasse.",
+   "en": "Ninth-grade students."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-r3416c6ca79a",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Woher kam die Idee für den Kurs?",
+  "options": [
+   "Von einer Schülerin und ihrer Großmutter.",
+   "Von einer Firma.",
+   "Von der Stadt.",
+   "Von Frau Brandt."
+  ],
+  "answer": "Von einer Schülerin und ihrer Großmutter.",
+  "passage": "t-b1-804abd6fbc",
+  "explanation": {
+   "es": "Una alumna que ayudaba a su abuela.",
+   "de": "Eine Schülerin musste ihrer Großmutter oft helfen.",
+   "en": "A student who often helped her grandmother."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-r21c12e61edb",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was kann Frau Brandt jetzt tun?",
+  "options": [
+   "Selbst einen Kurs geben.",
+   "Ihren Enkeln Fotos schicken.",
+   "Online einkaufen.",
+   "Nach Kanada fliegen."
+  ],
+  "answer": "Ihren Enkeln Fotos schicken.",
+  "passage": "t-b1-804abd6fbc",
+  "explanation": {
+   "es": "Puede mandar fotos a sus nietos en Canadá.",
+   "de": "Sie kann ihren Enkeln Fotos schicken.",
+   "en": "Send photos to her grandchildren."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-r9a59f19c40e",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum gibt es eine Warteliste?",
+  "options": [
+   "Weil es zu wenig Smartphones gibt.",
+   "Weil der Kurs erst im Herbst beginnt.",
+   "Weil viele Leute teilnehmen wollen.",
+   "Weil der Kurs teuer ist."
+  ],
+  "answer": "Weil viele Leute teilnehmen wollen.",
+  "passage": "t-b1-804abd6fbc",
+  "explanation": {
+   "es": "Por la gran demanda.",
+   "de": "„wegen der großen Nachfrage“.",
+   "en": "Because of high demand."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-rc1458886975",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was stört Martin?",
+  "options": [
+   "Der Nachbar ist unfreundlich.",
+   "Der Nachbar macht nachts Musik.",
+   "Der Nachbar feiert Partys.",
+   "Der Nachbar hat einen Hund."
+  ],
+  "answer": "Der Nachbar macht nachts Musik.",
+  "passage": "t-b1-f6a5d61b65",
+  "explanation": {
+   "es": "Toca la batería hasta tarde.",
+   "de": "Er spielt Schlagzeug bis spät in die Nacht.",
+   "en": "He plays drums late at night."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-rb601b86edfb",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum ist das für Martin besonders schlimm?",
+  "options": [
+   "Er muss sehr früh aufstehen.",
+   "Er hat kleine Kinder.",
+   "Er ist krank.",
+   "Er arbeitet nachts."
+  ],
+  "answer": "Er muss sehr früh aufstehen.",
+  "passage": "t-b1-f6a5d61b65",
+  "explanation": {
+   "es": "Se levanta a las cinco.",
+   "de": "Er muss um fünf Uhr aufstehen.",
+   "en": "He gets up at 5."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-r9a90731ba94",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie hat der Nachbar reagiert, als Martin mit ihm gesprochen hat?",
+  "options": [
+   "Er hat sich nur kurz geändert.",
+   "Er war wütend.",
+   "Er ist ausgezogen.",
+   "Er hat nicht geantwortet."
+  ],
+  "answer": "Er hat sich nur kurz geändert.",
+  "passage": "t-b1-f6a5d61b65",
+  "explanation": {
+   "es": "Prometió bajar el volumen, pero solo unos días.",
+   "de": "Nach ein paar Tagen war alles wie vorher.",
+   "en": "He changed only for a few days."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-rf04f9fa9bba",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was möchte Martin vermeiden?",
+  "options": [
+   "Einen Konflikt mit dem Nachbarn.",
+   "Umzuziehen.",
+   "Mit dem Vermieter zu sprechen.",
+   "Die Polizei zu rufen."
+  ],
+  "answer": "Einen Konflikt mit dem Nachbarn.",
+  "passage": "t-b1-f6a5d61b65",
+  "explanation": {
+   "es": "\"Ich möchte eigentlich keinen Streit\".",
+   "de": "Er möchte keinen Streit.",
+   "en": "He doesn't want a fight."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-rc1a282b10b2",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Seit wann gibt es die Bäckerei?",
+  "options": [
+   "Seit 120 Jahren.",
+   "Seit drei Generationen.",
+   "Seit diesem Jahr.",
+   "Seit fünf Jahren."
+  ],
+  "answer": "Seit 120 Jahren.",
+  "passage": "t-b1-9a3385238e",
+  "explanation": {
+   "es": "\"seit 120 Jahren\".",
+   "de": "Seit 120 Jahren.",
+   "en": "For 120 years."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-rf7a0b2d9e53",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum schließen viele kleine Bäckereien?",
+  "options": [
+   "Weil viele Kunden im Supermarkt kaufen.",
+   "Weil es zu viele Cafés gibt.",
+   "Weil die Bäcker alt sind.",
+   "Weil das Getreide teuer ist."
+  ],
+  "answer": "Weil viele Kunden im Supermarkt kaufen.",
+  "passage": "t-b1-9a3385238e",
+  "explanation": {
+   "es": "Los clientes compran pan barato en el súper.",
+   "de": "Kunden kaufen lieber billig im Supermarkt.",
+   "en": "Customers buy cheap bread at supermarkets."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-r6bfa1da175a",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum ist es schwer, Mitarbeiter zu finden?",
+  "options": [
+   "Weil das Dorf klein ist.",
+   "Weil die Arbeit sehr früh beginnt.",
+   "Wegen des niedrigen Lohns.",
+   "Weil man studieren muss."
+  ],
+  "answer": "Weil die Arbeit sehr früh beginnt.",
+  "passage": "t-b1-9a3385238e",
+  "explanation": {
+   "es": "Empiezan a las tres de la madrugada.",
+   "de": "Bäcker beginnen oft um drei Uhr nachts.",
+   "en": "Bakers start at 3 am."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-rd1632fe0bf2",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was zeigt das Zitat am Ende?",
+  "options": [
+   "Das Café ist zu klein.",
+   "Die Bäckerei ist auch ein Treffpunkt.",
+   "Die Rentner essen zu viel.",
+   "Das Brot ist das Wichtigste."
+  ],
+  "answer": "Die Bäckerei ist auch ein Treffpunkt.",
+  "passage": "t-b1-9a3385238e",
+  "explanation": {
+   "es": "La gente también viene a platicar.",
+   "de": "Die Leute kommen auch, um sich zu unterhalten.",
+   "en": "It's also a meeting place."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-r7e0ab816786",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie funktioniert ein Tandem?",
+  "options": [
+   "Ein Lehrer unterrichtet zwei Schüler.",
+   "Zwei Personen bringen sich gegenseitig ihre Sprache bei.",
+   "Zwei Schüler lernen dieselbe Sprache.",
+   "Man lernt mit einer App."
+  ],
+  "answer": "Zwei Personen bringen sich gegenseitig ihre Sprache bei.",
+  "passage": "t-b1-39edae655e",
+  "explanation": {
+   "es": "Dos personas se ayudan mutuamente con su idioma.",
+   "de": "Sie helfen sich gegenseitig.",
+   "en": "They help each other."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-r22a630510e6",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was lernt man im Tandem besonders gut?",
+  "options": [
+   "Alltagssprache.",
+   "Prüfungsaufgaben.",
+   "Grammatikregeln.",
+   "Schreiben."
+  ],
+  "answer": "Alltagssprache.",
+  "passage": "t-b1-39edae655e",
+  "explanation": {
+   "es": "Lenguaje cotidiano que no está en el libro.",
+   "de": "Alltagssprache, die nicht im Lehrbuch steht.",
+   "en": "Everyday language."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-rd83fa312f8e",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist ein Nachteil?",
+  "options": [
+   "Der Partner kann Grammatik oft nicht erklären.",
+   "Man spricht zu wenig.",
+   "Man braucht ein Buch.",
+   "Es ist teuer."
+  ],
+  "answer": "Der Partner kann Grammatik oft nicht erklären.",
+  "passage": "t-b1-39edae655e",
+  "explanation": {
+   "es": "Hablar bien no significa saber explicar la gramática.",
+   "de": "Grammatik kann der Partner oft nicht gut erklären.",
+   "en": "The partner often can't explain grammar."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-r21e4f6195fc",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was machen deshalb viele Lernende?",
+  "options": [
+   "Sie sprechen nur Deutsch.",
+   "Sie besuchen zusätzlich einen Kurs.",
+   "Sie hören mit dem Tandem auf.",
+   "Sie wechseln oft den Partner."
+  ],
+  "answer": "Sie besuchen zusätzlich einen Kurs.",
+  "passage": "t-b1-39edae655e",
+  "explanation": {
+   "es": "Combinan un curso con el tándem.",
+   "de": "Sie kombinieren einen Kurs mit einem Tandem.",
+   "en": "They combine a course with a tandem."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
  }
 ]
