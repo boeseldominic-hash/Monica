@@ -86,6 +86,7 @@
     root.querySelector("[data-month-prev]")?.addEventListener("click", () => { st.month = shiftMonth(st.month, -1); draw(); });
     root.querySelector("[data-month-next]")?.addEventListener("click", () => { st.month = shiftMonth(st.month, 1); draw(); });
   };
+  const studentName = () => { try { return JSON.parse(localStorage.getItem("dcm-profile-v1") || "{}").name || t("previewStudent"); } catch { return t("previewStudent"); } };
   const CRED = "dcm-credits-v1", OFF = "dcm-timeoff-v1";
   const credits = () => Number(localStorage.getItem(CRED) || 0);
   const setCredits = (n) => localStorage.setItem(CRED, String(Math.max(0, n)));
@@ -166,7 +167,7 @@
       if (sb) sb.onclick = () => {
         const useCredit = !pack && base === "lesson" && cr > 0, pid = "pk-" + Date.now();
         save([...load(), ...picked.map((s, i) => ({ id: `p-${Date.now()}-${i}`, teacher: k.teacher, kind: base, startsAt: s, minutes: k.minutes, status: "requested",
-          price: pack ? pack.price / pack.size : k.price, paid: useCredit, paidWithCredit: useCredit, note: st.note || null, packageId: pack ? pid : null, packSize: pack ? pack.size : null }))]);
+          price: pack ? pack.price / pack.size : k.price, paid: useCredit, paidWithCredit: useCredit, note: st.note || null, packageId: pack ? pid : null, packSize: pack ? pack.size : null, studentName: studentName() }))]);
         if (pack) setCredits(cr + pack.size - picked.length);
         if (useCredit) setCredits(cr - 1);
         st.done = true; draw();
@@ -219,7 +220,7 @@
         [t("admin.stats.month"), all.filter((b) => counted(b) && b.paid && b.startsAt.startsWith(month)).reduce((s, b) => s + b.price, 0) + " USD"],
         [t("admin.stats.unpaid"), all.filter((b) => counted(b) && !b.paid).reduce((s, b) => s + b.price, 0) + " USD"]];
       const row = (b, acts) => `<li class="card flex flex-col gap-3 bg-paper p-5 lg:flex-row lg:items-center" data-admin-row="${b.status}"><div class="flex-1">
-        <p class="font-display text-lg font-bold">${fDay(b.startsAt)} · ${fTime(b.startsAt)}</p><p class="text-sm">${t(`kinds.${b.kind}.name`)}${b.packSize ? ` (${t("admin.pack", { n: b.packSize })})` : ""} · ${b.minutes} min · ${b.price} USD · <b>${paidLabel(b)}</b> · ${t(`status.${b.status}`)}</p>
+        <p class="font-display text-lg font-bold">${fDay(b.startsAt)} · ${fTime(b.startsAt)}${b.studentName ? `<span class="text-coral"> · ${esc(b.studentName)}</span>` : ""}</p><p class="text-sm">${t(`kinds.${b.kind}.name`)}${b.packSize ? ` (${t("admin.pack", { n: b.packSize })})` : ""} · ${b.minutes} min · ${b.price} USD · <b>${paidLabel(b)}</b> · ${t(`status.${b.status}`)}</p>
         ${b.note ? `<p class="mt-1 rounded-lg bg-cream p-2 text-sm">„${esc(b.note)}“</p>` : ""}</div><div class="flex flex-wrap gap-2">${acts.filter((a) => !(a === "paid" && (b.paid || b.paidWithCredit))).map((a) =>
         `<button type="button" data-id="${b.id}" data-action="${a}" class="btn !py-1.5 text-sm ${a === "confirm" ? "btn-primary" : "btn-light"}">${t("admin." + LABEL[a])}</button>`).join("")}</div></li>`;
       adm.innerHTML = `<div class="grid grid-cols-2 gap-4 md:grid-cols-4">${stats.map(([l, v], i) => `<div class="card p-5 ${["bg-sun-soft", "bg-mint-soft", "bg-sky-soft", "bg-coral-soft"][i]}"><p class="text-xs font-bold uppercase tracking-widest text-ink-soft">${l}</p><p class="mt-1 font-display text-3xl font-bold">${v}</p></div>`).join("")}</div>
@@ -278,7 +279,7 @@
           const items = byDay.get(d) || [], part = !whole(d) && offOn(d).length > 0;
           const hol = holidays.find((x) => x.day === d);
           return `<span class="grid min-w-0 gap-0.5">${hol ? `<span class="hidden truncate text-[10px] font-semibold text-coral sm:block">${t("holidays." + hol.key)}</span>` : ""}${whole(d) ? `<span class="truncate rounded bg-coral px-1 text-[10px] font-bold text-white">${t("cal.off")}</span>` : ""}${part ? `<span class="truncate rounded bg-coral-soft px-1 text-[10px] font-bold">${t("cal.partOff")}</span>` : ""}
-            ${items.slice(0, 3).map((b) => `<span class="hidden truncate rounded px-1 text-[10px] font-semibold sm:block ${CHIP[b.status] || "bg-cream"}">${fTime(b.startsAt, TZ)}</span>`).join("")}
+            ${items.slice(0, 3).map((b) => `<span class="hidden truncate rounded px-1 text-[10px] font-semibold sm:block ${CHIP[b.status] || "bg-cream"}">${fTime(b.startsAt, TZ)} ${esc((b.studentName || "").split(" ")[0])}</span>`).join("")}
             ${items.length ? `<span class="text-[10px] font-bold text-ink-soft ${items.length > 3 ? "" : "sm:hidden"}">${items.length > 3 ? "+" + (items.length - 3) : items.length + " ●"}</span>` : ""}</span>`;
         },
         legend: `<span class="inline-flex items-center gap-1.5"><span class="h-2 w-3 rounded bg-sun"></span>${t("status.requested")}</span><span class="inline-flex items-center gap-1.5"><span class="h-2 w-3 rounded bg-mint"></span>${t("status.confirmed")}</span><span class="inline-flex items-center gap-1.5"><span class="h-2 w-3 rounded bg-coral"></span>${t("cal.off")}</span>`,
@@ -291,7 +292,7 @@
           <section class="card bg-paper p-5" data-day-panel><h2 class="font-display text-xl font-bold">${new Date(`${st.day}T12:00:00Z`).toLocaleDateString(loc, { weekday: "long", day: "numeric", month: "long", timeZone: "UTC" })}</h2>
             ${!dayB.length && !dayO.length ? `<p class="mt-2 text-sm text-ink-soft">${t("cal.emptyDay")}</p>` : ""}
             <ul class="mt-3 grid gap-2">${dayO.map((o) => `<li class="flex items-center gap-2 rounded-xl bg-coral-soft px-3 py-2 text-sm" data-off-row><span class="flex-1"><span class="font-bold">${t("cal.off")}</span> · ${range(o)}${o.note ? " · " + esc(o.note) : ""}</span><button type="button" data-off-remove="${o.id}" class="text-xs font-bold underline">${t("cal.remove")}</button></li>`).join("")}
-            ${dayB.map((b) => `<li class="rounded-xl px-3 py-2 text-sm ${CHIP[b.status] || "bg-cream"}"><span class="font-bold">${fTime(b.startsAt, TZ)}</span> · ${t(`kinds.${b.kind}.name`)}${b.packSize ? ` (${t("admin.pack", { n: b.packSize })})` : ""} · ${t(`status.${b.status}`)}</li>`).join("")}</ul></section>
+            ${dayB.map((b) => `<li class="rounded-xl px-3 py-2 text-sm ${CHIP[b.status] || "bg-cream"}"><span class="font-bold">${fTime(b.startsAt, TZ)}</span> · ${t(`kinds.${b.kind}.name`)}${b.packSize ? ` (${t("admin.pack", { n: b.packSize })})` : ""} · ${t(`status.${b.status}`)}${b.studentName ? `<span class="block font-bold">${t("cal.with")}: ${esc(b.studentName)}</span>` : ""}</li>`).join("")}</ul></section>
           <section class="card bg-sun-soft p-5" data-off-form><h2 class="font-display text-xl font-bold">${t("cal.addOff")}</h2><p class="mt-1 text-sm text-ink-soft">${t("cal.addOffText")}</p>
             <div class="mt-4 grid grid-cols-2 gap-3 text-sm font-bold">
               <label class="grid gap-1">${t("cal.from")}<input type="date" data-off-from value="${f.from}" min="${today}" class="${inp}"></label>
@@ -360,7 +361,7 @@
     const cell = (v) => `"${String(v).replace(/"/g, '""')}"`, TZ = "America/Mexico_City";
     const rows = [B.t.admin.csv, ...load().sort((a, b) => a.startsAt.localeCompare(b.startsAt)).map((b) => [
       new Date(b.startsAt).toLocaleDateString("en-CA", { timeZone: TZ }), fTime(b.startsAt, TZ), t(`kinds.${b.kind}.name`) + (b.packSize ? ` (${t("admin.pack", { n: b.packSize })})` : ""),
-      b.teacher === "monica" ? "Monica" : "Dominic", "", "", "", t(`status.${b.status}`), String(b.price).replace(".", ","), paidLabel(b)])];
+      b.teacher === "monica" ? "Monica" : "Dominic", b.studentName || "", "", "", t(`status.${b.status}`), String(b.price).replace(".", ","), paidLabel(b)])];
     const blob = new Blob(["\ufeff" + rows.map((r) => r.map(cell).join(";")).join("\r\n")], { type: "text/csv;charset=utf-8" });
     const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `termine-${new Date().toISOString().slice(0, 10)}.csv`; a.click();
   };

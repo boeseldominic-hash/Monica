@@ -636,7 +636,8 @@
       "taken": "added",
       "takeOff": "Take off",
       "takeAllOfficial": "Add all official holidays",
-      "holidaysSaved": "{n, plural, one {One holiday is} other {# holidays are}} now added as time off."
+      "holidaysSaved": "{n, plural, one {One holiday is} other {# holidays are}} now added as time off.",
+      "with": "With"
     },
     "holidays": {
       "newYear": "New Year's Day",
@@ -651,7 +652,8 @@
       "guadalupe": "Our Lady of Guadalupe",
       "christmas": "Christmas",
       "transmission": "Presidential inauguration"
-    }
+    },
+    "previewStudent": "Student (preview)"
   },
   "insights": {
     "tabs": {

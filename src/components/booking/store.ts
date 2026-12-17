@@ -96,3 +96,12 @@ export function downloadCsv(list: UiBooking[], head: string[], row: (b: UiBookin
   a.click();
   URL.revokeObjectURL(a.href);
 }
+
+/** Name des Schülers in der Vorschau: aus „Mein Profil“ in diesem Browser */
+export function previewStudentName(fallback: string) {
+  try {
+    return (JSON.parse(localStorage.getItem("dcm-profile-v1") || "{}").name as string) || fallback;
+  } catch {
+    return fallback;
+  }
+}

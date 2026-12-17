@@ -161,7 +161,7 @@ export function AdminCalendar({ locale, preview, initial, timeOff: initialOff }:
                 {partOff && <span className="truncate rounded bg-coral-soft px-1 text-[10px] font-bold">{t("cal.partOff")}</span>}
                 {items.slice(0, 3).map((b) => (
                   <span key={b.id} className={`hidden truncate rounded px-1 text-[10px] font-semibold sm:block ${CHIP[b.status] ?? "bg-cream"}`}>
-                    {fmtTime(b.startsAt, locale, TZ)} {b.studentName?.split(" ")[0] ?? ""}
+                    {fmtTime(b.startsAt, locale, TZ)} {(b.studentName || b.studentEmail?.split("@")[0] || "").split(" ")[0]}
                   </span>
                 ))}
                 {items.length > 0 && (
@@ -201,7 +201,7 @@ export function AdminCalendar({ locale, preview, initial, timeOff: initialOff }:
                 <li key={b.id} className={`rounded-xl px-3 py-2 text-sm ${CHIP[b.status] ?? "bg-cream"}`}>
                   <span className="font-bold">{fmtTime(b.startsAt, locale, TZ)}</span> · {t(`kinds.${b.kind}.name`)}
                   {b.packSize ? ` (${t("admin.pack", { n: b.packSize })})` : ""} · {t(`status.${b.status}`)}
-                  {b.studentName || b.studentEmail ? <span className="block text-ink-soft">{b.studentName ?? b.studentEmail}</span> : null}
+                  {b.studentName || b.studentEmail ? <span className="block font-bold">{t("cal.with")}: {b.studentName || b.studentEmail}{b.studentLevel ? ` · ${b.studentLevel}` : ""}</span> : null}
                 </li>
               ))}
             </ul>

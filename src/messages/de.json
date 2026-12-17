@@ -636,7 +636,8 @@
       "taken": "eingetragen",
       "takeOff": "Frei nehmen",
       "takeAllOfficial": "Alle gesetzlichen Feiertage eintragen",
-      "holidaysSaved": "{n, plural, one {Ein Feiertag ist} other {# Feiertage sind}} jetzt als Auszeit eingetragen."
+      "holidaysSaved": "{n, plural, one {Ein Feiertag ist} other {# Feiertage sind}} jetzt als Auszeit eingetragen.",
+      "with": "Mit"
     },
     "holidays": {
       "newYear": "Neujahr",
@@ -651,7 +652,8 @@
       "guadalupe": "Virgen de Guadalupe",
       "christmas": "Weihnachten",
       "transmission": "Amtsübergabe des Präsidenten"
-    }
+    },
+    "previewStudent": "Schüler (Vorschau)"
   },
   "insights": {
     "tabs": {

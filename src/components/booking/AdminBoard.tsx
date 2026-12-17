@@ -82,6 +82,7 @@ export function AdminBoard({
       <div className="flex-1">
         <p className="font-display text-lg font-bold">
           {fmtDay(b.startsAt, locale)} · {fmtTime(b.startsAt, locale)}
+          {(b.studentName || b.studentEmail) && <span className="text-coral"> · {b.studentName || b.studentEmail}</span>}
         </p>
         <p className="text-sm">
           {t(`kinds.${b.kind}.name`)}{b.packSize ? ` (${t("admin.pack", { n: b.packSize })})` : ""} · {b.minutes} min · {b.price} USD ·{" "}

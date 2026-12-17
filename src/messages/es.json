@@ -636,7 +636,8 @@
       "taken": "marcado",
       "takeOff": "Tomar libre",
       "takeAllOfficial": "Marcar todos los feriados oficiales",
-      "holidaysSaved": "{n, plural, one {Un día festivo quedó} other {# días festivos quedaron}} marcado(s) como tiempo libre."
+      "holidaysSaved": "{n, plural, one {Un día festivo quedó} other {# días festivos quedaron}} marcado(s) como tiempo libre.",
+      "with": "Con"
     },
     "holidays": {
       "newYear": "Año Nuevo",
@@ -651,7 +652,8 @@
       "guadalupe": "Virgen de Guadalupe",
       "christmas": "Navidad",
       "transmission": "Transmisión del Poder Ejecutivo"
-    }
+    },
+    "previewStudent": "Alumno (vista previa)"
   },
   "insights": {
     "tabs": {
