@@ -1,0 +1,336 @@
+[
+ {
+  "id": "goe-c2-a3f981513705",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Stil",
+  "sentence": "Die Argumente des Gutachtens sind keineswegs ___.",
+  "answer": "stichhaltig",
+  "explanation": {
+   "es": "stichhaltig = sólido.",
+   "de": "stichhaltig = überzeugend.",
+   "en": "sound."
+  },
+  "translation": {
+   "es": "Los argumentos del dictamen no son nada sólidos.",
+   "en": "The report's arguments are by no means sound."
+  },
+  "options": [
+   "stichhaltig",
+   "stichig",
+   "stichfest"
+  ]
+ },
+ {
+  "id": "goe-c2-fa638d9bcffb",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Stil",
+  "sentence": "Der Bericht ___ die Lage, statt die Probleme offen zu benennen.",
+  "answer": "beschönigt",
+  "explanation": {
+   "es": "beschönigen = edulcorar.",
+   "de": "beschönigen.",
+   "en": "gloss over."
+  },
+  "translation": {
+   "es": "El informe edulcora la situación.",
+   "en": "The report glosses over the situation."
+  },
+  "options": [
+   "beschönigt",
+   "beschimpft",
+   "beschwichtigt sich"
+  ]
+ },
+ {
+  "id": "goe-c2-6253a222a6bc",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Stil",
+  "sentence": "Die Pandemie markierte eine ___ in der Arbeitswelt.",
+  "answer": "Zäsur",
+  "explanation": {
+   "es": "Zäsur = punto de inflexión.",
+   "de": "Zäsur = Einschnitt.",
+   "en": "turning point."
+  },
+  "translation": {
+   "es": "La pandemia marcó un punto de inflexión en el mundo laboral.",
+   "en": "The pandemic marked a turning point in the working world."
+  },
+  "options": [
+   "Zäsur",
+   "Zensur",
+   "Zusage"
+  ]
+ },
+ {
+  "id": "goe-c2-b7c4fa62bd58",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Stil",
+  "sentence": "Wer billig kauft, nimmt schlechtere Qualität oft in ___.",
+  "answer": "Kauf",
+  "explanation": {
+   "es": "in Kauf nehmen = asumir.",
+   "de": "in Kauf nehmen.",
+   "en": "accept."
+  },
+  "translation": {
+   "es": "Quien compra barato a menudo asume peor calidad.",
+   "en": "Those who buy cheaply often accept lower quality."
+  },
+  "options": [
+   "Kauf",
+   "Kaufe",
+   "Käufe"
+  ]
+ },
+ {
+  "id": "goe-c2-8f456c60f5a9",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Stil",
+  "sentence": "Diese Annahme erweist sich bei näherem Hinsehen als ___.",
+  "answer": "Trugschluss",
+  "explanation": {
+   "es": "Trugschluss = falacia.",
+   "de": "Trugschluss = falscher Schluss.",
+   "en": "fallacy."
+  },
+  "translation": {
+   "es": "Al mirar de cerca, este supuesto resulta una falacia.",
+   "en": "On closer inspection this assumption proves a fallacy."
+  },
+  "options": [
+   "Trugschluss",
+   "Rückschluss",
+   "Beschluss"
+  ]
+ },
+ {
+  "id": "goe-c2-0bef661d68bb",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Stil",
+  "sentence": "Die Ergebnisse ___ sich deutlich in den Verkaufszahlen nieder.",
+  "answer": "schlagen",
+  "explanation": {
+   "es": "sich niederschlagen in = reflejarse.",
+   "de": "sich niederschlagen in.",
+   "en": "be reflected in."
+  },
+  "translation": {
+   "es": "Los resultados se reflejan claramente en las ventas.",
+   "en": "The results are clearly reflected in sales figures."
+  },
+  "options": [
+   "schlagen",
+   "schlugen sich",
+   "legen"
+  ]
+ },
+ {
+  "id": "goe-c2-0927d9675b32",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Stil",
+  "sentence": "Die Autorin ___ ihre These mit zahlreichen Studien.",
+  "answer": "untermauert",
+  "explanation": {
+   "es": "untermauern = respaldar.",
+   "de": "untermauern.",
+   "en": "substantiate."
+  },
+  "translation": {
+   "es": "La autora respalda su tesis con numerosos estudios.",
+   "en": "The author substantiates her thesis with numerous studies."
+  },
+  "options": [
+   "untermauert",
+   "untermalt",
+   "unterhält"
+  ]
+ },
+ {
+  "id": "goe-c2-048fc94337a9",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Stil",
+  "sentence": "Für die Entscheidung war der Preis ___.",
+  "answer": "ausschlaggebend",
+  "explanation": {
+   "es": "ausschlaggebend = determinante.",
+   "de": "ausschlaggebend.",
+   "en": "decisive."
+  },
+  "translation": {
+   "es": "El precio fue determinante para la decisión.",
+   "en": "The price was decisive for the decision."
+  },
+  "options": [
+   "ausschlaggebend",
+   "ausgeglichen",
+   "ausgefallen"
+  ]
+ },
+ {
+  "id": "goe-c2-11b3538a2c17",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Stil",
+  "sentence": "Die Lage hat sich in den letzten Tagen weiter ___.",
+  "answer": "zugespitzt",
+  "explanation": {
+   "es": "sich zuspitzen = agudizarse.",
+   "de": "sich zuspitzen.",
+   "en": "come to a head."
+  },
+  "translation": {
+   "es": "La situación se agudizó en los últimos días.",
+   "en": "The situation came to a head in recent days."
+  },
+  "options": [
+   "zugespitzt",
+   "zugeschnitten",
+   "zugesprochen"
+  ]
+ },
+ {
+  "id": "goe-c2-53ab6416ce6a",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Stil",
+  "sentence": "Das ist ___ das Ende der Debatte, sondern erst ihr Anfang.",
+  "answer": "mitnichten",
+  "explanation": {
+   "es": "mitnichten = de ninguna manera.",
+   "de": "mitnichten = keineswegs.",
+   "en": "by no means."
+  },
+  "translation": {
+   "es": "No es de ninguna manera el final del debate.",
+   "en": "This is by no means the end of the debate."
+  },
+  "options": [
+   "mitnichten",
+   "mittlerweile",
+   "mitunter"
+  ]
+ },
+ {
+  "id": "goe-c2-9ae8564ad092",
+  "level": "G-C2",
+  "kind": "gap",
+  "topic": "Stil",
+  "sentence": "Die Organisation ___ die Arbeitsbedingungen in den Fabriken öffentlich an.",
+  "answer": "prangert",
+  "explanation": {
+   "es": "anprangern: prangert … an.",
+   "de": "anprangern.",
+   "en": "denounce."
+  },
+  "translation": {
+   "es": "La organización denuncia públicamente las condiciones laborales.",
+   "en": "The organisation publicly denounces the working conditions."
+  },
+  "hint": "prangern"
+ },
+ {
+  "id": "goe-c2-r348558fb034",
+  "level": "G-C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist das Ziel der neuen Indikatoren?",
+  "options": [
+   "das BIP abzuschaffen",
+   "ein umfassenderes Bild des Wohlstands",
+   "Steuern zu senken",
+   "Ranglisten zu verbieten"
+  ],
+  "answer": "ein umfassenderes Bild des Wohlstands",
+  "passage": "t-g-c2-fb2dcd865b",
+  "explanation": {
+   "es": "Una imagen más completa del bienestar.",
+   "de": "Ein umfassenderes Bild zeichnen.",
+   "en": "A more comprehensive picture of well-being."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-c2-r792f940891e",
+  "level": "G-C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum sind internationale Glücksranglisten mit Vorsicht zu genießen?",
+  "options": [
+   "weil Regierungen sie fälschen",
+   "weil nur Europa teilnimmt",
+   "weil Zufriedenheit kulturell geprägt ist",
+   "weil sie zu alt sind"
+  ],
+  "answer": "weil Zufriedenheit kulturell geprägt ist",
+  "passage": "t-g-c2-fb2dcd865b",
+  "explanation": {
+   "es": "La satisfacción depende de la cultura.",
+   "de": "Zufriedenheit ist kulturell geprägt.",
+   "en": "Satisfaction is culturally shaped."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-c2-r9c18b5be862",
+  "level": "G-C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Gefahr sieht der Text bei Regierungen?",
+  "options": [
+   "dass sie das BIP erhöhen",
+   "dass sie zu wenig messen",
+   "dass sie keine Daten haben",
+   "dass sie bestimmen wollen, was ein gutes Leben ist"
+  ],
+  "answer": "dass sie bestimmen wollen, was ein gutes Leben ist",
+  "passage": "t-g-c2-fb2dcd865b",
+  "explanation": {
+   "es": "Que se arroguen definir la buena vida.",
+   "de": "Sie maßen sich die Deutungshoheit an.",
+   "en": "They claim authority over what a good life is."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-c2-r93df26eefd7",
+  "level": "G-C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie argumentieren die Befürworter?",
+  "options": [
+   "Das BIP ist neutral.",
+   "Auch das BIP spiegelt eine verengte Sicht wider.",
+   "Glück lässt sich exakt messen.",
+   "Die Methoden sind perfekt."
+  ],
+  "answer": "Auch das BIP spiegelt eine verengte Sicht wider.",
+  "passage": "t-g-c2-fb2dcd865b",
+  "explanation": {
+   "es": "El PIB tampoco es neutral.",
+   "de": "Auch das BIP ist nicht neutral.",
+   "en": "GDP isn't neutral either."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ }
+]

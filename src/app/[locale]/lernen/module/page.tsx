@@ -1,8 +1,9 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { AreaShell } from "@/components/AreaShell";
 import { ModuleCards } from "@/components/ModuleCards";
+import { MODULE_SLUGS } from "@/content/modules";
 
-/** Zusatzmodule in der Lernplattform. Inhalte folgen; bis dahin Übersicht mit Preisen. Für alle sichtbar. */
+/** Zusatzmodule in der Lernplattform: Übersicht mit Preisen und Link in jedes Modul. Für alle sichtbar. */
 export default async function ModulesPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   setRequestLocale(locale);
@@ -12,7 +13,7 @@ export default async function ModulesPage({ params }: { params: Promise<{ locale
   return (
     <AreaShell title={t("title")} subtitle={t("subtitle")} access="ok" learnNav>
       <div className="-mt-4">
-        <ModuleCards items={items} note={t("soon")} />
+        <ModuleCards items={items} hrefs={MODULE_SLUGS.map((s) => `/lernen/module/${s}`)} openLabel={t("open")} />
       </div>
     </AreaShell>
   );

@@ -7,12 +7,12 @@ import { Link } from "@/i18n/navigation";
 import { PixelSchnauzer } from "@/components/PixelSchnauzer";
 import { isCorrect, MATCH_SEP, PERFECT_BONUS, pointsFor, type Exercise } from "@/lib/exercises/types";
 import { forgetSeen, loadProgress, saveRound, type ArchiveEntry } from "@/lib/exercises/local";
-import type { Level } from "@/content/grammar";
+import type { Track } from "@/lib/exercises/types";
 
 type Phase = "loading" | "play" | "done" | "empty" | "error" | "limit";
 type Result = { ex: Exercise; given: string; correct: boolean };
 
-export function ExerciseRound({ level }: { level: Level }) {
+export function ExerciseRound({ level }: { level: Track }) {
   const t = useTranslations("learn");
   const locale = useLocale();
   const [phase, setPhase] = useState<Phase>("loading");

@@ -400,12 +400,39 @@
   "learnModules": {
     "title": "Módulos adicionales",
     "subtitle": "Vocabulario especializado y ejercicios propios para tu profesión o tu examen. Se contratan además de la plataforma.",
-    "soon": "Disponible pronto"
+    "soon": "Disponible pronto",
+    "open": "Abrir",
+    "back": "Todos los módulos",
+    "practice": "Ronda de ejercicios",
+    "practiceText": "Relacionar vocabulario técnico, frases típicas del trabajo y textos especializados con preguntas.",
+    "glossary": "Vocabulario técnico",
+    "glossaryCount": "{n} palabras con traducción",
+    "included": "Incluido en el módulo",
+    "draft": "Borrador: Monica y especialistas aún revisan el contenido."
   },
   "learnHub": {
     "grammarTitle": "Gramática",
     "grammarText": "Todos los temas de A1 a C2 con explicaciones y ejemplos.",
     "modulesTitle": "Módulos",
     "modulesText": "Medicina, ingeniería, derecho y preparación Goethe."
+  },
+  "goethe": {
+    "choose": "Elige tu nivel",
+    "levelCard": "Entrenamiento {level}",
+    "exam": "Así es el examen",
+    "part": "Parte",
+    "minutes": "Minutos",
+    "timesNote": "Tiempos aproximados según el Goethe-Institut. Antes de inscribirte, revisa los datos actuales en goethe.de.",
+    "training": "Entrenamiento: lectura y vocabulario",
+    "trainingText": "Textos con preguntas como en el examen, vocabulario de los temas del examen y estructuras típicas.",
+    "writing": "Expresión escrita",
+    "writingText": "Escribe primero tú y luego compara con la solución modelo.",
+    "points": "Ten en cuenta",
+    "model": "Ver solución modelo",
+    "speaking": "Expresión oral",
+    "speakingText": "Practica en voz alta, mejor con un temporizador o con Monica en una clase.",
+    "phrases": "Frases útiles",
+    "listening": "El entrenamiento auditivo llega pronto.",
+    "own": "Tareas propias al estilo del examen, no son tareas originales del Goethe-Institut."
   }
 }

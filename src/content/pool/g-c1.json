@@ -1,0 +1,520 @@
+[
+ {
+  "id": "goe-c1-0c0737e13fed",
+  "level": "G-C1",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "Diese These ist in der Forschung äußerst ___.",
+  "answer": "umstritten",
+  "explanation": {
+   "es": "umstritten = controvertido.",
+   "de": "umstritten.",
+   "en": "controversial."
+  },
+  "translation": {
+   "es": "Esta tesis es muy controvertida en la investigación.",
+   "en": "This thesis is highly controversial in research."
+  },
+  "options": [
+   "umstritten",
+   "bestritten",
+   "gestritten"
+  ]
+ },
+ {
+  "id": "goe-c1-422ff9ce661d",
+  "level": "G-C1",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "Die Argumente der Gegenseite sind durchaus ___.",
+  "answer": "nachvollziehbar",
+  "explanation": {
+   "es": "nachvollziehbar = comprensible.",
+   "de": "nachvollziehbar.",
+   "en": "understandable."
+  },
+  "translation": {
+   "es": "Los argumentos de la otra parte son bastante comprensibles.",
+   "en": "The other side's arguments are quite understandable."
+  },
+  "options": [
+   "nachvollziehbar",
+   "nachweisbar",
+   "nachträglich"
+  ]
+ },
+ {
+  "id": "goe-c1-b001d5368c54",
+  "level": "G-C1",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "___ der steigenden Kosten wird das Projekt fortgesetzt.",
+  "answer": "Trotz",
+  "explanation": {
+   "es": "trotz + genitivo = a pesar de.",
+   "de": "trotz + Genitiv.",
+   "en": "despite."
+  },
+  "translation": {
+   "es": "A pesar del aumento de costes, el proyecto continúa.",
+   "en": "Despite rising costs, the project will continue."
+  },
+  "options": [
+   "Trotz",
+   "Wegen",
+   "Statt"
+  ]
+ },
+ {
+  "id": "goe-c1-5a635dd992fe",
+  "level": "G-C1",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "Dies ist eine ___ Voraussetzung für den Erfolg.",
+  "answer": "unabdingbare",
+  "explanation": {
+   "es": "unabdingbar = imprescindible.",
+   "de": "unabdingbar.",
+   "en": "indispensable."
+  },
+  "translation": {
+   "es": "Es un requisito imprescindible para el éxito.",
+   "en": "This is an indispensable prerequisite for success."
+  },
+  "options": [
+   "unabdingbare",
+   "unbedingte",
+   "unabhängige"
+  ]
+ },
+ {
+  "id": "goe-c1-e1d8d9c84f3d",
+  "level": "G-C1",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "Viele können kaum Englisch, ___ denn Deutsch.",
+  "answer": "geschweige",
+  "explanation": {
+   "es": "geschweige denn = y mucho menos.",
+   "de": "geschweige denn.",
+   "en": "let alone."
+  },
+  "translation": {
+   "es": "Muchos apenas hablan inglés, y mucho menos alemán.",
+   "en": "Many barely speak English, let alone German."
+  },
+  "options": [
+   "geschweige",
+   "geschwiegen",
+   "gesehen"
+  ]
+ },
+ {
+  "id": "goe-c1-3762d097d547",
+  "level": "G-C1",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "Die Entscheidung hat ___ Folgen für die Region.",
+  "answer": "weitreichende",
+  "explanation": {
+   "es": "Adjetivo con terminación: -e.",
+   "de": "Adjektivendung -e.",
+   "en": "Adjective ending -e."
+  },
+  "translation": {
+   "es": "La decisión tiene consecuencias de gran alcance.",
+   "en": "The decision has far-reaching consequences."
+  },
+  "options": [
+   "weitreichende",
+   "weitreichend",
+   "weitgereiste"
+  ]
+ },
+ {
+  "id": "goe-c1-753f0570257d",
+  "level": "G-C1",
+  "kind": "choice",
+  "topic": "Stil",
+  "sentence": "Er hat ___ zum Erfolg des Projekts beigetragen.",
+  "answer": "maßgeblich",
+  "explanation": {
+   "es": "maßgeblich = decisivamente.",
+   "de": "maßgeblich.",
+   "en": "decisively."
+  },
+  "translation": {
+   "es": "Contribuyó decisivamente al éxito del proyecto.",
+   "en": "He contributed decisively to the project's success."
+  },
+  "options": [
+   "maßgeblich",
+   "mäßig",
+   "maßlos"
+  ]
+ },
+ {
+  "id": "goe-c1-73aef68a87db",
+  "level": "G-C1",
+  "kind": "choice",
+  "topic": "Stil",
+  "sentence": "Es gilt, diese Herausforderung gemeinsam zu ___.",
+  "answer": "bewältigen",
+  "explanation": {
+   "es": "bewältigen = afrontar.",
+   "de": "bewältigen.",
+   "en": "cope with."
+  },
+  "translation": {
+   "es": "Se trata de afrontar juntos este reto.",
+   "en": "The task is to tackle this challenge together."
+  },
+  "options": [
+   "bewältigen",
+   "bewerten",
+   "bewahren"
+  ]
+ },
+ {
+  "id": "goe-c1-6057fb8af647",
+  "level": "G-C1",
+  "kind": "choice",
+  "topic": "Stil",
+  "sentence": "Im Folgenden möchte ich meinen Standpunkt ___.",
+  "answer": "erläutern",
+  "explanation": {
+   "es": "erläutern = explicar.",
+   "de": "erläutern.",
+   "en": "explain."
+  },
+  "translation": {
+   "es": "A continuación quiero explicar mi postura.",
+   "en": "In the following I'd like to explain my position."
+  },
+  "options": [
+   "erläutern",
+   "erleben",
+   "erlauben"
+  ]
+ },
+ {
+  "id": "goe-c1-ba419990b987",
+  "level": "G-C1",
+  "kind": "choice",
+  "topic": "Stil",
+  "sentence": "Der Lärm kann die Konzentration erheblich ___.",
+  "answer": "beeinträchtigen",
+  "explanation": {
+   "es": "beeinträchtigen = perjudicar.",
+   "de": "beeinträchtigen.",
+   "en": "impair."
+  },
+  "translation": {
+   "es": "El ruido puede perjudicar mucho la concentración.",
+   "en": "Noise can considerably impair concentration."
+  },
+  "options": [
+   "beeinträchtigen",
+   "beeindrucken",
+   "beeinflussen lassen"
+  ]
+ },
+ {
+  "id": "goe-c1-a004e298b94d",
+  "level": "G-C1",
+  "kind": "choice",
+  "topic": "Stil",
+  "sentence": "___ der Tatsache, dass viele Menschen allein leben, braucht es neue Wohnformen.",
+  "answer": "Angesichts",
+  "explanation": {
+   "es": "angesichts + genitivo = ante.",
+   "de": "angesichts + Genitiv.",
+   "en": "in view of."
+  },
+  "translation": {
+   "es": "Ante el hecho de que mucha gente vive sola, hacen falta nuevas formas de vivienda.",
+   "en": "In view of the fact that many people live alone, new forms of housing are needed."
+  },
+  "options": [
+   "Angesichts",
+   "Anlässlich",
+   "Anstatt"
+  ]
+ },
+ {
+  "id": "goe-c1-8fd77bbc4277",
+  "level": "G-C1",
+  "kind": "choice",
+  "topic": "Stil",
+  "sentence": "Sollte es Rückfragen geben, ___ Sie sich gern an mich.",
+  "answer": "wenden",
+  "explanation": {
+   "es": "sich wenden an = dirigirse a.",
+   "de": "sich wenden an.",
+   "en": "contact."
+  },
+  "translation": {
+   "es": "Si hay preguntas, diríjase a mí.",
+   "en": "Should there be questions, please contact me."
+  },
+  "options": [
+   "wenden",
+   "wendeten",
+   "wandten"
+  ]
+ },
+ {
+  "id": "goe-c1-b612ac76bbf0",
+  "level": "G-C1",
+  "kind": "choice",
+  "topic": "Lesen",
+  "sentence": "Zwischen Ernährung und Gesundheit besteht eine enge ___.",
+  "answer": "Wechselwirkung",
+  "explanation": {
+   "es": "Wechselwirkung = interacción.",
+   "de": "Wechselwirkung.",
+   "en": "interaction."
+  },
+  "translation": {
+   "es": "Entre alimentación y salud hay una estrecha interacción.",
+   "en": "There's a close interaction between diet and health."
+  },
+  "options": [
+   "Wechselwirkung",
+   "Wechselstube",
+   "Wechselwirtschaft"
+  ]
+ },
+ {
+  "id": "goe-c1-7eabc0ecfbad",
+  "level": "G-C1",
+  "kind": "choice",
+  "topic": "Lesen",
+  "sentence": "Der neue ___ setzt auf Prävention statt Behandlung.",
+  "answer": "Ansatz",
+  "explanation": {
+   "es": "Ansatz = enfoque.",
+   "de": "Ansatz.",
+   "en": "approach."
+  },
+  "translation": {
+   "es": "El nuevo enfoque apuesta por la prevención.",
+   "en": "The new approach focuses on prevention rather than treatment."
+  },
+  "options": [
+   "Ansatz",
+   "Absatz",
+   "Aufsatz"
+  ]
+ },
+ {
+  "id": "goe-c1-68fe1b287d3b",
+  "level": "G-C1",
+  "kind": "gap",
+  "topic": "Argumentieren",
+  "sentence": "Der Autor ___ die Bedeutung der Bildung besonders hervor.",
+  "answer": "hebt",
+  "explanation": {
+   "es": "hervorheben: er hebt … hervor.",
+   "de": "hervorheben.",
+   "en": "emphasise."
+  },
+  "translation": {
+   "es": "El autor destaca especialmente la importancia de la educación.",
+   "en": "The author particularly emphasises the importance of education."
+  },
+  "hint": "heben"
+ },
+ {
+  "id": "goe-c1-r518fd62c911",
+  "level": "G-C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum wurden Geräte früher meist weggeworfen?",
+  "options": [
+   "Reparaturen waren verboten.",
+   "Es gab keine Werkstätten.",
+   "Reparaturen lohnten sich kaum.",
+   "Neue Geräte waren billiger als heute."
+  ],
+  "answer": "Reparaturen lohnten sich kaum.",
+  "passage": "t-g-c1-f5e3fbeeaf",
+  "explanation": {
+   "es": "No valía la pena repararlos.",
+   "de": "Reparaturen lohnten sich kaum.",
+   "en": "Repairs were hardly worth it."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-c1-r793898b8a73",
+  "level": "G-C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was passiert in Repair-Cafés?",
+  "options": [
+   "Hersteller testen Produkte.",
+   "Ehrenamtliche reparieren gemeinsam mit Besuchern.",
+   "Man lernt programmieren.",
+   "Man kauft gebrauchte Geräte."
+  ],
+  "answer": "Ehrenamtliche reparieren gemeinsam mit Besuchern.",
+  "passage": "t-g-c1-f5e3fbeeaf",
+  "explanation": {
+   "es": "Voluntarios reparan junto con los visitantes.",
+   "de": "Gemeinsam reparieren.",
+   "en": "Volunteers repair together with visitors."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-c1-rad85dcd976c",
+  "level": "G-C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was kritisieren Kritiker an den EU-Regeln?",
+  "options": [
+   "Sie gelten nur für Fahrräder.",
+   "Sie sind zu streng.",
+   "Sie sind zu teuer.",
+   "Sie sind zu zaghaft und lückenhaft."
+  ],
+  "answer": "Sie sind zu zaghaft und lückenhaft.",
+  "passage": "t-g-c1-f5e3fbeeaf",
+  "explanation": {
+   "es": "Demasiado tímidas y con lagunas.",
+   "de": "Zu zaghaft, viele Produkte ausgeklammert.",
+   "en": "Too timid, many products excluded."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-c1-r3b4eda7f142",
+  "level": "G-C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was zeigen Studien zur Zahlungsbereitschaft?",
+  "options": [
+   "Alle zahlen gern mehr.",
+   "Die Bereitschaft zeigt sich beim Kauf oft nicht.",
+   "Niemand will mehr zahlen.",
+   "Es gibt keine Studien."
+  ],
+  "answer": "Die Bereitschaft zeigt sich beim Kauf oft nicht.",
+  "passage": "t-g-c1-f5e3fbeeaf",
+  "explanation": {
+   "es": "La disposición no se refleja en la compra real.",
+   "de": "Beim tatsächlichen Kauf spiegelt sie sich oft nicht wider.",
+   "en": "It often doesn't show in actual purchases."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-c1-r5449c4a696d",
+  "level": "G-C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie wird Einsamkeit heute von Fachleuten gesehen?",
+  "options": [
+   "als Modeerscheinung",
+   "als Problem nur alter Menschen",
+   "als Gesundheitsrisiko",
+   "als private Sache"
+  ],
+  "answer": "als Gesundheitsrisiko",
+  "passage": "t-g-c1-78e0995b7f",
+  "explanation": {
+   "es": "Como un riesgo para la salud.",
+   "de": "Als ernstzunehmendes Gesundheitsrisiko.",
+   "en": "As a serious health risk."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-c1-r288fe2594e7",
+  "level": "G-C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche jungen Menschen sind laut Text oft betroffen?",
+  "options": [
+   "Studierende in einer fremden Stadt",
+   "Sportler",
+   "Schüler auf dem Land",
+   "junge Eltern"
+  ],
+  "answer": "Studierende in einer fremden Stadt",
+  "passage": "t-g-c1-78e0995b7f",
+  "explanation": {
+   "es": "Estudiantes que se mudan a otra ciudad.",
+   "de": "Studierende in einer fremden Stadt.",
+   "en": "Students in a new city."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-c1-r264b3e5f806",
+  "level": "G-C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Rolle sollen Hausärzte spielen?",
+  "options": [
+   "Medikamente verschreiben",
+   "Studien durchführen",
+   "Begegnungsorte bauen",
+   "Betroffene erkennen und vermitteln"
+  ],
+  "answer": "Betroffene erkennen und vermitteln",
+  "passage": "t-g-c1-78e0995b7f",
+  "explanation": {
+   "es": "Detectar y derivar a los afectados.",
+   "de": "Betroffene erkennen und weitervermitteln.",
+   "en": "Recognise and refer those affected."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-c1-r6a40c5241c5",
+  "level": "G-C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist über die Wirkung der Maßnahmen bekannt?",
+  "options": [
+   "Sie sind gescheitert.",
+   "Es ist noch kaum erforscht.",
+   "Sie sind zu teuer.",
+   "Sie wirken sehr gut."
+  ],
+  "answer": "Es ist noch kaum erforscht.",
+  "passage": "t-g-c1-78e0995b7f",
+  "explanation": {
+   "es": "Aún apenas se ha investigado.",
+   "de": "Noch kaum erforscht.",
+   "en": "Barely researched yet."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ }
+]

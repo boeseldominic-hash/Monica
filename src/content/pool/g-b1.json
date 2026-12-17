@@ -1,0 +1,520 @@
+[
+ {
+  "id": "goe-b1-b3498e52e87c",
+  "level": "G-B1",
+  "kind": "choice",
+  "topic": "Meinung",
+  "sentence": "Ich bin der ___, dass Kinder mehr draußen spielen sollten.",
+  "answer": "Meinung",
+  "explanation": {
+   "es": "Ich bin der Meinung, dass …",
+   "de": "Ich bin der Meinung, dass …",
+   "en": "I'm of the opinion that …"
+  },
+  "translation": {
+   "es": "Opino que los niños deberían jugar más al aire libre.",
+   "en": "I think children should play outside more."
+  },
+  "options": [
+   "Meinung",
+   "Ansicht nach",
+   "Gedanke"
+  ]
+ },
+ {
+  "id": "goe-b1-85ad28484506",
+  "level": "G-B1",
+  "kind": "choice",
+  "topic": "Meinung",
+  "sentence": "Einerseits ist das Leben in der Stadt praktisch, ___ ist es oft laut.",
+  "answer": "andererseits",
+  "explanation": {
+   "es": "einerseits … andererseits.",
+   "de": "einerseits … andererseits.",
+   "en": "on the one hand … on the other."
+  },
+  "translation": {
+   "es": "Por un lado la vida en la ciudad es práctica, por otro suele ser ruidosa.",
+   "en": "On the one hand city life is practical, on the other it's often noisy."
+  },
+  "options": [
+   "andererseits",
+   "anderseits",
+   "auf der anderen"
+  ]
+ },
+ {
+  "id": "goe-b1-8f063d1b360e",
+  "level": "G-B1",
+  "kind": "choice",
+  "topic": "Meinung",
+  "sentence": "Da ___ ich dir völlig zu.",
+  "answer": "stimme",
+  "explanation": {
+   "es": "zustimmen = estar de acuerdo.",
+   "de": "zustimmen: ich stimme zu.",
+   "en": "agree."
+  },
+  "translation": {
+   "es": "Estoy totalmente de acuerdo contigo.",
+   "en": "I completely agree with you."
+  },
+  "options": [
+   "stimme",
+   "stimmt",
+   "bestimme"
+  ]
+ },
+ {
+  "id": "goe-b1-9686846e7158",
+  "level": "G-B1",
+  "kind": "choice",
+  "topic": "Meinung",
+  "sentence": "Ein großer ___ ist, dass man Geld spart.",
+  "answer": "Vorteil",
+  "explanation": {
+   "es": "Vorteil = ventaja.",
+   "de": "ein Vorteil.",
+   "en": "an advantage."
+  },
+  "translation": {
+   "es": "Una gran ventaja es que se ahorra dinero.",
+   "en": "A big advantage is that you save money."
+  },
+  "options": [
+   "Vorteil",
+   "Vorteile",
+   "Vorrat"
+  ]
+ },
+ {
+  "id": "goe-b1-7d1afd4b4bd6",
+  "level": "G-B1",
+  "kind": "choice",
+  "topic": "Planen",
+  "sentence": "Was hältst du ___, wenn wir am Freitag fahren?",
+  "answer": "davon",
+  "explanation": {
+   "es": "halten von → davon.",
+   "de": "etwas halten von → davon.",
+   "en": "think of → davon."
+  },
+  "translation": {
+   "es": "¿Qué te parece si vamos el viernes?",
+   "en": "What do you think about going on Friday?"
+  },
+  "options": [
+   "davon",
+   "darüber",
+   "dafür"
+  ]
+ },
+ {
+  "id": "goe-b1-d43def10d923",
+  "level": "G-B1",
+  "kind": "choice",
+  "topic": "Planen",
+  "sentence": "Ich ___ vor, dass wir uns um zehn treffen.",
+  "answer": "schlage",
+  "explanation": {
+   "es": "vorschlagen = proponer.",
+   "de": "vorschlagen.",
+   "en": "suggest."
+  },
+  "translation": {
+   "es": "Propongo que quedemos a las diez.",
+   "en": "I suggest we meet at ten."
+  },
+  "options": [
+   "schlage",
+   "sage",
+   "stelle"
+  ]
+ },
+ {
+  "id": "goe-b1-d8ea82f3bba4",
+  "level": "G-B1",
+  "kind": "choice",
+  "topic": "Planen",
+  "sentence": "Wir müssen das Treffen leider auf nächste Woche ___.",
+  "answer": "verschieben",
+  "explanation": {
+   "es": "verschieben = aplazar.",
+   "de": "verschieben.",
+   "en": "postpone."
+  },
+  "translation": {
+   "es": "Tenemos que aplazar la reunión a la semana que viene.",
+   "en": "We have to postpone the meeting to next week."
+  },
+  "options": [
+   "verschieben",
+   "schieben",
+   "verscheiden"
+  ]
+ },
+ {
+  "id": "goe-b1-a90700e5de31",
+  "level": "G-B1",
+  "kind": "choice",
+  "topic": "Formell",
+  "sentence": "Ich ___ mich über den schlechten Service beschweren.",
+  "answer": "möchte",
+  "explanation": {
+   "es": "möchte = quisiera.",
+   "de": "möchte.",
+   "en": "would like."
+  },
+  "translation": {
+   "es": "Quisiera quejarme del mal servicio.",
+   "en": "I'd like to complain about the poor service."
+  },
+  "options": [
+   "möchte",
+   "mag",
+   "mochte"
+  ]
+ },
+ {
+  "id": "goe-b1-7f1dfa29882e",
+  "level": "G-B1",
+  "kind": "choice",
+  "topic": "Formell",
+  "sentence": "___ Sie mir bitte weitere Informationen schicken?",
+  "answer": "Könnten",
+  "explanation": {
+   "es": "Könnten Sie …? = ¿Podría …?",
+   "de": "Höflich: Könnten Sie …?",
+   "en": "Polite: Could you …?"
+  },
+  "translation": {
+   "es": "¿Podría enviarme más información?",
+   "en": "Could you send me more information?"
+  },
+  "options": [
+   "Könnten",
+   "Konnten",
+   "Können Sie"
+  ]
+ },
+ {
+  "id": "goe-b1-e8e3eedf0743",
+  "level": "G-B1",
+  "kind": "choice",
+  "topic": "Formell",
+  "sentence": "Vielen Dank im ___.",
+  "answer": "Voraus",
+  "explanation": {
+   "es": "im Voraus = de antemano.",
+   "de": "Danke im Voraus.",
+   "en": "thanks in advance."
+  },
+  "translation": {
+   "es": "Muchas gracias de antemano.",
+   "en": "Many thanks in advance."
+  },
+  "options": [
+   "Voraus",
+   "Vorhinein",
+   "Vorfeld"
+  ]
+ },
+ {
+  "id": "goe-b1-98d9c55b19df",
+  "level": "G-B1",
+  "kind": "choice",
+  "topic": "Präsentieren",
+  "sentence": "Ich komme jetzt ___ Schluss.",
+  "answer": "zum",
+  "explanation": {
+   "es": "zum Schluss kommen = terminar.",
+   "de": "zum Schluss kommen.",
+   "en": "come to the end."
+  },
+  "translation": {
+   "es": "Llego ahora al final.",
+   "en": "I'm now coming to the end."
+  },
+  "options": [
+   "zum",
+   "zu dem",
+   "am"
+  ]
+ },
+ {
+  "id": "goe-b1-bf30ac92e7a4",
+  "level": "G-B1",
+  "kind": "choice",
+  "topic": "Präsentieren",
+  "sentence": "In meinem Heimatland ist das ganz ___.",
+  "answer": "anders",
+  "explanation": {
+   "es": "anders = diferente.",
+   "de": "anders.",
+   "en": "different."
+  },
+  "translation": {
+   "es": "En mi país es muy diferente.",
+   "en": "In my home country it's quite different."
+  },
+  "options": [
+   "anders",
+   "andere",
+   "anderen"
+  ]
+ },
+ {
+  "id": "goe-b1-90ee6589097f",
+  "level": "G-B1",
+  "kind": "choice",
+  "topic": "Lesen",
+  "sentence": "Die Veranstaltung fällt wegen schlechten Wetters ___.",
+  "answer": "aus",
+  "explanation": {
+   "es": "ausfallen = cancelarse.",
+   "de": "ausfallen.",
+   "en": "be cancelled."
+  },
+  "translation": {
+   "es": "El evento se cancela por el mal tiempo.",
+   "en": "The event is cancelled due to bad weather."
+  },
+  "options": [
+   "aus",
+   "weg",
+   "ab"
+  ]
+ },
+ {
+  "id": "goe-b1-a624ad07c0c5",
+  "level": "G-B1",
+  "kind": "choice",
+  "topic": "Lesen",
+  "sentence": "Eine ___ für den Kurs sind gute Englischkenntnisse.",
+  "answer": "Voraussetzung",
+  "explanation": {
+   "es": "Voraussetzung = requisito.",
+   "de": "Voraussetzung.",
+   "en": "prerequisite."
+  },
+  "translation": {
+   "es": "Un requisito para el curso es buen inglés.",
+   "en": "Good English is a prerequisite for the course."
+  },
+  "options": [
+   "Voraussetzung",
+   "Voraussicht",
+   "Vorstellung"
+  ]
+ },
+ {
+  "id": "goe-b1-d1d146a27ec9",
+  "level": "G-B1",
+  "kind": "gap",
+  "topic": "Meinung",
+  "sentence": "Ich finde das nicht gut. Der größte ___ ist der Preis.",
+  "answer": "Nachteil",
+  "explanation": {
+   "es": "Nachteil = desventaja.",
+   "de": "Nachteil.",
+   "en": "disadvantage."
+  },
+  "translation": {
+   "es": "No me parece bien. La mayor desventaja es el precio.",
+   "en": "I don't like it. The biggest disadvantage is the price."
+  },
+  "hint": "Gegenteil von Vorteil"
+ },
+ {
+  "id": "goe-b1-r0160dc859ea",
+  "level": "G-B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was dachten die Freunde über den Verkauf des Autos?",
+  "options": [
+   "Sie wollten das Auto kaufen.",
+   "Sie haben nichts gesagt.",
+   "Sie hielten den Autor für verrückt.",
+   "Sie fanden die Idee super."
+  ],
+  "answer": "Sie hielten den Autor für verrückt.",
+  "passage": "t-g-b1-2f0770a6a5",
+  "explanation": {
+   "es": "Le dijeron que estaba loco.",
+   "de": "Sie haben ihn für verrückt erklärt.",
+   "en": "They thought he was crazy."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b1-rd633ed57ac2",
+  "level": "G-B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie lange braucht der Autor jetzt länger zur Arbeit?",
+  "options": [
+   "zehn Minuten",
+   "fünf Minuten",
+   "eine Stunde",
+   "gar nicht länger"
+  ],
+  "answer": "zehn Minuten",
+  "passage": "t-g-b1-2f0770a6a5",
+  "explanation": {
+   "es": "Diez minutos más.",
+   "de": "Zehn Minuten länger.",
+   "en": "Ten minutes longer."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b1-r5b7107ea561",
+  "level": "G-B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was macht er, wenn er ein Auto braucht?",
+  "options": [
+   "Er nimmt ein Taxi.",
+   "Er mietet eins über Carsharing.",
+   "Er kauft ein neues.",
+   "Er fragt Freunde."
+  ],
+  "answer": "Er mietet eins über Carsharing.",
+  "passage": "t-g-b1-2f0770a6a5",
+  "explanation": {
+   "es": "Alquila uno por carsharing.",
+   "de": "Carsharing.",
+   "en": "He uses car sharing."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b1-ra522b96db70",
+  "level": "G-B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wann vermisst er sein Auto manchmal?",
+  "options": [
+   "im Winter",
+   "im Sommer",
+   "beim Einkaufen",
+   "bei Ausflügen"
+  ],
+  "answer": "im Winter",
+  "passage": "t-g-b1-2f0770a6a5",
+  "explanation": {
+   "es": "En invierno, cuando está oscuro y mojado.",
+   "de": "Im Winter.",
+   "en": "In winter."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b1-r9e5d7799fbd",
+  "level": "G-B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was planen mehrere Schulen?",
+  "options": [
+   "Handys im Unterricht zu erlauben",
+   "Handys in der Pause zu verbieten",
+   "längere Pausen",
+   "neue Handys zu kaufen"
+  ],
+  "answer": "Handys in der Pause zu verbieten",
+  "passage": "t-g-b1-c9be48feca",
+  "explanation": {
+   "es": "Prohibir el móvil en el recreo.",
+   "de": "Ein Handyverbot in der Pause.",
+   "en": "Ban phones during breaks."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b1-r8025d15e349",
+  "level": "G-B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum ist Petra K. für das Verbot?",
+  "options": [
+   "Sie hat kein Handy.",
+   "Handys sind teuer.",
+   "Kinder sollen reden und sich bewegen.",
+   "Handys stören den Unterricht."
+  ],
+  "answer": "Kinder sollen reden und sich bewegen.",
+  "passage": "t-g-b1-c9be48feca",
+  "explanation": {
+   "es": "Los niños deben hablar y moverse.",
+   "de": "Kinder sollen miteinander reden und sich bewegen.",
+   "en": "Children should talk and move."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b1-rafdf8d7f747",
+  "level": "G-B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was meint Ben?",
+  "options": [
+   "Ein Verbot ist eine gute Idee.",
+   "Handys sind langweilig.",
+   "Pausen sind zu kurz.",
+   "Man muss den verantwortungsvollen Umgang lernen."
+  ],
+  "answer": "Man muss den verantwortungsvollen Umgang lernen.",
+  "passage": "t-g-b1-c9be48feca",
+  "explanation": {
+   "es": "Hay que aprender a usarlo con responsabilidad.",
+   "de": "Verantwortungsvoller Umgang statt Verbot.",
+   "en": "Learn responsible use instead."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b1-rdf8446f8551",
+  "level": "G-B1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was schlägt Herr Aydın vor?",
+  "options": [
+   "Klassen entwickeln eigene Regeln",
+   "ein Verbot für alle",
+   "Handys nur für Lehrer",
+   "keine Regeln"
+  ],
+  "answer": "Klassen entwickeln eigene Regeln",
+  "passage": "t-g-b1-c9be48feca",
+  "explanation": {
+   "es": "Que cada clase cree sus reglas.",
+   "de": "Jede Klasse entwickelt eigene Regeln.",
+   "en": "Each class makes its own rules."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ }
+]

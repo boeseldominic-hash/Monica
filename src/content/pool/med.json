@@ -1,0 +1,1410 @@
+[
+ {
+  "id": "med-470a1e742eb5",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Anamnese",
+  "sentence": "Seit wann haben Sie die ___?",
+  "answer": "Schmerzen",
+  "explanation": {
+   "es": "Se pregunta en plural: Schmerzen.",
+   "de": "Man fragt meistens im Plural: Schmerzen.",
+   "en": "The plural Schmerzen is standard here."
+  },
+  "translation": {
+   "es": "¿Desde cuándo tiene los dolores?",
+   "en": "Since when have you had the pain?"
+  },
+  "options": [
+   "Schmerzen",
+   "Schmerz",
+   "Schmerzens"
+  ]
+ },
+ {
+  "id": "med-c983039ce4e2",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Anamnese",
+  "sentence": "Haben Sie ___ Medikamente genommen?",
+  "answer": "irgendwelche",
+  "explanation": {
+   "es": "irgendwelche + plural: algún medicamento.",
+   "de": "irgendwelche + Plural.",
+   "en": "irgendwelche + plural = any."
+  },
+  "translation": {
+   "es": "¿Ha tomado algún medicamento?",
+   "en": "Have you taken any medication?"
+  },
+  "options": [
+   "irgendwelche",
+   "irgendwas",
+   "irgendwo"
+  ]
+ },
+ {
+  "id": "med-1bdf2640012b",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Anamnese",
+  "sentence": "Sind Sie gegen etwas ___?",
+  "answer": "allergisch",
+  "explanation": {
+   "es": "allergisch gegen = alérgico a.",
+   "de": "allergisch gegen etwas sein.",
+   "en": "allergisch gegen = allergic to."
+  },
+  "translation": {
+   "es": "¿Es alérgico a algo?",
+   "en": "Are you allergic to anything?"
+  },
+  "options": [
+   "allergisch",
+   "Allergie",
+   "allergen"
+  ]
+ },
+ {
+  "id": "med-1e56bf31f038",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Anamnese",
+  "sentence": "Wo genau ___ es weh?",
+  "answer": "tut",
+  "explanation": {
+   "es": "wehtun: Es tut weh.",
+   "de": "wehtun: Es tut weh.",
+   "en": "wehtun: es tut weh = it hurts."
+  },
+  "translation": {
+   "es": "¿Dónde le duele exactamente?",
+   "en": "Where exactly does it hurt?"
+  },
+  "options": [
+   "tut",
+   "macht",
+   "hat"
+  ]
+ },
+ {
+  "id": "med-8d8dc100aa36",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Anamnese",
+  "sentence": "Mir ist seit heute Morgen ___.",
+  "answer": "übel",
+  "explanation": {
+   "es": "Mir ist übel = tengo náuseas.",
+   "de": "Mir ist übel.",
+   "en": "Mir ist übel = I feel sick."
+  },
+  "translation": {
+   "es": "Tengo náuseas desde esta mañana.",
+   "en": "I've felt sick since this morning."
+  },
+  "options": [
+   "übel",
+   "Übelkeit",
+   "krank sein"
+  ]
+ },
+ {
+  "id": "med-4d9f8e613c9e",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Anamnese",
+  "sentence": "Rauchen Sie oder ___ Sie Alkohol?",
+  "answer": "trinken",
+  "explanation": {
+   "es": "Alkohol trinken.",
+   "de": "Alkohol trinken.",
+   "en": "Alkohol trinken = drink alcohol."
+  },
+  "translation": {
+   "es": "¿Fuma o bebe alcohol?",
+   "en": "Do you smoke or drink alcohol?"
+  },
+  "options": [
+   "trinken",
+   "essen",
+   "nehmen"
+  ]
+ },
+ {
+  "id": "med-9309180c3a72",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Anamnese",
+  "sentence": "Gibt es in Ihrer Familie ___ Krankheiten?",
+  "answer": "erbliche",
+  "explanation": {
+   "es": "erblich = hereditario.",
+   "de": "erblich = vererbbar.",
+   "en": "erblich = hereditary."
+  },
+  "translation": {
+   "es": "¿Hay enfermedades hereditarias en su familia?",
+   "en": "Are there hereditary diseases in your family?"
+  },
+  "options": [
+   "erbliche",
+   "erbe",
+   "Erbschaft"
+  ]
+ },
+ {
+  "id": "med-ea22f6a4d8fa",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Anamnese",
+  "sentence": "Der Schmerz ___ in den linken Arm aus.",
+  "answer": "strahlt",
+  "explanation": {
+   "es": "ausstrahlen = irradiarse.",
+   "de": "ausstrahlen: Der Schmerz strahlt aus.",
+   "en": "ausstrahlen = to radiate."
+  },
+  "translation": {
+   "es": "El dolor se irradia al brazo izquierdo.",
+   "en": "The pain radiates into the left arm."
+  },
+  "options": [
+   "strahlt",
+   "läuft",
+   "geht"
+  ]
+ },
+ {
+  "id": "med-2300dd58e192",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Untersuchung",
+  "sentence": "Machen Sie bitte den Oberkörper ___.",
+  "answer": "frei",
+  "explanation": {
+   "es": "den Oberkörper freimachen = descubrirse el torso.",
+   "de": "den Oberkörper freimachen.",
+   "en": "freimachen = to undress (the upper body)."
+  },
+  "translation": {
+   "es": "Por favor, descúbrase el torso.",
+   "en": "Please remove your top."
+  },
+  "options": [
+   "frei",
+   "ab",
+   "los"
+  ]
+ },
+ {
+  "id": "med-c2e61b0470f3",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Untersuchung",
+  "sentence": "Atmen Sie bitte tief ___ und wieder aus.",
+  "answer": "ein",
+  "explanation": {
+   "es": "einatmen / ausatmen.",
+   "de": "einatmen und ausatmen.",
+   "en": "einatmen = breathe in."
+  },
+  "translation": {
+   "es": "Respire hondo y suelte el aire.",
+   "en": "Please breathe in deeply and out again."
+  },
+  "options": [
+   "ein",
+   "an",
+   "auf"
+  ]
+ },
+ {
+  "id": "med-fc5f9e5f1e8b",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Untersuchung",
+  "sentence": "Ich ___ jetzt Ihren Blutdruck.",
+  "answer": "messe",
+  "explanation": {
+   "es": "Blutdruck messen.",
+   "de": "den Blutdruck messen.",
+   "en": "Blutdruck messen = take blood pressure."
+  },
+  "translation": {
+   "es": "Ahora le tomo la presión.",
+   "en": "I'm now taking your blood pressure."
+  },
+  "options": [
+   "messe",
+   "mache",
+   "zähle"
+  ]
+ },
+ {
+  "id": "med-87ae922dd10c",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Untersuchung",
+  "sentence": "Für die Blutabnahme müssen Sie ___ sein.",
+  "answer": "nüchtern",
+  "explanation": {
+   "es": "nüchtern = en ayunas.",
+   "de": "nüchtern = ohne Essen vorher.",
+   "en": "nüchtern = fasting."
+  },
+  "translation": {
+   "es": "Para la extracción de sangre debe estar en ayunas.",
+   "en": "You must be fasting for the blood test."
+  },
+  "options": [
+   "nüchtern",
+   "leer",
+   "hungrig"
+  ]
+ },
+ {
+  "id": "med-afe84668c959",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Untersuchung",
+  "sentence": "Legen Sie sich bitte auf die ___.",
+  "answer": "Liege",
+  "explanation": {
+   "es": "die Liege = la camilla.",
+   "de": "die Liege im Sprechzimmer.",
+   "en": "die Liege = examination couch."
+  },
+  "translation": {
+   "es": "Acuéstese en la camilla, por favor.",
+   "en": "Please lie down on the couch."
+  },
+  "options": [
+   "Liege",
+   "Lage",
+   "Liegen"
+  ]
+ },
+ {
+  "id": "med-635bf42a9758",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Untersuchung",
+  "sentence": "Wir machen sicherheitshalber ein ___.",
+  "answer": "Röntgenbild",
+  "explanation": {
+   "es": "Röntgenbild = radiografía.",
+   "de": "ein Röntgenbild machen.",
+   "en": "Röntgenbild = X-ray."
+  },
+  "translation": {
+   "es": "Por si acaso hacemos una radiografía.",
+   "en": "To be safe, we'll do an X-ray."
+  },
+  "options": [
+   "Röntgenbild",
+   "Röntgen-Foto",
+   "Strahlbild"
+  ]
+ },
+ {
+  "id": "med-dd9ed7dcd95f",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Untersuchung",
+  "sentence": "Ich höre jetzt Ihre Lunge ___.",
+  "answer": "ab",
+  "explanation": {
+   "es": "abhören = auscultar.",
+   "de": "abhören mit dem Stethoskop.",
+   "en": "abhören = listen to (with a stethoscope)."
+  },
+  "translation": {
+   "es": "Ahora le ausculto los pulmones.",
+   "en": "I'll listen to your lungs now."
+  },
+  "options": [
+   "ab",
+   "an",
+   "zu"
+  ]
+ },
+ {
+  "id": "med-3618350dc29c",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Diagnose",
+  "sentence": "Der Befund ist zum Glück ___.",
+  "answer": "unauffällig",
+  "explanation": {
+   "es": "unauffällig = sin hallazgos.",
+   "de": "unauffällig = normal, ohne Problem.",
+   "en": "unauffällig = unremarkable."
+  },
+  "translation": {
+   "es": "Por suerte el resultado es normal.",
+   "en": "Fortunately the findings are normal."
+  },
+  "options": [
+   "unauffällig",
+   "unsichtbar",
+   "unbekannt"
+  ]
+ },
+ {
+  "id": "med-8ac16ff3b9b6",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Diagnose",
+  "sentence": "Es handelt sich ___ eine Grippe.",
+  "answer": "um",
+  "explanation": {
+   "es": "Es handelt sich um = se trata de.",
+   "de": "sich handeln um.",
+   "en": "es handelt sich um = it is a case of."
+  },
+  "translation": {
+   "es": "Se trata de una gripe.",
+   "en": "It's a case of flu."
+  },
+  "options": [
+   "um",
+   "über",
+   "von"
+  ]
+ },
+ {
+  "id": "med-293576aa05e0",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Diagnose",
+  "sentence": "Der Verdacht auf eine Lungenentzündung hat sich ___.",
+  "answer": "bestätigt",
+  "explanation": {
+   "es": "sich bestätigen = confirmarse.",
+   "de": "Der Verdacht bestätigt sich.",
+   "en": "sich bestätigen = to be confirmed."
+  },
+  "translation": {
+   "es": "Se confirmó la sospecha de neumonía.",
+   "en": "The suspicion of pneumonia was confirmed."
+  },
+  "options": [
+   "bestätigt",
+   "bestanden",
+   "bekommen"
+  ]
+ },
+ {
+  "id": "med-17259dc30899",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Diagnose",
+  "sentence": "Die Wunde hat sich ___.",
+  "answer": "entzündet",
+  "explanation": {
+   "es": "sich entzünden = inflamarse/infectarse.",
+   "de": "sich entzünden.",
+   "en": "sich entzünden = to become inflamed."
+  },
+  "translation": {
+   "es": "La herida se infectó.",
+   "en": "The wound has become inflamed."
+  },
+  "options": [
+   "entzündet",
+   "verbrannt",
+   "erkältet"
+  ]
+ },
+ {
+  "id": "med-06b78191e05f",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Diagnose",
+  "sentence": "Der Knochen ist nicht gebrochen, nur ___.",
+  "answer": "geprellt",
+  "explanation": {
+   "es": "prellen = contusionar.",
+   "de": "eine Prellung.",
+   "en": "geprellt = bruised."
+  },
+  "translation": {
+   "es": "El hueso no está roto, solo contusionado.",
+   "en": "The bone isn't broken, just bruised."
+  },
+  "options": [
+   "geprellt",
+   "gepresst",
+   "gepellt"
+  ]
+ },
+ {
+  "id": "med-47c5936ffba7",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Behandlung",
+  "sentence": "Ich ___ Ihnen ein Antibiotikum.",
+  "answer": "verschreibe",
+  "explanation": {
+   "es": "verschreiben = recetar.",
+   "de": "ein Medikament verschreiben.",
+   "en": "verschreiben = prescribe."
+  },
+  "translation": {
+   "es": "Le receto un antibiótico.",
+   "en": "I'll prescribe you an antibiotic."
+  },
+  "options": [
+   "verschreibe",
+   "schreibe",
+   "beschreibe"
+  ]
+ },
+ {
+  "id": "med-1796e77b2b83",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Behandlung",
+  "sentence": "Nehmen Sie die Tabletten dreimal täglich ___ dem Essen.",
+  "answer": "nach",
+  "explanation": {
+   "es": "nach dem Essen = después de comer.",
+   "de": "nach dem Essen.",
+   "en": "nach dem Essen = after meals."
+  },
+  "translation": {
+   "es": "Tome las pastillas tres veces al día después de comer.",
+   "en": "Take the tablets three times a day after meals."
+  },
+  "options": [
+   "nach",
+   "hinter",
+   "seit"
+  ]
+ },
+ {
+  "id": "med-9552163bc115",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Behandlung",
+  "sentence": "Die Salbe tragen Sie zweimal am Tag ___.",
+  "answer": "auf",
+  "explanation": {
+   "es": "auftragen = aplicar (crema).",
+   "de": "Salbe auftragen.",
+   "en": "auftragen = apply."
+  },
+  "translation": {
+   "es": "Aplique la pomada dos veces al día.",
+   "en": "Apply the ointment twice a day."
+  },
+  "options": [
+   "auf",
+   "an",
+   "ein"
+  ]
+ },
+ {
+  "id": "med-f808e790f0ea",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Behandlung",
+  "sentence": "Sie müssen ein paar Tage im Bett ___.",
+  "answer": "bleiben",
+  "explanation": {
+   "es": "im Bett bleiben.",
+   "de": "im Bett bleiben.",
+   "en": "im Bett bleiben = stay in bed."
+  },
+  "translation": {
+   "es": "Tiene que quedarse unos días en cama.",
+   "en": "You need to stay in bed for a few days."
+  },
+  "options": [
+   "bleiben",
+   "wohnen",
+   "stehen"
+  ]
+ },
+ {
+  "id": "med-85dfd91905aa",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Behandlung",
+  "sentence": "Die Wunde muss genäht ___.",
+  "answer": "werden",
+  "explanation": {
+   "es": "Pasiva con modal: genäht werden.",
+   "de": "Passiv mit Modalverb: muss genäht werden.",
+   "en": "Passive with modal: genäht werden."
+  },
+  "translation": {
+   "es": "Hay que coser la herida.",
+   "en": "The wound needs stitches."
+  },
+  "options": [
+   "werden",
+   "sein",
+   "haben"
+  ]
+ },
+ {
+  "id": "med-a6a3aadc9262",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Behandlung",
+  "sentence": "Bei Nebenwirkungen ___ Sie bitte sofort an.",
+  "answer": "rufen",
+  "explanation": {
+   "es": "anrufen: rufen … an.",
+   "de": "anrufen: Rufen Sie an.",
+   "en": "anrufen = call."
+  },
+  "translation": {
+   "es": "Si tiene efectos secundarios, llame enseguida.",
+   "en": "If you have side effects, call immediately."
+  },
+  "options": [
+   "rufen",
+   "sagen",
+   "melden"
+  ]
+ },
+ {
+  "id": "med-8f701d353205",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Behandlung",
+  "sentence": "Ich schreibe Ihnen eine ___ zum Kardiologen.",
+  "answer": "Überweisung",
+  "explanation": {
+   "es": "Überweisung = remisión al especialista.",
+   "de": "Überweisung zum Facharzt.",
+   "en": "Überweisung = referral."
+  },
+  "translation": {
+   "es": "Le hago una remisión al cardiólogo.",
+   "en": "I'll write you a referral to the cardiologist."
+  },
+  "options": [
+   "Überweisung",
+   "Übergabe",
+   "Überfahrt"
+  ]
+ },
+ {
+  "id": "med-8c0ded770c76",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Behandlung",
+  "sentence": "Der Patient wird morgen ___.",
+  "answer": "entlassen",
+  "explanation": {
+   "es": "entlassen = dar de alta.",
+   "de": "aus dem Krankenhaus entlassen.",
+   "en": "entlassen = discharged."
+  },
+  "translation": {
+   "es": "El paciente será dado de alta mañana.",
+   "en": "The patient will be discharged tomorrow."
+  },
+  "options": [
+   "entlassen",
+   "entlastet",
+   "verlassen"
+  ]
+ },
+ {
+  "id": "med-6fd06ea49ca4",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Klinikalltag",
+  "sentence": "Herr Weber wurde in der Nacht ___.",
+  "answer": "aufgenommen",
+  "explanation": {
+   "es": "aufnehmen = ingresar.",
+   "de": "stationär aufnehmen.",
+   "en": "aufnehmen = admit."
+  },
+  "translation": {
+   "es": "El señor Weber fue ingresado por la noche.",
+   "en": "Mr Weber was admitted during the night."
+  },
+  "options": [
+   "aufgenommen",
+   "angenommen",
+   "abgenommen"
+  ]
+ },
+ {
+  "id": "med-2bed12a2affc",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Klinikalltag",
+  "sentence": "Bei der Übergabe ___ die Nachtschicht über alle Patienten.",
+  "answer": "informiert",
+  "explanation": {
+   "es": "informieren über.",
+   "de": "über etwas informieren.",
+   "en": "informieren über = inform about."
+  },
+  "translation": {
+   "es": "En el relevo, el turno de noche informa sobre todos los pacientes.",
+   "en": "At handover, the night shift reports on all patients."
+  },
+  "options": [
+   "informiert",
+   "erzählt",
+   "sagt"
+  ]
+ },
+ {
+  "id": "med-da3456664ce1",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Klinikalltag",
+  "sentence": "Der Patient klagt ___ starke Kopfschmerzen.",
+  "answer": "über",
+  "explanation": {
+   "es": "klagen über = quejarse de.",
+   "de": "über Schmerzen klagen.",
+   "en": "klagen über = complain of."
+  },
+  "translation": {
+   "es": "El paciente se queja de fuertes dolores de cabeza.",
+   "en": "The patient complains of severe headaches."
+  },
+  "options": [
+   "über",
+   "von",
+   "an"
+  ]
+ },
+ {
+  "id": "med-c3bf2b42fbfe",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Klinikalltag",
+  "sentence": "Die Werte haben sich ___ gestern verbessert.",
+  "answer": "seit",
+  "explanation": {
+   "es": "seit gestern = desde ayer.",
+   "de": "seit + Dativ.",
+   "en": "seit gestern = since yesterday."
+  },
+  "translation": {
+   "es": "Los valores han mejorado desde ayer.",
+   "en": "The values have improved since yesterday."
+  },
+  "options": [
+   "seit",
+   "vor",
+   "ab"
+  ]
+ },
+ {
+  "id": "med-5ace6731c051",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Klinikalltag",
+  "sentence": "Die Pflegekraft ___ den Verband.",
+  "answer": "wechselt",
+  "explanation": {
+   "es": "den Verband wechseln.",
+   "de": "den Verband wechseln.",
+   "en": "wechseln = change (a dressing)."
+  },
+  "translation": {
+   "es": "La enfermera cambia el vendaje.",
+   "en": "The nurse changes the dressing."
+  },
+  "options": [
+   "wechselt",
+   "tauscht um",
+   "ändert"
+  ]
+ },
+ {
+  "id": "med-3c5f78ef4856",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Klinikalltag",
+  "sentence": "Der Patient ist nicht ___ und reagiert nicht.",
+  "answer": "ansprechbar",
+  "explanation": {
+   "es": "ansprechbar = responde.",
+   "de": "ansprechbar = reagiert auf Ansprache.",
+   "en": "ansprechbar = responsive."
+  },
+  "translation": {
+   "es": "El paciente no responde.",
+   "en": "The patient is unresponsive."
+  },
+  "options": [
+   "ansprechbar",
+   "sprechbar",
+   "angesprochen"
+  ]
+ },
+ {
+  "id": "med-4e70b07945b0",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Klinikalltag",
+  "sentence": "Wir müssen den Angehörigen die Diagnose ___.",
+  "answer": "mitteilen",
+  "explanation": {
+   "es": "mitteilen = comunicar.",
+   "de": "jemandem etwas mitteilen.",
+   "en": "mitteilen = inform."
+  },
+  "translation": {
+   "es": "Tenemos que comunicar el diagnóstico a los familiares.",
+   "en": "We have to inform the relatives of the diagnosis."
+  },
+  "options": [
+   "mitteilen",
+   "teilen",
+   "mitmachen"
+  ]
+ },
+ {
+  "id": "med-678b34f73e88",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Dokumentation",
+  "sentence": "Der Patient ___ eine Penicillin-Allergie an.",
+  "answer": "gibt",
+  "explanation": {
+   "es": "angeben = indicar.",
+   "de": "etwas angeben.",
+   "en": "angeben = state."
+  },
+  "translation": {
+   "es": "El paciente indica una alergia a la penicilina.",
+   "en": "The patient reports a penicillin allergy."
+  },
+  "options": [
+   "gibt",
+   "sagt",
+   "zeigt"
+  ]
+ },
+ {
+  "id": "med-9b6d206ce3d3",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Dokumentation",
+  "sentence": "Es wurden keine Auffälligkeiten ___.",
+  "answer": "festgestellt",
+  "explanation": {
+   "es": "feststellen = constatar.",
+   "de": "feststellen = finden, erkennen.",
+   "en": "feststellen = find."
+  },
+  "translation": {
+   "es": "No se encontraron anomalías.",
+   "en": "No abnormalities were found."
+  },
+  "options": [
+   "festgestellt",
+   "festgemacht",
+   "festgehalten"
+  ]
+ },
+ {
+  "id": "med-2ce26d4e311e",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Dokumentation",
+  "sentence": "Die Medikation wurde ___ angepasst.",
+  "answer": "entsprechend",
+  "explanation": {
+   "es": "entsprechend = en consecuencia.",
+   "de": "entsprechend = passend dazu.",
+   "en": "entsprechend = accordingly."
+  },
+  "translation": {
+   "es": "La medicación se ajustó en consecuencia.",
+   "en": "The medication was adjusted accordingly."
+  },
+  "options": [
+   "entsprechend",
+   "gesprochen",
+   "versprochen"
+  ]
+ },
+ {
+  "id": "med-d4c65d42e439",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Dokumentation",
+  "sentence": "Aufnahme ___ akuter Atemnot.",
+  "answer": "wegen",
+  "explanation": {
+   "es": "wegen + genitivo (lenguaje de informe).",
+   "de": "wegen + Genitiv.",
+   "en": "wegen = due to."
+  },
+  "translation": {
+   "es": "Ingreso por disnea aguda.",
+   "en": "Admission due to acute shortness of breath."
+  },
+  "options": [
+   "wegen",
+   "durch",
+   "für"
+  ]
+ },
+ {
+  "id": "med-6c1b8df4d16d",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Dokumentation",
+  "sentence": "Der Patient ist zeitlich und örtlich ___.",
+  "answer": "orientiert",
+  "explanation": {
+   "es": "orientiert = orientado.",
+   "de": "orientiert = weiß Zeit und Ort.",
+   "en": "orientiert = oriented."
+  },
+  "translation": {
+   "es": "El paciente está orientado en tiempo y espacio.",
+   "en": "The patient is oriented to time and place."
+  },
+  "options": [
+   "orientiert",
+   "orientalisch",
+   "organisiert"
+  ]
+ },
+ {
+  "id": "med-5a5b7d36dbb6",
+  "level": "MED",
+  "kind": "gap",
+  "topic": "Anamnese",
+  "sentence": "Seit drei Tagen habe ich hohes ___.",
+  "answer": "Fieber",
+  "explanation": {
+   "es": "das Fieber = la fiebre.",
+   "de": "hohes Fieber haben.",
+   "en": "hohes Fieber = high fever."
+  },
+  "translation": {
+   "es": "Desde hace tres días tengo fiebre alta.",
+   "en": "I've had a high fever for three days."
+  },
+  "hint": "Fieber"
+ },
+ {
+  "id": "med-cb7047e44b96",
+  "level": "MED",
+  "kind": "gap",
+  "topic": "Anamnese",
+  "sentence": "Mir ist oft schwindelig, besonders beim ___.",
+  "answer": "Aufstehen",
+  "explanation": {
+   "es": "Verbo como sustantivo con mayúscula: beim Aufstehen.",
+   "de": "Nominalisiertes Verb: beim Aufstehen.",
+   "en": "Nominalised verb: beim Aufstehen."
+  },
+  "translation": {
+   "es": "A menudo me mareo, sobre todo al levantarme.",
+   "en": "I often feel dizzy, especially when getting up."
+  },
+  "hint": "aufstehen"
+ },
+ {
+  "id": "med-ad180ec42d67",
+  "level": "MED",
+  "kind": "gap",
+  "topic": "Untersuchung",
+  "sentence": "Bitte machen Sie den Mund weit ___.",
+  "answer": "auf",
+  "explanation": {
+   "es": "aufmachen = abrir.",
+   "de": "den Mund aufmachen.",
+   "en": "aufmachen = open."
+  },
+  "translation": {
+   "es": "Abra bien la boca, por favor.",
+   "en": "Please open your mouth wide."
+  },
+  "hint": "auf"
+ },
+ {
+  "id": "med-32261ebf5cf5",
+  "level": "MED",
+  "kind": "gap",
+  "topic": "Behandlung",
+  "sentence": "Die Tabletten müssen Sie vor dem Schlafen ___.",
+  "answer": "einnehmen",
+  "explanation": {
+   "es": "einnehmen = tomar un medicamento.",
+   "de": "Medikamente einnehmen.",
+   "en": "einnehmen = take."
+  },
+  "translation": {
+   "es": "Debe tomar las pastillas antes de dormir.",
+   "en": "You must take the tablets before sleeping."
+  },
+  "hint": "einnehmen"
+ },
+ {
+  "id": "med-f03a53007a7a",
+  "level": "MED",
+  "kind": "gap",
+  "topic": "Behandlung",
+  "sentence": "Gegen die Schmerzen bekommen Sie eine ___.",
+  "answer": "Spritze",
+  "explanation": {
+   "es": "die Spritze = la inyección.",
+   "de": "eine Spritze bekommen.",
+   "en": "Spritze = injection."
+  },
+  "translation": {
+   "es": "Para el dolor le ponemos una inyección.",
+   "en": "You'll get an injection for the pain."
+  },
+  "hint": "Spritze"
+ },
+ {
+  "id": "med-3dc3328af0d6",
+  "level": "MED",
+  "kind": "gap",
+  "topic": "Diagnose",
+  "sentence": "Das Bein ist ___. Wir müssen es eingipsen.",
+  "answer": "gebrochen",
+  "explanation": {
+   "es": "Participio de brechen: gebrochen.",
+   "de": "Partizip II von brechen.",
+   "en": "Participle of brechen."
+  },
+  "translation": {
+   "es": "La pierna está rota. Hay que enyesarla.",
+   "en": "The leg is broken. We need to put it in a cast."
+  },
+  "hint": "brechen"
+ },
+ {
+  "id": "med-191ea1bf4003",
+  "level": "MED",
+  "kind": "gap",
+  "topic": "Klinikalltag",
+  "sentence": "Der Patient liegt auf ___ 3.",
+  "answer": "Station",
+  "explanation": {
+   "es": "die Station = la planta.",
+   "de": "auf Station 3.",
+   "en": "Station = ward."
+  },
+  "translation": {
+   "es": "El paciente está en la planta 3.",
+   "en": "The patient is on ward 3."
+  },
+  "hint": "Station"
+ },
+ {
+  "id": "med-87264adb5e44",
+  "level": "MED",
+  "kind": "gap",
+  "topic": "Dokumentation",
+  "sentence": "Der Blutdruck lag bei 140 ___ 90.",
+  "answer": "zu",
+  "explanation": {
+   "es": "140 zu 90 = 140/90.",
+   "de": "140 zu 90 (mmHg).",
+   "en": "140 zu 90 = 140 over 90."
+  },
+  "translation": {
+   "es": "La presión estaba en 140/90.",
+   "en": "Blood pressure was 140 over 90."
+  },
+  "hint": "zu"
+ },
+ {
+  "id": "med-r7f4009e84ad",
+  "level": "MED",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Seit wann hat Frau Lehmann Beschwerden?",
+  "options": [
+   "seit etwa zwei Stunden",
+   "seit zwei Tagen",
+   "seit heute Morgen",
+   "seit einer Woche"
+  ],
+  "answer": "seit etwa zwei Stunden",
+  "passage": "t-med-0333d5fd96",
+  "explanation": {
+   "es": "El texto dice: seit etwa zwei Stunden.",
+   "de": "Im Text: seit etwa zwei Stunden.",
+   "en": "The text says: about two hours."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "med-re9285fd835b",
+  "level": "MED",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was macht die Pflegekraft zuerst?",
+  "options": [
+   "Sie gibt eine Spritze.",
+   "Sie ruft den Sohn.",
+   "Sie misst Blutdruck und Puls.",
+   "Sie nimmt Blut ab."
+  ],
+  "answer": "Sie misst Blutdruck und Puls.",
+  "passage": "t-med-0333d5fd96",
+  "explanation": {
+   "es": "Primero mide la presión y el pulso.",
+   "de": "Zuerst misst sie Blutdruck und Puls.",
+   "en": "First she takes blood pressure and pulse."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "med-r7bc3c7ab82b",
+  "level": "MED",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Vorerkrankung hat Frau Lehmann?",
+  "options": [
+   "Diabetes",
+   "eine Allergie",
+   "eine Lungenentzündung",
+   "Asthma"
+  ],
+  "answer": "Diabetes",
+  "passage": "t-med-0333d5fd96",
+  "explanation": {
+   "es": "Tiene diabetes desde hace años.",
+   "de": "Sie hat seit Jahren Diabetes.",
+   "en": "She has had diabetes for years."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "med-rc4b64d6c2c0",
+  "level": "MED",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum wird Blut abgenommen?",
+  "options": [
+   "um die Herzwerte zu bestimmen",
+   "um den Zucker zu senken",
+   "wegen einer Allergie",
+   "weil der Sohn es möchte"
+  ],
+  "answer": "um die Herzwerte zu bestimmen",
+  "passage": "t-med-0333d5fd96",
+  "explanation": {
+   "es": "Para determinar los valores cardíacos.",
+   "de": "Um die Herzwerte zu bestimmen.",
+   "en": "To measure the cardiac markers."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "med-r06ba76ae255",
+  "level": "MED",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie oft soll Herr Okafor das Medikament nehmen?",
+  "options": [
+   "zweimal täglich",
+   "nur bei Schmerzen",
+   "dreimal täglich",
+   "einmal täglich"
+  ],
+  "answer": "zweimal täglich",
+  "passage": "t-med-7e45d033ce",
+  "explanation": {
+   "es": "Morgens y abends: dos veces al día.",
+   "de": "Morgens und abends, also zweimal täglich.",
+   "en": "Morning and evening: twice a day."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "med-rf5ed439154f",
+  "level": "MED",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum soll er keine Milchprodukte dazu essen?",
+  "options": [
+   "Sie verursachen Übelkeit.",
+   "Der Wirkstoff wird schlechter aufgenommen.",
+   "Er hat eine Allergie.",
+   "Das Medikament wird zu stark."
+  ],
+  "answer": "Der Wirkstoff wird schlechter aufgenommen.",
+  "passage": "t-med-7e45d033ce",
+  "explanation": {
+   "es": "El cuerpo absorbe peor el principio activo.",
+   "de": "Der Körper nimmt den Wirkstoff dann schlechter auf.",
+   "en": "The body absorbs the drug less well."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "med-r294915d66bf",
+  "level": "MED",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was soll er tun, wenn es ihm nach drei Tagen besser geht?",
+  "options": [
+   "sofort aufhören",
+   "die Tabletten weiter bis zum Ende nehmen",
+   "den Arzt anrufen",
+   "die Dosis verdoppeln"
+  ],
+  "answer": "die Tabletten weiter bis zum Ende nehmen",
+  "passage": "t-med-7e45d033ce",
+  "explanation": {
+   "es": "Debe terminar el envase.",
+   "de": "Er muss die Packung bis zum Ende nehmen.",
+   "en": "He must finish the pack."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "med-r67fd7da4963",
+  "level": "MED",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wann soll er das Medikament absetzen?",
+  "options": [
+   "bei Übelkeit",
+   "bei Hautausschlag oder Atemnot",
+   "wenn er Auto fährt",
+   "bei Durchfall"
+  ],
+  "answer": "bei Hautausschlag oder Atemnot",
+  "passage": "t-med-7e45d033ce",
+  "explanation": {
+   "es": "Con erupción o dificultad para respirar.",
+   "de": "Bei Hautausschlag oder Atemnot.",
+   "en": "With a rash or shortness of breath."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "med-ra308fa7fe85",
+  "level": "MED",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was braucht man, um in Deutschland in der Pflege zu arbeiten?",
+  "options": [
+   "nur einen Arbeitsvertrag",
+   "eine Anerkennung des Abschlusses",
+   "einen deutschen Pass",
+   "ein Studium in Deutschland"
+  ],
+  "answer": "eine Anerkennung des Abschlusses",
+  "passage": "t-med-bee91b38d2",
+  "explanation": {
+   "es": "Hace falta reconocer el título.",
+   "de": "Man braucht eine Anerkennung des Berufsabschlusses.",
+   "en": "You need your qualification recognised."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "med-r9abd883d8ab",
+  "level": "MED",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was passiert, wenn Inhalte der Ausbildung fehlen?",
+  "options": [
+   "Man kann eine Anpassungsmaßnahme oder Prüfung machen.",
+   "Man muss neu studieren.",
+   "Man darf nie in Deutschland arbeiten.",
+   "Man bekommt weniger Lohn."
+  ],
+  "answer": "Man kann eine Anpassungsmaßnahme oder Prüfung machen.",
+  "passage": "t-med-bee91b38d2",
+  "explanation": {
+   "es": "Se puede hacer una medida de adaptación o un examen.",
+   "de": "Anpassungsmaßnahme oder Kenntnisprüfung.",
+   "en": "An adaptation course or exam."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "med-rce4b6855edf",
+  "level": "MED",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welches Sprachniveau verlangen die meisten Bundesländer?",
+  "options": [
+   "B1",
+   "B2",
+   "A2",
+   "C1"
+  ],
+  "answer": "B2",
+  "passage": "t-med-bee91b38d2",
+  "explanation": {
+   "es": "El texto dice B2.",
+   "de": "Im Text steht B2.",
+   "en": "The text says B2."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "med-r31175263d62",
+  "level": "MED",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie helfen viele Kliniken beim Deutschlernen?",
+  "options": [
+   "gar nicht",
+   "mit Sprachkursen während der Arbeitszeit",
+   "mit Geld für Bücher",
+   "mit Kursen in der Freizeit"
+  ],
+  "answer": "mit Sprachkursen während der Arbeitszeit",
+  "passage": "t-med-bee91b38d2",
+  "explanation": {
+   "es": "Cursos durante el horario laboral.",
+   "de": "Sprachkurse während der Arbeitszeit.",
+   "en": "Language courses during working hours."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "med-rd94bb88a54c",
+  "level": "MED",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum wurde Herr Ruiz aufgenommen?",
+  "options": [
+   "wegen Fieber, Husten und Atemnot",
+   "wegen eines Unfalls",
+   "wegen Bauchschmerzen",
+   "für eine Operation"
+  ],
+  "answer": "wegen Fieber, Husten und Atemnot",
+  "passage": "t-med-21092a8647",
+  "explanation": {
+   "es": "Por fiebre, tos y disnea.",
+   "de": "Wegen Fieber, Husten und Atemnot.",
+   "en": "Due to fever, cough and breathlessness."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "med-r04190f3e517",
+  "level": "MED",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was zeigte das Röntgenbild?",
+  "options": [
+   "nichts Auffälliges",
+   "einen Knochenbruch",
+   "Wasser im Bauch",
+   "eine Lungenentzündung"
+  ],
+  "answer": "eine Lungenentzündung",
+  "passage": "t-med-21092a8647",
+  "explanation": {
+   "es": "Neumonía en el lóbulo inferior derecho.",
+   "de": "Eine Lungenentzündung rechts unten.",
+   "en": "Pneumonia in the right lower lobe."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "med-r4f9a5379e4a",
+  "level": "MED",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie ging es ihm bei der Entlassung?",
+  "options": [
+   "Er hatte starke Schmerzen.",
+   "Er musste operiert werden.",
+   "Er hatte noch Fieber.",
+   "Er war fieberfrei und in gutem Zustand."
+  ],
+  "answer": "Er war fieberfrei und in gutem Zustand.",
+  "passage": "t-med-21092a8647",
+  "explanation": {
+   "es": "Sin fiebre y en buen estado.",
+   "de": "Fieberfrei, guter Allgemeinzustand.",
+   "en": "Fever-free, in good general condition."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "med-r8e2e6e8de0c",
+  "level": "MED",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was empfiehlt die Klinik?",
+  "options": [
+   "Tabletten für fünf Tage und Kontrolle in zwei Wochen",
+   "sofort ein neues Röntgenbild",
+   "keine weitere Behandlung",
+   "eine Operation"
+  ],
+  "answer": "Tabletten für fünf Tage und Kontrolle in zwei Wochen",
+  "passage": "t-med-21092a8647",
+  "explanation": {
+   "es": "Seguir 5 días con pastillas y control en 2 semanas.",
+   "de": "Fünf Tage Tabletten, Kontrolle in zwei Wochen.",
+   "en": "Five more days of tablets, check-up in two weeks."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ }
+]

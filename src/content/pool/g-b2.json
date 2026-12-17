@@ -1,0 +1,520 @@
+[
+ {
+  "id": "goe-b2-4b589b40d863",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "___ lässt sich einwenden, dass die Kosten hoch sind.",
+  "answer": "Dagegen",
+  "explanation": {
+   "es": "Dagegen lässt sich einwenden = en contra se puede objetar.",
+   "de": "Dagegen lässt sich einwenden.",
+   "en": "Against that one can object."
+  },
+  "translation": {
+   "es": "En contra se puede objetar que los costes son altos.",
+   "en": "Against this one can object that the costs are high."
+  },
+  "options": [
+   "Dagegen",
+   "Dafür",
+   "Damit"
+  ]
+ },
+ {
+  "id": "goe-b2-428835f9cf9b",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "Das ist ein Argument, das man nicht ___ darf.",
+  "answer": "unterschätzen",
+  "explanation": {
+   "es": "unterschätzen = subestimar.",
+   "de": "unterschätzen.",
+   "en": "underestimate."
+  },
+  "translation": {
+   "es": "Es un argumento que no se debe subestimar.",
+   "en": "It's an argument one shouldn't underestimate."
+  },
+  "options": [
+   "unterschätzen",
+   "unterscheiden",
+   "unterstützen"
+  ]
+ },
+ {
+  "id": "goe-b2-b58793a27506",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "Laut einer ___ arbeiten 30 Prozent der Angestellten im Homeoffice.",
+  "answer": "Umfrage",
+  "explanation": {
+   "es": "Umfrage = encuesta.",
+   "de": "Umfrage.",
+   "en": "survey."
+  },
+  "translation": {
+   "es": "Según una encuesta, el 30 % trabaja desde casa.",
+   "en": "According to a survey, 30 percent work from home."
+  },
+  "options": [
+   "Umfrage",
+   "Frage",
+   "Anfrage"
+  ]
+ },
+ {
+  "id": "goe-b2-e48de19b0684",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "Die Zahl der Elektroautos hat deutlich ___.",
+  "answer": "zugenommen",
+  "explanation": {
+   "es": "zunehmen = aumentar.",
+   "de": "zunehmen.",
+   "en": "increase."
+  },
+  "translation": {
+   "es": "El número de coches eléctricos ha aumentado claramente.",
+   "en": "The number of electric cars has increased significantly."
+  },
+  "options": [
+   "zugenommen",
+   "genommen zu",
+   "angenommen"
+  ]
+ },
+ {
+  "id": "goe-b2-1ae8dea8aa24",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "Die Regierung muss ___ ergreifen, um die Luft zu verbessern.",
+  "answer": "Maßnahmen",
+  "explanation": {
+   "es": "Maßnahmen ergreifen = tomar medidas.",
+   "de": "Maßnahmen ergreifen.",
+   "en": "take measures."
+  },
+  "translation": {
+   "es": "El gobierno debe tomar medidas para mejorar el aire.",
+   "en": "The government must take measures to improve the air."
+  },
+  "options": [
+   "Maßnahmen",
+   "Maßstäbe",
+   "Massen"
+  ]
+ },
+ {
+  "id": "goe-b2-b0054f794209",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "Viele Menschen sind nicht bereit, ___ ihr Auto zu verzichten.",
+  "answer": "auf",
+  "explanation": {
+   "es": "verzichten auf = renunciar a.",
+   "de": "verzichten auf.",
+   "en": "do without."
+  },
+  "translation": {
+   "es": "Muchos no están dispuestos a renunciar a su coche.",
+   "en": "Many people aren't willing to give up their car."
+  },
+  "options": [
+   "auf",
+   "an",
+   "über"
+  ]
+ },
+ {
+  "id": "goe-b2-7920be776504",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "Je früher Kinder Sprachen lernen, ___ leichter fällt es ihnen.",
+  "answer": "desto",
+  "explanation": {
+   "es": "je … desto = cuanto más … más.",
+   "de": "je … desto.",
+   "en": "the … the."
+  },
+  "translation": {
+   "es": "Cuanto antes aprenden idiomas los niños, más fácil les resulta.",
+   "en": "The earlier children learn languages, the easier it is."
+  },
+  "options": [
+   "desto",
+   "als",
+   "so dass"
+  ]
+ },
+ {
+  "id": "goe-b2-5282c864855f",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Formell",
+  "sentence": "Hiermit möchte ich Sie darüber ___, dass ich krank bin.",
+  "answer": "informieren",
+  "explanation": {
+   "es": "jemanden über etwas informieren.",
+   "de": "informieren über.",
+   "en": "inform about."
+  },
+  "translation": {
+   "es": "Por la presente le informo de que estoy enfermo.",
+   "en": "I hereby inform you that I am ill."
+  },
+  "options": [
+   "informieren",
+   "mitteilen",
+   "sagen"
+  ]
+ },
+ {
+  "id": "goe-b2-a4fdce8c2a0b",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Formell",
+  "sentence": "Ich ___ Sie um Ihr Verständnis.",
+  "answer": "bitte",
+  "explanation": {
+   "es": "um Verständnis bitten.",
+   "de": "um Verständnis bitten.",
+   "en": "ask for understanding."
+  },
+  "translation": {
+   "es": "Le pido su comprensión.",
+   "en": "I ask for your understanding."
+  },
+  "options": [
+   "bitte",
+   "bitten",
+   "frage"
+  ]
+ },
+ {
+  "id": "goe-b2-af29bba0e361",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Formell",
+  "sentence": "___ Sie Fragen haben, stehe ich gern zur Verfügung.",
+  "answer": "Falls",
+  "explanation": {
+   "es": "falls = en caso de que.",
+   "de": "falls = wenn.",
+   "en": "if, in case."
+  },
+  "translation": {
+   "es": "Si tiene preguntas, estoy a su disposición.",
+   "en": "If you have any questions, I'm happy to help."
+  },
+  "options": [
+   "Falls",
+   "Ob",
+   "Damit"
+  ]
+ },
+ {
+  "id": "goe-b2-8b6ccf125342",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Vortrag",
+  "sentence": "Ich möchte zunächst ___ eingehen, wie die Situation aktuell ist.",
+  "answer": "darauf",
+  "explanation": {
+   "es": "eingehen auf → darauf.",
+   "de": "auf etwas eingehen → darauf.",
+   "en": "go into → darauf."
+  },
+  "translation": {
+   "es": "Primero quiero explicar cuál es la situación actual.",
+   "en": "First I'd like to address the current situation."
+  },
+  "options": [
+   "darauf",
+   "darüber",
+   "damit"
+  ]
+ },
+ {
+  "id": "goe-b2-faf5ad2c3552",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Vortrag",
+  "sentence": "Das ___ man am Beispiel Mexiko gut sehen.",
+  "answer": "kann",
+  "explanation": {
+   "es": "Das kann man sehen.",
+   "de": "Das kann man sehen.",
+   "en": "One can see that."
+  },
+  "translation": {
+   "es": "Eso se puede ver bien en el ejemplo de México.",
+   "en": "That can be seen well in the example of Mexico."
+  },
+  "options": [
+   "kann",
+   "könnte man",
+   "muss sehen"
+  ]
+ },
+ {
+  "id": "goe-b2-b734bb22a792",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Lesen",
+  "sentence": "Die Vereinbarkeit von Familie und ___ ist ein großes Thema.",
+  "answer": "Beruf",
+  "explanation": {
+   "es": "Familie und Beruf.",
+   "de": "Familie und Beruf.",
+   "en": "family and career."
+  },
+  "translation": {
+   "es": "Conciliar familia y trabajo es un gran tema.",
+   "en": "Balancing family and career is a big issue."
+  },
+  "options": [
+   "Beruf",
+   "Berufung",
+   "Berufe"
+  ]
+ },
+ {
+  "id": "goe-b2-41a9be0f38a5",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Lesen",
+  "sentence": "Der Fachkräftemangel hat ___ Folgen für die Wirtschaft.",
+  "answer": "erhebliche",
+  "explanation": {
+   "es": "erheblich = considerable.",
+   "de": "erheblich.",
+   "en": "considerable."
+  },
+  "translation": {
+   "es": "La escasez de personal tiene consecuencias considerables.",
+   "en": "The skills shortage has considerable consequences."
+  },
+  "options": [
+   "erhebliche",
+   "erhebende",
+   "erhobene"
+  ]
+ },
+ {
+  "id": "goe-b2-be0be2170c69",
+  "level": "G-B2",
+  "kind": "gap",
+  "topic": "Argumentieren",
+  "sentence": "Die ___ des Problems liegt in der schlechten Planung.",
+  "answer": "Ursache",
+  "explanation": {
+   "es": "Ursache = causa.",
+   "de": "Ursache.",
+   "en": "cause."
+  },
+  "translation": {
+   "es": "La causa del problema está en la mala planificación.",
+   "en": "The cause of the problem lies in poor planning."
+  },
+  "hint": "Grund"
+ },
+ {
+  "id": "goe-b2-r6b5d5f8469b",
+  "level": "G-B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ergab die britische Studie?",
+  "options": [
+   "Die Firmen zahlten weniger Lohn.",
+   "Die Beschäftigten waren öfter krank.",
+   "Die Produktivität sank stark.",
+   "Die Produktivität blieb gleich oder stieg."
+  ],
+  "answer": "Die Produktivität blieb gleich oder stieg.",
+  "passage": "t-g-b2-0ece813802",
+  "explanation": {
+   "es": "Productividad igual o mayor.",
+   "de": "Gleich oder gestiegen.",
+   "en": "Same or higher productivity."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b2-r04090f09811",
+  "level": "G-B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Vorteile nannten die Beschäftigten?",
+  "options": [
+   "mehr Urlaub",
+   "weniger Stress und weniger Krankheitstage",
+   "mehr Geld",
+   "längere Pausen"
+  ],
+  "answer": "weniger Stress und weniger Krankheitstage",
+  "passage": "t-g-b2-0ece813802",
+  "explanation": {
+   "es": "Menos estrés y menos bajas.",
+   "de": "Weniger Stress, weniger Krankheitstage.",
+   "en": "Less stress, fewer sick days."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b2-r4bc168daa20",
+  "level": "G-B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum ist das Modell in der Pflege schwierig?",
+  "options": [
+   "Es ist verboten.",
+   "Man bräuchte mehr Personal, das fehlt.",
+   "Die Arbeit ist zu leicht.",
+   "Die Patienten wollen es nicht."
+  ],
+  "answer": "Man bräuchte mehr Personal, das fehlt.",
+  "passage": "t-g-b2-0ece813802",
+  "explanation": {
+   "es": "Haría falta más personal y no lo hay.",
+   "de": "Zusätzliches Personal wäre nötig.",
+   "en": "More staff would be needed."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b2-rcd3418a0648",
+  "level": "G-B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was fordern Wirtschaftsverbände?",
+  "options": [
+   "eine gesetzliche Pflicht",
+   "höhere Löhne",
+   "flexible Entscheidungen der Betriebe",
+   "die Fünf-Tage-Woche für alle"
+  ],
+  "answer": "flexible Entscheidungen der Betriebe",
+  "passage": "t-g-b2-0ece813802",
+  "explanation": {
+   "es": "Que cada empresa decida.",
+   "de": "Betriebe sollen flexibel entscheiden.",
+   "en": "Companies should decide flexibly."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b2-rc05fe7a6a80",
+  "level": "G-B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was glaubte man früher über Mehrsprachigkeit?",
+  "options": [
+   "Sie überfordert Kinder.",
+   "Sie macht Kinder intelligenter.",
+   "Sie ist nur für Erwachsene.",
+   "Sie ist sehr selten."
+  ],
+  "answer": "Sie überfordert Kinder.",
+  "passage": "t-g-b2-35773cedcd",
+  "explanation": {
+   "es": "Que sobrecargaba a los niños.",
+   "de": "Dass sie Kinder überfordert.",
+   "en": "That it overwhelms children."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b2-r8c6a54bedab",
+  "level": "G-B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Unter welcher Bedingung lernen Kinder mehrere Sprachen problemlos?",
+  "options": [
+   "wenn sie genug Kontakt mit jeder Sprache haben",
+   "wenn die Eltern Lehrer sind",
+   "wenn sie Kurse besuchen",
+   "wenn sie früh in die Schule gehen"
+  ],
+  "answer": "wenn sie genug Kontakt mit jeder Sprache haben",
+  "passage": "t-g-b2-35773cedcd",
+  "explanation": {
+   "es": "Con suficiente contacto con cada idioma.",
+   "de": "Mit ausreichend Kontakt zu jeder Sprache.",
+   "en": "With enough contact with each language."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b2-r633a1b7de8c",
+  "level": "G-B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie bewertet der Text das Mischen von Wörtern?",
+  "options": [
+   "als gefährlich",
+   "als normal",
+   "als Fehler der Eltern",
+   "als Zeichen von Verwirrung"
+  ],
+  "answer": "als normal",
+  "passage": "t-g-b2-35773cedcd",
+  "explanation": {
+   "es": "Es completamente normal.",
+   "de": "Völlig normal.",
+   "en": "Completely normal."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b2-r8f4815c730d",
+  "level": "G-B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was sollen Eltern tun?",
+  "options": [
+   "die Sprache sprechen, die sie am besten können",
+   "keine Sprache mischen",
+   "nur Deutsch sprechen",
+   "Kurse bezahlen"
+  ],
+  "answer": "die Sprache sprechen, die sie am besten können",
+  "passage": "t-g-b2-35773cedcd",
+  "explanation": {
+   "es": "Hablar el idioma que mejor dominan.",
+   "de": "Die Sprache, die sie am besten beherrschen.",
+   "en": "Speak the language they know best."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ }
+]

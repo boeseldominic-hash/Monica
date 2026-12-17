@@ -1,0 +1,519 @@
+[
+ {
+  "id": "goe-a2-04e5cb1d3aee",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Reise",
+  "sentence": "Wegen einer Störung hat der Zug 20 Minuten ___.",
+  "answer": "Verspätung",
+  "explanation": {
+   "es": "Verspätung haben = llevar retraso.",
+   "de": "Verspätung haben.",
+   "en": "be delayed."
+  },
+  "translation": {
+   "es": "Por una avería el tren lleva 20 minutos de retraso.",
+   "en": "Due to a fault the train is 20 minutes late."
+  },
+  "options": [
+   "Verspätung",
+   "Verspätet",
+   "spät"
+  ]
+ },
+ {
+  "id": "goe-a2-29ac4e59b9a5",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Reise",
+  "sentence": "In Frankfurt müssen Sie ___.",
+  "answer": "umsteigen",
+  "explanation": {
+   "es": "Con modal: umsteigen junto.",
+   "de": "Modalverb + umsteigen.",
+   "en": "Modal + infinitive."
+  },
+  "translation": {
+   "es": "En Fráncfort tiene que hacer transbordo.",
+   "en": "You have to change trains in Frankfurt."
+  },
+  "options": [
+   "umsteigen",
+   "aussteigen um",
+   "steigen um"
+  ]
+ },
+ {
+  "id": "goe-a2-d6021c0f0c35",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Wohnen",
+  "sentence": "Die Miete kostet 600 Euro, die Nebenkosten sind nicht ___.",
+  "answer": "inklusive",
+  "explanation": {
+   "es": "inklusive = incluido.",
+   "de": "inklusive.",
+   "en": "included."
+  },
+  "translation": {
+   "es": "El alquiler es 600 €, los gastos no están incluidos.",
+   "en": "The rent is 600 euros, utilities not included."
+  },
+  "options": [
+   "inklusive",
+   "inklusiv",
+   "inbegriffen sind"
+  ]
+ },
+ {
+  "id": "goe-a2-8ffb676e6245",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Wohnen",
+  "sentence": "Mein Nachbar hört sehr laut Musik. Das ___ mich.",
+  "answer": "stört",
+  "explanation": {
+   "es": "Das stört mich = me molesta.",
+   "de": "Das stört mich.",
+   "en": "That bothers me."
+  },
+  "translation": {
+   "es": "Mi vecino pone la música muy alta. Me molesta.",
+   "en": "My neighbour plays loud music. It bothers me."
+  },
+  "options": [
+   "stört",
+   "störe",
+   "stören"
+  ]
+ },
+ {
+  "id": "goe-a2-61cf89b73af5",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Alltag",
+  "sentence": "Bitte ___ Sie dieses Formular aus.",
+  "answer": "füllen",
+  "explanation": {
+   "es": "ausfüllen = rellenar.",
+   "de": "ausfüllen.",
+   "en": "fill in."
+  },
+  "translation": {
+   "es": "Rellene este formulario, por favor.",
+   "en": "Please fill in this form."
+  },
+  "options": [
+   "füllen",
+   "fühlen",
+   "fallen"
+  ]
+ },
+ {
+  "id": "goe-a2-e3df4599d474",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Alltag",
+  "sentence": "Mein Auto ist kaputt. Es ist in der ___.",
+  "answer": "Werkstatt",
+  "explanation": {
+   "es": "Werkstatt = taller.",
+   "de": "Werkstatt.",
+   "en": "garage."
+  },
+  "translation": {
+   "es": "Mi coche está roto. Está en el taller.",
+   "en": "My car is broken. It's at the garage."
+  },
+  "options": [
+   "Werkstatt",
+   "Werkzeug",
+   "Wirtschaft"
+  ]
+ },
+ {
+  "id": "goe-a2-af743b44bb94",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Arbeit",
+  "sentence": "Ich habe mich ___ eine Stelle als Kellnerin beworben.",
+  "answer": "um",
+  "explanation": {
+   "es": "sich bewerben um = postularse a.",
+   "de": "sich bewerben um.",
+   "en": "apply for."
+  },
+  "translation": {
+   "es": "Me postulé a un puesto de camarera.",
+   "en": "I applied for a job as a waitress."
+  },
+  "options": [
+   "um",
+   "für",
+   "auf"
+  ]
+ },
+ {
+  "id": "goe-a2-8a9525c932f4",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Arbeit",
+  "sentence": "Morgen habe ich ein ___ bei einer Firma.",
+  "answer": "Vorstellungsgespräch",
+  "explanation": {
+   "es": "entrevista de trabajo.",
+   "de": "Vorstellungsgespräch.",
+   "en": "job interview."
+  },
+  "translation": {
+   "es": "Mañana tengo una entrevista en una empresa.",
+   "en": "Tomorrow I have a job interview at a company."
+  },
+  "options": [
+   "Vorstellungsgespräch",
+   "Vorstellung",
+   "Gesprächsvorstellung"
+  ]
+ },
+ {
+  "id": "goe-a2-12265127b79e",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Freizeit",
+  "sentence": "Seit zwei Jahren bin ich in einem Fußball___.",
+  "answer": "verein",
+  "explanation": {
+   "es": "Verein = club.",
+   "de": "Fußballverein.",
+   "en": "football club."
+  },
+  "translation": {
+   "es": "Desde hace dos años estoy en un club de fútbol.",
+   "en": "I've been in a football club for two years."
+  },
+  "options": [
+   "verein",
+   "vereint",
+   "verband"
+  ]
+ },
+ {
+  "id": "goe-a2-83ced6bb833f",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Freizeit",
+  "sentence": "Am Wochenende ___ wir einen Ausflug an den See gemacht.",
+  "answer": "haben",
+  "explanation": {
+   "es": "Perfekt con haben.",
+   "de": "Perfekt mit haben.",
+   "en": "Perfect with haben."
+  },
+  "translation": {
+   "es": "El fin de semana hicimos una excursión al lago.",
+   "en": "At the weekend we went on a trip to the lake."
+  },
+  "options": [
+   "haben",
+   "sind",
+   "hatten gemacht"
+  ]
+ },
+ {
+  "id": "goe-a2-fcd26e478854",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Nachricht",
+  "sentence": "Ich ___ leider nicht kommen, weil ich arbeiten muss.",
+  "answer": "kann",
+  "explanation": {
+   "es": "Presente: kann.",
+   "de": "Präsens: kann.",
+   "en": "Present: kann."
+  },
+  "translation": {
+   "es": "Lamentablemente no puedo ir porque tengo que trabajar.",
+   "en": "Unfortunately I can't come because I have to work."
+  },
+  "options": [
+   "kann",
+   "könnte",
+   "konnte"
+  ]
+ },
+ {
+  "id": "goe-a2-2749e800dd29",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Nachricht",
+  "sentence": "Was soll ich zur Party ___?",
+  "answer": "mitbringen",
+  "explanation": {
+   "es": "Con modal: mitbringen.",
+   "de": "Modalverb + mitbringen.",
+   "en": "Modal + infinitive."
+  },
+  "translation": {
+   "es": "¿Qué llevo a la fiesta?",
+   "en": "What should I bring to the party?"
+  },
+  "options": [
+   "mitbringen",
+   "bringen mit",
+   "mitnehme"
+  ]
+ },
+ {
+  "id": "goe-a2-2e9c922f1242",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Sprechen",
+  "sentence": "Wie wäre es ___ Samstagnachmittag?",
+  "answer": "mit",
+  "explanation": {
+   "es": "Wie wäre es mit …? = ¿Qué tal …?",
+   "de": "Wie wäre es mit …?",
+   "en": "How about …?"
+  },
+  "translation": {
+   "es": "¿Qué tal el sábado por la tarde?",
+   "en": "How about Saturday afternoon?"
+  },
+  "options": [
+   "mit",
+   "für",
+   "am"
+  ]
+ },
+ {
+  "id": "goe-a2-c33a21e70f03",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Arbeit",
+  "sentence": "Für die Bewerbung brauche ich einen ___ und ein Foto.",
+  "answer": "Lebenslauf",
+  "explanation": {
+   "es": "Lebenslauf = currículum.",
+   "de": "Lebenslauf.",
+   "en": "CV."
+  },
+  "translation": {
+   "es": "Para la solicitud necesito un currículum y una foto.",
+   "en": "For the application I need a CV and a photo."
+  },
+  "hint": "CV"
+ },
+ {
+  "id": "goe-a2-21691e90efb2",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Alltag",
+  "sentence": "Der Arzt hat heute keine ___. Die Praxis ist geschlossen.",
+  "answer": "Sprechstunde",
+  "explanation": {
+   "es": "Sprechstunde = horario de consulta.",
+   "de": "Sprechstunde.",
+   "en": "consulting hours."
+  },
+  "translation": {
+   "es": "El médico hoy no tiene consulta.",
+   "en": "The doctor has no consulting hours today."
+  },
+  "hint": "Sprechzeit",
+  "alternatives": [
+   "Sprechzeit"
+  ]
+ },
+ {
+  "id": "goe-a2-r31ea218c27c",
+  "level": "G-A2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wann ist das Sprachcafé?",
+  "options": [
+   "jeden Dienstag",
+   "am Wochenende",
+   "jeden Montag",
+   "jeden Tag"
+  ],
+  "answer": "jeden Dienstag",
+  "passage": "t-g-a2-d1ae6039d5",
+  "explanation": {
+   "es": "Todos los martes.",
+   "de": "Jeden Dienstag.",
+   "en": "Every Tuesday."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a2-rc972e333fc1",
+  "level": "G-A2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was kostet der Eintritt?",
+  "options": [
+   "2 Euro",
+   "nichts",
+   "1 Euro",
+   "5 Euro"
+  ],
+  "answer": "nichts",
+  "passage": "t-g-a2-d1ae6039d5",
+  "explanation": {
+   "es": "La entrada es gratis.",
+   "de": "Der Eintritt ist frei.",
+   "en": "Entry is free."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a2-rfc48a014944",
+  "level": "G-A2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was muss man vorher tun?",
+  "options": [
+   "bezahlen",
+   "sich anmelden",
+   "einen Test machen",
+   "nichts"
+  ],
+  "answer": "nichts",
+  "passage": "t-g-a2-d1ae6039d5",
+  "explanation": {
+   "es": "No hace falta inscribirse.",
+   "de": "Keine Anmeldung nötig.",
+   "en": "No registration needed."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a2-r2ef156cca6a",
+  "level": "G-A2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wo trifft man sich im Sommer bei schönem Wetter?",
+  "options": [
+   "im Park",
+   "im Garten hinter dem Haus",
+   "im Café in der Stadt",
+   "in der Schule"
+  ],
+  "answer": "im Garten hinter dem Haus",
+  "passage": "t-g-a2-d1ae6039d5",
+  "explanation": {
+   "es": "En el jardín detrás de la casa.",
+   "de": "Im Garten hinter dem Haus.",
+   "en": "In the garden behind the building."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a2-ra90a479f610",
+  "level": "G-A2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Seit wann ist Jonas in Hamburg?",
+  "options": [
+   "seit drei Wochen",
+   "seit Mai",
+   "seit drei Tagen",
+   "seit drei Monaten"
+  ],
+  "answer": "seit drei Wochen",
+  "passage": "t-g-a2-9f10e345ac",
+  "explanation": {
+   "es": "Desde hace tres semanas.",
+   "de": "Seit drei Wochen.",
+   "en": "For three weeks."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a2-r25676731caa",
+  "level": "G-A2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie fährt Jonas zur Arbeit?",
+  "options": [
+   "mit dem Fahrrad",
+   "mit dem Auto",
+   "zu Fuß",
+   "mit dem Bus"
+  ],
+  "answer": "mit dem Fahrrad",
+  "passage": "t-g-a2-9f10e345ac",
+  "explanation": {
+   "es": "En bicicleta.",
+   "de": "Mit dem Fahrrad.",
+   "en": "By bike."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a2-rd147babacd5",
+  "level": "G-A2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was gefällt Jonas nicht so gut?",
+  "options": [
+   "die Wohnung",
+   "das Wetter",
+   "die Arbeit",
+   "die Kollegen"
+  ],
+  "answer": "das Wetter",
+  "passage": "t-g-a2-9f10e345ac",
+  "explanation": {
+   "es": "El tiempo: llueve mucho.",
+   "de": "Das Wetter.",
+   "en": "The weather."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a2-rc3f43bf8be9",
+  "level": "G-A2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was möchte Jonas mit Carmen machen?",
+  "options": [
+   "arbeiten",
+   "Fahrrad fahren",
+   "eine Wohnung suchen",
+   "eine Schifffahrt machen"
+  ],
+  "answer": "eine Schifffahrt machen",
+  "passage": "t-g-a2-9f10e345ac",
+  "explanation": {
+   "es": "Un paseo en barco.",
+   "de": "Eine Schifffahrt.",
+   "en": "A boat trip."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ }
+]

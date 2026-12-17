@@ -1,0 +1,516 @@
+[
+ {
+  "id": "goe-a1-26e560778676",
+  "level": "G-A1",
+  "kind": "choice",
+  "topic": "Formular",
+  "sentence": "Familien___: Pérez",
+  "answer": "name",
+  "explanation": {
+   "es": "Familienname = apellido.",
+   "de": "Familienname.",
+   "en": "surname."
+  },
+  "translation": {
+   "es": "Apellido: Pérez",
+   "en": "Surname: Pérez"
+  },
+  "options": [
+   "name",
+   "namen",
+   "nahme"
+  ]
+ },
+ {
+  "id": "goe-a1-e57b635ffe84",
+  "level": "G-A1",
+  "kind": "choice",
+  "topic": "Formular",
+  "sentence": "Ich bin ___. Meine Frau heißt Anna.",
+  "answer": "verheiratet",
+  "explanation": {
+   "es": "Tiene esposa: verheiratet.",
+   "de": "Er hat eine Frau: verheiratet.",
+   "en": "He has a wife: married."
+  },
+  "translation": {
+   "es": "Estoy casado. Mi mujer se llama Anna.",
+   "en": "I'm married. My wife is called Anna."
+  },
+  "options": [
+   "verheiratet",
+   "ledig",
+   "geschieden"
+  ]
+ },
+ {
+  "id": "goe-a1-5ec0519d6441",
+  "level": "G-A1",
+  "kind": "choice",
+  "topic": "Alltag",
+  "sentence": "Der Zug nach Berlin fährt von ___ 4.",
+  "answer": "Gleis",
+  "explanation": {
+   "es": "Gleis = andén.",
+   "de": "Gleis.",
+   "en": "platform."
+  },
+  "translation": {
+   "es": "El tren a Berlín sale del andén 4.",
+   "en": "The train to Berlin leaves from platform 4."
+  },
+  "options": [
+   "Gleis",
+   "Bahnhof",
+   "Haltestelle"
+  ]
+ },
+ {
+  "id": "goe-a1-8fba7d9b465f",
+  "level": "G-A1",
+  "kind": "choice",
+  "topic": "Alltag",
+  "sentence": "Die Apotheke ist am Sonntag ___.",
+  "answer": "geschlossen",
+  "explanation": {
+   "es": "geschlossen = cerrado.",
+   "de": "geschlossen.",
+   "en": "closed."
+  },
+  "translation": {
+   "es": "La farmacia está cerrada el domingo.",
+   "en": "The pharmacy is closed on Sunday."
+  },
+  "options": [
+   "geschlossen",
+   "geschließt",
+   "schließen"
+  ]
+ },
+ {
+  "id": "goe-a1-502c4b0b5883",
+  "level": "G-A1",
+  "kind": "choice",
+  "topic": "Alltag",
+  "sentence": "Wo kann ich eine Fahrkarte ___?",
+  "answer": "kaufen",
+  "explanation": {
+   "es": "kaufen = comprar.",
+   "de": "kaufen.",
+   "en": "buy."
+  },
+  "translation": {
+   "es": "¿Dónde puedo comprar un billete?",
+   "en": "Where can I buy a ticket?"
+  },
+  "options": [
+   "kaufen",
+   "verkaufen",
+   "bezahlen an"
+  ]
+ },
+ {
+  "id": "goe-a1-bad1e8f11f59",
+  "level": "G-A1",
+  "kind": "choice",
+  "topic": "Alltag",
+  "sentence": "Entschuldigung, wie spät ___ es?",
+  "answer": "ist",
+  "explanation": {
+   "es": "Wie spät ist es? = ¿Qué hora es?",
+   "de": "Wie spät ist es?",
+   "en": "What time is it?"
+  },
+  "translation": {
+   "es": "Perdón, ¿qué hora es?",
+   "en": "Excuse me, what time is it?"
+  },
+  "options": [
+   "ist",
+   "hat",
+   "macht"
+  ]
+ },
+ {
+  "id": "goe-a1-04475e71782f",
+  "level": "G-A1",
+  "kind": "choice",
+  "topic": "Alltag",
+  "sentence": "Das Büro ist im dritten ___.",
+  "answer": "Stock",
+  "explanation": {
+   "es": "Stock = piso.",
+   "de": "im dritten Stock.",
+   "en": "floor."
+  },
+  "translation": {
+   "es": "La oficina está en el tercer piso.",
+   "en": "The office is on the third floor."
+  },
+  "options": [
+   "Stock",
+   "Stück",
+   "Stuhl"
+  ]
+ },
+ {
+  "id": "goe-a1-b26b0fc0920d",
+  "level": "G-A1",
+  "kind": "choice",
+  "topic": "Nachricht",
+  "sentence": "Kannst du mich heute Abend ___?",
+  "answer": "anrufen",
+  "explanation": {
+   "es": "Con modal: infinitivo junto.",
+   "de": "Modalverb + anrufen.",
+   "en": "Modal + infinitive."
+  },
+  "translation": {
+   "es": "¿Me puedes llamar esta noche?",
+   "en": "Can you call me tonight?"
+  },
+  "options": [
+   "anrufen",
+   "rufen an",
+   "ansagen"
+  ]
+ },
+ {
+  "id": "goe-a1-8e8e2317545c",
+  "level": "G-A1",
+  "kind": "choice",
+  "topic": "Nachricht",
+  "sentence": "Ich komme ___ 15 Minuten.",
+  "answer": "in",
+  "explanation": {
+   "es": "in 15 Minuten = dentro de 15 minutos.",
+   "de": "in 15 Minuten.",
+   "en": "in 15 minutes."
+  },
+  "translation": {
+   "es": "Llego en 15 minutos.",
+   "en": "I'll arrive in 15 minutes."
+  },
+  "options": [
+   "in",
+   "vor",
+   "seit"
+  ]
+ },
+ {
+  "id": "goe-a1-d6425cabfec8",
+  "level": "G-A1",
+  "kind": "choice",
+  "topic": "Nachricht",
+  "sentence": "Vielen Dank ___ die Einladung!",
+  "answer": "für",
+  "explanation": {
+   "es": "danke für.",
+   "de": "Danke für.",
+   "en": "thanks for."
+  },
+  "translation": {
+   "es": "¡Muchas gracias por la invitación!",
+   "en": "Thanks a lot for the invitation!"
+  },
+  "options": [
+   "für",
+   "über",
+   "mit"
+  ]
+ },
+ {
+  "id": "goe-a1-1c9e6efb85b8",
+  "level": "G-A1",
+  "kind": "choice",
+  "topic": "Sprechen",
+  "sentence": "___ heißen Sie?",
+  "answer": "Wie",
+  "explanation": {
+   "es": "Wie heißen Sie?",
+   "de": "Wie heißen Sie?",
+   "en": "What's your name?"
+  },
+  "translation": {
+   "es": "¿Cómo se llama?",
+   "en": "What's your name?"
+  },
+  "options": [
+   "Wie",
+   "Was",
+   "Wer"
+  ]
+ },
+ {
+  "id": "goe-a1-096ab3d14813",
+  "level": "G-A1",
+  "kind": "choice",
+  "topic": "Sprechen",
+  "sentence": "___ kommst du? – Aus Mexiko.",
+  "answer": "Woher",
+  "explanation": {
+   "es": "Woher = de dónde.",
+   "de": "Woher?",
+   "en": "Where from?"
+  },
+  "translation": {
+   "es": "¿De dónde eres? – De México.",
+   "en": "Where are you from? – From Mexico."
+  },
+  "options": [
+   "Woher",
+   "Wohin",
+   "Wo"
+  ]
+ },
+ {
+  "id": "goe-a1-05bbc3c1f194",
+  "level": "G-A1",
+  "kind": "choice",
+  "topic": "Sprechen",
+  "sentence": "Können Sie das bitte ___?",
+  "answer": "wiederholen",
+  "explanation": {
+   "es": "wiederholen = repetir.",
+   "de": "wiederholen.",
+   "en": "repeat."
+  },
+  "translation": {
+   "es": "¿Puede repetirlo, por favor?",
+   "en": "Can you repeat that, please?"
+  },
+  "options": [
+   "wiederholen",
+   "wieder holen",
+   "holen"
+  ]
+ },
+ {
+  "id": "goe-a1-9cfe543bb65e",
+  "level": "G-A1",
+  "kind": "gap",
+  "topic": "Formular",
+  "sentence": "Ich wohne in der Bahnhofstraße 5. Das ist meine ___.",
+  "answer": "Adresse",
+  "explanation": {
+   "es": "Adresse = dirección.",
+   "de": "Adresse.",
+   "en": "address."
+  },
+  "translation": {
+   "es": "Vivo en Bahnhofstraße 5. Es mi dirección.",
+   "en": "I live at Bahnhofstraße 5. That's my address."
+  },
+  "hint": "Adresse"
+ },
+ {
+  "id": "goe-a1-e6bec973f85a",
+  "level": "G-A1",
+  "kind": "gap",
+  "topic": "Alltag",
+  "sentence": "Im Supermarkt bezahlt man an der ___.",
+  "answer": "Kasse",
+  "explanation": {
+   "es": "Kasse = caja.",
+   "de": "Kasse.",
+   "en": "checkout."
+  },
+  "translation": {
+   "es": "En el súper se paga en la caja.",
+   "en": "In the supermarket you pay at the checkout."
+  },
+  "hint": "Kasse"
+ },
+ {
+  "id": "goe-a1-r5c93d11a5c4",
+  "level": "G-A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum kommt Paula nicht zum Kurs?",
+  "options": [
+   "Sie trinkt Kaffee.",
+   "Sie ist krank.",
+   "Sie arbeitet.",
+   "Sie hat Urlaub."
+  ],
+  "answer": "Sie ist krank.",
+  "passage": "t-g-a1-80aeca909d",
+  "explanation": {
+   "es": "Está enferma.",
+   "de": "Sie ist krank.",
+   "en": "She is ill."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a1-r8fbc0bbc0e0",
+  "level": "G-A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was soll Tim machen?",
+  "options": [
+   "die Hausaufgaben schicken",
+   "den Lehrer anrufen",
+   "Paula besuchen",
+   "Kaffee kaufen"
+  ],
+  "answer": "die Hausaufgaben schicken",
+  "passage": "t-g-a1-80aeca909d",
+  "explanation": {
+   "es": "Enviar los deberes.",
+   "de": "Die Hausaufgaben schicken.",
+   "en": "Send the homework."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a1-re2ad5dd73a5",
+  "level": "G-A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wann kommt Paula wieder?",
+  "options": [
+   "heute",
+   "am Freitag",
+   "am Montag",
+   "nächste Woche"
+  ],
+  "answer": "am Freitag",
+  "passage": "t-g-a1-80aeca909d",
+  "explanation": {
+   "es": "El viernes.",
+   "de": "Am Freitag.",
+   "en": "On Friday."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a1-ra296e3fc620",
+  "level": "G-A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was möchte Paula am Freitag nach dem Kurs machen?",
+  "options": [
+   "Kaffee trinken",
+   "einkaufen",
+   "schlafen",
+   "lernen"
+  ],
+  "answer": "Kaffee trinken",
+  "passage": "t-g-a1-80aeca909d",
+  "explanation": {
+   "es": "Tomar un café.",
+   "de": "Kaffee trinken.",
+   "en": "Have a coffee."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a1-r801b55ab450",
+  "level": "G-A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wo gibt es Schuhe?",
+  "options": [
+   "im Erdgeschoss",
+   "im zweiten Stock",
+   "im dritten Stock",
+   "im ersten Stock"
+  ],
+  "answer": "im Erdgeschoss",
+  "passage": "t-g-a1-ce577073e7",
+  "explanation": {
+   "es": "En la planta baja.",
+   "de": "Im Erdgeschoss.",
+   "en": "On the ground floor."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a1-rc8b55cb7b3d",
+  "level": "G-A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Sie möchten Spielzeug kaufen. Wohin gehen Sie?",
+  "options": [
+   "in den ersten Stock",
+   "in den zweiten Stock",
+   "ins Café",
+   "ins Erdgeschoss"
+  ],
+  "answer": "in den zweiten Stock",
+  "passage": "t-g-a1-ce577073e7",
+  "explanation": {
+   "es": "Segundo piso.",
+   "de": "Zweiter Stock.",
+   "en": "Second floor."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a1-r87312a77387",
+  "level": "G-A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist heute billiger?",
+  "options": [
+   "Kaffee",
+   "Schuhe",
+   "Sachen für Kinder",
+   "Damenkleidung"
+  ],
+  "answer": "Sachen für Kinder",
+  "passage": "t-g-a1-ce577073e7",
+  "explanation": {
+   "es": "Todo para niños un 20 % más barato.",
+   "de": "Alles für Kinder.",
+   "en": "Everything for children."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a1-r80cce26ce17",
+  "level": "G-A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wann ist das Kaufhaus am Sonntag geöffnet?",
+  "options": [
+   "von 9 bis 20 Uhr",
+   "von 10 bis 18 Uhr",
+   "nur am Vormittag",
+   "gar nicht"
+  ],
+  "answer": "gar nicht",
+  "passage": "t-g-a1-ce577073e7",
+  "explanation": {
+   "es": "Solo de lunes a sábado.",
+   "de": "Nur Montag bis Samstag.",
+   "en": "Only Monday to Saturday."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ }
+]

@@ -400,12 +400,39 @@
   "learnModules": {
     "title": "Zusatzmodule",
     "subtitle": "Fachwortschatz und eigene Übungen für deinen Beruf oder deine Prüfung. Sie werden zusätzlich zur Plattform gebucht.",
-    "soon": "Bald verfügbar"
+    "soon": "Bald verfügbar",
+    "open": "Öffnen",
+    "back": "Alle Module",
+    "practice": "Übungsrunde",
+    "practiceText": "Fachwortschatz zuordnen, typische Sätze aus dem Berufsalltag und Fachtexte mit Fragen.",
+    "glossary": "Fachwortschatz",
+    "glossaryCount": "{n} Wörter mit Übersetzung",
+    "included": "Im Modul enthalten",
+    "draft": "Entwurf: Monica und Fachleute prüfen die Inhalte noch."
   },
   "learnHub": {
     "grammarTitle": "Grammatik",
     "grammarText": "Alle Themen von A1 bis C2 mit Erklärungen und Beispielen.",
     "modulesTitle": "Module",
     "modulesText": "Medizin, Technik, Recht und Goethe-Vorbereitung."
+  },
+  "goethe": {
+    "choose": "Wähle dein Niveau",
+    "levelCard": "Prüfungstraining {level}",
+    "exam": "So ist die Prüfung aufgebaut",
+    "part": "Teil",
+    "minutes": "Minuten",
+    "timesNote": "Zeiten ungefähr, laut Goethe-Institut. Prüfe vor der Anmeldung die aktuellen Angaben auf goethe.de.",
+    "training": "Training: Lesen und Wortschatz",
+    "trainingText": "Prüfungsnahe Lesetexte mit Fragen, Wortschatz der Prüfungsthemen und typische Strukturen.",
+    "writing": "Schreiben",
+    "writingText": "Schreib zuerst selbst und vergleiche dann mit der Musterlösung.",
+    "points": "Darauf achten",
+    "model": "Musterlösung anzeigen",
+    "speaking": "Sprechen",
+    "speakingText": "Übe laut, am besten mit einem Timer oder mit Monica in einer Stunde.",
+    "phrases": "Nützliche Redemittel",
+    "listening": "Hörtraining kommt bald.",
+    "own": "Eigene Aufgaben im Prüfungsstil, keine Originalaufgaben des Goethe-Instituts."
   }
 }

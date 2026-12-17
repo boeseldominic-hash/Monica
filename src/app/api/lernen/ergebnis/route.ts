@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { checkAccess } from "@/lib/auth";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { poolItem } from "@/lib/exercises/pool";
-import { isCorrect, PERFECT_BONUS, pointsFor } from "@/lib/exercises/types";
+import { isCorrect, moduleOf, PERFECT_BONUS, pointsFor } from "@/lib/exercises/types";
 
 export const dynamic = "force-dynamic";
 
@@ -20,6 +20,8 @@ export async function POST(req: Request) {
   const attempts = results.flatMap((r) => {
     const item = poolItem(r.id);
     if (!item) return [];
+    const need = moduleOf(item.level);
+    if (need !== "portal" && !viewer.modules.includes(need)) return [];
     const correct = isCorrect({ answer: item.answer, alternatives: item.alternatives ?? [] }, r.answer);
     return [{ user_id: viewer.id, exercise_id: item.id, level: item.level, answer: r.answer.slice(0, 300), correct, points: correct ? pointsFor(item.level) : 0 }];
   });

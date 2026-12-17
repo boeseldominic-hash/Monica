@@ -2,9 +2,8 @@ import { NextResponse } from "next/server";
 import { getTranslations } from "next-intl/server";
 import { checkAccess } from "@/lib/auth";
 import { drawRound, localize, poolSize } from "@/lib/exercises/pool";
-import { LEVELS } from "@/lib/exercises/types";
+import { moduleOf, TRACKS, type Track } from "@/lib/exercises/types";
 import { createAdminClient } from "@/lib/supabase/admin";
-import type { Level } from "@/content/grammar";
 
 export const dynamic = "force-dynamic";
 
@@ -13,11 +12,11 @@ type Body = { level?: string; locale?: string; seen?: string[]; size?: number };
 /** Liefert eine Runde aus dem Übungsvorrat. Keine KI, keine Kosten. Gelöste Übungen kommen nicht wieder. */
 export async function POST(req: Request) {
   const body = (await req.json().catch(() => ({}))) as Body;
-  const level = LEVELS.find((l) => l === body.level) as Level | undefined;
+  const level = TRACKS.find((l) => l === body.level) as Track | undefined;
   const locale = (["es", "de", "en"] as const).find((l) => l === body.locale) ?? "es";
   if (!level) return NextResponse.json({ error: "level" }, { status: 400 });
 
-  const { access, viewer } = await checkAccess("portal");
+  const { access, viewer } = await checkAccess(moduleOf(level));
   if (access === "login") return NextResponse.json({ error: "login" }, { status: 401 });
   if (access === "subscribe" || access === "forbidden") return NextResponse.json({ error: "subscribe" }, { status: 403 });
 

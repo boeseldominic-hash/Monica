@@ -400,12 +400,39 @@
   "learnModules": {
     "title": "Add-on modules",
     "subtitle": "Specialist vocabulary and dedicated exercises for your job or exam. Booked on top of the platform.",
-    "soon": "Coming soon"
+    "soon": "Coming soon",
+    "open": "Open",
+    "back": "All modules",
+    "practice": "Practice round",
+    "practiceText": "Match specialist vocabulary, typical workplace sentences and specialist texts with questions.",
+    "glossary": "Specialist vocabulary",
+    "glossaryCount": "{n} words with translations",
+    "included": "Included in the module",
+    "draft": "Draft: Monica and specialists are still reviewing the content."
   },
   "learnHub": {
     "grammarTitle": "Grammar",
     "grammarText": "Every topic from A1 to C2 with explanations and examples.",
     "modulesTitle": "Modules",
     "modulesText": "Medicine, engineering, law and Goethe exam prep."
+  },
+  "goethe": {
+    "choose": "Choose your level",
+    "levelCard": "Exam training {level}",
+    "exam": "How the exam is structured",
+    "part": "Part",
+    "minutes": "Minutes",
+    "timesNote": "Approximate times according to the Goethe-Institut. Check the current details on goethe.de before registering.",
+    "training": "Training: reading and vocabulary",
+    "trainingText": "Exam-style reading texts with questions, vocabulary for exam topics and typical structures.",
+    "writing": "Writing",
+    "writingText": "Write your own answer first, then compare it with the model answer.",
+    "points": "Make sure to",
+    "model": "Show model answer",
+    "speaking": "Speaking",
+    "speakingText": "Practise out loud, ideally with a timer or with Monica in a lesson.",
+    "phrases": "Useful phrases",
+    "listening": "Listening practice coming soon.",
+    "own": "Our own exam-style tasks, not original Goethe-Institut tasks."
   }
 }

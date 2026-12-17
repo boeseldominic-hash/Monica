@@ -10,7 +10,7 @@
   const norm = (s) => s.normalize("NFC").replace(/[.,!?;:¿¡"„“”']/g, "").replace(/\s+/g, " ").trim().toLowerCase();
   const ok = (ex, g) => [ex.answer, ...ex.alternatives].some((a) => norm(a) === norm(g));
   const LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"];
-  const pts = (l) => 10 + LEVELS.indexOf(l) * 2;
+  const pts = (l) => (LEVELS.includes(l) ? 10 + LEVELS.indexOf(l) * 2 : l.startsWith("G-") ? 12 + LEVELS.indexOf(l.slice(2)) * 2 : 16);
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
   const h = (html) => { const d = document.createElement("div"); d.innerHTML = html.trim(); return d.firstChild; };
 

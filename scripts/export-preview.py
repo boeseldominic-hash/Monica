@@ -12,7 +12,9 @@ LOCALES = ["es", "de", "en"]
 content = pathlib.Path(__file__).parent.parent / "src/content"
 SLUGS = [s for f in ("grammar.ts", "grammar-extra.ts") for s in re.findall(r'^    slug: "([^"]+)"', (content / f).read_text(), flags=re.M)]
 LEVELS = ["a1", "a2", "b1", "b2", "c1", "c2"]
-LEARN = ["lernen", "lernen/archiv", "lernen/module"] + [f"lernen/ueben/{l}" for l in LEVELS]
+MODULE_PAGES = {"lernen/module/medizin": "med", "lernen/module/technik": "tech", "lernen/module/recht": "jur"}
+MODULE_PAGES.update({f"lernen/module/goethe/{l}": f"g-{l}" for l in LEVELS})
+LEARN = ["lernen", "lernen/archiv", "lernen/module", "lernen/module/goethe"] + list(MODULE_PAGES) + [f"lernen/ueben/{l}" for l in LEVELS]
 PAGES = ["", "grammatik", "datenschutz", "agb"] + [f"grammatik/{s}" for s in SLUGS] + LEARN
 MESSAGES = {l: json.loads((pathlib.Path(__file__).parent.parent / f"src/messages/{l}.json").read_text())["learn"] for l in LOCALES}
 LEARN_JS = (pathlib.Path(__file__).parent / "preview-learn.js").read_text()
@@ -92,6 +94,8 @@ for loc in LOCALES:
             data = {"t": MESSAGES[loc], "links": {"dash": fname(loc, "lernen"), "archive": fname(loc, "lernen/archiv")}}
             if page.startswith("lernen/ueben/"):
                 data["rounds"] = round_items(page.rsplit("/", 1)[1], loc)
+            elif page in MODULE_PAGES:
+                data["rounds"] = round_items(MODULE_PAGES[page], loc)
             script += "<script>window.LEARN=%s;</script><script>%s</script>" % (json.dumps(data, ensure_ascii=False).replace("</", "<\\/"), LEARN_JS)
         if page.startswith("grammatik"):
             script += "<script>%s</script>" % GRAMMAR_JS

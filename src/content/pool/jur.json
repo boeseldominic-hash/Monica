@@ -1,0 +1,1231 @@
+[
+ {
+  "id": "jur-cd5007d982b7",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Vertrag",
+  "sentence": "Der Vertrag tritt am 1. Januar in ___.",
+  "answer": "Kraft",
+  "explanation": {
+   "es": "in Kraft treten = entrar en vigor.",
+   "de": "in Kraft treten.",
+   "en": "in Kraft treten = come into force."
+  },
+  "translation": {
+   "es": "El contrato entra en vigor el 1 de enero.",
+   "en": "The contract comes into force on 1 January."
+  },
+  "options": [
+   "Kraft",
+   "Wirkung",
+   "Geltung"
+  ]
+ },
+ {
+  "id": "jur-b106ce4d4aa7",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Vertrag",
+  "sentence": "Beide Parteien müssen den Vertrag ___.",
+  "answer": "unterschreiben",
+  "explanation": {
+   "es": "unterschreiben = firmar.",
+   "de": "unterschreiben.",
+   "en": "unterschreiben = sign."
+  },
+  "translation": {
+   "es": "Ambas partes deben firmar el contrato.",
+   "en": "Both parties must sign the contract."
+  },
+  "options": [
+   "unterschreiben",
+   "unterstreichen",
+   "unterscheiden"
+  ]
+ },
+ {
+  "id": "jur-88204f833c46",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Vertrag",
+  "sentence": "Diese Klausel ist ___ und gilt nicht.",
+  "answer": "unwirksam",
+  "explanation": {
+   "es": "unwirksam = nula.",
+   "de": "unwirksam = gilt rechtlich nicht.",
+   "en": "unwirksam = invalid."
+  },
+  "translation": {
+   "es": "Esta cláusula es nula y no se aplica.",
+   "en": "This clause is invalid and does not apply."
+  },
+  "options": [
+   "unwirksam",
+   "unwichtig",
+   "unsicher"
+  ]
+ },
+ {
+  "id": "jur-445d50883a40",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Vertrag",
+  "sentence": "Der Vertrag kann mit einer Frist von drei Monaten ___ werden.",
+  "answer": "gekündigt",
+  "explanation": {
+   "es": "Pasiva: gekündigt werden.",
+   "de": "Passiv: gekündigt werden.",
+   "en": "Passive: be terminated."
+  },
+  "translation": {
+   "es": "El contrato puede rescindirse con tres meses de preaviso.",
+   "en": "The contract can be terminated with three months' notice."
+  },
+  "options": [
+   "gekündigt",
+   "gekündet",
+   "kündigt"
+  ]
+ },
+ {
+  "id": "jur-7ec0bb137e01",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Vertrag",
+  "sentence": "Der Verkäufer ___ für Mängel der Ware.",
+  "answer": "haftet",
+  "explanation": {
+   "es": "haften für = responder de.",
+   "de": "haften für.",
+   "en": "haften für = be liable for."
+  },
+  "translation": {
+   "es": "El vendedor responde de los defectos de la mercancía.",
+   "en": "The seller is liable for defects in the goods."
+  },
+  "options": [
+   "haftet",
+   "heftet",
+   "hält"
+  ]
+ },
+ {
+  "id": "jur-1e7ed79fbf26",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Vertrag",
+  "sentence": "Die Kündigung muss ___ erfolgen.",
+  "answer": "schriftlich",
+  "explanation": {
+   "es": "schriftlich = por escrito.",
+   "de": "schriftlich = in Schriftform.",
+   "en": "schriftlich = in writing."
+  },
+  "translation": {
+   "es": "La rescisión debe hacerse por escrito.",
+   "en": "Notice must be given in writing."
+  },
+  "options": [
+   "schriftlich",
+   "geschrieben",
+   "schriftlicher"
+  ]
+ },
+ {
+  "id": "jur-a9dd87d8615d",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Vertrag",
+  "sentence": "Ich ___ Ihnen hiermit fristgerecht.",
+  "answer": "kündige",
+  "explanation": {
+   "es": "ich kündige = rescindo/me despido.",
+   "de": "ich kündige.",
+   "en": "ich kündige = I hereby give notice."
+  },
+  "translation": {
+   "es": "Por la presente rescindo dentro del plazo.",
+   "en": "I hereby give notice within the deadline."
+  },
+  "options": [
+   "kündige",
+   "kündigen",
+   "künde"
+  ]
+ },
+ {
+  "id": "jur-02054a38a2b8",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Vertrag",
+  "sentence": "Der Käufer hat Anspruch ___ Schadensersatz.",
+  "answer": "auf",
+  "explanation": {
+   "es": "Anspruch auf = derecho a.",
+   "de": "Anspruch auf etwas haben.",
+   "en": "Anspruch auf = entitlement to."
+  },
+  "translation": {
+   "es": "El comprador tiene derecho a indemnización.",
+   "en": "The buyer is entitled to compensation."
+  },
+  "options": [
+   "auf",
+   "an",
+   "für"
+  ]
+ },
+ {
+  "id": "jur-31564fee20f4",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Gericht",
+  "sentence": "Die Firma hat ___ ihren Lieferanten geklagt.",
+  "answer": "gegen",
+  "explanation": {
+   "es": "klagen gegen = demandar a.",
+   "de": "klagen gegen.",
+   "en": "sue against."
+  },
+  "translation": {
+   "es": "La empresa demandó a su proveedor.",
+   "en": "The company sued its supplier."
+  },
+  "options": [
+   "gegen",
+   "über",
+   "an"
+  ]
+ },
+ {
+  "id": "jur-7fc864a8a050",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Gericht",
+  "sentence": "Das Urteil ist noch nicht ___.",
+  "answer": "rechtskräftig",
+  "explanation": {
+   "es": "rechtskräftig = firme.",
+   "de": "rechtskräftig = endgültig.",
+   "en": "rechtskräftig = final."
+  },
+  "translation": {
+   "es": "La sentencia aún no es firme.",
+   "en": "The judgment is not yet final."
+  },
+  "options": [
+   "rechtskräftig",
+   "rechtzeitig",
+   "rechtlich"
+  ]
+ },
+ {
+  "id": "jur-e028d9ab0feb",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Gericht",
+  "sentence": "Der Angeklagte wurde ___ freigesprochen.",
+  "answer": "mangels Beweisen",
+  "explanation": {
+   "es": "mangels Beweisen = por falta de pruebas.",
+   "de": "mangels = weil es fehlt.",
+   "en": "for lack of evidence."
+  },
+  "translation": {
+   "es": "El acusado fue absuelto por falta de pruebas.",
+   "en": "The accused was acquitted for lack of evidence."
+  },
+  "options": [
+   "mangels Beweisen",
+   "wegen Beweisen",
+   "trotz Beweise"
+  ]
+ },
+ {
+  "id": "jur-3ead1b19dbc0",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Gericht",
+  "sentence": "Gegen das Urteil kann man ___ einlegen.",
+  "answer": "Berufung",
+  "explanation": {
+   "es": "Berufung einlegen = apelar.",
+   "de": "Berufung einlegen.",
+   "en": "file an appeal."
+  },
+  "translation": {
+   "es": "Contra la sentencia se puede apelar.",
+   "en": "One can appeal against the judgment."
+  },
+  "options": [
+   "Berufung",
+   "Beruf",
+   "Berufen"
+  ]
+ },
+ {
+  "id": "jur-71ab76bf0f2e",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Gericht",
+  "sentence": "Der Zeuge ___ unter Eid aus.",
+  "answer": "sagt",
+  "explanation": {
+   "es": "aussagen = declarar.",
+   "de": "aussagen.",
+   "en": "testify."
+  },
+  "translation": {
+   "es": "El testigo declara bajo juramento.",
+   "en": "The witness testifies under oath."
+  },
+  "options": [
+   "sagt",
+   "spricht",
+   "redet"
+  ]
+ },
+ {
+  "id": "jur-0684b2994006",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Gericht",
+  "sentence": "Er wurde zu einer Geldstrafe ___.",
+  "answer": "verurteilt",
+  "explanation": {
+   "es": "verurteilen zu = condenar a.",
+   "de": "verurteilen zu.",
+   "en": "sentenced to."
+  },
+  "translation": {
+   "es": "Fue condenado a una multa.",
+   "en": "He was sentenced to a fine."
+  },
+  "options": [
+   "verurteilt",
+   "beurteilt",
+   "geurteilt"
+  ]
+ },
+ {
+  "id": "jur-6bea04a12741",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Gericht",
+  "sentence": "Die Strafe wurde zur ___ ausgesetzt.",
+  "answer": "Bewährung",
+  "explanation": {
+   "es": "zur Bewährung = condicional.",
+   "de": "Strafe zur Bewährung.",
+   "en": "suspended sentence."
+  },
+  "translation": {
+   "es": "La pena quedó en suspenso (libertad condicional).",
+   "en": "The sentence was suspended on probation."
+  },
+  "options": [
+   "Bewährung",
+   "Bewahrung",
+   "Bewerbung"
+  ]
+ },
+ {
+  "id": "jur-3e4366e220c8",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Gericht",
+  "sentence": "Welches Gericht ist für den Fall ___?",
+  "answer": "zuständig",
+  "explanation": {
+   "es": "zuständig = competente.",
+   "de": "zuständig = verantwortlich.",
+   "en": "zuständig = competent."
+  },
+  "translation": {
+   "es": "¿Qué tribunal es competente para el caso?",
+   "en": "Which court has jurisdiction over the case?"
+  },
+  "options": [
+   "zuständig",
+   "ständig",
+   "anständig"
+  ]
+ },
+ {
+  "id": "jur-af2b5e9129ed",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Behörde",
+  "sentence": "Ich möchte eine Aufenthaltserlaubnis ___.",
+  "answer": "beantragen",
+  "explanation": {
+   "es": "beantragen = solicitar.",
+   "de": "beantragen.",
+   "en": "apply for."
+  },
+  "translation": {
+   "es": "Quiero solicitar un permiso de residencia.",
+   "en": "I'd like to apply for a residence permit."
+  },
+  "options": [
+   "beantragen",
+   "antragen",
+   "vertragen"
+  ]
+ },
+ {
+  "id": "jur-275510251327",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Behörde",
+  "sentence": "Gegen den Bescheid können Sie innerhalb eines Monats ___ einlegen.",
+  "answer": "Widerspruch",
+  "explanation": {
+   "es": "Widerspruch einlegen = interponer recurso.",
+   "de": "Widerspruch einlegen.",
+   "en": "lodge an objection."
+  },
+  "translation": {
+   "es": "Contra la resolución puede recurrir en el plazo de un mes.",
+   "en": "You can lodge an objection within a month."
+  },
+  "options": [
+   "Widerspruch",
+   "Widerstand",
+   "Wiederholung"
+  ]
+ },
+ {
+  "id": "jur-80c18667acca",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Behörde",
+  "sentence": "Bitte legen Sie eine ___ Kopie Ihres Diploms vor.",
+  "answer": "beglaubigte",
+  "explanation": {
+   "es": "beglaubigt = compulsada.",
+   "de": "beglaubigte Kopie.",
+   "en": "certified copy."
+  },
+  "translation": {
+   "es": "Presente una copia compulsada de su título.",
+   "en": "Please submit a certified copy of your diploma."
+  },
+  "options": [
+   "beglaubigte",
+   "geglaubte",
+   "geglaubigte"
+  ]
+ },
+ {
+  "id": "jur-55aef71e8454",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Behörde",
+  "sentence": "Die Frist ___ am 30. Juni ab.",
+  "answer": "läuft",
+  "explanation": {
+   "es": "ablaufen = vencer.",
+   "de": "Die Frist läuft ab.",
+   "en": "expire."
+  },
+  "translation": {
+   "es": "El plazo vence el 30 de junio.",
+   "en": "The deadline expires on 30 June."
+  },
+  "options": [
+   "läuft",
+   "geht",
+   "fällt"
+  ]
+ },
+ {
+  "id": "jur-3b22d5eac38f",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Behörde",
+  "sentence": "Für die Einbürgerung muss man einen Test ___.",
+  "answer": "bestehen",
+  "explanation": {
+   "es": "bestehen = aprobar.",
+   "de": "einen Test bestehen.",
+   "en": "pass."
+  },
+  "translation": {
+   "es": "Para naturalizarse hay que aprobar un examen.",
+   "en": "You must pass a test for naturalisation."
+  },
+  "options": [
+   "bestehen",
+   "stehen",
+   "verstehen"
+  ]
+ },
+ {
+  "id": "jur-1db5cfa0e65b",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Behörde",
+  "sentence": "Ohne Ihre ___ dürfen wir die Daten nicht speichern.",
+  "answer": "Einwilligung",
+  "explanation": {
+   "es": "Einwilligung = consentimiento.",
+   "de": "Einwilligung = Zustimmung.",
+   "en": "consent."
+  },
+  "translation": {
+   "es": "Sin su consentimiento no podemos guardar los datos.",
+   "en": "Without your consent we may not store the data."
+  },
+  "options": [
+   "Einwilligung",
+   "Einwanderung",
+   "Einweisung"
+  ]
+ },
+ {
+  "id": "jur-1123d169efda",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Arbeitsrecht",
+  "sentence": "Während der Probezeit kann man mit zwei Wochen Frist ___.",
+  "answer": "kündigen",
+  "explanation": {
+   "es": "Infinitivo tras modal.",
+   "de": "Infinitiv nach Modalverb.",
+   "en": "Infinitive after modal."
+  },
+  "translation": {
+   "es": "En el periodo de prueba se puede rescindir con dos semanas.",
+   "en": "During probation notice can be given with two weeks' notice."
+  },
+  "options": [
+   "kündigen",
+   "kündigt",
+   "kündig"
+  ]
+ },
+ {
+  "id": "jur-e1a625a82f27",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Arbeitsrecht",
+  "sentence": "Der Mitarbeiter hat eine ___ bekommen, weil er oft zu spät kam.",
+  "answer": "Abmahnung",
+  "explanation": {
+   "es": "Abmahnung = amonestación.",
+   "de": "Abmahnung.",
+   "en": "formal warning."
+  },
+  "translation": {
+   "es": "El empleado recibió una amonestación por llegar tarde a menudo.",
+   "en": "The employee got a formal warning for being late often."
+  },
+  "options": [
+   "Abmahnung",
+   "Mahnung ab",
+   "Anmahnung"
+  ]
+ },
+ {
+  "id": "jur-f54a674b7e92",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Arbeitsrecht",
+  "sentence": "Laut Vertrag ___ ihm 30 Urlaubstage zu.",
+  "answer": "stehen",
+  "explanation": {
+   "es": "zustehen = corresponder.",
+   "de": "jemandem steht etwas zu.",
+   "en": "be entitled to."
+  },
+  "translation": {
+   "es": "Según el contrato le corresponden 30 días de vacaciones.",
+   "en": "Under the contract he is entitled to 30 days' leave."
+  },
+  "options": [
+   "stehen",
+   "gehören",
+   "sind"
+  ]
+ },
+ {
+  "id": "jur-08a091504d3b",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Mietrecht",
+  "sentence": "Der Vermieter muss die ___ nach dem Auszug zurückzahlen.",
+  "answer": "Kaution",
+  "explanation": {
+   "es": "Kaution = fianza.",
+   "de": "Kaution.",
+   "en": "deposit."
+  },
+  "translation": {
+   "es": "El arrendador debe devolver la fianza tras la mudanza.",
+   "en": "The landlord must return the deposit after moving out."
+  },
+  "options": [
+   "Kaution",
+   "Kation",
+   "Kollektion"
+  ]
+ },
+ {
+  "id": "jur-0f98562d7394",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Mietrecht",
+  "sentence": "Die Miete darf nur in bestimmten Grenzen ___ werden.",
+  "answer": "erhöht",
+  "explanation": {
+   "es": "erhöhen = subir.",
+   "de": "erhöhen.",
+   "en": "increase."
+  },
+  "translation": {
+   "es": "El alquiler solo puede subirse dentro de ciertos límites.",
+   "en": "The rent may only be increased within certain limits."
+  },
+  "options": [
+   "erhöht",
+   "erhoben",
+   "erhält"
+  ]
+ },
+ {
+  "id": "jur-89aa2aacaa13",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Mietrecht",
+  "sentence": "Der Mieter ist für Schäden ___, die er verursacht hat.",
+  "answer": "verantwortlich",
+  "explanation": {
+   "es": "verantwortlich für = responsable de.",
+   "de": "verantwortlich für.",
+   "en": "responsible for."
+  },
+  "translation": {
+   "es": "El inquilino es responsable de los daños que causó.",
+   "en": "The tenant is responsible for damage he caused."
+  },
+  "options": [
+   "verantwortlich",
+   "verantwortet",
+   "antwortlich"
+  ]
+ },
+ {
+  "id": "jur-b1f36e204565",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Familienrecht",
+  "sentence": "Nach der Scheidung haben beide das gemeinsame ___.",
+  "answer": "Sorgerecht",
+  "explanation": {
+   "es": "Sorgerecht = custodia.",
+   "de": "das Sorgerecht.",
+   "en": "custody."
+  },
+  "translation": {
+   "es": "Tras el divorcio ambos tienen la custodia compartida.",
+   "en": "After the divorce both share custody."
+  },
+  "options": [
+   "Sorgerecht",
+   "Sorgenrecht",
+   "Sorgerechte"
+  ]
+ },
+ {
+  "id": "jur-0ec8bb379ddf",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Familienrecht",
+  "sentence": "Im Testament hat sie ihre Tochter als Erbin ___.",
+  "answer": "eingesetzt",
+  "explanation": {
+   "es": "als Erbin einsetzen = nombrar heredera.",
+   "de": "als Erbin einsetzen.",
+   "en": "appoint as heir."
+  },
+  "translation": {
+   "es": "En el testamento nombró heredera a su hija.",
+   "en": "In her will she named her daughter as heir."
+  },
+  "options": [
+   "eingesetzt",
+   "eingesetzen",
+   "angesetzt"
+  ]
+ },
+ {
+  "id": "jur-4a099f3c58d7",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Fachsprache",
+  "sentence": "Gemäß ___ 433 BGB ist der Verkäufer verpflichtet, die Sache zu übergeben.",
+  "answer": "Paragraf",
+  "explanation": {
+   "es": "gemäß Paragraf = según el artículo.",
+   "de": "gemäß § 433.",
+   "en": "under section 433."
+  },
+  "translation": {
+   "es": "Según el § 433 BGB, el vendedor debe entregar la cosa.",
+   "en": "Under section 433 BGB the seller must hand over the item."
+  },
+  "options": [
+   "Paragraf",
+   "Paragrafen",
+   "Paragrafs"
+  ]
+ },
+ {
+  "id": "jur-d34d6114fa19",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Fachsprache",
+  "sentence": "Der Antrag wurde ___ der fehlenden Unterlagen abgelehnt.",
+  "answer": "aufgrund",
+  "explanation": {
+   "es": "aufgrund + genitivo = debido a.",
+   "de": "aufgrund + Genitiv.",
+   "en": "due to."
+  },
+  "translation": {
+   "es": "La solicitud fue rechazada por falta de documentos.",
+   "en": "The application was rejected due to missing documents."
+  },
+  "options": [
+   "aufgrund",
+   "auf Grund von",
+   "durch"
+  ]
+ },
+ {
+  "id": "jur-a8827ea48aaf",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Fachsprache",
+  "sentence": "___ der Vereinbarung zahlt der Kunde in drei Raten.",
+  "answer": "Laut",
+  "explanation": {
+   "es": "laut = según.",
+   "de": "laut = nach Angabe von.",
+   "en": "according to."
+  },
+  "translation": {
+   "es": "Según el acuerdo, el cliente paga en tres plazos.",
+   "en": "According to the agreement, the customer pays in three instalments."
+  },
+  "options": [
+   "Laut",
+   "Lauter",
+   "Laute"
+  ]
+ },
+ {
+  "id": "jur-cecb9a2d1597",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Fachsprache",
+  "sentence": "Die Entscheidung ist ___ Gesetz nicht zulässig.",
+  "answer": "nach",
+  "explanation": {
+   "es": "nach dem Gesetz = según la ley.",
+   "de": "nach Gesetz.",
+   "en": "under the law."
+  },
+  "translation": {
+   "es": "La decisión no es admisible según la ley.",
+   "en": "The decision is not permitted under the law."
+  },
+  "options": [
+   "nach",
+   "zu",
+   "über"
+  ]
+ },
+ {
+  "id": "jur-ee9e5aeb90c3",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Fachsprache",
+  "sentence": "Hiermit erteile ich Herrn Pérez ___, mich zu vertreten.",
+  "answer": "Vollmacht",
+  "explanation": {
+   "es": "Vollmacht erteilen = otorgar poder.",
+   "de": "Vollmacht erteilen.",
+   "en": "grant power of attorney."
+  },
+  "translation": {
+   "es": "Otorgo poder al señor Pérez para representarme.",
+   "en": "I hereby authorise Mr Pérez to represent me."
+  },
+  "options": [
+   "Vollmacht",
+   "Vollzug",
+   "Vorschrift"
+  ]
+ },
+ {
+  "id": "jur-9598d72efc70",
+  "level": "JUR",
+  "kind": "gap",
+  "topic": "Gericht",
+  "sentence": "Der ___ verteidigt den Angeklagten vor Gericht.",
+  "answer": "Anwalt",
+  "explanation": {
+   "es": "El abogado defiende al acusado.",
+   "de": "Der Anwalt verteidigt.",
+   "en": "The lawyer defends."
+  },
+  "translation": {
+   "es": "El abogado defiende al acusado ante el tribunal.",
+   "en": "The lawyer defends the accused in court."
+  },
+  "hint": "Anwalt",
+  "alternatives": [
+   "Rechtsanwalt"
+  ]
+ },
+ {
+  "id": "jur-0fdfacaaa245",
+  "level": "JUR",
+  "kind": "gap",
+  "topic": "Vertrag",
+  "sentence": "Ohne ___ ist der Vertrag nicht gültig.",
+  "answer": "Unterschrift",
+  "explanation": {
+   "es": "la firma.",
+   "de": "die Unterschrift.",
+   "en": "signature."
+  },
+  "translation": {
+   "es": "Sin firma el contrato no es válido.",
+   "en": "Without a signature the contract is not valid."
+  },
+  "hint": "Unterschrift"
+ },
+ {
+  "id": "jur-4081c8f0879e",
+  "level": "JUR",
+  "kind": "gap",
+  "topic": "Behörde",
+  "sentence": "Bitte halten Sie die ___ von zwei Wochen ein.",
+  "answer": "Frist",
+  "explanation": {
+   "es": "el plazo.",
+   "de": "die Frist einhalten.",
+   "en": "the deadline."
+  },
+  "translation": {
+   "es": "Respete el plazo de dos semanas.",
+   "en": "Please meet the two-week deadline."
+  },
+  "hint": "Frist"
+ },
+ {
+  "id": "jur-080d6ffc03f7",
+  "level": "JUR",
+  "kind": "gap",
+  "topic": "Mietrecht",
+  "sentence": "Der ___ zahlt jeden Monat 800 Euro Miete.",
+  "answer": "Mieter",
+  "explanation": {
+   "es": "el inquilino.",
+   "de": "der Mieter.",
+   "en": "the tenant."
+  },
+  "translation": {
+   "es": "El inquilino paga 800 euros de alquiler al mes.",
+   "en": "The tenant pays 800 euros rent each month."
+  },
+  "hint": "Mieter"
+ },
+ {
+  "id": "jur-rb1f8f8ca600",
+  "level": "JUR",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie hoch ist die Kaution?",
+  "options": [
+   "2.250 Euro",
+   "180 Euro",
+   "930 Euro",
+   "750 Euro"
+  ],
+  "answer": "2.250 Euro",
+  "passage": "t-jur-0a95be6636",
+  "explanation": {
+   "es": "Tres alquileres en frío: 3 × 750.",
+   "de": "Drei Kaltmieten = 2.250 Euro.",
+   "en": "Three months' base rent = 2,250 euros."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "jur-r76bb233c6fd",
+  "level": "JUR",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Mit welcher Frist kann Lucía kündigen?",
+  "options": [
+   "einem Jahr",
+   "zwei Wochen",
+   "drei Monaten",
+   "einem Monat"
+  ],
+  "answer": "drei Monaten",
+  "passage": "t-jur-0a95be6636",
+  "explanation": {
+   "es": "Tres meses.",
+   "de": "Drei Monate.",
+   "en": "Three months."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "jur-r5418d792dc1",
+  "level": "JUR",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was sagt die Freundin über die Klausel zum Streichen?",
+  "options": [
+   "Sie ist verboten und strafbar.",
+   "Sie ist ganz normal.",
+   "Sie ist oft unwirksam.",
+   "Sie gilt nur für Haustiere."
+  ],
+  "answer": "Sie ist oft unwirksam.",
+  "passage": "t-jur-0a95be6636",
+  "explanation": {
+   "es": "Suele ser nula.",
+   "de": "Solche Klauseln sind oft unwirksam.",
+   "en": "Such clauses are often invalid."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "jur-rf1c5f4a89c9",
+  "level": "JUR",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was gilt für Haustiere?",
+  "options": [
+   "Sie sind verboten.",
+   "Sie sind mit Zustimmung des Vermieters erlaubt.",
+   "Sie sind ohne Frage erlaubt.",
+   "Sie kosten extra Kaution."
+  ],
+  "answer": "Sie sind mit Zustimmung des Vermieters erlaubt.",
+  "passage": "t-jur-0a95be6636",
+  "explanation": {
+   "es": "Con permiso previo del arrendador.",
+   "de": "Erlaubt, wenn der Vermieter zustimmt.",
+   "en": "Allowed with the landlord's consent."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "jur-r3f61edd2347",
+  "level": "JUR",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum wurde der Antrag abgelehnt?",
+  "options": [
+   "Er hat keine Arbeit.",
+   "Sein Pass war abgelaufen.",
+   "Er hat die Frist verpasst.",
+   "Der Nachweis über die Krankenversicherung fehlte."
+  ],
+  "answer": "Der Nachweis über die Krankenversicherung fehlte.",
+  "passage": "t-jur-5eace28e09",
+  "explanation": {
+   "es": "Faltaba el justificante del seguro médico.",
+   "de": "Der Versicherungsnachweis fehlte.",
+   "en": "The insurance proof was missing."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "jur-r066402ed805",
+  "level": "JUR",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie lange hat er Zeit für einen Widerspruch?",
+  "options": [
+   "drei Monate",
+   "eine Woche",
+   "einen Monat",
+   "zwei Wochen"
+  ],
+  "answer": "einen Monat",
+  "passage": "t-jur-5eace28e09",
+  "explanation": {
+   "es": "Un mes.",
+   "de": "Innerhalb eines Monats.",
+   "en": "One month."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "jur-r4d91a6414cc",
+  "level": "JUR",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was rät die Beratungsstelle?",
+  "options": [
+   "Deutschland zu verlassen",
+   "einen Anwalt zu bezahlen",
+   "einen neuen Antrag in einem Jahr",
+   "Widerspruch mit der Bescheinigung einzulegen"
+  ],
+  "answer": "Widerspruch mit der Bescheinigung einzulegen",
+  "passage": "t-jur-5eace28e09",
+  "explanation": {
+   "es": "Recurrir y adjuntar el certificado.",
+   "de": "Widerspruch einlegen, Bescheinigung beilegen.",
+   "en": "Object and attach the certificate."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "jur-r1de5c54d378",
+  "level": "JUR",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum darf er bis zur Entscheidung bleiben?",
+  "options": [
+   "weil er verheiratet ist",
+   "weil er arbeitet",
+   "weil er Deutsch spricht",
+   "weil er den Antrag rechtzeitig gestellt hat"
+  ],
+  "answer": "weil er den Antrag rechtzeitig gestellt hat",
+  "passage": "t-jur-5eace28e09",
+  "explanation": {
+   "es": "Porque solicitó a tiempo.",
+   "de": "Weil er den Antrag rechtzeitig gestellt hatte.",
+   "en": "Because he applied in time."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "jur-r7c10f179386",
+  "level": "JUR",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie lange darf die Probezeit höchstens dauern?",
+  "options": [
+   "ein Jahr",
+   "drei Monate",
+   "zwei Wochen",
+   "sechs Monate"
+  ],
+  "answer": "sechs Monate",
+  "passage": "t-jur-80eb32dd1e",
+  "explanation": {
+   "es": "Como máximo seis meses.",
+   "de": "Höchstens sechs Monate.",
+   "en": "At most six months."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "jur-r42b3b3915a8",
+  "level": "JUR",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was gilt für die Kündigung in der Probezeit?",
+  "options": [
+   "Sie geht nur per E-Mail.",
+   "Sie ist verboten.",
+   "Die Frist beträgt zwei Wochen.",
+   "Man muss einen Grund nennen."
+  ],
+  "answer": "Die Frist beträgt zwei Wochen.",
+  "passage": "t-jur-80eb32dd1e",
+  "explanation": {
+   "es": "Plazo de dos semanas, sin motivo.",
+   "de": "Zwei Wochen Frist, ohne Grund.",
+   "en": "Two weeks' notice, no reason needed."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "jur-r96c0d88c1df",
+  "level": "JUR",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "In welcher Form muss eine Kündigung erfolgen?",
+  "options": [
+   "schriftlich mit Unterschrift",
+   "per Nachricht",
+   "per E-Mail",
+   "mündlich"
+  ],
+  "answer": "schriftlich mit Unterschrift",
+  "passage": "t-jur-80eb32dd1e",
+  "explanation": {
+   "es": "Por escrito en papel y firmada.",
+   "de": "Schriftlich auf Papier mit Unterschrift.",
+   "en": "In writing on paper, signed."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "jur-r5c5a993cc92",
+  "level": "JUR",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Bis wann kann man gegen eine Kündigung klagen?",
+  "options": [
+   "innerhalb von drei Wochen",
+   "innerhalb von drei Monaten",
+   "jederzeit",
+   "innerhalb von drei Tagen"
+  ],
+  "answer": "innerhalb von drei Wochen",
+  "passage": "t-jur-80eb32dd1e",
+  "explanation": {
+   "es": "En tres semanas.",
+   "de": "Innerhalb von drei Wochen.",
+   "en": "Within three weeks."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "jur-re18c1a0e07e",
+  "level": "JUR",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was verlangt die Klägerin?",
+  "options": [
+   "4.000 Euro Schadensersatz",
+   "eine Strafe für den Beklagten",
+   "ein neues Auto",
+   "eine Entschuldigung"
+  ],
+  "answer": "4.000 Euro Schadensersatz",
+  "passage": "t-jur-fdec71bddf",
+  "explanation": {
+   "es": "4.000 euros de indemnización.",
+   "de": "4.000 Euro Schadensersatz.",
+   "en": "4,000 euros in damages."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "jur-rb4584a91175",
+  "level": "JUR",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was sagt der Zeuge?",
+  "options": [
+   "Er hat das Rotlicht deutlich gesehen.",
+   "Er hat nichts gesehen.",
+   "Die Klägerin fuhr zu schnell.",
+   "Die Ampel war gelb."
+  ],
+  "answer": "Er hat das Rotlicht deutlich gesehen.",
+  "passage": "t-jur-fdec71bddf",
+  "explanation": {
+   "es": "Vio claramente el rojo.",
+   "de": "Er hat das Rotlicht gesehen.",
+   "en": "He clearly saw the red light."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "jur-r89b89082816",
+  "level": "JUR",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welchen weiteren Beweis gibt es?",
+  "options": [
+   "ein Gutachten",
+   "einen Brief der Polizei",
+   "ein Foto der Klägerin",
+   "ein Video einer Verkehrskamera"
+  ],
+  "answer": "ein Video einer Verkehrskamera",
+  "passage": "t-jur-fdec71bddf",
+  "explanation": {
+   "es": "Un vídeo de una cámara de tráfico.",
+   "de": "Ein Video der Verkehrskamera.",
+   "en": "A traffic camera video."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "jur-r8ae9ba8bb35",
+  "level": "JUR",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was schlägt die Richterin vor?",
+  "options": [
+   "einen Vergleich über 3.200 Euro",
+   "eine neue Verhandlung",
+   "eine Gefängnisstrafe",
+   "ein Urteil gegen die Klägerin"
+  ],
+  "answer": "einen Vergleich über 3.200 Euro",
+  "passage": "t-jur-fdec71bddf",
+  "explanation": {
+   "es": "Un acuerdo de 3.200 euros.",
+   "de": "Einen Vergleich: 3.200 Euro.",
+   "en": "A settlement of 3,200 euros."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ }
+]

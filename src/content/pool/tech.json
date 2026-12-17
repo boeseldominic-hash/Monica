@@ -1,0 +1,1334 @@
+[
+ {
+  "id": "tech-127d9a459074",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Konstruktion",
+  "sentence": "Das Bauteil wird aus Edelstahl ___.",
+  "answer": "gefertigt",
+  "explanation": {
+   "es": "fertigen = fabricar.",
+   "de": "fertigen = herstellen.",
+   "en": "fertigen = manufacture."
+  },
+  "translation": {
+   "es": "La pieza se fabrica en acero inoxidable.",
+   "en": "The component is made of stainless steel."
+  },
+  "options": [
+   "gefertigt",
+   "gefahren",
+   "gefunden"
+  ]
+ },
+ {
+  "id": "tech-0e013c3cf4ac",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Konstruktion",
+  "sentence": "Die Maße sind in der Zeichnung ___.",
+  "answer": "angegeben",
+  "explanation": {
+   "es": "angeben = indicar.",
+   "de": "Maße angeben.",
+   "en": "angeben = specify."
+  },
+  "translation": {
+   "es": "Las medidas están indicadas en el plano.",
+   "en": "The dimensions are given in the drawing."
+  },
+  "options": [
+   "angegeben",
+   "angeboten",
+   "abgegeben"
+  ]
+ },
+ {
+  "id": "tech-956d1e6eb23d",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Konstruktion",
+  "sentence": "Die Toleranz ___ bei plus/minus 0,1 Millimetern.",
+  "answer": "liegt",
+  "explanation": {
+   "es": "liegen bei = estar en (valor).",
+   "de": "Der Wert liegt bei …",
+   "en": "liegen bei = be at (a value)."
+  },
+  "translation": {
+   "es": "La tolerancia es de ±0,1 mm.",
+   "en": "The tolerance is ±0.1 mm."
+  },
+  "options": [
+   "liegt",
+   "steht",
+   "ist gelegen"
+  ]
+ },
+ {
+  "id": "tech-257af54eb59f",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Konstruktion",
+  "sentence": "Die Welle muss eine höhere Last ___ können.",
+  "answer": "aufnehmen",
+  "explanation": {
+   "es": "eine Last aufnehmen = soportar una carga.",
+   "de": "Last aufnehmen.",
+   "en": "aufnehmen = bear (a load)."
+  },
+  "translation": {
+   "es": "El eje debe poder soportar una carga mayor.",
+   "en": "The shaft must be able to bear a higher load."
+  },
+  "options": [
+   "aufnehmen",
+   "annehmen",
+   "abnehmen"
+  ]
+ },
+ {
+  "id": "tech-1576372981f8",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Konstruktion",
+  "sentence": "Wir müssen den Entwurf noch einmal ___.",
+  "answer": "überarbeiten",
+  "explanation": {
+   "es": "überarbeiten = revisar, rehacer.",
+   "de": "überarbeiten = verbessern.",
+   "en": "überarbeiten = revise."
+  },
+  "translation": {
+   "es": "Tenemos que revisar el diseño otra vez.",
+   "en": "We need to revise the design again."
+  },
+  "options": [
+   "überarbeiten",
+   "übernehmen",
+   "überfahren"
+  ]
+ },
+ {
+  "id": "tech-8b066e8af6a9",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Konstruktion",
+  "sentence": "Das Gehäuse ist ___ Aluminium.",
+  "answer": "aus",
+  "explanation": {
+   "es": "Material: aus + dativo.",
+   "de": "Material: aus.",
+   "en": "Material: aus."
+  },
+  "translation": {
+   "es": "La carcasa es de aluminio.",
+   "en": "The housing is made of aluminium."
+  },
+  "options": [
+   "aus",
+   "von",
+   "mit"
+  ]
+ },
+ {
+  "id": "tech-e3eb231ded76",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Konstruktion",
+  "sentence": "Die Schrauben müssen mit 25 Newtonmetern ___ werden.",
+  "answer": "angezogen",
+  "explanation": {
+   "es": "Pasiva: angezogen werden (apretar).",
+   "de": "Passiv: angezogen werden.",
+   "en": "Passive: be tightened."
+  },
+  "translation": {
+   "es": "Los tornillos deben apretarse a 25 Nm.",
+   "en": "The screws must be tightened to 25 Nm."
+  },
+  "options": [
+   "angezogen",
+   "angezogenen",
+   "anziehen"
+  ]
+ },
+ {
+  "id": "tech-533d341710e4",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Konstruktion",
+  "sentence": "Die Berechnung ___ auf falschen Annahmen.",
+  "answer": "beruht",
+  "explanation": {
+   "es": "beruhen auf = basarse en.",
+   "de": "beruhen auf.",
+   "en": "beruhen auf = be based on."
+  },
+  "translation": {
+   "es": "El cálculo se basa en supuestos erróneos.",
+   "en": "The calculation is based on wrong assumptions."
+  },
+  "options": [
+   "beruht",
+   "besteht",
+   "bleibt"
+  ]
+ },
+ {
+  "id": "tech-c3fc75bb6e9d",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Elektrotechnik",
+  "sentence": "Vor der Arbeit muss die Anlage ___ werden.",
+  "answer": "freigeschaltet",
+  "explanation": {
+   "es": "freischalten = desconectar la tensión.",
+   "de": "spannungsfrei machen.",
+   "en": "freischalten = isolate (power)."
+  },
+  "translation": {
+   "es": "Antes de trabajar hay que desconectar la instalación.",
+   "en": "The system must be isolated before work."
+  },
+  "options": [
+   "freigeschaltet",
+   "eingeschaltet",
+   "umgeschaltet"
+  ]
+ },
+ {
+  "id": "tech-0032982dbbd1",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Elektrotechnik",
+  "sentence": "Die Spannung ___ 230 Volt.",
+  "answer": "beträgt",
+  "explanation": {
+   "es": "betragen = ascender a.",
+   "de": "Der Wert beträgt …",
+   "en": "betragen = amount to."
+  },
+  "translation": {
+   "es": "La tensión es de 230 voltios.",
+   "en": "The voltage is 230 volts."
+  },
+  "options": [
+   "beträgt",
+   "trägt",
+   "bringt"
+  ]
+ },
+ {
+  "id": "tech-d1e3e10ef671",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Elektrotechnik",
+  "sentence": "Der Sensor ___ die Temperatur alle zwei Sekunden.",
+  "answer": "misst",
+  "explanation": {
+   "es": "messen = medir.",
+   "de": "messen: er misst.",
+   "en": "messen = measure."
+  },
+  "translation": {
+   "es": "El sensor mide la temperatura cada dos segundos.",
+   "en": "The sensor measures the temperature every two seconds."
+  },
+  "options": [
+   "misst",
+   "mischt",
+   "macht"
+  ]
+ },
+ {
+  "id": "tech-a432d66092b3",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Elektrotechnik",
+  "sentence": "Das Kabel ist nicht richtig ___.",
+  "answer": "angeschlossen",
+  "explanation": {
+   "es": "anschließen = conectar.",
+   "de": "ein Kabel anschließen.",
+   "en": "anschließen = connect."
+  },
+  "translation": {
+   "es": "El cable no está bien conectado.",
+   "en": "The cable is not connected properly."
+  },
+  "options": [
+   "angeschlossen",
+   "abgeschlossen",
+   "eingeschlossen"
+  ]
+ },
+ {
+  "id": "tech-7b6e8fc1569b",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Elektrotechnik",
+  "sentence": "Im Schaltplan ist der Widerstand falsch ___.",
+  "answer": "eingezeichnet",
+  "explanation": {
+   "es": "einzeichnen = dibujar en el plano.",
+   "de": "einzeichnen.",
+   "en": "einzeichnen = draw in."
+  },
+  "translation": {
+   "es": "En el esquema la resistencia está mal dibujada.",
+   "en": "The resistor is drawn incorrectly in the circuit diagram."
+  },
+  "options": [
+   "eingezeichnet",
+   "ausgezeichnet",
+   "gezeichnet aus"
+  ]
+ },
+ {
+  "id": "tech-1e8017b61748",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Fertigung",
+  "sentence": "Die Serienfertigung ___ im März.",
+  "answer": "beginnt",
+  "explanation": {
+   "es": "beginnen = empezar.",
+   "de": "beginnen.",
+   "en": "beginnen = start."
+  },
+  "translation": {
+   "es": "La producción en serie empieza en marzo.",
+   "en": "Series production starts in March."
+  },
+  "options": [
+   "beginnt",
+   "fängt",
+   "startet an"
+  ]
+ },
+ {
+  "id": "tech-d4e057632199",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Fertigung",
+  "sentence": "Die Teile werden zuerst geschnitten und dann ___.",
+  "answer": "verschweißt",
+  "explanation": {
+   "es": "verschweißen = soldar.",
+   "de": "verschweißen.",
+   "en": "verschweißen = weld."
+  },
+  "translation": {
+   "es": "Las piezas se cortan y luego se sueldan.",
+   "en": "The parts are first cut and then welded."
+  },
+  "options": [
+   "verschweißt",
+   "verschwiegen",
+   "verwiesen"
+  ]
+ },
+ {
+  "id": "tech-63cd2b568533",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Fertigung",
+  "sentence": "Bei der Qualitätskontrolle wurden Risse ___.",
+  "answer": "entdeckt",
+  "explanation": {
+   "es": "entdecken = descubrir.",
+   "de": "entdecken.",
+   "en": "entdecken = discover."
+  },
+  "translation": {
+   "es": "En el control de calidad se detectaron grietas.",
+   "en": "Cracks were found during quality control."
+  },
+  "options": [
+   "entdeckt",
+   "gedeckt",
+   "bedeckt"
+  ]
+ },
+ {
+  "id": "tech-8cf414d57c1a",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Fertigung",
+  "sentence": "Die Maschine läuft im ___-Betrieb rund um die Uhr.",
+  "answer": "Drei-Schicht",
+  "explanation": {
+   "es": "Drei-Schicht-Betrieb = tres turnos.",
+   "de": "Drei-Schicht-Betrieb.",
+   "en": "three-shift operation."
+  },
+  "translation": {
+   "es": "La máquina funciona a tres turnos, día y noche.",
+   "en": "The machine runs around the clock in three shifts."
+  },
+  "options": [
+   "Drei-Schicht",
+   "Drei-Schichten",
+   "Dreischichtig"
+  ]
+ },
+ {
+  "id": "tech-5cfcbbed3d7a",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Wartung",
+  "sentence": "Die Lager müssen regelmäßig ___ werden.",
+  "answer": "geschmiert",
+  "explanation": {
+   "es": "schmieren = lubricar.",
+   "de": "schmieren = Öl/Fett geben.",
+   "en": "schmieren = lubricate."
+  },
+  "translation": {
+   "es": "Los rodamientos deben lubricarse regularmente.",
+   "en": "The bearings must be lubricated regularly."
+  },
+  "options": [
+   "geschmiert",
+   "geschminkt",
+   "geschmolzen"
+  ]
+ },
+ {
+  "id": "tech-193389792559",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Wartung",
+  "sentence": "Die Störung wurde durch einen defekten Sensor ___.",
+  "answer": "verursacht",
+  "explanation": {
+   "es": "verursachen = causar.",
+   "de": "verursachen.",
+   "en": "verursachen = cause."
+  },
+  "translation": {
+   "es": "La avería fue causada por un sensor defectuoso.",
+   "en": "The fault was caused by a defective sensor."
+  },
+  "options": [
+   "verursacht",
+   "versucht",
+   "versichert"
+  ]
+ },
+ {
+  "id": "tech-d9ca2a218c8d",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Wartung",
+  "sentence": "Der Techniker hat den Fehler schnell ___.",
+  "answer": "behoben",
+  "explanation": {
+   "es": "beheben = solucionar.",
+   "de": "einen Fehler beheben.",
+   "en": "beheben = fix."
+  },
+  "translation": {
+   "es": "El técnico solucionó el fallo rápidamente.",
+   "en": "The technician fixed the fault quickly."
+  },
+  "options": [
+   "behoben",
+   "gehoben",
+   "erhoben"
+  ]
+ },
+ {
+  "id": "tech-f537a8a15ecf",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Wartung",
+  "sentence": "Wegen Verschleiß muss die Dichtung ___ werden.",
+  "answer": "ausgetauscht",
+  "explanation": {
+   "es": "austauschen = cambiar.",
+   "de": "austauschen = ersetzen.",
+   "en": "austauschen = replace."
+  },
+  "translation": {
+   "es": "Por desgaste hay que cambiar la junta.",
+   "en": "The seal must be replaced due to wear."
+  },
+  "options": [
+   "ausgetauscht",
+   "ausgetauschen",
+   "getauscht aus"
+  ]
+ },
+ {
+  "id": "tech-fe1eed60de5f",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Wartung",
+  "sentence": "Die nächste Wartung ist ___ 500 Betriebsstunden fällig.",
+  "answer": "nach",
+  "explanation": {
+   "es": "nach 500 horas = tras 500 horas.",
+   "de": "nach + Zeit.",
+   "en": "after 500 hours."
+  },
+  "translation": {
+   "es": "El próximo mantenimiento toca tras 500 horas de servicio.",
+   "en": "The next service is due after 500 operating hours."
+  },
+  "options": [
+   "nach",
+   "seit",
+   "um"
+  ]
+ },
+ {
+  "id": "tech-83215d251419",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Sicherheit",
+  "sentence": "Auf der Baustelle ist ein Helm ___.",
+  "answer": "Pflicht",
+  "explanation": {
+   "es": "Pflicht = obligatorio.",
+   "de": "Pflicht = muss sein.",
+   "en": "Pflicht = mandatory."
+  },
+  "translation": {
+   "es": "En la obra el casco es obligatorio.",
+   "en": "A helmet is mandatory on site."
+  },
+  "options": [
+   "Pflicht",
+   "Pflege",
+   "Pfand"
+  ]
+ },
+ {
+  "id": "tech-b503bf8935ea",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Sicherheit",
+  "sentence": "Bitte ___ Sie die Schutzbrille.",
+  "answer": "tragen",
+  "explanation": {
+   "es": "eine Brille tragen.",
+   "de": "eine Schutzbrille tragen.",
+   "en": "tragen = wear."
+  },
+  "translation": {
+   "es": "Lleve las gafas de protección, por favor.",
+   "en": "Please wear safety goggles."
+  },
+  "options": [
+   "tragen",
+   "ziehen",
+   "haben"
+  ]
+ },
+ {
+  "id": "tech-3e3c9f60eff7",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Sicherheit",
+  "sentence": "Die Anlage darf nur von geschultem Personal ___ werden.",
+  "answer": "bedient",
+  "explanation": {
+   "es": "Pasiva: bedient werden (operar).",
+   "de": "Passiv: bedient werden.",
+   "en": "Passive: be operated."
+  },
+  "translation": {
+   "es": "Solo personal formado puede manejar la instalación.",
+   "en": "Only trained staff may operate the system."
+  },
+  "options": [
+   "bedient",
+   "bediente",
+   "bedienen"
+  ]
+ },
+ {
+  "id": "tech-ca736182c156",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Bau",
+  "sentence": "Das Fundament muss erst vollständig ___.",
+  "answer": "aushärten",
+  "explanation": {
+   "es": "aushärten = fraguar, endurecerse.",
+   "de": "aushärten = fest werden.",
+   "en": "aushärten = cure."
+  },
+  "translation": {
+   "es": "Los cimientos deben fraguar por completo.",
+   "en": "The foundation must cure completely first."
+  },
+  "options": [
+   "aushärten",
+   "ausharren",
+   "aushalten"
+  ]
+ },
+ {
+  "id": "tech-adc4dab73368",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Bau",
+  "sentence": "Die Statik der Brücke wurde neu ___.",
+  "answer": "berechnet",
+  "explanation": {
+   "es": "berechnen = calcular.",
+   "de": "berechnen.",
+   "en": "berechnen = calculate."
+  },
+  "translation": {
+   "es": "Se recalculó la estructura del puente.",
+   "en": "The bridge's structural analysis was recalculated."
+  },
+  "options": [
+   "berechnet",
+   "gerechnet",
+   "verrechnet"
+  ]
+ },
+ {
+  "id": "tech-62f5d12e8392",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Bau",
+  "sentence": "Die Bauarbeiten liegen zwei Wochen ___ Plan.",
+  "answer": "hinter dem",
+  "explanation": {
+   "es": "hinter dem Plan = retrasado.",
+   "de": "hinter dem Zeitplan liegen.",
+   "en": "behind schedule."
+  },
+  "translation": {
+   "es": "Las obras van dos semanas retrasadas.",
+   "en": "The construction work is two weeks behind schedule."
+  },
+  "options": [
+   "hinter dem",
+   "nach dem",
+   "unter dem"
+  ]
+ },
+ {
+  "id": "tech-7cfcb0e96747",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Projekt",
+  "sentence": "Können Sie uns ein ___ für 500 Stück schicken?",
+  "answer": "Angebot",
+  "explanation": {
+   "es": "Angebot = oferta, cotización.",
+   "de": "ein Angebot schicken.",
+   "en": "Angebot = quote."
+  },
+  "translation": {
+   "es": "¿Nos puede enviar una oferta para 500 unidades?",
+   "en": "Can you send us a quote for 500 units?"
+  },
+  "options": [
+   "Angebot",
+   "Gebot",
+   "Anbieter"
+  ]
+ },
+ {
+  "id": "tech-f86d76e6952e",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Projekt",
+  "sentence": "Die Lieferfrist ___ sechs Wochen.",
+  "answer": "beträgt",
+  "explanation": {
+   "es": "betragen.",
+   "de": "betragen.",
+   "en": "amount to."
+  },
+  "translation": {
+   "es": "El plazo de entrega es de seis semanas.",
+   "en": "The delivery time is six weeks."
+  },
+  "options": [
+   "beträgt",
+   "bezahlt",
+   "behält"
+  ]
+ },
+ {
+  "id": "tech-6bb729b77a0e",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Projekt",
+  "sentence": "Wir haben den Meilenstein ___.",
+  "answer": "erreicht",
+  "explanation": {
+   "es": "erreichen = alcanzar.",
+   "de": "einen Meilenstein erreichen.",
+   "en": "erreichen = reach."
+  },
+  "translation": {
+   "es": "Hemos alcanzado el hito.",
+   "en": "We have reached the milestone."
+  },
+  "options": [
+   "erreicht",
+   "gereicht",
+   "verreicht"
+  ]
+ },
+ {
+  "id": "tech-eff958005e2f",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Projekt",
+  "sentence": "In der Besprechung ___ wir die nächsten Schritte fest.",
+  "answer": "legen",
+  "explanation": {
+   "es": "festlegen = fijar.",
+   "de": "festlegen = bestimmen.",
+   "en": "festlegen = define."
+  },
+  "translation": {
+   "es": "En la reunión fijamos los siguientes pasos.",
+   "en": "In the meeting we define the next steps."
+  },
+  "options": [
+   "legen",
+   "stellen",
+   "setzen"
+  ]
+ },
+ {
+  "id": "tech-f1128af3ccce",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Projekt",
+  "sentence": "Wer ___ das Protokoll?",
+  "answer": "schreibt",
+  "explanation": {
+   "es": "Protokoll schreiben = redactar el acta.",
+   "de": "Protokoll schreiben/führen.",
+   "en": "take the minutes."
+  },
+  "translation": {
+   "es": "¿Quién redacta el acta?",
+   "en": "Who is taking the minutes?"
+  },
+  "options": [
+   "schreibt",
+   "macht auf",
+   "liest vor"
+  ]
+ },
+ {
+  "id": "tech-5321877fd4ae",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Projekt",
+  "sentence": "Die Kosten liegen 10 Prozent ___ dem Budget.",
+  "answer": "über",
+  "explanation": {
+   "es": "über dem Budget = por encima del presupuesto.",
+   "de": "über dem Budget.",
+   "en": "over budget."
+  },
+  "translation": {
+   "es": "Los costes están un 10 % por encima del presupuesto.",
+   "en": "Costs are 10 percent over budget."
+  },
+  "options": [
+   "über",
+   "auf",
+   "an"
+  ]
+ },
+ {
+  "id": "tech-23d442237058",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Projekt",
+  "sentence": "Der Kunde hat die Anlage gestern ___.",
+  "answer": "abgenommen",
+  "explanation": {
+   "es": "abnehmen = dar la conformidad.",
+   "de": "Abnahme: abnehmen.",
+   "en": "abnehmen = accept (formally)."
+  },
+  "translation": {
+   "es": "Ayer el cliente dio la conformidad a la instalación.",
+   "en": "The customer formally accepted the system yesterday."
+  },
+  "options": [
+   "abgenommen",
+   "angenommen",
+   "aufgenommen"
+  ]
+ },
+ {
+  "id": "tech-fabb9d01ff86",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Projekt",
+  "sentence": "Die Schnittstelle zwischen Software und Hardware ist noch nicht ___.",
+  "answer": "definiert",
+  "explanation": {
+   "es": "Participio: definiert.",
+   "de": "Partizip II: definiert.",
+   "en": "Participle: defined."
+  },
+  "translation": {
+   "es": "La interfaz entre software y hardware aún no está definida.",
+   "en": "The interface between software and hardware is not defined yet."
+  },
+  "options": [
+   "definiert",
+   "definieren",
+   "definitiv"
+  ]
+ },
+ {
+  "id": "tech-0166d98e6257",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Prüfung",
+  "sentence": "Der Prototyp hat den Belastungstest ___.",
+  "answer": "bestanden",
+  "explanation": {
+   "es": "bestehen = aprobar, superar.",
+   "de": "einen Test bestehen.",
+   "en": "bestehen = pass."
+  },
+  "translation": {
+   "es": "El prototipo superó la prueba de carga.",
+   "en": "The prototype passed the load test."
+  },
+  "options": [
+   "bestanden",
+   "bestellt",
+   "bestätigt"
+  ]
+ },
+ {
+  "id": "tech-4c830639c767",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Prüfung",
+  "sentence": "Die Messwerte ___ von den Sollwerten ab.",
+  "answer": "weichen",
+  "explanation": {
+   "es": "abweichen = desviarse.",
+   "de": "abweichen von.",
+   "en": "abweichen = deviate."
+  },
+  "translation": {
+   "es": "Los valores medidos se desvían de los nominales.",
+   "en": "The measured values deviate from the target values."
+  },
+  "options": [
+   "weichen",
+   "weichten",
+   "wiegen"
+  ]
+ },
+ {
+  "id": "tech-31ee92cc4745",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Prüfung",
+  "sentence": "Bei 300 Grad hat sich das Bauteil ___.",
+  "answer": "verformt",
+  "explanation": {
+   "es": "sich verformen = deformarse.",
+   "de": "sich verformen.",
+   "en": "verformen = deform."
+  },
+  "translation": {
+   "es": "A 300 grados la pieza se deformó.",
+   "en": "The component deformed at 300 degrees."
+  },
+  "options": [
+   "verformt",
+   "verfolgt",
+   "verführt"
+  ]
+ },
+ {
+  "id": "tech-c859bfac337f",
+  "level": "TECH",
+  "kind": "gap",
+  "topic": "Konstruktion",
+  "sentence": "Die Mutter passt nicht auf das ___.",
+  "answer": "Gewinde",
+  "explanation": {
+   "es": "das Gewinde = la rosca.",
+   "de": "das Gewinde.",
+   "en": "Gewinde = thread."
+  },
+  "translation": {
+   "es": "La tuerca no entra en la rosca.",
+   "en": "The nut doesn't fit the thread."
+  },
+  "hint": "Gewinde"
+ },
+ {
+  "id": "tech-f72bcb42d3b1",
+  "level": "TECH",
+  "kind": "gap",
+  "topic": "Elektrotechnik",
+  "sentence": "Strom misst man in ___.",
+  "answer": "Ampere",
+  "explanation": {
+   "es": "La corriente se mide en amperios.",
+   "de": "Strom misst man in Ampere.",
+   "en": "Current is measured in amperes."
+  },
+  "translation": {
+   "es": "La corriente se mide en amperios.",
+   "en": "Current is measured in amperes."
+  },
+  "hint": "Einheit"
+ },
+ {
+  "id": "tech-222991688777",
+  "level": "TECH",
+  "kind": "gap",
+  "topic": "Wartung",
+  "sentence": "Die Maschine steht still. Wir suchen die ___ für die Störung.",
+  "answer": "Ursache",
+  "explanation": {
+   "es": "Ursache = causa.",
+   "de": "Ursache = Grund.",
+   "en": "Ursache = cause."
+  },
+  "translation": {
+   "es": "La máquina está parada. Buscamos la causa de la avería.",
+   "en": "The machine is down. We're looking for the cause of the fault."
+  },
+  "hint": "Grund"
+ },
+ {
+  "id": "tech-3abda2e6fb12",
+  "level": "TECH",
+  "kind": "gap",
+  "topic": "Projekt",
+  "sentence": "Bis Freitag muss der Bericht ___ sein.",
+  "answer": "fertig",
+  "explanation": {
+   "es": "fertig = terminado.",
+   "de": "fertig sein.",
+   "en": "fertig = finished."
+  },
+  "translation": {
+   "es": "El informe debe estar listo el viernes.",
+   "en": "The report must be finished by Friday."
+  },
+  "hint": "fertig"
+ },
+ {
+  "id": "tech-0a091d3aafb7",
+  "level": "TECH",
+  "kind": "gap",
+  "topic": "Sicherheit",
+  "sentence": "Ohne ___ darf niemand die Halle betreten.",
+  "answer": "Schutzausrüstung",
+  "explanation": {
+   "es": "equipo de protección.",
+   "de": "Schutzausrüstung.",
+   "en": "protective equipment."
+  },
+  "translation": {
+   "es": "Nadie puede entrar en la nave sin equipo de protección.",
+   "en": "Nobody may enter the hall without protective equipment."
+  },
+  "hint": "Schutzausrüstung"
+ },
+ {
+  "id": "tech-r170d1fb2b17",
+  "level": "TECH",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was war die Ursache der Störung?",
+  "options": [
+   "ein Stromausfall",
+   "ein kaputter Motor",
+   "ein verschmutzter Sensor",
+   "ein Fehler in der Software"
+  ],
+  "answer": "ein verschmutzter Sensor",
+  "passage": "t-tech-cce36ec9b1",
+  "explanation": {
+   "es": "El sensor estaba muy sucio.",
+   "de": "Der Sensor war stark verschmutzt.",
+   "en": "The sensor was very dirty."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "tech-r370a748ca47",
+  "level": "TECH",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum war der Sensor schmutzig?",
+  "options": [
+   "Es gab ein Leck.",
+   "Eine Abdeckung fehlte.",
+   "Niemand hat ihn gereinigt.",
+   "Er war zu alt."
+  ],
+  "answer": "Eine Abdeckung fehlte.",
+  "passage": "t-tech-cce36ec9b1",
+  "explanation": {
+   "es": "Faltaba una cubierta.",
+   "de": "Weil eine Abdeckung fehlte.",
+   "en": "A cover was missing."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "tech-re53a448733f",
+  "level": "TECH",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie lange stand die Anlage still?",
+  "options": [
+   "14 Minuten",
+   "4 Stunden",
+   "4 Minuten",
+   "40 Minuten"
+  ],
+  "answer": "40 Minuten",
+  "passage": "t-tech-cce36ec9b1",
+  "explanation": {
+   "es": "40 minutos.",
+   "de": "Nach 40 Minuten lief sie wieder.",
+   "en": "40 minutes."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "tech-r1cdde3fcf71",
+  "level": "TECH",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was schlägt Ana Silva außerdem vor?",
+  "options": [
+   "den Lieferanten zu wechseln",
+   "einen Ersatzsensor auf Lager zu haben",
+   "die Schichten zu ändern",
+   "eine neue Anlage kaufen"
+  ],
+  "answer": "einen Ersatzsensor auf Lager zu haben",
+  "passage": "t-tech-cce36ec9b1",
+  "explanation": {
+   "es": "Tener un sensor de repuesto.",
+   "de": "Einen Ersatzsensor im Lager bereithalten.",
+   "en": "Keep a spare sensor in stock."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "tech-r1b75616b204",
+  "level": "TECH",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was fehlt in der Konstruktion noch?",
+  "options": [
+   "die Berechnung",
+   "die Motoren",
+   "das Angebot",
+   "die Zeichnungen für das Gehäuse"
+  ],
+  "answer": "die Zeichnungen für das Gehäuse",
+  "passage": "t-tech-6927d6e33f",
+  "explanation": {
+   "es": "Faltan los planos de la carcasa.",
+   "de": "Die Zeichnungen für das Gehäuse fehlen.",
+   "en": "The housing drawings are missing."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "tech-r6ae001fb9a4",
+  "level": "TECH",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welches Problem meldet der Einkauf?",
+  "options": [
+   "Es fehlt Personal.",
+   "Die Motoren kommen drei Wochen später.",
+   "Der Kunde hat abgesagt.",
+   "Die Motoren sind zu teuer."
+  ],
+  "answer": "Die Motoren kommen drei Wochen später.",
+  "passage": "t-tech-6927d6e33f",
+  "explanation": {
+   "es": "Los motores llegan tres semanas tarde.",
+   "de": "Die Motoren werden später geliefert.",
+   "en": "The motors will arrive three weeks late."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "tech-r46e130270cd",
+  "level": "TECH",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie will die Projektleiterin Zeit gewinnen?",
+  "options": [
+   "mit Teilen, die nicht von den Motoren abhängen",
+   "mit billigeren Motoren",
+   "mit Überstunden",
+   "mit einem anderen Kunden"
+  ],
+  "answer": "mit Teilen, die nicht von den Motoren abhängen",
+  "passage": "t-tech-6927d6e33f",
+  "explanation": {
+   "es": "Empezar con piezas independientes de los motores.",
+   "de": "Mit unabhängigen Teilen beginnen.",
+   "en": "Start with parts independent of the motors."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "tech-r2dc4ab869fd",
+  "level": "TECH",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wer schreibt das Protokoll?",
+  "options": [
+   "der Einkauf",
+   "der Praktikant",
+   "die Projektleiterin",
+   "der Kunde"
+  ],
+  "answer": "der Praktikant",
+  "passage": "t-tech-6927d6e33f",
+  "explanation": {
+   "es": "El becario redacta el acta.",
+   "de": "Der Praktikant.",
+   "en": "The intern."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "tech-r77e715258ef",
+  "level": "TECH",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was müssen alle Personen auf der Baustelle tragen?",
+  "options": [
+   "eine Warnweste",
+   "einen Helm und Sicherheitsschuhe",
+   "nur eine Schutzbrille",
+   "Gehörschutz und Handschuhe"
+  ],
+  "answer": "einen Helm und Sicherheitsschuhe",
+  "passage": "t-tech-ec78b9e729",
+  "explanation": {
+   "es": "Casco y calzado de seguridad.",
+   "de": "Helm und Sicherheitsschuhe.",
+   "en": "Helmet and safety shoes."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "tech-r246741c441e",
+  "level": "TECH",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wann bekommt man eine Sicherheitsunterweisung?",
+  "options": [
+   "nur auf Wunsch",
+   "nach einem Unfall",
+   "vor dem ersten Arbeitstag auf der Baustelle",
+   "einmal im Jahr"
+  ],
+  "answer": "vor dem ersten Arbeitstag auf der Baustelle",
+  "passage": "t-tech-ec78b9e729",
+  "explanation": {
+   "es": "Antes de trabajar allí por primera vez.",
+   "de": "Bevor man zum ersten Mal dort arbeitet.",
+   "en": "Before working there for the first time."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "tech-r7794cc089e3",
+  "level": "TECH",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wann darf man ein Gerüst benutzen?",
+  "options": [
+   "wenn der Kunde zustimmt",
+   "immer",
+   "nur am Morgen",
+   "wenn es geprüft wurde"
+  ],
+  "answer": "wenn es geprüft wurde",
+  "passage": "t-tech-ec78b9e729",
+  "explanation": {
+   "es": "Si una persona cualificada lo revisó.",
+   "de": "Wenn eine befähigte Person es geprüft hat.",
+   "en": "When a qualified person has inspected it."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "tech-rb4a0765c42c",
+  "level": "TECH",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was soll man bei einem losen Geländer tun?",
+  "options": [
+   "die Baustelle verlassen",
+   "es selbst reparieren",
+   "es sofort dem Bauleiter melden",
+   "es ignorieren"
+  ],
+  "answer": "es sofort dem Bauleiter melden",
+  "passage": "t-tech-ec78b9e729",
+  "explanation": {
+   "es": "Avisar enseguida al jefe de obra.",
+   "de": "Sofort dem Bauleiter melden.",
+   "en": "Report it to the site manager at once."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "tech-r6bda10cb5ae",
+  "level": "TECH",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "In welchen Bereichen werden Ingenieure besonders gesucht?",
+  "options": [
+   "Informatik und Design",
+   "Elektrotechnik, Maschinenbau und Bauingenieurwesen",
+   "Chemie und Biologie",
+   "Medizin und Pflege"
+  ],
+  "answer": "Elektrotechnik, Maschinenbau und Bauingenieurwesen",
+  "passage": "t-tech-4f02dc4aa2",
+  "explanation": {
+   "es": "Electrotecnia, mecánica e ingeniería civil.",
+   "de": "Elektrotechnik, Maschinenbau, Bauingenieurwesen.",
+   "en": "Electrical, mechanical and civil engineering."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "tech-r0d2eb77752f",
+  "level": "TECH",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wofür braucht man eine Bestätigung der Ingenieurkammer?",
+  "options": [
+   "für einen Deutschkurs",
+   "um die Berufsbezeichnung Ingenieur zu führen",
+   "für die Steuererklärung",
+   "für jede Stelle"
+  ],
+  "answer": "um die Berufsbezeichnung Ingenieur zu führen",
+  "passage": "t-tech-4f02dc4aa2",
+  "explanation": {
+   "es": "Para usar el título de ingeniero.",
+   "de": "Um die Bezeichnung Ingenieur zu führen.",
+   "en": "To use the title of engineer."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "tech-r3727b46a006",
+  "level": "TECH",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum sind Deutschkenntnisse so wichtig?",
+  "options": [
+   "weil Englisch verboten ist",
+   "weil das Visum es verlangt",
+   "weil es ein Gesetz ist",
+   "weil Normen und Besprechungen oft auf Deutsch sind"
+  ],
+  "answer": "weil Normen und Besprechungen oft auf Deutsch sind",
+  "passage": "t-tech-4f02dc4aa2",
+  "explanation": {
+   "es": "Normas y reuniones suelen ser en alemán.",
+   "de": "Normen, Besprechungen, Dokumentation oft nur auf Deutsch.",
+   "en": "Standards and meetings are often only in German."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "tech-r938ba20f57c",
+  "level": "TECH",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welches Niveau erwarten viele Arbeitgeber im Kundenkontakt?",
+  "options": [
+   "C1",
+   "B2",
+   "A2",
+   "B1"
+  ],
+  "answer": "C1",
+  "passage": "t-tech-4f02dc4aa2",
+  "explanation": {
+   "es": "En contacto con clientes, a menudo C1.",
+   "de": "Im Kundenkontakt oft C1.",
+   "en": "Often C1 with customers."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ }
+]

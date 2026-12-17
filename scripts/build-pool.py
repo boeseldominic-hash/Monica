@@ -16,6 +16,19 @@ import hashlib, json, random, pathlib, re, sys, unicodedata
 
 ROOT = pathlib.Path(__file__).parent.parent
 KINDS = {"c": "choice", "g": "gap", "o": "order"}
+LEVELS = ["a1", "a2", "b1", "b2", "c1", "c2"]
+# Zusatzmodule: Medizin, Technik, Recht und Goethe-Training pro Niveau (Dateien med*.txt, g-b1*.txt …)
+MODULES = ["med", "tech", "jur"] + [f"g-{l}" for l in LEVELS]
+TRACKS = LEVELS + MODULES
+
+def idp(track):
+    """ID-Präfix: Goethe-Bereiche nicht mit g- (Generator) beginnen lassen."""
+    return "goe" + track[1:] if track.startswith("g-") else track
+
+def files(folder, track):
+    """Dateien eines Bereichs: <track>.txt, <track>-N.txt (nicht a1 für g-a1 o. ä.)."""
+    return sorted([p for p in folder.glob(f"{track}*.txt") if p.stem == track or re.fullmatch(re.escape(track) + r"-\d+", p.stem)],
+                  key=lambda p: (p.stem != track, p.name))
 
 def norm(s):
     s = unicodedata.normalize("NFC", s)
@@ -24,9 +37,9 @@ def norm(s):
 
 errors, total = [], 0
 seen = set()
-for level in ["a1", "a2", "b1", "b2", "c1", "c2"]:
+for level in TRACKS:
     items = []
-    for src in sorted((ROOT / "scripts" / "pool-src").glob(f"{level}*.txt"), key=lambda p: (p.stem != level, p.name)):
+    for src in files(ROOT / "scripts" / "pool-src", level):
         for no, line in enumerate(src.read_text().splitlines(), 1):
             if not line.strip() or line.startswith("#"):
                 continue
@@ -50,7 +63,7 @@ for level in ["a1", "a2", "b1", "b2", "c1", "c2"]:
             fp = hashlib.sha256(f"{level.upper()}|{kind}|{norm(sent)}|{norm(ans)}".encode()).hexdigest()
             if fp in seen: errors.append(f"{where}: doppelt"); continue
             seen.add(fp)
-            item = {"id": f"{level}-{fp[:12]}", "level": level.upper(), "kind": kind, "topic": topic, "sentence": sent,
+            item = {"id": f"{idp(level)}-{fp[:12]}", "level": level.upper(), "kind": kind, "topic": topic, "sentence": sent,
                     "answer": ans, "explanation": {"es": ees, "de": ede, "en": een}, "translation": {"es": tes, "en": ten}}
             if hint: item["hint"] = hint
             if opts: item["options"] = opts
@@ -61,9 +74,9 @@ for level in ["a1", "a2", "b1", "b2", "c1", "c2"]:
     print(level.upper(), len(items))
 # Vokabeln für Zuordnen-Übungen
 vocab = {}
-for level in ["a1", "a2", "b1", "b2", "c1", "c2"]:
+for level in TRACKS:
     rows, seen_cols = [], [set(), set(), set()]
-    for src in sorted((ROOT / "scripts" / "pool-src" / "vokabeln").glob(f"{level}*.txt"), key=lambda p: (p.stem != level, p.name)):
+    for src in files(ROOT / "scripts" / "pool-src" / "vokabeln", level):
         for no, line in enumerate(src.read_text().splitlines(), 1):
             if not line.strip() or line.startswith("#"):
                 continue
@@ -79,11 +92,12 @@ for level in ["a1", "a2", "b1", "b2", "c1", "c2"]:
 (ROOT / "src" / "content" / "pool" / "vokabeln.json").write_text(json.dumps(vocab, ensure_ascii=False) + "\n")
 
 # Lesetexte mit Fragen
-MIN_WORDS = {"a1": 35, "a2": 60, "b1": 75, "b2": 120, "c1": 130, "c2": 140}
+MIN_WORDS = {"a1": 35, "a2": 60, "b1": 75, "b2": 120, "c1": 130, "c2": 140, "med": 90, "tech": 90, "jur": 90}
+for l in LEVELS: MIN_WORDS[f"g-{l}"] = min(MIN_WORDS[l], 90)
 texts, qcount = {}, {}
-for level in ["a1", "a2", "b1", "b2", "c1", "c2"]:
+for level in TRACKS:
     items = json.loads((ROOT / "src" / "content" / "pool" / f"{level}.json").read_text())
-    for src in sorted((ROOT / "scripts" / "pool-src" / "texte").glob(f"{level}*.txt")):
+    for src in files(ROOT / "scripts" / "pool-src" / "texte", level):
         cur = None
         for no, line in enumerate(src.read_text().splitlines() + ["## "], 1):
             where = f"texte/{src.name}:{no}"
@@ -110,7 +124,7 @@ for level in ["a1", "a2", "b1", "b2", "c1", "c2"]:
                 if len(opts) != 4 or ans not in opts or len(set(opts)) != 4: errors.append(f"{where}: 4 Optionen, Lösung darunter"); continue
                 fp = hashlib.sha256(f"{cur['id']}|{norm(q)}".encode()).hexdigest()
                 random.Random(fp).shuffle(opts)  # Position der richtigen Antwort zufällig, aber fest
-                items.append({"id": f"{level}-r{fp[:11]}", "level": level.upper(), "kind": "reading", "topic": "Leseverstehen",
+                items.append({"id": f"{idp(level)}-r{fp[:11]}", "level": level.upper(), "kind": "reading", "topic": "Leseverstehen",
                               "sentence": q, "options": opts, "answer": ans, "passage": cur["id"],
                               "explanation": {"es": ees, "de": ede, "en": een}, "translation": {"es": "", "en": ""}})
                 cur["qs"].append(q)
