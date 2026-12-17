@@ -28,7 +28,7 @@ const GENERATED = [a1, a2, b1, b2, c1, c2, med, tech, jur, ga1, ga2, gb1, gb2, g
 const ALL: PoolItem[] = [...BANK.map((b) => ({ ...b, id: `bank-${b.id}` })), ...GENERATED];
 const BY_ID = new Map(ALL.map((p) => [p.id, p]));
 const VOCAB = vocab as unknown as Record<Track, [string, string, string][]>;
-const TEXTS = texte as unknown as Record<string, { level: Track; title: string; text: string }>;
+const TEXTS = texte as unknown as Record<string, { level: Track; title: string; text: string; listen?: boolean }>;
 const MATCH_PAIRS = 5;
 
 /** Regel-Generator nur für die Niveaus A1–B2, nicht für Module. */
@@ -97,14 +97,14 @@ function drawReading(level: Track, seen: Set<string>, count = 2): PoolItem[] {
 
 type Locale = "es" | "de" | "en";
 
-export function localize(p: PoolItem, locale: Locale, instructions: Record<Exercise["kind"], string>): Exercise {
+export function localize(p: PoolItem, locale: Locale, instructions: Record<Exercise["kind"] | "listening", string>): Exercise {
   const text = p.passage ? TEXTS[p.passage] : undefined;
   return {
     id: p.id,
     level: p.level,
     kind: p.kind,
     topic: p.topic,
-    instruction: instructions[p.kind],
+    instruction: text?.listen ? instructions.listening : instructions[p.kind],
     sentence: p.sentence,
     hint: p.hint ?? "",
     options: p.options ?? [],
@@ -113,7 +113,7 @@ export function localize(p: PoolItem, locale: Locale, instructions: Record<Exerc
     explanation: p.explanation[locale],
     translation: locale === "de" ? "" : p.translation[locale],
     ...(p.pairs ? { right: p.pairs.map((x) => x[locale === "de" ? "en" : locale]) } : {}),
-    ...(text && p.passage ? { passage: { id: p.passage, title: text.title, text: text.text } } : {}),
+    ...(text && p.passage ? { passage: { id: p.passage, title: text.title, text: text.text, ...(text.listen ? { listen: true } : {}) } } : {}),
   };
 }
 

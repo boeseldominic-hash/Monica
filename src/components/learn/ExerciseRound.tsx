@@ -8,6 +8,7 @@ import { PixelSchnauzer } from "@/components/PixelSchnauzer";
 import { isCorrect, MATCH_SEP, PERFECT_BONUS, pointsFor, type Exercise } from "@/lib/exercises/types";
 import { forgetSeen, loadProgress, saveRound, type ArchiveEntry } from "@/lib/exercises/local";
 import type { Track } from "@/lib/exercises/types";
+import { ListenPlayer } from "./ListenPlayer";
 
 type Phase = "loading" | "play" | "done" | "empty" | "error" | "limit";
 type Result = { ex: Exercise; given: string; correct: boolean };
@@ -232,12 +233,16 @@ function ExerciseCard({ ex, locked, onAnswer }: { ex: Exercise; locked: boolean;
 
       {ex.kind === "reading" && ex.passage && (
         <>
-          <article className="mt-5 max-h-[22rem] overflow-y-auto rounded-2xl border-2 border-ink bg-cream p-5">
-            <h3 className="font-display text-xl font-bold">{ex.passage.title}</h3>
-            {ex.passage.text.split(/\n\s*\n/).map((para, i) => (
-              <p key={i} className="mt-3 whitespace-pre-line leading-relaxed">{para}</p>
-            ))}
-          </article>
+          {ex.passage.listen ? (
+            <ListenPlayer title={ex.passage.title} text={ex.passage.text} reveal={locked} />
+          ) : (
+            <article className="mt-5 max-h-[22rem] overflow-y-auto rounded-2xl border-2 border-ink bg-cream p-5">
+              <h3 className="font-display text-xl font-bold">{ex.passage.title}</h3>
+              {ex.passage.text.split(/\n\s*\n/).map((para, i) => (
+                <p key={i} className="mt-3 whitespace-pre-line leading-relaxed">{para}</p>
+              ))}
+            </article>
+          )}
           <p className="mt-5 font-display text-xl font-bold leading-snug sm:text-2xl">{ex.sentence}</p>
           <div className="mt-4 grid gap-3">
             {ex.options.map((o, i) => {

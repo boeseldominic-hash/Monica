@@ -326,6 +326,290 @@
   "hint": "Grund"
  },
  {
+  "id": "goe-b2-c64e98fcd985",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Diskussion",
+  "sentence": "Ich möchte noch einen Aspekt ___, der bisher fehlt.",
+  "answer": "ergänzen",
+  "explanation": {
+   "es": "ergänzen = añadir.",
+   "de": "einen Aspekt ergänzen.",
+   "en": "add."
+  },
+  "translation": {
+   "es": "Quiero añadir un aspecto que aún falta.",
+   "en": "I'd like to add an aspect that's missing so far."
+  },
+  "options": [
+   "ergänzen",
+   "ergänzt",
+   "ergänzung"
+  ]
+ },
+ {
+  "id": "goe-b2-d289c46c0665",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Diskussion",
+  "sentence": "Darf ich Sie kurz ___?",
+  "answer": "unterbrechen",
+  "explanation": {
+   "es": "unterbrechen = interrumpir.",
+   "de": "jemanden unterbrechen.",
+   "en": "interrupt."
+  },
+  "translation": {
+   "es": "¿Puedo interrumpirle un momento?",
+   "en": "May I interrupt you briefly?"
+  },
+  "options": [
+   "unterbrechen",
+   "brechen",
+   "abbrechen"
+  ]
+ },
+ {
+  "id": "goe-b2-2ed33227cb2d",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Diskussion",
+  "sentence": "Da muss ich Ihnen ___.",
+  "answer": "widersprechen",
+  "explanation": {
+   "es": "widersprechen + dativo = contradecir.",
+   "de": "jemandem widersprechen.",
+   "en": "contradict."
+  },
+  "translation": {
+   "es": "Ahí tengo que contradecirle.",
+   "en": "I have to disagree with you there."
+  },
+  "options": [
+   "widersprechen",
+   "versprechen",
+   "besprechen"
+  ]
+ },
+ {
+  "id": "goe-b2-d6335bacb81b",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Diskussion",
+  "sentence": "Das hängt ___ ab, wie viel Zeit man hat.",
+  "answer": "davon",
+  "explanation": {
+   "es": "abhängen von → davon.",
+   "de": "abhängen von.",
+   "en": "depends on."
+  },
+  "translation": {
+   "es": "Depende de cuánto tiempo tengas.",
+   "en": "That depends on how much time you have."
+  },
+  "options": [
+   "davon",
+   "darauf",
+   "dafür"
+  ]
+ },
+ {
+  "id": "goe-b2-969ba3ba8bc1",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Beschwerde",
+  "sentence": "Ich ___ Sie, mir den Betrag bis Ende des Monats zu erstatten.",
+  "answer": "bitte",
+  "explanation": {
+   "es": "jemanden bitten, etwas zu tun = pedir.",
+   "de": "bitten + zu-Infinitiv.",
+   "en": "ask someone to."
+  },
+  "translation": {
+   "es": "Le pido que me reembolse el importe antes de fin de mes.",
+   "en": "I ask you to refund the amount by the end of the month."
+  },
+  "options": [
+   "bitte",
+   "frage",
+   "sage"
+  ]
+ },
+ {
+  "id": "goe-b2-d41c071ea43d",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Beschwerde",
+  "sentence": "___ Ihrer Werbung sollte das Gerät leise sein.",
+  "answer": "Laut",
+  "explanation": {
+   "es": "laut = según.",
+   "de": "laut + Dativ/Genitiv.",
+   "en": "according to."
+  },
+  "translation": {
+   "es": "Según su publicidad, el aparato debía ser silencioso.",
+   "en": "According to your advert the device should be quiet."
+  },
+  "options": [
+   "Laut",
+   "Wegen",
+   "Trotz"
+  ]
+ },
+ {
+  "id": "goe-b2-c410c7c199bd",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Beschwerde",
+  "sentence": "___ mehrfacher Nachfrage habe ich keine Antwort erhalten.",
+  "answer": "Trotz",
+  "explanation": {
+   "es": "trotz + genitivo = a pesar de.",
+   "de": "trotz + Genitiv.",
+   "en": "despite."
+  },
+  "translation": {
+   "es": "A pesar de preguntar varias veces no recibí respuesta.",
+   "en": "Despite repeated enquiries I received no answer."
+  },
+  "options": [
+   "Trotz",
+   "Wegen",
+   "Statt"
+  ]
+ },
+ {
+  "id": "goe-b2-a5ced1a0d6a1",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Vortrag",
+  "sentence": "Zunächst möchte ich ___ die Struktur meines Vortrags geben.",
+  "answer": "einen Überblick über",
+  "explanation": {
+   "es": "Überblick über = visión general de.",
+   "de": "einen Überblick über etwas geben.",
+   "en": "overview of."
+  },
+  "translation": {
+   "es": "Primero quiero dar una visión general de la estructura.",
+   "en": "First I'd like to give an overview of the structure of my talk."
+  },
+  "options": [
+   "einen Überblick über",
+   "einen Überblick an",
+   "einen Blick über"
+  ]
+ },
+ {
+  "id": "goe-b2-4711adc80b71",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Vortrag",
+  "sentence": "___ komme ich zu den Nachteilen.",
+  "answer": "Anschließend",
+  "explanation": {
+   "es": "anschließend = a continuación.",
+   "de": "Überleitung: anschließend.",
+   "en": "next."
+  },
+  "translation": {
+   "es": "A continuación paso a las desventajas.",
+   "en": "Next I'll turn to the disadvantages."
+  },
+  "options": [
+   "Anschließend",
+   "Anschluss",
+   "Abschließend zu"
+  ]
+ },
+ {
+  "id": "goe-b2-ab502483624c",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Vortrag",
+  "sentence": "___ lässt sich sagen, dass beide Modelle Vorteile haben.",
+  "answer": "Zusammenfassend",
+  "explanation": {
+   "es": "zusammenfassend = en resumen.",
+   "de": "Schluss: zusammenfassend.",
+   "en": "in summary."
+  },
+  "translation": {
+   "es": "En resumen, ambos modelos tienen ventajas.",
+   "en": "In summary, both models have advantages."
+  },
+  "options": [
+   "Zusammenfassend",
+   "Zusammenfassung",
+   "Zusammen"
+  ]
+ },
+ {
+  "id": "goe-b2-fca3dd7e56c1",
+  "level": "G-B2",
+  "kind": "gap",
+  "topic": "Diskussion",
+  "sentence": "Das ist ein wichtiges ___, aber nicht das einzige.",
+  "answer": "Argument",
+  "explanation": {
+   "es": "das Argument.",
+   "de": "das Argument.",
+   "en": "argument."
+  },
+  "translation": {
+   "es": "Es un argumento importante, pero no el único.",
+   "en": "That's an important argument, but not the only one."
+  },
+  "hint": "Argument"
+ },
+ {
+  "id": "goe-b2-34defbc91a27",
+  "level": "G-B2",
+  "kind": "gap",
+  "topic": "Beschwerde",
+  "sentence": "Ich bitte um eine schnelle ___.",
+  "answer": "Lösung",
+  "explanation": {
+   "es": "Pido una solución rápida.",
+   "de": "um eine Lösung bitten.",
+   "en": "ask for a solution."
+  },
+  "translation": {
+   "es": "Pido una solución rápida.",
+   "en": "I ask for a quick solution."
+  },
+  "hint": "Lösung/Antwort",
+  "alternatives": [
+   "Antwort",
+   "Rückmeldung"
+  ]
+ },
+ {
+  "id": "goe-b2-88dd8c6e5dfa",
+  "level": "G-B2",
+  "kind": "order",
+  "topic": "Vortrag",
+  "sentence": "",
+  "answer": "Ich komme jetzt zum Schluss",
+  "explanation": {
+   "es": "Verbo en posición 2.",
+   "de": "Verb Position 2.",
+   "en": "Verb second."
+  },
+  "translation": {
+   "es": "Ahora llego a la conclusión.",
+   "en": "I'm now coming to the end."
+  },
+  "options": [
+   "jetzt",
+   "zum",
+   "Ich",
+   "Schluss",
+   "komme"
+  ]
+ },
+ {
   "id": "goe-b2-r6b5d5f8469b",
   "level": "G-B2",
   "kind": "reading",
@@ -511,6 +795,198 @@
    "es": "Hablar el idioma que mejor dominan.",
    "de": "Die Sprache, die sie am besten beherrschen.",
    "en": "Speak the language they know best."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b2-hf564f2c4f78",
+  "level": "G-B2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Wer nutzte den Coworking-Space am Anfang hauptsächlich?",
+  "options": [
+   "Angestellte großer Firmen",
+   "Freiberufler aus der Kreativbranche",
+   "Studierende",
+   "Rentner"
+  ],
+  "answer": "Freiberufler aus der Kreativbranche",
+  "passage": "h-g-b2-0f9751d358",
+  "explanation": {
+   "es": "Al principio, casi solo freelancers creativos.",
+   "de": "Anfangs fast nur kreative Freiberufler.",
+   "en": "At first mostly creative freelancers."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b2-h793c3cda57c",
+  "level": "G-B2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Warum kommen heute auch Angestellte?",
+  "options": [
+   "Ihre Firma hat kein Büro mehr.",
+   "Sie suchen eine neue Stelle.",
+   "Es ist billiger als zu Hause.",
+   "Sie fühlen sich zu Hause einsam oder haben keinen ruhigen Platz."
+  ],
+  "answer": "Sie fühlen sich zu Hause einsam oder haben keinen ruhigen Platz.",
+  "passage": "h-g-b2-0f9751d358",
+  "explanation": {
+   "es": "Se sienten solos o no tienen un lugar tranquilo en casa.",
+   "de": "Zu Hause fühlen sie sich einsam oder es ist nicht ruhig.",
+   "en": "They feel lonely or lack a quiet place at home."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b2-hcff43bae0f3",
+  "level": "G-B2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Warum zahlen manche Arbeitgeber die Kosten?",
+  "options": [
+   "Die Mitarbeiter verlangen es.",
+   "Das Gesetz schreibt es vor.",
+   "Sie sparen dadurch Büroflächen.",
+   "Frau Demir gibt Rabatt."
+  ],
+  "answer": "Sie sparen dadurch Büroflächen.",
+  "passage": "h-g-b2-0f9751d358",
+  "explanation": {
+   "es": "Así ahorran superficie de oficina.",
+   "de": "So sparen sie Büroflächen ein.",
+   "en": "They save office space."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b2-h87d986e8156",
+  "level": "G-B2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was ist Frau Demir am wichtigsten?",
+  "options": [
+   "moderne Schreibtische",
+   "ein günstiger Preis",
+   "die Gemeinschaft",
+   "lange Öffnungszeiten"
+  ],
+  "answer": "die Gemeinschaft",
+  "passage": "h-g-b2-0f9751d358",
+  "explanation": {
+   "es": "Lo más importante es la comunidad.",
+   "de": "Die Gemeinschaft, z. B. das Mittagessen am Donnerstag.",
+   "en": "The community, e.g. the Thursday lunch."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b2-h8939814588e",
+  "level": "G-B2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Wo entsteht laut Vortrag der größte Teil der Abfälle?",
+  "options": [
+   "in Supermärkten",
+   "in Restaurants",
+   "in privaten Haushalten",
+   "in der Landwirtschaft"
+  ],
+  "answer": "in privaten Haushalten",
+  "passage": "h-g-b2-7e74edcbb4",
+  "explanation": {
+   "es": "Más de la mitad se produce en los hogares.",
+   "de": "Mehr als die Hälfte in privaten Haushalten.",
+   "en": "More than half in private households."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b2-h733666f6989",
+  "level": "G-B2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was bedeutet das Mindesthaltbarkeitsdatum?",
+  "options": [
+   "Das Produkt muss bis dahin gegessen werden.",
+   "Danach darf man es nicht mehr verkaufen.",
+   "Bis dahin garantiert der Hersteller die Qualität.",
+   "Danach ist das Produkt giftig."
+  ],
+  "answer": "Bis dahin garantiert der Hersteller die Qualität.",
+  "passage": "h-g-b2-7e74edcbb4",
+  "explanation": {
+   "es": "Solo garantiza la calidad hasta esa fecha.",
+   "de": "Es garantiert nur die Qualität bis zu diesem Tag.",
+   "en": "It only guarantees quality until that date."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b2-ha78e4fa7310",
+  "level": "G-B2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was sagt die Rednerin über Joghurt und Nudeln?",
+  "options": [
+   "Sie sind besonders gefährlich.",
+   "Sie halten nur wenige Tage.",
+   "Man soll sie sofort wegwerfen.",
+   "Man kann sie oft noch lange essen."
+  ],
+  "answer": "Man kann sie oft noch lange essen.",
+  "passage": "h-g-b2-7e74edcbb4",
+  "explanation": {
+   "es": "A menudo se pueden comer semanas después.",
+   "de": "Oft noch Wochen später essbar.",
+   "en": "Often still edible weeks later."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b2-h638fcb098af",
+  "level": "G-B2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was ist ein Fair-Teiler?",
+  "options": [
+   "ein Supermarkt mit Rabatten",
+   "eine Kochschule",
+   "eine Bäckerei",
+   "ein öffentlicher Kühlschrank zum kostenlosen Bedienen"
+  ],
+  "answer": "ein öffentlicher Kühlschrank zum kostenlosen Bedienen",
+  "passage": "h-g-b2-7e74edcbb4",
+  "explanation": {
+   "es": "Un frigorífico público donde cualquiera toma gratis.",
+   "de": "Ein öffentlicher Kühlschrank, an dem sich jeder kostenlos bedient.",
+   "en": "A public fridge where anyone can help themselves."
   },
   "translation": {
    "es": "",

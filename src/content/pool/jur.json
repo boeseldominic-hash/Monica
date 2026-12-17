@@ -845,6 +845,480 @@
   "hint": "Mieter"
  },
  {
+  "id": "jur-f1721f1315d4",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Vertragsrecht",
+  "sentence": "Der Vertrag kommt durch Angebot und ___ zustande.",
+  "answer": "Annahme",
+  "explanation": {
+   "es": "Annahme = aceptación.",
+   "de": "Angebot und Annahme.",
+   "en": "acceptance."
+  },
+  "translation": {
+   "es": "El contrato se perfecciona con oferta y aceptación.",
+   "en": "A contract is formed by offer and acceptance."
+  },
+  "options": [
+   "Annahme",
+   "Abnahme",
+   "Aufnahme"
+  ]
+ },
+ {
+  "id": "jur-8477b97d537d",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Vertragsrecht",
+  "sentence": "Ein Vertrag mit einem Minderjährigen ist schwebend ___.",
+  "answer": "unwirksam",
+  "explanation": {
+   "es": "schwebend unwirksam = ineficaz pendiente (de aprobación).",
+   "de": "schwebend unwirksam.",
+   "en": "provisionally invalid."
+  },
+  "translation": {
+   "es": "El contrato con un menor es provisionalmente ineficaz.",
+   "en": "A contract with a minor is provisionally invalid."
+  },
+  "options": [
+   "unwirksam",
+   "wirksam",
+   "unwirklich"
+  ]
+ },
+ {
+  "id": "jur-63e1eb70ec0c",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Vertragsrecht",
+  "sentence": "Sie können den Kaufvertrag innerhalb von 14 Tagen ___.",
+  "answer": "widerrufen",
+  "explanation": {
+   "es": "widerrufen = desistir/revocar (¡una sola e!).",
+   "de": "widerrufen, nicht \"wiederrufen\".",
+   "en": "withdraw."
+  },
+  "translation": {
+   "es": "Puede desistir del contrato en 14 días.",
+   "en": "You can withdraw from the purchase contract within 14 days."
+  },
+  "options": [
+   "widerrufen",
+   "wiederrufen",
+   "abrufen"
+  ]
+ },
+ {
+  "id": "jur-d3cd68883976",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Vertragsrecht",
+  "sentence": "Die Ware hatte bei Übergabe einen ___.",
+  "answer": "Mangel",
+  "explanation": {
+   "es": "Mangel = defecto.",
+   "de": "einen Mangel haben.",
+   "en": "defect."
+  },
+  "translation": {
+   "es": "La mercancía tenía un defecto en la entrega.",
+   "en": "The goods had a defect on delivery."
+  },
+  "options": [
+   "Mangel",
+   "Mängel",
+   "Mangeln"
+  ]
+ },
+ {
+  "id": "jur-47dd4aaabea6",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Vertragsrecht",
+  "sentence": "Der Käufer verlangt zunächst ___, also Reparatur oder Ersatz.",
+  "answer": "Nacherfüllung",
+  "explanation": {
+   "es": "Nacherfüllung = cumplimiento posterior (reparar o sustituir).",
+   "de": "Nacherfüllung.",
+   "en": "subsequent performance."
+  },
+  "translation": {
+   "es": "El comprador pide primero reparación o sustitución.",
+   "en": "The buyer first demands repair or replacement."
+  },
+  "options": [
+   "Nacherfüllung",
+   "Erfüllung",
+   "Nachfüllung"
+  ]
+ },
+ {
+  "id": "jur-7ce6bc6384e9",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Arbeitsrecht",
+  "sentence": "Die Probezeit dauert in der Regel sechs ___.",
+  "answer": "Monate",
+  "explanation": {
+   "es": "Nominativo plural: sechs Monate.",
+   "de": "sechs Monate.",
+   "en": "six months."
+  },
+  "translation": {
+   "es": "El periodo de prueba suele durar seis meses.",
+   "en": "The probation period usually lasts six months."
+  },
+  "options": [
+   "Monate",
+   "Monaten",
+   "Monat"
+  ]
+ },
+ {
+  "id": "jur-0e47a5dacdc2",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Arbeitsrecht",
+  "sentence": "Der Arbeitgeber hat ihm fristlos ___.",
+  "answer": "gekündigt",
+  "explanation": {
+   "es": "kündigen → gekündigt.",
+   "de": "jemandem kündigen.",
+   "en": "dismissed without notice."
+  },
+  "translation": {
+   "es": "El empleador lo despidió sin preaviso.",
+   "en": "The employer dismissed him without notice."
+  },
+  "options": [
+   "gekündigt",
+   "gekündet",
+   "gekündigen"
+  ]
+ },
+ {
+  "id": "jur-ba31feac0cf9",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Arbeitsrecht",
+  "sentence": "Gegen die Kündigung kann sie innerhalb von drei Wochen ___ erheben.",
+  "answer": "Klage",
+  "explanation": {
+   "es": "Klage erheben = presentar demanda.",
+   "de": "Kündigungsschutzklage.",
+   "en": "file a claim."
+  },
+  "translation": {
+   "es": "Puede demandar contra el despido en tres semanas.",
+   "en": "She can file a claim against the dismissal within three weeks."
+  },
+  "options": [
+   "Klage",
+   "Klagen",
+   "Anklage"
+  ]
+ },
+ {
+  "id": "jur-9e70411d8a8a",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Arbeitsrecht",
+  "sentence": "Er hat Anspruch ___ 24 Tage Urlaub.",
+  "answer": "auf",
+  "explanation": {
+   "es": "Anspruch auf = derecho a.",
+   "de": "Anspruch auf etwas haben.",
+   "en": "entitled to."
+  },
+  "translation": {
+   "es": "Tiene derecho a 24 días de vacaciones.",
+   "en": "He is entitled to 24 days' leave."
+  },
+  "options": [
+   "auf",
+   "an",
+   "für"
+  ]
+ },
+ {
+  "id": "jur-0e50df2cccc4",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Strafrecht",
+  "sentence": "Der Angeklagte wurde ___ gesprochen.",
+  "answer": "frei",
+  "explanation": {
+   "es": "freisprechen = absolver.",
+   "de": "freigesprochen.",
+   "en": "acquitted."
+  },
+  "translation": {
+   "es": "El acusado fue absuelto.",
+   "en": "The defendant was acquitted."
+  },
+  "options": [
+   "frei",
+   "freie",
+   "befreit"
+  ]
+ },
+ {
+  "id": "jur-d679cee98922",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Strafrecht",
+  "sentence": "Die Staatsanwaltschaft hat ___ erhoben.",
+  "answer": "Anklage",
+  "explanation": {
+   "es": "Anklage erheben = formular acusación.",
+   "de": "Anklage (Strafrecht).",
+   "en": "indictment."
+  },
+  "translation": {
+   "es": "La fiscalía presentó acusación.",
+   "en": "The prosecution brought charges."
+  },
+  "options": [
+   "Anklage",
+   "Klage",
+   "Anzeige"
+  ]
+ },
+ {
+  "id": "jur-b7c073f05472",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Strafrecht",
+  "sentence": "Sie hat bei der Polizei ___ erstattet.",
+  "answer": "Anzeige",
+  "explanation": {
+   "es": "Anzeige erstatten = denunciar.",
+   "de": "Anzeige erstatten.",
+   "en": "file a report."
+  },
+  "translation": {
+   "es": "Presentó una denuncia en la policía.",
+   "en": "She filed a report with the police."
+  },
+  "options": [
+   "Anzeige",
+   "Anklage",
+   "Aussage"
+  ]
+ },
+ {
+  "id": "jur-c24dab94fcff",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Strafrecht",
+  "sentence": "Als Beschuldigter haben Sie das Recht zu ___.",
+  "answer": "schweigen",
+  "explanation": {
+   "es": "derecho a guardar silencio.",
+   "de": "Recht zu schweigen.",
+   "en": "remain silent."
+  },
+  "translation": {
+   "es": "Como investigado tiene derecho a guardar silencio.",
+   "en": "As a suspect you have the right to remain silent."
+  },
+  "options": [
+   "schweigen",
+   "schweigend",
+   "geschwiegen"
+  ]
+ },
+ {
+  "id": "jur-bd2849f3a718",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Verfahren",
+  "sentence": "Die Verhandlung wurde auf nächsten Monat ___.",
+  "answer": "vertagt",
+  "explanation": {
+   "es": "vertagen = aplazar.",
+   "de": "vertagen.",
+   "en": "adjourned."
+  },
+  "translation": {
+   "es": "La vista se aplazó al mes que viene.",
+   "en": "The hearing was adjourned to next month."
+  },
+  "options": [
+   "vertagt",
+   "getagt",
+   "verträgt"
+  ]
+ },
+ {
+  "id": "jur-159b69729d56",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Mietrecht",
+  "sentence": "Der Mieter muss die ___ von drei Monaten einhalten.",
+  "answer": "Kündigungsfrist",
+  "explanation": {
+   "es": "Kündigungsfrist = plazo de preaviso.",
+   "de": "die Kündigungsfrist.",
+   "en": "notice period."
+  },
+  "translation": {
+   "es": "El inquilino debe respetar el preaviso de tres meses.",
+   "en": "The tenant must observe the three-month notice period."
+  },
+  "options": [
+   "Kündigungsfrist",
+   "Kündigungsfristen",
+   "Kündigungszeit"
+  ]
+ },
+ {
+  "id": "jur-9d17cacad482",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Mietrecht",
+  "sentence": "Die ___ darf höchstens drei Monatsmieten betragen.",
+  "answer": "Kaution",
+  "explanation": {
+   "es": "Kaution = fianza.",
+   "de": "die Mietkaution.",
+   "en": "deposit."
+  },
+  "translation": {
+   "es": "La fianza no puede superar tres mensualidades.",
+   "en": "The deposit may not exceed three months' rent."
+  },
+  "options": [
+   "Kaution",
+   "Kautionen",
+   "Kaufpreis"
+  ]
+ },
+ {
+  "id": "jur-b7a18a341c76",
+  "level": "JUR",
+  "kind": "choice",
+  "topic": "Mietrecht",
+  "sentence": "Bei Schimmel kann der Mieter die Miete ___.",
+  "answer": "mindern",
+  "explanation": {
+   "es": "mindern = reducir.",
+   "de": "Miete mindern.",
+   "en": "reduce."
+  },
+  "translation": {
+   "es": "Con moho, el inquilino puede reducir el alquiler.",
+   "en": "With mould, the tenant can reduce the rent."
+  },
+  "options": [
+   "mindern",
+   "vermindert",
+   "minder"
+  ]
+ },
+ {
+  "id": "jur-74b039121920",
+  "level": "JUR",
+  "kind": "gap",
+  "topic": "Vertragsrecht",
+  "sentence": "Wer etwas unterschreibt, gibt eine ___ ab.",
+  "answer": "Willenserklärung",
+  "explanation": {
+   "es": "Willenserklärung = declaración de voluntad.",
+   "de": "die Willenserklärung.",
+   "en": "declaration of intent."
+  },
+  "translation": {
+   "es": "Quien firma emite una declaración de voluntad.",
+   "en": "Signing something is a declaration of intent."
+  },
+  "hint": "Willens…"
+ },
+ {
+  "id": "jur-3162dfc9802e",
+  "level": "JUR",
+  "kind": "gap",
+  "topic": "Verfahren",
+  "sentence": "Der Richter verkündet das ___.",
+  "answer": "Urteil",
+  "explanation": {
+   "es": "Urteil = sentencia.",
+   "de": "das Urteil.",
+   "en": "judgment."
+  },
+  "translation": {
+   "es": "El juez pronuncia la sentencia.",
+   "en": "The judge pronounces the judgment."
+  },
+  "hint": "Urteil"
+ },
+ {
+  "id": "jur-d66b0d75809f",
+  "level": "JUR",
+  "kind": "gap",
+  "topic": "Strafrecht",
+  "sentence": "Er wurde zu einer ___ von 2.000 Euro verurteilt.",
+  "answer": "Geldstrafe",
+  "explanation": {
+   "es": "Geldstrafe = multa (penal).",
+   "de": "die Geldstrafe.",
+   "en": "fine."
+  },
+  "translation": {
+   "es": "Fue condenado a una multa de 2.000 euros.",
+   "en": "He was fined 2,000 euros."
+  },
+  "hint": "Geldstrafe"
+ },
+ {
+  "id": "jur-7db1983d8028",
+  "level": "JUR",
+  "kind": "gap",
+  "topic": "Arbeitsrecht",
+  "sentence": "Bei Krankheit braucht man ab dem dritten Tag eine ___.",
+  "answer": "Arbeitsunfähigkeitsbescheinigung",
+  "explanation": {
+   "es": "La baja médica.",
+   "de": "Die AU-Bescheinigung.",
+   "en": "sick note."
+  },
+  "translation": {
+   "es": "Desde el tercer día hace falta la baja médica.",
+   "en": "From day three you need a sick note."
+  },
+  "hint": "Arbeitsunfähigkeitsbescheinigung",
+  "alternatives": [
+   "AU-Bescheinigung",
+   "Krankmeldung"
+  ]
+ },
+ {
+  "id": "jur-91d82b217008",
+  "level": "JUR",
+  "kind": "order",
+  "topic": "Verfahren",
+  "sentence": "",
+  "answer": "Das Urteil wird morgen verkündet",
+  "explanation": {
+   "es": "Pasiva: wird … verkündet.",
+   "de": "Vorgangspassiv.",
+   "en": "Passive voice."
+  },
+  "translation": {
+   "es": "La sentencia se dictará mañana.",
+   "en": "The judgment will be pronounced tomorrow."
+  },
+  "options": [
+   "wird",
+   "Das",
+   "verkündet",
+   "Urteil",
+   "morgen"
+  ]
+ },
+ {
   "id": "jur-rb1f8f8ca600",
   "level": "JUR",
   "kind": "reading",
@@ -1222,6 +1696,102 @@
    "es": "Un acuerdo de 3.200 euros.",
    "de": "Einen Vergleich: 3.200 Euro.",
    "en": "A settlement of 3,200 euros."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "jur-hd72d06ca7aa",
+  "level": "JUR",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Wie hoch soll die neue Miete sein?",
+  "options": [
+   "950 Euro",
+   "920 Euro",
+   "850 Euro",
+   "800 Euro"
+  ],
+  "answer": "920 Euro",
+  "passage": "h-jur-ebde423285",
+  "explanation": {
+   "es": "De 800 a 920 euros, un 15 % más.",
+   "de": "Statt 800 Euro dann 920 Euro.",
+   "en": "920 instead of 800 euros."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "jur-h31a2a32b1b9",
+  "level": "JUR",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Warum ist die frühere Erhöhung wichtig?",
+  "options": [
+   "Sie war zu niedrig.",
+   "Sie zählt bei der Kappungsgrenze mit.",
+   "Sie wird zurückgezahlt.",
+   "Sie war rechtswidrig."
+  ],
+  "answer": "Sie zählt bei der Kappungsgrenze mit.",
+  "passage": "h-jur-ebde423285",
+  "explanation": {
+   "es": "Cuenta dentro del límite del 15 % en tres años.",
+   "de": "Sie zählt zu den 15 Prozent in drei Jahren.",
+   "en": "It counts towards the 15 % cap over three years."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "jur-h72e6a3b8f13",
+  "level": "JUR",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Wie viel Zeit hat Frau Ortega für ihre Antwort?",
+  "options": [
+   "eine Woche",
+   "drei Jahre",
+   "sie muss sofort antworten",
+   "bis Ende des übernächsten Monats"
+  ],
+  "answer": "bis Ende des übernächsten Monats",
+  "passage": "h-jur-ebde423285",
+  "explanation": {
+   "es": "Tiene hasta el final del mes subsiguiente.",
+   "de": "Bis zum Ende des übernächsten Monats.",
+   "en": "Until the end of the month after next."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "jur-hdb83de88f2b",
+  "level": "JUR",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was empfiehlt die Anwältin?",
+  "options": [
+   "der Erhöhung vollständig zuzustimmen",
+   "sofort zu kündigen",
+   "nur einem Teil zuzustimmen und schriftlich zu begründen",
+   "nicht zu reagieren"
+  ],
+  "answer": "nur einem Teil zuzustimmen und schriftlich zu begründen",
+  "passage": "h-jur-ebde423285",
+  "explanation": {
+   "es": "Aceptar solo una parte y justificarlo por escrito.",
+   "de": "Teilweise zustimmen, schriftlich begründet.",
+   "en": "Agree only in part, with written reasons."
   },
   "translation": {
    "es": "",

@@ -97,22 +97,26 @@ for l in LEVELS: MIN_WORDS[f"g-{l}"] = min(MIN_WORDS[l], 90)
 texts, qcount = {}, {}
 for level in TRACKS:
     items = json.loads((ROOT / "src" / "content" / "pool" / f"{level}.json").read_text())
-    for src in files(ROOT / "scripts" / "pool-src" / "texte", level):
+    sources = [(f, False) for f in files(ROOT / "scripts" / "pool-src" / "texte", level)]
+    sources += [(f, True) for f in files(ROOT / "scripts" / "pool-src" / "hoeren", level)]  # Hörtexte: werden vorgelesen
+    for src, listen in sources:
+        folder = "hoeren" if listen else "texte"
         cur = None
         for no, line in enumerate(src.read_text().splitlines() + ["## "], 1):
-            where = f"texte/{src.name}:{no}"
+            where = f"{folder}/{src.name}:{no}"
             if line.startswith("#") and not line.startswith("## "):
                 continue
             if line.startswith("## "):
                 if cur:
                     if len(cur["qs"]) < 2: errors.append(f"{cur['where']}: weniger als 2 Fragen")
-                    if len(cur["text"].split()) < MIN_WORDS[level]: errors.append(f"{cur['where']}: Text zu kurz")
+                    if len(cur["text"].split()) < (min(MIN_WORDS[level], 90) if listen else MIN_WORDS[level]): errors.append(f"{cur['where']}: Text zu kurz")
                 if line[3:].strip():
                     title = line[3:].strip()
-                    tid = f"t-{level}-" + hashlib.sha256(f"{level}|{title}".encode()).hexdigest()[:10]
+                    tid = ("h-" if listen else "t-") + f"{level}-" + hashlib.sha256(f"{level}|{title}".encode()).hexdigest()[:10]
                     if tid in texts: errors.append(f"{where}: Titel doppelt")
                     cur = {"id": tid, "title": title, "lines": [], "qs": [], "where": where, "text": ""}
                     texts[tid] = {"level": level.upper(), "title": title, "text": ""}
+                    if listen: texts[tid]["listen"] = True
                 continue
             if cur is None:
                 continue
@@ -124,7 +128,7 @@ for level in TRACKS:
                 if len(opts) != 4 or ans not in opts or len(set(opts)) != 4: errors.append(f"{where}: 4 Optionen, Lösung darunter"); continue
                 fp = hashlib.sha256(f"{cur['id']}|{norm(q)}".encode()).hexdigest()
                 random.Random(fp).shuffle(opts)  # Position der richtigen Antwort zufällig, aber fest
-                items.append({"id": f"{idp(level)}-r{fp[:11]}", "level": level.upper(), "kind": "reading", "topic": "Leseverstehen",
+                items.append({"id": f"{idp(level)}-{'h' if listen else 'r'}{fp[:11]}", "level": level.upper(), "kind": "reading", "topic": "Hörverstehen" if listen else "Leseverstehen",
                               "sentence": q, "options": opts, "answer": ans, "passage": cur["id"],
                               "explanation": {"es": ees, "de": ede, "en": een}, "translation": {"es": "", "en": ""}})
                 cur["qs"].append(q)

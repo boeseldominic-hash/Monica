@@ -20322,5 +20322,101 @@
    "es": "",
    "en": ""
   }
+ },
+ {
+  "id": "a2-ha7fa0548d84",
+  "level": "A2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Seit wann ist Herr Ruiz krank?",
+  "options": [
+   "seit gestern",
+   "seit einer Woche",
+   "seit heute Morgen",
+   "seit drei Tagen"
+  ],
+  "answer": "seit drei Tagen",
+  "passage": "h-a2-2fa4c3faad",
+  "explanation": {
+   "es": "Lleva tres días con dolor de garganta y fiebre.",
+   "de": "Seit drei Tagen Halsschmerzen und Fieber.",
+   "en": "Three days of sore throat and fever."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-h6282e0fb2d4",
+  "level": "A2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Wann hat er den Termin?",
+  "options": [
+   "um 15:30 Uhr",
+   "morgen früh",
+   "um 13 Uhr",
+   "heute Vormittag"
+  ],
+  "answer": "um 15:30 Uhr",
+  "passage": "h-a2-2fa4c3faad",
+  "explanation": {
+   "es": "Por la mañana está lleno; a las 15:30.",
+   "de": "Vormittags ist alles voll, also 15 Uhr 30.",
+   "en": "The morning is full, so 3:30 pm."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-h2417f6de034",
+  "level": "A2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was soll er mitbringen?",
+  "options": [
+   "seine Versicherungskarte",
+   "ein Rezept",
+   "Geld",
+   "ein Foto"
+  ],
+  "answer": "seine Versicherungskarte",
+  "passage": "h-a2-2fa4c3faad",
+  "explanation": {
+   "es": "La tarjeta del seguro médico.",
+   "de": "Die Versicherungskarte.",
+   "en": "His insurance card."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-ha7c1221251e",
+  "level": "A2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Warum soll er früher kommen?",
+  "options": [
+   "Der Arzt hat wenig Zeit.",
+   "Er muss bezahlen.",
+   "Die Praxis schließt früher.",
+   "Er muss ein Formular ausfüllen."
+  ],
+  "answer": "Er muss ein Formular ausfüllen.",
+  "passage": "h-a2-2fa4c3faad",
+  "explanation": {
+   "es": "Es paciente nuevo y debe rellenar un formulario.",
+   "de": "Als neuer Patient muss er ein Formular ausfüllen.",
+   "en": "As a new patient he must fill in a form."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
  }
 ]

@@ -948,6 +948,546 @@
   "hint": "Schutzausrüstung"
  },
  {
+  "id": "tech-47cc945b5d30",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Werkstatt",
+  "sentence": "Bitte ___ Sie die Schraube mit 20 Newtonmetern an.",
+  "answer": "ziehen",
+  "explanation": {
+   "es": "anziehen = apretar.",
+   "de": "eine Schraube anziehen.",
+   "en": "tighten."
+  },
+  "translation": {
+   "es": "Apriete el tornillo a 20 Nm.",
+   "en": "Please tighten the screw to 20 Nm."
+  },
+  "options": [
+   "ziehen",
+   "zieht",
+   "machen"
+  ]
+ },
+ {
+  "id": "tech-44d1485c39c9",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Werkstatt",
+  "sentence": "Für diese Arbeit brauchen Sie eine ___ und einen Gehörschutz.",
+  "answer": "Schutzbrille",
+  "explanation": {
+   "es": "Schutzbrille = gafas de protección.",
+   "de": "die Schutzbrille.",
+   "en": "safety goggles."
+  },
+  "translation": {
+   "es": "Necesita gafas de protección y protectores auditivos.",
+   "en": "You need safety goggles and ear protection."
+  },
+  "options": [
+   "Schutzbrille",
+   "Schutzbrillen",
+   "Sonnenbrille"
+  ]
+ },
+ {
+  "id": "tech-99143c413f3c",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Werkstatt",
+  "sentence": "Das Werkstück wird im Schraubstock ___.",
+  "answer": "eingespannt",
+  "explanation": {
+   "es": "einspannen = sujetar.",
+   "de": "ein Werkstück einspannen.",
+   "en": "clamp."
+  },
+  "translation": {
+   "es": "La pieza se sujeta en el tornillo de banco.",
+   "en": "The workpiece is clamped in the vice."
+  },
+  "options": [
+   "eingespannt",
+   "gespannt",
+   "eingespannen"
+  ]
+ },
+ {
+  "id": "tech-399129b7a341",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Werkstatt",
+  "sentence": "Die Maschine muss vor der Wartung ___ werden.",
+  "answer": "abgeschaltet",
+  "explanation": {
+   "es": "abschalten = apagar. Pasiva: muss abgeschaltet werden.",
+   "de": "Passiv mit Modalverb.",
+   "en": "Passive with modal."
+  },
+  "translation": {
+   "es": "La máquina debe apagarse antes del mantenimiento.",
+   "en": "The machine must be switched off before maintenance."
+  },
+  "options": [
+   "abgeschaltet",
+   "ausgeschaltet worden",
+   "abschalten"
+  ]
+ },
+ {
+  "id": "tech-0dc31cd45ede",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Werkstoffe",
+  "sentence": "Edelstahl ist besonders ___ gegen Korrosion.",
+  "answer": "beständig",
+  "explanation": {
+   "es": "beständig gegen = resistente a.",
+   "de": "korrosionsbeständig.",
+   "en": "resistant."
+  },
+  "translation": {
+   "es": "El acero inoxidable es muy resistente a la corrosión.",
+   "en": "Stainless steel is particularly resistant to corrosion."
+  },
+  "options": [
+   "beständig",
+   "ständig",
+   "anständig"
+  ]
+ },
+ {
+  "id": "tech-54eab087bc2d",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Werkstoffe",
+  "sentence": "Aluminium hat eine geringe ___ und ist deshalb leicht.",
+  "answer": "Dichte",
+  "explanation": {
+   "es": "Dichte = densidad.",
+   "de": "die Dichte.",
+   "en": "density."
+  },
+  "translation": {
+   "es": "El aluminio tiene baja densidad y por eso es ligero.",
+   "en": "Aluminium has a low density and is therefore light."
+  },
+  "options": [
+   "Dichte",
+   "Dicke",
+   "Dichtung"
+  ]
+ },
+ {
+  "id": "tech-fbaea3b4389d",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Werkstoffe",
+  "sentence": "Der Kunststoff wird bei hohen Temperaturen ___.",
+  "answer": "weich",
+  "explanation": {
+   "es": "weich werden = ablandarse.",
+   "de": "weich werden.",
+   "en": "soft."
+  },
+  "translation": {
+   "es": "El plástico se ablanda a altas temperaturas.",
+   "en": "The plastic becomes soft at high temperatures."
+  },
+  "options": [
+   "weich",
+   "weiche",
+   "weicht"
+  ]
+ },
+ {
+  "id": "tech-1b02377973ab",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Elektro",
+  "sentence": "Vor der Arbeit muss die Anlage ___ werden.",
+  "answer": "spannungsfrei geschaltet",
+  "explanation": {
+   "es": "spannungsfrei schalten = dejar sin tensión.",
+   "de": "Sicherheitsregel: spannungsfrei schalten.",
+   "en": "de-energise."
+  },
+  "translation": {
+   "es": "Antes del trabajo hay que dejar la instalación sin tensión.",
+   "en": "The system must be de-energised before work."
+  },
+  "options": [
+   "spannungsfrei geschaltet",
+   "spannend geschaltet",
+   "frei gespannt"
+  ]
+ },
+ {
+  "id": "tech-363fcfa8fdb7",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Elektro",
+  "sentence": "Die ___ ist durchgebrannt, deshalb gibt es keinen Strom.",
+  "answer": "Sicherung",
+  "explanation": {
+   "es": "Sicherung = fusible.",
+   "de": "die Sicherung.",
+   "en": "fuse."
+  },
+  "translation": {
+   "es": "Se ha fundido el fusible, por eso no hay corriente.",
+   "en": "The fuse has blown, so there is no power."
+  },
+  "options": [
+   "Sicherung",
+   "Sicherheit",
+   "Versicherung"
+  ]
+ },
+ {
+  "id": "tech-542cbbfc0f76",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Elektro",
+  "sentence": "Messen Sie bitte die ___ zwischen den beiden Kontakten.",
+  "answer": "Spannung",
+  "explanation": {
+   "es": "Spannung = tensión (voltios).",
+   "de": "die Spannung messen.",
+   "en": "voltage."
+  },
+  "translation": {
+   "es": "Mida la tensión entre los dos contactos.",
+   "en": "Please measure the voltage between the two contacts."
+  },
+  "options": [
+   "Spannung",
+   "Spannweite",
+   "Spanne"
+  ]
+ },
+ {
+  "id": "tech-1896e0b9b665",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Projekt",
+  "sentence": "Wir liegen zwei Wochen hinter dem ___.",
+  "answer": "Zeitplan",
+  "explanation": {
+   "es": "Zeitplan = cronograma.",
+   "de": "hinter dem Zeitplan liegen.",
+   "en": "behind schedule."
+  },
+  "translation": {
+   "es": "Vamos dos semanas por detrás del cronograma.",
+   "en": "We are two weeks behind schedule."
+  },
+  "options": [
+   "Zeitplan",
+   "Zeitpunkt",
+   "Zeitraum"
+  ]
+ },
+ {
+  "id": "tech-c5cc59b519ea",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Projekt",
+  "sentence": "Die Kosten dürfen das ___ nicht überschreiten.",
+  "answer": "Budget",
+  "explanation": {
+   "es": "das Budget = el presupuesto.",
+   "de": "das Budget.",
+   "en": "budget."
+  },
+  "translation": {
+   "es": "Los costes no pueden superar el presupuesto.",
+   "en": "Costs must not exceed the budget."
+  },
+  "options": [
+   "Budget",
+   "Büdget",
+   "Budgets"
+  ]
+ },
+ {
+  "id": "tech-2698048bfa0d",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Projekt",
+  "sentence": "Das Lastenheft beschreibt die ___ des Kunden.",
+  "answer": "Anforderungen",
+  "explanation": {
+   "es": "Anforderungen = requisitos.",
+   "de": "die Anforderungen.",
+   "en": "requirements."
+  },
+  "translation": {
+   "es": "El pliego de condiciones describe los requisitos del cliente.",
+   "en": "The specification describes the customer's requirements."
+  },
+  "options": [
+   "Anforderungen",
+   "Forderungen",
+   "Anfragen"
+  ]
+ },
+ {
+  "id": "tech-8deef4c95b02",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Projekt",
+  "sentence": "Bitte schicken Sie mir das Protokoll der ___ von gestern.",
+  "answer": "Besprechung",
+  "explanation": {
+   "es": "Besprechung = reunión.",
+   "de": "die Besprechung.",
+   "en": "meeting."
+  },
+  "translation": {
+   "es": "Envíeme el acta de la reunión de ayer.",
+   "en": "Please send me the minutes of yesterday's meeting."
+  },
+  "options": [
+   "Besprechung",
+   "Sprechung",
+   "Absprache"
+  ]
+ },
+ {
+  "id": "tech-0c182bcc7866",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Qualität",
+  "sentence": "Das Teil liegt außerhalb der ___.",
+  "answer": "Toleranz",
+  "explanation": {
+   "es": "Toleranz = tolerancia.",
+   "de": "außerhalb der Toleranz.",
+   "en": "outside tolerance."
+  },
+  "translation": {
+   "es": "La pieza está fuera de tolerancia.",
+   "en": "The part is out of tolerance."
+  },
+  "options": [
+   "Toleranz",
+   "Toleranzen",
+   "Tolerant"
+  ]
+ },
+ {
+  "id": "tech-5bec492faa67",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Qualität",
+  "sentence": "Jede zehnte Probe wird ___ geprüft.",
+  "answer": "stichprobenartig",
+  "explanation": {
+   "es": "stichprobenartig = por muestreo.",
+   "de": "Stichprobe = muestra.",
+   "en": "by random sampling."
+  },
+  "translation": {
+   "es": "Se comprueba por muestreo una de cada diez.",
+   "en": "Every tenth sample is randomly checked."
+  },
+  "options": [
+   "stichprobenartig",
+   "stichhaltig",
+   "stechend"
+  ]
+ },
+ {
+  "id": "tech-0be7c8a8a0fd",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "Qualität",
+  "sentence": "Wir müssen die ___ des Fehlers finden.",
+  "answer": "Ursache",
+  "explanation": {
+   "es": "Ursache = causa.",
+   "de": "die Ursache.",
+   "en": "cause."
+  },
+  "translation": {
+   "es": "Tenemos que encontrar la causa del fallo.",
+   "en": "We have to find the cause of the defect."
+  },
+  "options": [
+   "Ursache",
+   "Sache",
+   "Ursachen von"
+  ]
+ },
+ {
+  "id": "tech-a553f345fb77",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "IT",
+  "sentence": "Bitte ___ Sie das Programm neu.",
+  "answer": "starten",
+  "explanation": {
+   "es": "neu starten = reiniciar.",
+   "de": "neu starten.",
+   "en": "restart."
+  },
+  "translation": {
+   "es": "Reinicie el programa.",
+   "en": "Please restart the program."
+  },
+  "options": [
+   "starten",
+   "startet",
+   "start"
+  ]
+ },
+ {
+  "id": "tech-8c0e02afee29",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "IT",
+  "sentence": "Die Daten werden jede Nacht automatisch ___.",
+  "answer": "gesichert",
+  "explanation": {
+   "es": "sichern = hacer copia de seguridad.",
+   "de": "Daten sichern.",
+   "en": "backed up."
+  },
+  "translation": {
+   "es": "Los datos se guardan automáticamente cada noche.",
+   "en": "The data is backed up automatically every night."
+  },
+  "options": [
+   "gesichert",
+   "sicher",
+   "versichert"
+  ]
+ },
+ {
+  "id": "tech-1f7158b78afc",
+  "level": "TECH",
+  "kind": "choice",
+  "topic": "IT",
+  "sentence": "Der Server ist seit heute Morgen nicht ___.",
+  "answer": "erreichbar",
+  "explanation": {
+   "es": "erreichbar = accesible.",
+   "de": "erreichbar.",
+   "en": "reachable."
+  },
+  "translation": {
+   "es": "El servidor no está accesible desde esta mañana.",
+   "en": "The server has been unreachable since this morning."
+  },
+  "options": [
+   "erreichbar",
+   "reichbar",
+   "erreicht"
+  ]
+ },
+ {
+  "id": "tech-07d30a244d52",
+  "level": "TECH",
+  "kind": "gap",
+  "topic": "Werkstatt",
+  "sentence": "Für Bohrungen in Beton brauchen Sie eine ___.",
+  "answer": "Bohrmaschine",
+  "explanation": {
+   "es": "Bohrmaschine = taladro.",
+   "de": "die (Schlag-)Bohrmaschine.",
+   "en": "drill."
+  },
+  "translation": {
+   "es": "Para taladrar hormigón necesita un taladro.",
+   "en": "You need a drill for holes in concrete."
+  },
+  "hint": "Bohrmaschine",
+  "alternatives": [
+   "Schlagbohrmaschine"
+  ]
+ },
+ {
+  "id": "tech-b00bd5953fb2",
+  "level": "TECH",
+  "kind": "gap",
+  "topic": "Elektro",
+  "sentence": "Strom wird in ___ gemessen.",
+  "answer": "Ampere",
+  "explanation": {
+   "es": "Corriente en amperios.",
+   "de": "Die Stromstärke misst man in Ampere.",
+   "en": "Current is measured in amperes."
+  },
+  "translation": {
+   "es": "La corriente se mide en amperios.",
+   "en": "Current is measured in amperes."
+  },
+  "hint": "Einheit"
+ },
+ {
+  "id": "tech-24d7be1d005f",
+  "level": "TECH",
+  "kind": "gap",
+  "topic": "Projekt",
+  "sentence": "Das Projekt wurde rechtzeitig ___.",
+  "answer": "abgeschlossen",
+  "explanation": {
+   "es": "abschließen → abgeschlossen.",
+   "de": "Partizip II: abgeschlossen.",
+   "en": "completed."
+  },
+  "translation": {
+   "es": "El proyecto se terminó a tiempo.",
+   "en": "The project was completed on time."
+  },
+  "hint": "abschließen, Partizip"
+ },
+ {
+  "id": "tech-ba0ae6e4b6e1",
+  "level": "TECH",
+  "kind": "gap",
+  "topic": "Qualität",
+  "sentence": "Fehlerhafte Teile kommen in den ___.",
+  "answer": "Ausschuss",
+  "explanation": {
+   "es": "Ausschuss = piezas defectuosas/rechazo.",
+   "de": "der Ausschuss.",
+   "en": "scrap."
+  },
+  "translation": {
+   "es": "Las piezas defectuosas van al rechazo.",
+   "en": "Defective parts go to scrap."
+  },
+  "hint": "Ausschuss"
+ },
+ {
+  "id": "tech-63b50c7d2ba6",
+  "level": "TECH",
+  "kind": "order",
+  "topic": "Werkstatt",
+  "sentence": "",
+  "answer": "Ziehen Sie den Hebel nach unten",
+  "explanation": {
+   "es": "Imperativo formal: verbo primero.",
+   "de": "Imperativ mit Sie.",
+   "en": "Formal imperative."
+  },
+  "translation": {
+   "es": "Tire de la palanca hacia abajo.",
+   "en": "Pull the lever down."
+  },
+  "options": [
+   "Sie",
+   "den",
+   "Hebel",
+   "nach",
+   "Ziehen",
+   "unten"
+  ]
+ },
+ {
   "id": "tech-r170d1fb2b17",
   "level": "TECH",
   "kind": "reading",
@@ -1325,6 +1865,102 @@
    "es": "En contacto con clientes, a menudo C1.",
    "de": "Im Kundenkontakt oft C1.",
    "en": "Often C1 with customers."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "tech-h20e008febe1",
+  "level": "TECH",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was ist das Problem mit der Lieferung?",
+  "options": [
+   "Die Gehäuse haben die falsche Farbe.",
+   "Die Teile kamen zu spät.",
+   "Es fehlen Teile.",
+   "Die Bohrungen sind bei einem Teil der Gehäuse zu groß."
+  ],
+  "answer": "Die Bohrungen sind bei einem Teil der Gehäuse zu groß.",
+  "passage": "h-tech-657f25c797",
+  "explanation": {
+   "es": "En el 8 % los taladros son demasiado grandes.",
+   "de": "Bei 8 % sind die Bohrungen zu groß.",
+   "en": "In 8 % of parts the holes are too big."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "tech-h0bd2c056e04",
+  "level": "TECH",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Wie groß ist die erlaubte Toleranz?",
+  "options": [
+   "8 Prozent",
+   "plus minus 0,2 Millimeter",
+   "plus minus 0,1 Millimeter",
+   "2 Millimeter"
+  ],
+  "answer": "plus minus 0,1 Millimeter",
+  "passage": "h-tech-657f25c797",
+  "explanation": {
+   "es": "Tolerancia ±0,1 mm; la desviación es 0,2 mm.",
+   "de": "Toleranz ±0,1 mm, Abweichung 0,2 mm.",
+   "en": "Tolerance ±0.1 mm, deviation 0.2 mm."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "tech-h2728f152b5e",
+  "level": "TECH",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was war laut Frau Novak die Ursache?",
+  "options": [
+   "ein Fehler bei der Messung",
+   "ein Fehler im Plan",
+   "ein Problem mit einem Werkzeug an der Fräsmaschine",
+   "falsches Material"
+  ],
+  "answer": "ein Problem mit einem Werkzeug an der Fräsmaschine",
+  "passage": "h-tech-657f25c797",
+  "explanation": {
+   "es": "Un problema con una herramienta de la fresadora.",
+   "de": "Ein Werkzeugproblem an der Fräsmaschine.",
+   "en": "A tool problem on the milling machine."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "tech-hc714b721e4a",
+  "level": "TECH",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was passiert, wenn der Ersatz nicht bis Freitag kommt?",
+  "options": [
+   "Es gibt einen Rabatt.",
+   "Die Firma storniert den Auftrag.",
+   "Die Montage steht still.",
+   "Die Teile werden nachgearbeitet."
+  ],
+  "answer": "Die Montage steht still.",
+  "passage": "h-tech-657f25c797",
+  "explanation": {
+   "es": "Si no llega el viernes, se para el montaje.",
+   "de": "Sonst steht die Montage.",
+   "en": "Otherwise assembly stops."
   },
   "translation": {
    "es": "",

@@ -347,7 +347,8 @@
       "gap": "Type the missing word.",
       "order": "Put the words in the right order.",
       "match": "Match each German word with its translation.",
-      "reading": "Read the text and choose the correct answer."
+      "reading": "Read the text and choose the correct answer.",
+      "listening": "Listen to the text and answer the question."
     },
     "check": "Check",
     "next": "Next",
@@ -387,7 +388,16 @@
     "resetNo": "Cancel",
     "matchHelp": "Tap a German word, then its translation. Tap a pair to undo it.",
     "readText": "Text",
-    "question": "Question"
+    "question": "Question",
+    "listen": {
+      "play": "Listen",
+      "again": "Listen again",
+      "stop": "Stop",
+      "slow": "Slow",
+      "transcript": "Transcript",
+      "noVoice": "Your browser can't read aloud. You'll see the text after answering.",
+      "plays": "Played {n}×"
+    }
   },
   "learnNav": {
     "practice": "Practice",
@@ -423,8 +433,8 @@
     "part": "Part",
     "minutes": "Minutes",
     "timesNote": "Approximate times according to the Goethe-Institut. Check the current details on goethe.de before registering.",
-    "training": "Training: reading and vocabulary",
-    "trainingText": "Exam-style reading texts with questions, vocabulary for exam topics and typical structures.",
+    "training": "Training: reading, listening and vocabulary",
+    "trainingText": "Exam-style reading and listening texts with questions, vocabulary for exam topics and typical structures.",
     "writing": "Writing",
     "writingText": "Write your own answer first, then compare it with the model answer.",
     "points": "Make sure to",

@@ -26,7 +26,7 @@ export default async function ArchivePage({ params }: { params: Promise<{ locale
       .limit(300)
       .returns<Row[]>();
     const loc = locale as "es" | "de" | "en";
-    const instructions = { choice: t("kinds.choice"), gap: t("kinds.gap"), order: t("kinds.order"), match: t("kinds.match"), reading: t("kinds.reading") };
+    const instructions = { choice: t("kinds.choice"), gap: t("kinds.gap"), order: t("kinds.order"), match: t("kinds.match"), reading: t("kinds.reading"), listening: t("kinds.listening") };
     items = (data ?? []).flatMap((r) => {
       const p = poolItem(r.exercise_id);
       return p ? [{ ex: localize(p, loc, instructions), given: r.answer, correct: r.correct, points: r.points, at: r.created_at }] : [];

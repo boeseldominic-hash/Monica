@@ -326,6 +326,285 @@
   "hint": "Gegenteil von Vorteil"
  },
  {
+  "id": "goe-b1-53f5762d277f",
+  "level": "G-B1",
+  "kind": "choice",
+  "topic": "Forum",
+  "sentence": "Meiner ___ nach sollte man in der Schule mehr über Geld lernen.",
+  "answer": "Meinung",
+  "explanation": {
+   "es": "meiner Meinung nach.",
+   "de": "meiner Meinung nach.",
+   "en": "in my opinion."
+  },
+  "translation": {
+   "es": "En mi opinión, en la escuela se debería aprender más sobre dinero.",
+   "en": "In my opinion schools should teach more about money."
+  },
+  "options": [
+   "Meinung",
+   "Ansicht",
+   "Sicht"
+  ]
+ },
+ {
+  "id": "goe-b1-c62d7f62e83e",
+  "level": "G-B1",
+  "kind": "choice",
+  "topic": "Forum",
+  "sentence": "Ich sehe das ___ anders.",
+  "answer": "ein bisschen",
+  "explanation": {
+   "es": "ein bisschen = un poco.",
+   "de": "ein bisschen anders.",
+   "en": "a bit."
+  },
+  "translation": {
+   "es": "Lo veo un poco diferente.",
+   "en": "I see it a bit differently."
+  },
+  "options": [
+   "ein bisschen",
+   "bisschen",
+   "ein wenig von"
+  ]
+ },
+ {
+  "id": "goe-b1-c1c7a34d178d",
+  "level": "G-B1",
+  "kind": "choice",
+  "topic": "Forum",
+  "sentence": "___ man jeden Tag Sport macht, fühlt man sich besser.",
+  "answer": "Wenn",
+  "explanation": {
+   "es": "wenn = cuando/si (condición, repetición).",
+   "de": "wenn für Bedingung.",
+   "en": "if/when."
+  },
+  "translation": {
+   "es": "Si haces deporte cada día, te sientes mejor.",
+   "en": "If you exercise every day, you feel better."
+  },
+  "options": [
+   "Wenn",
+   "Wann",
+   "Als"
+  ]
+ },
+ {
+  "id": "goe-b1-2bfce7d9e1c8",
+  "level": "G-B1",
+  "kind": "choice",
+  "topic": "Brief",
+  "sentence": "Ich interessiere mich ___ die Stelle als Verkäuferin.",
+  "answer": "für",
+  "explanation": {
+   "es": "sich interessieren für.",
+   "de": "sich interessieren für.",
+   "en": "interested in."
+  },
+  "translation": {
+   "es": "Me interesa el puesto de vendedora.",
+   "en": "I'm interested in the sales assistant position."
+  },
+  "options": [
+   "für",
+   "an",
+   "auf"
+  ]
+ },
+ {
+  "id": "goe-b1-68ddfa6b184d",
+  "level": "G-B1",
+  "kind": "choice",
+  "topic": "Brief",
+  "sentence": "Ich ___ mich sehr über eine Antwort freuen.",
+  "answer": "würde",
+  "explanation": {
+   "es": "Ich würde mich freuen = me alegraría.",
+   "de": "Konjunktiv II höflich.",
+   "en": "I would be pleased."
+  },
+  "translation": {
+   "es": "Me alegraría mucho recibir una respuesta.",
+   "en": "I would be very pleased to receive a reply."
+  },
+  "options": [
+   "würde",
+   "werde",
+   "wurde"
+  ]
+ },
+ {
+  "id": "goe-b1-4c5162651a07",
+  "level": "G-B1",
+  "kind": "choice",
+  "topic": "Brief",
+  "sentence": "Leider hat die Reparatur nicht ___.",
+  "answer": "funktioniert",
+  "explanation": {
+   "es": "Perfekt: hat funktioniert.",
+   "de": "Partizip II: funktioniert.",
+   "en": "worked."
+  },
+  "translation": {
+   "es": "Lamentablemente la reparación no funcionó.",
+   "en": "Unfortunately the repair didn't work."
+  },
+  "options": [
+   "funktioniert",
+   "funktionieren",
+   "funktioniere"
+  ]
+ },
+ {
+  "id": "goe-b1-008101a4b4cd",
+  "level": "G-B1",
+  "kind": "choice",
+  "topic": "Sprechen",
+  "sentence": "Sollen wir ___ ein Geschenk kaufen oder lieber Geld geben?",
+  "answer": "ihr",
+  "explanation": {
+   "es": "ihr = a ella (dativo).",
+   "de": "Dativ: ihr.",
+   "en": "her (dative)."
+  },
+  "translation": {
+   "es": "¿Le compramos un regalo o mejor le damos dinero?",
+   "en": "Shall we buy her a present or give money?"
+  },
+  "options": [
+   "ihr",
+   "sie",
+   "ihn"
+  ]
+ },
+ {
+  "id": "goe-b1-928c1d74dc0e",
+  "level": "G-B1",
+  "kind": "choice",
+  "topic": "Sprechen",
+  "sentence": "Ich schlage vor, ___ wir zuerst die Getränke organisieren.",
+  "answer": "dass",
+  "explanation": {
+   "es": "dass + verbo al final.",
+   "de": "Konjunktion dass.",
+   "en": "that."
+  },
+  "translation": {
+   "es": "Propongo que primero organicemos las bebidas.",
+   "en": "I suggest we organise the drinks first."
+  },
+  "options": [
+   "dass",
+   "das",
+   "was"
+  ]
+ },
+ {
+  "id": "goe-b1-a5ba867597e9",
+  "level": "G-B1",
+  "kind": "choice",
+  "topic": "Sprechen",
+  "sentence": "Das finde ich nicht so gut, ___ es ist zu teuer.",
+  "answer": "denn",
+  "explanation": {
+   "es": "denn + orden normal.",
+   "de": "denn: Verb Position 2.",
+   "en": "because (main clause)."
+  },
+  "translation": {
+   "es": "No me parece tan bien, porque es demasiado caro.",
+   "en": "I don't think that's so good, because it's too expensive."
+  },
+  "options": [
+   "denn",
+   "weil",
+   "deshalb"
+  ]
+ },
+ {
+  "id": "goe-b1-10261f4b1503",
+  "level": "G-B1",
+  "kind": "choice",
+  "topic": "Hören",
+  "sentence": "Der Zug nach Köln hat ___ Verspätung.",
+  "answer": "etwa 20 Minuten",
+  "explanation": {
+   "es": "Verspätung haben.",
+   "de": "20 Minuten Verspätung.",
+   "en": "20 minutes late."
+  },
+  "translation": {
+   "es": "El tren a Colonia lleva unos 20 minutos de retraso.",
+   "en": "The train to Cologne is about 20 minutes late."
+  },
+  "options": [
+   "etwa 20 Minuten",
+   "etwa 20 Minute",
+   "um 20 Minuten"
+  ]
+ },
+ {
+  "id": "goe-b1-e893786ffa83",
+  "level": "G-B1",
+  "kind": "gap",
+  "topic": "Brief",
+  "sentence": "Ich ___ mich auf Ihre Antwort. (freuen)",
+  "answer": "freue",
+  "explanation": {
+   "es": "sich freuen auf = esperar con ilusión.",
+   "de": "ich freue mich auf …",
+   "en": "look forward to."
+  },
+  "translation": {
+   "es": "Espero su respuesta con ilusión.",
+   "en": "I look forward to your reply."
+  },
+  "hint": "freuen"
+ },
+ {
+  "id": "goe-b1-a225b5ee22e1",
+  "level": "G-B1",
+  "kind": "gap",
+  "topic": "Forum",
+  "sentence": "Ein ___ ist, dass man viel Zeit verliert.",
+  "answer": "Nachteil",
+  "explanation": {
+   "es": "Nachteil = desventaja.",
+   "de": "der Nachteil.",
+   "en": "disadvantage."
+  },
+  "translation": {
+   "es": "Una desventaja es que se pierde mucho tiempo.",
+   "en": "A disadvantage is that you lose a lot of time."
+  },
+  "hint": "Gegenteil von Vorteil"
+ },
+ {
+  "id": "goe-b1-164c79c5771f",
+  "level": "G-B1",
+  "kind": "order",
+  "topic": "Sprechen",
+  "sentence": "",
+  "answer": "Hast du Lust mitzukommen",
+  "explanation": {
+   "es": "Lust haben + zu-infinitivo.",
+   "de": "Lust haben + zu-Infinitiv.",
+   "en": "feel like doing."
+  },
+  "translation": {
+   "es": "¿Te apetece venir?",
+   "en": "Do you fancy coming along?"
+  },
+  "options": [
+   "du",
+   "Hast",
+   "Lust",
+   "mitzukommen"
+  ]
+ },
+ {
   "id": "goe-b1-r0160dc859ea",
   "level": "G-B1",
   "kind": "reading",
@@ -511,6 +790,198 @@
    "es": "Que cada clase cree sus reglas.",
    "de": "Jede Klasse entwickelt eigene Regeln.",
    "en": "Each class makes its own rules."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b1-h8d5c43b27a5",
+  "level": "G-B1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was gibt es heute günstiger?",
+  "options": [
+   "Laufschuhe",
+   "das Mittagsmenü",
+   "alle Sportartikel",
+   "Kinderkleidung"
+  ],
+  "answer": "Laufschuhe",
+  "passage": "h-g-b1-73cd86adb6",
+  "explanation": {
+   "es": "El descuento del 30 % es solo para zapatillas de correr.",
+   "de": "Nur auf Laufschuhe gibt es 30 Prozent.",
+   "en": "Only running shoes are 30 % off."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b1-hbe22784c1ad",
+  "level": "G-B1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was bekommen Kunden mit Kundenkarte?",
+  "options": [
+   "ein kostenloses Mittagessen",
+   "Parkplätze gratis",
+   "30 Prozent auf alles",
+   "einen Gutschein für den nächsten Einkauf"
+  ],
+  "answer": "einen Gutschein für den nächsten Einkauf",
+  "passage": "h-g-b1-73cd86adb6",
+  "explanation": {
+   "es": "Un vale de 10 euros para la próxima compra.",
+   "de": "Einen 10-Euro-Gutschein für den nächsten Einkauf.",
+   "en": "A 10-euro voucher for the next purchase."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b1-hed6db9fc24d",
+  "level": "G-B1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Welcher Aufzug funktioniert nicht?",
+  "options": [
+   "der neben dem Haupteingang",
+   "der im Restaurant",
+   "der auf der linken Seite",
+   "alle Aufzüge"
+  ],
+  "answer": "der auf der linken Seite",
+  "passage": "h-g-b1-73cd86adb6",
+  "explanation": {
+   "es": "El ascensor de la izquierda está fuera de servicio.",
+   "de": "Der linke Aufzug ist wegen Bauarbeiten außer Betrieb.",
+   "en": "The lift on the left is out of service."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b1-h6c117467eb7",
+  "level": "G-B1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was kostet das Mittagsmenü?",
+  "options": [
+   "10 Euro",
+   "19,90 Euro",
+   "30 Euro",
+   "9,90 Euro"
+  ],
+  "answer": "9,90 Euro",
+  "passage": "h-g-b1-73cd86adb6",
+  "explanation": {
+   "es": "9,90 euros con sopa y plato principal.",
+   "de": "9 Euro 90 mit Suppe und Hauptgericht.",
+   "en": "9.90 euros with soup and main course."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b1-h369251a6128",
+  "level": "G-B1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was gefällt Tobias an der neuen Stelle?",
+  "options": [
+   "der kurze Weg",
+   "die Arbeitszeiten",
+   "die Teambesprechung",
+   "die Kollegen und das Gehalt"
+  ],
+  "answer": "die Kollegen und das Gehalt",
+  "passage": "h-g-b1-223dd5717c",
+  "explanation": {
+   "es": "Le gustan los compañeros y gana más.",
+   "de": "Die Kollegen sind nett und er verdient mehr.",
+   "en": "Nice colleagues and better pay."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b1-hde9ab0df649",
+  "level": "G-B1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was ist das Problem?",
+  "options": [
+   "Er muss jeden Tag ins Büro.",
+   "Er hat keine Kollegen.",
+   "Der Weg zur Arbeit ist lang.",
+   "Er verdient zu wenig."
+  ],
+  "answer": "Der Weg zur Arbeit ist lang.",
+  "passage": "h-g-b1-223dd5717c",
+  "explanation": {
+   "es": "Tarda casi una hora en el tren.",
+   "de": "Er braucht fast eine Stunde mit der S-Bahn.",
+   "en": "He needs almost an hour by train."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b1-h5c52b8299fa",
+  "level": "G-B1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Wann muss Tobias ins Büro?",
+  "options": [
+   "jeden Tag",
+   "nie",
+   "immer am Montag",
+   "nur am Freitag"
+  ],
+  "answer": "immer am Montag",
+  "passage": "h-g-b1-223dd5717c",
+  "explanation": {
+   "es": "Los lunes hay reunión de equipo.",
+   "de": "Montags ist immer Teambesprechung.",
+   "en": "There is always a team meeting on Mondays."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b1-hf60e2965b1c",
+  "level": "G-B1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Warum lernt Tobias Spanisch?",
+  "options": [
+   "für eine Reise nach Mexiko",
+   "weil Jana Spanierin ist",
+   "für eine Prüfung",
+   "für seinen Job"
+  ],
+  "answer": "für eine Reise nach Mexiko",
+  "passage": "h-g-b1-223dd5717c",
+  "explanation": {
+   "es": "Quiere viajar a México en verano.",
+   "de": "Er möchte im Sommer nach Mexiko fliegen.",
+   "en": "He wants to fly to Mexico in summer."
   },
   "translation": {
    "es": "",

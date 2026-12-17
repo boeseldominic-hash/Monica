@@ -322,6 +322,289 @@
   "hint": "Kasse"
  },
  {
+  "id": "goe-a1-45cd1fa77ac8",
+  "level": "G-A1",
+  "kind": "choice",
+  "topic": "Formular",
+  "sentence": "Bitte schreiben Sie Ihren ___ und Ihren Vornamen.",
+  "answer": "Familiennamen",
+  "explanation": {
+   "es": "Familienname = apellido.",
+   "de": "Familienname = Nachname.",
+   "en": "surname."
+  },
+  "translation": {
+   "es": "Escriba su apellido y su nombre.",
+   "en": "Please write your surname and first name."
+  },
+  "options": [
+   "Familiennamen",
+   "Familie",
+   "Name"
+  ]
+ },
+ {
+  "id": "goe-a1-9472afdaa77a",
+  "level": "G-A1",
+  "kind": "choice",
+  "topic": "Formular",
+  "sentence": "___: 15.03.1990",
+  "answer": "Geburtsdatum",
+  "explanation": {
+   "es": "Geburtsdatum = fecha de nacimiento.",
+   "de": "Geburtsdatum = Tag, Monat, Jahr.",
+   "en": "date of birth."
+  },
+  "translation": {
+   "es": "Fecha de nacimiento: 15.03.1990",
+   "en": "Date of birth: 15.03.1990"
+  },
+  "options": [
+   "Geburtsdatum",
+   "Geburtstag",
+   "Geburtsort"
+  ]
+ },
+ {
+  "id": "goe-a1-d6f0347f6b4a",
+  "level": "G-A1",
+  "kind": "choice",
+  "topic": "Formular",
+  "sentence": "___: verheiratet",
+  "answer": "Familienstand",
+  "explanation": {
+   "es": "Familienstand = estado civil.",
+   "de": "ledig, verheiratet …",
+   "en": "marital status."
+  },
+  "translation": {
+   "es": "Estado civil: casado/a",
+   "en": "Marital status: married"
+  },
+  "options": [
+   "Familienstand",
+   "Familie",
+   "Stand"
+  ]
+ },
+ {
+  "id": "goe-a1-32243a744437",
+  "level": "G-A1",
+  "kind": "choice",
+  "topic": "Sich vorstellen",
+  "sentence": "Ich ___ aus Mexiko.",
+  "answer": "komme",
+  "explanation": {
+   "es": "ich komme.",
+   "de": "ich komme.",
+   "en": "I come."
+  },
+  "translation": {
+   "es": "Soy de México.",
+   "en": "I'm from Mexico."
+  },
+  "options": [
+   "komme",
+   "kommen",
+   "kommt"
+  ]
+ },
+ {
+  "id": "goe-a1-68a419a5f4d8",
+  "level": "G-A1",
+  "kind": "choice",
+  "topic": "Sich vorstellen",
+  "sentence": "Ich ___ Spanisch und ein bisschen Deutsch.",
+  "answer": "spreche",
+  "explanation": {
+   "es": "ich spreche.",
+   "de": "ich spreche.",
+   "en": "I speak."
+  },
+  "translation": {
+   "es": "Hablo español y un poco de alemán.",
+   "en": "I speak Spanish and a little German."
+  },
+  "options": [
+   "spreche",
+   "sprichst",
+   "sprechen"
+  ]
+ },
+ {
+  "id": "goe-a1-e3e91927ad51",
+  "level": "G-A1",
+  "kind": "choice",
+  "topic": "Einkaufen",
+  "sentence": "Was ___ die Äpfel?",
+  "answer": "kosten",
+  "explanation": {
+   "es": "die Äpfel (plural) → kosten.",
+   "de": "Plural: kosten.",
+   "en": "Plural verb."
+  },
+  "translation": {
+   "es": "¿Cuánto cuestan las manzanas?",
+   "en": "How much are the apples?"
+  },
+  "options": [
+   "kosten",
+   "kostet",
+   "kostest"
+  ]
+ },
+ {
+  "id": "goe-a1-b2c4187de505",
+  "level": "G-A1",
+  "kind": "choice",
+  "topic": "Einkaufen",
+  "sentence": "Ich hätte gern ein Kilo ___.",
+  "answer": "Tomaten",
+  "explanation": {
+   "es": "Plural alemán: Tomaten.",
+   "de": "die Tomaten.",
+   "en": "tomatoes."
+  },
+  "translation": {
+   "es": "Quisiera un kilo de tomates.",
+   "en": "I'd like a kilo of tomatoes."
+  },
+  "options": [
+   "Tomaten",
+   "Tomate",
+   "Tomates"
+  ]
+ },
+ {
+  "id": "goe-a1-122f8fdd06f4",
+  "level": "G-A1",
+  "kind": "choice",
+  "topic": "Termine",
+  "sentence": "Der Kurs beginnt ___ Montag.",
+  "answer": "am",
+  "explanation": {
+   "es": "am + día.",
+   "de": "am Montag.",
+   "en": "on Monday."
+  },
+  "translation": {
+   "es": "El curso empieza el lunes.",
+   "en": "The course starts on Monday."
+  },
+  "options": [
+   "am",
+   "im",
+   "um"
+  ]
+ },
+ {
+  "id": "goe-a1-9b8d074c91dc",
+  "level": "G-A1",
+  "kind": "choice",
+  "topic": "Termine",
+  "sentence": "Wir treffen uns ___ halb drei.",
+  "answer": "um",
+  "explanation": {
+   "es": "um + hora.",
+   "de": "um halb drei.",
+   "en": "at half past two."
+  },
+  "translation": {
+   "es": "Nos vemos a las dos y media.",
+   "en": "We'll meet at half past two."
+  },
+  "options": [
+   "um",
+   "am",
+   "im"
+  ]
+ },
+ {
+  "id": "goe-a1-4750029f42d1",
+  "level": "G-A1",
+  "kind": "choice",
+  "topic": "Wohnen",
+  "sentence": "Die Wohnung hat drei ___ und einen Balkon.",
+  "answer": "Zimmer",
+  "explanation": {
+   "es": "Zimmer: plural igual.",
+   "de": "drei Zimmer.",
+   "en": "rooms."
+  },
+  "translation": {
+   "es": "El piso tiene tres habitaciones y un balcón.",
+   "en": "The flat has three rooms and a balcony."
+  },
+  "options": [
+   "Zimmer",
+   "Zimmern",
+   "Zimmers"
+  ]
+ },
+ {
+  "id": "goe-a1-e0ae061f40f3",
+  "level": "G-A1",
+  "kind": "gap",
+  "topic": "Sich vorstellen",
+  "sentence": "Ich ___ 28 Jahre alt.",
+  "answer": "bin",
+  "explanation": {
+   "es": "ich bin.",
+   "de": "ich bin … Jahre alt.",
+   "en": "I am."
+  },
+  "translation": {
+   "es": "Tengo 28 años.",
+   "en": "I'm 28 years old."
+  },
+  "hint": "sein"
+ },
+ {
+  "id": "goe-a1-6474cc713f9b",
+  "level": "G-A1",
+  "kind": "gap",
+  "topic": "Einkaufen",
+  "sentence": "Haben Sie das auch in ___? (azul)",
+  "answer": "Blau",
+  "explanation": {
+   "es": "blau = azul.",
+   "de": "Farbe: Blau.",
+   "en": "blue."
+  },
+  "translation": {
+   "es": "¿Lo tiene también en azul?",
+   "en": "Do you have it in blue too?"
+  },
+  "hint": "Farbe",
+  "alternatives": [
+   "blau"
+  ]
+ },
+ {
+  "id": "goe-a1-012607230b2a",
+  "level": "G-A1",
+  "kind": "order",
+  "topic": "Termine",
+  "sentence": "",
+  "answer": "Ich arbeite bis acht Uhr",
+  "explanation": {
+   "es": "Verbo en posición 2.",
+   "de": "Verb auf Position 2.",
+   "en": "Verb second."
+  },
+  "translation": {
+   "es": "Trabajo hasta las ocho.",
+   "en": "I work until eight."
+  },
+  "options": [
+   "Uhr",
+   "Ich",
+   "arbeite",
+   "acht",
+   "bis"
+  ]
+ },
+ {
   "id": "goe-a1-r5c93d11a5c4",
   "level": "G-A1",
   "kind": "reading",
@@ -507,6 +790,198 @@
    "es": "Solo de lunes a sábado.",
    "de": "Nur Montag bis Samstag.",
    "en": "Only Monday to Saturday."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a1-h83f6b7ffe99",
+  "level": "G-A1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Von welchem Gleis fährt der Zug nach Hamburg?",
+  "options": [
+   "Gleis 10",
+   "Gleis 15",
+   "Gleis 4",
+   "Gleis 7"
+  ],
+  "answer": "Gleis 7",
+  "passage": "h-g-a1-96a8690bd1",
+  "explanation": {
+   "es": "Del andén 7, no del 4.",
+   "de": "Von Gleis 7, nicht von Gleis 4.",
+   "en": "From platform 7, not platform 4."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a1-hadcbe48ee6e",
+  "level": "G-A1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Wann fährt der Zug laut Plan ab?",
+  "options": [
+   "um 10 Uhr 15",
+   "um 10 Uhr",
+   "um 7 Uhr",
+   "um 10 Uhr 45"
+  ],
+  "answer": "um 10 Uhr 15",
+  "passage": "h-g-a1-96a8690bd1",
+  "explanation": {
+   "es": "La salida es a las 10:15.",
+   "de": "Die Abfahrt ist um 10 Uhr 15.",
+   "en": "Departure is at 10:15."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a1-h9f9df978a94",
+  "level": "G-A1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was ist mit dem Zug?",
+  "options": [
+   "Er kommt etwa zehn Minuten später.",
+   "Er fällt aus.",
+   "Er ist pünktlich.",
+   "Er fährt nach Berlin."
+  ],
+  "answer": "Er kommt etwa zehn Minuten später.",
+  "passage": "h-g-a1-96a8690bd1",
+  "explanation": {
+   "es": "Tiene unos diez minutos de retraso.",
+   "de": "Er hat etwa zehn Minuten Verspätung.",
+   "en": "It is about ten minutes late."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a1-h96523220bdc",
+  "level": "G-A1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was gibt es heute nicht?",
+  "options": [
+   "Sitzplätze",
+   "Fahrkarten",
+   "die erste Klasse",
+   "den Speisewagen"
+  ],
+  "answer": "den Speisewagen",
+  "passage": "h-g-a1-96a8690bd1",
+  "explanation": {
+   "es": "El vagón restaurante está cerrado.",
+   "de": "Der Speisewagen ist geschlossen.",
+   "en": "The dining car is closed."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a1-h598d5db2da4",
+  "level": "G-A1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Wann ist die Party?",
+  "options": [
+   "morgen",
+   "am Samstag",
+   "am Donnerstag",
+   "am Sonntag"
+  ],
+  "answer": "am Samstag",
+  "passage": "h-g-a1-0a9806b64a",
+  "explanation": {
+   "es": "La fiesta es el sábado; mañana es solo el cumpleaños.",
+   "de": "Die Party ist am Samstag, morgen ist nur der Geburtstag.",
+   "en": "The party is on Saturday; tomorrow is just the birthday."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a1-h172c0e0d29e",
+  "level": "G-A1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Um wie viel Uhr beginnt die Party?",
+  "options": [
+   "um 6 Uhr abends",
+   "um 8 Uhr abends",
+   "um 12 Uhr",
+   "um 8 Uhr morgens"
+  ],
+  "answer": "um 8 Uhr abends",
+  "passage": "h-g-a1-0a9806b64a",
+  "explanation": {
+   "es": "A las ocho de la noche.",
+   "de": "Um acht Uhr am Abend.",
+   "en": "At eight in the evening."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a1-h2c3e1452dbd",
+  "level": "G-A1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was soll Lena mitbringen?",
+  "options": [
+   "einen Salat",
+   "Musik",
+   "einen Kuchen",
+   "Getränke"
+  ],
+  "answer": "einen Salat",
+  "passage": "h-g-a1-0a9806b64a",
+  "explanation": {
+   "es": "Mia pide una ensalada; bebidas ya hay.",
+   "de": "Mia möchte einen Salat, Getränke hat sie genug.",
+   "en": "Mia asks for a salad; she has enough drinks."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a1-ha9a566d07c5",
+  "level": "G-A1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was soll Lena bis Donnerstag machen?",
+  "options": [
+   "Mia anrufen",
+   "Mia besuchen",
+   "eine Karte schreiben",
+   "einkaufen"
+  ],
+  "answer": "Mia anrufen",
+  "passage": "h-g-a1-0a9806b64a",
+  "explanation": {
+   "es": "Debe llamar a Mia.",
+   "de": "Sie soll Mia anrufen.",
+   "en": "She should call Mia."
   },
   "translation": {
    "es": "",

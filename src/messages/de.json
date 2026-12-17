@@ -347,7 +347,8 @@
       "gap": "Schreib das fehlende Wort.",
       "order": "Bring die Wörter in die richtige Reihenfolge.",
       "match": "Ordne jedem deutschen Wort die Übersetzung zu.",
-      "reading": "Lies den Text und wähle die richtige Antwort."
+      "reading": "Lies den Text und wähle die richtige Antwort.",
+      "listening": "Hör den Text und beantworte die Frage."
     },
     "check": "Prüfen",
     "next": "Weiter",
@@ -387,7 +388,16 @@
     "resetNo": "Abbrechen",
     "matchHelp": "Tippe ein deutsches Wort an und dann die passende Übersetzung. Ein Paar antippen, um es zu lösen.",
     "readText": "Text",
-    "question": "Frage"
+    "question": "Frage",
+    "listen": {
+      "play": "Anhören",
+      "again": "Nochmal anhören",
+      "stop": "Stopp",
+      "slow": "Langsam",
+      "transcript": "Hörtext",
+      "noVoice": "Dein Browser kann nicht vorlesen. Den Text siehst du nach der Antwort.",
+      "plays": "{n}× gehört"
+    }
   },
   "learnNav": {
     "practice": "Üben",
@@ -423,8 +433,8 @@
     "part": "Teil",
     "minutes": "Minuten",
     "timesNote": "Zeiten ungefähr, laut Goethe-Institut. Prüfe vor der Anmeldung die aktuellen Angaben auf goethe.de.",
-    "training": "Training: Lesen und Wortschatz",
-    "trainingText": "Prüfungsnahe Lesetexte mit Fragen, Wortschatz der Prüfungsthemen und typische Strukturen.",
+    "training": "Training: Lesen, Hören und Wortschatz",
+    "trainingText": "Prüfungsnahe Lese- und Hörtexte mit Fragen, Wortschatz der Prüfungsthemen und typische Strukturen.",
     "writing": "Schreiben",
     "writingText": "Schreib zuerst selbst und vergleiche dann mit der Musterlösung.",
     "points": "Darauf achten",

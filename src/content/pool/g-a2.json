@@ -325,6 +325,286 @@
   ]
  },
  {
+  "id": "goe-a2-cd45eb85db67",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "E-Mail",
+  "sentence": "Vielen Dank ___ deine Einladung!",
+  "answer": "für",
+  "explanation": {
+   "es": "danken für.",
+   "de": "Danke für …",
+   "en": "thanks for."
+  },
+  "translation": {
+   "es": "¡Muchas gracias por tu invitación!",
+   "en": "Thanks a lot for your invitation!"
+  },
+  "options": [
+   "für",
+   "über",
+   "an"
+  ]
+ },
+ {
+  "id": "goe-a2-8e36ec919cf4",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "E-Mail",
+  "sentence": "Leider kann ich nicht kommen, ___ ich arbeiten muss.",
+  "answer": "weil",
+  "explanation": {
+   "es": "weil → verbo al final.",
+   "de": "weil + Verb am Ende.",
+   "en": "because (verb last)."
+  },
+  "translation": {
+   "es": "Lamentablemente no puedo ir porque tengo que trabajar.",
+   "en": "Unfortunately I can't come because I have to work."
+  },
+  "options": [
+   "weil",
+   "denn",
+   "deshalb"
+  ]
+ },
+ {
+  "id": "goe-a2-cea78e1f8593",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "E-Mail",
+  "sentence": "Ich muss arbeiten, ___ kann ich leider nicht kommen.",
+  "answer": "deshalb",
+  "explanation": {
+   "es": "deshalb + verbo en posición 2.",
+   "de": "deshalb + Verb Position 2.",
+   "en": "therefore + inversion."
+  },
+  "translation": {
+   "es": "Tengo que trabajar, por eso no puedo ir.",
+   "en": "I have to work, so I can't come."
+  },
+  "options": [
+   "deshalb",
+   "weil",
+   "denn"
+  ]
+ },
+ {
+  "id": "goe-a2-67c6c57f7dc0",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "E-Mail",
+  "sentence": "Kannst du mir sagen, ___ das Fest beginnt?",
+  "answer": "wann",
+  "explanation": {
+   "es": "wann = cuándo (pregunta indirecta).",
+   "de": "indirekte Frage mit wann.",
+   "en": "when (question)."
+  },
+  "translation": {
+   "es": "¿Me dices cuándo empieza la fiesta?",
+   "en": "Can you tell me when the party starts?"
+  },
+  "options": [
+   "wann",
+   "wenn",
+   "als"
+  ]
+ },
+ {
+  "id": "goe-a2-738c08451375",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Alltag",
+  "sentence": "Gestern ___ ich mit meiner Schwester ins Kino gegangen.",
+  "answer": "bin",
+  "explanation": {
+   "es": "gehen → sein en Perfekt.",
+   "de": "gehen: Perfekt mit sein.",
+   "en": "gehen takes sein."
+  },
+  "translation": {
+   "es": "Ayer fui al cine con mi hermana.",
+   "en": "Yesterday I went to the cinema with my sister."
+  },
+  "options": [
+   "bin",
+   "habe",
+   "war"
+  ]
+ },
+ {
+  "id": "goe-a2-0c2c5f34de79",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Alltag",
+  "sentence": "Ich ___ seit zwei Jahren in Leipzig.",
+  "answer": "wohne",
+  "explanation": {
+   "es": "seit + presente.",
+   "de": "seit + Präsens.",
+   "en": "seit + present tense."
+  },
+  "translation": {
+   "es": "Vivo en Leipzig desde hace dos años.",
+   "en": "I've lived in Leipzig for two years."
+  },
+  "options": [
+   "wohne",
+   "wohnte",
+   "habe gewohnt"
+  ]
+ },
+ {
+  "id": "goe-a2-5e6aadae717f",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Gesundheit",
+  "sentence": "Du hast Fieber. Du ___ im Bett bleiben.",
+  "answer": "solltest",
+  "explanation": {
+   "es": "consejo: du solltest.",
+   "de": "Rat: solltest.",
+   "en": "advice: should."
+  },
+  "translation": {
+   "es": "Tienes fiebre. Deberías quedarte en la cama.",
+   "en": "You have a fever. You should stay in bed."
+  },
+  "options": [
+   "solltest",
+   "sollst",
+   "sollen"
+  ]
+ },
+ {
+  "id": "goe-a2-dd8b323a645f",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Gespräch",
+  "sentence": "Wie wäre es ___ Samstag?",
+  "answer": "mit",
+  "explanation": {
+   "es": "Wie wäre es mit …? = ¿Qué tal …?",
+   "de": "Vorschlag: Wie wäre es mit …?",
+   "en": "How about …?"
+  },
+  "translation": {
+   "es": "¿Qué tal el sábado?",
+   "en": "How about Saturday?"
+  },
+  "options": [
+   "mit",
+   "an",
+   "um"
+  ]
+ },
+ {
+  "id": "goe-a2-19ddd09e480b",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Gespräch",
+  "sentence": "Das ist eine gute ___!",
+  "answer": "Idee",
+  "explanation": {
+   "es": "die Idee.",
+   "de": "eine gute Idee.",
+   "en": "idea."
+  },
+  "translation": {
+   "es": "¡Es una buena idea!",
+   "en": "That's a good idea!"
+  },
+  "options": [
+   "Idee",
+   "Ideen",
+   "Ide"
+  ]
+ },
+ {
+  "id": "goe-a2-29cc031bbe2e",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Reisen",
+  "sentence": "Ich möchte eine Fahrkarte ___ München.",
+  "answer": "nach",
+  "explanation": {
+   "es": "nach + ciudad.",
+   "de": "nach München.",
+   "en": "to (city)."
+  },
+  "translation": {
+   "es": "Quiero un billete a Múnich.",
+   "en": "I'd like a ticket to Munich."
+  },
+  "options": [
+   "nach",
+   "zu",
+   "in"
+  ]
+ },
+ {
+  "id": "goe-a2-ca67b896ded0",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Alltag",
+  "sentence": "Am Wochenende habe ich lange ___.",
+  "answer": "geschlafen",
+  "explanation": {
+   "es": "schlafen → geschlafen.",
+   "de": "Partizip II.",
+   "en": "slept."
+  },
+  "translation": {
+   "es": "El fin de semana dormí mucho.",
+   "en": "I slept in at the weekend."
+  },
+  "hint": "schlafen, Partizip"
+ },
+ {
+  "id": "goe-a2-1065eaf71bdd",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "E-Mail",
+  "sentence": "Viele ___ und bis bald!",
+  "answer": "Grüße",
+  "explanation": {
+   "es": "Viele Grüße = saludos.",
+   "de": "Viele Grüße.",
+   "en": "best wishes."
+  },
+  "translation": {
+   "es": "¡Saludos y hasta pronto!",
+   "en": "Best wishes and see you soon!"
+  },
+  "hint": "Abschiedsformel"
+ },
+ {
+  "id": "goe-a2-ba7ab8f3e5e0",
+  "level": "G-A2",
+  "kind": "order",
+  "topic": "Reisen",
+  "sentence": "",
+  "answer": "Wann fährt der nächste Zug",
+  "explanation": {
+   "es": "W-pregunta: verbo en posición 2.",
+   "de": "W-Frage, Verb Position 2.",
+   "en": "Wh-question, verb second."
+  },
+  "translation": {
+   "es": "¿Cuándo sale el próximo tren?",
+   "en": "When does the next train leave?"
+  },
+  "options": [
+   "Zug",
+   "fährt",
+   "Wann",
+   "nächste",
+   "der"
+  ]
+ },
+ {
   "id": "goe-a2-r31ea218c27c",
   "level": "G-A2",
   "kind": "reading",
@@ -510,6 +790,198 @@
    "es": "Un paseo en barco.",
    "de": "Eine Schifffahrt.",
    "en": "A boat trip."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a2-h58d38248d1d",
+  "level": "G-A2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Wann möchte der Kunde Urlaub machen?",
+  "options": [
+   "im Oktober",
+   "im März",
+   "im Juli",
+   "im Mai"
+  ],
+  "answer": "im Mai",
+  "passage": "h-g-a2-7b497e1236",
+  "explanation": {
+   "es": "En mayo, una semana.",
+   "de": "Im Mai, eine Woche.",
+   "en": "In May, for one week."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a2-hf261338ebae",
+  "level": "G-A2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was ist beim Angebot für Mallorca dabei?",
+  "options": [
+   "Flug, Hotel und Frühstück",
+   "ein Mietauto",
+   "nur der Flug",
+   "Halbpension"
+  ],
+  "answer": "Flug, Hotel und Frühstück",
+  "passage": "h-g-a2-7b497e1236",
+  "explanation": {
+   "es": "Vuelo, hotel y desayuno incluidos.",
+   "de": "Flug und Hotel mit Frühstück.",
+   "en": "Flight, hotel and breakfast."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a2-h1da84593558",
+  "level": "G-A2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Wie fährt der Kunde an die Ostsee?",
+  "options": [
+   "mit dem Flugzeug",
+   "mit dem Zug",
+   "mit dem Auto",
+   "mit dem Bus"
+  ],
+  "answer": "mit dem Zug",
+  "passage": "h-g-a2-7b497e1236",
+  "explanation": {
+   "es": "No tiene coche, va en tren.",
+   "de": "Er hat kein Auto und fährt mit dem Zug.",
+   "en": "He has no car and takes the train."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a2-h14918b204da",
+  "level": "G-A2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was bucht der Kunde am Ende?",
+  "options": [
+   "ein Hotel in Hamburg",
+   "nichts",
+   "Mallorca für 590 Euro",
+   "eine Ferienwohnung für 420 Euro"
+  ],
+  "answer": "eine Ferienwohnung für 420 Euro",
+  "passage": "h-g-a2-7b497e1236",
+  "explanation": {
+   "es": "Elige el apartamento en el mar Báltico.",
+   "de": "Er nimmt die Ferienwohnung an der Ostsee.",
+   "en": "He takes the holiday flat on the Baltic Sea."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a2-h3eeacb104cd",
+  "level": "G-A2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Wie ist das Wetter am Dienstagvormittag im Norden?",
+  "options": [
+   "sonnig",
+   "bewölkt mit etwas Regen",
+   "sehr heiß",
+   "Schnee"
+  ],
+  "answer": "bewölkt mit etwas Regen",
+  "passage": "h-g-a2-3d9feb4bae",
+  "explanation": {
+   "es": "Nublado y llueve un poco.",
+   "de": "Bewölkt, es regnet ein bisschen.",
+   "en": "Cloudy with a little rain."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a2-h9d720655373",
+  "level": "G-A2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Wo ist es am wärmsten?",
+  "options": [
+   "an der Küste",
+   "in Kassel",
+   "im Norden",
+   "im Süden"
+  ],
+  "answer": "im Süden",
+  "passage": "h-g-a2-3d9feb4bae",
+  "explanation": {
+   "es": "En el sur hace 25 grados.",
+   "de": "Im Süden wird es 25 Grad warm.",
+   "en": "In the south it reaches 25 degrees."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a2-h2360e86a47e",
+  "level": "G-A2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was kommt am Mittwoch?",
+  "options": [
+   "Nebel",
+   "Gewitter",
+   "Sonne",
+   "Schnee"
+  ],
+  "answer": "Gewitter",
+  "passage": "h-g-a2-3d9feb4bae",
+  "explanation": {
+   "es": "El miércoles hay tormentas.",
+   "de": "Am Mittwoch gibt es Gewitter.",
+   "en": "On Wednesday there are thunderstorms."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a2-h2517f2940ad",
+  "level": "G-A2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Wie lang ist der Stau auf der A7?",
+  "options": [
+   "zehn Kilometer",
+   "acht Kilometer",
+   "achtzehn Kilometer",
+   "zwei Kilometer"
+  ],
+  "answer": "acht Kilometer",
+  "passage": "h-g-a2-3d9feb4bae",
+  "explanation": {
+   "es": "Ocho kilómetros entre Kassel y Göttingen.",
+   "de": "Acht Kilometer zwischen Kassel und Göttingen.",
+   "en": "Eight kilometres between Kassel and Göttingen."
   },
   "translation": {
    "es": "",

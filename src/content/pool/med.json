@@ -1024,6 +1024,588 @@
   "hint": "zu"
  },
  {
+  "id": "med-2b63feb1409a",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Notaufnahme",
+  "sentence": "Der Patient ist nicht ___, er reagiert nicht auf Ansprache.",
+  "answer": "ansprechbar",
+  "explanation": {
+   "es": "ansprechbar = consciente, responde al hablarle.",
+   "de": "ansprechbar = reagiert, wenn man ihn anspricht.",
+   "en": "ansprechbar = responsive."
+  },
+  "translation": {
+   "es": "El paciente no responde cuando se le habla.",
+   "en": "The patient is not responsive."
+  },
+  "options": [
+   "ansprechbar",
+   "ansprechend",
+   "besprechbar"
+  ]
+ },
+ {
+  "id": "med-9a697dd485e9",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Notaufnahme",
+  "sentence": "Wir müssen sofort einen Zugang ___.",
+  "answer": "legen",
+  "explanation": {
+   "es": "einen (venösen) Zugang legen = poner una vía.",
+   "de": "einen Zugang legen.",
+   "en": "einen Zugang legen = insert an IV line."
+  },
+  "translation": {
+   "es": "Tenemos que poner una vía enseguida.",
+   "en": "We need to insert an IV line immediately."
+  },
+  "options": [
+   "legen",
+   "stellen",
+   "setzen"
+  ]
+ },
+ {
+  "id": "med-8a753d533009",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Notaufnahme",
+  "sentence": "Die Sauerstoffsättigung ist auf 85 Prozent ___.",
+  "answer": "gefallen",
+  "explanation": {
+   "es": "fallen → ist gefallen.",
+   "de": "Perfekt von fallen: ist gefallen.",
+   "en": "fallen → ist gefallen."
+  },
+  "translation": {
+   "es": "La saturación de oxígeno ha bajado al 85 %.",
+   "en": "Oxygen saturation has dropped to 85 per cent."
+  },
+  "options": [
+   "gefallen",
+   "gefällt",
+   "gefahren"
+  ]
+ },
+ {
+  "id": "med-6e33e432a459",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Notaufnahme",
+  "sentence": "Bitte rufen Sie den ___ an, wir brauchen ein Bett auf der Intensivstation.",
+  "answer": "Oberarzt",
+  "explanation": {
+   "es": "Oberarzt = médico adjunto/jefe de sección.",
+   "de": "der Oberarzt.",
+   "en": "Oberarzt = senior physician."
+  },
+  "translation": {
+   "es": "Llame al médico adjunto, necesitamos una cama en la UCI.",
+   "en": "Please call the senior physician; we need an ICU bed."
+  },
+  "options": [
+   "Oberarzt",
+   "Obenarzt",
+   "Überarzt"
+  ]
+ },
+ {
+  "id": "med-24026415cbd2",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Notaufnahme",
+  "sentence": "Der Mann ist vom Fahrrad gestürzt und hat eine ___ am Kopf.",
+  "answer": "Platzwunde",
+  "explanation": {
+   "es": "Platzwunde = herida contusa.",
+   "de": "eine Platzwunde.",
+   "en": "Platzwunde = laceration."
+  },
+  "translation": {
+   "es": "El hombre se cayó de la bici y tiene una herida en la cabeza.",
+   "en": "The man fell off his bike and has a laceration on his head."
+  },
+  "options": [
+   "Platzwunde",
+   "Platzwunden",
+   "Platzwund"
+  ]
+ },
+ {
+  "id": "med-4bd9e018339e",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Notaufnahme",
+  "sentence": "Die Wunde muss ___ werden.",
+  "answer": "genäht",
+  "explanation": {
+   "es": "nähen = suturar.",
+   "de": "eine Wunde nähen.",
+   "en": "nähen = to stitch."
+  },
+  "translation": {
+   "es": "Hay que suturar la herida.",
+   "en": "The wound needs stitches."
+  },
+  "options": [
+   "genäht",
+   "genährt",
+   "gemäht"
+  ]
+ },
+ {
+  "id": "med-0f651e4c12d0",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Medikamente",
+  "sentence": "Nehmen Sie die Tabletten bitte ___ dem Essen.",
+  "answer": "nach",
+  "explanation": {
+   "es": "nach dem Essen = después de comer.",
+   "de": "nach dem Essen.",
+   "en": "nach dem Essen = after meals."
+  },
+  "translation": {
+   "es": "Tome las pastillas después de comer.",
+   "en": "Take the tablets after meals."
+  },
+  "options": [
+   "nach",
+   "hinter",
+   "seit"
+  ]
+ },
+ {
+  "id": "med-47c3265d2ca2",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Medikamente",
+  "sentence": "Das Antibiotikum müssen Sie bis zum Ende ___, auch wenn es Ihnen besser geht.",
+  "answer": "nehmen",
+  "explanation": {
+   "es": "Medikamente nehmen.",
+   "de": "ein Medikament nehmen.",
+   "en": "take medication."
+  },
+  "translation": {
+   "es": "Debe tomar el antibiótico hasta el final aunque se sienta mejor.",
+   "en": "You must finish the antibiotic even if you feel better."
+  },
+  "options": [
+   "nehmen",
+   "machen",
+   "bekommen"
+  ]
+ },
+ {
+  "id": "med-5c329ab2c2e2",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Medikamente",
+  "sentence": "Haben Sie ___ wie Übelkeit oder Durchfall bemerkt?",
+  "answer": "Nebenwirkungen",
+  "explanation": {
+   "es": "Nebenwirkungen = efectos secundarios.",
+   "de": "die Nebenwirkung, -en.",
+   "en": "side effects."
+  },
+  "translation": {
+   "es": "¿Ha notado efectos secundarios como náuseas o diarrea?",
+   "en": "Have you noticed side effects like nausea or diarrhoea?"
+  },
+  "options": [
+   "Nebenwirkungen",
+   "Wirkungen",
+   "Mitwirkungen"
+  ]
+ },
+ {
+  "id": "med-cb817701f372",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Medikamente",
+  "sentence": "Die Dosis wird ab morgen ___, also auf 5 mg gesenkt.",
+  "answer": "reduziert",
+  "explanation": {
+   "es": "reduzieren = reducir.",
+   "de": "die Dosis reduzieren.",
+   "en": "reduce the dose."
+  },
+  "translation": {
+   "es": "A partir de mañana se reduce la dosis a 5 mg.",
+   "en": "From tomorrow the dose will be reduced to 5 mg."
+  },
+  "options": [
+   "reduziert",
+   "produziert",
+   "reduziere"
+  ]
+ },
+ {
+  "id": "med-2e57f1a32503",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Medikamente",
+  "sentence": "Dieses Medikament ist ___, Sie brauchen ein Rezept.",
+  "answer": "verschreibungspflichtig",
+  "explanation": {
+   "es": "verschreibungspflichtig = con receta obligatoria.",
+   "de": "Man braucht ein Rezept.",
+   "en": "prescription-only."
+  },
+  "translation": {
+   "es": "Este medicamento requiere receta.",
+   "en": "This medicine is prescription-only."
+  },
+  "options": [
+   "verschreibungspflichtig",
+   "rezeptfrei",
+   "freiverkäuflich"
+  ]
+ },
+ {
+  "id": "med-bb5abcd10ed5",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Station",
+  "sentence": "Die Patientin darf heute noch nichts essen, sie ist ___.",
+  "answer": "nüchtern",
+  "explanation": {
+   "es": "nüchtern = en ayunas.",
+   "de": "nüchtern = ohne Essen.",
+   "en": "nüchtern = fasting."
+  },
+  "translation": {
+   "es": "La paciente aún no puede comer, está en ayunas.",
+   "en": "The patient must not eat yet; she is fasting."
+  },
+  "options": [
+   "nüchtern",
+   "nüchtig",
+   "ernüchtert"
+  ]
+ },
+ {
+  "id": "med-107e7df2653b",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Station",
+  "sentence": "Morgen früh wird Herr Kraus ___.",
+  "answer": "entlassen",
+  "explanation": {
+   "es": "entlassen = dar de alta.",
+   "de": "aus dem Krankenhaus entlassen.",
+   "en": "discharged."
+  },
+  "translation": {
+   "es": "Mañana por la mañana dan de alta al Sr. Kraus.",
+   "en": "Mr Kraus will be discharged tomorrow morning."
+  },
+  "options": [
+   "entlassen",
+   "verlassen",
+   "gelassen"
+  ]
+ },
+ {
+  "id": "med-a9ed4a0e631f",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Station",
+  "sentence": "Bitte ___ Sie die Vitalzeichen alle vier Stunden.",
+  "answer": "kontrollieren",
+  "explanation": {
+   "es": "Sie + infinitivo en la petición formal.",
+   "de": "Bitte kontrollieren Sie …",
+   "en": "Polite imperative: kontrollieren Sie."
+  },
+  "translation": {
+   "es": "Controle las constantes cada cuatro horas.",
+   "en": "Please check the vital signs every four hours."
+  },
+  "options": [
+   "kontrollieren",
+   "kontrolliert",
+   "kontrolle"
+  ]
+ },
+ {
+  "id": "med-d6331e48ce3f",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Station",
+  "sentence": "Der Patient klingelt, er braucht eine ___.",
+  "answer": "Bettpfanne",
+  "explanation": {
+   "es": "Bettpfanne = cuña.",
+   "de": "die Bettpfanne.",
+   "en": "bedpan."
+  },
+  "translation": {
+   "es": "El paciente llama, necesita una cuña.",
+   "en": "The patient is ringing; he needs a bedpan."
+  },
+  "options": [
+   "Bettpfanne",
+   "Bettdecke",
+   "Bettkante"
+  ]
+ },
+ {
+  "id": "med-6770f02becef",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Station",
+  "sentence": "Zur ___ kommen heute der Chefarzt und zwei Assistenzärzte.",
+  "answer": "Visite",
+  "explanation": {
+   "es": "Visite = pase de visita.",
+   "de": "die Visite.",
+   "en": "ward round."
+  },
+  "translation": {
+   "es": "Al pase de visita vienen hoy el jefe y dos residentes.",
+   "en": "The head physician and two residents are coming to the ward round."
+  },
+  "options": [
+   "Visite",
+   "Besuch",
+   "Visier"
+  ]
+ },
+ {
+  "id": "med-091a6cc0f4ba",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Patientengespräch",
+  "sentence": "Ich möchte Ihnen den Befund in Ruhe ___.",
+  "answer": "erklären",
+  "explanation": {
+   "es": "erklären = explicar.",
+   "de": "den Befund erklären.",
+   "en": "explain the findings."
+  },
+  "translation": {
+   "es": "Quiero explicarle el resultado con calma.",
+   "en": "I'd like to explain the findings calmly."
+  },
+  "options": [
+   "erklären",
+   "erklärt",
+   "klären"
+  ]
+ },
+ {
+  "id": "med-79f3945f5f71",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Patientengespräch",
+  "sentence": "Haben Sie noch ___ zur Operation?",
+  "answer": "Fragen",
+  "explanation": {
+   "es": "Fragen (plural) = preguntas.",
+   "de": "Haben Sie noch Fragen?",
+   "en": "any questions."
+  },
+  "translation": {
+   "es": "¿Tiene más preguntas sobre la operación?",
+   "en": "Do you have any more questions about the surgery?"
+  },
+  "options": [
+   "Fragen",
+   "Frage",
+   "Gefragt"
+  ]
+ },
+ {
+  "id": "med-544b7f8ec1c3",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Patientengespräch",
+  "sentence": "Wir müssen Sie vor dem Eingriff über die Risiken ___.",
+  "answer": "aufklären",
+  "explanation": {
+   "es": "jemanden aufklären über = informar a alguien sobre.",
+   "de": "über Risiken aufklären.",
+   "en": "inform about risks."
+  },
+  "translation": {
+   "es": "Debemos informarle de los riesgos antes de la intervención.",
+   "en": "We must inform you about the risks before the procedure."
+  },
+  "options": [
+   "aufklären",
+   "aufräumen",
+   "erklären über"
+  ]
+ },
+ {
+  "id": "med-bc94a352b9c5",
+  "level": "MED",
+  "kind": "choice",
+  "topic": "Patientengespräch",
+  "sentence": "Auf einer Skala von 1 bis 10: Wie ___ sind die Schmerzen?",
+  "answer": "stark",
+  "explanation": {
+   "es": "starke Schmerzen = dolor fuerte.",
+   "de": "Wie stark?",
+   "en": "How strong?"
+  },
+  "translation": {
+   "es": "Del 1 al 10, ¿qué tan fuerte es el dolor?",
+   "en": "On a scale of 1 to 10, how strong is the pain?"
+  },
+  "options": [
+   "stark",
+   "stärker",
+   "Stärke"
+  ]
+ },
+ {
+  "id": "med-05ed43a2bc35",
+  "level": "MED",
+  "kind": "gap",
+  "topic": "Notaufnahme",
+  "sentence": "Der Blutdruck ist zu niedrig, der Patient ist im ___.",
+  "answer": "Schock",
+  "explanation": {
+   "es": "der Schock = el shock.",
+   "de": "im Schock sein.",
+   "en": "in shock."
+  },
+  "translation": {
+   "es": "La tensión es demasiado baja, el paciente está en shock.",
+   "en": "Blood pressure is too low; the patient is in shock."
+  },
+  "hint": "Schock"
+ },
+ {
+  "id": "med-3b26ef80def5",
+  "level": "MED",
+  "kind": "gap",
+  "topic": "Station",
+  "sentence": "Bitte bringen Sie die Patientin zum ___ in die Radiologie.",
+  "answer": "Röntgen",
+  "explanation": {
+   "es": "zum Röntgen = a hacer una radiografía.",
+   "de": "zum Röntgen bringen.",
+   "en": "to the X-ray."
+  },
+  "translation": {
+   "es": "Lleve a la paciente a rayos en radiología.",
+   "en": "Please take the patient to radiology for an X-ray."
+  },
+  "hint": "Röntgen"
+ },
+ {
+  "id": "med-4f0451194799",
+  "level": "MED",
+  "kind": "gap",
+  "topic": "Medikamente",
+  "sentence": "Die Tabletten nehmen Sie dreimal ___.",
+  "answer": "täglich",
+  "explanation": {
+   "es": "täglich = al día.",
+   "de": "dreimal täglich.",
+   "en": "three times daily."
+  },
+  "translation": {
+   "es": "Tome las pastillas tres veces al día.",
+   "en": "Take the tablets three times a day."
+  },
+  "hint": "am Tag/täglich",
+  "alternatives": [
+   "am Tag"
+  ]
+ },
+ {
+  "id": "med-d4bde9af9691",
+  "level": "MED",
+  "kind": "gap",
+  "topic": "Patientengespräch",
+  "sentence": "Der Herzschlag ist unregelmäßig, wir schreiben ein ___.",
+  "answer": "EKG",
+  "explanation": {
+   "es": "EKG = electrocardiograma.",
+   "de": "ein EKG schreiben.",
+   "en": "ECG."
+  },
+  "translation": {
+   "es": "El pulso es irregular, hacemos un electro.",
+   "en": "The heartbeat is irregular; we'll do an ECG."
+  },
+  "hint": "EKG"
+ },
+ {
+  "id": "med-ce84ece4f0c5",
+  "level": "MED",
+  "kind": "gap",
+  "topic": "Station",
+  "sentence": "Nach der OP darf er das Bein noch nicht voll ___.",
+  "answer": "belasten",
+  "explanation": {
+   "es": "belasten = apoyar peso.",
+   "de": "das Bein belasten.",
+   "en": "put weight on."
+  },
+  "translation": {
+   "es": "Tras la operación aún no puede apoyar del todo la pierna.",
+   "en": "After surgery he must not put full weight on the leg yet."
+  },
+  "hint": "belasten"
+ },
+ {
+  "id": "med-37f53ccf213b",
+  "level": "MED",
+  "kind": "order",
+  "topic": "Patientengespräch",
+  "sentence": "",
+  "answer": "Strecken Sie bitte Ihre Zunge heraus",
+  "explanation": {
+   "es": "Imperativo formal: verbo primero, heraus al final.",
+   "de": "Imperativ: Verb vorn, Partikel am Ende.",
+   "en": "Formal imperative, particle at the end."
+  },
+  "translation": {
+   "es": "Saque la lengua, por favor.",
+   "en": "Please stick out your tongue."
+  },
+  "options": [
+   "Sie",
+   "Ihre",
+   "bitte",
+   "Zunge",
+   "heraus",
+   "Strecken"
+  ]
+ },
+ {
+  "id": "med-90eb064c3efc",
+  "level": "MED",
+  "kind": "order",
+  "topic": "Notaufnahme",
+  "sentence": "",
+  "answer": "Der Patient hat starke Brustschmerzen",
+  "explanation": {
+   "es": "Sujeto – verbo – complemento.",
+   "de": "Subjekt – Verb – Objekt.",
+   "en": "Subject–verb–object."
+  },
+  "translation": {
+   "es": "El paciente tiene un fuerte dolor torácico.",
+   "en": "The patient has severe chest pain."
+  },
+  "options": [
+   "hat",
+   "Patient",
+   "Der",
+   "Brustschmerzen",
+   "starke"
+  ]
+ },
+ {
   "id": "med-r7f4009e84ad",
   "level": "MED",
   "kind": "reading",
@@ -1401,6 +1983,102 @@
    "es": "Seguir 5 días con pastillas y control en 2 semanas.",
    "de": "Fünf Tage Tabletten, Kontrolle in zwei Wochen.",
    "en": "Five more days of tablets, check-up in two weeks."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "med-h657671271c4",
+  "level": "MED",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Warum ist Herr Wagner im Krankenhaus?",
+  "options": [
+   "nach einer Hüftoperation",
+   "wegen einer Wunde am Arm",
+   "wegen eines Herzinfarkts",
+   "wegen Fieber"
+  ],
+  "answer": "nach einer Hüftoperation",
+  "passage": "h-med-f5db281595",
+  "explanation": {
+   "es": "Fue operado ayer de la cadera.",
+   "de": "Er wurde gestern an der Hüfte operiert.",
+   "en": "He had hip surgery yesterday."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "med-h6bc7345d0e2",
+  "level": "MED",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was ist in der Nacht passiert?",
+  "options": [
+   "Der Verband war nass.",
+   "Er ist gestürzt.",
+   "Er hatte hohes Fieber.",
+   "Er hatte starke Schmerzen und bekam ein Schmerzmittel."
+  ],
+  "answer": "Er hatte starke Schmerzen und bekam ein Schmerzmittel.",
+  "passage": "h-med-f5db281595",
+  "explanation": {
+   "es": "Dolor fuerte a las tres; recibió el analgésico pautado.",
+   "de": "Um drei Uhr Schmerzen, dann Schmerzmittel nach Plan.",
+   "en": "Pain at three, then painkiller as prescribed."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "med-h895f770b8f8",
+  "level": "MED",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Welches Problem nennt die Pflegerin?",
+  "options": [
+   "Die Wunde ist rot.",
+   "Er kann nicht schlafen.",
+   "Er trinkt zu wenig.",
+   "Er hat Fieber."
+  ],
+  "answer": "Er trinkt zu wenig.",
+  "passage": "h-med-f5db281595",
+  "explanation": {
+   "es": "Casi no ha bebido desde la operación.",
+   "de": "Er hat seit der OP kaum getrunken.",
+   "en": "He has barely drunk since surgery."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "med-h2cf0bcc3f98",
+  "level": "MED",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was ordnet die Ärztin an?",
+  "options": [
+   "sofort die Entlassung",
+   "eine neue Operation",
+   "mehr Schmerzmittel",
+   "die Trinkmenge dokumentieren und mit der Physiotherapie aufstehen"
+  ],
+  "answer": "die Trinkmenge dokumentieren und mit der Physiotherapie aufstehen",
+  "passage": "h-med-f5db281595",
+  "explanation": {
+   "es": "Documentar al menos 1,5 l y levantarse con fisioterapia.",
+   "de": "Mindestens 1,5 Liter dokumentieren, Physio am Vormittag.",
+   "en": "Record at least 1.5 litres; physio in the morning."
   },
   "translation": {
    "es": "",

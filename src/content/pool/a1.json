@@ -20350,5 +20350,101 @@
    "es": "",
    "en": ""
   }
+ },
+ {
+  "id": "a1-h0dcf74be4e4",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was trinkt Frau Lopez?",
+  "options": [
+   "Wasser",
+   "Tee",
+   "Saft",
+   "Kaffee mit Milch"
+  ],
+  "answer": "Kaffee mit Milch",
+  "passage": "h-a1-2dc66c4b45",
+  "explanation": {
+   "es": "Pide un café con leche.",
+   "de": "Einen Kaffee mit Milch.",
+   "en": "A coffee with milk."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-h9a9b4dd5ae9",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Welchen Kuchen nimmt sie?",
+  "options": [
+   "keinen",
+   "Schokoladenkuchen",
+   "Apfelkuchen",
+   "Käsekuchen"
+  ],
+  "answer": "Apfelkuchen",
+  "passage": "h-a1-2dc66c4b45",
+  "explanation": {
+   "es": "Elige tarta de manzana.",
+   "de": "Sie nimmt Apfelkuchen.",
+   "en": "She takes apple cake."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-h63f728db554",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Möchte sie Wasser?",
+  "options": [
+   "Nein.",
+   "Später.",
+   "Ja, ein großes.",
+   "Ja, mit Eis."
+  ],
+  "answer": "Nein.",
+  "passage": "h-a1-2dc66c4b45",
+  "explanation": {
+   "es": "Dice \"Nein, danke\".",
+   "de": "Sie sagt: Nein, danke.",
+   "en": "She says no, thanks."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-h094b26c69fe",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Wie viel kostet alles zusammen?",
+  "options": [
+   "7 Euro",
+   "3 Euro",
+   "10 Euro",
+   "4 Euro"
+  ],
+  "answer": "7 Euro",
+  "passage": "h-a1-2dc66c4b45",
+  "explanation": {
+   "es": "3 + 4 = 7 euros.",
+   "de": "3 plus 4 Euro sind 7 Euro.",
+   "en": "3 plus 4 euros make 7."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
  }
 ]

@@ -20888,5 +20888,101 @@
    "es": "",
    "en": ""
   }
+ },
+ {
+  "id": "c2-ha79bfa419bc",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Worin besteht das genannte Paradox?",
+  "options": [
+   "Niemand hört mehr Radio.",
+   "Podcasts sind populär, aber teuer.",
+   "Debatten werden immer kürzer.",
+   "Wir hören mehr als je zuvor, scheinen aber das Zuhören verlernt zu haben."
+  ],
+  "answer": "Wir hören mehr als je zuvor, scheinen aber das Zuhören verlernt zu haben.",
+  "passage": "h-c2-dac55e8f1b",
+  "explanation": {
+   "es": "Nunca hubo tanto que escuchar y, aun así, parecemos haber olvidado escuchar.",
+   "de": "Viel Hörangebot, aber verlerntes Zuhören.",
+   "en": "Plenty to listen to, yet listening seems unlearned."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-h65fc5dc98b9",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was versteht der Autor unter Zuhören im emphatischen Sinne?",
+  "options": [
+   "sich Notizen machen",
+   "schnell widersprechen",
+   "die eigene Antwort zurückstellen, bis man verstanden hat",
+   "etwas nebenbei hören"
+  ],
+  "answer": "die eigene Antwort zurückstellen, bis man verstanden hat",
+  "passage": "h-c2-dac55e8f1b",
+  "explanation": {
+   "es": "Aplazar la propia respuesta hasta haber entendido al otro.",
+   "de": "Die eigene Antwort zurückstellen, bis man den anderen verstanden hat.",
+   "en": "Holding back one's reply until one has understood."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-h116cb4d784b",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Welches Risiko geht man laut Autor beim echten Zuhören ein?",
+  "options": [
+   "missverstanden zu werden",
+   "Zeit zu verlieren",
+   "sich zu langweilen",
+   "die eigene Meinung ändern zu müssen"
+  ],
+  "answer": "die eigene Meinung ändern zu müssen",
+  "passage": "h-c2-dac55e8f1b",
+  "explanation": {
+   "es": "Arriesgarse a tener que revisar la propia opinión.",
+   "de": "Man muss vielleicht die eigene Meinung revidieren.",
+   "en": "One may have to revise one's own opinion."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-h9f24255270d",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Zu welchem Schluss kommt der Essay?",
+  "options": [
+   "Podcasts sollten verboten werden.",
+   "Kommunikationsseminare sind unverzichtbar.",
+   "Zuhören ist vor allem eine erlernbare Technik.",
+   "Zuhören ist eher eine Haltung intellektueller Bescheidenheit."
+  ],
+  "answer": "Zuhören ist eher eine Haltung intellektueller Bescheidenheit.",
+  "passage": "h-c2-dac55e8f1b",
+  "explanation": {
+   "es": "Escuchar es más una actitud de humildad intelectual que una técnica.",
+   "de": "Eher Haltung als Technik.",
+   "en": "More an attitude than a technique."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
  }
 ]

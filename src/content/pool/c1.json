@@ -20608,5 +20608,101 @@
    "es": "",
    "en": ""
   }
+ },
+ {
+  "id": "c1-hefbc5411add",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Warum stellte die Deutsche Bahn ihre Nachtzüge 2016 ein?",
+  "options": [
+   "wegen Bauarbeiten",
+   "auf Wunsch Österreichs",
+   "weil sie unwirtschaftlich waren",
+   "aus Klimagründen"
+  ],
+  "answer": "weil sie unwirtschaftlich waren",
+  "passage": "h-c1-71f9453062",
+  "explanation": {
+   "es": "No eran rentables.",
+   "de": "Sie trugen sich wirtschaftlich nicht.",
+   "en": "They were not profitable."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-h458beb3c9fb",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Wer treibt den Aufschwung vor allem an?",
+  "options": [
+   "Touristen aus Asien",
+   "Schulklassen",
+   "Reisende, die aus Klimagründen nicht fliegen wollen",
+   "Geschäftsreisende mit wenig Zeit"
+  ],
+  "answer": "Reisende, die aus Klimagründen nicht fliegen wollen",
+  "passage": "h-c1-71f9453062",
+  "explanation": {
+   "es": "Viajeros que renuncian a vuelos cortos por el clima.",
+   "de": "Reisende, die aus Klimagründen auf Kurzstreckenflüge verzichten.",
+   "en": "Travellers avoiding short flights for climate reasons."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-h3b8fc1640b9",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Welches Problem wird NICHT genannt?",
+  "options": [
+   "nächtliche Bauarbeiten",
+   "teure Schlafwagen und wenige Lieferanten",
+   "unterschiedliche Trassengebühren",
+   "zu wenig Nachfrage"
+  ],
+  "answer": "zu wenig Nachfrage",
+  "passage": "h-c1-71f9453062",
+  "explanation": {
+   "es": "La demanda crece; los problemas son coste, tasas y obras.",
+   "de": "Die Nachfrage wächst ja gerade.",
+   "en": "Demand is actually growing."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-hbe9cbc34885",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was fordern Verkehrsexperten?",
+  "options": [
+   "höhere Ticketpreise",
+   "die Abschaffung der Trassengebühren in Deutschland",
+   "eine europaweit abgestimmte Förderung",
+   "mehr Kurzstreckenflüge"
+  ],
+  "answer": "eine europaweit abgestimmte Förderung",
+  "passage": "h-c1-71f9453062",
+  "explanation": {
+   "es": "Una financiación coordinada a nivel europeo.",
+   "de": "Eine europaweit abgestimmte Förderung.",
+   "en": "Coordinated Europe-wide funding."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
  }
 ]

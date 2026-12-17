@@ -326,6 +326,286 @@
   "hint": "heben"
  },
  {
+  "id": "goe-c1-2ec2b9f228d6",
+  "level": "G-C1",
+  "kind": "choice",
+  "topic": "Stellungnahme",
+  "sentence": "Es lässt sich nicht von der Hand ___, dass …",
+  "answer": "weisen",
+  "explanation": {
+   "es": "nicht von der Hand zu weisen = innegable.",
+   "de": "Redewendung: nicht von der Hand zu weisen.",
+   "en": "undeniable."
+  },
+  "translation": {
+   "es": "No se puede negar que …",
+   "en": "It cannot be denied that …"
+  },
+  "options": [
+   "weisen",
+   "geben",
+   "nehmen"
+  ]
+ },
+ {
+  "id": "goe-c1-6139eceba7e9",
+  "level": "G-C1",
+  "kind": "choice",
+  "topic": "Stellungnahme",
+  "sentence": "___ dieser Entwicklung stellt sich die Frage, ob …",
+  "answer": "Angesichts",
+  "explanation": {
+   "es": "angesichts + genitivo = ante.",
+   "de": "angesichts + Genitiv.",
+   "en": "in view of."
+  },
+  "translation": {
+   "es": "Ante esta evolución cabe preguntarse si …",
+   "en": "In view of this development, the question arises whether …"
+  },
+  "options": [
+   "Angesichts",
+   "Ansicht",
+   "Anlässlich von"
+  ]
+ },
+ {
+  "id": "goe-c1-139c75c77b42",
+  "level": "G-C1",
+  "kind": "choice",
+  "topic": "Stellungnahme",
+  "sentence": "Dieses Argument greift meines Erachtens zu ___.",
+  "answer": "kurz",
+  "explanation": {
+   "es": "zu kurz greifen = quedarse corto.",
+   "de": "zu kurz greifen.",
+   "en": "fall short."
+  },
+  "translation": {
+   "es": "En mi opinión este argumento se queda corto.",
+   "en": "In my view this argument falls short."
+  },
+  "options": [
+   "kurz",
+   "knapp",
+   "wenig"
+  ]
+ },
+ {
+  "id": "goe-c1-0a64c26f0433",
+  "level": "G-C1",
+  "kind": "choice",
+  "topic": "Stellungnahme",
+  "sentence": "Man sollte die Risiken nicht ___.",
+  "answer": "unterschätzen",
+  "explanation": {
+   "es": "unterschätzen = subestimar.",
+   "de": "unterschätzen.",
+   "en": "underestimate."
+  },
+  "translation": {
+   "es": "No hay que subestimar los riesgos.",
+   "en": "One shouldn't underestimate the risks."
+  },
+  "options": [
+   "unterschätzen",
+   "überschätzen",
+   "schätzen nicht"
+  ]
+ },
+ {
+  "id": "goe-c1-eb1f4f33cfbe",
+  "level": "G-C1",
+  "kind": "choice",
+  "topic": "Formell",
+  "sentence": "Ich nehme ___ auf Ihr Schreiben vom 3. Mai.",
+  "answer": "Bezug",
+  "explanation": {
+   "es": "Bezug nehmen auf = hacer referencia a.",
+   "de": "Bezug nehmen auf.",
+   "en": "refer to."
+  },
+  "translation": {
+   "es": "Hago referencia a su escrito del 3 de mayo.",
+   "en": "I refer to your letter of 3 May."
+  },
+  "options": [
+   "Bezug",
+   "Bezüge",
+   "Beziehung"
+  ]
+ },
+ {
+  "id": "goe-c1-bef893e5db0d",
+  "level": "G-C1",
+  "kind": "choice",
+  "topic": "Formell",
+  "sentence": "Für Rückfragen stehe ich Ihnen gern zur ___.",
+  "answer": "Verfügung",
+  "explanation": {
+   "es": "zur Verfügung stehen = estar a disposición.",
+   "de": "zur Verfügung stehen.",
+   "en": "be available."
+  },
+  "translation": {
+   "es": "Quedo a su disposición para cualquier consulta.",
+   "en": "I'm happy to answer any questions."
+  },
+  "options": [
+   "Verfügung",
+   "Fügung",
+   "Verfügbarkeit"
+  ]
+ },
+ {
+  "id": "goe-c1-0288b7b420dc",
+  "level": "G-C1",
+  "kind": "choice",
+  "topic": "Formell",
+  "sentence": "Die Entscheidung wurde ohne Rücksprache ___.",
+  "answer": "getroffen",
+  "explanation": {
+   "es": "eine Entscheidung treffen = tomar una decisión.",
+   "de": "Entscheidung treffen.",
+   "en": "make a decision."
+  },
+  "translation": {
+   "es": "La decisión se tomó sin consultar.",
+   "en": "The decision was made without consultation."
+  },
+  "options": [
+   "getroffen",
+   "gemacht",
+   "geschlossen"
+  ]
+ },
+ {
+  "id": "goe-c1-25aed528be7f",
+  "level": "G-C1",
+  "kind": "choice",
+  "topic": "Sprechen",
+  "sentence": "Ich würde gern an das ___, was Sie eben gesagt haben.",
+  "answer": "anknüpfen",
+  "explanation": {
+   "es": "anknüpfen an = retomar.",
+   "de": "an etwas anknüpfen.",
+   "en": "follow on from."
+  },
+  "translation": {
+   "es": "Quisiera retomar lo que acaba de decir.",
+   "en": "I'd like to pick up on what you just said."
+  },
+  "options": [
+   "anknüpfen",
+   "anschließen an",
+   "knüpfen"
+  ]
+ },
+ {
+  "id": "goe-c1-b4a2f708a01a",
+  "level": "G-C1",
+  "kind": "choice",
+  "topic": "Sprechen",
+  "sentence": "Das sehe ich ___ anders.",
+  "answer": "grundlegend",
+  "explanation": {
+   "es": "grundlegend = fundamentalmente.",
+   "de": "grundlegend anders.",
+   "en": "fundamentally."
+  },
+  "translation": {
+   "es": "Lo veo de forma fundamentalmente distinta.",
+   "en": "I see it fundamentally differently."
+  },
+  "options": [
+   "grundlegend",
+   "Grund",
+   "gründlich anders"
+  ]
+ },
+ {
+  "id": "goe-c1-2365401a4cf7",
+  "level": "G-C1",
+  "kind": "choice",
+  "topic": "Sprechen",
+  "sentence": "Könnten Sie das an einem Beispiel ___?",
+  "answer": "veranschaulichen",
+  "explanation": {
+   "es": "veranschaulichen = ilustrar.",
+   "de": "veranschaulichen.",
+   "en": "illustrate."
+  },
+  "translation": {
+   "es": "¿Podría ilustrarlo con un ejemplo?",
+   "en": "Could you illustrate that with an example?"
+  },
+  "options": [
+   "veranschaulichen",
+   "anschauen",
+   "schaulich"
+  ]
+ },
+ {
+  "id": "goe-c1-ed9c1a25ee74",
+  "level": "G-C1",
+  "kind": "gap",
+  "topic": "Stellungnahme",
+  "sentence": "Die Maßnahme hat sich in der Praxis ___. (bewähren, Perfekt)",
+  "answer": "bewährt",
+  "explanation": {
+   "es": "sich bewähren = dar buen resultado.",
+   "de": "hat sich bewährt.",
+   "en": "proven itself."
+  },
+  "translation": {
+   "es": "La medida ha dado buenos resultados en la práctica.",
+   "en": "The measure has proven itself in practice."
+  },
+  "hint": "Partizip II"
+ },
+ {
+  "id": "goe-c1-136251e05d05",
+  "level": "G-C1",
+  "kind": "gap",
+  "topic": "Formell",
+  "sentence": "Wir bitten um Ihr ___.",
+  "answer": "Verständnis",
+  "explanation": {
+   "es": "Wir bitten um Verständnis = rogamos comprensión.",
+   "de": "um Verständnis bitten.",
+   "en": "understanding."
+  },
+  "translation": {
+   "es": "Rogamos su comprensión.",
+   "en": "We ask for your understanding."
+  },
+  "hint": "Verständnis"
+ },
+ {
+  "id": "goe-c1-b852e5d2ecdc",
+  "level": "G-C1",
+  "kind": "order",
+  "topic": "Stellungnahme",
+  "sentence": "",
+  "answer": "Es stellt sich die Frage",
+  "explanation": {
+   "es": "sich stellen: es stellt sich die Frage.",
+   "de": "feste Wendung.",
+   "en": "the question arises."
+  },
+  "translation": {
+   "es": "Surge la pregunta.",
+   "en": "The question arises."
+  },
+  "options": [
+   "Frage",
+   "stellt",
+   "Es",
+   "sich",
+   "die"
+  ]
+ },
+ {
   "id": "goe-c1-r518fd62c911",
   "level": "G-C1",
   "kind": "reading",
@@ -511,6 +791,198 @@
    "es": "Aún apenas se ha investigado.",
    "de": "Noch kaum erforscht.",
    "en": "Barely researched yet."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-c1-hd2ba76b21fa",
+  "level": "G-C1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Wie wurde Prokrastination früher meist erklärt?",
+  "options": [
+   "als Zeichen von Intelligenz",
+   "als Folge von Stress",
+   "als Krankheit",
+   "als Faulheit oder schlechtes Zeitmanagement"
+  ],
+  "answer": "als Faulheit oder schlechtes Zeitmanagement",
+  "passage": "h-g-c1-b7dc171478",
+  "explanation": {
+   "es": "Antes se veía como pereza o mala gestión del tiempo.",
+   "de": "Früher als Faulheit oder schlechtes Zeitmanagement.",
+   "en": "Formerly seen as laziness or poor time management."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-c1-h25f61b46b53",
+  "level": "G-C1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Welche Funktion hat das Aufschieben laut Dr. Lange?",
+  "options": [
+   "Es spart Zeit.",
+   "Es senkt langfristig den Stress.",
+   "Es reguliert unangenehme Gefühle.",
+   "Es steigert die Kreativität."
+  ],
+  "answer": "Es reguliert unangenehme Gefühle.",
+  "passage": "h-g-c1-b7dc171478",
+  "explanation": {
+   "es": "Sirve para regular emociones desagradables.",
+   "de": "Man regelt damit unangenehme Gefühle.",
+   "en": "It regulates unpleasant emotions."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-c1-h7a5e99b2913",
+  "level": "G-C1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was zeigen die erwähnten Studien?",
+  "options": [
+   "Wer sich selbst verzeiht, schiebt später seltener auf.",
+   "Studierende prokrastinieren nie.",
+   "Strenge Selbstkritik hilft am meisten.",
+   "To-do-Listen sind die beste Methode."
+  ],
+  "answer": "Wer sich selbst verzeiht, schiebt später seltener auf.",
+  "passage": "h-g-c1-b7dc171478",
+  "explanation": {
+   "es": "Quien se perdona después aplaza menos la próxima vez.",
+   "de": "Selbstvergebung führt zu weniger Aufschieben.",
+   "en": "Self-forgiveness leads to less procrastination."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-c1-h98218a4f60b",
+  "level": "G-C1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Welchen praktischen Tipp gibt Dr. Lange?",
+  "options": [
+   "den ersten Schritt extrem klein machen",
+   "eine lange To-do-Liste schreiben",
+   "Aufgaben an andere abgeben",
+   "nur nachts arbeiten"
+  ],
+  "answer": "den ersten Schritt extrem klein machen",
+  "passage": "h-g-c1-b7dc171478",
+  "explanation": {
+   "es": "Hacer el primer paso ridículamente fácil, p. ej. abrir el documento.",
+   "de": "Den ersten Schritt lächerlich einfach machen.",
+   "en": "Make the first step ridiculously easy."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-c1-h1d17133e4be",
+  "level": "G-C1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Welche Haltung hat Herr Albers?",
+  "options": [
+   "Er fordert ein Gesetz dafür.",
+   "Er ist grundsätzlich nicht dagegen, warnt aber vor Pauschallösungen.",
+   "Er lehnt die Vier-Tage-Woche komplett ab.",
+   "Er hat sie in seiner Firma eingeführt."
+  ],
+  "answer": "Er ist grundsätzlich nicht dagegen, warnt aber vor Pauschallösungen.",
+  "passage": "h-g-c1-0b4d12b157",
+  "explanation": {
+   "es": "No está en contra, pero critica una solución única para todos.",
+   "de": "Nicht dagegen, aber gegen eine Lösung für alle Branchen.",
+   "en": "Not against it, but against one solution for all sectors."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-c1-h0c22ce68430",
+  "level": "G-C1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Warum ist die Vier-Tage-Woche in der Pflege schwierig?",
+  "options": [
+   "Die Arbeit lässt sich nicht verdichten.",
+   "Die Mitarbeiter wollen nicht.",
+   "Es gibt zu viele Besprechungen.",
+   "Die Löhne sind zu niedrig."
+  ],
+  "answer": "Die Arbeit lässt sich nicht verdichten.",
+  "passage": "h-g-c1-0b4d12b157",
+  "explanation": {
+   "es": "El trabajo no se puede concentrar; quien falta, falta.",
+   "de": "Die Arbeit kann man nicht verdichten.",
+   "en": "The work cannot be compressed."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-c1-h5e3c760fc31",
+  "level": "G-C1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was haben die Pilotprojekte laut Frau Okafor gezeigt?",
+  "options": [
+   "Nur Pflegeberufe profitieren.",
+   "Die Produktivität ist stark gesunken.",
+   "Viel Zeit geht in ineffizienten Besprechungen verloren.",
+   "Die Mitarbeiter wurden häufiger krank."
+  ],
+  "answer": "Viel Zeit geht in ineffizienten Besprechungen verloren.",
+  "passage": "h-g-c1-0b4d12b157",
+  "explanation": {
+   "es": "Se pierde mucho tiempo en reuniones ineficientes; además hubo menos bajas.",
+   "de": "Viel Zeit verliert man in ineffizienten Besprechungen.",
+   "en": "Much time is lost in inefficient meetings."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-c1-h01e7d5b4080",
+  "level": "G-C1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Worin sind sich beide am Ende einig?",
+  "options": [
+   "Es gibt keine Lösung für alle Branchen.",
+   "Büroarbeit sollte abgeschafft werden.",
+   "Die Vier-Tage-Woche ist unseriös.",
+   "Es braucht ein Gesetz."
+  ],
+  "answer": "Es gibt keine Lösung für alle Branchen.",
+  "passage": "h-g-c1-0b4d12b157",
+  "explanation": {
+   "es": "Ambos rechazan una solución igual para todos.",
+   "de": "Beide lehnen eine Einheitslösung ab.",
+   "en": "Both reject a one-size-fits-all solution."
   },
   "translation": {
    "es": "",

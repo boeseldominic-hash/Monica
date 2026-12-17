@@ -238,6 +238,245 @@
   "hint": "prangern"
  },
  {
+  "id": "goe-c2-422cb2fcff4a",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Stil",
+  "sentence": "Die These ist zwar originell, ___ aber jeder empirischen Grundlage.",
+  "answer": "entbehrt",
+  "explanation": {
+   "es": "entbehren + genitivo = carecer de.",
+   "de": "einer Sache entbehren.",
+   "en": "lack."
+  },
+  "translation": {
+   "es": "La tesis es original, pero carece de base empírica.",
+   "en": "The thesis is original but lacks any empirical basis."
+  },
+  "options": [
+   "entbehrt",
+   "entbehrt sich",
+   "fehlt"
+  ]
+ },
+ {
+  "id": "goe-c2-0e23e554e3e6",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Stil",
+  "sentence": "Er hat sich dieser Kritik nicht ___ können.",
+  "answer": "entziehen",
+  "explanation": {
+   "es": "sich entziehen + dativo = sustraerse.",
+   "de": "sich etwas entziehen.",
+   "en": "evade."
+  },
+  "translation": {
+   "es": "No pudo sustraerse a esa crítica.",
+   "en": "He could not escape this criticism."
+  },
+  "options": [
+   "entziehen",
+   "ziehen",
+   "beziehen"
+  ]
+ },
+ {
+  "id": "goe-c2-77ddd9e694ef",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Stil",
+  "sentence": "___ aller Bemühungen blieb das Ergebnis hinter den Erwartungen zurück.",
+  "answer": "Ungeachtet",
+  "explanation": {
+   "es": "ungeachtet + genitivo = pese a.",
+   "de": "ungeachtet + Genitiv.",
+   "en": "notwithstanding."
+  },
+  "translation": {
+   "es": "Pese a todos los esfuerzos, el resultado quedó por debajo de lo esperado.",
+   "en": "Notwithstanding all efforts, the result fell short of expectations."
+  },
+  "options": [
+   "Ungeachtet",
+   "Unachtsam",
+   "Ungeacht"
+  ]
+ },
+ {
+  "id": "goe-c2-2c0d18ef72e0",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Stil",
+  "sentence": "Das Vorhaben ist ___ gescheitert.",
+  "answer": "kläglich",
+  "explanation": {
+   "es": "kläglich scheitern = fracasar estrepitosamente.",
+   "de": "Kollokation: kläglich scheitern.",
+   "en": "fail miserably."
+  },
+  "translation": {
+   "es": "El proyecto fracasó estrepitosamente.",
+   "en": "The project failed miserably."
+  },
+  "options": [
+   "kläglich",
+   "klagend",
+   "beklagt"
+  ]
+ },
+ {
+  "id": "goe-c2-28fbcc94b103",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Stil",
+  "sentence": "Diese Frage ist ___ geklärt.",
+  "answer": "mitnichten",
+  "explanation": {
+   "es": "mitnichten = en absoluto (no).",
+   "de": "mitnichten = keineswegs.",
+   "en": "by no means."
+  },
+  "translation": {
+   "es": "Esta cuestión no está en absoluto resuelta.",
+   "en": "This question is by no means settled."
+  },
+  "options": [
+   "mitnichten",
+   "nichten",
+   "mitnicht"
+  ]
+ },
+ {
+  "id": "goe-c2-affd862d306a",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "Damit hat er den Nagel auf den ___ getroffen.",
+  "answer": "Kopf",
+  "explanation": {
+   "es": "den Nagel auf den Kopf treffen = dar en el clavo.",
+   "de": "Redewendung.",
+   "en": "hit the nail on the head."
+  },
+  "translation": {
+   "es": "Con eso dio en el clavo.",
+   "en": "He hit the nail on the head."
+  },
+  "options": [
+   "Kopf",
+   "Punkt",
+   "Hammer"
+  ]
+ },
+ {
+  "id": "goe-c2-56eaf2aaf538",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "Das steht auf einem anderen ___.",
+  "answer": "Blatt",
+  "explanation": {
+   "es": "Das steht auf einem anderen Blatt = eso es otra historia.",
+   "de": "Redewendung.",
+   "en": "that's another matter."
+  },
+  "translation": {
+   "es": "Eso es otra cuestión.",
+   "en": "That's another matter."
+  },
+  "options": [
+   "Blatt",
+   "Papier",
+   "Buch"
+  ]
+ },
+ {
+  "id": "goe-c2-8ed84a7c0152",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "Man sollte das Kind nicht mit dem Bade ___.",
+  "answer": "ausschütten",
+  "explanation": {
+   "es": "tirar al niño con el agua de la bañera.",
+   "de": "Redewendung.",
+   "en": "throw the baby out with the bathwater."
+  },
+  "translation": {
+   "es": "No hay que tirar al niño con el agua del baño.",
+   "en": "One shouldn't throw the baby out with the bathwater."
+  },
+  "options": [
+   "ausschütten",
+   "ausgießen",
+   "wegwerfen"
+  ]
+ },
+ {
+  "id": "goe-c2-988f61c0031b",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Wortbildung",
+  "sentence": "Die ___ der Ergebnisse ist fraglich.",
+  "answer": "Übertragbarkeit",
+  "explanation": {
+   "es": "-barkeit = capacidad de.",
+   "de": "übertragbar → Übertragbarkeit.",
+   "en": "transferability."
+  },
+  "translation": {
+   "es": "La transferibilidad de los resultados es dudosa.",
+   "en": "The transferability of the results is questionable."
+  },
+  "options": [
+   "Übertragbarkeit",
+   "Übertragung",
+   "Übertrag"
+  ]
+ },
+ {
+  "id": "goe-c2-df5e713b9153",
+  "level": "G-C2",
+  "kind": "gap",
+  "topic": "Stil",
+  "sentence": "Das Gesetz ist am 1. Januar in ___ getreten.",
+  "answer": "Kraft",
+  "explanation": {
+   "es": "in Kraft treten = entrar en vigor.",
+   "de": "in Kraft treten.",
+   "en": "came into force."
+  },
+  "translation": {
+   "es": "La ley entró en vigor el 1 de enero.",
+   "en": "The law came into force on 1 January."
+  },
+  "hint": "Kraft"
+ },
+ {
+  "id": "goe-c2-0c8966c159f6",
+  "level": "G-C2",
+  "kind": "order",
+  "topic": "Stil",
+  "sentence": "",
+  "answer": "Wie dem auch sei",
+  "explanation": {
+   "es": "Fórmula fija: Wie dem auch sei = sea como sea.",
+   "de": "feste Wendung.",
+   "en": "be that as it may."
+  },
+  "translation": {
+   "es": "Sea como sea.",
+   "en": "Be that as it may."
+  },
+  "options": [
+   "sei",
+   "auch",
+   "Wie",
+   "dem"
+  ]
+ },
+ {
   "id": "goe-c2-r348558fb034",
   "level": "G-C2",
   "kind": "reading",
@@ -327,6 +566,198 @@
    "es": "El PIB tampoco es neutral.",
    "de": "Auch das BIP ist nicht neutral.",
    "en": "GDP isn't neutral either."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-c2-hd903ec79456",
+  "level": "G-C2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Welche verbreitete Ansicht hält der Redner für zu einfach?",
+  "options": [
+   "Bürger läsen Bescheide nicht.",
+   "Verwaltungssprache sei absichtlich unverständlich, um Macht auszuüben.",
+   "Fachbegriffe seien unverzichtbar.",
+   "Behörden müssten rechtssicher formulieren."
+  ],
+  "answer": "Verwaltungssprache sei absichtlich unverständlich, um Macht auszuüben.",
+  "passage": "h-g-c2-09d1084923",
+  "explanation": {
+   "es": "Rechaza la idea de que sea un instrumento de poder deliberado.",
+   "de": "Die These vom bewussten Herrschaftsinstrument.",
+   "en": "The idea of it being a deliberate tool of power."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-c2-h6432fa33750",
+  "level": "G-C2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Worauf führt der Redner die Schwerfälligkeit hauptsächlich zurück?",
+  "options": [
+   "auf alte Gesetze aus dem 19. Jahrhundert",
+   "auf Sparmaßnahmen",
+   "auf mangelnde Ausbildung der Beamten",
+   "auf die Notwendigkeit, rechtssicher zu formulieren"
+  ],
+  "answer": "auf die Notwendigkeit, rechtssicher zu formulieren",
+  "passage": "h-g-c2-09d1084923",
+  "explanation": {
+   "es": "Las autoridades deben redactar con seguridad jurídica.",
+   "de": "Behörden müssen rechtssicher formulieren.",
+   "en": "Authorities must word things to be legally watertight."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-c2-h3ff94cf58d9",
+  "level": "G-C2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Welches Ergebnis hatte das Projekt in Bochum?",
+  "options": [
+   "Mehr Bescheide wurden angefochten.",
+   "Die Rückfragen sanken um fast ein Drittel.",
+   "Alle Fachbegriffe wurden gestrichen.",
+   "Die Hotline wurde abgeschafft."
+  ],
+  "answer": "Die Rückfragen sanken um fast ein Drittel.",
+  "passage": "h-g-c2-09d1084923",
+  "explanation": {
+   "es": "Las consultas bajaron casi un tercio.",
+   "de": "Fast ein Drittel weniger Rückfragen.",
+   "en": "Almost a third fewer queries."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-c2-h1d5d4c1ac3e",
+  "level": "G-C2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was war laut Redner entscheidend?",
+  "options": [
+   "Fachbegriffe zu erklären und Nominalketten aufzulösen",
+   "Fachbegriffe vollständig zu vermeiden",
+   "mehr Personal einzustellen",
+   "kürzere Gesetze zu schreiben"
+  ],
+  "answer": "Fachbegriffe zu erklären und Nominalketten aufzulösen",
+  "passage": "h-g-c2-09d1084923",
+  "explanation": {
+   "es": "Explicar los términos necesarios y usar verbos activos.",
+   "de": "Unverzichtbare Fachbegriffe erklären, Nominalstil auflösen.",
+   "en": "Explain essential terms and turn noun chains into active verbs."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-c2-he7677d790ed",
+  "level": "G-C2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was meint Prof. Brandt mit dem Bild der Werkstatt?",
+  "options": [
+   "Das Gedächtnis arbeitet nur im Schlaf.",
+   "Erinnerungen werden unverändert gespeichert.",
+   "Man muss das Gedächtnis trainieren.",
+   "Erinnerungen werden bei jedem Abruf neu konstruiert."
+  ],
+  "answer": "Erinnerungen werden bei jedem Abruf neu konstruiert.",
+  "passage": "h-g-c2-f021844505",
+  "explanation": {
+   "es": "Cada recuerdo se reconstruye al evocarlo.",
+   "de": "Jede Erinnerung wird beim Abruf rekonstruiert.",
+   "en": "Each memory is rebuilt when recalled."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-c2-h6919f7f55ad",
+  "level": "G-C2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was empfiehlt er Gerichten?",
+  "options": [
+   "nur Experten anzuhören",
+   "Zeugen mehrmals suggestiv zu befragen",
+   "die erste Befragung sorgfältig zu dokumentieren",
+   "auf Zeugenaussagen ganz zu verzichten"
+  ],
+  "answer": "die erste Befragung sorgfältig zu dokumentieren",
+  "passage": "h-g-c2-f021844505",
+  "explanation": {
+   "es": "Documentar con cuidado el primer interrogatorio.",
+   "de": "Die erste Befragung gut dokumentieren, bevor sie überformt wird.",
+   "en": "Carefully record the first interview."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-c2-hae532e85c23",
+  "level": "G-C2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Wovor warnt er im Zusammenhang mit suggestiven Fragen?",
+  "options": [
+   "vor zu langen Verhandlungen",
+   "vor Gedächtnisverlust im Alter",
+   "vor falschen, aber lebhaften Erinnerungen",
+   "vor Lügen der Anwälte"
+  ],
+  "answer": "vor falschen, aber lebhaften Erinnerungen",
+  "passage": "h-g-c2-f021844505",
+  "explanation": {
+   "es": "Pueden crear recuerdos vívidos de hechos que nunca ocurrieron.",
+   "de": "Man erinnert sich lebhaft an Dinge, die nie geschahen.",
+   "en": "People vividly recall events that never happened."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-c2-h2c7d298b9c1",
+  "level": "G-C2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Welche positive Funktion schreibt er dem Vergessen zu?",
+  "options": [
+   "Es macht Zeugen zuverlässiger.",
+   "Es ermöglicht Abstraktion, das Typische vom Zufälligen zu trennen.",
+   "Es schützt vor Krankheiten.",
+   "Es verlängert das Leben."
+  ],
+  "answer": "Es ermöglicht Abstraktion, das Typische vom Zufälligen zu trennen.",
+  "passage": "h-g-c2-f021844505",
+  "explanation": {
+   "es": "Permite abstraer: separar lo típico de lo casual.",
+   "de": "Vergessen erlaubt Abstraktion.",
+   "en": "Forgetting enables abstraction."
   },
   "translation": {
    "es": "",

@@ -20434,5 +20434,101 @@
    "es": "",
    "en": ""
   }
+ },
+ {
+  "id": "b1-h375cd6d5aca",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was passiert nächste Woche am Mittwoch?",
+  "options": [
+   "Die Wohnung wird gestrichen.",
+   "Die Miete wird erhöht.",
+   "Die Nachbarin zieht aus.",
+   "Die Heizungen werden kontrolliert."
+  ],
+  "answer": "Die Heizungen werden kontrolliert.",
+  "passage": "h-b1-d7c17854eb",
+  "explanation": {
+   "es": "Un técnico revisa la calefacción.",
+   "de": "Ein Techniker kontrolliert die Heizungen.",
+   "en": "A technician checks the heating."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-heb397979bd3",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was kann Frau Morales machen, wenn sie arbeiten muss?",
+  "options": [
+   "den Techniker anrufen",
+   "später kommen",
+   "den Termin absagen",
+   "den Schlüssel abgeben"
+  ],
+  "answer": "den Schlüssel abgeben",
+  "passage": "h-b1-d7c17854eb",
+  "explanation": {
+   "es": "Puede dejar la llave al casero o a la vecina.",
+   "de": "Den Schlüssel beim Vermieter oder bei Frau Kaya abgeben.",
+   "en": "Leave the key with the landlord or Ms Kaya."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-h56b11dcd9e7",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was ändert sich ab Juni?",
+  "options": [
+   "Der Müll kostet mehr.",
+   "Die Müllabfuhr kommt an einem anderen Tag.",
+   "Es gibt neue Mülltonnen.",
+   "Frau Kaya bringt den Müll weg."
+  ],
+  "answer": "Die Müllabfuhr kommt an einem anderen Tag.",
+  "passage": "h-b1-d7c17854eb",
+  "explanation": {
+   "es": "La basura se recoge el jueves, no el lunes.",
+   "de": "Der Müll wird am Donnerstag statt Montag abgeholt.",
+   "en": "Rubbish is collected on Thursday instead of Monday."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-h9b35d6f8160",
+  "level": "B1",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Wann sollen die Tonnen an die Straße?",
+  "options": [
+   "am Mittwochabend",
+   "am Montagmorgen",
+   "am Freitag",
+   "am Donnerstagabend"
+  ],
+  "answer": "am Mittwochabend",
+  "passage": "h-b1-d7c17854eb",
+  "explanation": {
+   "es": "La noche antes de la recogida del jueves.",
+   "de": "Am Abend vor dem Abholtag, also Mittwochabend.",
+   "en": "The evening before pickup, Wednesday."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
  }
 ]

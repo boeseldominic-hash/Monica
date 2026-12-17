@@ -347,7 +347,8 @@
       "gap": "Escribe la palabra que falta.",
       "order": "Ordena las palabras.",
       "match": "Une cada palabra alemana con su traducción.",
-      "reading": "Lee el texto y elige la respuesta correcta."
+      "reading": "Lee el texto y elige la respuesta correcta.",
+      "listening": "Escucha el texto y responde a la pregunta."
     },
     "check": "Comprobar",
     "next": "Siguiente",
@@ -387,7 +388,16 @@
     "resetNo": "Cancelar",
     "matchHelp": "Toca una palabra alemana y después su traducción. Toca una pareja para deshacerla.",
     "readText": "Texto",
-    "question": "Pregunta"
+    "question": "Pregunta",
+    "listen": {
+      "play": "Escuchar",
+      "again": "Escuchar otra vez",
+      "stop": "Parar",
+      "slow": "Despacio",
+      "transcript": "Texto del audio",
+      "noVoice": "Tu navegador no puede leer en voz alta. Verás el texto después de responder.",
+      "plays": "Escuchado {n}×"
+    }
   },
   "learnNav": {
     "practice": "Ejercicios",
@@ -423,8 +433,8 @@
     "part": "Parte",
     "minutes": "Minutos",
     "timesNote": "Tiempos aproximados según el Goethe-Institut. Antes de inscribirte, revisa los datos actuales en goethe.de.",
-    "training": "Entrenamiento: lectura y vocabulario",
-    "trainingText": "Textos con preguntas como en el examen, vocabulario de los temas del examen y estructuras típicas.",
+    "training": "Entrenamiento: lectura, audición y vocabulario",
+    "trainingText": "Textos para leer y escuchar con preguntas como en el examen, vocabulario de los temas del examen y estructuras típicas.",
     "writing": "Expresión escrita",
     "writingText": "Escribe primero tú y luego compara con la solución modelo.",
     "points": "Ten en cuenta",

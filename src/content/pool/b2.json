@@ -20670,5 +20670,101 @@
    "es": "",
    "en": ""
   }
+ },
+ {
+  "id": "b2-h92ca25c1161",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was steht für viele Beteiligte im Vordergrund?",
+  "options": [
+   "die Begegnung von Menschen",
+   "ein günstiges Grundstück",
+   "der Verkauf von Gemüse",
+   "die Arbeit als Stadtplaner"
+  ],
+  "answer": "die Begegnung von Menschen",
+  "passage": "h-b2-fa27883594",
+  "explanation": {
+   "es": "Para muchos lo principal es el encuentro entre personas.",
+   "de": "Der Garten ist ein Ort der Begegnung.",
+   "en": "The garden is a meeting place."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-h0cd5d608588",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Wer gärtnert laut Beitrag im Prinzessinnengarten?",
+  "options": [
+   "Menschen ganz unterschiedlicher Herkunft und Generationen",
+   "vor allem Investoren",
+   "nur Studierende",
+   "nur professionelle Gärtner"
+  ],
+  "answer": "Menschen ganz unterschiedlicher Herkunft und Generationen",
+  "passage": "h-b2-fa27883594",
+  "explanation": {
+   "es": "Jubiladas, estudiantes y familias recién llegadas.",
+   "de": "Rentnerinnen, Studierende und neu angekommene Familien.",
+   "en": "Pensioners, students and newly arrived families."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-hd443c878cd4",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Welchen ökologischen Nutzen nennen Stadtplaner?",
+  "options": [
+   "Die Gärten ersetzen Parks.",
+   "Die Beete produzieren Strom.",
+   "Die Pflanzen kühlen und speichern Regenwasser.",
+   "Die Gärten verringern den Verkehr."
+  ],
+  "answer": "Die Pflanzen kühlen und speichern Regenwasser.",
+  "passage": "h-b2-fa27883594",
+  "explanation": {
+   "es": "Las plantas refrescan y almacenan agua de lluvia.",
+   "de": "Kühlung im Sommer und Speicherung von Regenwasser.",
+   "en": "Cooling in summer and storing rainwater."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-hfe1cf88da0e",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Hörverstehen",
+  "sentence": "Was kritisieren manche?",
+  "options": [
+   "Das Gemüse ist nicht gesund.",
+   "Viele Projekte haben nur befristete Verträge.",
+   "Es gibt zu wenige Freiwillige.",
+   "Die Gärten sind zu teuer."
+  ],
+  "answer": "Viele Projekte haben nur befristete Verträge.",
+  "passage": "h-b2-fa27883594",
+  "explanation": {
+   "es": "Los contratos son temporales; un inversor puede construir.",
+   "de": "Befristete Verträge: Investoren können bauen.",
+   "en": "Temporary leases: investors can build."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
  }
 ]

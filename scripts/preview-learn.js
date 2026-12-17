@@ -90,6 +90,7 @@
     root.querySelector("[data-reset]").onclick = () => { const p = load(); const ids = new Set(ALL.map((e) => e.id)); p.seen = p.seen.filter((x) => !ids.has(x)); save(p); start(); };
   };
 
+  const listenPlays = {};
   const view = () => {
     const ex = items[i];
     const done = results.length > i;
@@ -99,7 +100,13 @@
     let body = "";
     if (ex.kind === "reading" && ex.passage) {
       const paras = ex.passage.text.split(/\n\s*\n/).map((p) => `<p class="mt-3 whitespace-pre-line leading-relaxed">${esc(p)}</p>`).join("");
-      body += `<article class="mt-5 max-h-[22rem] overflow-y-auto rounded-2xl border-2 border-ink bg-cream p-5"><h3 class="font-display text-xl font-bold">${esc(ex.passage.title)}</h3>${paras}</article>
+      if (ex.passage.listen) {
+        const can = "speechSynthesis" in window;
+        body += `<div data-listen class="mt-5 rounded-2xl border-2 border-ink bg-sky-soft p-5"><div class="flex flex-wrap items-center gap-3"><span aria-hidden="true" class="grid h-11 w-11 place-items-center rounded-full border-2 border-ink bg-paper text-xl">🎧</span><h3 class="font-display text-xl font-bold">${esc(ex.passage.title)}</h3></div>
+          ${can ? `<div class="mt-4 flex flex-wrap items-center gap-3"><button type="button" data-play class="btn btn-primary">▶ ${t("listen.play")}</button><button type="button" data-slow class="btn btn-light">${t("listen.slow")}</button><button type="button" data-stop class="btn btn-light hidden">■ ${t("listen.stop")}</button><span data-plays class="font-pixel text-sm text-ink-soft"></span></div>` : `<p class="mt-3 text-sm text-ink-soft">${t("listen.noVoice")}</p>`}
+          ${done ? `<details open class="mt-4 rounded-xl border-2 border-ink/30 bg-paper p-4"><summary class="cursor-pointer font-semibold">${t("listen.transcript")}</summary>${paras}</details>` : ""}</div>`;
+      } else body += `<article class="mt-5 max-h-[22rem] overflow-y-auto rounded-2xl border-2 border-ink bg-cream p-5"><h3 class="font-display text-xl font-bold">${esc(ex.passage.title)}</h3>${paras}</article>`;
+      body += `
         <p class="mt-5 font-display text-xl font-bold leading-snug sm:text-2xl">${esc(ex.sentence)}</p>
         <div class="mt-4 grid gap-3">${ex.options.map((o, k) => `<button data-o="${k}" ${done ? "disabled" : ""} class="btn btn-light justify-start !rounded-2xl text-left ${done ? (o === ex.answer ? "bg-mint-soft" : o === r.given ? "bg-coral-soft" : "opacity-60") : ""}"><span class="mr-2 font-display font-bold">${"abcd"[k]})</span>${esc(o)}</button>`).join("")}</div>`;
     } else if (ex.kind === "match") {
@@ -125,7 +132,17 @@
       <div class="card bg-paper p-6 sm:p-8"><div class="flex flex-wrap items-center gap-2"><span class="rounded-full border-2 border-ink bg-sky-soft px-3 py-0.5 text-xs font-bold">${esc(ex.topic)}</span><p class="text-sm font-bold text-ink-soft">${esc(ex.instruction)}</p></div>${body}</div>${fb}</div>
       <div class="hidden justify-center md:flex"><div class="w-[170px] ${r?.correct ? "dog-happy" : ""}">${dogSvg}</div></div></div>`;
 
-    const answer = (g) => { results.push({ ex, given: g, correct: ok(ex, g) }); view(); };
+    const lb = root.querySelector("[data-listen]");
+    if (lb && "speechSynthesis" in window) {
+      const synth = window.speechSynthesis, pl = lb.querySelector("[data-play]"), sl = lb.querySelector("[data-slow]"), st = lb.querySelector("[data-stop]"), cnt = lb.querySelector("[data-plays]");
+      const key = ex.passage.id;
+      listenPlays[key] = listenPlays[key] || 0;
+      const ui = (on) => { pl.classList.toggle("hidden", on); sl.classList.toggle("hidden", on); st.classList.toggle("hidden", !on); if (listenPlays[key]) { cnt.textContent = t("listen.plays", { n: listenPlays[key] }); pl.textContent = "▶ " + t("listen.again"); } };
+      const speak = (rate) => { synth.cancel(); const u = new SpeechSynthesisUtterance(ex.passage.text.replace(/\n+/g, " ")); u.lang = "de-DE"; u.rate = rate; const v = synth.getVoices().find((x) => x.lang.toLowerCase().startsWith("de")); if (v) u.voice = v; u.onend = u.onerror = () => ui(false); listenPlays[key]++; ui(true); synth.speak(u); };
+      ui(false);
+      pl.onclick = () => speak(0.95); sl.onclick = () => speak(0.75); st.onclick = () => { synth.cancel(); ui(false); };
+    }
+    const answer = (g) => { if ("speechSynthesis" in window) window.speechSynthesis.cancel(); results.push({ ex, given: g, correct: ok(ex, g) }); view(); };
     root.querySelectorAll("[data-o]").forEach((b) => (b.onclick = () => answer(ex.options[+b.dataset.o])));
     const f = root.querySelector("[data-f]");
     if (f && !done) { const inp = f.querySelector("input"); inp.focus(); f.onsubmit = (e) => { e.preventDefault(); if (inp.value.trim()) answer(inp.value.trim()); }; }

@@ -42,7 +42,8 @@ export type ExerciseContent = {
   explanation: string;
   translation: string;
   right?: string[];
-  passage?: { id: string; title: string; text: string };
+  /** listen: Hörtext, wird vorgelesen und erst nach der Antwort gezeigt */
+  passage?: { id: string; title: string; text: string; listen?: boolean };
 };
 export type Exercise = ExerciseContent & { id: string; level: Track };
 
