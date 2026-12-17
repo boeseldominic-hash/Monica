@@ -20610,6 +20610,3606 @@
   }
  },
  {
+  "id": "c1-rb9f1dc9d3da",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was wird am Bruttoinlandsprodukt kritisiert?",
+  "options": [
+   "Es ist zu kompliziert zu berechnen.",
+   "Es misst nur Umweltschäden.",
+   "Es erfasst nur, was auf Märkten gehandelt wird.",
+   "Es wird zu selten veröffentlicht."
+  ],
+  "answer": "Es erfasst nur, was auf Märkten gehandelt wird.",
+  "passage": "t-c1-dd3e71679b",
+  "explanation": {
+   "es": "Solo recoge lo que se comercia en los mercados.",
+   "de": "„… erfasse lediglich, was auf Märkten gehandelt wird.“",
+   "en": "It only captures what is traded on markets."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r822e3bde06c",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welchen Einwand haben Skeptiker gegen Glücksumfragen?",
+  "options": [
+   "Sie messen nur das Einkommen.",
+   "Selbstauskünfte hängen stark von Kultur und Stimmung ab.",
+   "Niemand nimmt daran teil.",
+   "Sie sind zu teuer."
+  ],
+  "answer": "Selbstauskünfte hängen stark von Kultur und Stimmung ab.",
+  "passage": "t-c1-dd3e71679b",
+  "explanation": {
+   "es": "Las autoevaluaciones dependen mucho de la cultura y el estado de ánimo.",
+   "de": "„… dass solche Selbstauskünfte stark von kulturellen Gewohnheiten und der momentanen Stimmung abhängen.“",
+   "en": "Self-reports depend on culture and mood."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r765163aa6f2",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie argumentieren Befürworter?",
+  "options": [
+   "Glück lässt sich exakt messen.",
+   "Jede Kennzahl setzt Prioritäten, also sollte man die Ziele offen benennen.",
+   "Wachstum ist unwichtig.",
+   "Der Staat sollte das gute Leben vorschreiben."
+  ],
+  "answer": "Jede Kennzahl setzt Prioritäten, also sollte man die Ziele offen benennen.",
+  "passage": "t-c1-dd3e71679b",
+  "explanation": {
+   "es": "Todo indicador fija prioridades, así que hay que nombrar los objetivos abiertamente.",
+   "de": "„… dass jede Kennzahl politische Prioritäten setzt und es daher ehrlicher sei, offen über die eigentlichen Ziele zu sprechen.“",
+   "en": "Every metric sets priorities, so name the goals openly."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r599fb6ec48e",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was zeigte das Marmeladen-Experiment?",
+  "options": [
+   "Niemand kaufte Marmelade.",
+   "Beide Stände verkauften gleich viel.",
+   "Beim kleineren Angebot kauften deutlich mehr Menschen.",
+   "Beim größeren Angebot kauften mehr Menschen."
+  ],
+  "answer": "Beim kleineren Angebot kauften deutlich mehr Menschen.",
+  "passage": "t-c1-38ab81b282",
+  "explanation": {
+   "es": "Con la oferta más pequeña compraron muchas más personas.",
+   "de": "„… doch beim kleineren kauften deutlich mehr Menschen tatsächlich ein Glas.“",
+   "en": "More people bought at the smaller stand."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r8a034058fb1",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie ist die Forschungslage laut Text?",
+  "options": [
+   "Völlig eindeutig.",
+   "Alle Studien widersprechen Schwartz.",
+   "Es gibt keine Studien.",
+   "Nicht eindeutig, der Effekt wurde nicht immer bestätigt."
+  ],
+  "answer": "Nicht eindeutig, der Effekt wurde nicht immer bestätigt.",
+  "passage": "t-c1-38ab81b282",
+  "explanation": {
+   "es": "No es concluyente; el efecto no siempre se confirmó.",
+   "de": "„… die Forschungslage keineswegs eindeutig: Spätere Studien konnten den Effekt nicht immer bestätigen.“",
+   "en": "Not clear-cut; not always replicated."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rc3e46fe8c2d",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was raten Experten?",
+  "options": [
+   "Gar nicht zu entscheiden.",
+   "Möglichst viele Optionen zu vergleichen.",
+   "Immer die perfekte Lösung zu suchen.",
+   "Vorab Kriterien festzulegen und sich mit einer guten Lösung zufriedenzugeben."
+  ],
+  "answer": "Vorab Kriterien festzulegen und sich mit einer guten Lösung zufriedenzugeben.",
+  "passage": "t-c1-38ab81b282",
+  "explanation": {
+   "es": "Fijar criterios antes y conformarse con una buena solución.",
+   "de": "„… sich vorab Kriterien zu überlegen und bewusst mit einer guten statt der perfekten Lösung zufrieden zu sein.“",
+   "en": "Set criteria and settle for a good option."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r0727792e491",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wer zieht typischerweise zuerst in ein solches Viertel?",
+  "options": [
+   "Ältere Menschen.",
+   "Künstler und Studierende.",
+   "Wohlhabende Familien.",
+   "Investoren."
+  ],
+  "answer": "Künstler und Studierende.",
+  "passage": "t-c1-b55c9f5592",
+  "explanation": {
+   "es": "Artistas y estudiantes.",
+   "de": "„… Künstler und Studierende ziehen in ein heruntergekommenes Viertel …“",
+   "en": "Artists and students."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r519ba747eb9",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist laut Text ironisch?",
+  "options": [
+   "Dass auch die Pioniere selbst verdrängt werden.",
+   "Dass die Mieten sinken.",
+   "Dass die Kriminalität steigt.",
+   "Dass Investoren kein Geld verdienen."
+  ],
+  "answer": "Dass auch die Pioniere selbst verdrängt werden.",
+  "passage": "t-c1-b55c9f5592",
+  "explanation": {
+   "es": "Que también los pioneros acaben desplazados.",
+   "de": "„Ironischerweise werden nicht selten auch die Pioniere selbst verdrängt …“",
+   "en": "The pioneers themselves get pushed out."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r1415bfe364e",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was wird als Grundproblem genannt?",
+  "options": [
+   "Zu viele Künstler.",
+   "Zu viele Cafés.",
+   "Zu niedrige Mieten.",
+   "Ein Mangel an Wohnraum insgesamt."
+  ],
+  "answer": "Ein Mangel an Wohnraum insgesamt.",
+  "passage": "t-c1-b55c9f5592",
+  "explanation": {
+   "es": "La falta de vivienda en general.",
+   "de": "„… zumal das Grundproblem häufig ein Mangel an Wohnraum insgesamt ist.“",
+   "en": "An overall housing shortage."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r2fadda17459",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welches Argument vertritt Peter Singer?",
+  "options": [
+   "Traditionen sind wichtiger als Ethik.",
+   "Tierleid geringer zu gewichten ist eine ungerechtfertigte Bevorzugung der eigenen Spezies.",
+   "Fleisch ist gesund.",
+   "Tiere empfinden keinen Schmerz."
+  ],
+  "answer": "Tierleid geringer zu gewichten ist eine ungerechtfertigte Bevorzugung der eigenen Spezies.",
+  "passage": "t-c1-d206d73cb0",
+  "explanation": {
+   "es": "Dar menos peso al sufrimiento animal es favorecer injustificadamente a la propia especie.",
+   "de": "„… eine nicht zu rechtfertigende Bevorzugung der eigenen Spezies …“",
+   "en": "Discounting animal suffering is unjustified speciesism."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-ra1c10658e32",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was versteht man unter dem Fleischparadox?",
+  "options": [
+   "Menschen lehnen Massentierhaltung ab, kaufen aber billiges Fleisch.",
+   "Fleisch wird immer teurer.",
+   "Weidehaltung schadet der Umwelt.",
+   "Vegetarier essen heimlich Fleisch."
+  ],
+  "answer": "Menschen lehnen Massentierhaltung ab, kaufen aber billiges Fleisch.",
+  "passage": "t-c1-d206d73cb0",
+  "explanation": {
+   "es": "La gente rechaza la ganadería intensiva pero compra carne barata.",
+   "de": "„Die meisten Menschen lehnen Massentierhaltung ab, kaufen aber dennoch überwiegend billiges Fleisch.“",
+   "en": "Rejecting factory farming yet buying cheap meat."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r9e3b69de709",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was kennzeichnet Flexitarier?",
+  "options": [
+   "Sie essen nur Fisch.",
+   "Sie essen täglich Fleisch.",
+   "Sie essen gar kein Fleisch.",
+   "Sie essen bewusst seltener und hochwertiger Fleisch."
+  ],
+  "answer": "Sie essen bewusst seltener und hochwertiger Fleisch.",
+  "passage": "t-c1-d206d73cb0",
+  "explanation": {
+   "es": "Comen carne menos a menudo y de mejor calidad.",
+   "de": "„… die bewusst seltener und hochwertiger Fleisch isst.“",
+   "en": "They eat less but better meat."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r9d2fd20c250",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was befürchten Pessimisten?",
+  "options": [
+   "Dass Gedichte verboten werden.",
+   "Arbeitsplatzverluste und eine Flut austauschbarer Inhalte.",
+   "Dass Texte zu kurz werden.",
+   "Dass niemand mehr E-Mails schreibt."
+  ],
+  "answer": "Arbeitsplatzverluste und eine Flut austauschbarer Inhalte.",
+  "passage": "t-c1-b2ad457eeb",
+  "explanation": {
+   "es": "Pérdida de empleos y una avalancha de contenidos intercambiables.",
+   "de": "„… befürchten einen Verlust an Arbeitsplätzen und eine Flut austauschbarer Inhalte …“",
+   "en": "Job losses and a flood of interchangeable content."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rad1bbdf4be0",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie reagieren manche Lehrkräfte?",
+  "options": [
+   "Sie verbieten Computer vollständig.",
+   "Sie schreiben die Hausarbeiten selbst.",
+   "Sie lassen alle Prüfungen ausfallen.",
+   "Sie setzen auf mündliche Prüfungen oder dokumentierte Schreibprozesse."
+  ],
+  "answer": "Sie setzen auf mündliche Prüfungen oder dokumentierte Schreibprozesse.",
+  "passage": "t-c1-b2ad457eeb",
+  "explanation": {
+   "es": "Apuestan por exámenes orales o por documentar el proceso de escritura.",
+   "de": "„… setzen deshalb verstärkt auf mündliche Prüfungen oder lassen Schreibprozesse dokumentieren.“",
+   "en": "Oral exams or documented writing processes."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rae105783fce",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum sollte man die Ergebnisse der Programme kritisch prüfen?",
+  "options": [
+   "Weil sie zu teuer sind.",
+   "Weil sie mitunter Fakten und Quellen erfinden.",
+   "Weil sie nur Englisch können.",
+   "Weil sie zu langsam sind."
+  ],
+  "answer": "Weil sie mitunter Fakten und Quellen erfinden.",
+  "passage": "t-c1-b2ad457eeb",
+  "explanation": {
+   "es": "Porque a veces inventan datos y fuentes.",
+   "de": "„… denn die Programme erfinden mitunter Fakten und Quellen.“",
+   "en": "They sometimes invent facts and sources."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rf2efec45ffd",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was zeigte die amerikanische Studie?",
+  "options": [
+   "Erwachsene erinnern sich nicht an ihre Kindheit.",
+   "Je mehr belastende Erfahrungen, desto höher das Krankheitsrisiko im Erwachsenenalter.",
+   "Belastende Kindheitserlebnisse haben keine Folgen.",
+   "Nur Gewalt hat Folgen."
+  ],
+  "answer": "Je mehr belastende Erfahrungen, desto höher das Krankheitsrisiko im Erwachsenenalter.",
+  "passage": "t-c1-2eda0f1633",
+  "explanation": {
+   "es": "Cuantas más experiencias adversas, mayor riesgo de enfermedad en la adultez.",
+   "de": "„Je mehr solcher Erfahrungen jemand gemacht hatte, desto höher war das Risiko …“",
+   "en": "More adverse experiences, higher adult health risk."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r2faf273b4f8",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was gilt als entscheidender Schutzfaktor?",
+  "options": [
+   "Ein Leben auf dem Land.",
+   "Mindestens eine stabile, verlässliche Bezugsperson.",
+   "Viele Geschwister.",
+   "Ein hohes Familieneinkommen."
+  ],
+  "answer": "Mindestens eine stabile, verlässliche Bezugsperson.",
+  "passage": "t-c1-2eda0f1633",
+  "explanation": {
+   "es": "Al menos una persona de referencia estable y fiable.",
+   "de": "„Als entscheidender Schutzfaktor gilt mindestens eine stabile, verlässliche Bezugsperson …“",
+   "en": "At least one stable, reliable attachment figure."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-re13d30ee75b",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Konsequenz ergibt sich für die Politik?",
+  "options": [
+   "Frühe Hilfen für Familien lohnen sich auch volkswirtschaftlich.",
+   "Man kann nichts tun.",
+   "Familien sollten keine Unterstützung bekommen.",
+   "Nur Schulen sind verantwortlich."
+  ],
+  "answer": "Frühe Hilfen für Familien lohnen sich auch volkswirtschaftlich.",
+  "passage": "t-c1-2eda0f1633",
+  "explanation": {
+   "es": "Las ayudas tempranas a las familias también compensan económicamente.",
+   "de": "„Investitionen in frühe Hilfen für Familien zahlen sich nicht nur menschlich, sondern auch volkswirtschaftlich aus.“",
+   "en": "Early family support pays off economically too."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r0e4b397ecb1",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum ist der Zusammenhang zwischen Schokolade und Nobelpreisen irreführend?",
+  "options": [
+   "Weil nur ein Land untersucht wurde.",
+   "Weil die Zahlen erfunden waren.",
+   "Weil Korrelation nicht Kausalität bedeutet.",
+   "Weil Schokolade ungesund ist."
+  ],
+  "answer": "Weil Korrelation nicht Kausalität bedeutet.",
+  "passage": "t-c1-c9d58e75bd",
+  "explanation": {
+   "es": "Porque correlación no implica causalidad.",
+   "de": "„… doch er sagt nichts über Ursache und Wirkung aus.“",
+   "en": "Correlation is not causation."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rb99323cb973",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was zeigt das Beispiel mit dem Medikament?",
+  "options": [
+   "Dass Medikamente immer gefährlich sind.",
+   "Dass Nebenwirkungen nie vorkommen.",
+   "Dass relative Risiken dramatischer klingen können als die absolute Gefahr.",
+   "Dass absolute Zahlen täuschen."
+  ],
+  "answer": "Dass relative Risiken dramatischer klingen können als die absolute Gefahr.",
+  "passage": "t-c1-c9d58e75bd",
+  "explanation": {
+   "es": "Que los riesgos relativos pueden sonar más dramáticos que el peligro absoluto.",
+   "de": "„… klingt das dramatisch … ist die tatsächliche Gefahr gering.“",
+   "en": "Relative risks can sound worse than the absolute danger."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r07002a4425c",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie können Grafiken täuschen?",
+  "options": [
+   "Wenn die y-Achse nicht bei null beginnt.",
+   "Wenn sie zu groß sind.",
+   "Wenn sie keine Überschrift haben.",
+   "Durch zu viele Farben."
+  ],
+  "answer": "Wenn die y-Achse nicht bei null beginnt.",
+  "passage": "t-c1-c9d58e75bd",
+  "explanation": {
+   "es": "Cuando el eje y no empieza en cero.",
+   "de": "„… etwa wenn die y-Achse nicht bei null beginnt …“",
+   "en": "When the y-axis does not start at zero."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-ra2147414d83",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was zeigte sich während der Pandemie?",
+  "options": [
+   "Jüngere kauften für ältere Nachbarn ein.",
+   "Niemand nutzte digitale Netzwerke.",
+   "Nachbarn mieden sich völlig.",
+   "Plattformen wurden geschlossen."
+  ],
+  "answer": "Jüngere kauften für ältere Nachbarn ein.",
+  "passage": "t-c1-05440c5fe0",
+  "explanation": {
+   "es": "Los más jóvenes hacían la compra a vecinos mayores.",
+   "de": "„Jüngere kauften für ältere Nachbarn ein …“",
+   "en": "Younger people shopped for older neighbours."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r2a896aec714",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum sind schwache Bindungen laut Soziologen wertvoll?",
+  "options": [
+   "Weil sie viele Verpflichtungen mit sich bringen.",
+   "Weil sie Freundschaften ersetzen.",
+   "Weil sie Zugehörigkeit vermitteln, ohne enge Verpflichtungen.",
+   "Weil sie Geld sparen."
+  ],
+  "answer": "Weil sie Zugehörigkeit vermitteln, ohne enge Verpflichtungen.",
+  "passage": "t-c1-05440c5fe0",
+  "explanation": {
+   "es": "Porque dan sentido de pertenencia sin grandes obligaciones.",
+   "de": "„… weil sie ein Gefühl von Zugehörigkeit vermitteln, ohne die Verpflichtungen enger Freundschaften …“",
+   "en": "Belonging without heavy obligations."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r997cb04781e",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was geben kritische Stimmen zu bedenken?",
+  "options": [
+   "Dass sich vor allem gut gebildete Menschen beteiligen.",
+   "Dass es zu viele Hoffeste gibt.",
+   "Dass die Plattformen zu teuer sind.",
+   "Dass Nachbarn zu hilfsbereit sind."
+  ],
+  "answer": "Dass sich vor allem gut gebildete Menschen beteiligen.",
+  "passage": "t-c1-05440c5fe0",
+  "explanation": {
+   "es": "Que participan sobre todo personas con buena formación.",
+   "de": "„… dass sich auf den Plattformen vor allem gut gebildete Menschen engagieren …“",
+   "en": "Mainly well-educated people take part."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rb0490fc2e33",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist Provenienzforschung?",
+  "options": [
+   "Die Gestaltung von Ausstellungen.",
+   "Die Restaurierung alter Objekte.",
+   "Der Verkauf von Kunst.",
+   "Die Erforschung der Herkunft von Kulturgütern."
+  ],
+  "answer": "Die Erforschung der Herkunft von Kulturgütern.",
+  "passage": "t-c1-a5288fcf1e",
+  "explanation": {
+   "es": "La investigación del origen de bienes culturales.",
+   "de": "„… also die Erforschung der Herkunft von Kulturgütern …“",
+   "en": "Researching the origin of cultural objects."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rac182c5aba9",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie gelangten die Benin-Bronzen nach Europa?",
+  "options": [
+   "Durch Raub britischer Truppen.",
+   "Durch einen Tausch.",
+   "Durch einen Kauf.",
+   "Als Geschenk des Königs."
+  ],
+  "answer": "Durch Raub britischer Truppen.",
+  "passage": "t-c1-a5288fcf1e",
+  "explanation": {
+   "es": "Fueron saqueados por tropas británicas.",
+   "de": "„… die britische Truppen … aus dem Königspalast … raubten …“",
+   "en": "Looted by British troops."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rac3748d0da8",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was betonen manche Befürworter der Rückgabe?",
+  "options": [
+   "Dass keine Objekte mehr gezeigt werden dürfen.",
+   "Dass Rückgabe der Beginn einer Zusammenarbeit sein kann.",
+   "Dass Museen geschlossen werden sollten.",
+   "Dass Forschung überflüssig ist."
+  ],
+  "answer": "Dass Rückgabe der Beginn einer Zusammenarbeit sein kann.",
+  "passage": "t-c1-a5288fcf1e",
+  "explanation": {
+   "es": "Que la devolución puede ser el inicio de una colaboración.",
+   "de": "„… dass Rückgabe nicht das Ende, sondern den Beginn einer Zusammenarbeit bedeuten könne …“",
+   "en": "Return can begin a collaboration."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rfc079222ba8",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum ist der Kreuzfahrttourismus für Hafenstädte „Segen und Fluch“?",
+  "options": [
+   "Er ist verboten.",
+   "Er bringt weder Geld noch Menschen.",
+   "Er schadet nur den Schiffen.",
+   "Er bringt Geld, aber auch Überfüllung."
+  ],
+  "answer": "Er bringt Geld, aber auch Überfüllung.",
+  "passage": "t-c1-6c580ff449",
+  "explanation": {
+   "es": "Trae dinero, pero también masificación.",
+   "de": "„Einerseits bringen die Gäste Geld … andererseits drängen sich … so viele Menschen …“",
+   "en": "Money but also overcrowding."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rebfaed691fc",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was hat Venedig beschlossen?",
+  "options": [
+   "Großen Schiffen die Einfahrt in die Lagune zu verbieten.",
+   "Kreuzfahrten zu subventionieren.",
+   "Einen neuen Hafen zu bauen.",
+   "Die Altstadt zu schließen."
+  ],
+  "answer": "Großen Schiffen die Einfahrt in die Lagune zu verbieten.",
+  "passage": "t-c1-6c580ff449",
+  "explanation": {
+   "es": "Prohibir la entrada de grandes barcos en la laguna.",
+   "de": "„Venedig hat großen Schiffen deshalb die Einfahrt in die Lagune verboten …“",
+   "en": "Banned large ships from the lagoon."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r3e21a4ccbcc",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum halten Umweltverbände Flüssiggas für unzureichend?",
+  "options": [
+   "Weil auch Flüssiggas klimaschädlich ist, besonders durch entweichendes Methan.",
+   "Weil es zu teuer ist.",
+   "Weil es zu langsam ist.",
+   "Weil Schiffe damit nicht fahren können."
+  ],
+  "answer": "Weil auch Flüssiggas klimaschädlich ist, besonders durch entweichendes Methan.",
+  "passage": "t-c1-6c580ff449",
+  "explanation": {
+   "es": "Porque el GNL también daña el clima, sobre todo por el metano que escapa.",
+   "de": "„… da auch Flüssiggas klimaschädlich ist, vor allem wenn Methan unverbrannt entweicht.“",
+   "en": "LNG is also harmful, especially from methane slip."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r2f7e32b974f",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie wird Scheitern im Silicon Valley gesehen?",
+  "options": [
+   "Als Schande.",
+   "Als wertvolle Erfahrung.",
+   "Als Grund für ein Berufsverbot.",
+   "Als Straftat."
+  ],
+  "answer": "Als wertvolle Erfahrung.",
+  "passage": "t-c1-287f3fdecc",
+  "explanation": {
+   "es": "Como una experiencia valiosa.",
+   "de": "„… gilt dort nicht als Versager, sondern als jemand, der wertvolle Erfahrungen gesammelt hat.“",
+   "en": "As valuable experience."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rf636b6a373e",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wovor warnen Kritiker?",
+  "options": [
+   "Vor öffentlichen Veranstaltungen.",
+   "Vor einer Romantisierung des Scheiterns.",
+   "Vor zu wenigen Gründungen.",
+   "Vor zu vielen Krediten."
+  ],
+  "answer": "Vor einer Romantisierung des Scheiterns.",
+  "passage": "t-c1-287f3fdecc",
+  "explanation": {
+   "es": "De romantizar el fracaso.",
+   "de": "„… warnen Kritiker vor einer Romantisierung des Scheiterns.“",
+   "en": "Romanticising failure."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r64489ec8bc1",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum kann sich nicht jeder ein Scheitern leisten?",
+  "options": [
+   "Weil Banken keine Kredite vergeben.",
+   "Weil Psychologen davon abraten.",
+   "Weil es gesetzlich verboten ist.",
+   "Weil das Risiko ohne finanzielles Polster viel größer ist."
+  ],
+  "answer": "Weil das Risiko ohne finanzielles Polster viel größer ist.",
+  "passage": "t-c1-287f3fdecc",
+  "explanation": {
+   "es": "Porque sin colchón financiero el riesgo es mucho mayor.",
+   "de": "„Wer ohne finanzielles Polster gründet, riskiert weit mehr …“",
+   "en": "Without a financial cushion the risk is far greater."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r5356e21ba80",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ergab die Studie aus Nordrhein-Westfalen?",
+  "options": [
+   "Nur Bienen sind betroffen.",
+   "Insekten leben nur noch in Städten.",
+   "Die Biomasse fliegender Insekten ging um mehr als drei Viertel zurück.",
+   "Die Zahl der Insekten ist gestiegen."
+  ],
+  "answer": "Die Biomasse fliegender Insekten ging um mehr als drei Viertel zurück.",
+  "passage": "t-c1-1a56cda85b",
+  "explanation": {
+   "es": "La biomasa de insectos voladores cayó más de tres cuartas partes.",
+   "de": "„… um mehr als drei Viertel zurückgegangen war.“",
+   "en": "Flying insect biomass fell by over three quarters."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r17a744ed8ea",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Rolle spielt Lichtverschmutzung?",
+  "options": [
+   "Sie lockt nachtaktive Insekten in den Tod.",
+   "Sie hat keinen Einfluss.",
+   "Sie hilft Insekten bei der Orientierung.",
+   "Sie fördert die Bestäubung."
+  ],
+  "answer": "Sie lockt nachtaktive Insekten in den Tod.",
+  "passage": "t-c1-1a56cda85b",
+  "explanation": {
+   "es": "Atrae a los insectos nocturnos hacia la muerte.",
+   "de": "„… Lichtverschmutzung, die nachtaktive Insekten in den Tod lockt.“",
+   "en": "It lures nocturnal insects to their death."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rf5b66b50dd2",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was fordern Fachleute?",
+  "options": [
+   "Landwirte stärker zu bestrafen.",
+   "Ökologische Leistungen gezielt zu honorieren.",
+   "Die Fläche allein zu fördern.",
+   "Mehr Monokulturen."
+  ],
+  "answer": "Ökologische Leistungen gezielt zu honorieren.",
+  "passage": "t-c1-1a56cda85b",
+  "explanation": {
+   "es": "Remunerar específicamente los servicios ecológicos.",
+   "de": "„… ökologische Leistungen gezielt zu honorieren, statt allein die bewirtschaftete Fläche zu fördern.“",
+   "en": "Reward ecological services specifically."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r60c5fa3b27e",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie begründen Befürworter das allgemeine Duzen?",
+  "options": [
+   "Als gesetzliche Vorschrift.",
+   "Als Zeichen von Respektlosigkeit.",
+   "Als Rückkehr zu alten Traditionen.",
+   "Als Ausdruck flacher Hierarchien und offener Kommunikation."
+  ],
+  "answer": "Als Ausdruck flacher Hierarchien und offener Kommunikation.",
+  "passage": "t-c1-0c30d1a301",
+  "explanation": {
+   "es": "Como expresión de jerarquías planas y comunicación abierta.",
+   "de": "„Befürworter sehen darin den Ausdruck flacher Hierarchien und einer offeneren Kommunikation.“",
+   "en": "Flat hierarchies and open communication."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-raa138f9d5cd",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was kritisieren Gegner?",
+  "options": [
+   "Niemand verstehe das Du.",
+   "Das Du schafft echte Gleichheit.",
+   "Das Sie sei zu kompliziert.",
+   "Das Du sei Scheinvertrautheit und nehme Schwächeren schützende Distanz."
+  ],
+  "answer": "Das Du sei Scheinvertrautheit und nehme Schwächeren schützende Distanz.",
+  "passage": "t-c1-0c30d1a301",
+  "explanation": {
+   "es": "El tuteo sería falsa confianza y quitaría distancia protectora al más débil.",
+   "de": "„Ein Du ändere nichts an den tatsächlichen Machtverhältnissen, nehme den Schwächeren aber die schützende Distanz …“",
+   "en": "False familiarity that removes protective distance."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rd6f2f1ab961",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Faustregel wird Deutschlernenden empfohlen?",
+  "options": [
+   "Immer duzen.",
+   "Im Zweifel siezen und abwarten.",
+   "Nur „Ihr“ verwenden.",
+   "Gar keine Anrede verwenden."
+  ],
+  "answer": "Im Zweifel siezen und abwarten.",
+  "passage": "t-c1-0c30d1a301",
+  "explanation": {
+   "es": "Ante la duda, usar „Sie“ y esperar.",
+   "de": "„Im Zweifel siezen und abwarten, ob das Gegenüber das Du anbietet.“",
+   "en": "When in doubt, use Sie and wait."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r4fb34a0bf61",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist mit „mentaler Last“ gemeint?",
+  "options": [
+   "Prüfungsangst.",
+   "Stress im Beruf.",
+   "Das ständige Planen, Erinnern und Organisieren im Hintergrund.",
+   "Körperliche Erschöpfung."
+  ],
+  "answer": "Das ständige Planen, Erinnern und Organisieren im Hintergrund.",
+  "passage": "t-c1-d4dc6c3e65",
+  "explanation": {
+   "es": "La planificación, el recordar y organizar constantes en segundo plano.",
+   "de": "„… also das ständige Planen, Erinnern und Organisieren im Hintergrund.“",
+   "en": "Constant background planning and organising."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r591d43c99ab",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche finanzielle Folge hat mehr Sorgearbeit oft?",
+  "options": [
+   "Steuerfreiheit.",
+   "Bessere Karrierechancen.",
+   "Höhere Rente.",
+   "Teilzeit, weniger Verdienst und geringere Rente."
+  ],
+  "answer": "Teilzeit, weniger Verdienst und geringere Rente.",
+  "passage": "t-c1-d4dc6c3e65",
+  "explanation": {
+   "es": "Media jornada, menos ingresos y menor pensión.",
+   "de": "„… arbeitet häufiger in Teilzeit, verdient weniger und erhält später eine geringere Rente.“",
+   "en": "Part-time work, lower pay and pension."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r8fc03f2447b",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wovon berichten Paare, die Aufgaben vollständig übergeben?",
+  "options": [
+   "Von höherem Einkommen.",
+   "Von weniger Freizeit.",
+   "Von mehr Zufriedenheit in der Beziehung.",
+   "Von mehr Streit."
+  ],
+  "answer": "Von mehr Zufriedenheit in der Beziehung.",
+  "passage": "t-c1-d4dc6c3e65",
+  "explanation": {
+   "es": "De más satisfacción en la relación.",
+   "de": "„… berichten von mehr Zufriedenheit in der Beziehung.“",
+   "en": "More relationship satisfaction."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r7e68a831792",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was haben die meisten Langzeitarbeitslosen laut Untersuchungen?",
+  "options": [
+   "Mehrere Jobangebote.",
+   "Hohe Ersparnisse.",
+   "Keine Lust zu arbeiten.",
+   "Vermittlungshemmnisse wie Krankheit oder fehlende Abschlüsse."
+  ],
+  "answer": "Vermittlungshemmnisse wie Krankheit oder fehlende Abschlüsse.",
+  "passage": "t-c1-693c30eb68",
+  "explanation": {
+   "es": "Obstáculos como enfermedad o falta de titulación.",
+   "de": "„… hat sogenannte Vermittlungshemmnisse: gesundheitliche Einschränkungen, fehlende Berufsabschlüsse …“",
+   "en": "Barriers such as illness or missing qualifications."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r683c80ad4c2",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was meinen Ökonomen mit falschen Anreizen?",
+  "options": [
+   "Dass sich Hinzuverdienen kaum lohnt, wenn Leistungen stark gekürzt werden.",
+   "Dass Arbeitgeber zu viel zahlen.",
+   "Dass Löhne zu hoch sind.",
+   "Dass es zu viele Weiterbildungen gibt."
+  ],
+  "answer": "Dass sich Hinzuverdienen kaum lohnt, wenn Leistungen stark gekürzt werden.",
+  "passage": "t-c1-693c30eb68",
+  "explanation": {
+   "es": "Que trabajar algo más apenas compensa si se recortan mucho las prestaciones.",
+   "de": "„… wenn Sozialleistungen beim Hinzuverdienen stark gekürzt werden.“",
+   "en": "Extra earnings barely pay when benefits are cut."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r7efa4e8369b",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was gilt als erfolgversprechender als Sanktionen?",
+  "options": [
+   "Höhere Strafen.",
+   "Individuelle Betreuung, Weiterbildung und offene Arbeitgeber.",
+   "Die Abschaffung von Sozialleistungen.",
+   "Mehr Kontrollen."
+  ],
+  "answer": "Individuelle Betreuung, Weiterbildung und offene Arbeitgeber.",
+  "passage": "t-c1-693c30eb68",
+  "explanation": {
+   "es": "Atención individual, formación y empleadores abiertos.",
+   "de": "„Erfolgversprechender seien individuelle Betreuung, Weiterbildung und Arbeitgeber, die … eine Chance geben.“",
+   "en": "Individual support, training and open employers."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-re9f8233130e",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum wird das Erben mit dem Leistungsprinzip in Verbindung gebracht?",
+  "options": [
+   "Weil nur Arbeiter erben.",
+   "Weil Erbschaften verboten sind.",
+   "Weil man für ein Erbe nichts geleistet hat.",
+   "Weil Erben viel arbeiten müssen."
+  ],
+  "answer": "Weil man für ein Erbe nichts geleistet hat.",
+  "passage": "t-c1-d2161fae76",
+  "explanation": {
+   "es": "Porque por una herencia no se ha hecho ningún mérito.",
+   "de": "„Wer ein Mehrfamilienhaus erbt, hat dafür schließlich nichts geleistet.“",
+   "en": "Because inheriting involves no achievement."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r2ab39d5d503",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist an der Besteuerung großer Erbschaften auffällig?",
+  "options": [
+   "Sie sind steuerfrei verboten.",
+   "Sie werden doppelt besteuert.",
+   "Sie werden wegen Ausnahmen oft vergleichsweise gering besteuert.",
+   "Sie werden besonders hoch besteuert."
+  ],
+  "answer": "Sie werden wegen Ausnahmen oft vergleichsweise gering besteuert.",
+  "passage": "t-c1-d2161fae76",
+  "explanation": {
+   "es": "Por las excepciones, a menudo tributan relativamente poco.",
+   "de": "„… sodass gerade sehr große Erbschaften oft vergleichsweise gering besteuert werden.“",
+   "en": "Exemptions mean they are often taxed lightly."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r3632ec587de",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist ein Grunderbe?",
+  "options": [
+   "Das Erbe der Großeltern.",
+   "Ein staatlicher Startbetrag für junge Erwachsene.",
+   "Ein Haus für jede Familie.",
+   "Eine Steuer auf Grundstücke."
+  ],
+  "answer": "Ein staatlicher Startbetrag für junge Erwachsene.",
+  "passage": "t-c1-d2161fae76",
+  "explanation": {
+   "es": "Una cantidad inicial del Estado para jóvenes adultos.",
+   "de": "„Jeder junge Erwachsene soll vom Staat einen Startbetrag erhalten …“",
+   "en": "A state starting sum for young adults."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rff2810e553e",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was belegen bildgebende Verfahren beim Placebo-Effekt?",
+  "options": [
+   "Dass er nur Einbildung ist.",
+   "Dass körpereigene Schmerzmittel ausgeschüttet werden.",
+   "Dass das Gehirn inaktiv bleibt.",
+   "Dass Zucker heilt."
+  ],
+  "answer": "Dass körpereigene Schmerzmittel ausgeschüttet werden.",
+  "passage": "t-c1-f66af66a00",
+  "explanation": {
+   "es": "Que se liberan analgésicos propios del cuerpo.",
+   "de": "„… dass im Gehirn tatsächlich körpereigene Schmerzmittel ausgeschüttet werden …“",
+   "en": "The body releases its own painkillers."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r09813c986a2",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist der Nocebo-Effekt?",
+  "options": [
+   "Wenn ein Medikament besser wirkt als erwartet.",
+   "Wenn Nebenwirkungen allein durch Erwartung entstehen.",
+   "Wenn Placebos teurer sind.",
+   "Wenn Patienten nichts merken."
+  ],
+  "answer": "Wenn Nebenwirkungen allein durch Erwartung entstehen.",
+  "passage": "t-c1-f66af66a00",
+  "explanation": {
+   "es": "Cuando aparecen efectos secundarios solo por la expectativa.",
+   "de": "„… entwickelt diese mitunter allein aufgrund der Erwartung.“",
+   "en": "Side effects arising purely from expectation."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r7abe0f6e289",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Erkenntnis ergibt sich für Ärzte?",
+  "options": [
+   "Beipackzettel sollten abgeschafft werden.",
+   "Man sollte nur Placebos geben.",
+   "Die Art, wie über eine Behandlung gesprochen wird, ist Teil der Therapie.",
+   "Gespräche sind unwichtig."
+  ],
+  "answer": "Die Art, wie über eine Behandlung gesprochen wird, ist Teil der Therapie.",
+  "passage": "t-c1-f66af66a00",
+  "explanation": {
+   "es": "Cómo se habla de un tratamiento forma parte de la terapia.",
+   "de": "„Die Art, wie über eine Behandlung gesprochen wird, ist selbst Teil der Therapie.“",
+   "en": "How treatment is discussed is part of therapy."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r998b4834f6b",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was war ein Auslöser für die Abkehr vom freien Handel?",
+  "options": [
+   "Zu viele Fabriken in Europa.",
+   "Knappheit wichtiger Güter während der Pandemie.",
+   "Ein Überangebot an Masken.",
+   "Sinkende Preise."
+  ],
+  "answer": "Knappheit wichtiger Güter während der Pandemie.",
+  "passage": "t-c1-8ada9afb90",
+  "explanation": {
+   "es": "La escasez de bienes importantes durante la pandemia.",
+   "de": "„… als Masken und Medikamente knapp wurden …“",
+   "en": "Shortages of key goods in the pandemic."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r519daf0654b",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wovor warnen Ökonomen?",
+  "options": [
+   "Vor zu niedrigen Preisen.",
+   "Vor sicheren Lieferketten.",
+   "Vor zu viel Export.",
+   "Vor höheren Preisen und einer Spirale von Vergeltungsmaßnahmen."
+  ],
+  "answer": "Vor höheren Preisen und einer Spirale von Vergeltungsmaßnahmen.",
+  "passage": "t-c1-8ada9afb90",
+  "explanation": {
+   "es": "De precios más altos y una espiral de represalias.",
+   "de": "„Ökonomen warnen dagegen vor höheren Preisen … und vor einer Spirale gegenseitiger Vergeltungsmaßnahmen …“",
+   "en": "Higher prices and a retaliation spiral."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r2def04bcacf",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum ist die Entwicklung für Deutschland besonders heikel?",
+  "options": [
+   "Weil es keine Industrie hat.",
+   "Weil es nur importiert.",
+   "Weil es keine Zölle erhebt.",
+   "Weil sein Wohlstand stark von offenen Märkten abhängt."
+  ],
+  "answer": "Weil sein Wohlstand stark von offenen Märkten abhängt.",
+  "passage": "t-c1-8ada9afb90",
+  "explanation": {
+   "es": "Porque su prosperidad depende mucho de mercados abiertos.",
+   "de": "„… weil ihr Wohlstand stark von offenen Märkten abhängt.“",
+   "en": "Its prosperity depends on open markets."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rb5266069fb7",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welchen Vorteil haben Kinder, die mit Dialekt und Hochdeutsch aufwachsen?",
+  "options": [
+   "Sie wechseln geschickter zwischen sprachlichen Registern.",
+   "Sie sind beliebter.",
+   "Sie lernen schneller rechnen.",
+   "Sie sprechen kein Hochdeutsch."
+  ],
+  "answer": "Sie wechseln geschickter zwischen sprachlichen Registern.",
+  "passage": "t-c1-766eef7fe5",
+  "explanation": {
+   "es": "Cambian con más habilidad entre registros lingüísticos.",
+   "de": "„Sie wechseln geschickter zwischen sprachlichen Registern.“",
+   "en": "They switch registers more skilfully."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r18a318c9670",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was zeigen Experimente über Dialektsprecher?",
+  "options": [
+   "Sie gelten immer als klüger.",
+   "Man versteht sie nicht.",
+   "Sie werden manchmal als weniger kompetent eingeschätzt.",
+   "Sie verdienen mehr."
+  ],
+  "answer": "Sie werden manchmal als weniger kompetent eingeschätzt.",
+  "passage": "t-c1-766eef7fe5",
+  "explanation": {
+   "es": "A veces se les considera menos competentes.",
+   "de": "„… werden Sprecher mit bestimmten Dialekten als weniger kompetent eingeschätzt …“",
+   "en": "They are sometimes rated less competent."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r21a97540d3d",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum verschwinden viele kleinräumige Dialekte?",
+  "options": [
+   "Weil Mobilität und Medien die Sprache vereinheitlichen.",
+   "Weil sie verboten sind.",
+   "Weil Schulen sie fördern.",
+   "Weil niemand sie mag."
+  ],
+  "answer": "Weil Mobilität und Medien die Sprache vereinheitlichen.",
+  "passage": "t-c1-766eef7fe5",
+  "explanation": {
+   "es": "Porque la movilidad y los medios unifican el idioma.",
+   "de": "„… weil Mobilität und Medien die Sprache vereinheitlichen.“",
+   "en": "Mobility and media standardise language."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r6d1cd9d35b9",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum reagieren Menschen nur langsam auf den Klimawandel?",
+  "options": [
+   "Weil er abstrakt wirkt und die Folgen fern scheinen.",
+   "Weil Klimaschutz verboten ist.",
+   "Weil sie ihn für harmlos halten.",
+   "Weil es keine Informationen gibt."
+  ],
+  "answer": "Weil er abstrakt wirkt und die Folgen fern scheinen.",
+  "passage": "t-c1-64a715c5fe",
+  "explanation": {
+   "es": "Porque parece abstracto y sus consecuencias lejanas.",
+   "de": "„… ein abstraktes Phänomen, dessen schlimmste Folgen zeitlich und räumlich weit entfernt scheinen.“",
+   "en": "It feels abstract and distant."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r426a63ac525",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Wirkung haben Schreckensszenarien oft?",
+  "options": [
+   "Sie motivieren stark.",
+   "Sie lösen Angst und Verdrängung aus.",
+   "Sie senken den Stromverbrauch.",
+   "Sie haben keine Wirkung."
+  ],
+  "answer": "Sie lösen Angst und Verdrängung aus.",
+  "passage": "t-c1-64a715c5fe",
+  "explanation": {
+   "es": "Provocan miedo y negación.",
+   "de": "„… weil sie Angst und Verdrängung auslösen.“",
+   "en": "They trigger fear and denial."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r9f404c46be2",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was betonen Forscher zum Schluss?",
+  "options": [
+   "Politik ist unwichtig.",
+   "Individuelles Handeln ersetzt keine politischen Rahmenbedingungen.",
+   "Nur Nachbarn können etwas ändern.",
+   "Individuelles Handeln ersetzt Politik."
+  ],
+  "answer": "Individuelles Handeln ersetzt keine politischen Rahmenbedingungen.",
+  "passage": "t-c1-64a715c5fe",
+  "explanation": {
+   "es": "La acción individual no sustituye el marco político.",
+   "de": "„… individuelles Handeln wichtig, aber kein Ersatz für politische Rahmenbedingungen sei …“",
+   "en": "Individual action does not replace policy."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rac42ff162d2",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was versteht man unter der Kluft zwischen gefühlter und tatsächlicher Sicherheit?",
+  "options": [
+   "Dass die Angst oft größer ist, als die Statistik rechtfertigt.",
+   "Dass Statistiken immer falsch sind.",
+   "Dass Kriminalität nicht messbar ist.",
+   "Dass Menschen sich sicherer fühlen, als sie sind."
+  ],
+  "answer": "Dass die Angst oft größer ist, als die Statistik rechtfertigt.",
+  "passage": "t-c1-6adb7e2875",
+  "explanation": {
+   "es": "Que el miedo suele ser mayor de lo que justifica la estadística.",
+   "de": "Die Statistik zeigt oft sinkende Zahlen, das Gefühl aber steigende Kriminalität.",
+   "en": "Fear often exceeds what statistics justify."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r55439295dce",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Rolle spielen Algorithmen?",
+  "options": [
+   "Sie löschen Nachrichten über Verbrechen.",
+   "Sie verbreiten nur sachliche Inhalte.",
+   "Sie senken die Kriminalität.",
+   "Sie bevorzugen Inhalte mit starken Emotionen."
+  ],
+  "answer": "Sie bevorzugen Inhalte mit starken Emotionen.",
+  "passage": "t-c1-6adb7e2875",
+  "explanation": {
+   "es": "Favorecen contenidos que despiertan emociones fuertes.",
+   "de": "„… weil sie Inhalte bevorzugen, die starke Emotionen auslösen.“",
+   "en": "They favour emotionally charged content."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r7bc23ba4845",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was empfehlen Kriminologen für die Stadtgestaltung?",
+  "options": [
+   "Weniger öffentliche Plätze.",
+   "Ausgangssperren am Abend.",
+   "Gute Beleuchtung und belebte Erdgeschosse.",
+   "Mehr Mauern und Zäune."
+  ],
+  "answer": "Gute Beleuchtung und belebte Erdgeschosse.",
+  "passage": "t-c1-6adb7e2875",
+  "explanation": {
+   "es": "Buena iluminación y plantas bajas con vida.",
+   "de": "„… etwa durch gute Beleuchtung und belebte Erdgeschosse.“",
+   "en": "Good lighting and lively ground floors."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r9cf55661895",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist an manchen Unternehmen besonders umstritten?",
+  "options": [
+   "Dass sie Bürgerinitiativen gründen.",
+   "Dass sie Brunnen bauen.",
+   "Dass sie Grundwasser billig fördern und teuer verkaufen.",
+   "Dass sie zu viel Wasser sparen."
+  ],
+  "answer": "Dass sie Grundwasser billig fördern und teuer verkaufen.",
+  "passage": "t-c1-3a05d5bb6a",
+  "explanation": {
+   "es": "Que extraen agua subterránea barata y la venden cara.",
+   "de": "„… Grundwasser zu sehr niedrigen Gebühren fördern und es in Flaschen abgefüllt teuer verkaufen.“",
+   "en": "Extracting water cheaply and selling it dearly."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r306b0a0b86c",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welches Problem der Datengrundlage wird genannt?",
+  "options": [
+   "Es gibt zu viele Zähler.",
+   "Die Daten sind geheim.",
+   "Vielerorts ist unbekannt, wie viel Wasser entnommen wird.",
+   "Es regnet zu viel."
+  ],
+  "answer": "Vielerorts ist unbekannt, wie viel Wasser entnommen wird.",
+  "passage": "t-c1-3a05d5bb6a",
+  "explanation": {
+   "es": "En muchos lugares no se sabe cuánta agua se extrae.",
+   "de": "„Vielerorts ist gar nicht genau bekannt, wie viel Wasser tatsächlich entnommen wird …“",
+   "en": "Extraction volumes are often unknown."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r753dc5839b1",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist das Ziel des Prinzips der Schwammstadt?",
+  "options": [
+   "Regenwasser wieder versickern zu lassen.",
+   "Flüsse zu begradigen.",
+   "Regenwasser schneller abzuleiten.",
+   "Mehr Flächen zu versiegeln."
+  ],
+  "answer": "Regenwasser wieder versickern zu lassen.",
+  "passage": "t-c1-3a05d5bb6a",
+  "explanation": {
+   "es": "Que el agua de lluvia vuelva a infiltrarse.",
+   "de": "„… so umgestaltet werden, dass Regenwasser wieder versickern kann …“",
+   "en": "To let rainwater soak in again."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r7232f4425a9",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was besagt Poppers Paradox?",
+  "options": [
+   "Intoleranz stärkt die Demokratie.",
+   "Toleranz ist immer schädlich.",
+   "Uneingeschränkte Toleranz führt zum Verschwinden der Toleranz.",
+   "Man sollte alles verbieten."
+  ],
+  "answer": "Uneingeschränkte Toleranz führt zum Verschwinden der Toleranz.",
+  "passage": "t-c1-8f93182a50",
+  "explanation": {
+   "es": "La tolerancia ilimitada lleva a la desaparición de la tolerancia.",
+   "de": "„Uneingeschränkte Toleranz führe zwangsläufig zum Verschwinden der Toleranz.“",
+   "en": "Unlimited tolerance leads to its own end."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rc640dda0c91",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Gefahr birgt ein zu weit gefasstes Verbot?",
+  "options": [
+   "Es stärkt die Demokratie zu sehr.",
+   "Es könnte unliebsame Meinungen unterdrücken und Märtyrer schaffen.",
+   "Es ist zu teuer.",
+   "Es betrifft nur Philosophen."
+  ],
+  "answer": "Es könnte unliebsame Meinungen unterdrücken und Märtyrer schaffen.",
+  "passage": "t-c1-8f93182a50",
+  "explanation": {
+   "es": "Podría reprimir opiniones incómodas y crear mártires.",
+   "de": "„Zu weit gefasste Verbote könnten unliebsame Meinungen unterdrücken und den Verbotenen eine Märtyrerrolle verschaffen.“",
+   "en": "Suppressing dissent and creating martyrs."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r961e6909fe2",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wann hielt Popper Zwang für gerechtfertigt?",
+  "options": [
+   "Nur bei Wahlen.",
+   "Wenn Gesprächsverweigerung und Gewaltaufrufe vorliegen.",
+   "Sofort bei jeder intoleranten Äußerung.",
+   "Nie."
+  ],
+  "answer": "Wenn Gesprächsverweigerung und Gewaltaufrufe vorliegen.",
+  "passage": "t-c1-8f93182a50",
+  "explanation": {
+   "es": "Cuando se niegan al diálogo y llaman a la violencia.",
+   "de": "„Erst wenn ihre Vertreter das Gespräch verweigern und zur Gewalt aufrufen, sei Zwang gerechtfertigt.“",
+   "en": "When they refuse dialogue and call for violence."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r739c99ca43c",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist die Grundidee der Sharing Economy?",
+  "options": [
+   "Nur online einkaufen.",
+   "Alles verschenken.",
+   "Nutzen statt besitzen.",
+   "Mehr kaufen."
+  ],
+  "answer": "Nutzen statt besitzen.",
+  "passage": "t-c1-1c2f660e1e",
+  "explanation": {
+   "es": "Usar en lugar de poseer.",
+   "de": "„Die Idee der Sharing Economy lautet daher: Nutzen statt besitzen.“",
+   "en": "Use instead of own."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r04b64dd7825",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was wird an Wohnungsplattformen kritisiert?",
+  "options": [
+   "Sie vermieten nur an Studenten.",
+   "Sie sind zu klein.",
+   "Sie senken die Mieten.",
+   "Dauerhaft an Touristen vermietete Wohnungen fehlen auf dem Wohnungsmarkt."
+  ],
+  "answer": "Dauerhaft an Touristen vermietete Wohnungen fehlen auf dem Wohnungsmarkt.",
+  "passage": "t-c1-1c2f660e1e",
+  "explanation": {
+   "es": "Los pisos alquilados permanentemente a turistas faltan en el mercado.",
+   "de": "„Wenn Wohnungen dauerhaft an Touristen vermietet werden, fehlen sie auf dem regulären Wohnungsmarkt …“",
+   "en": "Tourist lets remove homes from the market."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r9897d10e1ff",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ersetzen Leih-E-Roller laut Text eher?",
+  "options": [
+   "Fußwege.",
+   "Autofahrten.",
+   "Zugfahrten.",
+   "Flugreisen."
+  ],
+  "answer": "Fußwege.",
+  "passage": "t-c1-1c2f660e1e",
+  "explanation": {
+   "es": "Trayectos a pie.",
+   "de": "„Leih-E-Roller ersetzen eher Fußwege als Autofahrten.“",
+   "en": "Walking trips."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rd7d400c35c6",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was versteht man unter Neuroplastizität?",
+  "options": [
+   "Eine Krankheit im Alter.",
+   "Die Formbarkeit des Gehirns bis ins hohe Alter.",
+   "Ein Medikament gegen Vergesslichkeit.",
+   "Den Verlust von Nervenzellen."
+  ],
+  "answer": "Die Formbarkeit des Gehirns bis ins hohe Alter.",
+  "passage": "t-c1-a89bef4d3c",
+  "explanation": {
+   "es": "La capacidad del cerebro de cambiar hasta edad avanzada.",
+   "de": "„… das Gehirn bleibt bis ins hohe Alter formbar, Fachleute sprechen von Neuroplastizität.“",
+   "en": "The brain's lifelong malleability."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r0c9e6a876b4",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welchen Vorteil haben ältere Lernende?",
+  "options": [
+   "Eine höhere Verarbeitungsgeschwindigkeit.",
+   "Ein breites Erfahrungswissen.",
+   "Ein besseres Namensgedächtnis.",
+   "Mehr Geld."
+  ],
+  "answer": "Ein breites Erfahrungswissen.",
+  "passage": "t-c1-a89bef4d3c",
+  "explanation": {
+   "es": "Un amplio conocimiento basado en la experiencia.",
+   "de": "„… ein breites Erfahrungswissen, an das sie neue Informationen anknüpfen können.“",
+   "en": "Broad experiential knowledge."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r23b127b6f1f",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum reicht es nicht, immer dieselben Kreuzworträtsel zu lösen?",
+  "options": [
+   "Weil die Tätigkeit herausfordernd bleiben muss.",
+   "Weil sie zu schwierig sind.",
+   "Weil sie zu teuer sind.",
+   "Weil Rätsel schädlich sind."
+  ],
+  "answer": "Weil die Tätigkeit herausfordernd bleiben muss.",
+  "passage": "t-c1-a89bef4d3c",
+  "explanation": {
+   "es": "Porque la actividad debe seguir siendo un reto.",
+   "de": "„Entscheidend ist offenbar, dass die Tätigkeit herausfordernd bleibt.“",
+   "en": "The activity must stay challenging."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r8e544291568",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Womit verglichen sich Plattformbetreiber früher?",
+  "options": [
+   "Mit Zeitungen.",
+   "Mit einem Gericht.",
+   "Mit einer Bibliothek.",
+   "Mit einem Telefonanbieter."
+  ],
+  "answer": "Mit einem Telefonanbieter.",
+  "passage": "t-c1-da0769ad3e",
+  "explanation": {
+   "es": "Con un proveedor de telefonía.",
+   "de": "„… vergleichbar mit einem Telefonanbieter, der nicht für die Gespräche seiner Kunden haftet.“",
+   "en": "With a telephone provider."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rb63210acf3a",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum gilt diese Sichtweise als überholt?",
+  "options": [
+   "Weil niemand mehr soziale Netzwerke nutzt.",
+   "Weil Telefone veraltet sind.",
+   "Weil Plattformen mit Algorithmen aktiv über die Reichweite entscheiden.",
+   "Weil Plattformen keine Werbung zeigen."
+  ],
+  "answer": "Weil Plattformen mit Algorithmen aktiv über die Reichweite entscheiden.",
+  "passage": "t-c1-da0769ad3e",
+  "explanation": {
+   "es": "Porque con algoritmos deciden activamente qué alcance tiene cada contenido.",
+   "de": "„… die Plattformen entscheiden mit ihren Algorithmen aktiv darüber, welche Beiträge viele Menschen erreichen …“",
+   "en": "Algorithms actively decide reach."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r24bdbf6d216",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was befürchten Kritiker der EU-Regeln?",
+  "options": [
+   "Dass Forscher zu viele Daten bekommen.",
+   "Dass vorsorglich zu viel gelöscht wird.",
+   "Dass Bußgelder zu niedrig sind.",
+   "Dass zu wenig gelöscht wird."
+  ],
+  "answer": "Dass vorsorglich zu viel gelöscht wird.",
+  "passage": "t-c1-da0769ad3e",
+  "explanation": {
+   "es": "Que se borre demasiado por precaución.",
+   "de": "„… dass Unternehmen aus Angst vor Strafen vorsorglich zu viel löschen …“",
+   "en": "Over-deletion out of caution."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r799c6fc0628",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wann sind Pausen laut Arbeitswissenschaftlern besonders wirkungsvoll?",
+  "options": [
+   "Erst bei völliger Erschöpfung.",
+   "Nach Feierabend.",
+   "Bevor die Erschöpfung spürbar wird.",
+   "Nur am Wochenende."
+  ],
+  "answer": "Bevor die Erschöpfung spürbar wird.",
+  "passage": "t-c1-e8e2bf9db1",
+  "explanation": {
+   "es": "Antes de que se note el agotamiento.",
+   "de": "„Besonders wirkungsvoll sind Pausen, bevor die Erschöpfung spürbar wird …“",
+   "en": "Before fatigue sets in."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r396afbf6fc4",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum fallen Menschen Lösungen oft beim Spazierengehen ein?",
+  "options": [
+   "Weil sie dann Notizen machen.",
+   "Weil sie dann telefonieren.",
+   "Weil das Gehirn unbewusst weiterarbeitet und Informationen neu verknüpft.",
+   "Weil die Luft frischer ist."
+  ],
+  "answer": "Weil das Gehirn unbewusst weiterarbeitet und Informationen neu verknüpft.",
+  "passage": "t-c1-e8e2bf9db1",
+  "explanation": {
+   "es": "Porque el cerebro sigue trabajando inconscientemente y conecta información de nuevo.",
+   "de": "„Das Gehirn arbeitet in diesen Phasen unbewusst weiter und verknüpft Informationen neu.“",
+   "en": "The brain keeps working unconsciously."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rcd9f83ee0f8",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist laut Text entscheidend?",
+  "options": [
+   "Dass Führungskräfte Pausen selbst vorleben.",
+   "Dass Mitarbeitende länger arbeiten.",
+   "Dass es mehr Meetings gibt.",
+   "Dass Pausen verboten werden."
+  ],
+  "answer": "Dass Führungskräfte Pausen selbst vorleben.",
+  "passage": "t-c1-e8e2bf9db1",
+  "explanation": {
+   "es": "Que los directivos den ejemplo haciendo pausas.",
+   "de": "„… dass Führungskräfte selbst Pausen vorleben, statt sie nur zu erlauben.“",
+   "en": "Leaders must model breaks."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r8c1b5cfdd96",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was führte der Einsturz der Fabrik in Bangladesch herbei?",
+  "options": [
+   "Das Ende der Modeindustrie.",
+   "Erste Abkommen über Gebäudesicherheit.",
+   "Mehr Baumwollanbau.",
+   "Höhere Preise in Europa."
+  ],
+  "answer": "Erste Abkommen über Gebäudesicherheit.",
+  "passage": "t-c1-92a6a8df42",
+  "explanation": {
+   "es": "Los primeros acuerdos sobre seguridad de edificios.",
+   "de": "„… hat die Öffentlichkeit erschüttert und zu ersten Abkommen über Gebäudesicherheit geführt.“",
+   "en": "First building safety agreements."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r644144d185e",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wo landet ein großer Teil der Altkleider?",
+  "options": [
+   "Wieder in den Läden.",
+   "In Museen.",
+   "Auf Deponien in Afrika oder Südamerika.",
+   "Bei Bedürftigen in Europa."
+  ],
+  "answer": "Auf Deponien in Afrika oder Südamerika.",
+  "passage": "t-c1-92a6a8df42",
+  "explanation": {
+   "es": "En vertederos de África o Sudamérica.",
+   "de": "„… landet … auf riesigen Deponien in Afrika oder Südamerika.“",
+   "en": "On landfills in Africa or South America."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-re6e2de4946d",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was plant die EU?",
+  "options": [
+   "Vorgaben zur Haltbarkeit und ein Vernichtungsverbot für unverkaufte Ware.",
+   "Kleidung zu subventionieren.",
+   "Modeketten zu schließen.",
+   "Den Import von Baumwolle zu verbieten."
+  ],
+  "answer": "Vorgaben zur Haltbarkeit und ein Vernichtungsverbot für unverkaufte Ware.",
+  "passage": "t-c1-92a6a8df42",
+  "explanation": {
+   "es": "Requisitos de durabilidad y prohibir destruir lo no vendido.",
+   "de": "„… etwa durch Vorgaben zur Haltbarkeit und ein Verbot, unverkaufte Ware zu vernichten.“",
+   "en": "Durability rules and a ban on destroying unsold stock."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r077fa8fc570",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was versteht man unter Framing?",
+  "options": [
+   "Begriffe aktivieren Deutungsrahmen, die Schlussfolgerungen nahelegen.",
+   "Die Übersetzung politischer Reden.",
+   "Das Lügen in der Politik.",
+   "Das Einrahmen von Bildern."
+  ],
+  "answer": "Begriffe aktivieren Deutungsrahmen, die Schlussfolgerungen nahelegen.",
+  "passage": "t-c1-668c2283b3",
+  "explanation": {
+   "es": "Los términos activan marcos interpretativos que sugieren conclusiones.",
+   "de": "„Gemeint ist, dass Begriffe gedankliche Deutungsrahmen aktivieren, die bestimmte Schlussfolgerungen nahelegen.“",
+   "en": "Words activate interpretive frames."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r908bf1815b7",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welches Bild ruft der Begriff „Flüchtlingswelle“ hervor?",
+  "options": [
+   "Das Bild eines Sportereignisses.",
+   "Ein Bild von Gastfreundschaft.",
+   "Das Bild einer Naturkatastrophe.",
+   "Ein Bild von Urlaub."
+  ],
+  "answer": "Das Bild einer Naturkatastrophe.",
+  "passage": "t-c1-668c2283b3",
+  "explanation": {
+   "es": "La imagen de una catástrofe natural.",
+   "de": "„… ruft das Bild einer Naturkatastrophe hervor …“",
+   "en": "A natural disaster."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r44469bd8fed",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wovor warnen Kritiker der Framing-Forschung?",
+  "options": [
+   "Experimente durchzuführen.",
+   "Politiker zu kritisieren.",
+   "Zu wenig Fremdwörter zu verwenden.",
+   "Die Wirkung einzelner Wörter zu überschätzen."
+  ],
+  "answer": "Die Wirkung einzelner Wörter zu überschätzen.",
+  "passage": "t-c1-668c2283b3",
+  "explanation": {
+   "es": "De sobrestimar el efecto de palabras sueltas.",
+   "de": "„… davor, die Wirkung einzelner Wörter zu überschätzen …“",
+   "en": "Overestimating single words' effect."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r0f31921016b",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie verändert sich das Ehrenamt?",
+  "options": [
+   "Viele bevorzugen flexibles, projektbezogenes Engagement.",
+   "Alle wollen Vorstandsämter.",
+   "Die Zahl der Engagierten verdoppelt sich.",
+   "Niemand engagiert sich mehr."
+  ],
+  "answer": "Viele bevorzugen flexibles, projektbezogenes Engagement.",
+  "passage": "t-c1-c27cad3aef",
+  "explanation": {
+   "es": "Muchos prefieren un compromiso flexible y por proyectos.",
+   "de": "„Viele bevorzugen projektbezogenes Engagement, das sich flexibel … vereinbaren lässt.“",
+   "en": "Preference for flexible project work."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r25d36fa36bf",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was schreckt potenzielle Vorstände ab?",
+  "options": [
+   "Zu wenige Mitglieder.",
+   "Wachsende Bürokratie.",
+   "Zu viel Freizeit.",
+   "Zu hohe Bezahlung."
+  ],
+  "answer": "Wachsende Bürokratie.",
+  "passage": "t-c1-c27cad3aef",
+  "explanation": {
+   "es": "La creciente burocracia.",
+   "de": "„Hinzu kommt wachsende Bürokratie … schrecken potenzielle Vorstände ab.“",
+   "en": "Growing bureaucracy."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rabfe536f38b",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche soziale Schieflage beschreiben Forscher?",
+  "options": [
+   "Ärmere engagieren sich häufiger.",
+   "Junge Menschen engagieren sich nie.",
+   "Nur Rentner engagieren sich.",
+   "Menschen mit mehr Bildung und Einkommen engagieren sich häufiger."
+  ],
+  "answer": "Menschen mit mehr Bildung und Einkommen engagieren sich häufiger.",
+  "passage": "t-c1-c27cad3aef",
+  "explanation": {
+   "es": "Las personas con más formación e ingresos participan más.",
+   "de": "„Menschen mit höherem Bildungsabschluss und Einkommen engagieren sich deutlich häufiger …“",
+   "en": "Better-educated, higher earners volunteer more."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rfbb117d15e5",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wozu wurden die ersten Genossenschaften gegründet?",
+  "options": [
+   "Um Bauern und Handwerkern Zugang zu Krediten zu verschaffen.",
+   "Um Steuern zu sparen.",
+   "Um Banken zu unterstützen.",
+   "Um Fabriken zu bauen."
+  ],
+  "answer": "Um Bauern und Handwerkern Zugang zu Krediten zu verschaffen.",
+  "passage": "t-c1-6829ef841a",
+  "explanation": {
+   "es": "Para dar acceso a crédito a campesinos y artesanos.",
+   "de": "„… ging es darum, Bauern und Handwerkern Zugang zu Krediten zu verschaffen …“",
+   "en": "To give farmers and craftsmen access to credit."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r7c6bdb88cde",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie ist das Stimmrecht in Genossenschaften geregelt?",
+  "options": [
+   "Jedes Mitglied hat eine Stimme.",
+   "Nach der Zahl der Anteile.",
+   "Nur der Vorstand stimmt ab.",
+   "Nach dem Alter der Mitglieder."
+  ],
+  "answer": "Jedes Mitglied hat eine Stimme.",
+  "passage": "t-c1-6829ef841a",
+  "explanation": {
+   "es": "Cada socio tiene un voto.",
+   "de": "„Jedes Mitglied hat eine Stimme, unabhängig davon, wie viele Anteile es besitzt.“",
+   "en": "One member, one vote."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r29eb2db77f8",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Schwäche des Modells wird genannt?",
+  "options": [
+   "Zu hohe Renditen.",
+   "Langsamere Entscheidungen und oft fehlendes Kapital.",
+   "Zu wenig Demokratie.",
+   "Zu schnelle Entscheidungen."
+  ],
+  "answer": "Langsamere Entscheidungen und oft fehlendes Kapital.",
+  "passage": "t-c1-6829ef841a",
+  "explanation": {
+   "es": "Decisiones más lentas y a menudo falta de capital.",
+   "de": "„Entscheidungen dauern oft länger, und für schnelles Wachstum fehlt häufig das Kapital.“",
+   "en": "Slower decisions and lack of capital."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r08247f56a85",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was hat die Gedächtnisforschung widerlegt?",
+  "options": [
+   "Dass Menschen vergessen.",
+   "Dass Kinder sich erinnern.",
+   "Dass Erinnerungen existieren.",
+   "Dass das Gedächtnis wie eine Videokamera funktioniert."
+  ],
+  "answer": "Dass das Gedächtnis wie eine Videokamera funktioniert.",
+  "passage": "t-c1-677ab389f9",
+  "explanation": {
+   "es": "Que la memoria funcione como una cámara de vídeo.",
+   "de": "„Viele Menschen stellen sich ihr Gedächtnis wie eine Videokamera vor … hat dieses Bild gründlich widerlegt.“",
+   "en": "That memory works like a video camera."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r3bf95cf4724",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was zeigt das Beispiel mit den Autos?",
+  "options": [
+   "Zeugen lügen absichtlich.",
+   "Autos sind gefährlich.",
+   "Geschwindigkeiten sind messbar.",
+   "Die Wortwahl kann Erinnerungen beeinflussen."
+  ],
+  "answer": "Die Wortwahl kann Erinnerungen beeinflussen.",
+  "passage": "t-c1-677ab389f9",
+  "explanation": {
+   "es": "La elección de palabras puede influir en los recuerdos.",
+   "de": "„Bereits die Wortwahl kann Erinnerungen beeinflussen …“",
+   "en": "Wording can shape memories."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r4162c1b427f",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Folge haben die Erkenntnisse für die Justiz?",
+  "options": [
+   "Es gibt keine Fehlurteile mehr.",
+   "Vernehmungsmethoden werden reformiert, um suggestive Fragen zu vermeiden.",
+   "Zeugenaussagen werden abgeschafft.",
+   "Richter werden ersetzt."
+  ],
+  "answer": "Vernehmungsmethoden werden reformiert, um suggestive Fragen zu vermeiden.",
+  "passage": "t-c1-677ab389f9",
+  "explanation": {
+   "es": "Se reforman los interrogatorios para evitar preguntas sugestivas.",
+   "de": "„Inzwischen werden Vernehmungsmethoden reformiert, um suggestive Fragen zu vermeiden.“",
+   "en": "Interview methods are reformed."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r501f7e4ffa5",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Erkenntnis liegt der personalisierten Medizin zugrunde?",
+  "options": [
+   "Gene haben keinen Einfluss.",
+   "Medikamente sind überflüssig.",
+   "Menschen reagieren sehr unterschiedlich auf Wirkstoffe.",
+   "Alle Menschen reagieren gleich auf Medikamente."
+  ],
+  "answer": "Menschen reagieren sehr unterschiedlich auf Wirkstoffe.",
+  "passage": "t-c1-10e2731e9d",
+  "explanation": {
+   "es": "Las personas reaccionan de forma muy distinta a los fármacos.",
+   "de": "„Inzwischen weiß man, dass Menschen sehr unterschiedlich auf Wirkstoffe reagieren.“",
+   "en": "People react very differently to drugs."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-ra0c031a579f",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wo hat der Ansatz bereits Erfolge erzielt?",
+  "options": [
+   "In der Zahnmedizin.",
+   "In der Tiermedizin.",
+   "In der Schönheitschirurgie.",
+   "In der Krebstherapie."
+  ],
+  "answer": "In der Krebstherapie.",
+  "passage": "t-c1-10e2731e9d",
+  "explanation": {
+   "es": "En el tratamiento del cáncer.",
+   "de": "„In der Krebstherapie hat dieser Ansatz bereits beachtliche Erfolge erzielt …“",
+   "en": "In cancer therapy."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r3063bf97f93",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welcher Einwand wird genannt?",
+  "options": [
+   "Die Therapien sind teuer und werfen Fragen der Verteilungsgerechtigkeit auf.",
+   "Die Therapien sind zu billig.",
+   "Gentests sind ungenau.",
+   "Niemand will Medikamente."
+  ],
+  "answer": "Die Therapien sind teuer und werfen Fragen der Verteilungsgerechtigkeit auf.",
+  "passage": "t-c1-10e2731e9d",
+  "explanation": {
+   "es": "Las terapias son caras y plantean cuestiones de justicia distributiva.",
+   "de": "„Die neuen Therapien sind oft extrem teuer, was Fragen nach der gerechten Verteilung … aufwirft.“",
+   "en": "Costly therapies raise fairness questions."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-radaf2c33b8b",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist eines der Argumente der Befürworter?",
+  "options": [
+   "Ein Tempolimit kostet viel Geld.",
+   "Autos werden billiger.",
+   "Es gibt mehr Staus.",
+   "Ein Tempolimit senkt den CO2-Ausstoß sofort und ohne Kosten."
+  ],
+  "answer": "Ein Tempolimit senkt den CO2-Ausstoß sofort und ohne Kosten.",
+  "passage": "t-c1-16154cf452",
+  "explanation": {
+   "es": "Reduce las emisiones de CO2 de inmediato y sin coste.",
+   "de": "„… den Ausstoß von Kohlendioxid messbar senken, und zwar ohne Kosten und praktisch sofort.“",
+   "en": "It cuts CO2 at once and for free."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-ra200a30fe20",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie argumentieren Gegner?",
+  "options": [
+   "Das Tempolimit sei zu hoch.",
+   "Die Autobahnen seien sehr sicher und der Klimaeffekt gering.",
+   "Baustellen sollten abgeschafft werden.",
+   "Es gebe zu wenige Autos."
+  ],
+  "answer": "Die Autobahnen seien sehr sicher und der Klimaeffekt gering.",
+  "passage": "t-c1-16154cf452",
+  "explanation": {
+   "es": "Las autopistas serían muy seguras y el efecto climático pequeño.",
+   "de": "„… dass die deutschen Autobahnen … ohnehin sehr sicher seien und der Klimaeffekt … gering ausfalle.“",
+   "en": "Roads are safe and the climate effect small."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r264386d21b1",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was zeigen Umfragen inzwischen?",
+  "options": [
+   "Nur Radfahrer sind dafür.",
+   "Die Meinungen sind unbekannt.",
+   "Niemand will ein Tempolimit.",
+   "Eine Mehrheit würde ein Tempolimit befürworten."
+  ],
+  "answer": "Eine Mehrheit würde ein Tempolimit befürworten.",
+  "passage": "t-c1-16154cf452",
+  "explanation": {
+   "es": "Una mayoría apoyaría un límite de velocidad.",
+   "de": "„… dass eine Mehrheit der Bevölkerung ein Tempolimit befürworten würde …“",
+   "en": "A majority would support a limit."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r3e28be1f91e",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie wird die Einhaltung sozialer Normen kontrolliert?",
+  "options": [
+   "Durch Blicke, Kommentare oder Ausschluss aus der Gruppe.",
+   "Durch Polizei und Gerichte.",
+   "Gar nicht.",
+   "Durch Geldstrafen."
+  ],
+  "answer": "Durch Blicke, Kommentare oder Ausschluss aus der Gruppe.",
+  "passage": "t-c1-500c926194",
+  "explanation": {
+   "es": "Con miradas, comentarios o la exclusión del grupo.",
+   "de": "„… sondern durch Blicke, Kommentare oder den Ausschluss aus der Gruppe.“",
+   "en": "Through looks, comments or exclusion."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r08d37d776c6",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was zeigten Experimente zu Kipppunkten?",
+  "options": [
+   "Normen ändern sich nie.",
+   "Nur Mehrheiten können Normen ändern.",
+   "Normen ändern sich nur durch Gesetze.",
+   "Eine Minderheit von etwa einem Viertel kann eine neue Norm durchsetzen."
+  ],
+  "answer": "Eine Minderheit von etwa einem Viertel kann eine neue Norm durchsetzen.",
+  "passage": "t-c1-500c926194",
+  "explanation": {
+   "es": "Una minoría de una cuarta parte puede imponer una nueva norma.",
+   "de": "„Wenn eine engagierte Minderheit von etwa einem Viertel … eine neue Norm vertritt, kann sich diese … durchsetzen.“",
+   "en": "A quarter-sized minority can tip a norm."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r0b7f9f2715b",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum mahnen manche zur Vorsicht?",
+  "options": [
+   "Weil Experimente teuer sind.",
+   "Weil derselbe Mechanismus auch problematische Normen verbreiten kann.",
+   "Weil Rauchen gesund ist.",
+   "Weil Minderheiten nie Recht haben."
+  ],
+  "answer": "Weil derselbe Mechanismus auch problematische Normen verbreiten kann.",
+  "passage": "t-c1-500c926194",
+  "explanation": {
+   "es": "Porque el mismo mecanismo puede difundir normas problemáticas.",
+   "de": "„… denn derselbe Mechanismus kann auch problematische Normen verbreiten.“",
+   "en": "The same mechanism can spread bad norms."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r900783ba199",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was versteht man unter Post-Editing?",
+  "options": [
+   "Das Versenden von Übersetzungen per Post.",
+   "Das Schreiben eigener Romane.",
+   "Das Übersetzen von Gedichten.",
+   "Das Überprüfen und Korrigieren maschinell erzeugter Texte."
+  ],
+  "answer": "Das Überprüfen und Korrigieren maschinell erzeugter Texte.",
+  "passage": "t-c1-2595ee8dac",
+  "explanation": {
+   "es": "Revisar y corregir textos generados por máquina.",
+   "de": "„… maschinell erzeugte Texte zu überprüfen und zu korrigieren, was … als Post-Editing bezeichnet wird …“",
+   "en": "Checking and correcting machine output."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rec79b0e2915",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum sind Fehler der Programme besonders tückisch?",
+  "options": [
+   "Weil sie selten vorkommen.",
+   "Weil sie offensichtlich sind.",
+   "Weil sie auf den ersten Blick überzeugend klingen.",
+   "Weil sie nur in Gedichten auftreten."
+  ],
+  "answer": "Weil sie auf den ersten Blick überzeugend klingen.",
+  "passage": "t-c1-2595ee8dac",
+  "explanation": {
+   "es": "Porque a primera vista suenan convincentes.",
+   "de": "„… Fehler, die auf den ersten Blick überzeugend klingen und deshalb besonders tückisch sind.“",
+   "en": "They sound convincing at first glance."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r4a93a2b8490",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was betonen Literaturübersetzer?",
+  "options": [
+   "Übersetzen ist reine Technik.",
+   "Maschinen übersetzen Romane besser.",
+   "Übersetzen bedeutet immer auch Interpretation.",
+   "Ton und Rhythmus sind unwichtig."
+  ],
+  "answer": "Übersetzen bedeutet immer auch Interpretation.",
+  "passage": "t-c1-2595ee8dac",
+  "explanation": {
+   "es": "Traducir siempre implica interpretar.",
+   "de": "„… dass Übersetzen immer auch Interpretation bedeute.“",
+   "en": "Translation always means interpretation."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r78d9203315f",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum scheuen viele junge Mediziner eine eigene Praxis?",
+  "options": [
+   "Weil sie nicht studieren dürfen.",
+   "Wegen des wirtschaftlichen Risikos und der hohen Arbeitsbelastung.",
+   "Weil es zu viele Praxen gibt.",
+   "Weil sie zu viel verdienen würden."
+  ],
+  "answer": "Wegen des wirtschaftlichen Risikos und der hohen Arbeitsbelastung.",
+  "passage": "t-c1-585e017d07",
+  "explanation": {
+   "es": "Por el riesgo económico y la alta carga de trabajo.",
+   "de": "„… scheuen das wirtschaftliche Risiko einer eigenen Praxis und die hohe Arbeitsbelastung.“",
+   "en": "Financial risk and workload."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r78869d78f13",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie versuchen manche Bundesländer gegenzusteuern?",
+  "options": [
+   "Sie senken die Zahl der Studienplätze.",
+   "Sie verbieten Teilzeit.",
+   "Sie schließen Praxen.",
+   "Sie vergeben Studienplätze an Bewerber, die später auf dem Land arbeiten."
+  ],
+  "answer": "Sie vergeben Studienplätze an Bewerber, die später auf dem Land arbeiten.",
+  "passage": "t-c1-585e017d07",
+  "explanation": {
+   "es": "Dan plazas de estudio a quienes se comprometen a trabajar en el campo.",
+   "de": "„… vergeben Studienplätze bevorzugt an Bewerber, die sich verpflichten, später auf dem Land zu arbeiten.“",
+   "en": "Study places for future rural doctors."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r80c5006a654",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Rolle haben Hausärzte im Gesundheitssystem?",
+  "options": [
+   "Sie sind die erste Anlaufstelle und lotsen Patienten.",
+   "Sie verkaufen Medikamente.",
+   "Sie arbeiten nur im Krankenhaus.",
+   "Sie operieren."
+  ],
+  "answer": "Sie sind die erste Anlaufstelle und lotsen Patienten.",
+  "passage": "t-c1-585e017d07",
+  "explanation": {
+   "es": "Son el primer punto de contacto y guían a los pacientes.",
+   "de": "„… sind Hausärzte die erste Anlaufstelle … und lotsen Patienten …“",
+   "en": "First point of contact and guides."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r14874b890e0",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Woher stammt die Methode der Achtsamkeit ursprünglich?",
+  "options": [
+   "Aus dem Leistungssport.",
+   "Aus der Werbung.",
+   "Aus der modernen Psychiatrie.",
+   "Aus buddhistischen Traditionen."
+  ],
+  "answer": "Aus buddhistischen Traditionen.",
+  "passage": "t-c1-d4c2ccd24b",
+  "explanation": {
+   "es": "De tradiciones budistas.",
+   "de": "„Die Methode, die ursprünglich aus buddhistischen Traditionen stammt …“",
+   "en": "From Buddhist traditions."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r7ba671e6fac",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was bemängeln Kritiker aus der Soziologie?",
+  "options": [
+   "Achtsamkeit individualisiere gesellschaftliche Probleme.",
+   "Achtsamkeit wirke gar nicht.",
+   "Achtsamkeit sei zu teuer.",
+   "Achtsamkeit sei zu religiös."
+  ],
+  "answer": "Achtsamkeit individualisiere gesellschaftliche Probleme.",
+  "passage": "t-c1-d4c2ccd24b",
+  "explanation": {
+   "es": "Que individualiza problemas sociales.",
+   "de": "„… dass Achtsamkeit gesellschaftliche Probleme individualisiere.“",
+   "en": "It individualises social problems."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r7c2b3f4340b",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie entgegnen Befürworter?",
+  "options": [
+   "Meditation hat keine Nebenwirkungen.",
+   "Gelassenheit und Einsatz für bessere Bedingungen schließen sich nicht aus.",
+   "Nur Unternehmen profitieren.",
+   "Arbeitsbedingungen sind unwichtig."
+  ],
+  "answer": "Gelassenheit und Einsatz für bessere Bedingungen schließen sich nicht aus.",
+  "passage": "t-c1-d4c2ccd24b",
+  "explanation": {
+   "es": "La serenidad y la lucha por mejores condiciones no se excluyen.",
+   "de": "„… dass sich individuelle Gelassenheit und der Einsatz für bessere Arbeitsbedingungen keineswegs ausschließen.“",
+   "en": "Calm and activism are compatible."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rc0abea02113",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum wird Infrastruktur in schrumpfenden Städten teurer?",
+  "options": [
+   "Weil neue Schulen gebaut werden.",
+   "Weil sie auf mehr Einwohner ausgelegt ist und pro Kopf mehr kostet.",
+   "Weil es zu viele Parks gibt.",
+   "Weil Baumaterial teurer wird."
+  ],
+  "answer": "Weil sie auf mehr Einwohner ausgelegt ist und pro Kopf mehr kostet.",
+  "passage": "t-c1-0f9050df58",
+  "explanation": {
+   "es": "Porque está pensada para más habitantes y cuesta más por persona.",
+   "de": "„… ist auf eine größere Bevölkerung ausgelegt und wird pro Kopf immer teurer.“",
+   "en": "Built for more people, so costlier per head."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r2a572eb8bdd",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was waren die Wächterhäuser in Leipzig?",
+  "options": [
+   "Polizeistationen.",
+   "Neue Hochhäuser.",
+   "Museen.",
+   "Leerstehende Altbauten, die kreative Nutzer günstig nutzten und dafür erhielten."
+  ],
+  "answer": "Leerstehende Altbauten, die kreative Nutzer günstig nutzten und dafür erhielten.",
+  "passage": "t-c1-0f9050df58",
+  "explanation": {
+   "es": "Edificios vacíos cedidos baratos a creativos que los conservaban.",
+   "de": "„Leerstehende Altbauten wurden … an kreative Nutzer übergeben, die sie im Gegenzug vor dem Verfall bewahrten.“",
+   "en": "Empty buildings kept up by creative users."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rdc695aa2c3a",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was zeigt das Beispiel Leipzig?",
+  "options": [
+   "Schrumpfung ist immer ein Abstieg.",
+   "Schrumpfung kann Freiräume für neue Ideen eröffnen.",
+   "Städte sollten nie abreißen.",
+   "Wachstum ist unmöglich."
+  ],
+  "answer": "Schrumpfung kann Freiräume für neue Ideen eröffnen.",
+  "passage": "t-c1-0f9050df58",
+  "explanation": {
+   "es": "La reducción puede abrir espacios para nuevas ideas.",
+   "de": "„… dass Schrumpfung nicht zwangsläufig ein Abstieg sein muss, sondern Freiräume für neue Ideen eröffnen kann.“",
+   "en": "Shrinking can open space for new ideas."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r2ce47271612",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was wird bereits mit der Genschere behandelt?",
+  "options": [
+   "Alle Krebsarten.",
+   "Knochenbrüche.",
+   "Erkältungen.",
+   "Erste Fälle von Erbkrankheiten wie Sichelzellanämie."
+  ],
+  "answer": "Erste Fälle von Erbkrankheiten wie Sichelzellanämie.",
+  "passage": "t-c1-0ea5701908",
+  "explanation": {
+   "es": "Los primeros casos de enfermedades hereditarias como la anemia falciforme.",
+   "de": "„… Erbkrankheiten wie die Sichelzellanämie lassen sich bereits heute in ersten Fällen behandeln.“",
+   "en": "Early cases of inherited diseases."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r135f510e691",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum sind Eingriffe in die Keimbahn besonders problematisch?",
+  "options": [
+   "Weil sie verboten sind.",
+   "Weil sie zu teuer sind.",
+   "Weil sie auch alle Nachkommen betreffen und Langzeitfolgen unbekannt sind.",
+   "Weil sie nur Pflanzen betreffen."
+  ],
+  "answer": "Weil sie auch alle Nachkommen betreffen und Langzeitfolgen unbekannt sind.",
+  "passage": "t-c1-0ea5701908",
+  "explanation": {
+   "es": "Porque afectan a toda la descendencia y se desconocen los efectos a largo plazo.",
+   "de": "„… betreffen nicht nur den einzelnen Menschen, sondern auch alle seine Nachkommen, und mögliche Langzeitfolgen sind unbekannt.“",
+   "en": "They affect all descendants; long-term effects unknown."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-re1f5309c078",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wofür plädieren die meisten Wissenschaftler?",
+  "options": [
+   "Für Eingriffe nur in der Keimbahn.",
+   "Für ein Verbot jeder Gentechnik.",
+   "Für Designerbabys.",
+   "Therapien an Körperzellen ja, Eingriffe in die Keimbahn vorerst nicht."
+  ],
+  "answer": "Therapien an Körperzellen ja, Eingriffe in die Keimbahn vorerst nicht.",
+  "passage": "t-c1-0ea5701908",
+  "explanation": {
+   "es": "Terapias en células somáticas sí, en la línea germinal de momento no.",
+   "de": "„Therapien an Körperzellen … seien vertretbar, Eingriffe in die Keimbahn dagegen vorerst tabu.“",
+   "en": "Somatic yes, germline not for now."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r36a2da649b7",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum investieren Unternehmen in reibungslose Abläufe?",
+  "options": [
+   "Weil Fahrer es fordern.",
+   "Weil es gesetzlich vorgeschrieben ist.",
+   "Weil Kunden Wartezeiten lieben.",
+   "Weil jeder zusätzliche Klick Käufe unwahrscheinlicher macht."
+  ],
+  "answer": "Weil jeder zusätzliche Klick Käufe unwahrscheinlicher macht.",
+  "passage": "t-c1-6abe4632ac",
+  "explanation": {
+   "es": "Porque cada clic extra hace menos probable la compra.",
+   "de": "„Jeder zusätzliche Klick … senkt die Wahrscheinlichkeit, dass ein Kunde einen Kauf abschließt.“",
+   "en": "Every extra click reduces purchases."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rf443066cf87",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie verändert Bequemlichkeit laut Text unser Verhalten?",
+  "options": [
+   "Wir werden geduldiger.",
+   "Wir kochen öfter selbst.",
+   "Wir kaufen weniger.",
+   "Wir verlieren womöglich die Fähigkeit, Unannehmlichkeiten auszuhalten."
+  ],
+  "answer": "Wir verlieren womöglich die Fähigkeit, Unannehmlichkeiten auszuhalten.",
+  "passage": "t-c1-6abe4632ac",
+  "explanation": {
+   "es": "Quizá perdemos la capacidad de soportar incomodidades.",
+   "de": "„… verliert womöglich die Fähigkeit, Unannehmlichkeiten auszuhalten …“",
+   "en": "We may lose tolerance for inconvenience."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r2addc1c86c2",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wofür plädiert Tim Wu?",
+  "options": [
+   "Für einen völligen Verzicht auf Komfort.",
+   "Für mehr Lieferdienste.",
+   "Für schnellere Apps.",
+   "Sich bewusst mühevolle, wertvolle Tätigkeiten vorzubehalten."
+  ],
+  "answer": "Sich bewusst mühevolle, wertvolle Tätigkeiten vorzubehalten.",
+  "passage": "t-c1-6abe4632ac",
+  "explanation": {
+   "es": "Reservarse conscientemente actividades valiosas que cuestan esfuerzo.",
+   "de": "„… sich bewusst Tätigkeiten vorzubehalten, deren Wert gerade in der Mühe liegt …“",
+   "en": "Keep effortful, valuable activities."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r1a2de48041e",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was interpretierten manche Bürger als Inkompetenz?",
+  "options": [
+   "Die Vorläufigkeit von Erkenntnissen und sich ändernde Empfehlungen.",
+   "Die Länge der Studien.",
+   "Fehlende Talkshows.",
+   "Die Höflichkeit der Virologen."
+  ],
+  "answer": "Die Vorläufigkeit von Erkenntnissen und sich ändernde Empfehlungen.",
+  "passage": "t-c1-d477b5c6c9",
+  "explanation": {
+   "es": "Lo provisional de los hallazgos y los cambios en las recomendaciones.",
+   "de": "Widersprüche und geänderte Empfehlungen wurden als Inkompetenz gedeutet.",
+   "en": "Provisional findings and changing advice."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r4da102ebcf9",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was empfehlen Kommunikationsforscher?",
+  "options": [
+   "Keine Daten zu veröffentlichen.",
+   "Nur mit Politikern zu sprechen.",
+   "Unsicherheiten offen zu benennen.",
+   "Immer absolute Gewissheit zu zeigen."
+  ],
+  "answer": "Unsicherheiten offen zu benennen.",
+  "passage": "t-c1-d477b5c6c9",
+  "explanation": {
+   "es": "Nombrar abiertamente las incertidumbres.",
+   "de": "„… Unsicherheiten offen zu benennen, statt eine Gewissheit vorzutäuschen …“",
+   "en": "Name uncertainties openly."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r49d47452d42",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist laut Text letztlich eine Frage von Werten?",
+  "options": [
+   "Wer in Talkshows auftritt.",
+   "Wie eine Gesellschaft Risiken abwägt.",
+   "Wie Viren sich verbreiten.",
+   "Welche Daten erhoben werden."
+  ],
+  "answer": "Wie eine Gesellschaft Risiken abwägt.",
+  "passage": "t-c1-d477b5c6c9",
+  "explanation": {
+   "es": "Cómo una sociedad sopesa los riesgos.",
+   "de": "„… wie eine Gesellschaft sie abwägt, sei aber letztlich eine Frage von Werten.“",
+   "en": "How society weighs risks."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rea84867c2fe",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welchen Rat halten Sprachwissenschaftler heute für kontraproduktiv?",
+  "options": [
+   "Fremdsprachen zu lernen.",
+   "Zu Hause nur gebrochenes Deutsch zu sprechen.",
+   "Zu Hause die Familiensprache zu sprechen.",
+   "Bücher vorzulesen."
+  ],
+  "answer": "Zu Hause nur gebrochenes Deutsch zu sprechen.",
+  "passage": "t-c1-7656f2d947",
+  "explanation": {
+   "es": "Hablar solo un alemán deficiente en casa.",
+   "de": "„Eltern wurde geraten, … auch zu Hause Deutsch zu sprechen, selbst wenn sie es nur gebrochen beherrschten … kontraproduktiv.“",
+   "en": "Speaking broken German at home."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rf453d19be5c",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum hilft eine gut entwickelte Erstsprache?",
+  "options": [
+   "Weil sprachliche Fähigkeiten auf weitere Sprachen übertragbar sind.",
+   "Weil man dann kein Deutsch braucht.",
+   "Weil Schulen es verlangen.",
+   "Weil sie einfacher ist."
+  ],
+  "answer": "Weil sprachliche Fähigkeiten auf weitere Sprachen übertragbar sind.",
+  "passage": "t-c1-7656f2d947",
+  "explanation": {
+   "es": "Porque las habilidades lingüísticas se transfieren a otras lenguas.",
+   "de": "„… sprachliche Fähigkeiten … lassen sich auf weitere Sprachen übertragen.“",
+   "en": "Language skills transfer."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r7ddd02c8e7f",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was wird über das Prestige von Sprachen gesagt?",
+  "options": [
+   "Niemand achtet auf Sprachen.",
+   "Englisch und Französisch gelten als gebildet, Türkisch oder Arabisch selten als Kompetenz.",
+   "Arabisch hat das höchste Prestige.",
+   "Alle Sprachen werden gleich geschätzt."
+  ],
+  "answer": "Englisch und Französisch gelten als gebildet, Türkisch oder Arabisch selten als Kompetenz.",
+  "passage": "t-c1-7656f2d947",
+  "explanation": {
+   "es": "Inglés y francés se ven cultos; turco o árabe rara vez se reconocen.",
+   "de": "„… während Türkisch- oder Arabischkenntnisse selten als Kompetenz anerkannt werden.“",
+   "en": "Unequal prestige of languages."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rc1266c6bf68",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was war das Wohlstandsversprechen der Nachkriegszeit?",
+  "options": [
+   "Dass niemand arbeiten muss.",
+   "Dass es jeder Generation besser gehen wird als der vorherigen.",
+   "Dass Häuser kostenlos sind.",
+   "Dass alle gleich viel verdienen."
+  ],
+  "answer": "Dass es jeder Generation besser gehen wird als der vorherigen.",
+  "passage": "t-c1-00955a1ad3",
+  "explanation": {
+   "es": "Que a cada generación le iría mejor que a la anterior.",
+   "de": "„… wird es besser gehen als seinen Eltern, und seinen Kindern wiederum besser …“",
+   "en": "Each generation better off than the last."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rb4181e1f0a7",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum hat das Versprechen für viele junge Menschen an Glaubwürdigkeit verloren?",
+  "options": [
+   "Weil sie nicht arbeiten wollen.",
+   "Weil die Löhne zu hoch sind.",
+   "Wegen teurem Wohneigentum, befristeten Verträgen und Rentensorgen.",
+   "Weil sie keine Ausbildung haben."
+  ],
+  "answer": "Wegen teurem Wohneigentum, befristeten Verträgen und Rentensorgen.",
+  "passage": "t-c1-00955a1ad3",
+  "explanation": {
+   "es": "Por la vivienda cara, contratos temporales y preocupación por la pensión.",
+   "de": "„… kaum Wohneigentum leisten, befristete Verträge … die Sorge um eine ausreichende Rente …“",
+   "en": "Unaffordable homes, temp contracts, pension worries."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r49f20e89bb7",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was entgegnen Kritiker eines neuen Wohlstandsbegriffs?",
+  "options": [
+   "Er sei ein Luxusproblem für Gutverdienende.",
+   "Er sei bereits Realität.",
+   "Er sei zu materiell.",
+   "Er sei wissenschaftlich bewiesen."
+  ],
+  "answer": "Er sei ein Luxusproblem für Gutverdienende.",
+  "passage": "t-c1-00955a1ad3",
+  "explanation": {
+   "es": "Que es un problema de lujo para quienes ganan bien.",
+   "de": "„Kritiker halten solche Überlegungen für ein Luxusproblem, das sich nur Gutverdienende leisten könnten.“",
+   "en": "A luxury problem for high earners."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rfb2a80c905f",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum wechseln Menschen in der Lebensmitte den Beruf?",
+  "options": [
+   "Weil es gesetzlich vorgeschrieben ist.",
+   "Wegen Automatisierung oder der Suche nach Sinn.",
+   "Nur wegen höherer Gehälter.",
+   "Weil sie in Rente gehen."
+  ],
+  "answer": "Wegen Automatisierung oder der Suche nach Sinn.",
+  "passage": "t-c1-c5c4ab6696",
+  "explanation": {
+   "es": "Por la automatización o la búsqueda de sentido.",
+   "de": "„Manche wechseln, weil ihr bisheriger Beruf durch Automatisierung bedroht ist, andere … eine sinnstiftendere Tätigkeit suchen.“",
+   "en": "Automation or a search for meaning."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r84c099fb3b4",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was empfehlen Karriereberater?",
+  "options": [
+   "Keine Erfahrungen mitzunehmen.",
+   "Sofort zu kündigen.",
+   "Den Übergang durch Praktika oder eine Teilzeitphase zu planen.",
+   "Niemandem davon zu erzählen."
+  ],
+  "answer": "Den Übergang durch Praktika oder eine Teilzeitphase zu planen.",
+  "passage": "t-c1-c5c4ab6696",
+  "explanation": {
+   "es": "Planificar la transición con prácticas o una fase a tiempo parcial.",
+   "de": "„… den Übergang sorgfältig zu planen, etwa durch Praktika oder eine Teilzeitphase …“",
+   "en": "Plan with internships or part-time."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rbc867d3cccd",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wo werden Quereinsteiger gezielt angeworben?",
+  "options": [
+   "Nur in Start-ups.",
+   "Nirgendwo.",
+   "In Banken.",
+   "In Berufen mit Fachkräftemangel wie Bildung und Pflege."
+  ],
+  "answer": "In Berufen mit Fachkräftemangel wie Bildung und Pflege.",
+  "passage": "t-c1-c5c4ab6696",
+  "explanation": {
+   "es": "En profesiones con escasez de personal como educación y cuidados.",
+   "de": "„In Berufen mit Fachkräftemangel, etwa im Bildungsbereich oder in der Pflege, werden Quereinsteiger … angeworben …“",
+   "en": "In shortage fields like education and care."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rb5e454a2b70",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum hilft Bargeld vielen Menschen bei der Ausgabenkontrolle?",
+  "options": [
+   "Weil Banken es empfehlen.",
+   "Weil man sieht, wie das Portemonnaie leerer wird.",
+   "Weil es keine Datenspur erzeugt.",
+   "Weil es teurer ist."
+  ],
+  "answer": "Weil man sieht, wie das Portemonnaie leerer wird.",
+  "passage": "t-c1-2503b7df75",
+  "explanation": {
+   "es": "Porque se ve cómo se vacía el monedero.",
+   "de": "„Wer sieht, wie das Portemonnaie leerer wird, gibt erfahrungsgemäß weniger aus.“",
+   "en": "You see the wallet emptying."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rff739bea44c",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was zeigte sich in skandinavischen Ländern?",
+  "options": [
+   "Dass Bargeld sicherer ist als nichts.",
+   "Dass ein rein digitales System bei Stromausfällen oder Angriffen verletzlich ist.",
+   "Dass niemand mit Karte zahlt.",
+   "Dass Cyberangriffe unmöglich sind."
+  ],
+  "answer": "Dass ein rein digitales System bei Stromausfällen oder Angriffen verletzlich ist.",
+  "passage": "t-c1-2503b7df75",
+  "explanation": {
+   "es": "Que un sistema solo digital es vulnerable ante apagones o ciberataques.",
+   "de": "„… wie verletzlich ein rein digitales System sein kann.“",
+   "en": "A purely digital system is vulnerable."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r0de7d959717",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was betont die Europäische Zentralbank zum digitalen Euro?",
+  "options": [
+   "Er ist bereits abgeschafft.",
+   "Er wird nur in Skandinavien eingeführt.",
+   "Er soll Bargeld ersetzen.",
+   "Er soll Bargeld ergänzen, nicht ersetzen."
+  ],
+  "answer": "Er soll Bargeld ergänzen, nicht ersetzen.",
+  "passage": "t-c1-2503b7df75",
+  "explanation": {
+   "es": "Debe complementar el efectivo, no sustituirlo.",
+   "de": "„… dass er das Bargeld ergänzen und nicht ersetzen solle.“",
+   "en": "Complement, not replace cash."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-re2da78aee24",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum verschärft die Energiewende den Fachkräftemangel?",
+  "options": [
+   "Weil weniger Strom gebraucht wird.",
+   "Weil Studenten keine Energie haben.",
+   "Weil für Wärmepumpen und Solaranlagen Fachkräfte gebraucht werden.",
+   "Weil Handwerker in Rente gehen."
+  ],
+  "answer": "Weil für Wärmepumpen und Solaranlagen Fachkräfte gebraucht werden.",
+  "passage": "t-c1-4281390645",
+  "explanation": {
+   "es": "Porque se necesitan técnicos para bombas de calor y placas solares.",
+   "de": "„… für die Installation von Wärmepumpen und Solaranlagen werden dringend Fachkräfte benötigt.“",
+   "en": "Heat pumps and solar need installers."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r9b6a681f264",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was schätzen viele junge Menschen am Handwerk?",
+  "options": [
+   "Niedrige Löhne.",
+   "Lange Wartezeiten.",
+   "Ein greifbares Ergebnis ihrer Arbeit.",
+   "Die Arbeit am Schreibtisch."
+  ],
+  "answer": "Ein greifbares Ergebnis ihrer Arbeit.",
+  "passage": "t-c1-4281390645",
+  "explanation": {
+   "es": "Ver un resultado tangible de su trabajo.",
+   "de": "„… am Ende des Tages ein greifbares Ergebnis ihrer Arbeit zu sehen.“",
+   "en": "A tangible result of their work."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r8f3f67550f4",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was fordern Verbände?",
+  "options": [
+   "Die Abschaffung der Ausbildung.",
+   "Berufliche und akademische Bildung als gleichwertig anzuerkennen.",
+   "Weniger Meister.",
+   "Mehr Gymnasien."
+  ],
+  "answer": "Berufliche und akademische Bildung als gleichwertig anzuerkennen.",
+  "passage": "t-c1-4281390645",
+  "explanation": {
+   "es": "Reconocer como equivalentes la formación profesional y la académica.",
+   "de": "„… berufliche und akademische Bildung endlich als gleichwertig anzuerkennen.“",
+   "en": "Equal standing for vocational and academic paths."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r60e5007ffc2",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was entschied das Bundesverfassungsgericht?",
+  "options": [
+   "Das Persönlichkeitsrecht umfasst ein Recht auf selbstbestimmtes Sterben.",
+   "Ärzte müssen Suizidhilfe leisten.",
+   "Palliativmedizin wird abgeschafft.",
+   "Suizidhilfe ist in jedem Fall verboten."
+  ],
+  "answer": "Das Persönlichkeitsrecht umfasst ein Recht auf selbstbestimmtes Sterben.",
+  "passage": "t-c1-2a3c2d78a0",
+  "explanation": {
+   "es": "El derecho de la personalidad incluye el derecho a una muerte autodeterminada.",
+   "de": "„… dass das allgemeine Persönlichkeitsrecht auch ein Recht auf selbstbestimmtes Sterben umfasst …“",
+   "en": "A right to self-determined death."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rc48b3c5f0d6",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was befürchten Kritiker einer liberalen Regelung?",
+  "options": [
+   "Dass Ärzte zu wenig verdienen.",
+   "Dass Schmerzmittel verboten werden.",
+   "Dass Alte und Kranke unter Druck geraten könnten.",
+   "Dass Hospize schließen."
+  ],
+  "answer": "Dass Alte und Kranke unter Druck geraten könnten.",
+  "passage": "t-c1-2a3c2d78a0",
+  "explanation": {
+   "es": "Que los mayores y enfermos se sientan presionados.",
+   "de": "„… dass alte und kranke Menschen unter Druck geraten könnten, ihren Angehörigen nicht zur Last zu fallen.“",
+   "en": "Pressure on the old and sick."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rccb7c990068",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was zeigen Erfahrungen in der Palliativmedizin?",
+  "options": [
+   "Hospize verschlechtern die Lage.",
+   "Sterbewünsche nehmen immer zu.",
+   "Begleitung hat keinen Einfluss.",
+   "Viele Sterbewünsche lassen nach, wenn Schmerzen gut behandelt werden."
+  ],
+  "answer": "Viele Sterbewünsche lassen nach, wenn Schmerzen gut behandelt werden.",
+  "passage": "t-c1-2a3c2d78a0",
+  "explanation": {
+   "es": "Muchos deseos de morir disminuyen si el dolor se trata bien.",
+   "de": "„… dass viele Sterbewünsche nachlassen, wenn Schmerzen gut behandelt werden …“",
+   "en": "Death wishes fade with good pain care."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-rfc08bccb06b",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was zeigte die Studie über Likes?",
+  "options": [
+   "Likes sagen nichts über Menschen aus.",
+   "Wenige hundert Likes erlauben eine genauere Einschätzung als der Partner.",
+   "Partner kennen Menschen am besten.",
+   "Nur Fotos verraten etwas."
+  ],
+  "answer": "Wenige hundert Likes erlauben eine genauere Einschätzung als der Partner.",
+  "passage": "t-c1-46b728d25b",
+  "explanation": {
+   "es": "Unos cientos de «me gusta» bastan para conocer a alguien mejor que su pareja.",
+   "de": "„… schon wenige hundert Likes … genügen, um die Persönlichkeit … genauer einzuschätzen, als es dessen Partner könnte.“",
+   "en": "A few hundred likes beat a partner's judgment."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r2d7c66c124b",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist der Abschreckungseffekt?",
+  "options": [
+   "Nutzer verlassen soziale Netzwerke.",
+   "Menschen verhalten sich angepasster, wenn sie sich beobachtet fühlen.",
+   "Unternehmen löschen Daten.",
+   "Kriminelle werden abgeschreckt."
+  ],
+  "answer": "Menschen verhalten sich angepasster, wenn sie sich beobachtet fühlen.",
+  "passage": "t-c1-46b728d25b",
+  "explanation": {
+   "es": "Las personas se comportan de forma más conformista si se sienten vigiladas.",
+   "de": "„Wer sich ständig beobachtet fühlt, verhält sich angepasster … Abschreckungseffekt …“",
+   "en": "People conform when watched."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r8fce3516a58",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum halten Datenschützer „Ich habe nichts zu verbergen“ für kurzsichtig?",
+  "options": [
+   "Weil Daten immer gelöscht werden.",
+   "Weil Privatsphäre Voraussetzung für freie Meinungsbildung ist.",
+   "Weil es gesetzlich verboten ist.",
+   "Weil alle etwas zu verbergen haben."
+  ],
+  "answer": "Weil Privatsphäre Voraussetzung für freie Meinungsbildung ist.",
+  "passage": "t-c1-46b728d25b",
+  "explanation": {
+   "es": "Porque la privacidad es condición para formarse opiniones libremente.",
+   "de": "„… sondern sei eine Voraussetzung für freie Meinungsbildung.“",
+   "en": "Privacy enables free opinion-forming."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r27488f5971f",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist eine parasoziale Beziehung?",
+  "options": [
+   "Ein Streit unter Hörern.",
+   "Eine einseitige gefühlte Beziehung der Hörer zu den Moderatoren.",
+   "Eine Geschäftsbeziehung.",
+   "Eine Freundschaft zwischen Moderatoren."
+  ],
+  "answer": "Eine einseitige gefühlte Beziehung der Hörer zu den Moderatoren.",
+  "passage": "t-c1-6482ea657f",
+  "explanation": {
+   "es": "Una relación sentida y unilateral de los oyentes con los presentadores.",
+   "de": "„Hörer entwickeln eine Art Beziehung zu den Moderatoren, die … als parasoziale Beziehung bezeichnet wird.“",
+   "en": "A one-sided felt bond with hosts."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r63f7d7d8460",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welchen Vorteil bietet das Podcast-Format?",
+  "options": [
+   "Es wird nur von Experten gemacht.",
+   "Es ist immer kurz.",
+   "Es erlaubt eine große Ausführlichkeit.",
+   "Es hat keine Werbung."
+  ],
+  "answer": "Es erlaubt eine große Ausführlichkeit.",
+  "passage": "t-c1-6482ea657f",
+  "explanation": {
+   "es": "Permite tratar los temas con gran detalle.",
+   "de": "„… Themen in einer Ausführlichkeit zu behandeln, die im Radio oder Fernsehen kaum möglich wäre.“",
+   "en": "It allows great depth."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-r81dfe986d00",
+  "level": "C1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Frage stellt sich bei True Crime?",
+  "options": [
+   "Ob reale Opfergeschichten ohne Angehörige zur Unterhaltung vermarktet werden dürfen.",
+   "Ob Krimis verboten werden sollten.",
+   "Ob die Polizei mitspricht.",
+   "Ob die Fälle erfunden sind."
+  ],
+  "answer": "Ob reale Opfergeschichten ohne Angehörige zur Unterhaltung vermarktet werden dürfen.",
+  "passage": "t-c1-6482ea657f",
+  "explanation": {
+   "es": "Si se pueden comercializar historias de víctimas reales sin implicar a los familiares.",
+   "de": "„… ob die Geschichten realer Opfer zur Unterhaltung vermarktet werden dürfen, ohne dass Angehörige einbezogen werden.“",
+   "en": "Marketing real victims' stories without families."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
   "id": "c1-hefbc5411add",
   "level": "C1",
   "kind": "reading",
