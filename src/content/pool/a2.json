@@ -24747,6 +24747,1106 @@
   ]
  },
  {
+  "id": "a2-d6d5d7894e9c",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Arzttermin",
+  "sentence": "Praxis: Praxis Dr. Weber, guten Tag.\nHerr Kim: ___",
+  "options": [
+   "Guten Tag, ich möchte einen Termin machen.",
+   "Guten Tag, ich bin Arzt von Beruf.",
+   "Danke, mir geht es heute gut."
+  ],
+  "answer": "Guten Tag, ich möchte einen Termin machen.",
+  "explanation": {
+   "es": "Llamas a una consulta para pedir cita.",
+   "de": "Man ruft in der Praxis an, um einen Termin zu machen.",
+   "en": "You call a practice to make an appointment."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-d6f2b4b02798",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Arzttermin",
+  "sentence": "Praxis: Geht es am Donnerstag um 9 Uhr?\nFrau Ortiz: ___",
+  "options": [
+   "Ja, das passt mir gut.",
+   "Ja, ich gehe gern zum Arzt.",
+   "Nein, am Donnerstag ist Markt."
+  ],
+  "answer": "Ja, das passt mir gut.",
+  "explanation": {
+   "es": "„Das passt mir“ = me viene bien.",
+   "de": "„Das passt mir“ heißt: Der Termin ist gut für mich.",
+   "en": "„Das passt mir“ means the time works for me."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-de0f1ef63fce",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Absage",
+  "sentence": "Tina: Kommst du morgen zu meiner Party?\nLars: ___",
+  "options": [
+   "Ja, ich bin gestern gekommen.",
+   "Die Party ist im Garten.",
+   "Leider nicht, ich muss arbeiten."
+  ],
+  "answer": "Leider nicht, ich muss arbeiten.",
+  "explanation": {
+   "es": "Rechazas con „leider“ y das una razón.",
+   "de": "Absagen: „leider“ und ein Grund.",
+   "en": "Decline with „leider“ and a reason."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-dfb215332fb0",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Vergangenheit",
+  "sentence": "Freund: Was hast du am Wochenende gemacht?\nMarta: ___",
+  "options": [
+   "Ich mache gern Wochenende.",
+   "Ich besuche am Samstag meine Tante.",
+   "Ich habe meine Tante besucht."
+  ],
+  "answer": "Ich habe meine Tante besucht.",
+  "explanation": {
+   "es": "La pregunta está en Perfekt: respondes en pasado.",
+   "de": "Die Frage steht im Perfekt, also Antwort in der Vergangenheit.",
+   "en": "The question is in the Perfekt, so answer in the past."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-d2d621b1c9f3",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Urlaub",
+  "sentence": "Kollegin: Wie war dein Urlaub?\nFelix: ___",
+  "options": [
+   "Mein Urlaub ist im August.",
+   "Super! Wir waren zwei Wochen in Spanien.",
+   "Ich fahre nächste Woche weg."
+  ],
+  "answer": "Super! Wir waren zwei Wochen in Spanien.",
+  "explanation": {
+   "es": "„Wie war …?“ pregunta por algo pasado.",
+   "de": "„Wie war …?“ fragt nach etwas Vergangenem.",
+   "en": "„Wie war …?“ asks about something in the past."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-df84d519a6f6",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Empfehlung",
+  "sentence": "Touristin: Können Sie mir ein Restaurant empfehlen?\nHotelmitarbeiter: ___",
+  "options": [
+   "Ja, ich esse gern Fisch.",
+   "Nein, ich kann nicht kochen.",
+   "Ja, das „Lindenhof“ ist sehr gut."
+  ],
+  "answer": "Ja, das „Lindenhof“ ist sehr gut.",
+  "explanation": {
+   "es": "Piden una recomendación.",
+   "de": "Gefragt ist eine Empfehlung.",
+   "en": "You're asked for a recommendation."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-d11876ac10f7",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Beschwerde",
+  "sentence": "Gast: Entschuldigung, die Suppe ist kalt.\nKellner: ___",
+  "options": [
+   "Ja, die Suppe ist mit Tomaten.",
+   "Guten Appetit!",
+   "Oh, das tut mir leid. Ich bringe Ihnen eine neue."
+  ],
+  "answer": "Oh, das tut mir leid. Ich bringe Ihnen eine neue.",
+  "explanation": {
+   "es": "A una queja respondes disculpándote y ofreciendo solución.",
+   "de": "Auf eine Beschwerde: entschuldigen und helfen.",
+   "en": "Answer a complaint with an apology and a fix."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-d15b29e0d47d",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Wohnung",
+  "sentence": "Interessent: Ist die Wohnung noch frei?\nVermieterin: ___",
+  "options": [
+   "Ja, Sie können sie am Samstag ansehen.",
+   "Nein, ich bin nicht frei.",
+   "Ja, die Wohnung ist teuer gewesen."
+  ],
+  "answer": "Ja, Sie können sie am Samstag ansehen.",
+  "explanation": {
+   "es": "Preguntan si el piso está disponible.",
+   "de": "Gefragt ist, ob die Wohnung noch zu haben ist.",
+   "en": "The question is whether the flat is still available."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-d6c6b0f35ea5",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Wohnung",
+  "sentence": "Mieter: Wie hoch sind die Nebenkosten?\nVermieter: ___",
+  "options": [
+   "Die Wohnung liegt im dritten Stock.",
+   "Sie sind nebenan.",
+   "Ungefähr 150 Euro im Monat."
+  ],
+  "answer": "Ungefähr 150 Euro im Monat.",
+  "explanation": {
+   "es": "„Nebenkosten“ son gastos adicionales: una cantidad.",
+   "de": "„Nebenkosten“: ein Betrag pro Monat.",
+   "en": "„Nebenkosten“ are utility costs: an amount."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-d85157c87776",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Weg",
+  "sentence": "Frau: Wie komme ich am besten zum Museum?\nMann: ___",
+  "options": [
+   "Das Museum ist sehr alt.",
+   "Ich gehe nie ins Museum.",
+   "Nehmen Sie die U2 bis zum Marktplatz."
+  ],
+  "answer": "Nehmen Sie die U2 bis zum Marktplatz.",
+  "explanation": {
+   "es": "„Wie komme ich …?“ pide el camino.",
+   "de": "„Wie komme ich …?“ fragt nach dem Weg.",
+   "en": "„Wie komme ich …?“ asks how to get there."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-d5bb37257607",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Meinung",
+  "sentence": "Jan: Wie findest du den Film?\nSophie: ___",
+  "options": [
+   "Ich finde ihn im Kino.",
+   "Er läuft um acht Uhr.",
+   "Ich finde ihn ein bisschen langweilig."
+  ],
+  "answer": "Ich finde ihn ein bisschen langweilig.",
+  "explanation": {
+   "es": "„Wie findest du …?“ pide una opinión.",
+   "de": "„Wie findest du …?“ fragt nach der Meinung.",
+   "en": "„Wie findest du …?“ asks for an opinion."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-dda2d361e449",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Vorschlag",
+  "sentence": "Clara: Was wollen wir heute Abend machen?\nBen: ___",
+  "options": [
+   "Heute Abend ist es kalt gewesen.",
+   "Ich habe gestern gekocht.",
+   "Wollen wir essen gehen?"
+  ],
+  "answer": "Wollen wir essen gehen?",
+  "explanation": {
+   "es": "Te piden un plan: haces una propuesta.",
+   "de": "Gefragt ist ein Vorschlag.",
+   "en": "You're asked to suggest something."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-ded9e0f0c258",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Hilfe",
+  "sentence": "Nachbarin: Können Sie mir kurz helfen? Der Koffer ist so schwer.\nHerr Paz: ___",
+  "options": [
+   "Nein, ich bin nicht schwer.",
+   "Ja, natürlich. Ich nehme ihn.",
+   "Ja, ich habe einen Koffer."
+  ],
+  "answer": "Ja, natürlich. Ich nehme ihn.",
+  "explanation": {
+   "es": "Piden ayuda: la ofreces.",
+   "de": "Eine Bitte um Hilfe: helfen.",
+   "en": "A request for help: you help."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-de294ebfb54a",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Telefon",
+  "sentence": "Anruferin: Kann ich bitte mit Herrn Braun sprechen?\nSekretär: ___",
+  "options": [
+   "Nein, ich heiße nicht Braun.",
+   "Einen Moment, ich verbinde Sie.",
+   "Ja, ich spreche Deutsch."
+  ],
+  "answer": "Einen Moment, ich verbinde Sie.",
+  "explanation": {
+   "es": "En una llamada: „le paso“ = „ich verbinde Sie“.",
+   "de": "Am Telefon: „Ich verbinde Sie“.",
+   "en": "On the phone: „Ich verbinde Sie“ (I'll put you through)."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-d6365e6c0cc4",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Telefon",
+  "sentence": "Anrufer: Kann ich eine Nachricht hinterlassen?\nKollegin: ___",
+  "options": [
+   "Nein, ich habe kein Handy.",
+   "Ja, die Nachricht ist im Radio.",
+   "Ja, gern. Was soll ich ausrichten?"
+  ],
+  "answer": "Ja, gern. Was soll ich ausrichten?",
+  "explanation": {
+   "es": "Quieren dejar un recado.",
+   "de": "Jemand will eine Nachricht hinterlassen.",
+   "en": "The caller wants to leave a message."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-d79ff7b035bb",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Einkauf",
+  "sentence": "Kundin: Kann ich die Schuhe umtauschen?\nVerkäufer: ___",
+  "options": [
+   "Ja, die Schuhe sind aus Leder.",
+   "Ja, haben Sie den Kassenbon dabei?",
+   "Nein, wir haben heute zu."
+  ],
+  "answer": "Ja, haben Sie den Kassenbon dabei?",
+  "explanation": {
+   "es": "Para cambiar algo piden el ticket.",
+   "de": "Zum Umtauschen braucht man den Kassenbon.",
+   "en": "To exchange something you need the receipt."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-d7ab2f99c0fe",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Einkauf",
+  "sentence": "Kunde: Kann ich mit Karte zahlen?\nKassiererin: ___",
+  "options": [
+   "Nein, ich zahle nicht.",
+   "Ja, die Karte ist neu.",
+   "Ja, natürlich."
+  ],
+  "answer": "Ja, natürlich.",
+  "explanation": {
+   "es": "Pregunta de sí/no sobre el pago con tarjeta.",
+   "de": "Ja/Nein-Frage zum Bezahlen.",
+   "en": "A yes/no question about paying by card."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-da6012db35a5",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Gesundheit",
+  "sentence": "Freundin: Du siehst müde aus. Was ist los?\nTom: ___",
+  "options": [
+   "Ich sehe gern Filme.",
+   "Los ist um acht.",
+   "Ich habe schlecht geschlafen."
+  ],
+  "answer": "Ich habe schlecht geschlafen.",
+  "explanation": {
+   "es": "„Was ist los?“ = ¿qué pasa?",
+   "de": "„Was ist los?“ fragt nach dem Problem.",
+   "en": "„Was ist los?“ asks what's wrong."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-df729954c414",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Gesundheit",
+  "sentence": "Patientin: Wie oft soll ich die Tabletten nehmen?\nÄrztin: ___",
+  "options": [
+   "Dreimal am Tag nach dem Essen.",
+   "Die Tabletten sind weiß.",
+   "In der Apotheke."
+  ],
+  "answer": "Dreimal am Tag nach dem Essen.",
+  "explanation": {
+   "es": "„Wie oft?“ pregunta por la frecuencia.",
+   "de": "„Wie oft?“ fragt nach der Häufigkeit.",
+   "en": "„Wie oft?“ asks how often."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-db8bb583c930",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Arbeit",
+  "sentence": "Chefin: Können Sie heute länger bleiben?\nMitarbeiter: ___",
+  "options": [
+   "Ja, ich bin sehr lang.",
+   "Heute leider nicht, aber morgen gern.",
+   "Ich bleibe seit drei Jahren hier."
+  ],
+  "answer": "Heute leider nicht, aber morgen gern.",
+  "explanation": {
+   "es": "Rechazas amablemente y ofreces otra opción.",
+   "de": "Höflich absagen und eine Alternative anbieten.",
+   "en": "Politely decline and offer an alternative."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-df85666b7d8f",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Arbeit",
+  "sentence": "Kollege: Hast du schon die E-Mail an Herrn Roth geschrieben?\nNina: ___",
+  "options": [
+   "Ja, ich schreibe gern.",
+   "Nein, Herr Roth ist nett.",
+   "Ja, gerade eben."
+  ],
+  "answer": "Ja, gerade eben.",
+  "explanation": {
+   "es": "Pregunta en Perfekt si ya está hecho.",
+   "de": "Frage im Perfekt: Ist es schon erledigt?",
+   "en": "Perfekt question: is it already done?"
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-d7fd1ba49d74",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Fahrrad",
+  "sentence": "Junge: Darf ich dein Fahrrad leihen?\nSchwester: ___",
+  "options": [
+   "Klar, aber bring es bis sechs zurück.",
+   "Das Fahrrad ist blau gewesen.",
+   "Ja, ich fahre jeden Tag."
+  ],
+  "answer": "Klar, aber bring es bis sechs zurück.",
+  "explanation": {
+   "es": "Pide permiso: lo das con una condición.",
+   "de": "Eine Erlaubnis geben, mit Bedingung.",
+   "en": "Giving permission with a condition."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-df0e7063ca41",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Restaurant",
+  "sentence": "Gast: Haben Sie einen Tisch für zwei Personen?\nKellnerin: ___",
+  "options": [
+   "Ja, am Fenster ist noch etwas frei.",
+   "Der Tisch ist aus Holz.",
+   "Ja, wir haben zwei Personen."
+  ],
+  "answer": "Ja, am Fenster ist noch etwas frei.",
+  "explanation": {
+   "es": "Pides una mesa: te ofrecen una.",
+   "de": "Man fragt nach einem freien Tisch.",
+   "en": "You ask for a free table."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-df3c09aadc3f",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Reise",
+  "sentence": "Reisende: Hat der Zug Verspätung?\nSchaffner: ___",
+  "options": [
+   "Ja, der Zug ist schnell.",
+   "Nein, ich bin pünktlich gekommen.",
+   "Ja, etwa zehn Minuten."
+  ],
+  "answer": "Ja, etwa zehn Minuten.",
+  "explanation": {
+   "es": "„Verspätung“ = retraso: respondes cuánto.",
+   "de": "„Verspätung“: wie viele Minuten?",
+   "en": "„Verspätung“ means delay: how many minutes?"
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-da77484987cb",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Reise",
+  "sentence": "Hotelgast: Ist das Frühstück im Preis inbegriffen?\nRezeptionist: ___",
+  "options": [
+   "Ja, wir frühstücken um acht.",
+   "Nein, der Preis ist gut.",
+   "Ja, das Frühstück ist inklusive."
+  ],
+  "answer": "Ja, das Frühstück ist inklusive.",
+  "explanation": {
+   "es": "„inbegriffen“ = incluido.",
+   "de": "„inbegriffen“ heißt „inklusive“.",
+   "en": "„inbegriffen“ means included."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-dd0b3c157da4",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Freizeit",
+  "sentence": "Lisa: Spielst du ein Instrument?\nAhmed: ___",
+  "options": [
+   "Ja, ich spiele gern Fußball.",
+   "Ja, ich spiele seit fünf Jahren Gitarre.",
+   "Nein, ich höre kein Radio."
+  ],
+  "answer": "Ja, ich spiele seit fünf Jahren Gitarre.",
+  "explanation": {
+   "es": "„Instrument“: guitarra, piano …",
+   "de": "„Instrument“: Gitarre, Klavier …",
+   "en": "„Instrument“: guitar, piano …"
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-d73c1bf20e08",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Schule",
+  "sentence": "Mutter: Wie war die Mathearbeit?\nTochter: ___",
+  "options": [
+   "Ich mache morgen Mathe.",
+   "Ganz gut, glaube ich.",
+   "Mathe ist ein Fach."
+  ],
+  "answer": "Ganz gut, glaube ich.",
+  "explanation": {
+   "es": "Preguntan cómo fue el examen.",
+   "de": "Gefragt ist, wie die Arbeit gelaufen ist.",
+   "en": "You're asked how the test went."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-de4348e0f33b",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Einladung",
+  "sentence": "Kollegin: Ich lade dich zum Essen ein.\nDaniel: ___",
+  "options": [
+   "Nein, ich lade nicht ein.",
+   "Oh, danke, das ist sehr nett!",
+   "Ja, ich esse auch."
+  ],
+  "answer": "Oh, danke, das ist sehr nett!",
+  "explanation": {
+   "es": "A una invitación das las gracias.",
+   "de": "Auf eine Einladung bedankt man sich.",
+   "en": "You thank someone for an invitation."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-d10a60af2561",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Bank",
+  "sentence": "Kunde: Ich möchte ein Konto eröffnen.\nBankberaterin: ___",
+  "options": [
+   "Gern. Haben Sie Ihren Ausweis dabei?",
+   "Ja, ich habe viel Geld.",
+   "Das Konto ist geschlossen."
+  ],
+  "answer": "Gern. Haben Sie Ihren Ausweis dabei?",
+  "explanation": {
+   "es": "Para abrir una cuenta piden documento.",
+   "de": "Zum Kontoeröffnen braucht man einen Ausweis.",
+   "en": "To open an account you need ID."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-d3f2bea0ad4f",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Post",
+  "sentence": "Kundin: Wie lange braucht ein Brief nach Mexiko?\nPostmitarbeiter: ___",
+  "options": [
+   "Er kostet 1,10 Euro.",
+   "Ungefähr eine Woche.",
+   "Mexiko ist sehr groß."
+  ],
+  "answer": "Ungefähr eine Woche.",
+  "explanation": {
+   "es": "„Wie lange?“ pregunta por la duración.",
+   "de": "„Wie lange?“ fragt nach der Dauer.",
+   "en": "„Wie lange?“ asks how long."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-d7530f5c9c56",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Wetter",
+  "sentence": "Oma: Nimm einen Schirm mit, es soll regnen.\nEnkel: ___",
+  "options": [
+   "Ja, der Schirm ist nass gewesen.",
+   "Okay, danke für den Tipp.",
+   "Nein, es hat gestern geregnet."
+  ],
+  "answer": "Okay, danke für den Tipp.",
+  "explanation": {
+   "es": "Te dan un consejo: lo aceptas.",
+   "de": "Ein Rat: annehmen und danken.",
+   "en": "A piece of advice: accept and thank."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-d5e69827d4f6",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Hobby",
+  "sentence": "Sven: Seit wann lernst du Deutsch?\nValeria: ___",
+  "options": [
+   "Um zehn Uhr.",
+   "Seit einem Jahr.",
+   "Bis nächstes Jahr."
+  ],
+  "answer": "Seit einem Jahr.",
+  "explanation": {
+   "es": "„Seit wann?“ pide el comienzo: „seit + dativo“.",
+   "de": "„Seit wann?“ – Antwort mit „seit + Dativ“.",
+   "en": "„Seit wann?“ – answer with „seit + dative“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-d111938e7eef",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Kino",
+  "sentence": "Kassierer: Welche Reihe möchten Sie?\nKundin: ___",
+  "options": [
+   "Möglichst weit hinten, bitte.",
+   "Ich möchte Popcorn essen.",
+   "Den Film um acht."
+  ],
+  "answer": "Möglichst weit hinten, bitte.",
+  "explanation": {
+   "es": "„Reihe“ = fila de asientos.",
+   "de": "„Reihe“: Sitzreihe im Kino.",
+   "en": "„Reihe“ means row of seats."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-da208a72e38f",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Geschenk",
+  "sentence": "Paula: Was schenkst du deinem Bruder?\nMoritz: ___",
+  "options": [
+   "Vielleicht ein Buch. Er liest so gern.",
+   "Mein Bruder hat mir nichts geschenkt.",
+   "Er heißt Felix."
+  ],
+  "answer": "Vielleicht ein Buch. Er liest so gern.",
+  "explanation": {
+   "es": "Preguntan por un regalo.",
+   "de": "Gefragt ist ein Geschenk.",
+   "en": "The question is about a present."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-d464ed830583",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Sport",
+  "sentence": "Trainerin: Warum warst du gestern nicht beim Training?\nNils: ___",
+  "options": [
+   "Ich trainiere morgen.",
+   "Training ist gesund.",
+   "Ich war leider erkältet."
+  ],
+  "answer": "Ich war leider erkältet.",
+  "explanation": {
+   "es": "„Warum?“ pide una razón en pasado.",
+   "de": "„Warum?“ fragt nach dem Grund.",
+   "en": "„Warum?“ asks for the reason."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-dcb53560e882",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Kochen",
+  "sentence": "Freund: Das riecht lecker! Was kochst du?\nElena: ___",
+  "options": [
+   "Enchiladas, ein Rezept von meiner Oma.",
+   "Ja, ich rieche gut.",
+   "Ich koche um sieben."
+  ],
+  "answer": "Enchiladas, ein Rezept von meiner Oma.",
+  "explanation": {
+   "es": "Preguntan qué cocinas.",
+   "de": "Gefragt ist das Gericht.",
+   "en": "The question is the dish."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-dfaa967925dc",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Umzug",
+  "sentence": "Kollegin: Ich ziehe am Samstag um.\nKarl: ___",
+  "options": [
+   "Am Samstag ist Markt gewesen.",
+   "Ich ziehe mich auch an.",
+   "Soll ich dir beim Tragen helfen?"
+  ],
+  "answer": "Soll ich dir beim Tragen helfen?",
+  "explanation": {
+   "es": "Ofreces ayuda para la mudanza.",
+   "de": "Man bietet Hilfe beim Umzug an.",
+   "en": "You offer help with the move."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-d178036b494c",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Fitness",
+  "sentence": "Freundin: Wie oft gehst du ins Fitnessstudio?\nJana: ___",
+  "options": [
+   "Mit dem Fahrrad.",
+   "Seit Januar.",
+   "Zweimal pro Woche."
+  ],
+  "answer": "Zweimal pro Woche.",
+  "explanation": {
+   "es": "„Wie oft?“ = frecuencia.",
+   "de": "„Wie oft?“ fragt nach der Häufigkeit.",
+   "en": "„Wie oft?“ asks about frequency."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-d6310840776b",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Internet",
+  "sentence": "Hotelgast: Gibt es hier WLAN?\nRezeption: ___",
+  "options": [
+   "Ja, das Passwort steht auf der Karte.",
+   "Ja, hier gibt es viele Leute.",
+   "Nein, ich surfe nicht."
+  ],
+  "answer": "Ja, das Passwort steht auf der Karte.",
+  "explanation": {
+   "es": "Preguntan por wifi.",
+   "de": "Gefragt ist nach dem WLAN.",
+   "en": "The question is about Wi-Fi."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-d6e2618b7012",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Missverständnis",
+  "sentence": "Kunde: Ich habe eine Pizza Salami bestellt, nicht Pizza Funghi.\nKellnerin: ___",
+  "options": [
+   "Oh, Entschuldigung! Ich bringe sofort die richtige.",
+   "Guten Appetit mit der Pizza!",
+   "Funghi sind Pilze."
+  ],
+  "answer": "Oh, Entschuldigung! Ich bringe sofort die richtige.",
+  "explanation": {
+   "es": "Error en el pedido: disculpa y solución.",
+   "de": "Falsche Bestellung: entschuldigen und korrigieren.",
+   "en": "Wrong order: apologise and fix it."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-dc935eebca2a",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Kennenlernen",
+  "sentence": "Nachbar: Sie sind neu hier, oder?\nFrau Chen: ___",
+  "options": [
+   "Nein, ich bin 40.",
+   "Ja, mein Auto ist neu.",
+   "Ja, ich bin letzte Woche eingezogen."
+  ],
+  "answer": "Ja, ich bin letzte Woche eingezogen.",
+  "explanation": {
+   "es": "Preguntan si acabas de llegar.",
+   "de": "Gefragt ist, ob man neu im Haus ist.",
+   "en": "You're asked whether you've just moved in."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-d3de4c6a5645",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Kurs",
+  "sentence": "Kursleiterin: Warum lernen Sie Deutsch?\nTeilnehmer: ___",
+  "options": [
+   "Deutsch ist eine Sprache.",
+   "Ich möchte in Deutschland studieren.",
+   "Ich lerne seit März."
+  ],
+  "answer": "Ich möchte in Deutschland studieren.",
+  "explanation": {
+   "es": "„Warum?“ pide un motivo.",
+   "de": "„Warum?“ fragt nach dem Grund.",
+   "en": "„Warum?“ asks for the reason."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-dae8215d96f7",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Party",
+  "sentence": "Gastgeber: Möchtest du noch etwas trinken?\nGast: ___",
+  "options": [
+   "Ja, die Party ist toll gewesen.",
+   "Ich habe gestern getrunken.",
+   "Gern, noch ein Wasser, bitte."
+  ],
+  "answer": "Gern, noch ein Wasser, bitte.",
+  "explanation": {
+   "es": "Te ofrecen bebida: aceptas.",
+   "de": "Ein Angebot: annehmen.",
+   "en": "An offer: accept it."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-d0df94784a9b",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Verloren",
+  "sentence": "Mädchen: Ich habe meinen Schlüssel verloren!\nVater: ___",
+  "options": [
+   "Wo hast du ihn zuletzt gesehen?",
+   "Der Schlüssel ist silber.",
+   "Ich verliere nie etwas."
+  ],
+  "answer": "Wo hast du ihn zuletzt gesehen?",
+  "explanation": {
+   "es": "Para ayudar, preguntas dónde lo vio por última vez.",
+   "de": "Um zu helfen, fragt man: Wo zuletzt?",
+   "en": "To help, ask where she last saw it."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-d5d577bed9d8",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Bewerbung",
+  "sentence": "Personalchefin: Warum möchten Sie bei uns arbeiten?\nBewerber: ___",
+  "options": [
+   "Ich arbeite gern am Montag.",
+   "Ich habe bei Ihnen gegessen.",
+   "Ihre Firma ist international, das gefällt mir."
+  ],
+  "answer": "Ihre Firma ist international, das gefällt mir.",
+  "explanation": {
+   "es": "Te preguntan tu motivación.",
+   "de": "Gefragt ist die Motivation.",
+   "en": "You're asked about your motivation."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-d436eeb40138",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Termin verschieben",
+  "sentence": "Herr Abel: Können wir den Termin verschieben?\nFrau Lenz: ___",
+  "options": [
+   "Ja, ich schiebe das Auto.",
+   "Ja, wie wäre es mit Freitag?",
+   "Der Termin war schön."
+  ],
+  "answer": "Ja, wie wäre es mit Freitag?",
+  "explanation": {
+   "es": "„verschieben“ = cambiar la fecha.",
+   "de": "„verschieben“: auf einen anderen Tag legen.",
+   "en": "„verschieben“ means to reschedule."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-d0a7e9574a07",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Hund",
+  "sentence": "Passantin: Darf ich Ihren Hund streicheln?\nBesitzer: ___",
+  "options": [
+   "Ja, gern, sie ist ganz lieb.",
+   "Ja, ich habe einen Hund gehabt.",
+   "Nein, er heißt Bello."
+  ],
+  "answer": "Ja, gern, sie ist ganz lieb.",
+  "explanation": {
+   "es": "Piden permiso para acariciar al perro.",
+   "de": "Eine Erlaubnis wird erfragt.",
+   "en": "Someone asks permission."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-dad84bbbc04e",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Stadt",
+  "sentence": "Touristin: Was kann man hier am Abend machen?\nEinheimischer: ___",
+  "options": [
+   "Am Abend ist es dunkel.",
+   "In der Altstadt gibt es viele Bars.",
+   "Ich mache am Abend Hausaufgaben."
+  ],
+  "answer": "In der Altstadt gibt es viele Bars.",
+  "explanation": {
+   "es": "Piden ideas de qué hacer.",
+   "de": "Gefragt sind Freizeitideen.",
+   "en": "You're asked for ideas on what to do."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-d26d621d3f5a",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Gesundheit",
+  "sentence": "Arzt: Seit wann haben Sie die Schmerzen?\nPatient: ___",
+  "options": [
+   "Bis morgen früh.",
+   "Im Rücken, Herr Doktor, sehr stark.",
+   "Seit gestern Abend."
+  ],
+  "answer": "Seit gestern Abend.",
+  "explanation": {
+   "es": "„Seit wann?“ pregunta desde cuándo.",
+   "de": "„Seit wann?“ fragt nach dem Beginn.",
+   "en": "„Seit wann?“ asks since when."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a2-d7542a4317df",
+  "level": "A2",
+  "kind": "dialog",
+  "topic": "Verkehr",
+  "sentence": "Fahrschülerin: Darf man hier parken?\nFahrlehrer: ___",
+  "options": [
+   "Nein, hier ist Parkverbot.",
+   "Ja, ich fahre gern Auto.",
+   "Das Auto ist neu gewesen."
+  ],
+  "answer": "Nein, hier ist Parkverbot.",
+  "explanation": {
+   "es": "Preguntan si se puede aparcar.",
+   "de": "Gefragt ist, ob Parken erlaubt ist.",
+   "en": "The question is whether parking is allowed."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
   "id": "a2-r5eeb0077615",
   "level": "A2",
   "kind": "reading",

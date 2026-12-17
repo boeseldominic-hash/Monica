@@ -12,12 +12,18 @@
   const plain = (s) => norm(s).replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/ß/g, "ss");
   const dist = (a, b) => { if (Math.abs(a.length - b.length) > 3) return 99; let prev = [...Array(b.length + 1).keys()];
     for (let i = 1; i <= a.length; i++) { const cur = [i]; for (let j = 1; j <= b.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); prev = cur; } return prev[b.length]; };
-  const grade = (ex, g) => { const all = [ex.answer, ...ex.alternatives]; if (all.some((a) => norm(a) === norm(g))) return "exact";
+  const grade = (ex, g) => { if (ex.kind === "article") { const a = ex.answer.split(" / "), b = g.split(" / "); const w = a.filter((x, k) => norm(x) !== norm(b[k] ?? "")).length; return w === 0 ? "exact" : w === 1 && a.length >= 4 ? "close" : "wrong"; }
+    const all = [ex.answer, ...ex.alternatives]; if (all.some((a) => norm(a) === norm(g))) return "exact";
     if (!["gap", "dictation"].includes(ex.kind) || !norm(g)) return "wrong"; if (all.some((a) => plain(a) === plain(g))) return "close";
     return all.some((a) => { const n = norm(a); const al = ex.kind === "dictation" ? Math.max(1, Math.floor(n.length / 20)) : n.length >= 5 ? 1 : 0; return al > 0 && dist(plain(a), plain(g)) <= al; }) ? "close" : "wrong"; };
   const LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"];
   const pts = (l) => (LEVELS.includes(l) ? 10 + LEVELS.indexOf(l) * 2 : l.startsWith("G-") ? 12 + LEVELS.indexOf(l.slice(2)) * 2 : 16);
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+  const SUMMARY = ["match", "article", "sort"];
+  // wie archiveHeadline() in src/lib/exercises/types.ts
+  const headline = (ex) => ex.kind === "order" || ex.kind === "dictation" ? ex.answer : SUMMARY.includes(ex.kind) ? ex.explanation : ex.kind === "error" ? ex.sentence + " → " + ex.answer + " → " + ex.hint
+    : ex.kind === "reading" ? (ex.passage?.title || "") + ": " + ex.sentence + " → " + ex.answer : ex.kind === "transform" ? ex.sentence + " → " + ex.answer : ex.kind === "build" ? ex.answer + " = " + ex.hint
+    : ex.sentence.replace(/\n/g, " · ").replace("___", "[" + ex.answer + "]");
   const h = (html) => { const d = document.createElement("div"); d.innerHTML = html.trim(); return d.firstChild; };
 
   // Dashboard: Punkte aus dem Browser
@@ -56,9 +62,9 @@
         <div class="flex flex-wrap items-center gap-2 text-xs font-bold"><span class="rounded-full border border-ink/10 bg-sun-soft px-2.5 py-0.5">${a.ex.level}</span>
         <span class="rounded-full border border-ink/10 bg-sky-soft px-2.5 py-0.5">${esc(a.ex.topic)}</span>
         <span class="ml-auto rounded-full px-2.5 py-0.5 ${a.correct ? "bg-mint text-ink" : "bg-coral text-white"}">${a.correct ? "✓ +" + a.points : "✗"}</span></div>
-        <p class="mt-3 font-display text-xl font-bold">${esc(a.ex.kind === "order" ? a.ex.answer : a.ex.kind === "match" ? a.ex.explanation : a.ex.kind === "dictation" ? a.ex.answer : a.ex.kind === "error" ? a.ex.sentence + " → " + a.ex.answer + " → " + a.ex.hint : a.ex.kind === "reading" ? (a.ex.passage?.title || "") + ": " + a.ex.sentence + " → " + a.ex.answer : a.ex.sentence.replace("___", "[" + a.ex.answer + "]"))}</p>
-        ${a.correct || a.ex.kind === "match" ? "" : `<p class="mt-1 text-sm">${t("yourAnswer")}: <span class="font-semibold line-through decoration-coral decoration-2">${esc(a.given)}</span></p>`}
-        ${a.ex.kind === "match" ? "" : `<p class="mt-2 text-sm text-ink-soft">${esc(a.ex.explanation)}</p>`}${a.ex.translation ? `<p class="mt-1 text-sm text-ink-soft italic">${esc(a.ex.translation)}</p>` : ""}</li>`)));
+        <p class="mt-3 font-display text-xl font-bold">${esc(headline(a.ex))}</p>
+        ${a.correct || SUMMARY.includes(a.ex.kind) ? "" : `<p class="mt-1 text-sm">${t("yourAnswer")}: <span class="font-semibold line-through decoration-coral decoration-2">${esc(a.given)}</span></p>`}
+        ${SUMMARY.includes(a.ex.kind) ? "" : `<p class="mt-2 text-sm text-ink-soft">${esc(a.ex.explanation)}</p>`}${a.ex.translation ? `<p class="mt-1 text-sm text-ink-soft italic">${esc(a.ex.translation)}</p>` : ""}</li>`)));
     };
     arch.appendChild(list);
     arch.querySelectorAll("button").forEach((b, i) => b.addEventListener("click", () => {
@@ -129,7 +135,11 @@
   };
 
   const listenPlays = {};
+  let blitzTimer = null;
+  const ARTS = ["der", "die", "das"], ART_COL = { der: "bg-sky-soft", die: "bg-coral-soft", das: "bg-mint-soft" }, SORT_COL = ["bg-sky-soft", "bg-coral-soft", "bg-mint-soft"];
+  const turns = (text) => { const names = []; return text.split("\n").map((line) => { const m = /^([^:]{1,24}):\s*(.*)$/.exec(line); const name = m ? m[1].trim() : ""; if (name && !names.includes(name)) names.push(name); return { name, text: m ? m[2] : line, side: name ? names.indexOf(name) % 2 : 0 }; }); };
   const view = () => {
+    clearInterval(blitzTimer);
     const ex = items[i];
     const done = results.length > i;
     const r = done ? results[i] : null;
@@ -156,6 +166,16 @@
     } else if (ex.kind === "error") {
       body += `<div data-error-words class="mt-5 flex flex-wrap gap-2">${ex.sentence.split(" ").map((w, k) => { const word = w.replace(/[.,!?;:„“"]/g, ""); const st = !done ? "bg-paper hover:bg-sun-soft" : word === ex.answer ? "bg-mint-soft" : word === r.given ? "bg-coral-soft" : "bg-paper opacity-70";
         return `<button data-word="${esc(word)}" ${done ? "disabled" : ""} class="rounded-xl border border-ink/10 px-3 py-2 font-display text-xl font-bold sm:text-2xl ${st}">${esc(w)}</button>`; }).join("")}</div>`;
+    } else if (ex.kind === "article") {
+      body += `<div data-article class="mt-5"></div>`;
+    } else if (ex.kind === "sort") {
+      body += `<div data-sort class="mt-5"></div>`;
+    } else if (ex.kind === "build") {
+      body += `<div data-build class="mt-5"></div>`;
+    } else if (ex.kind === "dialog" || ex.kind === "transform") {
+      body += ex.kind === "dialog" ? `<div data-dialog class="mt-5 grid gap-2 rounded-2xl border border-ink/10 bg-cream p-4">${turns(ex.sentence).map((tu) => `<div class="flex ${tu.side ? "justify-end" : "justify-start"}"><div class="max-w-[85%] rounded-2xl px-4 py-2.5 ${tu.side ? "rounded-br-sm bg-sky-soft" : "rounded-bl-sm bg-paper"}">${tu.name ? `<p class="text-xs font-bold text-ink-soft">${esc(tu.name)}</p>` : ""}<p class="text-lg">${tu.text.split("___").map(esc).join(`<span class="mx-1 inline-block min-w-16 border-b-4 border-dashed border-coral px-1 text-center font-semibold text-coral">${done ? esc(ex.answer) : "?"}</span>`)}</p></div></div>`).join("")}</div>`
+        : `<div data-transform class="mt-5"><p class="rounded-2xl border border-ink/10 bg-cream p-4 font-display text-xl font-bold leading-snug sm:text-2xl">${esc(ex.sentence)}</p><p class="mt-3 font-bold text-coral">→ ${esc(ex.hint)}</p></div>`;
+      body += `<div class="mt-5 grid gap-3">${ex.options.map((o, k) => `<button data-o="${k}" ${done ? "disabled" : ""} class="btn btn-light justify-start !rounded-2xl text-left ${done ? (o === ex.answer ? "bg-mint-soft" : o === r.given ? "bg-coral-soft" : "opacity-60") : ""}"><span class="mr-2 font-display font-bold">${"abc"[k]})</span>${esc(o)}</button>`).join("")}</div>`;
     } else if (ex.kind !== "order") {
       body += `<p class="mt-5 font-display text-2xl font-bold leading-relaxed sm:text-3xl">${esc(before)}<span data-blank class="mx-1 inline-block min-w-20 border-b-4 border-dashed border-coral px-1 text-center text-coral">${done ? esc(ex.answer) : ex.kind === "choice" ? "?" : "&nbsp;"}</span>${esc(after)}${ex.hint ? `<span class="ml-2 text-base font-semibold text-ink-soft">(${esc(ex.hint)})</span>` : ""}</p>`;
     }
@@ -168,9 +188,10 @@
         ${done ? `<p class="mt-4 text-ink-soft">${t("yourAnswer")}: <span class="font-semibold text-ink">${esc(r.given)}</span></p>` : `<div class="mt-5 flex gap-3"><button data-check class="btn btn-primary" disabled>${t("check")}</button><button data-clear class="btn btn-light">${t("clear")}</button></div>`}</div>`;
     }
     const fb = done ? `<div role="status" class="card mt-5 p-5 ${r.correct ? "bg-mint-soft" : "bg-coral-soft"}"><p class="font-display text-xl font-bold">${r.close ? t("almost") : r.correct ? t("correct") : t("wrong")}</p>
-      ${r.close ? `<p class="mt-1">${t("almostNote")} <strong>${esc(ex.answer)}</strong></p>` : ""}
+      ${r.close && ex.kind !== "article" ? `<p class="mt-1">${t("almostNote")} <strong>${esc(ex.answer)}</strong></p>` : ""}
       ${ex.kind === "error" ? `<p class="mt-1">${t("errorFix")}: <span class="font-semibold line-through decoration-coral decoration-2">${esc(ex.answer)}</span> → <strong>${esc(ex.hint)}</strong></p>` : ""}
-      ${r.correct || ex.kind === "match" || ex.kind === "error" ? "" : `<p class="mt-1">${t("solution")}: <strong>${esc(ex.answer)}</strong></p>`}<p class="mt-2 text-ink-soft">${esc(ex.explanation)}</p>
+      ${ex.kind === "build" ? `<p class="mt-1 font-display text-lg font-bold">${esc(ex.answer)} = ${esc(ex.hint)}</p>` : ""}
+      ${r.correct || SUMMARY.includes(ex.kind) || ex.kind === "error" || ex.kind === "build" ? "" : `<p class="mt-1">${t("solution")}: <strong>${esc(ex.answer)}</strong></p>`}<p class="mt-2 text-ink-soft">${esc(ex.explanation)}</p>
       ${ex.translation ? `<p class="mt-2 text-sm text-ink-soft"><span class="font-bold">${t("translation")}:</span> ${esc(ex.translation)}</p>` : ""}
       <div class="mt-4"><button data-next class="btn btn-primary">${i + 1 < items.length ? t("next") : t("finish")}</button></div></div>` : "";
     root.innerHTML = `${note}<div class="grid gap-8 md:grid-cols-[1fr_180px] md:items-start"><div>
@@ -230,6 +251,62 @@
       };
       draw();
       if (!done) { chk.onclick = () => answer(pairs.map((p) => ex.options[p]).join(SEP)); root.querySelector("[data-clear]").onclick = () => { pairs = right.map(() => null); sel = null; draw(); }; }
+    }
+    const ab = root.querySelector("[data-article]");
+    if (ab) {
+      const sol = ex.answer.split(SEP), picks = done ? r.given.split(SEP) : [];
+      const result = () => { ab.innerHTML = `<ul class="grid gap-2 sm:grid-cols-2">${ex.options.map((n, k) => { const ok = picks[k] === sol[k]; return `<li class="flex items-baseline justify-between gap-3 rounded-2xl px-4 py-2.5 ${ok ? "bg-mint-soft" : "bg-coral-soft"}"><span class="font-display text-lg font-bold">${esc(sol[k])} ${esc(n)}</span><span class="text-sm text-ink-soft">${ok ? "✓" : "✗ " + esc(picks[k] ?? "–")}</span></li>`; }).join("")}</ul>`; };
+      const play = () => {
+        let k = picks.length, started = Date.now();
+        const pick = (a) => { picks.push(a); clearInterval(blitzTimer); if (picks.length === ex.options.length) answer(picks.join(SEP)); else play(); };
+        ab.innerHTML = `<div class="text-center"><p class="text-sm font-bold text-ink-soft">${t("blitzCount", { n: k + 1, total: ex.options.length })}</p><div class="mx-auto mt-2 h-2 max-w-sm rounded-full bg-cream"><div data-bar class="h-2 rounded-full bg-mint" style="width:100%"></div></div>
+          <p data-noun class="mt-6 font-display text-5xl font-bold">${esc(ex.options[k])}</p>${ex.right?.[k] ? `<p class="mt-1 text-ink-soft">${esc(ex.right[k])}</p>` : ""}
+          <div class="mt-6 grid grid-cols-3 gap-3">${ARTS.map((a) => `<button type="button" data-art="${a}" class="btn btn-light !rounded-2xl !py-4 font-display text-2xl ${ART_COL[a]}">${a}</button>`).join("")}</div></div>`;
+        ab.querySelectorAll("[data-art]").forEach((b) => (b.onclick = () => pick(b.dataset.art)));
+        const bar = ab.querySelector("[data-bar]");
+        blitzTimer = setInterval(() => { const rest = 10000 - (Date.now() - started); bar.style.width = Math.max(0, rest / 100) + "%"; bar.className = "h-2 rounded-full " + (rest < 3000 ? "bg-coral" : "bg-mint"); if (rest <= 0) pick("–"); }, 100);
+      };
+      if (done) result();
+      else { ab.innerHTML = `<div data-article-start class="rounded-2xl border border-ink/10 bg-sun-soft p-6 text-center"><p class="text-lg">${t("blitzIntro", { n: ex.options.length })}</p><button type="button" data-blitz-go class="btn btn-primary mt-4">⚡ ${t("blitzStart")}</button></div>`; ab.querySelector("[data-blitz-go]").onclick = play; }
+    }
+    const sb = root.querySelector("[data-sort]");
+    if (sb) {
+      const cats = ex.right || [], sol = ex.answer.split(SEP).map(Number);
+      const place = done ? r.given.split(SEP).map(Number) : ex.options.map(() => null);
+      let sel = null;
+      const chip = (w, inCol) => { const ok = done && place[w] === sol[w]; return `<button type="button" data-sw="${w}" ${done ? "disabled" : 'draggable="true"'} data-in="${inCol ? 1 : 0}" class="rounded-xl border border-ink/10 px-3 py-1.5 font-semibold ${done ? (ok ? "bg-mint-soft" : "bg-coral-soft") : inCol ? "bg-paper" : sel === w ? "bg-sun ring-2 ring-ink" : "bg-paper hover:bg-sun-soft"}">${esc(ex.options[w])}${done && !ok ? `<span class="ml-1 text-xs text-ink-soft">→ ${esc(cats[sol[w]])}</span>` : ""}</button>`; };
+      const draw = () => {
+        sb.innerHTML = `<p class="text-sm text-ink-soft">${t("sortHelp")}</p>${done ? "" : `<div class="mt-3 flex min-h-12 flex-wrap gap-2">${ex.options.map((_, w) => (place[w] === null ? chip(w, false) : "")).join("")}</div>`}
+          <div class="mt-4 grid gap-3 ${cats.length === 3 ? "sm:grid-cols-3" : "grid-cols-2"}">${cats.map((c, ci) => `<div data-col="${ci}" class="min-h-32 cursor-pointer rounded-2xl border-2 border-dashed border-ink/30 p-3 ${SORT_COL[ci % 3]} ${sel !== null ? "ring-2 ring-sun" : ""}"><p class="font-display text-lg font-bold">${esc(c)}</p><div class="mt-2 flex flex-wrap gap-2">${ex.options.map((_, w) => (place[w] === ci ? chip(w, true) : "")).join("")}</div></div>`).join("")}</div>
+          ${done ? "" : `<div class="mt-5 flex gap-3"><button data-check class="btn btn-primary" ${place.some((p) => p === null) ? "disabled" : ""}>${t("check")}</button><button data-clear class="btn btn-light">${t("clear")}</button></div>`}`;
+        if (done) return;
+        sb.querySelectorAll("[data-sw]").forEach((b) => { const w = +b.dataset.sw;
+          b.onclick = (e) => { if (b.dataset.in === "1" && sel !== null) return; e.stopPropagation(); if (b.dataset.in === "1") place[w] = null; else sel = sel === w ? null : w; draw(); };
+          b.ondragstart = (e) => e.dataTransfer.setData("text/plain", String(w)); });
+        sb.querySelectorAll("[data-col]").forEach((c) => { const ci = +c.dataset.col;
+          c.onclick = () => { if (sel === null) return; place[sel] = ci; sel = null; draw(); };
+          c.ondragover = (e) => e.preventDefault();
+          c.ondrop = (e) => { e.preventDefault(); const w = Number(e.dataTransfer.getData("text/plain")); if (!Number.isNaN(w)) { place[w] = ci; sel = null; draw(); } }; });
+        sb.querySelector("[data-check]").onclick = () => answer(place.map(String).join(SEP));
+        sb.querySelector("[data-clear]").onclick = () => { place.fill(null); sel = null; draw(); };
+      };
+      draw();
+    }
+    const bb = root.querySelector("[data-build]");
+    if (bb) {
+      const picked = done ? r.given.split(" + ").map((g) => ex.options.indexOf(g)).filter((k) => k >= 0) : [];
+      const draw = () => {
+        bb.innerHTML = `<p class="rounded-2xl border border-ink/10 bg-cream p-4 text-lg"><span class="text-sm font-bold text-ink-soft">${t("buildMeaning")}: </span>${esc(ex.sentence)}</p><p class="mt-4 text-sm text-ink-soft">${t("buildHelp")}</p>
+          <div class="mt-3 flex min-h-16 flex-wrap items-center gap-2 rounded-2xl border-2 border-dashed border-ink/50 bg-cream p-3">${picked.map((k, n) => `${n > 0 ? '<span class="font-bold text-ink-soft">+</span>' : ""}<button data-k="${k}" ${done ? "disabled" : ""} class="rounded-xl border border-ink/10 bg-sun px-3 py-1.5 font-semibold">${esc(ex.options[k])}</button>`).join("")}${done ? `<span class="ml-2 font-display text-xl font-bold">= ${esc(ex.hint)}</span>` : ""}</div>
+          ${done ? "" : `<div class="mt-3 flex flex-wrap gap-2">${ex.options.map((w, k) => (picked.includes(k) ? "" : `<button data-piece="${k}" class="rounded-xl border border-ink/10 bg-paper px-3 py-1.5 font-semibold hover:bg-sun-soft">${esc(w)}</button>`)).join("")}</div>
+          <div class="mt-5 flex gap-3"><button data-check class="btn btn-primary" ${picked.length < 2 ? "disabled" : ""}>${t("check")}</button><button data-clear class="btn btn-light">${t("clear")}</button></div>`}`;
+        if (done) return;
+        bb.querySelectorAll("[data-k]").forEach((b) => (b.onclick = () => { picked.splice(picked.indexOf(+b.dataset.k), 1); draw(); }));
+        bb.querySelectorAll("[data-piece]").forEach((b) => (b.onclick = () => { picked.push(+b.dataset.piece); draw(); }));
+        bb.querySelector("[data-check]").onclick = () => answer(picked.map((k) => ex.options[k]).join(" + "));
+        bb.querySelector("[data-clear]").onclick = () => { picked.length = 0; draw(); };
+      };
+      draw();
     }
     const nx = root.querySelector("[data-next]");
     if (nx) nx.onclick = () => { if (i + 1 < items.length) { i++; view(); } else finish(); };

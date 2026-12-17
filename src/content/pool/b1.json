@@ -24919,6 +24919,1106 @@
   ]
  },
  {
+  "id": "b1-d4e2986e2a13",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Zustimmen",
+  "sentence": "Kollege: Ich finde, wir sollten öfter im Homeoffice arbeiten.\nSandra: ___",
+  "options": [
+   "Da bist du völlig richtig.",
+   "Das stimmt nicht für mich.",
+   "Da hast du völlig recht."
+  ],
+  "answer": "Da hast du völlig recht.",
+  "explanation": {
+   "es": "„Recht haben“ es la expresión fija para dar la razón.",
+   "de": "„Recht haben“ ist die feste Wendung für Zustimmung.",
+   "en": "„Recht haben“ is the fixed phrase for agreeing."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-d06985edc8a3",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Widersprechen",
+  "sentence": "Mark: Fahrradfahren in der Stadt ist viel zu gefährlich.\nInes: ___",
+  "options": [
+   "Das sehe ich anders. Mit Radwegen geht es gut.",
+   "Das sehe ich auch so, ich fahre jeden Tag.",
+   "Das ist mir egal gewesen."
+  ],
+  "answer": "Das sehe ich anders. Mit Radwegen geht es gut.",
+  "explanation": {
+   "es": "Para contradecir con cortesía: „Das sehe ich anders“.",
+   "de": "Höflich widersprechen: „Das sehe ich anders.“",
+   "en": "Politely disagree: „Das sehe ich anders.“"
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-d14518bfbc0b",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Höfliche Bitte",
+  "sentence": "Frau Lang: Könnten Sie bitte das Fenster zumachen?\nHerr Ito: ___",
+  "options": [
+   "Ja, gern. Ist Ihnen kalt?",
+   "Nein, ich könnte nicht.",
+   "Das Fenster ist aus Glas."
+  ],
+  "answer": "Ja, gern. Ist Ihnen kalt?",
+  "explanation": {
+   "es": "A una petición cortés respondes con disposición.",
+   "de": "Auf eine höfliche Bitte reagiert man hilfsbereit.",
+   "en": "Respond helpfully to a polite request."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-dab750576ab6",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Ratschlag",
+  "sentence": "Freundin: Ich kann nachts nicht schlafen.\nJulia: ___",
+  "options": [
+   "An deiner Stelle würde ich abends kein Handy mehr benutzen.",
+   "Ich habe gestern gut geschlafen.",
+   "An deiner Stelle schlafe ich gut."
+  ],
+  "answer": "An deiner Stelle würde ich abends kein Handy mehr benutzen.",
+  "explanation": {
+   "es": "Consejo con „An deiner Stelle würde ich …“.",
+   "de": "Ratschlag: „An deiner Stelle würde ich …“.",
+   "en": "Advice: „An deiner Stelle würde ich …“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-dde057217b46",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Beschwerde",
+  "sentence": "Mieterin: Die Heizung funktioniert seit drei Tagen nicht.\nHausmeister: ___",
+  "options": [
+   "Die Heizung ist im Winter wichtig.",
+   "Ja, mir ist auch warm.",
+   "Das tut mir leid, ich komme heute Nachmittag vorbei."
+  ],
+  "answer": "Das tut mir leid, ich komme heute Nachmittag vorbei.",
+  "explanation": {
+   "es": "Ante una queja: disculpa y solución concreta.",
+   "de": "Bei einer Beschwerde: Bedauern und konkrete Lösung.",
+   "en": "Answer a complaint with regret and a concrete fix."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-d48cea3f2899",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Telefon",
+  "sentence": "Kundin: Ich rufe wegen meiner Rechnung an.\nServicemitarbeiter: ___",
+  "options": [
+   "Die Rechnung ist schon alt geworden.",
+   "Ich rufe Sie auch an.",
+   "Nennen Sie mir bitte Ihre Kundennummer."
+  ],
+  "answer": "Nennen Sie mir bitte Ihre Kundennummer.",
+  "explanation": {
+   "es": "En atención al cliente piden número de cliente.",
+   "de": "Im Kundenservice fragt man nach der Kundennummer.",
+   "en": "Customer service asks for your customer number."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-d7823fc0004c",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Nachfragen",
+  "sentence": "Chef: Die Präsentation muss bis Freitag fertig sein.\nMitarbeiterin: ___",
+  "options": [
+   "Meinen Sie diesen Freitag oder nächste Woche?",
+   "Ich bin am Freitag fertig gewesen.",
+   "Freitag ist ein schöner Tag."
+  ],
+  "answer": "Meinen Sie diesen Freitag oder nächste Woche?",
+  "explanation": {
+   "es": "Para aclarar, preguntas „Meinen Sie …?“.",
+   "de": "Zum Nachfragen: „Meinen Sie …?“",
+   "en": "To clarify: „Meinen Sie …?“"
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-d3a9efec571c",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Entschuldigen",
+  "sentence": "Freund: Du bist schon wieder zu spät!\nRafael: ___",
+  "options": [
+   "Tut mir echt leid, der Bus ist ausgefallen.",
+   "Nein, du bist zu früh gewesen.",
+   "Ja, ich bin gern spät."
+  ],
+  "answer": "Tut mir echt leid, der Bus ist ausgefallen.",
+  "explanation": {
+   "es": "Te disculpas y das la razón.",
+   "de": "Man entschuldigt sich und nennt den Grund.",
+   "en": "Apologise and give the reason."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-dc59a2b3a1a4",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Small Talk",
+  "sentence": "Kollegin: Und, hattest du ein schönes Wochenende?\nOmar: ___",
+  "options": [
+   "Ja, sehr entspannt. Und du?",
+   "Das Wochenende hat zwei Tage.",
+   "Ja, ich habe nächste Woche Urlaub."
+  ],
+  "answer": "Ja, sehr entspannt. Und du?",
+  "explanation": {
+   "es": "En una charla, respondes y devuelves la pregunta.",
+   "de": "Im Small Talk antwortet man und fragt zurück.",
+   "en": "In small talk, answer and ask back."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-d3bd43080706",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Überraschung",
+  "sentence": "Lena: Stell dir vor, ich habe die Stelle bekommen!\nOle: ___",
+  "options": [
+   "Oh, das tut mir leid.",
+   "Wo hast du sie verloren?",
+   "Wahnsinn, herzlichen Glückwunsch!"
+  ],
+  "answer": "Wahnsinn, herzlichen Glückwunsch!",
+  "explanation": {
+   "es": "Buena noticia: felicitas.",
+   "de": "Gute Nachricht: gratulieren.",
+   "en": "Good news: congratulate."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-d015ee91bc6e",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Mitleid",
+  "sentence": "Kollege: Mein Laptop ist kaputt, alle Daten sind weg.\nTanja: ___",
+  "options": [
+   "Oh nein, das ist ja ärgerlich!",
+   "Mein Laptop ist neu.",
+   "Super, gratuliere!"
+  ],
+  "answer": "Oh nein, das ist ja ärgerlich!",
+  "explanation": {
+   "es": "Mala noticia: muestras comprensión.",
+   "de": "Schlechte Nachricht: Mitgefühl zeigen.",
+   "en": "Bad news: show sympathy."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-dc45b31c2e06",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Arztbesuch",
+  "sentence": "Ärztin: Nehmen Sie regelmäßig Medikamente?\nPatient: ___",
+  "options": [
+   "Nur etwas gegen Bluthochdruck.",
+   "Ja, ich nehme den Bus.",
+   "Nein, ich bin regelmäßig hier."
+  ],
+  "answer": "Nur etwas gegen Bluthochdruck.",
+  "explanation": {
+   "es": "Preguntan por medicamentos.",
+   "de": "Gefragt ist nach Medikamenten.",
+   "en": "The question is about medication."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-dde944026f79",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Reklamation",
+  "sentence": "Kunde: Ich habe die Kopfhörer vor einer Woche gekauft, und jetzt geht einer nicht mehr.\nVerkäuferin: ___",
+  "options": [
+   "Kopfhörer sind sehr praktisch.",
+   "Dann tauschen wir sie natürlich um.",
+   "Vor einer Woche war ich im Urlaub."
+  ],
+  "answer": "Dann tauschen wir sie natürlich um.",
+  "explanation": {
+   "es": "Reclamación por un defecto: cambio.",
+   "de": "Reklamation eines Defekts: umtauschen.",
+   "en": "A defect complaint: exchange."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-dc1789ecb89e",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Vorschlag ablehnen",
+  "sentence": "Nina: Lass uns am Sonntag wandern gehen!\nPaul: ___",
+  "options": [
+   "Ehrlich gesagt habe ich keine große Lust, es soll regnen.",
+   "Ehrlich gesagt bin ich am Sonntag.",
+   "Ja, ich wandere am liebsten nie."
+  ],
+  "answer": "Ehrlich gesagt habe ich keine große Lust, es soll regnen.",
+  "explanation": {
+   "es": "Rechazar con sinceridad y un motivo.",
+   "de": "Ablehnen mit „ehrlich gesagt“ und Grund.",
+   "en": "Decline with „ehrlich gesagt“ and a reason."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-d3602f8d9e16",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Kompromiss",
+  "sentence": "Sara: Ich will ans Meer, du willst in die Berge.\nTim: ___",
+  "options": [
+   "Ich will auch in die Berge.",
+   "Wie wäre es mit einem See in den Bergen?",
+   "Das Meer ist salzig."
+  ],
+  "answer": "Wie wäre es mit einem See in den Bergen?",
+  "explanation": {
+   "es": "Propones un compromiso.",
+   "de": "Einen Kompromiss vorschlagen.",
+   "en": "Suggest a compromise."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-d7c37ae64d86",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Wohnungssuche",
+  "sentence": "Makler: Ab wann möchten Sie einziehen?\nInteressentin: ___",
+  "options": [
+   "Am liebsten zum ersten März.",
+   "Seit dem ersten März.",
+   "Ich ziehe mich schnell an."
+  ],
+  "answer": "Am liebsten zum ersten März.",
+  "explanation": {
+   "es": "„Ab wann?“ pregunta desde cuándo en el futuro.",
+   "de": "„Ab wann?“ fragt nach dem Startpunkt.",
+   "en": "„Ab wann?“ asks from when."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-d8cf15cbeba2",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Bewerbung",
+  "sentence": "Personalerin: Was sind Ihre Stärken?\nBewerberin: ___",
+  "options": [
+   "Ich habe keine Schwächen gehabt.",
+   "Ich bin stark und mache Sport.",
+   "Ich bin zuverlässig und arbeite gern im Team."
+  ],
+  "answer": "Ich bin zuverlässig und arbeite gern im Team.",
+  "explanation": {
+   "es": "En una entrevista: cualidades profesionales.",
+   "de": "Im Vorstellungsgespräch: berufliche Stärken.",
+   "en": "In an interview: professional strengths."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-d65b9b233a67",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Bewerbung",
+  "sentence": "Personalchef: Haben Sie noch Fragen an uns?\nBewerber: ___",
+  "options": [
+   "Ja, wie sieht die Einarbeitung aus?",
+   "Nein, ich habe alles gewusst.",
+   "Ja, wie geht es Ihnen?"
+  ],
+  "answer": "Ja, wie sieht die Einarbeitung aus?",
+  "explanation": {
+   "es": "Al final de una entrevista haces una pregunta sobre el puesto.",
+   "de": "Am Ende fragt man etwas zur Stelle.",
+   "en": "At the end you ask something about the job."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-db5793f07c40",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Bank",
+  "sentence": "Kundin: Meine Karte wurde gestohlen!\nBankmitarbeiter: ___",
+  "options": [
+   "Die Karte ist aus Plastik.",
+   "Dann kaufen wir eine neue Karte im Laden.",
+   "Dann sperren wir sie sofort."
+  ],
+  "answer": "Dann sperren wir sie sofort.",
+  "explanation": {
+   "es": "Una tarjeta robada se bloquea („sperren“).",
+   "de": "Eine gestohlene Karte wird gesperrt.",
+   "en": "A stolen card gets blocked („sperren“)."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-dc451cb5cdb1",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Verabredung",
+  "sentence": "Ali: Sollen wir uns vor dem Kino treffen?\nMona: ___",
+  "options": [
+   "Gute Idee, dann sehen wir uns um halb acht dort.",
+   "Ja, das Kino ist vor dem Bahnhof gewesen.",
+   "Nein, ich treffe nie."
+  ],
+  "answer": "Gute Idee, dann sehen wir uns um halb acht dort.",
+  "explanation": {
+   "es": "Aceptas el punto de encuentro y fijas hora.",
+   "de": "Treffpunkt annehmen und Zeit festlegen.",
+   "en": "Accept the meeting point and fix a time."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-d24f4628baa5",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Unsicherheit",
+  "sentence": "Kollege: Kommt Frau Weiß heute zur Besprechung?\nKatrin: ___",
+  "options": [
+   "Ja, die Besprechung ist weiß.",
+   "Keine Ahnung, ich frage mal nach.",
+   "Nein, ich komme nicht von Frau Weiß."
+  ],
+  "answer": "Keine Ahnung, ich frage mal nach.",
+  "explanation": {
+   "es": "„Keine Ahnung“ = ni idea.",
+   "de": "„Keine Ahnung“ heißt: Ich weiß es nicht.",
+   "en": "„Keine Ahnung“ means: no idea."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-d98839588c67",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Erlaubnis",
+  "sentence": "Schüler: Darf ich heute früher gehen? Ich habe einen Arzttermin.\nLehrerin: ___",
+  "options": [
+   "Nein, der Arzt ist früh.",
+   "Ja, ich gehe auch zum Arzt.",
+   "Ja, aber gib mir bitte morgen die Bescheinigung."
+  ],
+  "answer": "Ja, aber gib mir bitte morgen die Bescheinigung.",
+  "explanation": {
+   "es": "Das permiso con una condición.",
+   "de": "Erlaubnis mit Bedingung.",
+   "en": "Permission with a condition."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-de3ef4a4b657",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Restaurant",
+  "sentence": "Gast: Was können Sie heute empfehlen?\nKellner: ___",
+  "options": [
+   "Der Fisch ist heute ganz frisch.",
+   "Ich empfehle Sie heute.",
+   "Wir haben heute geschlossen gewesen."
+  ],
+  "answer": "Der Fisch ist heute ganz frisch.",
+  "explanation": {
+   "es": "Piden recomendación: el camarero propone un plato.",
+   "de": "Der Kellner empfiehlt ein Gericht.",
+   "en": "The waiter recommends a dish."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-d167503a9fca",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Lob",
+  "sentence": "Chefin: Ihr Bericht war wirklich hervorragend.\nMitarbeiter: ___",
+  "options": [
+   "Ihr Bericht auch.",
+   "Ja, das stimmt nicht.",
+   "Danke, das freut mich sehr!"
+  ],
+  "answer": "Danke, das freut mich sehr!",
+  "explanation": {
+   "es": "A un elogio respondes agradeciendo.",
+   "de": "Auf Lob reagiert man mit Dank.",
+   "en": "You respond to praise with thanks."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-d50901dba2fc",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Hilfe anbieten",
+  "sentence": "Touristin: Ich glaube, ich habe mich verlaufen.\nPassant: ___",
+  "options": [
+   "Ich laufe auch gern.",
+   "Das glaube ich nicht.",
+   "Wohin möchten Sie denn? Ich helfe Ihnen gern."
+  ],
+  "answer": "Wohin möchten Sie denn? Ich helfe Ihnen gern.",
+  "explanation": {
+   "es": "Alguien perdido: ofreces ayuda.",
+   "de": "Jemand hat sich verlaufen: Hilfe anbieten.",
+   "en": "Someone is lost: offer help."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-d4aab24cd970",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Verständnis",
+  "sentence": "Mieter: Tut mir leid wegen der lauten Party gestern.\nNachbarin: ___",
+  "options": [
+   "Ich bin auch laut gewesen.",
+   "Schon gut, das kann ja mal passieren.",
+   "Ja, die Party war gestern."
+  ],
+  "answer": "Schon gut, das kann ja mal passieren.",
+  "explanation": {
+   "es": "Aceptas una disculpa con comprensión.",
+   "de": "Eine Entschuldigung annehmen.",
+   "en": "Accept an apology kindly."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-d5cf31c5bf3b",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Termin absagen",
+  "sentence": "Herr Vogel: Ich muss unseren Termin morgen leider absagen.\nFrau Neumann: ___",
+  "options": [
+   "Ja, ich sage morgen auch.",
+   "Der Termin ist abgesagt gewesen.",
+   "Kein Problem. Sollen wir einen neuen ausmachen?"
+  ],
+  "answer": "Kein Problem. Sollen wir einen neuen ausmachen?",
+  "explanation": {
+   "es": "Aceptas y propones nueva cita.",
+   "de": "Annehmen und einen neuen Termin anbieten.",
+   "en": "Accept and offer a new appointment."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-d1d65fdacfd3",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Meinung fragen",
+  "sentence": "Lukas: Was hältst du von der neuen Chefin?\nEmma: ___",
+  "options": [
+   "Ich halte sie an der Hand.",
+   "Sie ist seit Mai da.",
+   "Ich finde sie kompetent, aber ein bisschen streng."
+  ],
+  "answer": "Ich finde sie kompetent, aber ein bisschen streng.",
+  "explanation": {
+   "es": "„Was hältst du von …?“ pide una opinión.",
+   "de": "„Was hältst du von …?“ fragt nach der Meinung.",
+   "en": "„Was hältst du von …?“ asks for an opinion."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-d97f1e7591cf",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Reise",
+  "sentence": "Freund: Wie bist du nach Wien gekommen?\nAna: ___",
+  "options": [
+   "Ich bin gut in Wien.",
+   "Mit dem Nachtzug, das war total bequem.",
+   "Wien ist die Hauptstadt."
+  ],
+  "answer": "Mit dem Nachtzug, das war total bequem.",
+  "explanation": {
+   "es": "„Wie?“ pregunta por el medio de transporte.",
+   "de": "„Wie?“ fragt nach dem Verkehrsmittel.",
+   "en": "„Wie?“ asks about the means of transport."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-d4a44e53ae4f",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Ausrede",
+  "sentence": "Mutter: Hast du dein Zimmer aufgeräumt?\nSohn: ___",
+  "options": [
+   "Nein, ich räume nie.",
+   "Noch nicht, ich mache es gleich nach den Hausaufgaben.",
+   "Ja, das Zimmer ist groß."
+  ],
+  "answer": "Noch nicht, ich mache es gleich nach den Hausaufgaben.",
+  "explanation": {
+   "es": "„Noch nicht“ + cuándo lo harás.",
+   "de": "„Noch nicht“ und wann man es macht.",
+   "en": "„Noch nicht“ plus when you'll do it."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-de1eb06a515f",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Interesse",
+  "sentence": "Kollegin: Ich mache am Wochenende einen Töpferkurs.\nFelix: ___",
+  "options": [
+   "Echt? Das klingt spannend, erzähl mal!",
+   "Ich habe kein Wochenende.",
+   "Echt? Ich mache auch am Montag."
+  ],
+  "answer": "Echt? Das klingt spannend, erzähl mal!",
+  "explanation": {
+   "es": "Muestras interés y pides más detalles.",
+   "de": "Interesse zeigen und nachfragen.",
+   "en": "Show interest and ask for more."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-dad2af8e8721",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Wunsch",
+  "sentence": "Verkäufer: Suchen Sie etwas Bestimmtes?\nKundin: ___",
+  "options": [
+   "Ich schaue mich nur ein bisschen um, danke.",
+   "Ich suche mich bestimmt.",
+   "Bestimmt nicht, ich bin Kundin."
+  ],
+  "answer": "Ich schaue mich nur ein bisschen um, danke.",
+  "explanation": {
+   "es": "„Solo estoy mirando“ = „Ich schaue mich nur um“.",
+   "de": "„Ich schaue mich nur um“: nur ansehen.",
+   "en": "„Ich schaue mich nur um“: just browsing."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-da8d01dd925b",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Krank melden",
+  "sentence": "Mitarbeiter: Ich habe Fieber und kann heute nicht kommen.\nChefin: ___",
+  "options": [
+   "Viel Spaß heute!",
+   "Gute Besserung! Schicken Sie mir bitte die Krankmeldung.",
+   "Dann kommen Sie bitte früher."
+  ],
+  "answer": "Gute Besserung! Schicken Sie mir bitte die Krankmeldung.",
+  "explanation": {
+   "es": "En Alemania se envía la baja médica („Krankmeldung“).",
+   "de": "Man schickt eine Krankmeldung.",
+   "en": "You send in a sick note."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-d07986ec87f5",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Bitte ablehnen",
+  "sentence": "Nachbar: Kannst du nächste Woche meine Katze füttern?\nLea: ___",
+  "options": [
+   "Nein, ich esse keine Katze.",
+   "Ja, die Katze ist süß gewesen.",
+   "Tut mir leid, da bin ich selbst verreist."
+  ],
+  "answer": "Tut mir leid, da bin ich selbst verreist.",
+  "explanation": {
+   "es": "Rechazas y das el motivo.",
+   "de": "Ablehnen mit Grund.",
+   "en": "Decline with a reason."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-d003ae13842f",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Nachricht",
+  "sentence": "Kollegin: Hast du schon gehört? Die Kantine schließt im Sommer.\nMax: ___",
+  "options": [
+   "Die Kantine ist im Erdgeschoss.",
+   "Nein, wirklich? Davon wusste ich nichts.",
+   "Ja, ich höre gern Musik."
+  ],
+  "answer": "Nein, wirklich? Davon wusste ich nichts.",
+  "explanation": {
+   "es": "Reaccionas a una noticia nueva.",
+   "de": "Auf eine Neuigkeit reagieren.",
+   "en": "React to news."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-d809f03ff04c",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Gefallen",
+  "sentence": "Paula: Ich habe dir einen Kuchen gebacken!\nSven: ___",
+  "options": [
+   "Ich backe nie Kuchen.",
+   "Der Kuchen ist im Ofen.",
+   "Das wäre doch nicht nötig gewesen, danke!"
+  ],
+  "answer": "Das wäre doch nicht nötig gewesen, danke!",
+  "explanation": {
+   "es": "Fórmula de cortesía al recibir un regalo.",
+   "de": "Höfliche Formel beim Geschenk.",
+   "en": "A polite phrase when receiving a gift."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-de315e89e0fc",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Termin Werkstatt",
+  "sentence": "Mechaniker: Ihr Auto ist morgen Mittag fertig.\nKunde: ___",
+  "options": [
+   "Prima, wie viel wird das ungefähr kosten?",
+   "Ich bin morgen Mittag fertig.",
+   "Mein Auto ist rot."
+  ],
+  "answer": "Prima, wie viel wird das ungefähr kosten?",
+  "explanation": {
+   "es": "Preguntas por el coste de la reparación.",
+   "de": "Man fragt nach den Kosten.",
+   "en": "You ask about the cost."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-d922d07b2f4b",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Vermutung",
+  "sentence": "Ina: Warum ist Tom heute nicht da?\nBen: ___",
+  "options": [
+   "Tom ist ein schöner Name.",
+   "Vielleicht ist er krank geworden.",
+   "Weil ich hier bin."
+  ],
+  "answer": "Vielleicht ist er krank geworden.",
+  "explanation": {
+   "es": "No lo sabes: haces una suposición.",
+   "de": "Man weiß es nicht: eine Vermutung.",
+   "en": "You don't know: a guess."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-d17fcf9a9f56",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Beratung",
+  "sentence": "Studentin: Welchen Kurs würden Sie mir empfehlen?\nBeraterin: ___",
+  "options": [
+   "Der Kurs ist im Raum 3.",
+   "Das hängt davon ab, wie viel Zeit Sie haben.",
+   "Ich empfehle mich selbst."
+  ],
+  "answer": "Das hängt davon ab, wie viel Zeit Sie haben.",
+  "explanation": {
+   "es": "„Das hängt davon ab“ = depende.",
+   "de": "„Das hängt davon ab“: es kommt darauf an.",
+   "en": "„Das hängt davon ab“ means it depends."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-d4d18df84751",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Kritik",
+  "sentence": "Lehrer: Deine Hausaufgaben waren diesmal sehr unordentlich.\nSchülerin: ___",
+  "options": [
+   "Ja, ich bin sehr ordentlich.",
+   "Die Hausaufgaben sind zu Hause.",
+   "Sie haben recht, nächstes Mal gebe ich mir mehr Mühe."
+  ],
+  "answer": "Sie haben recht, nächstes Mal gebe ich mir mehr Mühe.",
+  "explanation": {
+   "es": "Aceptas la crítica: „sich Mühe geben“ = esforzarse.",
+   "de": "Kritik annehmen: „sich Mühe geben“.",
+   "en": "Accept criticism: „sich Mühe geben“ = make an effort."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-dd7dd8f271a5",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Hotel",
+  "sentence": "Gast: Das Zimmer ist sehr laut, die Straße ist direkt davor.\nRezeption: ___",
+  "options": [
+   "Die Straße ist sehr schön.",
+   "Laut ist das Gegenteil von leise.",
+   "Ich kann Ihnen ein Zimmer zum Hof geben."
+  ],
+  "answer": "Ich kann Ihnen ein Zimmer zum Hof geben.",
+  "explanation": {
+   "es": "Ofreces una solución: habitación interior.",
+   "de": "Lösung: ein ruhigeres Zimmer zum Hof.",
+   "en": "Offer a quieter room facing the courtyard."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-dcaf66a068d5",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Gewohnheit",
+  "sentence": "Freundin: Trinkst du morgens Kaffee oder Tee?\nElla: ___",
+  "options": [
+   "Ich trinke lieber Wasser im Büro.",
+   "Morgens bin ich im Büro.",
+   "Meistens Tee, Kaffee vertrage ich nicht so gut."
+  ],
+  "answer": "Meistens Tee, Kaffee vertrage ich nicht so gut.",
+  "explanation": {
+   "es": "Elegir entre dos opciones con una razón.",
+   "de": "Zwischen zwei Dingen wählen, mit Grund.",
+   "en": "Pick one of two, with a reason."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-d9a45dcc19be",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Missverständnis",
+  "sentence": "Kunde: Ich hatte ein Doppelzimmer reserviert, aber das ist ein Einzelzimmer.\nRezeptionistin: ___",
+  "options": [
+   "Doppelt hält besser.",
+   "Entschuldigen Sie, da ist ein Fehler passiert. Ich ändere das sofort.",
+   "Einzelzimmer sind günstiger gewesen."
+  ],
+  "answer": "Entschuldigen Sie, da ist ein Fehler passiert. Ich ändere das sofort.",
+  "explanation": {
+   "es": "Error en la reserva: disculpa y corrección.",
+   "de": "Fehler bei der Reservierung: entschuldigen, korrigieren.",
+   "en": "Booking mistake: apologise and fix."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-db8052f648db",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Planung",
+  "sentence": "Kollege: Wer übernimmt das Protokoll in der Sitzung?\nLaura: ___",
+  "options": [
+   "Das kann ich heute machen.",
+   "Die Sitzung sitzt im Raum 4.",
+   "Das Protokoll ist lang."
+  ],
+  "answer": "Das kann ich heute machen.",
+  "explanation": {
+   "es": "„übernehmen“ = encargarse. Te ofreces.",
+   "de": "Man bietet an, die Aufgabe zu übernehmen.",
+   "en": "You volunteer to take it on."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-d54e2daa664c",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Wunsch äußern",
+  "sentence": "Freundin: Was wünschst du dir zum Geburtstag?\nDaniel: ___",
+  "options": [
+   "Ich wünsche dir alles Gute.",
+   "Am 4. Juni.",
+   "Am liebsten einen gemeinsamen Ausflug."
+  ],
+  "answer": "Am liebsten einen gemeinsamen Ausflug.",
+  "explanation": {
+   "es": "Preguntan qué deseas: dices tu deseo.",
+   "de": "Gefragt ist ein Wunsch.",
+   "en": "You're asked what you'd like."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-dc6ac427eccf",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Gefühle",
+  "sentence": "Mia: Du wirkst heute so nachdenklich.\nJonas: ___",
+  "options": [
+   "Ich wirke im Büro.",
+   "Ja, mir geht die Prüfung nicht aus dem Kopf.",
+   "Ja, ich denke nach Hause."
+  ],
+  "answer": "Ja, mir geht die Prüfung nicht aus dem Kopf.",
+  "explanation": {
+   "es": "„nicht aus dem Kopf gehen“ = no poder dejar de pensar en algo.",
+   "de": "„nicht aus dem Kopf gehen“: ständig daran denken.",
+   "en": "„nicht aus dem Kopf gehen“: can't stop thinking about it."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-dff30cef6a09",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Verkehr",
+  "sentence": "Polizist: Ihren Führerschein, bitte.\nFahrerin: ___",
+  "options": [
+   "Ich führe gern.",
+   "Hier, bitte. Habe ich etwas falsch gemacht?",
+   "Mein Schein ist im Kino."
+  ],
+  "answer": "Hier, bitte. Habe ich etwas falsch gemacht?",
+  "explanation": {
+   "es": "Entregas el carnet y preguntas el motivo.",
+   "de": "Den Führerschein geben und nachfragen.",
+   "en": "Hand over your licence and ask why."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-d57a19c12234",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Einladung annehmen",
+  "sentence": "Nachbarin: Wir grillen am Samstag im Hof. Hast du Lust?\nKemal: ___",
+  "options": [
+   "Ich grille nicht am Hof.",
+   "Lust ist ein Gefühl.",
+   "Sehr gern! Soll ich etwas mitbringen?"
+  ],
+  "answer": "Sehr gern! Soll ich etwas mitbringen?",
+  "explanation": {
+   "es": "Aceptas y ofreces traer algo.",
+   "de": "Zusagen und anbieten, etwas mitzubringen.",
+   "en": "Accept and offer to bring something."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-d1e15f55c9eb",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Ausleihen",
+  "sentence": "Kommilitonin: Kannst du mir deine Notizen von gestern schicken?\nLeon: ___",
+  "options": [
+   "Gestern war ich müde gewesen.",
+   "Klar, ich notiere gern.",
+   "Klar, ich schicke sie dir heute Abend."
+  ],
+  "answer": "Klar, ich schicke sie dir heute Abend.",
+  "explanation": {
+   "es": "Aceptas y dices cuándo.",
+   "de": "Zusagen und sagen, wann.",
+   "en": "Agree and say when."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b1-dabc95f30f96",
+  "level": "B1",
+  "kind": "dialog",
+  "topic": "Unterbrechen",
+  "sentence": "Kollegin: … und deshalb denke ich, dass …\nTobias: ___",
+  "options": [
+   "Deshalb ist ein Wort.",
+   "Entschuldige, ich denke auch gern.",
+   "Entschuldige, wenn ich kurz unterbreche: Wie meinst du das genau?"
+  ],
+  "answer": "Entschuldige, wenn ich kurz unterbreche: Wie meinst du das genau?",
+  "explanation": {
+   "es": "Interrumpes educadamente para preguntar.",
+   "de": "Höflich unterbrechen und nachfragen.",
+   "en": "Politely interrupt to ask."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
   "id": "b1-r8f0ee79e780",
   "level": "B1",
   "kind": "reading",

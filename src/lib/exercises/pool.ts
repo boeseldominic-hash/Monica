@@ -17,6 +17,7 @@ import gc1 from "@/content/pool/g-c1.json";
 import gc2 from "@/content/pool/g-c2.json";
 import vocab from "@/content/pool/vokabeln.json";
 import texte from "@/content/pool/texte.json";
+import sortSets from "@/content/pool/sortieren.json";
 import { isLevel, MATCH_SEP, ROUND_SIZE, type Exercise, type Track } from "./types";
 import { fromId, generate, templatesFor } from "@/lib/generator/templates";
 
@@ -30,6 +31,14 @@ const BY_ID = new Map(ALL.map((p) => [p.id, p]));
 const VOCAB = vocab as unknown as Record<Track, [string, string, string][]>;
 const TEXTS = texte as unknown as Record<string, { level: Track; title: string; text: string; listen?: boolean }>;
 const MATCH_PAIRS = 5;
+type L3 = { es: string; de: string; en: string };
+const SORT_SETS = sortSets as unknown as Record<string, { levels: Track[]; topic: string; cats: { label: L3; words: string[] }[] }>;
+const ARTICLE_WORDS = 6;
+const SORT_WORDS = 6;
+/** Artikel-Blitz nur auf A1 und A2: Nomen mit Artikel aus der Vokabelliste (ein Wort, kein Plural). */
+const ARTICLE_LEVELS: Track[] = ["A1", "A2"];
+const isArticleNoun = (de: string) => /^(der|die|das) [A-ZÄÖÜ][^\s(]+$/.test(de) && !PLURAL_ONLY.has(de);
+const PLURAL_ONLY = new Set(["die Eltern", "die Großeltern", "die Geschwister", "die Leute", "die Ferien", "die Kinder"]);
 
 /** Regel-Generator nur für die Niveaus A1–B2, nicht für Module. */
 const templatesOf = (t: Track) => (isLevel(t) ? templatesFor(t) : []);
@@ -42,7 +51,88 @@ export function poolSize(level: Track) {
 }
 
 export function poolItem(id: string) {
-  return BY_ID.get(id) ?? (id.startsWith("g-") ? fromId(id) : id.startsWith("m-") ? matchFromId(id) : null);
+  return (
+    BY_ID.get(id) ??
+    (id.startsWith("g-") ? fromId(id) : id.startsWith("m-") ? matchFromId(id) : id.startsWith("a-") ? articleFromId(id) : id.startsWith("s-") ? sortFromId(id) : null)
+  );
+}
+
+/** Artikel-Blitz: 6 Nomen aus der Vokabelliste; ID = Positionen in der Liste. */
+function articleItem(level: Track, idx: number[]): PoolItem | null {
+  const list = VOCAB[level] ?? [];
+  if (!ARTICLE_LEVELS.includes(level) || idx.length !== ARTICLE_WORDS || new Set(idx).size !== idx.length || idx.some((i) => !list[i] || !isArticleNoun(list[i][0])))
+    return null;
+  const rows = idx.map((i) => list[i]);
+  const split = (de: string) => de.split(" ") as [string, string];
+  const show = (l: 1 | 2) => rows.map((r) => `${r[0]} (${r[l]})`).join(" · ");
+  return {
+    id: `a-${level}-${idx.join(".")}`,
+    level,
+    kind: "article",
+    topic: "Artikel",
+    sentence: "",
+    options: rows.map((r) => split(r[0])[1]),
+    answer: rows.map((r) => split(r[0])[0]).join(MATCH_SEP),
+    pairs: rows.map((r) => ({ de: r[0], es: r[1], en: r[2] })),
+    explanation: { es: show(1), de: show(2), en: show(2) },
+    translation: { es: "", en: "" },
+  };
+}
+function articleFromId(id: string) {
+  const m = /^a-(A1|A2)-([\d.]+)$/.exec(id);
+  return m ? articleItem(m[1] as Track, m[2].split(".").map(Number)) : null;
+}
+function randomArticle(level: Track, seen: Set<string>): PoolItem | null {
+  const nouns = (VOCAB[level] ?? []).flatMap((r, i) => (isArticleNoun(r[0]) ? [i] : []));
+  if (!ARTICLE_LEVELS.includes(level) || nouns.length < ARTICLE_WORDS) return null;
+  for (let tries = 0; tries < 20; tries++) {
+    const item = articleItem(level, shuffle([...nouns]).slice(0, ARTICLE_WORDS));
+    if (item && !seen.has(item.id)) return item;
+  }
+  return null;
+}
+
+/** Kategorien sortieren: 6 Wörter aus einem Set (aus jeder Kategorie mindestens eins). ID = Set + Positionen. */
+function sortItem(setId: string, idx: number[], level?: Track): PoolItem | null {
+  const set = SORT_SETS[setId];
+  if (!set || idx.length !== SORT_WORDS || new Set(idx).size !== idx.length) return null;
+  const flat = set.cats.flatMap((c, ci) => c.words.map((w) => ({ w, ci })));
+  if (idx.some((i) => !flat[i])) return null;
+  const picked = idx.map((i) => flat[i]);
+  const lvl = level ?? set.levels[0];
+  const show = (l: keyof L3) =>
+    set.cats.map((c, ci) => `${c.label[l]}: ${picked.filter((p) => p.ci === ci).map((p) => p.w).join(", ")}`).filter((x) => !x.endsWith(": ")).join(" · ");
+  return {
+    id: `s-${setId}-${idx.join(".")}`,
+    level: lvl,
+    kind: "sort",
+    topic: set.topic,
+    sentence: "",
+    options: picked.map((p) => p.w),
+    answer: picked.map((p) => String(p.ci)).join(MATCH_SEP),
+    cats: set.cats.map((c) => c.label),
+    explanation: { es: show("es"), de: show("de"), en: show("en") },
+    translation: { es: "", en: "" },
+  };
+}
+function sortFromId(id: string) {
+  const m = /^s-([a-z0-9]+)-([\d.]+)$/.exec(id);
+  return m ? sortItem(m[1], m[2].split(".").map(Number)) : null;
+}
+function randomSort(level: Track, seen: Set<string>): PoolItem | null {
+  const ids = Object.keys(SORT_SETS).filter((k) => SORT_SETS[k].levels.includes(level));
+  if (!ids.length) return null;
+  for (let tries = 0; tries < 30; tries++) {
+    const sid = ids[Math.floor(Math.random() * ids.length)];
+    const set = SORT_SETS[sid];
+    // aus jeder Kategorie eins, Rest zufällig
+    const byCat = set.cats.map((c, ci) => shuffle(c.words.map((_, wi) => set.cats.slice(0, ci).reduce((n, x) => n + x.words.length, 0) + wi)));
+    const first = byCat.map((l) => l[0]);
+    const rest = shuffle(byCat.flatMap((l) => l.slice(1))).slice(0, SORT_WORDS - first.length);
+    const item = sortItem(sid, shuffle([...first, ...rest]));
+    if (item && !seen.has(item.id)) return { ...item, level };
+  }
+  return null;
 }
 
 /**
@@ -108,14 +198,15 @@ export function localize(p: PoolItem, locale: Locale, instructions: Record<Exerc
     kind: p.kind,
     topic: p.topic,
     instruction: text?.listen ? instructions.listening : instructions[p.kind],
-    sentence: p.sentence,
-    hint: p.hint ?? "",
+    sentence: typeof p.sentence === "string" ? p.sentence : p.sentence[locale],
+    hint: typeof p.hint === "object" ? p.hint[locale] : (p.hint ?? ""),
     options: p.options ?? [],
     answer: p.answer,
     alternatives: p.alternatives ?? [],
     explanation: p.explanation[locale],
     translation: locale === "de" ? "" : p.translation[locale],
     ...(p.pairs ? { right: p.pairs.map((x) => x[locale === "de" ? "en" : locale]) } : {}),
+    ...(p.cats ? { right: p.cats.map((c) => c[locale]) } : {}),
     ...(text && p.passage ? { passage: { id: p.passage, title: text.title, text: text.text, ...(text.listen ? { listen: true } : {}) } } : {}),
   };
 }
@@ -130,7 +221,8 @@ export function localize(p: PoolItem, locale: Locale, instructions: Record<Exerc
 export function drawRound(level: Track, seen: Set<string>, size = ROUND_SIZE): PoolItem[] {
   const templates = templatesOf(level);
   const reading = drawReading(level, seen);
-  const match = randomMatch(level, seen);
+  // Sonderplatz: Zuordnen, Artikel-Blitz (A1–A2) oder Kategorien sortieren, abwechselnd
+  const match = pickSpecial(level, seen);
   const genWanted = templates.length ? 1 : 0;
   const fixed = reading.length + (match ? 1 : 0);
   const gen: PoolItem[] = [];
@@ -153,12 +245,30 @@ export function drawRound(level: Track, seen: Set<string>, size = ROUND_SIZE): P
   return [...head, ...reading];
 }
 
+function pickSpecial(level: Track, seen: Set<string>): PoolItem | null {
+  const makers = shuffle([randomMatch, randomArticle, randomSort]);
+  for (const make of makers) {
+    const item = make(level, seen);
+    if (item) return item;
+  }
+  return null;
+}
+
+const STORY_KINDS: string[] = ["dialog", "transform", "build"];
+
 function drawHand(level: Track, seen: Set<string>, size: number): PoolItem[] {
   const fresh = ALL.filter((p) => p.level === level && p.kind !== "reading" && !seen.has(p.id));
   shuffle(fresh);
   const picked: PoolItem[] = [];
   const topics = new Set<string>();
   const kinds = new Set<string>();
+  // Dialog, Umformen oder Wortbildung: pro Runde eine davon, solange der Vorrat reicht
+  const special = fresh.find((p) => STORY_KINDS.includes(p.kind));
+  if (special && size > 0) {
+    picked.push(special);
+    kinds.add(special.kind);
+    topics.add(special.topic);
+  }
   // erst verschiedene Übungsarten, dann verschiedene Themen, dann auffüllen
   for (const p of fresh) {
     if (picked.length >= size) break;

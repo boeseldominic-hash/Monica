@@ -1,0 +1,14 @@
+{
+ "passiv": {"de": "ins Passiv", "es": "a la voz pasiva", "en": "into the passive"},
+ "aktiv": {"de": "ins Aktiv", "es": "a la voz activa", "en": "into the active"},
+ "nominal": {"de": "in den Nominalstil", "es": "a estilo nominal", "en": "into nominal style"},
+ "verbal": {"de": "in einen Nebensatz (Verbalstil)", "es": "a una oración subordinada (estilo verbal)", "en": "into a clause (verbal style)"},
+ "indirekt": {"de": "in die indirekte Rede (Konjunktiv I)", "es": "al estilo indirecto (Konjunktiv I)", "en": "into reported speech (Konjunktiv I)"},
+ "partizip": {"de": "in ein Partizipialattribut", "es": "a un atributo con participio", "en": "into a participle attribute"},
+ "relativ": {"de": "in einen Relativsatz", "es": "a una oración de relativo", "en": "into a relative clause"},
+ "konj2": {"de": "in einen irrealen Satz (Konjunktiv II)", "es": "a una oración irreal (Konjunktiv II)", "en": "into an unreal sentence (Konjunktiv II)"},
+ "ohnewenn": {"de": "in einen Bedingungssatz ohne „wenn“", "es": "a una condicional sin „wenn“", "en": "into a condition without „wenn“"},
+ "infinitiv": {"de": "in einen Infinitivsatz mit „zu“", "es": "a una construcción de infinitivo con „zu“", "en": "into an infinitive clause with „zu“"},
+ "passiversatz": {"de": "in eine Passiv-Ersatzform", "es": "a una forma que sustituye la pasiva", "en": "into a passive alternative"},
+ "konnektor": {"de": "mit dem angegebenen Konnektor", "es": "con el conector indicado", "en": "with the given connector"}
+}

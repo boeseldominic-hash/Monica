@@ -12,8 +12,10 @@ export type PoolItem = {
   level: Track;
   kind: ExerciseKind;
   topic: string;
-  sentence: string;
-  hint?: string;
+  /** build: Bedeutung in drei Sprachen */
+  sentence: string | L;
+  /** transform: Ziel der Umformung in drei Sprachen */
+  hint?: string | L;
   options?: string[];
   answer: string;
   alternatives?: string[];
@@ -21,6 +23,8 @@ export type PoolItem = {
   translation: { es: string; en: string };
   /** match: Wortpaare in der Reihenfolge der rechten Spalte */
   pairs?: { de: string; es: string; en: string }[];
+  /** sort: Namen der Kategorien */
+  cats?: L[];
   /** reading: ID des Lesetexts (src/content/pool/texte.json) */
   passage?: string;
 };

@@ -397,7 +397,12 @@
       "reading": "Lee el texto y elige la respuesta correcta.",
       "listening": "Escucha el texto y responde a la pregunta.",
       "dictation": "Escucha la frase y escríbela.",
-      "error": "Toca la palabra incorrecta."
+      "error": "Toca la palabra incorrecta.",
+      "article": "Elige rápido el artículo correcto.",
+      "sort": "Ordena las palabras en la columna correcta.",
+      "dialog": "Elige la respuesta adecuada en la conversación.",
+      "transform": "Transforma la frase y elige la versión correcta.",
+      "build": "Forma la palabra con las piezas."
     },
     "check": "Comprobar",
     "next": "Siguiente",
@@ -462,7 +467,13 @@
     "dictPlay": "Escuchar frase",
     "dictSlow": "Lento",
     "dictNoVoice": "Tu navegador no puede leer en voz alta. Aquí está la frase para copiarla:",
-    "errorFix": "Error"
+    "errorFix": "Error",
+    "blitzIntro": "{n} sustantivos, 10 segundos cada uno: ¿der, die o das? Se permite un error.",
+    "blitzStart": "¡Vamos!",
+    "blitzCount": "Palabra {n} de {total}",
+    "sortHelp": "Toca una palabra y luego la columna correcta. En la computadora también puedes arrastrarlas.",
+    "buildMeaning": "Significado",
+    "buildHelp": "Toca las piezas en el orden correcto. No todas se necesitan."
   },
   "learnNav": {
     "practice": "Ejercicios",
@@ -815,7 +826,12 @@
       "reading": "Lectura",
       "listening": "Audición",
       "dictation": "Dictado",
-      "error": "Encontrar el error"
+      "error": "Encontrar el error",
+      "article": "Artículo relámpago",
+      "sort": "Clasificar",
+      "dialog": "Diálogo",
+      "transform": "Transformar",
+      "build": "Formación de palabras"
     },
     "tip": {
       "title": "El consejo de Milly",
@@ -827,7 +843,12 @@
       "reading": "Las lecturas todavía cuestan. Lee primero la pregunta y luego busca la parte del texto.",
       "listening": "La audición aún es difícil. Escucha primero despacio, luego normal, y fíjate en las palabras clave.",
       "dictation": "En el dictado aún se pierden palabras. Escucha primero despacio y escribe los sustantivos con mayúscula.",
-      "error": "Encontrar errores aún cuesta. Revisa cada verbo (terminación, posición) y cada artículo (caso)."
+      "error": "Encontrar errores aún cuesta. Revisa cada verbo (terminación, posición) y cada artículo (caso).",
+      "article": "Los artículos todavía fallan. Aprende cada sustantivo con su artículo y fíjate en terminaciones como -ung, -heit, -chen.",
+      "sort": "Clasificar todavía cuesta. Revisa en la gramática la regla de cada columna.",
+      "dialog": "En las conversaciones la respuesta aún no siempre encaja. Lee bien la línea anterior: ¿qué se pregunta?",
+      "transform": "Transformar frases aún es difícil. Comprueba primero que el tiempo verbal y el significado no cambien.",
+      "build": "La formación de palabras aún es complicada. Memoriza piezas típicas: un-, -bar, -keit, -ung, -los."
     }
   },
   "profile": {
@@ -1080,7 +1101,7 @@
       },
       "allkinds": {
         "name": "Probé de todo",
-        "text": "Prueba los 8 tipos de ejercicio."
+        "text": "Prueba los 13 tipos de ejercicio."
       }
     }
   }

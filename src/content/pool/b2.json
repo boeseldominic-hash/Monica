@@ -25135,6 +25135,1356 @@
   ]
  },
  {
+  "id": "b2-uf9c78b849fd",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Passiv",
+  "sentence": "Der Techniker repariert die Heizung.",
+  "hint": {
+   "de": "ins Passiv",
+   "es": "a la voz pasiva",
+   "en": "into the passive"
+  },
+  "options": [
+   "Die Heizung ist vom Techniker repariert worden.",
+   "Die Heizung wird vom Techniker repariert.",
+   "Die Heizung wird den Techniker repariert."
+  ],
+  "answer": "Die Heizung wird vom Techniker repariert.",
+  "explanation": {
+   "es": "Presente activo → presente pasivo: „wird + participio“; el agente con „von + dativo“.",
+   "de": "Präsens Aktiv → Präsens Passiv: „wird + Partizip II“, Täter mit „von + Dativ“.",
+   "en": "Present active → present passive: „wird + participle“, agent with „von + dative“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-u567fc809aa6",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Passiv",
+  "sentence": "Man baut hier ein neues Krankenhaus.",
+  "hint": {
+   "de": "ins Passiv",
+   "es": "a la voz pasiva",
+   "en": "into the passive"
+  },
+  "options": [
+   "Hier baut sich ein neues Krankenhaus.",
+   "Hier ist ein neues Krankenhaus gebaut.",
+   "Hier wird ein neues Krankenhaus gebaut."
+  ],
+  "answer": "Hier wird ein neues Krankenhaus gebaut.",
+  "explanation": {
+   "es": "Con „man“ el pasivo no lleva agente.",
+   "de": "Bei „man“ fällt der Täter im Passiv weg.",
+   "en": "With „man“ the passive has no agent."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-uc1438a347f1",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Passiv",
+  "sentence": "Die Firma hat 200 Mitarbeiter entlassen.",
+  "hint": {
+   "de": "ins Passiv",
+   "es": "a la voz pasiva",
+   "en": "into the passive"
+  },
+  "options": [
+   "200 Mitarbeiter wurden von der Firma entlassen geworden.",
+   "200 Mitarbeiter haben von der Firma entlassen.",
+   "200 Mitarbeiter sind von der Firma entlassen worden."
+  ],
+  "answer": "200 Mitarbeiter sind von der Firma entlassen worden.",
+  "explanation": {
+   "es": "Perfekt pasivo: „sein + participio + worden“.",
+   "de": "Perfekt Passiv: „sein + Partizip II + worden“.",
+   "en": "Perfekt passive: „sein + participle + worden“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-ud7bc8db33f1",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Passiv",
+  "sentence": "Der Bürgermeister eröffnete das Museum.",
+  "hint": {
+   "de": "ins Passiv",
+   "es": "a la voz pasiva",
+   "en": "into the passive"
+  },
+  "options": [
+   "Das Museum wurde vom Bürgermeister eröffnet.",
+   "Das Museum war vom Bürgermeister eröffnet worden.",
+   "Das Museum wird vom Bürgermeister eröffnet."
+  ],
+  "answer": "Das Museum wurde vom Bürgermeister eröffnet.",
+  "explanation": {
+   "es": "Präteritum activo → „wurde + participio“.",
+   "de": "Präteritum Aktiv → „wurde + Partizip II“.",
+   "en": "Präteritum active → „wurde + participle“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-ud3669ec3324",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Passiv",
+  "sentence": "Man muss die Formulare bis Montag abgeben.",
+  "hint": {
+   "de": "ins Passiv",
+   "es": "a la voz pasiva",
+   "en": "into the passive"
+  },
+  "options": [
+   "Die Formulare müssen bis Montag abgeben werden.",
+   "Die Formulare müssen bis Montag abgegeben werden.",
+   "Die Formulare werden bis Montag abgeben müssen."
+  ],
+  "answer": "Die Formulare müssen bis Montag abgegeben werden.",
+  "explanation": {
+   "es": "Pasivo con modal: „modal + participio + werden“.",
+   "de": "Passiv mit Modalverb: „Modalverb + Partizip II + werden“.",
+   "en": "Passive with a modal: „modal + participle + werden“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-ued5a807125b",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Passiv",
+  "sentence": "Jemand hat mein Fahrrad gestohlen.",
+  "hint": {
+   "de": "ins Passiv",
+   "es": "a la voz pasiva",
+   "en": "into the passive"
+  },
+  "options": [
+   "Mein Fahrrad hat gestohlen worden.",
+   "Mein Fahrrad ist gestohlen geworden.",
+   "Mein Fahrrad ist gestohlen worden."
+  ],
+  "answer": "Mein Fahrrad ist gestohlen worden.",
+  "explanation": {
+   "es": "En Perfekt pasivo: „worden“, no „geworden“.",
+   "de": "Im Perfekt Passiv heißt es „worden“, nicht „geworden“.",
+   "en": "Perfekt passive uses „worden“, not „geworden“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-u16d67ae784b",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Passiv",
+  "sentence": "Man sollte das Fleisch gut durchbraten.",
+  "hint": {
+   "de": "ins Passiv",
+   "es": "a la voz pasiva",
+   "en": "into the passive"
+  },
+  "options": [
+   "Das Fleisch sollte gut durchbraten werden.",
+   "Das Fleisch wurde gut durchgebraten sollen.",
+   "Das Fleisch sollte gut durchgebraten werden."
+  ],
+  "answer": "Das Fleisch sollte gut durchgebraten werden.",
+  "explanation": {
+   "es": "Verbo separable en participio: „durchgebraten“.",
+   "de": "Trennbares Verb im Partizip: „durchgebraten“.",
+   "en": "Separable verb participle: „durchgebraten“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-u01061d8df97",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Passiv",
+  "sentence": "In Deutschland trinkt man viel Mineralwasser.",
+  "hint": {
+   "de": "ins Passiv",
+   "es": "a la voz pasiva",
+   "en": "into the passive"
+  },
+  "options": [
+   "In Deutschland trinkt sich viel Mineralwasser.",
+   "In Deutschland wird viel Mineralwasser getrunken.",
+   "In Deutschland ist viel Mineralwasser getrunken."
+  ],
+  "answer": "In Deutschland wird viel Mineralwasser getrunken.",
+  "explanation": {
+   "es": "„man“ + presente → „wird + participio“.",
+   "de": "„man“ im Präsens → „wird + Partizip II“.",
+   "en": "„man“ in the present → „wird + participle“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-u53f0edf16a7",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Passiv",
+  "sentence": "Der Arzt untersucht den Patienten gründlich.",
+  "hint": {
+   "de": "ins Passiv",
+   "es": "a la voz pasiva",
+   "en": "into the passive"
+  },
+  "options": [
+   "Der Patient wird durch den Arzt gründlich untersuchen.",
+   "Den Patienten wird vom Arzt gründlich untersucht.",
+   "Der Patient wird vom Arzt gründlich untersucht."
+  ],
+  "answer": "Der Patient wird vom Arzt gründlich untersucht.",
+  "explanation": {
+   "es": "El objeto en acusativo pasa a sujeto (nominativo).",
+   "de": "Das Akkusativobjekt wird im Passiv zum Subjekt (Nominativ).",
+   "en": "The accusative object becomes the subject (nominative)."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-u743caeb0184",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Passiv",
+  "sentence": "Man hilft den Flüchtlingen schnell.",
+  "hint": {
+   "de": "ins Passiv",
+   "es": "a la voz pasiva",
+   "en": "into the passive"
+  },
+  "options": [
+   "Den Flüchtlingen werden schnell geholfen.",
+   "Den Flüchtlingen wird schnell geholfen.",
+   "Die Flüchtlinge werden schnell geholfen."
+  ],
+  "answer": "Den Flüchtlingen wird schnell geholfen.",
+  "explanation": {
+   "es": "„helfen“ rige dativo: el dativo se queda y el verbo va en 3.ª persona singular.",
+   "de": "„helfen“ hat Dativ: Er bleibt, das Verb steht in der 3. Person Singular.",
+   "en": "„helfen“ takes the dative: it stays, the verb is 3rd person singular."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-u6585252895c",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Aktiv",
+  "sentence": "Der Vertrag wurde von beiden Seiten unterschrieben.",
+  "hint": {
+   "de": "ins Aktiv",
+   "es": "a la voz activa",
+   "en": "into the active"
+  },
+  "options": [
+   "Der Vertrag unterschrieb beide Seiten.",
+   "Beide Seiten haben den Vertrag unterschrieben worden.",
+   "Beide Seiten unterschrieben den Vertrag."
+  ],
+  "answer": "Beide Seiten unterschrieben den Vertrag.",
+  "explanation": {
+   "es": "Del pasivo al activo: el agente pasa a sujeto, el tiempo se mantiene.",
+   "de": "Vom Passiv ins Aktiv: Täter wird Subjekt, Zeitform bleibt.",
+   "en": "Passive to active: the agent becomes subject, tense stays."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-u1234182dd21",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Aktiv",
+  "sentence": "Die Kinder werden von der Oma abgeholt.",
+  "hint": {
+   "de": "ins Aktiv",
+   "es": "a la voz activa",
+   "en": "into the active"
+  },
+  "options": [
+   "Die Kinder holen die Oma ab.",
+   "Die Oma holt die Kinder ab.",
+   "Die Oma hat die Kinder abgeholt."
+  ],
+  "answer": "Die Oma holt die Kinder ab.",
+  "explanation": {
+   "es": "Presente pasivo → presente activo.",
+   "de": "Präsens Passiv → Präsens Aktiv.",
+   "en": "Present passive → present active."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-ufa1aaa4fbb9",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Aktiv",
+  "sentence": "Das Gebäude ist von einem bekannten Architekten entworfen worden.",
+  "hint": {
+   "de": "ins Aktiv",
+   "es": "a la voz activa",
+   "en": "into the active"
+  },
+  "options": [
+   "Einen bekannten Architekten hat das Gebäude entworfen.",
+   "Ein bekannter Architekt hat das Gebäude entworfen.",
+   "Ein bekannter Architekt entwirft das Gebäude."
+  ],
+  "answer": "Ein bekannter Architekt hat das Gebäude entworfen.",
+  "explanation": {
+   "es": "Perfekt pasivo → Perfekt activo.",
+   "de": "Perfekt Passiv → Perfekt Aktiv.",
+   "en": "Perfekt passive → Perfekt active."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-uc4bfae3bd4f",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Relativsatz",
+  "sentence": "Ich habe einen Freund. Er wohnt in Wien.",
+  "hint": {
+   "de": "in einen Relativsatz",
+   "es": "a una oración de relativo",
+   "en": "into a relative clause"
+  },
+  "options": [
+   "Ich habe einen Freund, den in Wien wohnt.",
+   "Ich habe einen Freund, der in Wien wohnt.",
+   "Ich habe einen Freund, der wohnt in Wien."
+  ],
+  "answer": "Ich habe einen Freund, der in Wien wohnt.",
+  "explanation": {
+   "es": "Relativo en nominativo (sujeto) y verbo al final.",
+   "de": "Relativpronomen im Nominativ, Verb am Ende.",
+   "en": "Relative pronoun in the nominative, verb at the end."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-uc845fd9e0fa",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Relativsatz",
+  "sentence": "Das ist die Kollegin. Ich habe ihr das Buch geliehen.",
+  "hint": {
+   "de": "in einen Relativsatz",
+   "es": "a una oración de relativo",
+   "en": "into a relative clause"
+  },
+  "options": [
+   "Das ist die Kollegin, die ich das Buch geliehen habe.",
+   "Das ist die Kollegin, der ich habe das Buch geliehen.",
+   "Das ist die Kollegin, der ich das Buch geliehen habe."
+  ],
+  "answer": "Das ist die Kollegin, der ich das Buch geliehen habe.",
+  "explanation": {
+   "es": "„ihr“ es dativo femenino → relativo „der“.",
+   "de": "„ihr“ ist Dativ feminin → Relativpronomen „der“.",
+   "en": "„ihr“ is feminine dative → relative „der“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-uefbe0363a14",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Relativsatz",
+  "sentence": "Kennst du den Mann? Seine Frau ist Ärztin.",
+  "hint": {
+   "de": "in einen Relativsatz",
+   "es": "a una oración de relativo",
+   "en": "into a relative clause"
+  },
+  "options": [
+   "Kennst du den Mann, seine Frau Ärztin ist?",
+   "Kennst du den Mann, dessen Frau Ärztin ist?",
+   "Kennst du den Mann, deren Frau Ärztin ist?"
+  ],
+  "answer": "Kennst du den Mann, dessen Frau Ärztin ist?",
+  "explanation": {
+   "es": "Posesivo masculino → „dessen“.",
+   "de": "Possessiv maskulin → „dessen“.",
+   "en": "Masculine possessive → „dessen“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-u6e704c38a65",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Relativsatz",
+  "sentence": "Das ist das Projekt. Wir arbeiten seit Monaten daran.",
+  "hint": {
+   "de": "in einen Relativsatz",
+   "es": "a una oración de relativo",
+   "en": "into a relative clause"
+  },
+  "options": [
+   "Das ist das Projekt, an dem wir seit Monaten arbeiten.",
+   "Das ist das Projekt, an das wir seit Monaten arbeiten.",
+   "Das ist das Projekt, woran wir arbeiten seit Monaten."
+  ],
+  "answer": "Das ist das Projekt, an dem wir seit Monaten arbeiten.",
+  "explanation": {
+   "es": "„arbeiten an + dativo“ → „an dem“.",
+   "de": "„arbeiten an + Dativ“ → „an dem“.",
+   "en": "„arbeiten an + dative“ → „an dem“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-ua5da0a4d6a1",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Relativsatz",
+  "sentence": "Die Stadt ist wunderschön. Wir haben dort Urlaub gemacht.",
+  "hint": {
+   "de": "in einen Relativsatz",
+   "es": "a una oración de relativo",
+   "en": "into a relative clause"
+  },
+  "options": [
+   "Die Stadt, in der wir Urlaub gemacht haben, ist wunderschön.",
+   "Die Stadt, die wir Urlaub gemacht haben, ist wunderschön.",
+   "Die Stadt, wo wir haben Urlaub gemacht, ist wunderschön."
+  ],
+  "answer": "Die Stadt, in der wir Urlaub gemacht haben, ist wunderschön.",
+  "explanation": {
+   "es": "„dort“ → „in der“ (o „wo“) con verbo al final.",
+   "de": "„dort“ → „in der“ (oder „wo“), Verb am Ende.",
+   "en": "„dort“ → „in der“ (or „wo“), verb at the end."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-u68b98b84b87",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Relativsatz",
+  "sentence": "Die Studenten bestehen die Prüfung. Sie lernen regelmäßig.",
+  "hint": {
+   "de": "in einen Relativsatz",
+   "es": "a una oración de relativo",
+   "en": "into a relative clause"
+  },
+  "options": [
+   "Die Studenten, denen regelmäßig lernen, bestehen die Prüfung.",
+   "Die Studenten, die regelmäßig lernen, bestehen die Prüfung.",
+   "Die Studenten, die lernen regelmäßig, bestehen die Prüfung."
+  ],
+  "answer": "Die Studenten, die regelmäßig lernen, bestehen die Prüfung.",
+  "explanation": {
+   "es": "Plural nominativo → „die“.",
+   "de": "Plural Nominativ → „die“.",
+   "en": "Plural nominative → „die“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-u40b7a7b3e4a",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Infinitiv",
+  "sentence": "Ich habe vergessen, dass ich dich anrufen wollte.",
+  "hint": {
+   "de": "in einen Infinitivsatz mit „zu“",
+   "es": "a una construcción de infinitivo con „zu“",
+   "en": "into an infinitive clause with „zu“"
+  },
+  "options": [
+   "Ich habe vergessen, dich zu anrufen.",
+   "Ich habe vergessen, dich anzurufen.",
+   "Ich habe vergessen, anzurufen dich."
+  ],
+  "answer": "Ich habe vergessen, dich anzurufen.",
+  "explanation": {
+   "es": "Mismo sujeto → infinitivo con „zu“; en separables „zu“ va en medio.",
+   "de": "Gleiches Subjekt → Infinitiv mit „zu“; bei trennbaren Verben steht „zu“ in der Mitte.",
+   "en": "Same subject → infinitive with „zu“; separable verbs take „zu“ in the middle."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-u7a4f3e700cf",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Infinitiv",
+  "sentence": "Sie hofft, dass sie die Stelle bekommt.",
+  "hint": {
+   "de": "in einen Infinitivsatz mit „zu“",
+   "es": "a una construcción de infinitivo con „zu“",
+   "en": "into an infinitive clause with „zu“"
+  },
+  "options": [
+   "Sie hofft, die Stelle bekommen.",
+   "Sie hofft, die Stelle zu bekommen.",
+   "Sie hofft, zu bekommen die Stelle."
+  ],
+  "answer": "Sie hofft, die Stelle zu bekommen.",
+  "explanation": {
+   "es": "Mismo sujeto → „zu + infinitivo“ al final.",
+   "de": "Gleiches Subjekt → „zu + Infinitiv“ am Ende.",
+   "en": "Same subject → „zu + infinitive“ at the end."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-u3780edeb525",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Infinitiv",
+  "sentence": "Er spart Geld, damit er ein Auto kaufen kann.",
+  "hint": {
+   "de": "in einen Infinitivsatz mit „zu“",
+   "es": "a una construcción de infinitivo con „zu“",
+   "en": "into an infinitive clause with „zu“"
+  },
+  "options": [
+   "Er spart Geld, um ein Auto kaufen.",
+   "Er spart Geld, um ein Auto zu kaufen.",
+   "Er spart Geld, damit ein Auto zu kaufen."
+  ],
+  "answer": "Er spart Geld, um ein Auto zu kaufen.",
+  "explanation": {
+   "es": "Finalidad con mismo sujeto: „um … zu“.",
+   "de": "Ziel bei gleichem Subjekt: „um … zu“.",
+   "en": "Purpose with the same subject: „um … zu“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-udc63f63ee57",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Infinitiv",
+  "sentence": "Sie ging weg und sagte nichts.",
+  "hint": {
+   "de": "in einen Infinitivsatz mit „zu“",
+   "es": "a una construcción de infinitivo con „zu“",
+   "en": "into an infinitive clause with „zu“"
+  },
+  "options": [
+   "Sie ging weg, statt etwas zu sagen.",
+   "Sie ging weg, ohne etwas zu sagen.",
+   "Sie ging weg, ohne dass etwas zu sagen."
+  ],
+  "answer": "Sie ging weg, ohne etwas zu sagen.",
+  "explanation": {
+   "es": "„und … nichts“ → „ohne … zu“.",
+   "de": "„und … nichts“ → „ohne … zu“.",
+   "en": "„und … nichts“ → „ohne … zu“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-uc57928ce8bb",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Infinitiv",
+  "sentence": "Er sieht fern, anstatt dass er für die Prüfung lernt.",
+  "hint": {
+   "de": "in einen Infinitivsatz mit „zu“",
+   "es": "a una construcción de infinitivo con „zu“",
+   "en": "into an infinitive clause with „zu“"
+  },
+  "options": [
+   "Er sieht fern, um für die Prüfung zu lernen.",
+   "Er sieht fern, anstatt für die Prüfung zu lernen.",
+   "Er sieht fern, anstatt für die Prüfung lernen."
+  ],
+  "answer": "Er sieht fern, anstatt für die Prüfung zu lernen.",
+  "explanation": {
+   "es": "„anstatt dass“ con mismo sujeto → „anstatt … zu“.",
+   "de": "„anstatt dass“ bei gleichem Subjekt → „anstatt … zu“.",
+   "en": "„anstatt dass“ with the same subject → „anstatt … zu“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-u714e1a8aee4",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Passiversatz",
+  "sentence": "Das Problem kann leicht gelöst werden.",
+  "hint": {
+   "de": "in eine Passiv-Ersatzform",
+   "es": "a una forma que sustituye la pasiva",
+   "en": "into a passive alternative"
+  },
+  "options": [
+   "Das Problem ist leicht zu lösen.",
+   "Das Problem lässt leicht lösen.",
+   "Das Problem ist leicht gelöst."
+  ],
+  "answer": "Das Problem ist leicht zu lösen.",
+  "explanation": {
+   "es": "„kann … werden“ → „ist … zu + infinitivo“.",
+   "de": "„kann … werden“ → „ist … zu + Infinitiv“.",
+   "en": "„kann … werden“ → „ist … zu + infinitive“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-u3f94a104964",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Passiversatz",
+  "sentence": "Diese Uhr kann nicht repariert werden.",
+  "hint": {
+   "de": "in eine Passiv-Ersatzform",
+   "es": "a una forma que sustituye la pasiva",
+   "en": "into a passive alternative"
+  },
+  "options": [
+   "Diese Uhr lässt nicht reparieren.",
+   "Diese Uhr lässt sich nicht repariert.",
+   "Diese Uhr lässt sich nicht reparieren."
+  ],
+  "answer": "Diese Uhr lässt sich nicht reparieren.",
+  "explanation": {
+   "es": "„kann … werden“ → „lässt sich + infinitivo“.",
+   "de": "„kann … werden“ → „lässt sich + Infinitiv“.",
+   "en": "„kann … werden“ → „lässt sich + infinitive“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-ubcaa630341e",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Passiversatz",
+  "sentence": "Der Text kann gut verstanden werden.",
+  "hint": {
+   "de": "in eine Passiv-Ersatzform",
+   "es": "a una forma que sustituye la pasiva",
+   "en": "into a passive alternative"
+  },
+  "options": [
+   "Der Text ist gut verstehbar geworden.",
+   "Der Text versteht gut.",
+   "Der Text ist gut verständlich."
+  ],
+  "answer": "Der Text ist gut verständlich.",
+  "explanation": {
+   "es": "„kann … werden“ → adjetivo en „-lich/-bar“.",
+   "de": "„kann … werden“ → Adjektiv auf „-lich/-bar“.",
+   "en": "„kann … werden“ → adjective in „-lich/-bar“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-ud762856efdc",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Passiversatz",
+  "sentence": "Die Rechnung muss sofort bezahlt werden.",
+  "hint": {
+   "de": "in eine Passiv-Ersatzform",
+   "es": "a una forma que sustituye la pasiva",
+   "en": "into a passive alternative"
+  },
+  "options": [
+   "Die Rechnung ist sofort bezahlbar.",
+   "Die Rechnung ist sofort zu bezahlen.",
+   "Die Rechnung lässt sich sofort bezahlen."
+  ],
+  "answer": "Die Rechnung ist sofort zu bezahlen.",
+  "explanation": {
+   "es": "„muss … werden“ → „ist … zu“ (obligación).",
+   "de": "„muss … werden“ → „ist … zu“ (Pflicht).",
+   "en": "„muss … werden“ → „ist … zu“ (obligation)."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-u226c09f32aa",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Passiversatz",
+  "sentence": "Dieses Fenster kann man nicht öffnen.",
+  "hint": {
+   "de": "in eine Passiv-Ersatzform",
+   "es": "a una forma que sustituye la pasiva",
+   "en": "into a passive alternative"
+  },
+  "options": [
+   "Dieses Fenster lässt sich nicht öffnen.",
+   "Dieses Fenster ist nicht geöffnet.",
+   "Dieses Fenster öffnet man sich nicht."
+  ],
+  "answer": "Dieses Fenster lässt sich nicht öffnen.",
+  "explanation": {
+   "es": "Imposibilidad: „lässt sich nicht + infinitivo“.",
+   "de": "Unmöglichkeit: „lässt sich nicht + Infinitiv“.",
+   "en": "Impossibility: „lässt sich nicht + infinitive“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-ud8c9e46cb67",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Konjunktiv II",
+  "sentence": "Ich habe keine Zeit. Ich komme nicht mit.",
+  "hint": {
+   "de": "in einen irrealen Satz (Konjunktiv II)",
+   "es": "a una oración irreal (Konjunktiv II)",
+   "en": "into an unreal sentence (Konjunktiv II)"
+  },
+  "options": [
+   "Wenn ich Zeit hätte, würde ich mitkommen.",
+   "Wenn ich Zeit habe, komme ich mit.",
+   "Wenn ich Zeit hätte, wäre ich mitgekommen."
+  ],
+  "answer": "Wenn ich Zeit hätte, würde ich mitkommen.",
+  "explanation": {
+   "es": "Irreal en presente: „hätte … würde + infinitivo“.",
+   "de": "Irreal in der Gegenwart: „hätte … würde + Infinitiv“.",
+   "en": "Unreal present: „hätte … würde + infinitive“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-ue4c50a5ea0e",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Konjunktiv II",
+  "sentence": "Er hat den Bus verpasst. Er ist zu spät gekommen.",
+  "hint": {
+   "de": "in einen irrealen Satz (Konjunktiv II)",
+   "es": "a una oración irreal (Konjunktiv II)",
+   "en": "into an unreal sentence (Konjunktiv II)"
+  },
+  "options": [
+   "Wenn er den Bus nicht verpassen würde, käme er nicht zu spät gewesen.",
+   "Wenn er den Bus nicht verpasst hätte, wäre er nicht zu spät gekommen.",
+   "Wenn er den Bus nicht verpasst hat, kommt er nicht zu spät."
+  ],
+  "answer": "Wenn er den Bus nicht verpasst hätte, wäre er nicht zu spät gekommen.",
+  "explanation": {
+   "es": "Irreal en pasado: „hätte/wäre + participio“.",
+   "de": "Irreal in der Vergangenheit: „hätte/wäre + Partizip II“.",
+   "en": "Unreal past: „hätte/wäre + participle“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-uc106db2c410",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Konjunktiv II",
+  "sentence": "Ich bin nicht reich. Ich kann mir kein Haus kaufen.",
+  "hint": {
+   "de": "in einen irrealen Satz (Konjunktiv II)",
+   "es": "a una oración irreal (Konjunktiv II)",
+   "en": "into an unreal sentence (Konjunktiv II)"
+  },
+  "options": [
+   "Wenn ich reich würde, könnte ich mir kein Haus kaufen.",
+   "Wenn ich reich wäre, könnte ich mir ein Haus kaufen.",
+   "Wenn ich reich bin, kann ich mir ein Haus kaufen."
+  ],
+  "answer": "Wenn ich reich wäre, könnte ich mir ein Haus kaufen.",
+  "explanation": {
+   "es": "Negación del hecho real → afirmación irreal.",
+   "de": "Die Verneinung der Realität wird im irrealen Satz positiv.",
+   "en": "The negated fact becomes positive in the unreal clause."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-ud1fae1a0365",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Konjunktiv II",
+  "sentence": "Es regnet. Wir können nicht grillen.",
+  "hint": {
+   "de": "in einen irrealen Satz (Konjunktiv II)",
+   "es": "a una oración irreal (Konjunktiv II)",
+   "en": "into an unreal sentence (Konjunktiv II)"
+  },
+  "options": [
+   "Wenn es nicht regnet, konnten wir grillen.",
+   "Wenn es nicht regnen würde, könnten wir grillen.",
+   "Wenn es regnen würde, könnten wir grillen."
+  ],
+  "answer": "Wenn es nicht regnen würde, könnten wir grillen.",
+  "explanation": {
+   "es": "Hecho positivo → condición irreal negada.",
+   "de": "Positive Realität → verneinte irreale Bedingung.",
+   "en": "A positive fact → negated unreal condition."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-u34b4302d683",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Konnektoren",
+  "sentence": "Es war kalt. Trotzdem gingen wir spazieren. (obwohl)",
+  "hint": {
+   "de": "mit dem angegebenen Konnektor",
+   "es": "con el conector indicado",
+   "en": "with the given connector"
+  },
+  "options": [
+   "Obwohl es kalt war, wir gingen spazieren.",
+   "Obwohl es kalt war, gingen wir spazieren.",
+   "Obwohl es war kalt, gingen wir spazieren."
+  ],
+  "answer": "Obwohl es kalt war, gingen wir spazieren.",
+  "explanation": {
+   "es": "„obwohl“ lleva el verbo al final; después viene verbo + sujeto.",
+   "de": "„obwohl“: Verb am Ende, danach Verb vor Subjekt.",
+   "en": "„obwohl“: verb at the end, then verb before subject."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-u1b955b455d0",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Konnektoren",
+  "sentence": "Er war krank. Deshalb blieb er zu Hause. (weil)",
+  "hint": {
+   "de": "mit dem angegebenen Konnektor",
+   "es": "con el conector indicado",
+   "en": "with the given connector"
+  },
+  "options": [
+   "Er blieb zu Hause, weil er krank war.",
+   "Er blieb zu Hause, weil er war krank.",
+   "Weil er blieb zu Hause, war er krank."
+  ],
+  "answer": "Er blieb zu Hause, weil er krank war.",
+  "explanation": {
+   "es": "„weil“ introduce la causa con verbo al final.",
+   "de": "„weil“ nennt den Grund, Verb am Ende.",
+   "en": "„weil“ gives the reason, verb at the end."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-u95ce52bf253",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Konnektoren",
+  "sentence": "Sie hat viel gelernt. Sie hat die Prüfung nicht bestanden. (trotz)",
+  "hint": {
+   "de": "mit dem angegebenen Konnektor",
+   "es": "con el conector indicado",
+   "en": "with the given connector"
+  },
+  "options": [
+   "Trotz ihrem vielen Lernen bestand sie die Prüfung.",
+   "Trotz ihres vielen Lernens hat sie die Prüfung nicht bestanden.",
+   "Trotz sie viel gelernt hat, hat sie die Prüfung nicht bestanden."
+  ],
+  "answer": "Trotz ihres vielen Lernens hat sie die Prüfung nicht bestanden.",
+  "explanation": {
+   "es": "„trotz“ es preposición con genitivo, no conjunción.",
+   "de": "„trotz“ ist eine Präposition mit Genitiv, keine Konjunktion.",
+   "en": "„trotz“ is a preposition with genitive, not a conjunction."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-u96ed209b436",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Konnektoren",
+  "sentence": "Er hat nicht nur Deutsch gelernt. Er hat auch Französisch gelernt. (sowohl … als auch)",
+  "hint": {
+   "de": "mit dem angegebenen Konnektor",
+   "es": "con el conector indicado",
+   "en": "with the given connector"
+  },
+  "options": [
+   "Er hat sowohl Deutsch als auch Französisch gelernt.",
+   "Er hat weder Deutsch noch Französisch gelernt.",
+   "Er hat sowohl Deutsch auch Französisch gelernt."
+  ],
+  "answer": "Er hat sowohl Deutsch als auch Französisch gelernt.",
+  "explanation": {
+   "es": "„sowohl … als auch“ = tanto … como.",
+   "de": "„sowohl … als auch“: beides.",
+   "en": "„sowohl … als auch“: both … and."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-ua7ec40f2c32",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Konnektoren",
+  "sentence": "Du musst dich beeilen. Sonst verpasst du den Zug. (wenn … nicht)",
+  "hint": {
+   "de": "mit dem angegebenen Konnektor",
+   "es": "con el conector indicado",
+   "en": "with the given connector"
+  },
+  "options": [
+   "Wenn du dich nicht beeilst, verpasst du den Zug.",
+   "Wenn du dich beeilst, verpasst du den Zug.",
+   "Wenn du nicht dich beeilst, du verpasst den Zug."
+  ],
+  "answer": "Wenn du dich nicht beeilst, verpasst du den Zug.",
+  "explanation": {
+   "es": "„sonst“ = si no: „wenn … nicht“.",
+   "de": "„sonst“ bedeutet „wenn … nicht“.",
+   "en": "„sonst“ means „wenn … nicht“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-u5734b0637d9",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Konnektoren",
+  "sentence": "Zuerst aß er. Danach ging er schlafen. (nachdem)",
+  "hint": {
+   "de": "mit dem angegebenen Konnektor",
+   "es": "con el conector indicado",
+   "en": "with the given connector"
+  },
+  "options": [
+   "Nachdem er gegessen hatte, ging er schlafen.",
+   "Nachdem er gegessen hat, ging er schlafen gegangen.",
+   "Nachdem er aß, ging er schlafen."
+  ],
+  "answer": "Nachdem er gegessen hatte, ging er schlafen.",
+  "explanation": {
+   "es": "„nachdem“ + Plusquamperfekt si la oración principal está en pasado.",
+   "de": "„nachdem“ + Plusquamperfekt, wenn der Hauptsatz in der Vergangenheit steht.",
+   "en": "„nachdem“ + past perfect when the main clause is in the past."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-u5d10c8e849b",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Konnektoren",
+  "sentence": "Er hatte Zeit. Gleichzeitig hatte er kein Geld. (zwar … aber)",
+  "hint": {
+   "de": "mit dem angegebenen Konnektor",
+   "es": "con el conector indicado",
+   "en": "with the given connector"
+  },
+  "options": [
+   "Zwar er hatte Zeit, aber kein Geld.",
+   "Er hatte zwar Zeit, sondern kein Geld.",
+   "Er hatte zwar Zeit, aber kein Geld."
+  ],
+  "answer": "Er hatte zwar Zeit, aber kein Geld.",
+  "explanation": {
+   "es": "„zwar … aber“ = es cierto que … pero.",
+   "de": "„zwar … aber“: Einräumung und Gegensatz.",
+   "en": "„zwar … aber“: concession and contrast."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-u50bd7305e19",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Konnektoren",
+  "sentence": "Du übst mehr. Du sprichst dadurch besser. (je … desto)",
+  "hint": {
+   "de": "mit dem angegebenen Konnektor",
+   "es": "con el conector indicado",
+   "en": "with the given connector"
+  },
+  "options": [
+   "Je mehr du übst, desto besser du sprichst.",
+   "Je mehr übst du, desto besser sprichst du.",
+   "Je mehr du übst, desto besser sprichst du."
+  ],
+  "answer": "Je mehr du übst, desto besser sprichst du.",
+  "explanation": {
+   "es": "„je“ + verbo al final; „desto“ + verbo + sujeto.",
+   "de": "„je“: Verb am Ende; „desto“: Verb vor Subjekt.",
+   "en": "„je“: verb at the end; „desto“: verb before subject."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-u58c91a200fd",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Nominalstil",
+  "sentence": "Weil es stark regnete, fiel das Konzert aus.",
+  "hint": {
+   "de": "in den Nominalstil",
+   "es": "a estilo nominal",
+   "en": "into nominal style"
+  },
+  "options": [
+   "Wegen es stark regnete, fiel das Konzert aus.",
+   "Wegen dem starken Regnen fiel das Konzert aus.",
+   "Wegen des starken Regens fiel das Konzert aus."
+  ],
+  "answer": "Wegen des starken Regens fiel das Konzert aus.",
+  "explanation": {
+   "es": "„weil“ → „wegen + genitivo“ con un sustantivo.",
+   "de": "„weil“ → „wegen + Genitiv“ mit Nomen.",
+   "en": "„weil“ → „wegen + genitive“ with a noun."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-ucb73bed5a19",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Nominalstil",
+  "sentence": "Nachdem er angekommen war, rief er seine Mutter an.",
+  "hint": {
+   "de": "in den Nominalstil",
+   "es": "a estilo nominal",
+   "en": "into nominal style"
+  },
+  "options": [
+   "Nachdem seiner Ankunft rief er seine Mutter an.",
+   "Nach seinem Ankommen war, rief er seine Mutter an.",
+   "Nach seiner Ankunft rief er seine Mutter an."
+  ],
+  "answer": "Nach seiner Ankunft rief er seine Mutter an.",
+  "explanation": {
+   "es": "„nachdem“ → „nach + dativo“; „ankommen“ → „die Ankunft“.",
+   "de": "„nachdem“ → „nach + Dativ“; „ankommen“ → „die Ankunft“.",
+   "en": "„nachdem“ → „nach + dative“; „ankommen“ → „die Ankunft“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-ua564c5383cf",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Nominalstil",
+  "sentence": "Während wir renovierten, wohnten wir bei Freunden.",
+  "hint": {
+   "de": "in den Nominalstil",
+   "es": "a estilo nominal",
+   "en": "into nominal style"
+  },
+  "options": [
+   "Während unserer renoviert wohnten wir bei Freunden.",
+   "Während der Renovierung wohnten wir bei Freunden.",
+   "Während dem Renovieren wohnten wir bei Freunde."
+  ],
+  "answer": "Während der Renovierung wohnten wir bei Freunden.",
+  "explanation": {
+   "es": "„während“ + genitivo con el sustantivo „die Renovierung“.",
+   "de": "„während“ + Genitiv mit dem Nomen „die Renovierung“.",
+   "en": "„während“ + genitive with the noun „die Renovierung“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-u31fbfa6b9ec",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Nominalstil",
+  "sentence": "Obwohl sie sich bemühte, fand sie keine Wohnung.",
+  "hint": {
+   "de": "in den Nominalstil",
+   "es": "a estilo nominal",
+   "en": "into nominal style"
+  },
+  "options": [
+   "Trotz sie sich bemühte, fand sie keine Wohnung.",
+   "Obwohl ihrer Bemühungen fand sie keine Wohnung.",
+   "Trotz ihrer Bemühungen fand sie keine Wohnung."
+  ],
+  "answer": "Trotz ihrer Bemühungen fand sie keine Wohnung.",
+  "explanation": {
+   "es": "„obwohl“ → „trotz + genitivo“.",
+   "de": "„obwohl“ → „trotz + Genitiv“.",
+   "en": "„obwohl“ → „trotz + genitive“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-uf7959f8d70e",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Nominalstil",
+  "sentence": "Bevor man abreist, muss man das Zimmer räumen.",
+  "hint": {
+   "de": "in den Nominalstil",
+   "es": "a estilo nominal",
+   "en": "into nominal style"
+  },
+  "options": [
+   "Bevor der Abreise muss man das Zimmer räumen.",
+   "Vor dem Abreisen ist, muss man das Zimmer räumen.",
+   "Vor der Abreise muss man das Zimmer räumen."
+  ],
+  "answer": "Vor der Abreise muss man das Zimmer räumen.",
+  "explanation": {
+   "es": "„bevor“ → „vor + dativo“.",
+   "de": "„bevor“ → „vor + Dativ“.",
+   "en": "„bevor“ → „vor + dative“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-ua7f59b8cf78",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Nominalstil",
+  "sentence": "Wenn es Probleme gibt, rufen Sie uns an.",
+  "hint": {
+   "de": "in den Nominalstil",
+   "es": "a estilo nominal",
+   "en": "into nominal style"
+  },
+  "options": [
+   "Bei Problemen rufen Sie uns an.",
+   "Mit Problemen rufen Sie uns an.",
+   "Wenn Problemen rufen Sie uns an."
+  ],
+  "answer": "Bei Problemen rufen Sie uns an.",
+  "explanation": {
+   "es": "„wenn“ (condición) → „bei + dativo“.",
+   "de": "„wenn“ (Bedingung) → „bei + Dativ“.",
+   "en": "„wenn“ (condition) → „bei + dative“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-uddaeeb7b946",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Nominalstil",
+  "sentence": "Damit die Umwelt geschützt wird, sollten wir weniger fliegen.",
+  "hint": {
+   "de": "in den Nominalstil",
+   "es": "a estilo nominal",
+   "en": "into nominal style"
+  },
+  "options": [
+   "Zum Schützen die Umwelt sollten wir weniger fliegen.",
+   "Für Schutz von Umwelt wird sollten wir weniger fliegen.",
+   "Zum Schutz der Umwelt sollten wir weniger fliegen."
+  ],
+  "answer": "Zum Schutz der Umwelt sollten wir weniger fliegen.",
+  "explanation": {
+   "es": "Finalidad → „zu + dativo“ („zum Schutz“).",
+   "de": "Ziel → „zu + Dativ“ („zum Schutz“).",
+   "en": "Purpose → „zu + dative“ („zum Schutz“)."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-ubcf0a7793ee",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Relativsatz",
+  "sentence": "Der Zug kommt aus Hamburg. Wir warten auf ihn.",
+  "hint": {
+   "de": "in einen Relativsatz",
+   "es": "a una oración de relativo",
+   "en": "into a relative clause"
+  },
+  "options": [
+   "Der Zug, auf dem wir warten, kommt aus Hamburg.",
+   "Der Zug, auf den wir warten, kommt aus Hamburg.",
+   "Der Zug, worauf wir warten auf, kommt aus Hamburg."
+  ],
+  "answer": "Der Zug, auf den wir warten, kommt aus Hamburg.",
+  "explanation": {
+   "es": "„warten auf + acusativo“ → „auf den“.",
+   "de": "„warten auf + Akkusativ“ → „auf den“.",
+   "en": "„warten auf + accusative“ → „auf den“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-uc995f16baad",
+  "level": "B2",
+  "kind": "transform",
+  "topic": "Passiv",
+  "sentence": "Man hat die Brücke 1890 gebaut.",
+  "hint": {
+   "de": "ins Passiv",
+   "es": "a la voz pasiva",
+   "en": "into the passive"
+  },
+  "options": [
+   "Die Brücke wird 1890 gebaut.",
+   "Die Brücke wurde 1890 gebaut.",
+   "Die Brücke hat 1890 gebaut."
+  ],
+  "answer": "Die Brücke wurde 1890 gebaut.",
+  "explanation": {
+   "es": "Para hechos históricos se prefiere el Präteritum pasivo.",
+   "de": "Bei historischen Fakten nimmt man meist das Präteritum Passiv.",
+   "en": "Historical facts usually take the Präteritum passive."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
   "id": "b2-r0c05903eb21",
   "level": "B2",
   "kind": "reading",

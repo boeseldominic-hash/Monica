@@ -25162,6 +25162,2790 @@
   ]
  },
  {
+  "id": "c1-u8ef59fa479b",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Nominalstil",
+  "sentence": "Nachdem das Gesetz verabschiedet worden war, protestierten viele Bürger.",
+  "hint": {
+   "de": "in den Nominalstil",
+   "es": "a estilo nominal",
+   "en": "into nominal style"
+  },
+  "options": [
+   "Nach der Verabschiedung des Gesetzes protestierten viele Bürger.",
+   "Nach dem Verabschieden von dem Gesetz worden war, protestierten viele Bürger.",
+   "Nachdem der Verabschiedung des Gesetzes protestierten viele Bürger."
+  ],
+  "answer": "Nach der Verabschiedung des Gesetzes protestierten viele Bürger.",
+  "explanation": {
+   "es": "El objeto del verbo pasa a genitivo: „die Verabschiedung des Gesetzes“.",
+   "de": "Das Objekt wird zum Genitivattribut: „die Verabschiedung des Gesetzes“.",
+   "en": "The object becomes a genitive: „die Verabschiedung des Gesetzes“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-u2ead72023fc",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Nominalstil",
+  "sentence": "Weil die Preise gestiegen sind, kaufen die Kunden weniger.",
+  "hint": {
+   "de": "in den Nominalstil",
+   "es": "a estilo nominal",
+   "en": "into nominal style"
+  },
+  "options": [
+   "Aufgrund den gestiegenen Preisen kaufen die Kunden weniger.",
+   "Aufgrund die Preise gestiegen sind, kaufen die Kunden weniger.",
+   "Aufgrund der gestiegenen Preise kaufen die Kunden weniger."
+  ],
+  "answer": "Aufgrund der gestiegenen Preise kaufen die Kunden weniger.",
+  "explanation": {
+   "es": "„aufgrund“ + genitivo; el verbo se vuelve participio-adjetivo.",
+   "de": "„aufgrund“ + Genitiv; das Verb wird zum Partizipialadjektiv.",
+   "en": "„aufgrund“ + genitive; the verb becomes a participle adjective."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-u1e42f9235b9",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Nominalstil",
+  "sentence": "Wenn man die Regeln nicht beachtet, droht eine Strafe.",
+  "hint": {
+   "de": "in den Nominalstil",
+   "es": "a estilo nominal",
+   "en": "into nominal style"
+  },
+  "options": [
+   "Bei Nichtbeachten von Regeln wird droht eine Strafe.",
+   "Ohne Beachtung den Regeln droht eine Strafe.",
+   "Bei Nichtbeachtung der Regeln droht eine Strafe."
+  ],
+  "answer": "Bei Nichtbeachtung der Regeln droht eine Strafe.",
+  "explanation": {
+   "es": "Condición negativa → „bei Nicht-…ung + genitivo“.",
+   "de": "Negative Bedingung → „bei Nicht…ung + Genitiv“.",
+   "en": "Negative condition → „bei Nicht…ung + genitive“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-u50429738d83",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Nominalstil",
+  "sentence": "Um die Qualität zu verbessern, wurden neue Maschinen gekauft.",
+  "hint": {
+   "de": "in den Nominalstil",
+   "es": "a estilo nominal",
+   "en": "into nominal style"
+  },
+  "options": [
+   "Um Verbesserung der Qualität wurden neue Maschinen gekauft.",
+   "Zur Verbesserung der Qualität wurden neue Maschinen gekauft.",
+   "Zur Verbessern der Qualität wurden neue Maschinen gekauft."
+  ],
+  "answer": "Zur Verbesserung der Qualität wurden neue Maschinen gekauft.",
+  "explanation": {
+   "es": "Finalidad → „zur + sustantivo en -ung“.",
+   "de": "Ziel → „zur + Nomen auf -ung“.",
+   "en": "Purpose → „zur + -ung noun“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-ue6b58d24078",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Nominalstil",
+  "sentence": "Während die Konferenz stattfand, war das Hotel ausgebucht.",
+  "hint": {
+   "de": "in den Nominalstil",
+   "es": "a estilo nominal",
+   "en": "into nominal style"
+  },
+  "options": [
+   "Bei dem Stattfinden der Konferenz war ausgebucht das Hotel.",
+   "Während die Konferenz war das Hotel ausgebucht.",
+   "Während der Konferenz war das Hotel ausgebucht."
+  ],
+  "answer": "Während der Konferenz war das Hotel ausgebucht.",
+  "explanation": {
+   "es": "„stattfinden“ desaparece; „während + genitivo“.",
+   "de": "„stattfinden“ fällt weg; „während + Genitiv“.",
+   "en": "„stattfinden“ drops; „während + genitive“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-uc12a3dbf1c2",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Nominalstil",
+  "sentence": "Obwohl die Experten warnten, wurde das Projekt fortgesetzt.",
+  "hint": {
+   "de": "in den Nominalstil",
+   "es": "a estilo nominal",
+   "en": "into nominal style"
+  },
+  "options": [
+   "Trotz die Experten warnten, wurde das Projekt fortgesetzt.",
+   "Obwohl der Warnung der Experten wurde das Projekt fortgesetzt.",
+   "Trotz der Warnungen der Experten wurde das Projekt fortgesetzt."
+  ],
+  "answer": "Trotz der Warnungen der Experten wurde das Projekt fortgesetzt.",
+  "explanation": {
+   "es": "El sujeto del verbo pasa a genitivo tras el sustantivo.",
+   "de": "Das Subjekt wird zum Genitivattribut nach dem Nomen.",
+   "en": "The subject becomes a genitive after the noun."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-u9aee3d36cbb",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Nominalstil",
+  "sentence": "Sobald die Unterlagen eingegangen sind, prüfen wir Ihren Antrag.",
+  "hint": {
+   "de": "in den Nominalstil",
+   "es": "a estilo nominal",
+   "en": "into nominal style"
+  },
+  "options": [
+   "Seit dem Eingang die Unterlagen prüfen wir Ihren Antrag.",
+   "Nach Eingehen von Unterlagen sind prüfen wir Ihren Antrag.",
+   "Nach Eingang der Unterlagen prüfen wir Ihren Antrag."
+  ],
+  "answer": "Nach Eingang der Unterlagen prüfen wir Ihren Antrag.",
+  "explanation": {
+   "es": "„eingehen“ → „der Eingang“; en estilo administrativo sin artículo.",
+   "de": "„eingehen“ → „der Eingang“; im Amtsdeutsch oft ohne Artikel.",
+   "en": "„eingehen“ → „der Eingang“; officialese often drops the article."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-ue5a549a3568",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Nominalstil",
+  "sentence": "Dadurch, dass man regelmäßig Sport treibt, senkt man das Risiko.",
+  "hint": {
+   "de": "in den Nominalstil",
+   "es": "a estilo nominal",
+   "en": "into nominal style"
+  },
+  "options": [
+   "Dadurch regelmäßigem Sport senkt man das Risiko.",
+   "Durch regelmäßiges Sport treiben senkt man das Risiko.",
+   "Durch regelmäßigen Sport senkt man das Risiko."
+  ],
+  "answer": "Durch regelmäßigen Sport senkt man das Risiko.",
+  "explanation": {
+   "es": "„dadurch, dass“ (modo) → „durch + acusativo“.",
+   "de": "„dadurch, dass“ (Mittel) → „durch + Akkusativ“.",
+   "en": "„dadurch, dass“ (means) → „durch + accusative“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-ua6211d092d1",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Verbalstil",
+  "sentence": "Nach Abschluss des Studiums zog sie nach Berlin.",
+  "hint": {
+   "de": "in einen Nebensatz (Verbalstil)",
+   "es": "a una oración subordinada (estilo verbal)",
+   "en": "into a clause (verbal style)"
+  },
+  "options": [
+   "Nach sie das Studium abgeschlossen hatte, zog sie nach Berlin.",
+   "Nachdem sie das Studium abschloss hatte, zog sie nach Berlin.",
+   "Nachdem sie das Studium abgeschlossen hatte, zog sie nach Berlin."
+  ],
+  "answer": "Nachdem sie das Studium abgeschlossen hatte, zog sie nach Berlin.",
+  "explanation": {
+   "es": "„nach + sustantivo“ → „nachdem“ + Plusquamperfekt.",
+   "de": "„nach + Nomen“ → „nachdem“ + Plusquamperfekt.",
+   "en": "„nach + noun“ → „nachdem“ + past perfect."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-u7b7866c2e32",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Verbalstil",
+  "sentence": "Wegen der Erkrankung des Dirigenten fiel das Konzert aus.",
+  "hint": {
+   "de": "in einen Nebensatz (Verbalstil)",
+   "es": "a una oración subordinada (estilo verbal)",
+   "en": "into a clause (verbal style)"
+  },
+  "options": [
+   "Weil der Dirigent erkrankt war, fiel das Konzert aus.",
+   "Weil des Dirigenten erkrankt war, fiel das Konzert aus.",
+   "Weil der Dirigent war erkrankt, fiel das Konzert aus."
+  ],
+  "answer": "Weil der Dirigent erkrankt war, fiel das Konzert aus.",
+  "explanation": {
+   "es": "El genitivo pasa a sujeto de la subordinada.",
+   "de": "Das Genitivattribut wird Subjekt im Nebensatz.",
+   "en": "The genitive becomes the subject of the clause."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-udc23a3dcdfd",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Verbalstil",
+  "sentence": "Bei Glätte ist die Straße gesperrt.",
+  "hint": {
+   "de": "in einen Nebensatz (Verbalstil)",
+   "es": "a una oración subordinada (estilo verbal)",
+   "en": "into a clause (verbal style)"
+  },
+  "options": [
+   "Weil es glatt war, ist die Straße gesperrt worden.",
+   "Wenn Glätte, ist die Straße gesperrt.",
+   "Wenn es glatt ist, ist die Straße gesperrt."
+  ],
+  "answer": "Wenn es glatt ist, ist die Straße gesperrt.",
+  "explanation": {
+   "es": "„bei“ condicional → „wenn“.",
+   "de": "Konditionales „bei“ → „wenn“.",
+   "en": "Conditional „bei“ → „wenn“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-ud6efae9ac41",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Verbalstil",
+  "sentence": "Trotz intensiver Suche fand man den Schlüssel nicht.",
+  "hint": {
+   "de": "in einen Nebensatz (Verbalstil)",
+   "es": "a una oración subordinada (estilo verbal)",
+   "en": "into a clause (verbal style)"
+  },
+  "options": [
+   "Obwohl man intensiv suchte, fand man den Schlüssel nicht.",
+   "Obwohl man intensiver Suche, fand man den Schlüssel nicht.",
+   "Trotzdem man intensiv suchte, fand man den Schlüssel."
+  ],
+  "answer": "Obwohl man intensiv suchte, fand man den Schlüssel nicht.",
+  "explanation": {
+   "es": "„trotz“ → „obwohl“; el adjetivo pasa a adverbio.",
+   "de": "„trotz“ → „obwohl“; das Adjektiv wird zum Adverb.",
+   "en": "„trotz“ → „obwohl“; the adjective becomes an adverb."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-u64482fbe6b5",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Verbalstil",
+  "sentence": "Zur Vermeidung von Missverständnissen schicke ich Ihnen eine Zusammenfassung.",
+  "hint": {
+   "de": "in einen Nebensatz (Verbalstil)",
+   "es": "a una oración subordinada (estilo verbal)",
+   "en": "into a clause (verbal style)"
+  },
+  "options": [
+   "Um Missverständnisse gibt, schicke ich Ihnen eine Zusammenfassung.",
+   "Damit Missverständnisse vermeiden, schicke ich Ihnen eine Zusammenfassung.",
+   "Damit es keine Missverständnisse gibt, schicke ich Ihnen eine Zusammenfassung."
+  ],
+  "answer": "Damit es keine Missverständnisse gibt, schicke ich Ihnen eine Zusammenfassung.",
+  "explanation": {
+   "es": "„zur + sustantivo“ → „damit“ con verbo conjugado.",
+   "de": "„zur + Nomen“ → „damit“ mit konjugiertem Verb.",
+   "en": "„zur + noun“ → „damit“ with a conjugated verb."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-uad16190b250",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Partizipialattribut",
+  "sentence": "Die Kinder, die im Garten spielen, sind laut.",
+  "hint": {
+   "de": "in ein Partizipialattribut",
+   "es": "a un atributo con participio",
+   "en": "into a participle attribute"
+  },
+  "options": [
+   "Die im Garten spielenden Kinder sind laut.",
+   "Die spielenden im Garten Kinder sind laut.",
+   "Die im Garten gespielten Kinder sind laut."
+  ],
+  "answer": "Die im Garten spielenden Kinder sind laut.",
+  "explanation": {
+   "es": "Acción activa simultánea → Partizip I („spielend“).",
+   "de": "Aktive, gleichzeitige Handlung → Partizip I („spielend“).",
+   "en": "Active, simultaneous action → Partizip I („spielend“)."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-ucbab2328456",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Partizipialattribut",
+  "sentence": "Das Auto, das gestern repariert wurde, fährt wieder.",
+  "hint": {
+   "de": "in ein Partizipialattribut",
+   "es": "a un atributo con participio",
+   "en": "into a participle attribute"
+  },
+  "options": [
+   "Das gestern reparierende Auto fährt wieder.",
+   "Das reparierte gestern Auto fährt wieder.",
+   "Das gestern reparierte Auto fährt wieder."
+  ],
+  "answer": "Das gestern reparierte Auto fährt wieder.",
+  "explanation": {
+   "es": "Acción pasiva terminada → Partizip II („repariert“).",
+   "de": "Passive, abgeschlossene Handlung → Partizip II („repariert“).",
+   "en": "Passive, completed action → Partizip II („repariert“)."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-u6c44a08829c",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Partizipialattribut",
+  "sentence": "Die Preise, die ständig steigen, belasten die Familien.",
+  "hint": {
+   "de": "in ein Partizipialattribut",
+   "es": "a un atributo con participio",
+   "en": "into a participle attribute"
+  },
+  "options": [
+   "Die steigende ständig Preise belasten die Familien.",
+   "Die ständig gestiegenen Preise belasten die Familien.",
+   "Die ständig steigenden Preise belasten die Familien."
+  ],
+  "answer": "Die ständig steigenden Preise belasten die Familien.",
+  "explanation": {
+   "es": "„ständig“ indica proceso en curso → Partizip I.",
+   "de": "„ständig“ zeigt einen laufenden Vorgang → Partizip I.",
+   "en": "„ständig“ shows an ongoing process → Partizip I."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-u9b6a8100de4",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Partizipialattribut",
+  "sentence": "Der Bericht, der von der Kommission veröffentlicht wurde, sorgt für Kritik.",
+  "hint": {
+   "de": "in ein Partizipialattribut",
+   "es": "a un atributo con participio",
+   "en": "into a participle attribute"
+  },
+  "options": [
+   "Der veröffentlichte von der Kommission Bericht sorgt für Kritik.",
+   "Der von der Kommission veröffentlichende Bericht sorgt für Kritik.",
+   "Der von der Kommission veröffentlichte Bericht sorgt für Kritik."
+  ],
+  "answer": "Der von der Kommission veröffentlichte Bericht sorgt für Kritik.",
+  "explanation": {
+   "es": "Pasivo → Partizip II; los complementos van delante del participio.",
+   "de": "Passiv → Partizip II; Ergänzungen stehen vor dem Partizip.",
+   "en": "Passive → Partizip II; complements go before the participle."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-u68d4c2b9db9",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Partizipialattribut",
+  "sentence": "Die Gäste, die verspätet angekommen waren, bekamen kein Essen mehr.",
+  "hint": {
+   "de": "in ein Partizipialattribut",
+   "es": "a un atributo con participio",
+   "en": "into a participle attribute"
+  },
+  "options": [
+   "Die angekommen verspäteten Gäste bekamen kein Essen mehr.",
+   "Die verspätet angekommenen Gäste bekamen kein Essen mehr.",
+   "Die verspätet ankommenden Gäste bekamen kein Essen mehr gekommen."
+  ],
+  "answer": "Die verspätet angekommenen Gäste bekamen kein Essen mehr.",
+  "explanation": {
+   "es": "Verbo con „sein“ y acción terminada → Partizip II activo.",
+   "de": "Verb mit „sein“, abgeschlossen → Partizip II mit aktiver Bedeutung.",
+   "en": "„sein“-verb, completed → Partizip II with active meaning."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-u97e40fe162c",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Partizipialattribut",
+  "sentence": "Das Problem, das gelöst werden muss, ist komplex.",
+  "hint": {
+   "de": "in ein Partizipialattribut",
+   "es": "a un atributo con participio",
+   "en": "into a participle attribute"
+  },
+  "options": [
+   "Das gelöste Problem ist komplex.",
+   "Das zu gelöste Problem ist komplex.",
+   "Das zu lösende Problem ist komplex."
+  ],
+  "answer": "Das zu lösende Problem ist komplex.",
+  "explanation": {
+   "es": "Necesidad pasiva → „zu + Partizip I“ („das zu lösende Problem“).",
+   "de": "Notwendigkeit → Gerundivum „zu + Partizip I“.",
+   "en": "Necessity → gerundive „zu + Partizip I“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-uda2e9c8d518",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Relativsatz",
+  "sentence": "Die neu eröffnete Bibliothek ist sehr beliebt.",
+  "hint": {
+   "de": "in einen Relativsatz",
+   "es": "a una oración de relativo",
+   "en": "into a relative clause"
+  },
+  "options": [
+   "Die Bibliothek, welche neu eröffnete, ist sehr beliebt.",
+   "Die Bibliothek, die neu eröffnet wurde, ist sehr beliebt.",
+   "Die Bibliothek, die neu eröffnet, ist sehr beliebt."
+  ],
+  "answer": "Die Bibliothek, die neu eröffnet wurde, ist sehr beliebt.",
+  "explanation": {
+   "es": "Partizip II → relativo pasivo.",
+   "de": "Partizip II → passiver Relativsatz.",
+   "en": "Partizip II → passive relative clause."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-ufc544db422e",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Relativsatz",
+  "sentence": "Die seit Jahren leer stehende Fabrik wird abgerissen.",
+  "hint": {
+   "de": "in einen Relativsatz",
+   "es": "a una oración de relativo",
+   "en": "into a relative clause"
+  },
+  "options": [
+   "Die Fabrik, die seit Jahren leer gestanden wird, wird abgerissen.",
+   "Die Fabrik, deren seit Jahren leer steht, wird abgerissen.",
+   "Die Fabrik, die seit Jahren leer steht, wird abgerissen."
+  ],
+  "answer": "Die Fabrik, die seit Jahren leer steht, wird abgerissen.",
+  "explanation": {
+   "es": "Partizip I → relativo activo en presente.",
+   "de": "Partizip I → aktiver Relativsatz im Präsens.",
+   "en": "Partizip I → active relative clause in the present."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-ufe76cd6c09b",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Relativsatz",
+  "sentence": "Das ist ein Thema. Über dieses Thema wird viel gestritten.",
+  "hint": {
+   "de": "in einen Relativsatz",
+   "es": "a una oración de relativo",
+   "en": "into a relative clause"
+  },
+  "options": [
+   "Das ist ein Thema, worüber viel gestritten wird.",
+   "Das ist ein Thema, über das viel gestritten.",
+   "Das ist ein Thema, darüber viel gestritten wird."
+  ],
+  "answer": "Das ist ein Thema, worüber viel gestritten wird.",
+  "explanation": {
+   "es": "Con preposición: „über das“ o „worüber“.",
+   "de": "Mit Präposition: „über das“ oder „worüber“.",
+   "en": "With a preposition: „über das“ or „worüber“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-ua283adbb1dc",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Relativsatz",
+  "sentence": "Er hat die Prüfung bestanden. Das hat alle überrascht.",
+  "hint": {
+   "de": "in einen Relativsatz",
+   "es": "a una oración de relativo",
+   "en": "into a relative clause"
+  },
+  "options": [
+   "Er hat die Prüfung bestanden, das alle überrascht hat.",
+   "Er hat die Prüfung bestanden, was alle überrascht hat.",
+   "Er hat die Prüfung bestanden, welche alle überrascht hat."
+  ],
+  "answer": "Er hat die Prüfung bestanden, was alle überrascht hat.",
+  "explanation": {
+   "es": "Relativo sobre toda la oración → „was“.",
+   "de": "Weiterführender Relativsatz über den ganzen Satz → „was“.",
+   "en": "A relative clause about the whole sentence → „was“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-u00be757d83c",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Indirekte Rede",
+  "sentence": "Der Minister sagte: „Wir haben keine Fehler gemacht.“",
+  "hint": {
+   "de": "in die indirekte Rede (Konjunktiv I)",
+   "es": "al estilo indirecto (Konjunktiv I)",
+   "en": "into reported speech (Konjunktiv I)"
+  },
+  "options": [
+   "Der Minister sagte, sie haben keine Fehler gemacht gehabt.",
+   "Der Minister sagte, wir hätten keine Fehler gemacht.",
+   "Der Minister sagte, sie hätten keine Fehler gemacht."
+  ],
+  "answer": "Der Minister sagte, sie hätten keine Fehler gemacht.",
+  "explanation": {
+   "es": "„haben“ en KI es igual al indicativo en plural → se usa „hätten“; „wir“ → „sie“.",
+   "de": "„haben“ im KI = Indikativ (Plural) → Ersatzform „hätten“; „wir“ → „sie“.",
+   "en": "KI „haben“ equals the indicative in plural → use „hätten“; „wir“ → „sie“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-uc659581a6ce",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Indirekte Rede",
+  "sentence": "Die Sprecherin erklärte: „Das Unternehmen ist gut aufgestellt.“",
+  "hint": {
+   "de": "in die indirekte Rede (Konjunktiv I)",
+   "es": "al estilo indirecto (Konjunktiv I)",
+   "en": "into reported speech (Konjunktiv I)"
+  },
+  "options": [
+   "Die Sprecherin erklärte, das Unternehmen ist gut aufgestellt sei.",
+   "Die Sprecherin erklärte, das Unternehmen wäre gut aufgestellt gewesen.",
+   "Die Sprecherin erklärte, das Unternehmen sei gut aufgestellt."
+  ],
+  "answer": "Die Sprecherin erklärte, das Unternehmen sei gut aufgestellt.",
+  "explanation": {
+   "es": "„ist“ → Konjunktiv I „sei“.",
+   "de": "„ist“ → Konjunktiv I „sei“.",
+   "en": "„ist“ → Konjunktiv I „sei“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-ua84153f2826",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Indirekte Rede",
+  "sentence": "Der Zeuge sagte: „Ich habe den Mann nicht gesehen.“",
+  "hint": {
+   "de": "in die indirekte Rede (Konjunktiv I)",
+   "es": "al estilo indirecto (Konjunktiv I)",
+   "en": "into reported speech (Konjunktiv I)"
+  },
+  "options": [
+   "Der Zeuge sagte, er sehe den Mann nicht gesehen.",
+   "Der Zeuge sagte, er habe den Mann nicht gesehen.",
+   "Der Zeuge sagte, ich habe den Mann nicht gesehen."
+  ],
+  "answer": "Der Zeuge sagte, er habe den Mann nicht gesehen.",
+  "explanation": {
+   "es": "Pasado en KI: „habe + participio“; cambia la persona.",
+   "de": "Vergangenheit im KI: „habe + Partizip II“; Person anpassen.",
+   "en": "Past in KI: „habe + participle“; adjust the person."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-ua3866c3d00e",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Indirekte Rede",
+  "sentence": "Sie fragte: „Kommst du morgen?“",
+  "hint": {
+   "de": "in die indirekte Rede (Konjunktiv I)",
+   "es": "al estilo indirecto (Konjunktiv I)",
+   "en": "into reported speech (Konjunktiv I)"
+  },
+  "options": [
+   "Sie fragte, komme er morgen.",
+   "Sie fragte, ob er morgen komme.",
+   "Sie fragte, dass er morgen komme."
+  ],
+  "answer": "Sie fragte, ob er morgen komme.",
+  "explanation": {
+   "es": "Pregunta de sí/no indirecta → „ob“.",
+   "de": "Indirekte Ja/Nein-Frage → „ob“.",
+   "en": "Indirect yes/no question → „ob“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-u1ae69971b61",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Indirekte Rede",
+  "sentence": "Der Arzt riet: „Trinken Sie mehr Wasser!“",
+  "hint": {
+   "de": "in die indirekte Rede (Konjunktiv I)",
+   "es": "al estilo indirecto (Konjunktiv I)",
+   "en": "into reported speech (Konjunktiv I)"
+  },
+  "options": [
+   "Der Arzt riet, man solle mehr Wasser trinken.",
+   "Der Arzt riet, trinken Sie mehr Wasser.",
+   "Der Arzt riet, man trinke mehr Wasser solle."
+  ],
+  "answer": "Der Arzt riet, man solle mehr Wasser trinken.",
+  "explanation": {
+   "es": "Imperativo en estilo indirecto → „sollen“ en KI.",
+   "de": "Imperativ in indirekter Rede → „sollen“ im KI.",
+   "en": "Imperative in reported speech → „sollen“ in KI."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-u19bb7f06f81",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Indirekte Rede",
+  "sentence": "Die Forscher betonen: „Die Ergebnisse müssen überprüft werden.“",
+  "hint": {
+   "de": "in die indirekte Rede (Konjunktiv I)",
+   "es": "al estilo indirecto (Konjunktiv I)",
+   "en": "into reported speech (Konjunktiv I)"
+  },
+  "options": [
+   "Die Forscher betonen, die Ergebnisse müssen überprüft werden müssten.",
+   "Die Forscher betonen, die Ergebnisse müssten überprüft werden.",
+   "Die Forscher betonen, die Ergebnisse muss überprüft werden."
+  ],
+  "answer": "Die Forscher betonen, die Ergebnisse müssten überprüft werden.",
+  "explanation": {
+   "es": "KI plural „müssen“ = indicativo → se usa KII „müssten“.",
+   "de": "KI Plural „müssen“ = Indikativ → Ersatzform KII „müssten“.",
+   "en": "KI plural „müssen“ = indicative → use KII „müssten“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-u2ba8529945e",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Konditional ohne wenn",
+  "sentence": "Wenn du Hilfe brauchst, ruf mich an.",
+  "hint": {
+   "de": "in einen Bedingungssatz ohne „wenn“",
+   "es": "a una condicional sin „wenn“",
+   "en": "into a condition without „wenn“"
+  },
+  "options": [
+   "Brauchst du Hilfe, rufst mich an.",
+   "Du brauchst Hilfe, ruf mich an.",
+   "Brauchst du Hilfe, ruf mich an."
+  ],
+  "answer": "Brauchst du Hilfe, ruf mich an.",
+  "explanation": {
+   "es": "Sin „wenn“, el verbo va en primera posición.",
+   "de": "Ohne „wenn“ steht das Verb an erster Stelle.",
+   "en": "Without „wenn“ the verb comes first."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-u9401129b0f4",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Konditional ohne wenn",
+  "sentence": "Wenn ich das gewusst hätte, wäre ich gekommen.",
+  "hint": {
+   "de": "in einen Bedingungssatz ohne „wenn“",
+   "es": "a una condicional sin „wenn“",
+   "en": "into a condition without „wenn“"
+  },
+  "options": [
+   "Ich hätte das gewusst, wäre ich gekommen.",
+   "Hätte ich das gewusst, wäre ich gekommen.",
+   "Hätte ich das gewusst, ich wäre gekommen."
+  ],
+  "answer": "Hätte ich das gewusst, wäre ich gekommen.",
+  "explanation": {
+   "es": "Verbo conjugado al inicio; la principal empieza con verbo.",
+   "de": "Konjugiertes Verb vorne; der Hauptsatz beginnt mit dem Verb.",
+   "en": "Conjugated verb first; the main clause starts with the verb."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-u21a1fc82564",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Konditional ohne wenn",
+  "sentence": "Wenn das Wetter schlecht ist, findet das Fest in der Halle statt.",
+  "hint": {
+   "de": "in einen Bedingungssatz ohne „wenn“",
+   "es": "a una condicional sin „wenn“",
+   "en": "into a condition without „wenn“"
+  },
+  "options": [
+   "Das Wetter ist schlecht, findet das Fest statt in der Halle.",
+   "Ist das Wetter schlecht, das Fest findet in der Halle statt.",
+   "Ist das Wetter schlecht, findet das Fest in der Halle statt."
+  ],
+  "answer": "Ist das Wetter schlecht, findet das Fest in der Halle statt.",
+  "explanation": {
+   "es": "Tras la condición sin „wenn“, verbo + sujeto.",
+   "de": "Nach der Bedingung ohne „wenn“: Verb vor Subjekt.",
+   "en": "After a „wenn“-less condition: verb before subject."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-ub7ba8a6e909",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Konditional ohne wenn",
+  "sentence": "Falls Sie Fragen haben, wenden Sie sich an das Sekretariat.",
+  "hint": {
+   "de": "in einen Bedingungssatz ohne „wenn“",
+   "es": "a una condicional sin „wenn“",
+   "en": "into a condition without „wenn“"
+  },
+  "options": [
+   "Sollen Sie Fragen haben, wenden Sie sich an das Sekretariat.",
+   "Sollten Sie Fragen haben, wenden Sie sich an das Sekretariat.",
+   "Sie sollten Fragen haben, wenden Sie sich an das Sekretariat."
+  ],
+  "answer": "Sollten Sie Fragen haben, wenden Sie sich an das Sekretariat.",
+  "explanation": {
+   "es": "En estilo formal: „Sollten Sie …“ = en caso de que.",
+   "de": "Formell: „Sollten Sie …“ = falls.",
+   "en": "Formal: „Sollten Sie …“ = in case."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-u7038f748610",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Passiversatz",
+  "sentence": "Die Software kann einfach installiert werden.",
+  "hint": {
+   "de": "in eine Passiv-Ersatzform",
+   "es": "a una forma que sustituye la pasiva",
+   "en": "into a passive alternative"
+  },
+  "options": [
+   "Die Software ist einfach installiert worden.",
+   "Die Software lässt einfach installieren.",
+   "Die Software lässt sich einfach installieren."
+  ],
+  "answer": "Die Software lässt sich einfach installieren.",
+  "explanation": {
+   "es": "„kann … werden“ → „lässt sich“.",
+   "de": "„kann … werden“ → „lässt sich“.",
+   "en": "„kann … werden“ → „lässt sich“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-ue38ae6982dd",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Passiversatz",
+  "sentence": "Die Anträge müssen bis Ende Mai eingereicht werden.",
+  "hint": {
+   "de": "in eine Passiv-Ersatzform",
+   "es": "a una forma que sustituye la pasiva",
+   "en": "into a passive alternative"
+  },
+  "options": [
+   "Die Anträge lassen sich bis Ende Mai einreichen.",
+   "Die Anträge sind bis Ende Mai einzureichen.",
+   "Die Anträge sind bis Ende Mai zu einreichen."
+  ],
+  "answer": "Die Anträge sind bis Ende Mai einzureichen.",
+  "explanation": {
+   "es": "Obligación → „sind … zu“; en separables: „einzureichen“.",
+   "de": "Pflicht → „sind … zu“; trennbar: „einzureichen“.",
+   "en": "Obligation → „sind … zu“; separable: „einzureichen“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-u3e5f4b9992c",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Passiversatz",
+  "sentence": "Dieser Fehler kann nicht verziehen werden.",
+  "hint": {
+   "de": "in eine Passiv-Ersatzform",
+   "es": "a una forma que sustituye la pasiva",
+   "en": "into a passive alternative"
+  },
+  "options": [
+   "Dieser Fehler ist unverzeihlich.",
+   "Dieser Fehler ist unverziehen.",
+   "Dieser Fehler lässt nicht verzeihen."
+  ],
+  "answer": "Dieser Fehler ist unverzeihlich.",
+  "explanation": {
+   "es": "„no puede ser …“ → adjetivo „un-…-lich“.",
+   "de": "„kann nicht … werden“ → Adjektiv „un…lich“.",
+   "en": "„cannot be …“ → adjective „un…lich“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-udec05ef0721",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Passiversatz",
+  "sentence": "Das Angebot gilt, bis es widerrufen wird.",
+  "hint": {
+   "de": "in eine Passiv-Ersatzform",
+   "es": "a una forma que sustituye la pasiva",
+   "en": "into a passive alternative"
+  },
+  "options": [
+   "Das Angebot gilt bis zum widerrufen.",
+   "Das Angebot gilt bis auf Widerruf.",
+   "Das Angebot gilt, bis Widerruf wird."
+  ],
+  "answer": "Das Angebot gilt bis auf Widerruf.",
+  "explanation": {
+   "es": "Fórmula fija del lenguaje formal: „bis auf Widerruf“.",
+   "de": "Feste Formel: „bis auf Widerruf“.",
+   "en": "Fixed formal phrase: „bis auf Widerruf“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-ufbb43a987f1",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Passiv",
+  "sentence": "Man vermutet, dass der Täter geflohen ist.",
+  "hint": {
+   "de": "ins Passiv",
+   "es": "a la voz pasiva",
+   "en": "into the passive"
+  },
+  "options": [
+   "Es wird vermutet, dass der Täter geflohen ist.",
+   "Es ist vermutet, dass der Täter geflohen ist.",
+   "Der Täter wird vermutet geflohen."
+  ],
+  "answer": "Es wird vermutet, dass der Täter geflohen ist.",
+  "explanation": {
+   "es": "Pasivo impersonal con „es“ al inicio.",
+   "de": "Unpersönliches Passiv mit „es“ am Satzanfang.",
+   "en": "Impersonal passive with „es“ at the start."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-u33c596e5872",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Passiv",
+  "sentence": "Man hätte das Problem früher erkennen müssen.",
+  "hint": {
+   "de": "ins Passiv",
+   "es": "a la voz pasiva",
+   "en": "into the passive"
+  },
+  "options": [
+   "Das Problem hätte früher erkannt werden müssen.",
+   "Das Problem wäre früher erkannt worden müssen.",
+   "Das Problem hätte früher erkannt müssen werden."
+  ],
+  "answer": "Das Problem hätte früher erkannt werden müssen.",
+  "explanation": {
+   "es": "Pasado irreal con modal: „hätte + participio + werden + modal“.",
+   "de": "Irreal, Vergangenheit, Modalverb: „hätte … erkannt werden müssen“.",
+   "en": "Unreal past with modal: „hätte … erkannt werden müssen“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-u97b90ff5225",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Passiv",
+  "sentence": "In der Sitzung diskutierte man lange.",
+  "hint": {
+   "de": "ins Passiv",
+   "es": "a la voz pasiva",
+   "en": "into the passive"
+  },
+  "options": [
+   "In der Sitzung wurde lange diskutiert.",
+   "Die Sitzung wurde lange diskutiert.",
+   "In der Sitzung war lange diskutiert."
+  ],
+  "answer": "In der Sitzung wurde lange diskutiert.",
+  "explanation": {
+   "es": "Pasivo sin sujeto con verbos intransitivos.",
+   "de": "Subjektloses Passiv bei intransitiven Verben.",
+   "en": "Subjectless passive with intransitive verbs."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-u70491bb4b92",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Konnektoren",
+  "sentence": "Die Mieten steigen. Gleichzeitig sinken die Löhne. (während)",
+  "hint": {
+   "de": "mit dem angegebenen Konnektor",
+   "es": "con el conector indicado",
+   "en": "with the given connector"
+  },
+  "options": [
+   "Während steigen die Mieten, sinken die Löhne.",
+   "Während die Mieten steigen, die Löhne sinken.",
+   "Während die Mieten steigen, sinken die Löhne."
+  ],
+  "answer": "Während die Mieten steigen, sinken die Löhne.",
+  "explanation": {
+   "es": "„während“ contrastivo con verbo al final.",
+   "de": "Adversatives „während“, Verb am Ende.",
+   "en": "Contrastive „während“, verb at the end."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-u32ef3e71abe",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Konnektoren",
+  "sentence": "Er ist erfahren. Er hat trotzdem einen Fehler gemacht. (obgleich)",
+  "hint": {
+   "de": "mit dem angegebenen Konnektor",
+   "es": "con el conector indicado",
+   "en": "with the given connector"
+  },
+  "options": [
+   "Obgleich er erfahren ist, er hat einen Fehler gemacht.",
+   "Obgleich er erfahren ist, hat er einen Fehler gemacht.",
+   "Obgleich ist er erfahren, hat er einen Fehler gemacht."
+  ],
+  "answer": "Obgleich er erfahren ist, hat er einen Fehler gemacht.",
+  "explanation": {
+   "es": "„obgleich“ = „obwohl“ en registro formal.",
+   "de": "„obgleich“ = gehobenes „obwohl“.",
+   "en": "„obgleich“ = formal „obwohl“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-u25ff861a5c3",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Konnektoren",
+  "sentence": "Der Zug hatte Verspätung. Infolgedessen verpasste sie den Anschluss. (sodass)",
+  "hint": {
+   "de": "mit dem angegebenen Konnektor",
+   "es": "con el conector indicado",
+   "en": "with the given connector"
+  },
+  "options": [
+   "Sodass der Zug Verspätung hatte, verpasste sie den Anschluss.",
+   "Der Zug hatte Verspätung, sodass verpasste sie den Anschluss.",
+   "Der Zug hatte Verspätung, sodass sie den Anschluss verpasste."
+  ],
+  "answer": "Der Zug hatte Verspätung, sodass sie den Anschluss verpasste.",
+  "explanation": {
+   "es": "„sodass“ expresa consecuencia con verbo al final.",
+   "de": "„sodass“ nennt die Folge, Verb am Ende.",
+   "en": "„sodass“ gives the result, verb at the end."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-ue06c7f7bb8a",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Konnektoren",
+  "sentence": "Man muss die Daten schützen. Andernfalls drohen hohe Strafen. (es sei denn)",
+  "hint": {
+   "de": "mit dem angegebenen Konnektor",
+   "es": "con el conector indicado",
+   "en": "with the given connector"
+  },
+  "options": [
+   "Es sei denn hohe Strafen, man schützt die Daten.",
+   "Es drohen hohe Strafen, es sei denn, man schützt die Daten.",
+   "Es drohen hohe Strafen, es sei denn, man die Daten schützt."
+  ],
+  "answer": "Es drohen hohe Strafen, es sei denn, man schützt die Daten.",
+  "explanation": {
+   "es": "„es sei denn“ = a menos que; orden de oración principal.",
+   "de": "„es sei denn“ = außer wenn; danach Hauptsatzstellung.",
+   "en": "„es sei denn“ = unless; followed by main-clause order."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-uc61c043188e",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Konnektoren",
+  "sentence": "Er arbeitet viel. Er verdient aber wenig. (wohingegen)",
+  "hint": {
+   "de": "mit dem angegebenen Konnektor",
+   "es": "con el conector indicado",
+   "en": "with the given connector"
+  },
+  "options": [
+   "Er arbeitet viel, wohingegen er wenig verdient.",
+   "Wohingegen er viel arbeitet, er verdient wenig.",
+   "Er arbeitet viel, wohingegen verdient er wenig."
+  ],
+  "answer": "Er arbeitet viel, wohingegen er wenig verdient.",
+  "explanation": {
+   "es": "„wohingegen“ marca contraste, verbo al final.",
+   "de": "„wohingegen“ zeigt Gegensatz, Verb am Ende.",
+   "en": "„wohingegen“ marks contrast, verb at the end."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-u1cad16e09cb",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Infinitiv",
+  "sentence": "Er behauptet, dass er nichts davon gewusst hat.",
+  "hint": {
+   "de": "in einen Infinitivsatz mit „zu“",
+   "es": "a una construcción de infinitivo con „zu“",
+   "en": "into an infinitive clause with „zu“"
+  },
+  "options": [
+   "Er behauptet, nichts davon gewusst haben zu.",
+   "Er behauptet, nichts davon zu wissen gehabt.",
+   "Er behauptet, nichts davon gewusst zu haben."
+  ],
+  "answer": "Er behauptet, nichts davon gewusst zu haben.",
+  "explanation": {
+   "es": "Infinitivo pasado: „participio + zu haben“.",
+   "de": "Infinitiv Perfekt: „Partizip II + zu haben“.",
+   "en": "Perfect infinitive: „participle + zu haben“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-u3fe2915df64",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Infinitiv",
+  "sentence": "Sie bedauert, dass sie nicht eingeladen worden ist.",
+  "hint": {
+   "de": "in einen Infinitivsatz mit „zu“",
+   "es": "a una construcción de infinitivo con „zu“",
+   "en": "into an infinitive clause with „zu“"
+  },
+  "options": [
+   "Sie bedauert, nicht eingeladen worden zu sein.",
+   "Sie bedauert, nicht eingeladen zu werden sein.",
+   "Sie bedauert, nicht zu eingeladen worden sein."
+  ],
+  "answer": "Sie bedauert, nicht eingeladen worden zu sein.",
+  "explanation": {
+   "es": "Infinitivo pasivo pasado: „participio + worden zu sein“.",
+   "de": "Infinitiv Perfekt Passiv: „Partizip II + worden zu sein“.",
+   "en": "Perfect passive infinitive: „participle + worden zu sein“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-ue815e4ee357",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Konjunktiv II",
+  "sentence": "Es ist schade, dass ich nicht früher angefangen habe.",
+  "hint": {
+   "de": "in einen irrealen Satz (Konjunktiv II)",
+   "es": "a una oración irreal (Konjunktiv II)",
+   "en": "into an unreal sentence (Konjunktiv II)"
+  },
+  "options": [
+   "Hätte ich doch früher angefangen!",
+   "Würde ich doch früher anfangen haben!",
+   "Hätte ich doch früher angefangen gehabt!"
+  ],
+  "answer": "Hätte ich doch früher angefangen!",
+  "explanation": {
+   "es": "Deseo irreal en pasado: „Hätte … doch …!“.",
+   "de": "Irrealer Wunsch, Vergangenheit: „Hätte … doch …!“",
+   "en": "Unreal past wish: „Hätte … doch …!“"
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-ufd9101b0c9b",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Konjunktiv II",
+  "sentence": "Er tut so, aber er ist nicht der Chef.",
+  "hint": {
+   "de": "in einen irrealen Satz (Konjunktiv II)",
+   "es": "a una oración irreal (Konjunktiv II)",
+   "en": "into an unreal sentence (Konjunktiv II)"
+  },
+  "options": [
+   "Er tut so, als ob er der Chef wäre.",
+   "Er tut so, als ob er der Chef ist gewesen.",
+   "Er tut so, als wäre er nicht der Chef."
+  ],
+  "answer": "Er tut so, als ob er der Chef wäre.",
+  "explanation": {
+   "es": "Comparación irreal: „als ob + Konjunktiv II“.",
+   "de": "Irrealer Vergleich: „als ob + Konjunktiv II“.",
+   "en": "Unreal comparison: „als ob + Konjunktiv II“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-ucd348fac9eb",
+  "level": "C1",
+  "kind": "transform",
+  "topic": "Konnektoren",
+  "sentence": "Die Firma sparte Kosten. Sie digitalisierte dafür ihre Prozesse. (indem)",
+  "hint": {
+   "de": "mit dem angegebenen Konnektor",
+   "es": "con el conector indicado",
+   "en": "with the given connector"
+  },
+  "options": [
+   "Die Firma sparte Kosten, indem digitalisierte sie ihre Prozesse.",
+   "Die Firma sparte Kosten, sodass sie ihre Prozesse digitalisierte.",
+   "Die Firma sparte Kosten, indem sie ihre Prozesse digitalisierte."
+  ],
+  "answer": "Die Firma sparte Kosten, indem sie ihre Prozesse digitalisierte.",
+  "explanation": {
+   "es": "„indem“ expresa el medio („cómo“), verbo al final.",
+   "de": "„indem“ nennt das Mittel (wie?), Verb am Ende.",
+   "en": "„indem“ gives the means (how?), verb at the end."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-bec624156a24",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Adjektive auf -bar",
+  "sentence": {
+   "es": "que no se puede leer",
+   "de": "so, dass man es nicht lesen kann",
+   "en": "impossible to read"
+  },
+  "hint": "unlesbar",
+  "options": [
+   "lesen",
+   "-bar",
+   "un-",
+   "ver-",
+   "-lich"
+  ],
+  "answer": "un- + lesen + -bar",
+  "explanation": {
+   "es": "un- niega, -bar = „se puede“.",
+   "de": "un- verneint, -bar = „kann man“.",
+   "en": "un- negates, -bar = „can be done“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-b598e410fdbc",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Adjektive auf -bar",
+  "sentence": {
+   "es": "que no se puede evitar",
+   "de": "so, dass man es nicht vermeiden kann",
+   "en": "unavoidable"
+  },
+  "hint": "unvermeidbar",
+  "options": [
+   "un-",
+   "-bar",
+   "-lich",
+   "vermeid",
+   "ent-"
+  ],
+  "answer": "un- + vermeid + -bar",
+  "explanation": {
+   "es": "Raíz verbal „vermeiden“ + -bar, negado con un-.",
+   "de": "Verbstamm „vermeid-“ + -bar, verneint mit un-.",
+   "en": "Verb stem „vermeid-“ + -bar, negated with un-."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-b3cf32911dde",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Adjektive auf -bar",
+  "sentence": {
+   "es": "que se puede pagar, asequible",
+   "de": "so, dass man es bezahlen kann",
+   "en": "affordable"
+  },
+  "hint": "bezahlbar",
+  "options": [
+   "zahl",
+   "-ig",
+   "-bar",
+   "ver-",
+   "be-"
+  ],
+  "answer": "be- + zahl + -bar",
+  "explanation": {
+   "es": "-bar con verbos transitivos = posibilidad pasiva.",
+   "de": "-bar bei transitiven Verben = man kann es tun.",
+   "en": "-bar with transitive verbs = it can be done."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-bc8245a1c8c6",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Adjektive auf -lich",
+  "sentence": {
+   "es": "que no se puede perdonar",
+   "de": "so schlimm, dass man es nicht verzeihen kann",
+   "en": "unforgivable"
+  },
+  "hint": "unverzeihlich",
+  "options": [
+   "ab-",
+   "-lich",
+   "-bar",
+   "verzeih",
+   "un-"
+  ],
+  "answer": "un- + verzeih + -lich",
+  "explanation": {
+   "es": "Algunos verbos forman -lich en vez de -bar.",
+   "de": "Manche Verben bilden -lich statt -bar.",
+   "en": "Some verbs take -lich instead of -bar."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-b0e227ab7e0d",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Adjektive auf -lich",
+  "sentence": {
+   "es": "que se entiende bien",
+   "de": "so, dass man es gut verstehen kann",
+   "en": "understandable"
+  },
+  "hint": "verständlich",
+  "options": [
+   "ständ",
+   "ver-",
+   "un-",
+   "-lich",
+   "-bar"
+  ],
+  "answer": "ver- + ständ + -lich",
+  "explanation": {
+   "es": "„verstehen“ → „verständlich“ con cambio vocálico.",
+   "de": "„verstehen“ → „verständlich“ mit Umlaut.",
+   "en": "„verstehen“ → „verständlich“ with an umlaut."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-beaad2f92fc0",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Nomen auf -keit",
+  "sentence": {
+   "es": "el hecho de no tener errores",
+   "de": "Zustand ohne jeden Fehler",
+   "en": "flawlessness"
+  },
+  "hint": "Fehlerlosigkeit",
+  "options": [
+   "-igkeit",
+   "-los",
+   "un-",
+   "Fehler",
+   "-heit"
+  ],
+  "answer": "Fehler + -los + -igkeit",
+  "explanation": {
+   "es": "Adjetivo en -los → sustantivo en -igkeit.",
+   "de": "Adjektiv auf -los → Nomen auf -igkeit.",
+   "en": "-los adjective → -igkeit noun."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-bca59bf0b774",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Nomen auf -keit",
+  "sentence": {
+   "es": "cualidad de ser fiable",
+   "de": "Eigenschaft, auf die man sich verlassen kann",
+   "en": "reliability"
+  },
+  "hint": "Zuverlässigkeit",
+  "options": [
+   "-keit",
+   "-ung",
+   "zuverlässig",
+   "-heit"
+  ],
+  "answer": "zuverlässig + -keit",
+  "explanation": {
+   "es": "Adjetivos en -ig forman -keit.",
+   "de": "Adjektive auf -ig bilden Nomen auf -keit.",
+   "en": "-ig adjectives form -keit nouns."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-be672ff1de0d",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Nomen auf -heit",
+  "sentence": {
+   "es": "serenidad",
+   "de": "ruhige Haltung, auch in Stresssituationen",
+   "en": "composure"
+  },
+  "hint": "Gelassenheit",
+  "options": [
+   "-heit",
+   "-keit",
+   "gelassen",
+   "-ung"
+  ],
+  "answer": "gelassen + -heit",
+  "explanation": {
+   "es": "Participio-adjetivo + -heit.",
+   "de": "Partizipialadjektiv + -heit.",
+   "en": "Participle adjective + -heit."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-b36ed2eb563a",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Nomen auf -ung",
+  "sentence": {
+   "es": "descuido, abandono",
+   "de": "das Nicht-Kümmern um etwas",
+   "en": "neglect"
+  },
+  "hint": "Vernachlässigung",
+  "options": [
+   "-heit",
+   "nachlässig",
+   "-ung",
+   "ver-",
+   "-keit"
+  ],
+  "answer": "ver- + nachlässig + -ung",
+  "explanation": {
+   "es": "Verbo „vernachlässigen“ + -ung.",
+   "de": "Verb „vernachlässigen“ + -ung.",
+   "en": "Verb „vernachlässigen“ + -ung."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-b5b8af38eb32",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Nomen auf -ung",
+  "sentence": {
+   "es": "aceleración",
+   "de": "das Schneller-Werden",
+   "en": "acceleration"
+  },
+  "hint": "Beschleunigung",
+  "options": [
+   "ent-",
+   "be-",
+   "-keit",
+   "schleunig",
+   "-ung"
+  ],
+  "answer": "be- + schleunig + -ung",
+  "explanation": {
+   "es": "„beschleunigen“ → „die Beschleunigung“.",
+   "de": "„beschleunigen“ → „die Beschleunigung“.",
+   "en": "„beschleunigen“ → „die Beschleunigung“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-bbd50ef20978",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Präfix miss-",
+  "sentence": {
+   "es": "malentendido",
+   "de": "wenn jemand etwas falsch versteht",
+   "en": "misunderstanding"
+  },
+  "hint": "Missverständnis",
+  "options": [
+   "-ung",
+   "miss-",
+   "-nis",
+   "verständ",
+   "un-"
+  ],
+  "answer": "miss- + verständ + -nis",
+  "explanation": {
+   "es": "miss- = mal, erróneamente; -nis forma sustantivos.",
+   "de": "miss- = falsch; -nis bildet Nomen.",
+   "en": "miss- = wrongly; -nis forms nouns."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-bf0908835f54",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Präfix miss-",
+  "sentence": {
+   "es": "desconfiado",
+   "de": "ohne Vertrauen, immer skeptisch",
+   "en": "suspicious, distrustful"
+  },
+  "hint": "misstrauisch",
+  "options": [
+   "miss-",
+   "trau",
+   "un-",
+   "-lich",
+   "-isch"
+  ],
+  "answer": "miss- + trau + -isch",
+  "explanation": {
+   "es": "-isch forma adjetivos de actitud.",
+   "de": "-isch bildet Adjektive einer Haltung.",
+   "en": "-isch forms attitude adjectives."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-b4f2ab2639d5",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Präfix ent-",
+  "sentence": {
+   "es": "decepción",
+   "de": "Gefühl, wenn etwas schlechter ist als erhofft",
+   "en": "disappointment"
+  },
+  "hint": "Enttäuschung",
+  "options": [
+   "-ung",
+   "-heit",
+   "ent-",
+   "ver-",
+   "täusch"
+  ],
+  "answer": "ent- + täusch + -ung",
+  "explanation": {
+   "es": "ent- indica pérdida o separación.",
+   "de": "ent- zeigt Verlust oder Trennung.",
+   "en": "ent- shows loss or separation."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-bc586573b1db",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Präfix ent-",
+  "sentence": {
+   "es": "despido",
+   "de": "wenn der Arbeitgeber den Vertrag beendet",
+   "en": "dismissal"
+  },
+  "hint": "Entlassung",
+  "options": [
+   "ver-",
+   "-ung",
+   "lass",
+   "-nis",
+   "ent-"
+  ],
+  "answer": "ent- + lass + -ung",
+  "explanation": {
+   "es": "„entlassen“ + -ung.",
+   "de": "„entlassen“ + -ung.",
+   "en": "„entlassen“ + -ung."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-b8ee5652b318",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Präfix ver-",
+  "sentence": {
+   "es": "despilfarro",
+   "de": "zu viel und unnötig verbrauchen",
+   "en": "waste"
+  },
+  "hint": "Verschwendung",
+  "options": [
+   "ver-",
+   "-ung",
+   "-heit",
+   "ent-",
+   "schwend"
+  ],
+  "answer": "ver- + schwend + -ung",
+  "explanation": {
+   "es": "ver- a menudo = mal o en exceso.",
+   "de": "ver- oft = falsch oder zu viel.",
+   "en": "ver- often = wrongly or too much."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-b0adb68e4527",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Präfix ver-",
+  "sentence": {
+   "es": "responsabilidad",
+   "de": "Pflicht, für etwas zu sorgen",
+   "en": "responsibility"
+  },
+  "hint": "Verantwortung",
+  "options": [
+   "ver-",
+   "antwort",
+   "-keit",
+   "-ung",
+   "be-"
+  ],
+  "answer": "ver- + antwort + -ung",
+  "explanation": {
+   "es": "„verantworten“ + -ung.",
+   "de": "„verantworten“ + -ung.",
+   "en": "„verantworten“ + -ung."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-b5ed665a4b2a",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Suffix -los",
+  "sentence": {
+   "es": "desempleado",
+   "de": "ohne Arbeitsstelle",
+   "en": "unemployed"
+  },
+  "hint": "arbeitslos",
+  "options": [
+   "-bar",
+   "-ig",
+   "Arbeit",
+   "-s-",
+   "-los"
+  ],
+  "answer": "Arbeit + -s- + -los",
+  "explanation": {
+   "es": "-s- es elemento de unión; -los = sin.",
+   "de": "-s- ist Fugenelement; -los = ohne.",
+   "en": "-s- is a linking element; -los = without."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-bf2e12ca5218",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Suffix -los",
+  "sentence": {
+   "es": "desconsiderado",
+   "de": "ohne Rücksicht auf andere",
+   "en": "inconsiderate"
+  },
+  "hint": "rücksichtslos",
+  "options": [
+   "-voll",
+   "-s-",
+   "-bar",
+   "-los",
+   "Rück",
+   "sicht"
+  ],
+  "answer": "Rück + sicht + -s- + -los",
+  "explanation": {
+   "es": "-los = sin; contrario: rücksichtsvoll.",
+   "de": "-los = ohne; Gegenteil: rücksichtsvoll.",
+   "en": "-los = without; opposite: rücksichtsvoll."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-b003b361b315",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Suffix -voll",
+  "sentence": {
+   "es": "considerado",
+   "de": "denkt immer an die anderen",
+   "en": "considerate"
+  },
+  "hint": "rücksichtsvoll",
+  "options": [
+   "-los",
+   "-voll",
+   "-s-",
+   "Rück",
+   "-lich",
+   "sicht"
+  ],
+  "answer": "Rück + sicht + -s- + -voll",
+  "explanation": {
+   "es": "-voll = lleno de, con mucho.",
+   "de": "-voll = mit viel.",
+   "en": "-voll = full of."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-bfcc10bb8b15",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Suffix -haft",
+  "sentence": {
+   "es": "defectuoso",
+   "de": "mit Fehlern",
+   "en": "faulty"
+  },
+  "hint": "fehlerhaft",
+  "options": [
+   "-ig",
+   "-los",
+   "-haft",
+   "Fehler"
+  ],
+  "answer": "Fehler + -haft",
+  "explanation": {
+   "es": "-haft = con, que tiene la característica.",
+   "de": "-haft = mit der Eigenschaft.",
+   "en": "-haft = having the quality."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-b433ef8692d9",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Suffix -sam",
+  "sentence": {
+   "es": "ahorrador",
+   "de": "gibt wenig Geld aus",
+   "en": "thrifty"
+  },
+  "hint": "sparsam",
+  "options": [
+   "spar",
+   "-bar",
+   "-sam",
+   "-lich"
+  ],
+  "answer": "spar + -sam",
+  "explanation": {
+   "es": "-sam = con tendencia a.",
+   "de": "-sam = mit Neigung zu.",
+   "en": "-sam = inclined to."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-bc20bcfffcfb",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Suffix -sam",
+  "sentence": {
+   "es": "flexible",
+   "de": "lässt sich leicht biegen",
+   "en": "flexible"
+  },
+  "hint": "biegsam",
+  "options": [
+   "-lich",
+   "-sam",
+   "un-",
+   "bieg"
+  ],
+  "answer": "bieg + -sam",
+  "explanation": {
+   "es": "-sam también expresa „se puede“.",
+   "de": "-sam kann auch „kann man“ heißen.",
+   "en": "-sam can also mean „can be“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-b82047c51395",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Suffix -ig",
+  "sentence": {
+   "es": "temprano, a tiempo",
+   "de": "früh genug",
+   "en": "early, in good time"
+  },
+  "hint": "zeitig",
+  "options": [
+   "Zeit",
+   "-los",
+   "-ig",
+   "-lich"
+  ],
+  "answer": "Zeit + -ig",
+  "explanation": {
+   "es": "-ig forma adjetivos de sustantivos.",
+   "de": "-ig bildet Adjektive aus Nomen.",
+   "en": "-ig forms adjectives from nouns."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-ba0da1c8148b",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Suffix -lich",
+  "sentence": {
+   "es": "temporal, en cuanto al tiempo",
+   "de": "die Zeit betreffend",
+   "en": "in terms of time"
+  },
+  "hint": "zeitlich",
+  "options": [
+   "-lich",
+   "-ig",
+   "Zeit",
+   "-los"
+  ],
+  "answer": "Zeit + -lich",
+  "explanation": {
+   "es": "-lich = relativo a.",
+   "de": "-lich = bezogen auf.",
+   "en": "-lich = relating to."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-b3cd71e6705a",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Komposita",
+  "sentence": {
+   "es": "ley de protección ambiental",
+   "de": "Gesetz, das Natur und Umwelt schützt",
+   "en": "environmental protection law"
+  },
+  "hint": "Umweltschutzgesetz",
+  "options": [
+   "Umwelt",
+   "schutz",
+   "-ung",
+   "-heit",
+   "gesetz"
+  ],
+  "answer": "Umwelt + schutz + gesetz",
+  "explanation": {
+   "es": "En compuestos, el último elemento determina el género.",
+   "de": "Bei Komposita bestimmt das letzte Wort den Artikel.",
+   "en": "In compounds the last word decides the gender."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-b4acd837429c",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Komposita",
+  "sentence": {
+   "es": "puesto de trabajo",
+   "de": "Ort oder Stelle, an der man arbeitet",
+   "en": "workplace, job"
+  },
+  "hint": "Arbeitsplatz",
+  "options": [
+   "platz",
+   "Arbeit",
+   "-s-",
+   "-los",
+   "-ung"
+  ],
+  "answer": "Arbeit + -s- + platz",
+  "explanation": {
+   "es": "-s- como elemento de unión tras „Arbeit“.",
+   "de": "Fugen-s nach „Arbeit“.",
+   "en": "Linking -s after „Arbeit“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-bc5db2f7ed66",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Komposita",
+  "sentence": {
+   "es": "centro de la vida",
+   "de": "Ort, an dem man hauptsächlich lebt",
+   "en": "centre of one's life"
+  },
+  "hint": "Lebensmittelpunkt",
+  "options": [
+   "mittel",
+   "Leben",
+   "punkt",
+   "-los",
+   "-heit",
+   "-s-"
+  ],
+  "answer": "Leben + -s- + mittel + punkt",
+  "explanation": {
+   "es": "Compuesto de tres elementos.",
+   "de": "Kompositum aus drei Teilen.",
+   "en": "Compound with three parts."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-ba75ab5b662f",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Adjektive auf -fähig",
+  "sentence": {
+   "es": "apto para trabajar",
+   "de": "gesund genug zum Arbeiten",
+   "en": "fit for work"
+  },
+  "hint": "arbeitsfähig",
+  "options": [
+   "-los",
+   "Arbeit",
+   "-bar",
+   "-fähig",
+   "-s-"
+  ],
+  "answer": "Arbeit + -s- + -fähig",
+  "explanation": {
+   "es": "-fähig = capaz de.",
+   "de": "-fähig = in der Lage zu.",
+   "en": "-fähig = able to."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-bec845764d76",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Adjektive auf -würdig",
+  "sentence": {
+   "es": "digno de ver",
+   "de": "so interessant, dass man es sehen sollte",
+   "en": "worth seeing"
+  },
+  "hint": "sehenswürdig",
+  "options": [
+   "-s-",
+   "-würdig",
+   "-lich",
+   "-bar",
+   "Sehen"
+  ],
+  "answer": "Sehen + -s- + -würdig",
+  "explanation": {
+   "es": "-würdig = digno de.",
+   "de": "-würdig = wert, dass man es tut.",
+   "en": "-würdig = worthy of."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-bd5825f36922",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Nomen auf -schaft",
+  "sentence": {
+   "es": "amistad",
+   "de": "Beziehung zwischen Freunden",
+   "en": "friendship"
+  },
+  "hint": "Freundschaft",
+  "options": [
+   "-schaft",
+   "Freund",
+   "-heit",
+   "-ung"
+  ],
+  "answer": "Freund + -schaft",
+  "explanation": {
+   "es": "-schaft forma sustantivos colectivos o de relación.",
+   "de": "-schaft bildet Nomen für Beziehung oder Gruppe.",
+   "en": "-schaft forms nouns for relationships or groups."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-b6a0f4150f02",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Nomen auf -schaft",
+  "sentence": {
+   "es": "ciencia",
+   "de": "systematische Forschung",
+   "en": "science"
+  },
+  "hint": "Wissenschaft",
+  "options": [
+   "Wissen",
+   "-heit",
+   "-schaft",
+   "-tum"
+  ],
+  "answer": "Wissen + -schaft",
+  "explanation": {
+   "es": "-schaft = conjunto, ámbito.",
+   "de": "-schaft = Gesamtheit, Bereich.",
+   "en": "-schaft = field, collective."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-b8cfb672c750",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Nomen auf -tum",
+  "sentence": {
+   "es": "riqueza",
+   "de": "viel Geld und Besitz",
+   "en": "wealth"
+  },
+  "hint": "Reichtum",
+  "options": [
+   "-schaft",
+   "-tum",
+   "-heit",
+   "reich"
+  ],
+  "answer": "reich + -tum",
+  "explanation": {
+   "es": "-tum = estado o conjunto.",
+   "de": "-tum = Zustand oder Gesamtheit.",
+   "en": "-tum = state or collective."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-bf06aa4e50c9",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Nomen auf -nis",
+  "sentence": {
+   "es": "vivencia",
+   "de": "ein besonderes Ereignis, das man erlebt",
+   "en": "experience"
+  },
+  "hint": "Erlebnis",
+  "options": [
+   "leb",
+   "ver-",
+   "er-",
+   "-nis",
+   "-ung"
+  ],
+  "answer": "er- + leb + -nis",
+  "explanation": {
+   "es": "-nis = resultado de una acción.",
+   "de": "-nis = Ergebnis einer Handlung.",
+   "en": "-nis = result of an action."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-bf1c714e6fbb",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Nomen auf -nis",
+  "sentence": {
+   "es": "resultado",
+   "de": "was am Ende herauskommt",
+   "en": "result"
+  },
+  "hint": "Ergebnis",
+  "options": [
+   "-nis",
+   "er-",
+   "geb",
+   "-ung",
+   "be-"
+  ],
+  "answer": "er- + geb + -nis",
+  "explanation": {
+   "es": "„ergeben“ + -nis.",
+   "de": "„ergeben“ + -nis.",
+   "en": "„ergeben“ + -nis."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-b399376cc1a2",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Präfix ur-",
+  "sentence": {
+   "es": "origen",
+   "de": "Anfang, Herkunft",
+   "en": "origin"
+  },
+  "hint": "Ursprung",
+  "options": [
+   "ur-",
+   "Ab-",
+   "Sprung",
+   "-heit"
+  ],
+  "answer": "ur- + Sprung",
+  "explanation": {
+   "es": "ur- = original, primero.",
+   "de": "ur- = ursprünglich, erst.",
+   "en": "ur- = original, first."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-b94721d0a51c",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Präfix un-",
+  "sentence": {
+   "es": "inquietud",
+   "de": "Zustand ohne Ruhe",
+   "en": "unrest"
+  },
+  "hint": "Unruhe",
+  "options": [
+   "un-",
+   "-heit",
+   "Ruhe",
+   "Miss-"
+  ],
+  "answer": "un- + Ruhe",
+  "explanation": {
+   "es": "un- niega sustantivos también.",
+   "de": "un- verneint auch Nomen.",
+   "en": "un- also negates nouns."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-ba533b5575c6",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Präfix un-",
+  "sentence": {
+   "es": "temporal, tormenta",
+   "de": "sehr schlechtes, gefährliches Wetter",
+   "en": "storm"
+  },
+  "hint": "Unwetter",
+  "options": [
+   "-ung",
+   "Miss-",
+   "un-",
+   "Wetter"
+  ],
+  "answer": "un- + Wetter",
+  "explanation": {
+   "es": "un- puede intensificar algo negativo.",
+   "de": "un- kann Negatives verstärken.",
+   "en": "un- can intensify something negative."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-beffaaa60681",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Adjektive mit -frei",
+  "sentence": {
+   "es": "sin azúcar",
+   "de": "ohne Zucker",
+   "en": "sugar-free"
+  },
+  "hint": "zuckerfrei",
+  "options": [
+   "-los",
+   "-haft",
+   "Zucker",
+   "-frei"
+  ],
+  "answer": "Zucker + -frei",
+  "explanation": {
+   "es": "-frei = sin (algo no deseado).",
+   "de": "-frei = ohne (Unerwünschtes).",
+   "en": "-frei = without (something unwanted)."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-b576ab802fb3",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Adjektive mit -arm",
+  "sentence": {
+   "es": "bajo en calorías",
+   "de": "mit wenig Kalorien",
+   "en": "low-calorie"
+  },
+  "hint": "kalorienarm",
+  "options": [
+   "-los",
+   "Kalorien",
+   "-arm",
+   "-reich"
+  ],
+  "answer": "Kalorien + -arm",
+  "explanation": {
+   "es": "-arm = con poco.",
+   "de": "-arm = mit wenig.",
+   "en": "-arm = with little."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-b2b21e38d9b3",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Adjektive mit -reich",
+  "sentence": {
+   "es": "exitoso",
+   "de": "mit viel Erfolg",
+   "en": "successful"
+  },
+  "hint": "erfolgreich",
+  "options": [
+   "-arm",
+   "-reich",
+   "Erfolg",
+   "-bar"
+  ],
+  "answer": "Erfolg + -reich",
+  "explanation": {
+   "es": "-reich = con mucho.",
+   "de": "-reich = mit viel.",
+   "en": "-reich = with a lot."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-b08c7006c749",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Verben mit be-",
+  "sentence": {
+   "es": "responder (algo)",
+   "de": "auf eine Frage antworten (mit Akkusativ)",
+   "en": "to answer (sth.)"
+  },
+  "hint": "beantworten",
+  "options": [
+   "-ung",
+   "-en",
+   "ver-",
+   "be-",
+   "antwort"
+  ],
+  "answer": "be- + antwort + -en",
+  "explanation": {
+   "es": "be- convierte en transitivo: „eine Frage beantworten“.",
+   "de": "be- macht das Verb transitiv: „eine Frage beantworten“.",
+   "en": "be- makes the verb transitive."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-b13932318c28",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Verben mit ver-",
+  "sentence": {
+   "es": "embellecer",
+   "de": "schöner machen",
+   "en": "to beautify"
+  },
+  "hint": "verschönern",
+  "options": [
+   "-n",
+   "-er",
+   "schön",
+   "be-",
+   "-ung",
+   "ver-"
+  ],
+  "answer": "ver- + schön + -er + -n",
+  "explanation": {
+   "es": "ver- + comparativo = hacer más …",
+   "de": "ver- + Komparativ = mehr … machen.",
+   "en": "ver- + comparative = to make more …."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-be9cafb0303a",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Verben mit er-",
+  "sentence": {
+   "es": "facilitar, aliviar",
+   "de": "leichter machen",
+   "en": "to make easier"
+  },
+  "hint": "erleichtern",
+  "options": [
+   "ver-",
+   "leicht",
+   "-ung",
+   "-er",
+   "-n",
+   "er-"
+  ],
+  "answer": "er- + leicht + -er + -n",
+  "explanation": {
+   "es": "er- + comparativo = hacer más ….",
+   "de": "er- + Komparativ = … machen.",
+   "en": "er- + comparative = to make …."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-bd6ca3831e57",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Nomen aus Verben",
+  "sentence": {
+   "es": "desarrollo, procedimiento",
+   "de": "die Reihenfolge, wie etwas passiert",
+   "en": "process, procedure"
+  },
+  "hint": "Ablauf",
+  "options": [
+   "Lauf",
+   "Ver-",
+   "ab-",
+   "-ung"
+  ],
+  "answer": "ab- + Lauf",
+  "explanation": {
+   "es": "Sustantivo masculino sin sufijo a partir de „ablaufen“.",
+   "de": "Nomen ohne Suffix aus „ablaufen“ (maskulin).",
+   "en": "Suffix-less noun from „ablaufen“ (masculine)."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-bd1b1925ef10",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Nomen aus Verben",
+  "sentence": {
+   "es": "intervención",
+   "de": "eine Operation oder Einmischung",
+   "en": "intervention, operation"
+  },
+  "hint": "Eingriff",
+  "options": [
+   "-ung",
+   "Griff",
+   "ein-",
+   "An-"
+  ],
+  "answer": "ein- + Griff",
+  "explanation": {
+   "es": "„eingreifen“ → „der Eingriff“ con cambio vocálico.",
+   "de": "„eingreifen“ → „der Eingriff“ mit Vokalwechsel.",
+   "en": "„eingreifen“ → „der Eingriff“ with a vowel change."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-b40a462acc4c",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Fremdwörter",
+  "sentence": {
+   "es": "digitalización",
+   "de": "Umstellung auf digitale Technik",
+   "en": "digitalisation"
+  },
+  "hint": "Digitalisierung",
+  "options": [
+   "-isier",
+   "digital",
+   "-ung",
+   "-heit",
+   "-tät"
+  ],
+  "answer": "digital + -isier + -ung",
+  "explanation": {
+   "es": "-isier- + -ung = proceso de hacer algo ….",
+   "de": "-isier- + -ung = Prozess.",
+   "en": "-isier- + -ung = process."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-b55905295bf1",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Fremdwörter",
+  "sentence": {
+   "es": "flexibilidad",
+   "de": "Fähigkeit, sich anzupassen",
+   "en": "flexibility"
+  },
+  "hint": "Flexibilität",
+  "options": [
+   "-ung",
+   "flexib",
+   "-heit",
+   "-ilität"
+  ],
+  "answer": "flexib + -ilität",
+  "explanation": {
+   "es": "Palabras extranjeras en -ität son femeninas.",
+   "de": "Fremdwörter auf -ität sind feminin.",
+   "en": "Loanwords in -ität are feminine."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-b7d03ed9cfab",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Fremdwörter",
+  "sentence": {
+   "es": "espontaneidad",
+   "de": "Handeln ohne Planung, aus dem Moment",
+   "en": "spontaneity"
+  },
+  "hint": "Spontaneität",
+  "options": [
+   "-heit",
+   "-eität",
+   "-ismus",
+   "spontan"
+  ],
+  "answer": "spontan + -eität",
+  "explanation": {
+   "es": "„spontan“ → „Spontaneität“.",
+   "de": "„spontan“ → „Spontaneität“.",
+   "en": "„spontan“ → „Spontaneität“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-b3fa92edd88e",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Suffix -weise",
+  "sentence": {
+   "es": "excepcionalmente",
+   "de": "nur dieses eine Mal, als Ausnahme",
+   "en": "by way of exception"
+  },
+  "hint": "ausnahmsweise",
+  "options": [
+   "-s-",
+   "-los",
+   "-lich",
+   "Ausnahme",
+   "-weise"
+  ],
+  "answer": "Ausnahme + -s- + -weise",
+  "explanation": {
+   "es": "-weise forma adverbios de modo.",
+   "de": "-weise bildet Adverbien der Art und Weise.",
+   "en": "-weise forms manner adverbs."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c1-ba880c869720",
+  "level": "C1",
+  "kind": "build",
+  "topic": "Suffix -weise",
+  "sentence": {
+   "es": "paso a paso",
+   "de": "Schritt für Schritt",
+   "en": "step by step"
+  },
+  "hint": "schrittweise",
+  "options": [
+   "-lich",
+   "-weise",
+   "-ig",
+   "Schritt"
+  ],
+  "answer": "Schritt + -weise",
+  "explanation": {
+   "es": "-weise = de manera ….",
+   "de": "-weise = auf … Art.",
+   "en": "-weise = in a … way."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
   "id": "c1-r7dcb3b93dc3",
   "level": "C1",
   "kind": "reading",

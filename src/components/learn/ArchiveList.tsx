@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import { loadProgress } from "@/lib/exercises/local";
-import { LEVELS, type Exercise } from "@/lib/exercises/types";
+import { archiveHeadline, LEVELS, SUMMARY_KINDS, type Exercise } from "@/lib/exercises/types";
 
 export type ArchiveItem = { ex: Exercise; given: string; correct: boolean; points: number; at: string };
 
@@ -46,24 +46,14 @@ export function ArchiveList({ items }: { items: ArchiveItem[] | null }) {
                 </span>
               </div>
               <p className="mt-3 font-display text-xl font-bold">
-                {a.ex.kind === "order"
-                  ? a.ex.answer
-                  : a.ex.kind === "match"
-                    ? a.ex.explanation
-                    : a.ex.kind === "dictation"
-                      ? a.ex.answer
-                      : a.ex.kind === "error"
-                        ? `${a.ex.sentence} → ${a.ex.answer} → ${a.ex.hint}`
-                        : a.ex.kind === "reading"
-                      ? `${a.ex.passage?.title ?? ""}: ${a.ex.sentence} → ${a.ex.answer}`
-                      : a.ex.sentence.replace("___", `[${a.ex.answer}]`)}
+                {archiveHeadline(a.ex)}
               </p>
-              {!a.correct && a.ex.kind !== "match" && (
+              {!a.correct && !SUMMARY_KINDS.includes(a.ex.kind) && (
                 <p className="mt-1 text-sm">
                   {t("yourAnswer")}: <span className="font-semibold line-through decoration-coral decoration-2">{a.given}</span>
                 </p>
               )}
-              {a.ex.kind !== "match" && <p className="mt-2 text-sm text-ink-soft">{a.ex.explanation}</p>}
+              {!SUMMARY_KINDS.includes(a.ex.kind) && <p className="mt-2 text-sm text-ink-soft">{a.ex.explanation}</p>}
               {a.ex.translation && <p className="mt-1 text-sm text-ink-soft italic">{a.ex.translation}</p>}
             </li>
           ))}

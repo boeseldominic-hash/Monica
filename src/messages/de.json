@@ -397,7 +397,12 @@
       "reading": "Lies den Text und wähle die richtige Antwort.",
       "listening": "Hör den Text und beantworte die Frage.",
       "dictation": "Hör den Satz und schreib ihn auf.",
-      "error": "Tippe das falsche Wort an."
+      "error": "Tippe das falsche Wort an.",
+      "article": "Wähle schnell den richtigen Artikel.",
+      "sort": "Sortiere die Wörter in die richtige Spalte.",
+      "dialog": "Wähle die passende Antwort im Gespräch.",
+      "transform": "Forme den Satz um und wähle die richtige Version.",
+      "build": "Bau das Wort aus den Bausteinen."
     },
     "check": "Prüfen",
     "next": "Weiter",
@@ -462,7 +467,13 @@
     "dictPlay": "Satz anhören",
     "dictSlow": "Langsam",
     "dictNoVoice": "Dein Browser kann keinen Text vorlesen. Hier ist der Satz zum Abschreiben:",
-    "errorFix": "Fehler"
+    "errorFix": "Fehler",
+    "blitzIntro": "{n} Nomen, je 10 Sekunden: der, die oder das? Ein Fehler ist erlaubt.",
+    "blitzStart": "Los",
+    "blitzCount": "Wort {n} von {total}",
+    "sortHelp": "Tippe ein Wort an und dann die passende Spalte. Am Computer kannst du die Wörter auch ziehen.",
+    "buildMeaning": "Bedeutung",
+    "buildHelp": "Tippe die Bausteine in der richtigen Reihenfolge an. Nicht alle werden gebraucht."
   },
   "learnNav": {
     "practice": "Üben",
@@ -815,7 +826,12 @@
       "reading": "Lesen",
       "listening": "Hören",
       "dictation": "Diktat",
-      "error": "Fehler finden"
+      "error": "Fehler finden",
+      "article": "Artikel-Blitz",
+      "sort": "Sortieren",
+      "dialog": "Dialog",
+      "transform": "Umformen",
+      "build": "Wortbildung"
     },
     "tip": {
       "title": "Millys Tipp",
@@ -827,7 +843,12 @@
       "reading": "Lesetexte sind noch knifflig. Lies zuerst die Frage, dann such die Stelle im Text.",
       "listening": "Hören ist noch schwer. Hör den Text zuerst langsam, dann normal, und achte auf Schlüsselwörter.",
       "dictation": "Beim Diktat gehen noch Wörter verloren. Hör den Satz zuerst langsam und schreib Nomen groß.",
-      "error": "Fehler finden ist noch schwer. Prüf jedes Verb (Endung, Position) und jeden Artikel (Fall)."
+      "error": "Fehler finden ist noch schwer. Prüf jedes Verb (Endung, Position) und jeden Artikel (Fall).",
+      "article": "Die Artikel sitzen noch nicht. Lerne Nomen immer mit Artikel und achte auf Endungen wie -ung, -heit, -chen.",
+      "sort": "Beim Sortieren klappt es noch nicht ganz. Schau dir die Regel zu jeder Spalte in der Grammatik an.",
+      "dialog": "Im Gespräch passt die Antwort noch nicht immer. Lies die Zeile davor genau: Was wird gefragt?",
+      "transform": "Umformen ist noch schwer. Prüf zuerst, ob die Zeitform und die Bedeutung gleich bleiben.",
+      "build": "Wortbildung ist noch knifflig. Merk dir typische Bausteine: un-, -bar, -keit, -ung, -los."
     }
   },
   "profile": {
@@ -1080,7 +1101,7 @@
       },
       "allkinds": {
         "name": "Alles ausprobiert",
-        "text": "Probiere alle 8 Übungsarten aus."
+        "text": "Probiere alle 13 Übungsarten aus."
       }
     }
   }

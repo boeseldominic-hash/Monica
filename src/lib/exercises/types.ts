@@ -30,8 +30,17 @@ export const isLevel = (t: string): t is Level => (LEVELS as string[]).includes(
  * - reading: Frage zu einem kurzen Text (passage), a/b/c/d wie bei choice
  * - dictation: Diktat; der Browser liest answer vor, der Satz wird getippt (sentence leer)
  * - error:  Fehler finden; im Satz steht genau ein falsches Wort (answer), hint = richtige Form
+ * - article: Artikel-Blitz; options = Nomen ohne Artikel, right = Übersetzungen,
+ *           Antwort = Artikel in derselben Reihenfolge, mit " / " getrennt (ein Fehler zählt noch als richtig)
+ * - sort:   Kategorien sortieren; options = Wörter, right = Kategorien, Antwort = Kategorie-Nummer je Wort mit " / "
+ * - dialog: Dialog ergänzen; sentence = Gesprächszeilen (getrennt mit \n), eine Zeile mit "___", 3 Optionen
+ * - transform: Satz umformen; sentence = Ausgangssatz, hint = Ziel (z. B. Passiv), 3 Umformungen zur Auswahl
+ * - build:  Wortbildung; sentence = Bedeutung, options = Bausteine (mit Ablenkern), Antwort = Bausteine mit " + ", hint = fertiges Wort
  */
-export type ExerciseKind = "choice" | "gap" | "order" | "match" | "reading" | "dictation" | "error";
+export type ExerciseKind = "choice" | "gap" | "order" | "match" | "reading" | "dictation" | "error" | "article" | "sort" | "dialog" | "transform" | "build";
+/** Alle Übungsarten in fester Reihenfolge (Statistik, Abzeichen). */
+export const ALL_KINDS: ExerciseKind[] = ["choice", "gap", "order", "match", "reading", "dictation", "error", "article", "sort", "dialog", "transform", "build"];
+export const BUILD_SEP = " + ";
 export type ExerciseContent = {
   kind: ExerciseKind;
   topic: string;
@@ -95,6 +104,11 @@ export const TYPED_KINDS: ExerciseKind[] = ["gap", "dictation"];
  */
 export function grade(ex: Pick<ExerciseContent, "answer" | "alternatives"> & { kind?: ExerciseKind }, given: string): "exact" | "close" | "wrong" {
   const g = norm(given);
+  if (ex.kind === "article") {
+    const a = ex.answer.split(MATCH_SEP), b = given.split(MATCH_SEP);
+    const wrong = a.filter((x, i) => norm(x) !== norm(b[i] ?? "")).length;
+    return wrong === 0 ? "exact" : wrong === 1 && a.length >= 4 ? "close" : "wrong";
+  }
   const all = [ex.answer, ...ex.alternatives];
   if (all.some((a) => norm(a) === g)) return "exact";
   if (!ex.kind || !TYPED_KINDS.includes(ex.kind) || !g) return "wrong";
@@ -113,3 +127,28 @@ export function grade(ex: Pick<ExerciseContent, "answer" | "alternatives"> & { k
 export function isCorrect(ex: Pick<ExerciseContent, "answer" | "alternatives"> & { kind?: ExerciseKind }, given: string) {
   return grade(ex, given) !== "wrong";
 }
+
+/** Kurzfassung einer gelösten Übung für das Archiv. */
+export function archiveHeadline(ex: Pick<Exercise, "kind" | "sentence" | "answer" | "hint" | "explanation" | "passage">) {
+  switch (ex.kind) {
+    case "order":
+    case "dictation":
+      return ex.answer;
+    case "match":
+    case "article":
+    case "sort":
+      return ex.explanation;
+    case "error":
+      return `${ex.sentence} → ${ex.answer} → ${ex.hint}`;
+    case "reading":
+      return `${ex.passage?.title ?? ""}: ${ex.sentence} → ${ex.answer}`;
+    case "transform":
+      return `${ex.sentence} → ${ex.answer}`;
+    case "build":
+      return `${ex.answer} = ${ex.hint}`;
+    default:
+      return ex.sentence.replace(/\n/g, " · ").replace("___", `[${ex.answer}]`);
+  }
+}
+/** Übungsarten, bei denen die Erklärung schon die Lösung ist (Archiv zeigt sie als Überschrift). */
+export const SUMMARY_KINDS: ExerciseKind[] = ["match", "article", "sort"];

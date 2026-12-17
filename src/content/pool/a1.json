@@ -24813,6 +24813,1106 @@
   "hint": "sehen"
  },
  {
+  "id": "a1-d0041da84769",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Begrüßung",
+  "sentence": "Anna: Hallo, ich bin Anna. Und wer bist du?\nTom: ___",
+  "options": [
+   "Ich bin Tom.",
+   "Mir geht es gut.",
+   "Ich bin zwanzig."
+  ],
+  "answer": "Ich bin Tom.",
+  "explanation": {
+   "es": "Te preguntan tu nombre: respondes con „Ich bin …“.",
+   "de": "Gefragt ist der Name, also: „Ich bin …“.",
+   "en": "You're asked your name, so: „Ich bin …“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-d37ff431e3e9",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Befinden",
+  "sentence": "Lena: Wie geht es dir?\nPaul: ___",
+  "options": [
+   "Gut, danke. Und dir?",
+   "Ich heiße Paul.",
+   "Ich gehe nach Hause."
+  ],
+  "answer": "Gut, danke. Und dir?",
+  "explanation": {
+   "es": "„Wie geht es dir?“ pregunta cómo estás.",
+   "de": "„Wie geht es dir?“ fragt nach dem Befinden.",
+   "en": "„Wie geht es dir?“ asks how you are."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-ddabe1560a2b",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Herkunft",
+  "sentence": "Frau Klein: Woher kommen Sie?\nHerr Ruiz: ___",
+  "options": [
+   "Ich komme aus Mexiko.",
+   "Ich wohne seit zwei Jahren.",
+   "Ich komme um neun."
+  ],
+  "answer": "Ich komme aus Mexiko.",
+  "explanation": {
+   "es": "„Woher?“ pregunta por el origen: „aus + país“.",
+   "de": "„Woher?“ fragt nach der Herkunft: „aus + Land“.",
+   "en": "„Woher?“ asks where you're from: „aus + country“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-d2aa74136a9f",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Wohnort",
+  "sentence": "Max: Wo wohnst du?\nSara: ___",
+  "options": [
+   "Nach Hamburg.",
+   "Aus Hamburg.",
+   "In Hamburg."
+  ],
+  "answer": "In Hamburg.",
+  "explanation": {
+   "es": "„Wo?“ pide un lugar: „in Hamburg“.",
+   "de": "„Wo?“ fragt nach dem Ort: „in Hamburg“.",
+   "en": "„Wo?“ asks for a place: „in Hamburg“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-d04df36cd327",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Alter",
+  "sentence": "Oma: Wie alt bist du?\nMia: ___",
+  "options": [
+   "Es ist sieben Uhr.",
+   "Ich habe sieben.",
+   "Ich bin sieben."
+  ],
+  "answer": "Ich bin sieben.",
+  "explanation": {
+   "es": "La edad se dice con „sein“: „Ich bin sieben“.",
+   "de": "Das Alter sagt man mit „sein“: „Ich bin sieben“.",
+   "en": "Age uses „sein“: „Ich bin sieben“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-d1ba93cfe125",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Sprachen",
+  "sentence": "Jan: Sprichst du Englisch?\nLucía: ___",
+  "options": [
+   "Ja, ein bisschen.",
+   "Nein, ich bin müde.",
+   "Ja, aus Spanien."
+  ],
+  "answer": "Ja, ein bisschen.",
+  "explanation": {
+   "es": "Pregunta de sí/no sobre hablar inglés.",
+   "de": "Ja/Nein-Frage zum Sprechen: „Ja, ein bisschen.“",
+   "en": "A yes/no question about speaking English."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-dba88fbfac37",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Café",
+  "sentence": "Kellner: Was möchten Sie trinken?\nGast: ___",
+  "options": [
+   "Ein Stück Kuchen, danke.",
+   "Einen Kaffee, bitte.",
+   "Ich möchte zahlen."
+  ],
+  "answer": "Einen Kaffee, bitte.",
+  "explanation": {
+   "es": "Te preguntan qué quieres beber: una bebida.",
+   "de": "Gefragt ist ein Getränk.",
+   "en": "You're asked for a drink."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-dfb9f08e59e7",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Café",
+  "sentence": "Gast: Was kostet der Tee?\nKellner: ___",
+  "options": [
+   "Zwei Euro fünfzig.",
+   "Er ist heiß.",
+   "Mit Milch, bitte."
+  ],
+  "answer": "Zwei Euro fünfzig.",
+  "explanation": {
+   "es": "„Was kostet …?“ pregunta el precio.",
+   "de": "„Was kostet …?“ fragt nach dem Preis.",
+   "en": "„Was kostet …?“ asks for the price."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-d6fe664158e8",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Café",
+  "sentence": "Gast: Ich möchte bitte zahlen.\nKellner: ___",
+  "options": [
+   "Zusammen oder getrennt?",
+   "Was möchten Sie trinken?",
+   "Guten Appetit!"
+  ],
+  "answer": "Zusammen oder getrennt?",
+  "explanation": {
+   "es": "Al pagar en Alemania preguntan si juntos o por separado.",
+   "de": "Beim Zahlen fragt man: zusammen oder getrennt?",
+   "en": "When paying, waiters ask: together or separately?"
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-dad3681b6abf",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Uhrzeit",
+  "sentence": "Tim: Wie spät ist es?\nAna: ___",
+  "options": [
+   "Es ist halb drei.",
+   "Es ist Montag.",
+   "Ich bin spät."
+  ],
+  "answer": "Es ist halb drei.",
+  "explanation": {
+   "es": "„Wie spät ist es?“ pregunta la hora.",
+   "de": "„Wie spät ist es?“ fragt nach der Uhrzeit.",
+   "en": "„Wie spät ist es?“ asks for the time."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-d11eb100606e",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Termin",
+  "sentence": "Ärztin: Wann haben Sie Zeit?\nHerr Lopez: ___",
+  "options": [
+   "Seit drei Tagen.",
+   "Im Krankenhaus.",
+   "Am Dienstag um zehn."
+  ],
+  "answer": "Am Dienstag um zehn.",
+  "explanation": {
+   "es": "„Wann?“ pide un momento: día y hora.",
+   "de": "„Wann?“ fragt nach einem Zeitpunkt.",
+   "en": "„Wann?“ asks for a point in time."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-da13ac79b5bf",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Einkaufen",
+  "sentence": "Verkäufer: Kann ich Ihnen helfen?\nKundin: ___",
+  "options": [
+   "Ja, ich helfe gern.",
+   "Ja, ich suche eine Jacke.",
+   "Nein, ich bin Lehrerin."
+  ],
+  "answer": "Ja, ich suche eine Jacke.",
+  "explanation": {
+   "es": "En una tienda dices qué buscas.",
+   "de": "Im Geschäft sagt man, was man sucht.",
+   "en": "In a shop you say what you're looking for."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-dbe913138601",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Einkaufen",
+  "sentence": "Kundin: Haben Sie die Hose auch in Größe 38?\nVerkäufer: ___",
+  "options": [
+   "Ja, einen Moment, bitte.",
+   "Sie kostet 38 Euro.",
+   "Ich bin 38."
+  ],
+  "answer": "Ja, einen Moment, bitte.",
+  "explanation": {
+   "es": "Preguntan por una talla; la respuesta trata de la talla.",
+   "de": "Gefragt ist eine Größe.",
+   "en": "The question is about a size."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-dc0fc6eaf585",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Wegbeschreibung",
+  "sentence": "Tourist: Entschuldigung, wo ist der Bahnhof?\nFrau: ___",
+  "options": [
+   "Um acht Uhr.",
+   "Mit dem Zug.",
+   "Geradeaus und dann links."
+  ],
+  "answer": "Geradeaus und dann links.",
+  "explanation": {
+   "es": "„Wo ist …?“ pide una dirección.",
+   "de": "„Wo ist …?“ fragt nach dem Weg.",
+   "en": "„Wo ist …?“ asks for directions."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-d17f12532c45",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Telefon",
+  "sentence": "Herr Wolf: Hallo, hier ist Wolf. Ist Frau Berg da?\nKollegin: ___",
+  "options": [
+   "Nein, danke.",
+   "Nein, sie ist leider nicht da.",
+   "Ja, ich bin Frau Wolf."
+  ],
+  "answer": "Nein, sie ist leider nicht da.",
+  "explanation": {
+   "es": "Preguntan si la señora Berg está.",
+   "de": "Gefragt ist, ob Frau Berg da ist.",
+   "en": "The caller asks if Ms Berg is there."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-d5d328b028e7",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Familie",
+  "sentence": "Ben: Hast du Geschwister?\nLea: ___",
+  "options": [
+   "Ja, zwei Katzen.",
+   "Nein, ich habe Hunger.",
+   "Ja, einen Bruder."
+  ],
+  "answer": "Ja, einen Bruder.",
+  "explanation": {
+   "es": "„Geschwister“ son hermanos.",
+   "de": "„Geschwister“ sind Brüder und Schwestern.",
+   "en": "„Geschwister“ means siblings."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-d9973845d330",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Beruf",
+  "sentence": "Nachbarin: Was sind Sie von Beruf?\nHerr Diaz: ___",
+  "options": [
+   "Ich bin verheiratet.",
+   "Ich bin Koch.",
+   "Ich bin aus Peru."
+  ],
+  "answer": "Ich bin Koch.",
+  "explanation": {
+   "es": "Preguntan por la profesión.",
+   "de": "Gefragt ist der Beruf.",
+   "en": "The question is about the job."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-d413cdb49663",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Hobby",
+  "sentence": "Kim: Was machst du gern in der Freizeit?\nLeo: ___",
+  "options": [
+   "Ich arbeite bei Siemens.",
+   "Ich wohne gern hier.",
+   "Ich spiele gern Fußball."
+  ],
+  "answer": "Ich spiele gern Fußball.",
+  "explanation": {
+   "es": "Tiempo libre: un hobby.",
+   "de": "In der Freizeit: ein Hobby.",
+   "en": "Free time: a hobby."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-d51e5edddf49",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Verabredung",
+  "sentence": "Jonas: Kommst du mit ins Kino?\nEva: ___",
+  "options": [
+   "Ja, ich bin im Kino.",
+   "Gern! Wann?",
+   "Nein, ich komme aus Köln."
+  ],
+  "answer": "Gern! Wann?",
+  "explanation": {
+   "es": "Es una invitación: aceptas y preguntas cuándo.",
+   "de": "Eine Einladung: annehmen und nach der Zeit fragen.",
+   "en": "An invitation: accept and ask when."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-d8365069d057",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Verabredung",
+  "sentence": "Eva: Treffen wir uns um sieben?\nJonas: ___",
+  "options": [
+   "Okay, bis dann!",
+   "Es ist sieben.",
+   "Ich bin sieben Jahre alt."
+  ],
+  "answer": "Okay, bis dann!",
+  "explanation": {
+   "es": "Propuesta de hora: aceptas y te despides.",
+   "de": "Ein Zeitvorschlag: zustimmen und verabschieden.",
+   "en": "A suggested time: agree and say goodbye."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-d41a79ca1000",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Wetter",
+  "sentence": "Ole: Wie ist das Wetter heute?\nIna: ___",
+  "options": [
+   "Es ist sonnig und warm.",
+   "Ich habe einen Schirm gekauft.",
+   "Heute ist Freitag."
+  ],
+  "answer": "Es ist sonnig und warm.",
+  "explanation": {
+   "es": "Preguntan por el tiempo.",
+   "de": "Gefragt ist das Wetter.",
+   "en": "The question is about the weather."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-dd1c001abe13",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Supermarkt",
+  "sentence": "Kassiererin: Brauchen Sie eine Tüte?\nKunde: ___",
+  "options": [
+   "Nein, danke.",
+   "Ich zahle mit Karte, danke.",
+   "Ja, ich brauche Brot."
+  ],
+  "answer": "Nein, danke.",
+  "explanation": {
+   "es": "Pregunta de sí o no por una bolsa.",
+   "de": "Ja/Nein-Frage nach einer Tüte.",
+   "en": "A yes/no question about a bag."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-dafd9cf7a67f",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Supermarkt",
+  "sentence": "Kunde: Wo finde ich Milch?\nMitarbeiterin: ___",
+  "options": [
+   "Ja, wir haben Brot.",
+   "Sie kostet einen Euro.",
+   "Dort hinten, rechts."
+  ],
+  "answer": "Dort hinten, rechts.",
+  "explanation": {
+   "es": "„Wo finde ich …?“ pide un lugar.",
+   "de": "„Wo finde ich …?“ fragt nach dem Ort.",
+   "en": "„Wo finde ich …?“ asks for the place."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-db08161a5067",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Entschuldigung",
+  "sentence": "Mann: Oh, Entschuldigung!\nFrau: ___",
+  "options": [
+   "Kein Problem.",
+   "Danke, mir geht's gut.",
+   "Bitte schön, hier ist der Tee."
+  ],
+  "answer": "Kein Problem.",
+  "explanation": {
+   "es": "A una disculpa respondes „Kein Problem“.",
+   "de": "Auf eine Entschuldigung antwortet man „Kein Problem“.",
+   "en": "You answer an apology with „Kein Problem“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-db27ddfec07f",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Dank",
+  "sentence": "Kollege: Danke für den Kaffee!\nMila: ___",
+  "options": [
+   "Guten Tag.",
+   "Gern geschehen.",
+   "Ja, bitte."
+  ],
+  "answer": "Gern geschehen.",
+  "explanation": {
+   "es": "A „Danke“ respondes „Gern geschehen“ o „Bitte“.",
+   "de": "Auf „Danke“ sagt man „Gern geschehen“.",
+   "en": "You reply to „Danke“ with „Gern geschehen“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-d778ca260ef1",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Abschied",
+  "sentence": "Lehrer: Tschüss, bis morgen!\nSchülerin: ___",
+  "options": [
+   "Tschüss, bis morgen!",
+   "Guten Morgen!",
+   "Wie geht's?"
+  ],
+  "answer": "Tschüss, bis morgen!",
+  "explanation": {
+   "es": "Despedida: respondes con otra despedida.",
+   "de": "Auf eine Verabschiedung antwortet man genauso.",
+   "en": "You answer a goodbye with a goodbye."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-d7daf50fba1f",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Hotel",
+  "sentence": "Rezeption: Wie ist Ihr Name, bitte?\nGast: ___",
+  "options": [
+   "Ich nehme ein Zimmer.",
+   "Martínez, Carlos Martínez.",
+   "Aus Mexiko-Stadt, danke."
+  ],
+  "answer": "Martínez, Carlos Martínez.",
+  "explanation": {
+   "es": "Preguntan tu apellido.",
+   "de": "Gefragt ist der Name.",
+   "en": "The question is your name."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-d522b3393ac6",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Hotel",
+  "sentence": "Gast: Wann gibt es Frühstück?\nRezeption: ___",
+  "options": [
+   "Im ersten Stock, links.",
+   "Brot und Kaffee.",
+   "Von sieben bis zehn Uhr."
+  ],
+  "answer": "Von sieben bis zehn Uhr.",
+  "explanation": {
+   "es": "„Wann?“ pregunta por un horario.",
+   "de": "„Wann?“ fragt nach der Zeit.",
+   "en": "„Wann?“ asks about the time."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-d96d9d51a12e",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Bahnhof",
+  "sentence": "Reisende: Wann fährt der Zug nach München?\nMitarbeiter: ___",
+  "options": [
+   "München ist schön.",
+   "Er fährt schnell.",
+   "Um 14:20 Uhr von Gleis 5."
+  ],
+  "answer": "Um 14:20 Uhr von Gleis 5.",
+  "explanation": {
+   "es": "Preguntan la hora de salida.",
+   "de": "Gefragt ist die Abfahrtszeit.",
+   "en": "The question is the departure time."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-d49193ab7608",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Bahnhof",
+  "sentence": "Reisender: Eine Fahrkarte nach Köln, bitte.\nMitarbeiterin: ___",
+  "options": [
+   "Köln ist im Westen.",
+   "Gute Reise, tschüss!",
+   "Einfach oder hin und zurück?"
+  ],
+  "answer": "Einfach oder hin und zurück?",
+  "explanation": {
+   "es": "Al comprar un billete preguntan si es solo ida o ida y vuelta.",
+   "de": "Beim Fahrkartenkauf fragt man: einfach oder hin und zurück?",
+   "en": "When buying a ticket you're asked: single or return?"
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-de1e399b51a6",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Arzt",
+  "sentence": "Arzt: Was fehlt Ihnen?\nPatientin: ___",
+  "options": [
+   "Mir fehlt das Geld.",
+   "Ich habe Kopfschmerzen.",
+   "Ich bin Patientin."
+  ],
+  "answer": "Ich habe Kopfschmerzen.",
+  "explanation": {
+   "es": "„Was fehlt Ihnen?“ pregunta qué te duele.",
+   "de": "„Was fehlt Ihnen?“ fragt nach Beschwerden.",
+   "en": "„Was fehlt Ihnen?“ asks what's wrong with you."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-dd45f8e848fb",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Wohnung",
+  "sentence": "Pia: Wie groß ist deine Wohnung?\nNico: ___",
+  "options": [
+   "Sie ist in Berlin.",
+   "Sie hat drei Zimmer.",
+   "Sie ist sehr teuer, die Miete."
+  ],
+  "answer": "Sie hat drei Zimmer.",
+  "explanation": {
+   "es": "Preguntan por el tamaño.",
+   "de": "Gefragt ist die Größe.",
+   "en": "The question is about the size."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-d6ef03d877b4",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Geburtstag",
+  "sentence": "Freundin: Wann hast du Geburtstag?\nAli: ___",
+  "options": [
+   "Mit Kuchen.",
+   "Am 3. Mai.",
+   "Ich bin 25."
+  ],
+  "answer": "Am 3. Mai.",
+  "explanation": {
+   "es": "Preguntan la fecha del cumpleaños.",
+   "de": "Gefragt ist das Datum.",
+   "en": "The question is the date."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-d1d516053028",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Geburtstag",
+  "sentence": "Ali: Ich habe heute Geburtstag!\nFreundin: ___",
+  "options": [
+   "Viel Glück beim Test!",
+   "Gute Besserung!",
+   "Herzlichen Glückwunsch!"
+  ],
+  "answer": "Herzlichen Glückwunsch!",
+  "explanation": {
+   "es": "En un cumpleaños se dice „Herzlichen Glückwunsch“.",
+   "de": "Zum Geburtstag sagt man „Herzlichen Glückwunsch“.",
+   "en": "On a birthday you say „Herzlichen Glückwunsch“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-d84a9e4a71a4",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Krank",
+  "sentence": "Kollegin: Ich bin krank.\nChef: ___",
+  "options": [
+   "Gute Besserung!",
+   "Guten Appetit!",
+   "Schönes Wochenende!"
+  ],
+  "answer": "Gute Besserung!",
+  "explanation": {
+   "es": "A alguien enfermo le deseas „Gute Besserung“.",
+   "de": "Kranken wünscht man „Gute Besserung“.",
+   "en": "You wish a sick person „Gute Besserung“."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-d0843c6fecaa",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Essen",
+  "sentence": "Mutter: Möchtest du noch Suppe?\nKind: ___",
+  "options": [
+   "Die Suppe heißt Gulasch.",
+   "Nein, danke, ich bin satt.",
+   "Ja, ich bin müde."
+  ],
+  "answer": "Nein, danke, ich bin satt.",
+  "explanation": {
+   "es": "„satt“ significa que ya no tienes hambre.",
+   "de": "„satt“ heißt: kein Hunger mehr.",
+   "en": "„satt“ means you're full."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-d899850dbd27",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Restaurant",
+  "sentence": "Kellnerin: Hat es Ihnen geschmeckt?\nGast: ___",
+  "options": [
+   "Nein, ich möchte Wasser.",
+   "Ja, ich bin Gast.",
+   "Ja, sehr gut, danke."
+  ],
+  "answer": "Ja, sehr gut, danke.",
+  "explanation": {
+   "es": "Preguntan si te gustó la comida.",
+   "de": "Gefragt ist, ob das Essen gut war.",
+   "en": "The question is whether the food was good."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-dd40b9a84824",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Kurs",
+  "sentence": "Lehrerin: Haben Sie Fragen?\nKursteilnehmer: ___",
+  "options": [
+   "Nein, ich heiße Omar.",
+   "Ja, was heißt „Termin“?",
+   "Ja, ich habe einen Bruder."
+  ],
+  "answer": "Ja, was heißt „Termin“?",
+  "explanation": {
+   "es": "Al tener una pregunta, la haces.",
+   "de": "Wer eine Frage hat, stellt sie.",
+   "en": "If you have a question, you ask it."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-da9890a60971",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Kurs",
+  "sentence": "Kursteilnehmerin: Können Sie das bitte wiederholen?\nLehrer: ___",
+  "options": [
+   "Ja, ich kann schwimmen.",
+   "Nein, ich wohne hier.",
+   "Natürlich. Noch einmal langsam."
+  ],
+  "answer": "Natürlich. Noch einmal langsam.",
+  "explanation": {
+   "es": "Piden repetir; el profesor repite.",
+   "de": "Die Bitte ist: noch einmal sagen.",
+   "en": "The request is to say it again."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-d2e79ef8509d",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Nummer",
+  "sentence": "Sekretärin: Wie ist Ihre Telefonnummer?\nHerr Kahn: ___",
+  "options": [
+   "Ich telefoniere gern.",
+   "0176 23 45 67.",
+   "In der Bergstraße 4."
+  ],
+  "answer": "0176 23 45 67.",
+  "explanation": {
+   "es": "Te piden el número de teléfono.",
+   "de": "Gefragt ist die Telefonnummer.",
+   "en": "You're asked for your phone number."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-d842b7c5a76e",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Adresse",
+  "sentence": "Beamtin: Wie ist Ihre Adresse?\nFrau Silva: ___",
+  "options": [
+   "Gartenstraße 12, in Bonn.",
+   "Meine Nummer ist 12.",
+   "Ich bin aus Brasilien."
+  ],
+  "answer": "Gartenstraße 12, in Bonn.",
+  "explanation": {
+   "es": "„Adresse“: calle, número y ciudad.",
+   "de": "„Adresse“: Straße, Nummer, Stadt.",
+   "en": "„Adresse“: street, number and city."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-d752de639d58",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Buchstabieren",
+  "sentence": "Rezeption: Wie schreibt man das?\nGast: ___",
+  "options": [
+   "R-U-I-Z.",
+   "Mit einem Kuli.",
+   "Das schreibt man schnell."
+  ],
+  "answer": "R-U-I-Z.",
+  "explanation": {
+   "es": "Te piden deletrear.",
+   "de": "Man soll buchstabieren.",
+   "en": "You're asked to spell it."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-d684c64fa1a9",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Bus",
+  "sentence": "Fahrgast: Fährt der Bus zum Zentrum?\nBusfahrer: ___",
+  "options": [
+   "Nein, ich bin der Fahrer.",
+   "Ja, steigen Sie ein.",
+   "Ja, der Bus ist rot."
+  ],
+  "answer": "Ja, steigen Sie ein.",
+  "explanation": {
+   "es": "Pregunta si el autobús va al centro.",
+   "de": "Gefragt ist, ob der Bus ins Zentrum fährt.",
+   "en": "The question is whether the bus goes downtown."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-dd34ffdbc9a3",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Wochenende",
+  "sentence": "Kollege: Was machst du am Wochenende?\nRosa: ___",
+  "options": [
+   "Ich besuche meine Eltern.",
+   "Ich habe am Montag Zeit.",
+   "Das Wochenende ist kurz."
+  ],
+  "answer": "Ich besuche meine Eltern.",
+  "explanation": {
+   "es": "Preguntan por tus planes.",
+   "de": "Gefragt sind deine Pläne.",
+   "en": "You're asked about your plans."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-df4ed7788d54",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Kleidung",
+  "sentence": "Mia: Wie findest du mein Kleid?\nLara: ___",
+  "options": [
+   "Ich finde es nicht.",
+   "Im Schrank.",
+   "Sehr schön! Die Farbe passt dir."
+  ],
+  "answer": "Sehr schön! Die Farbe passt dir.",
+  "explanation": {
+   "es": "„Wie findest du …?“ pide tu opinión.",
+   "de": "„Wie findest du …?“ fragt nach der Meinung.",
+   "en": "„Wie findest du …?“ asks for your opinion."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-d9d2c3d5c464",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Bäckerei",
+  "sentence": "Verkäuferin: Was darf es sein?\nKunde: ___",
+  "options": [
+   "Vier Brötchen, bitte.",
+   "Ja, das darf ich.",
+   "Ich bin Kunde."
+  ],
+  "answer": "Vier Brötchen, bitte.",
+  "explanation": {
+   "es": "„Was darf es sein?“ = ¿qué desea?",
+   "de": "„Was darf es sein?“ heißt: Was möchten Sie?",
+   "en": "„Was darf es sein?“ means: what would you like?"
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-db91f963353c",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Bäckerei",
+  "sentence": "Verkäuferin: Sonst noch etwas?\nKunde: ___",
+  "options": [
+   "Danke, mir geht's gut.",
+   "Nein, danke, das ist alles.",
+   "Ja, das ist teuer."
+  ],
+  "answer": "Nein, danke, das ist alles.",
+  "explanation": {
+   "es": "„Sonst noch etwas?“ pregunta si quieres algo más.",
+   "de": "„Sonst noch etwas?“ fragt: Noch mehr?",
+   "en": "„Sonst noch etwas?“ asks if you want anything else."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-df8e6c82cc6a",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Haustier",
+  "sentence": "Kind: Hast du ein Haustier?\nNachbar: ___",
+  "options": [
+   "Nein, ich habe Durst.",
+   "Ja, ein Haus mit Garten.",
+   "Ja, einen Hund. Er heißt Rex."
+  ],
+  "answer": "Ja, einen Hund. Er heißt Rex.",
+  "explanation": {
+   "es": "„Haustier“ es una mascota.",
+   "de": "„Haustier“: Hund, Katze …",
+   "en": "„Haustier“ means pet."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-dc9d6cc8cb47",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Sport",
+  "sentence": "Trainer: Kannst du schwimmen?\nJunge: ___",
+  "options": [
+   "Nein, ich bin zehn.",
+   "Ja, im Schwimmbad ist es kalt.",
+   "Ja, sehr gut."
+  ],
+  "answer": "Ja, sehr gut.",
+  "explanation": {
+   "es": "Pregunta de capacidad: sí o no.",
+   "de": "Ja/Nein-Frage zur Fähigkeit.",
+   "en": "A yes/no question about ability."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-d1fe142e6685",
+  "level": "A1",
+  "kind": "dialog",
+  "topic": "Morgen",
+  "sentence": "Mutter: Guten Morgen! Hast du gut geschlafen?\nSohn: ___",
+  "options": [
+   "Gute Nacht!",
+   "Ja, sehr gut. Und du?",
+   "Ja, ich frühstücke gern."
+  ],
+  "answer": "Ja, sehr gut. Und du?",
+  "explanation": {
+   "es": "Preguntan si dormiste bien.",
+   "de": "Gefragt ist, ob du gut geschlafen hast.",
+   "en": "You're asked if you slept well."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
   "id": "a1-r0c922e785ba",
   "level": "A1",
   "kind": "reading",

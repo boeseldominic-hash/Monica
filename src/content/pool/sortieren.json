@@ -1,0 +1,1049 @@
+{
+ "essentrinken": {
+  "levels": [
+   "A1"
+  ],
+  "topic": "Wortschatz",
+  "cats": [
+   {
+    "label": {
+     "de": "Essen",
+     "es": "Comida",
+     "en": "Food"
+    },
+    "words": [
+     "das Brot",
+     "der Käse",
+     "der Apfel",
+     "die Suppe",
+     "das Ei",
+     "der Reis",
+     "die Banane",
+     "die Wurst",
+     "der Kuchen",
+     "die Kartoffel"
+    ]
+   },
+   {
+    "label": {
+     "de": "Getränke",
+     "es": "Bebidas",
+     "en": "Drinks"
+    },
+    "words": [
+     "der Kaffee",
+     "der Tee",
+     "das Wasser",
+     "der Saft",
+     "die Milch",
+     "das Bier",
+     "der Wein",
+     "die Limonade",
+     "der Kakao"
+    ]
+   }
+  ]
+ },
+ "kleidungmoebel": {
+  "levels": [
+   "A1"
+  ],
+  "topic": "Wortschatz",
+  "cats": [
+   {
+    "label": {
+     "de": "Kleidung",
+     "es": "Ropa",
+     "en": "Clothes"
+    },
+    "words": [
+     "die Hose",
+     "das Hemd",
+     "der Rock",
+     "die Jacke",
+     "der Pullover",
+     "das Kleid",
+     "die Socke",
+     "der Schuh",
+     "die Mütze"
+    ]
+   },
+   {
+    "label": {
+     "de": "Möbel",
+     "es": "Muebles",
+     "en": "Furniture"
+    },
+    "words": [
+     "der Tisch",
+     "der Stuhl",
+     "das Bett",
+     "der Schrank",
+     "das Sofa",
+     "das Regal",
+     "die Lampe",
+     "der Sessel"
+    ]
+   }
+  ]
+ },
+ "familieberuf": {
+  "levels": [
+   "A1"
+  ],
+  "topic": "Wortschatz",
+  "cats": [
+   {
+    "label": {
+     "de": "Familie",
+     "es": "Familia",
+     "en": "Family"
+    },
+    "words": [
+     "die Mutter",
+     "der Vater",
+     "die Schwester",
+     "der Bruder",
+     "die Oma",
+     "der Opa",
+     "die Tante",
+     "der Onkel",
+     "die Tochter",
+     "der Sohn"
+    ]
+   },
+   {
+    "label": {
+     "de": "Berufe",
+     "es": "Profesiones",
+     "en": "Jobs"
+    },
+    "words": [
+     "der Arzt",
+     "die Lehrerin",
+     "der Koch",
+     "die Verkäuferin",
+     "der Polizist",
+     "die Ärztin",
+     "der Kellner",
+     "die Ingenieurin",
+     "der Bäcker"
+    ]
+   }
+  ]
+ },
+ "frageworte": {
+  "levels": [
+   "A1"
+  ],
+  "topic": "W-Fragen",
+  "cats": [
+   {
+    "label": {
+     "de": "Ort: wo? wohin?",
+     "es": "Lugar",
+     "en": "Place"
+    },
+    "words": [
+     "in Berlin",
+     "nach Hause",
+     "im Büro",
+     "zur Arbeit",
+     "am Strand",
+     "in die Stadt",
+     "zu Hause",
+     "ins Kino"
+    ]
+   },
+   {
+    "label": {
+     "de": "Zeit: wann?",
+     "es": "Tiempo",
+     "en": "Time"
+    },
+    "words": [
+     "um acht Uhr",
+     "am Montag",
+     "im Sommer",
+     "heute",
+     "morgen früh",
+     "nach dem Essen",
+     "am Wochenende",
+     "im Mai"
+    ]
+   }
+  ]
+ },
+ "verbennomen": {
+  "levels": [
+   "A1"
+  ],
+  "topic": "Wortarten",
+  "cats": [
+   {
+    "label": {
+     "de": "Verb",
+     "es": "Verbo",
+     "en": "Verb"
+    },
+    "words": [
+     "wohnen",
+     "arbeiten",
+     "kochen",
+     "schlafen",
+     "lernen",
+     "spielen",
+     "trinken",
+     "fahren",
+     "kaufen",
+     "lesen"
+    ]
+   },
+   {
+    "label": {
+     "de": "Nomen",
+     "es": "Sustantivo",
+     "en": "Noun"
+    },
+    "words": [
+     "die Wohnung",
+     "die Arbeit",
+     "der Koch",
+     "der Schlaf",
+     "das Spiel",
+     "das Getränk",
+     "die Fahrt",
+     "der Kauf",
+     "das Buch",
+     "die Schule"
+    ]
+   }
+  ]
+ },
+ "trennbar": {
+  "levels": [
+   "A2"
+  ],
+  "topic": "Trennbare Verben",
+  "cats": [
+   {
+    "label": {
+     "de": "trennbar",
+     "es": "separable",
+     "en": "separable"
+    },
+    "words": [
+     "aufstehen",
+     "einkaufen",
+     "anrufen",
+     "fernsehen",
+     "mitkommen",
+     "abfahren",
+     "ankommen",
+     "zumachen",
+     "aufräumen",
+     "einladen",
+     "ausgehen",
+     "vorbereiten"
+    ]
+   },
+   {
+    "label": {
+     "de": "nicht trennbar",
+     "es": "no separable",
+     "en": "inseparable"
+    },
+    "words": [
+     "besuchen",
+     "verstehen",
+     "bezahlen",
+     "erklären",
+     "vergessen",
+     "gehören",
+     "entscheiden",
+     "beginnen",
+     "erzählen",
+     "verkaufen",
+     "empfehlen",
+     "zerstören"
+    ]
+   }
+  ]
+ },
+ "perfekthilfsverb": {
+  "levels": [
+   "A2"
+  ],
+  "topic": "Perfekt",
+  "cats": [
+   {
+    "label": {
+     "de": "Perfekt mit haben",
+     "es": "Perfekt con haben",
+     "en": "Perfekt with haben"
+    },
+    "words": [
+     "essen",
+     "kaufen",
+     "schlafen",
+     "lesen",
+     "spielen",
+     "arbeiten",
+     "trinken",
+     "sehen",
+     "machen",
+     "schreiben",
+     "lernen"
+    ]
+   },
+   {
+    "label": {
+     "de": "Perfekt mit sein",
+     "es": "Perfekt con sein",
+     "en": "Perfekt with sein"
+    },
+    "words": [
+     "fahren",
+     "gehen",
+     "kommen",
+     "fliegen",
+     "laufen",
+     "bleiben",
+     "aufstehen",
+     "einschlafen",
+     "passieren",
+     "werden",
+     "reisen"
+    ]
+   }
+  ]
+ },
+ "praepakkdat": {
+  "levels": [
+   "A2"
+  ],
+  "topic": "Präpositionen",
+  "cats": [
+   {
+    "label": {
+     "de": "immer Akkusativ",
+     "es": "siempre acusativo",
+     "en": "always accusative"
+    },
+    "words": [
+     "für",
+     "ohne",
+     "gegen",
+     "durch",
+     "um",
+     "bis"
+    ]
+   },
+   {
+    "label": {
+     "de": "immer Dativ",
+     "es": "siempre dativo",
+     "en": "always dative"
+    },
+    "words": [
+     "mit",
+     "bei",
+     "nach",
+     "von",
+     "zu",
+     "aus",
+     "seit",
+     "gegenüber"
+    ]
+   }
+  ]
+ },
+ "partizipform": {
+  "levels": [
+   "A2"
+  ],
+  "topic": "Perfekt",
+  "cats": [
+   {
+    "label": {
+     "de": "regelmäßig (ge-…-t)",
+     "es": "regular (ge-…-t)",
+     "en": "regular (ge-…-t)"
+    },
+    "words": [
+     "gemacht",
+     "gekauft",
+     "gespielt",
+     "gearbeitet",
+     "gewohnt",
+     "gekocht",
+     "gelernt",
+     "gesagt",
+     "gebraucht"
+    ]
+   },
+   {
+    "label": {
+     "de": "unregelmäßig (ge-…-en)",
+     "es": "irregular (ge-…-en)",
+     "en": "irregular (ge-…-en)"
+    },
+    "words": [
+     "gegessen",
+     "getrunken",
+     "geschlafen",
+     "gelesen",
+     "gesehen",
+     "geschrieben",
+     "gefahren",
+     "gefunden",
+     "gesprochen"
+    ]
+   }
+  ]
+ },
+ "konjhauptneben": {
+  "levels": [
+   "B1"
+  ],
+  "topic": "Konnektoren",
+  "cats": [
+   {
+    "label": {
+     "de": "Hauptsatz (Verb an Position 2)",
+     "es": "oración principal (verbo en posición 2)",
+     "en": "main clause (verb in position 2)"
+    },
+    "words": [
+     "und",
+     "aber",
+     "oder",
+     "denn",
+     "sondern"
+    ]
+   },
+   {
+    "label": {
+     "de": "Nebensatz (Verb am Ende)",
+     "es": "oración subordinada (verbo al final)",
+     "en": "subordinate clause (verb at the end)"
+    },
+    "words": [
+     "weil",
+     "dass",
+     "wenn",
+     "obwohl",
+     "als",
+     "damit",
+     "bevor",
+     "nachdem",
+     "ob",
+     "während"
+    ]
+   }
+  ]
+ },
+ "verbkasus": {
+  "levels": [
+   "B1"
+  ],
+  "topic": "Verben und Kasus",
+  "cats": [
+   {
+    "label": {
+     "de": "Verb mit Dativ",
+     "es": "verbo con dativo",
+     "en": "verb with dative"
+    },
+    "words": [
+     "helfen",
+     "danken",
+     "gefallen",
+     "gehören",
+     "antworten",
+     "gratulieren",
+     "schmecken",
+     "passen",
+     "folgen",
+     "vertrauen"
+    ]
+   },
+   {
+    "label": {
+     "de": "Verb mit Akkusativ",
+     "es": "verbo con acusativo",
+     "en": "verb with accusative"
+    },
+    "words": [
+     "besuchen",
+     "brauchen",
+     "kennen",
+     "fragen",
+     "lieben",
+     "suchen",
+     "finden",
+     "verstehen",
+     "anrufen",
+     "kaufen"
+    ]
+   }
+  ]
+ },
+ "wechselpraep": {
+  "levels": [
+   "B1"
+  ],
+  "topic": "Wechselpräpositionen",
+  "cats": [
+   {
+    "label": {
+     "de": "Wo? (Dativ)",
+     "es": "¿dónde? (dativo)",
+     "en": "where? (dative)"
+    },
+    "words": [
+     "im Kino sitzen",
+     "auf dem Tisch liegen",
+     "an der Wand hängen",
+     "in der Küche stehen",
+     "unter dem Bett liegen",
+     "neben dem Fenster stehen"
+    ]
+   },
+   {
+    "label": {
+     "de": "Wohin? (Akkusativ)",
+     "es": "¿adónde? (acusativo)",
+     "en": "where to? (accusative)"
+    },
+    "words": [
+     "ins Kino gehen",
+     "auf den Tisch legen",
+     "an die Wand hängen",
+     "in die Küche stellen",
+     "unter das Bett legen",
+     "neben das Fenster stellen"
+    ]
+   }
+  ]
+ },
+ "reflexiv": {
+  "levels": [
+   "B1"
+  ],
+  "topic": "Reflexive Verben",
+  "cats": [
+   {
+    "label": {
+     "de": "reflexiv mit Akkusativ (mich)",
+     "es": "reflexivo con acusativo (mich)",
+     "en": "reflexive with accusative (mich)"
+    },
+    "words": [
+     "sich freuen",
+     "sich ärgern",
+     "sich beeilen",
+     "sich erholen",
+     "sich verlieben",
+     "sich entschuldigen",
+     "sich anmelden",
+     "sich gewöhnen"
+    ]
+   },
+   {
+    "label": {
+     "de": "reflexiv mit Dativ (mir)",
+     "es": "reflexivo con dativo (mir)",
+     "en": "reflexive with dative (mir)"
+    },
+    "words": [
+     "sich etwas wünschen",
+     "sich etwas vorstellen",
+     "sich etwas merken",
+     "sich etwas leisten",
+     "sich etwas ansehen",
+     "sich die Hände waschen",
+     "sich etwas überlegen",
+     "sich etwas kaufen"
+    ]
+   }
+  ]
+ },
+ "praepkasus3": {
+  "levels": [
+   "B2"
+  ],
+  "topic": "Präpositionen",
+  "cats": [
+   {
+    "label": {
+     "de": "Akkusativ",
+     "es": "acusativo",
+     "en": "accusative"
+    },
+    "words": [
+     "durch",
+     "für",
+     "gegen",
+     "ohne",
+     "um",
+     "entlang"
+    ]
+   },
+   {
+    "label": {
+     "de": "Dativ",
+     "es": "dativo",
+     "en": "dative"
+    },
+    "words": [
+     "aus",
+     "bei",
+     "mit",
+     "nach",
+     "seit",
+     "von",
+     "zu",
+     "gegenüber"
+    ]
+   },
+   {
+    "label": {
+     "de": "Genitiv",
+     "es": "genitivo",
+     "en": "genitive"
+    },
+    "words": [
+     "wegen",
+     "trotz",
+     "während",
+     "innerhalb",
+     "außerhalb",
+     "statt",
+     "aufgrund",
+     "mithilfe"
+    ]
+   }
+  ]
+ },
+ "ndeklination": {
+  "levels": [
+   "B2"
+  ],
+  "topic": "n-Deklination",
+  "cats": [
+   {
+    "label": {
+     "de": "n-Deklination",
+     "es": "declinación en -n",
+     "en": "weak noun (n-declension)"
+    },
+    "words": [
+     "der Kunde",
+     "der Kollege",
+     "der Junge",
+     "der Student",
+     "der Mensch",
+     "der Nachbar",
+     "der Präsident",
+     "der Name",
+     "der Herr",
+     "der Experte",
+     "der Löwe",
+     "der Journalist"
+    ]
+   },
+   {
+    "label": {
+     "de": "normale Deklination",
+     "es": "declinación normal",
+     "en": "regular declension"
+    },
+    "words": [
+     "der Lehrer",
+     "der Freund",
+     "der Tisch",
+     "der Vater",
+     "der Arzt",
+     "der Hund",
+     "der Computer",
+     "der Chef",
+     "der Gast",
+     "der Sohn",
+     "der Bruder",
+     "der Partner"
+    ]
+   }
+  ]
+ },
+ "verbpraep": {
+  "levels": [
+   "B2"
+  ],
+  "topic": "Verben mit Präposition",
+  "cats": [
+   {
+    "label": {
+     "de": "mit „auf“",
+     "es": "con „auf“",
+     "en": "with „auf“"
+    },
+    "words": [
+     "warten",
+     "sich freuen (Zukunft)",
+     "achten",
+     "verzichten",
+     "sich verlassen",
+     "sich konzentrieren",
+     "hoffen",
+     "reagieren",
+     "sich vorbereiten",
+     "bestehen"
+    ]
+   },
+   {
+    "label": {
+     "de": "mit „an“",
+     "es": "con „an“",
+     "en": "with „an“"
+    },
+    "words": [
+     "denken",
+     "sich erinnern",
+     "teilnehmen",
+     "glauben",
+     "zweifeln",
+     "sich gewöhnen",
+     "arbeiten",
+     "leiden",
+     "sich beteiligen",
+     "interessiert sein"
+    ]
+   }
+  ]
+ },
+ "passivart": {
+  "levels": [
+   "B2"
+  ],
+  "topic": "Passiv",
+  "cats": [
+   {
+    "label": {
+     "de": "Vorgangspassiv (werden)",
+     "es": "pasiva de proceso (werden)",
+     "en": "process passive (werden)"
+    },
+    "words": [
+     "Die Tür wird geöffnet.",
+     "Das Haus wird gebaut.",
+     "Der Brief wurde geschrieben.",
+     "Die Straße wird repariert.",
+     "Das Essen wird gekocht.",
+     "Die Rechnung wurde bezahlt."
+    ]
+   },
+   {
+    "label": {
+     "de": "Zustandspassiv (sein)",
+     "es": "pasiva de estado (sein)",
+     "en": "state passive (sein)"
+    },
+    "words": [
+     "Die Tür ist geöffnet.",
+     "Das Haus ist gebaut.",
+     "Der Brief ist geschrieben.",
+     "Die Straße ist repariert.",
+     "Das Essen ist gekocht.",
+     "Die Rechnung ist bezahlt."
+    ]
+   }
+  ]
+ },
+ "konnektorbedeutung": {
+  "levels": [
+   "C1"
+  ],
+  "topic": "Konnektoren",
+  "cats": [
+   {
+    "label": {
+     "de": "Gegensatz / Einschränkung",
+     "es": "contraste / concesión",
+     "en": "contrast / concession"
+    },
+    "words": [
+     "obwohl",
+     "trotzdem",
+     "dennoch",
+     "wohingegen",
+     "allerdings",
+     "zwar … aber",
+     "gleichwohl",
+     "ungeachtet dessen"
+    ]
+   },
+   {
+    "label": {
+     "de": "Grund",
+     "es": "causa",
+     "en": "cause"
+    },
+    "words": [
+     "weil",
+     "da",
+     "denn",
+     "nämlich",
+     "deshalb",
+     "aufgrund dessen",
+     "zumal",
+     "infolgedessen"
+    ]
+   },
+   {
+    "label": {
+     "de": "Ziel / Zweck",
+     "es": "finalidad",
+     "en": "purpose"
+    },
+    "words": [
+     "damit",
+     "um … zu",
+     "zu diesem Zweck",
+     "dazu",
+     "auf dass",
+     "mit dem Ziel"
+    ]
+   }
+  ]
+ },
+ "registerc1": {
+  "levels": [
+   "C1"
+  ],
+  "topic": "Register",
+  "cats": [
+   {
+    "label": {
+     "de": "formell / schriftlich",
+     "es": "formal / escrito",
+     "en": "formal / written"
+    },
+    "words": [
+     "erhalten",
+     "beabsichtigen",
+     "sich befinden",
+     "benötigen",
+     "mitteilen",
+     "zahlreich",
+     "bezüglich",
+     "umgehend",
+     "erwerben",
+     "verfügen über"
+    ]
+   },
+   {
+    "label": {
+     "de": "umgangssprachlich",
+     "es": "coloquial",
+     "en": "colloquial"
+    },
+    "words": [
+     "kriegen",
+     "vorhaben",
+     "rumhängen",
+     "checken",
+     "Bescheid sagen",
+     "jede Menge",
+     "kapieren",
+     "quatschen",
+     "abhauen",
+     "pleite sein"
+    ]
+   }
+  ]
+ },
+ "nvvverb": {
+  "levels": [
+   "C1"
+  ],
+  "topic": "Nomen-Verb-Verbindungen",
+  "cats": [
+   {
+    "label": {
+     "de": "… treffen",
+     "es": "… treffen",
+     "en": "… treffen"
+    },
+    "words": [
+     "eine Entscheidung",
+     "eine Vereinbarung",
+     "Vorbereitungen",
+     "eine Auswahl",
+     "Maßnahmen",
+     "eine Abmachung"
+    ]
+   },
+   {
+    "label": {
+     "de": "… stellen",
+     "es": "… stellen",
+     "en": "… stellen"
+    },
+    "words": [
+     "eine Frage",
+     "einen Antrag",
+     "eine Forderung",
+     "eine Bedingung",
+     "zur Verfügung",
+     "in Frage"
+    ]
+   },
+   {
+    "label": {
+     "de": "… nehmen",
+     "es": "… nehmen",
+     "en": "… nehmen"
+    },
+    "words": [
+     "Rücksicht",
+     "Stellung",
+     "Einfluss",
+     "Abschied",
+     "in Anspruch",
+     "Bezug"
+    ]
+   }
+  ]
+ },
+ "verbgenitiv": {
+  "levels": [
+   "C2"
+  ],
+  "topic": "Verben und Kasus",
+  "cats": [
+   {
+    "label": {
+     "de": "Verb mit Genitiv",
+     "es": "verbo con genitivo",
+     "en": "verb with genitive"
+    },
+    "words": [
+     "gedenken",
+     "bedürfen",
+     "sich bedienen",
+     "sich erinnern (gehoben)",
+     "sich enthalten",
+     "sich rühmen",
+     "sich schämen (gehoben)",
+     "bezichtigen",
+     "sich vergewissern",
+     "harren"
+    ]
+   },
+   {
+    "label": {
+     "de": "Verb mit Dativ",
+     "es": "verbo con dativo",
+     "en": "verb with dative"
+    },
+    "words": [
+     "ähneln",
+     "begegnen",
+     "misstrauen",
+     "widersprechen",
+     "zustimmen",
+     "nachgeben",
+     "ausweichen",
+     "schaden",
+     "nützen",
+     "imponieren"
+    ]
+   }
+  ]
+ },
+ "modalpartikel": {
+  "levels": [
+   "C2"
+  ],
+  "topic": "Modalpartikeln",
+  "cats": [
+   {
+    "label": {
+     "de": "Überraschung / Vorwurf: „ja“, „aber“",
+     "es": "sorpresa / reproche",
+     "en": "surprise / reproach"
+    },
+    "words": [
+     "Das ist ja kalt!",
+     "Du bist aber groß geworden!",
+     "Das ist ja unglaublich!",
+     "Das war aber teuer!",
+     "Du hast ja schon wieder verloren!",
+     "Der ist aber nett!"
+    ]
+   },
+   {
+    "label": {
+     "de": "Bekanntes / Selbstverständliches: „doch“, „eben“",
+     "es": "algo conocido",
+     "en": "something known"
+    },
+    "words": [
+     "Das weißt du doch!",
+     "Es ist eben so.",
+     "Wir waren doch gestern da!",
+     "So ist das eben im Leben.",
+     "Du kennst ihn doch!",
+     "Das geht eben nicht anders."
+    ]
+   }
+  ]
+ },
+ "stilebenec2": {
+  "levels": [
+   "C2"
+  ],
+  "topic": "Register",
+  "cats": [
+   {
+    "label": {
+     "de": "gehoben / literarisch",
+     "es": "culto / literario",
+     "en": "elevated / literary"
+    },
+    "words": [
+     "entschlafen",
+     "das Antlitz",
+     "gewahr werden",
+     "alsbald",
+     "die Gattin",
+     "weilen",
+     "ersuchen",
+     "das Gemach",
+     "jäh",
+     "darben"
+    ]
+   },
+   {
+    "label": {
+     "de": "neutral",
+     "es": "neutral",
+     "en": "neutral"
+    },
+    "words": [
+     "sterben",
+     "das Gesicht",
+     "bemerken",
+     "bald",
+     "die Ehefrau",
+     "sich aufhalten",
+     "bitten",
+     "das Zimmer",
+     "plötzlich",
+     "hungern"
+    ]
+   }
+  ]
+ }
+}

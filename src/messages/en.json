@@ -397,7 +397,12 @@
       "reading": "Read the text and choose the correct answer.",
       "listening": "Listen to the text and answer the question.",
       "dictation": "Listen to the sentence and write it down.",
-      "error": "Tap the wrong word."
+      "error": "Tap the wrong word.",
+      "article": "Pick the right article, fast.",
+      "sort": "Sort the words into the right column.",
+      "dialog": "Pick the reply that fits the conversation.",
+      "transform": "Transform the sentence and pick the right version.",
+      "build": "Build the word from its parts."
     },
     "check": "Check",
     "next": "Next",
@@ -462,7 +467,13 @@
     "dictPlay": "Play sentence",
     "dictSlow": "Slow",
     "dictNoVoice": "Your browser can't read text aloud. Here is the sentence to copy:",
-    "errorFix": "Mistake"
+    "errorFix": "Mistake",
+    "blitzIntro": "{n} nouns, 10 seconds each: der, die or das? One mistake is allowed.",
+    "blitzStart": "Go",
+    "blitzCount": "Word {n} of {total}",
+    "sortHelp": "Tap a word, then the right column. On a computer you can also drag the words.",
+    "buildMeaning": "Meaning",
+    "buildHelp": "Tap the parts in the right order. Not all of them are needed."
   },
   "learnNav": {
     "practice": "Practice",
@@ -815,7 +826,12 @@
       "reading": "Reading",
       "listening": "Listening",
       "dictation": "Dictation",
-      "error": "Spot the mistake"
+      "error": "Spot the mistake",
+      "article": "Article blitz",
+      "sort": "Sorting",
+      "dialog": "Dialogue",
+      "transform": "Transforming",
+      "build": "Word building"
     },
     "tip": {
       "title": "Milly's tip",
@@ -827,7 +843,12 @@
       "reading": "Reading texts are still tricky. Read the question first, then look for the right part of the text.",
       "listening": "Listening is still hard. Play the text slowly first, then at normal speed, and listen for key words.",
       "dictation": "Words still get lost in dictation. Listen slowly first and capitalise nouns.",
-      "error": "Spotting mistakes is still hard. Check every verb (ending, position) and every article (case)."
+      "error": "Spotting mistakes is still hard. Check every verb (ending, position) and every article (case).",
+      "article": "Articles aren't sticking yet. Always learn nouns with their article and watch endings like -ung, -heit, -chen.",
+      "sort": "Sorting is still tricky. Check the rule behind each column in the grammar section.",
+      "dialog": "In conversations the reply doesn't always fit yet. Read the line before carefully: what is being asked?",
+      "transform": "Transforming is still hard. First check that tense and meaning stay the same.",
+      "build": "Word building is still tricky. Learn the typical parts: un-, -bar, -keit, -ung, -los."
     }
   },
   "profile": {
@@ -1080,7 +1101,7 @@
       },
       "allkinds": {
         "name": "Tried it all",
-        "text": "Try all 8 exercise types."
+        "text": "Try all 13 exercise types."
       }
     }
   }

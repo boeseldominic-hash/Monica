@@ -39,6 +39,65 @@ def norm(s):
 
 errors, total = [], 0
 seen = set()
+
+# ── Neue Übungsarten: Dialog ergänzen, Satz umformen, Wortbildung (scripts/pool-src/extra/<art>/<level>*.txt) ──
+# dialog:      thema | Zeile // Zeile // … (genau eine mit ___) | opt1 ; opt2 ; opt3 | lösung | erkl. es | de | en
+# umformen:    thema | ziel-schlüssel | ausgangssatz | opt1 ; opt2 ; opt3 | lösung | erkl. es | de | en
+# wortbildung: thema | un- + lesen + -bar | ablenker ; … | wort | bedeutung es | de | en | erkl. es | de | en
+TRANSFORM = json.loads((ROOT / "scripts" / "pool-src" / "extra" / "ziele.json").read_text())
+
+def fixed_shuffle(lst, seed, avoid=None):
+    out = list(lst)
+    for k in range(20):
+        random.Random(f"{seed}|{k}").shuffle(out)
+        if avoid is None or out != avoid:
+            break
+    return out
+
+def extra_items(level):
+    out = []
+    base = ROOT / "scripts" / "pool-src" / "extra"
+    for art, n in (("dialog", 7), ("umformen", 8), ("wortbildung", 10)):
+        for src in files(base / art, level):
+            for no, line in enumerate(src.read_text().splitlines(), 1):
+                if not line.strip() or line.startswith("#"):
+                    continue
+                f = [x.strip() for x in line.split(" | ")]
+                where = f"extra/{art}/{src.name}:{no}"
+                if len(f) != n: errors.append(f"{where}: {len(f)} Felder statt {n}"); continue
+                if not all(f[:2]) or not all(f[-3:]): errors.append(f"{where}: leeres Pflichtfeld"); continue
+                if art == "dialog":
+                    topic, dia, opts, ans, ees, ede, een = f
+                    turns = [x.strip() for x in dia.split("//") if x.strip()]
+                    opts = [o.strip() for o in opts.split(";") if o.strip()]
+                    if sum(t.count("___") for t in turns) != 1 or len(turns) < 2: errors.append(f"{where}: Dialog braucht genau eine Lücke"); continue
+                    if len(opts) != 3 or ans not in opts or len(set(opts)) != 3: errors.append(f"{where}: 3 Optionen, Lösung darunter"); continue
+                    sent = "\n".join(turns)
+                    fp = hashlib.sha256(f"{level}|dialog|{norm(sent)}".encode()).hexdigest()
+                    item = {"kind": "dialog", "topic": topic, "sentence": sent, "options": fixed_shuffle(opts, fp), "answer": ans}
+                elif art == "umformen":
+                    topic, key, sent, opts, ans, ees, ede, een = f
+                    opts = [o.strip() for o in opts.split(";") if o.strip()]
+                    if key not in TRANSFORM: errors.append(f"{where}: unbekanntes Ziel {key}"); continue
+                    if len(opts) != 3 or ans not in opts or len(set(opts)) != 3: errors.append(f"{where}: 3 Optionen, Lösung darunter"); continue
+                    fp = hashlib.sha256(f"{level}|transform|{norm(sent)}|{key}".encode()).hexdigest()
+                    item = {"kind": "transform", "topic": topic, "sentence": sent, "hint": TRANSFORM[key], "options": fixed_shuffle(opts, fp), "answer": ans}
+                else:
+                    topic, parts, dist, word, mes, mde, men, ees, ede, een = f
+                    pieces = [x.strip() for x in parts.split("+") if x.strip()]
+                    extra = [x.strip() for x in dist.split(";") if x.strip()]
+                    if len(pieces) < 2 or not word or not all([mes, mde, men]): errors.append(f"{where}: Bausteine/Wort/Bedeutung fehlen"); continue
+                    if len(set(pieces + extra)) != len(pieces) + len(extra): errors.append(f"{where}: Baustein doppelt"); continue
+                    fp = hashlib.sha256(f"{level}|build|{norm(word)}".encode()).hexdigest()
+                    item = {"kind": "build", "topic": topic, "sentence": {"es": mes, "de": mde, "en": men}, "hint": word,
+                            "options": fixed_shuffle(pieces + extra, fp, avoid=pieces + extra), "answer": " + ".join(pieces)}
+                if fp in seen: errors.append(f"{where}: doppelt"); continue
+                seen.add(fp)
+                code = {"dialog": "d", "transform": "u", "build": "b"}[item["kind"]]
+                item = {"id": f"{idp(level)}-{code}{fp[:11]}", "level": level.upper(), **item,
+                        "explanation": {"es": ees, "de": ede, "en": een}, "translation": {"es": "", "en": ""}}
+                out.append(item)
+    return out
 for level in TRACKS:
     items = []
     for src in files(ROOT / "scripts" / "pool-src", level):
@@ -81,6 +140,7 @@ for level in TRACKS:
             if opts: item["options"] = opts
             if alts: item["alternatives"] = alts
             items.append(item)
+    items += extra_items(level)
     (ROOT / "src" / "content" / "pool" / f"{level}.json").write_text(json.dumps(items, ensure_ascii=False, indent=1) + "\n")
     total += len(items)
     print(level.upper(), len(items))
@@ -102,6 +162,35 @@ for level in TRACKS:
     vocab[level.upper()] = rows
     print("Vokabeln", level.upper(), len(rows))
 (ROOT / "src" / "content" / "pool" / "vokabeln.json").write_text(json.dumps(vocab, ensure_ascii=False) + "\n")
+
+# Kategorien sortieren: scripts/pool-src/extra/sortieren/*.txt
+#   ## set-id | A1,A2 | thema
+#   = Kategorie de ; es ; en :: wort, wort, wort, …   (2 oder 3 Kategorien, je mind. 4 Wörter)
+sets, cur = {}, None
+for src in sorted((ROOT / "scripts" / "pool-src" / "extra" / "sortieren").glob("*.txt")):
+    for no, line in enumerate(src.read_text().splitlines(), 1):
+        where = f"extra/sortieren/{src.name}:{no}"
+        if not line.strip() or (line.startswith("#") and not line.startswith("## ")):
+            continue
+        if line.startswith("## "):
+            f = [x.strip() for x in line[3:].split(" | ")]
+            if len(f) != 3 or not re.fullmatch(r"[a-z0-9]+", f[0]) or f[0] in sets: errors.append(f"{where}: Kopf ## id | Niveaus | Thema"); cur = None; continue
+            lv = [x.strip() for x in f[1].split(",")]
+            if any(x.lower() not in LEVELS for x in lv): errors.append(f"{where}: Niveau"); cur = None; continue
+            cur = sets[f[0]] = {"levels": lv, "topic": f[2], "cats": []}
+            continue
+        if line.startswith("= ") and cur is not None:
+            head, _, words = line[2:].partition("::")
+            lab = [x.strip() for x in head.split(";")]
+            ws = [w.strip() for w in words.split(",") if w.strip()]
+            if len(lab) != 3 or len(ws) < 4: errors.append(f"{where}: Kategorie braucht 3 Namen und mind. 4 Wörter"); continue
+            cur["cats"].append({"label": {"de": lab[0], "es": lab[1], "en": lab[2]}, "words": ws})
+for sid, st in sets.items():
+    allw = [w for c in st["cats"] for w in c["words"]]
+    if len(st["cats"]) not in (2, 3): errors.append(f"sortieren {sid}: 2 oder 3 Kategorien")
+    if len(set(allw)) != len(allw): errors.append(f"sortieren {sid}: Wort doppelt")
+(ROOT / "src" / "content" / "pool" / "sortieren.json").write_text(json.dumps(sets, ensure_ascii=False, indent=1) + "\n")
+print("Sortier-Sets", len(sets), {l.upper(): sum(1 for s in sets.values() if l.upper() in s["levels"]) for l in LEVELS})
 
 # Lesetexte mit Fragen
 MIN_WORDS = {"a1": 35, "a2": 60, "b1": 75, "b2": 120, "c1": 130, "c2": 140, "med": 90, "tech": 90, "jur": 90}

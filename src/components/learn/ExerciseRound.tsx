@@ -5,7 +5,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { PixelSchnauzer } from "@/components/PixelSchnauzer";
-import { grade, MATCH_SEP, PERFECT_BONUS, pointsFor, type Exercise } from "@/lib/exercises/types";
+import { BUILD_SEP, grade, MATCH_SEP, PERFECT_BONUS, pointsFor, SUMMARY_KINDS, type Exercise } from "@/lib/exercises/types";
 import { forgetSeen, loadProgress, saveRound, type ArchiveEntry } from "@/lib/exercises/local";
 import type { Track } from "@/lib/exercises/types";
 import { ListenPlayer } from "./ListenPlayer";
@@ -157,7 +157,7 @@ export function ExerciseRound({ level }: { level: Track }) {
                 role="status"
               >
                 <p className="font-display text-xl font-bold">{results[index].close ? t("almost") : lastCorrect ? t("correct") : t("wrong")}</p>
-                {results[index].close && (
+                {results[index].close && current.kind !== "article" && (
                   <p className="mt-1">
                     {t("almostNote")} <strong>{current.answer}</strong>
                   </p>
@@ -167,9 +167,15 @@ export function ExerciseRound({ level }: { level: Track }) {
                     {t("errorFix")}: <span className="font-semibold line-through decoration-coral decoration-2">{current.answer}</span> → <strong>{current.hint}</strong>
                   </p>
                 )}
-                {!lastCorrect && current.kind !== "match" && current.kind !== "error" && (
+                {!lastCorrect && !SUMMARY_KINDS.includes(current.kind) && current.kind !== "error" && current.kind !== "build" && (
                   <p className="mt-1">
                     {t("solution")}: <strong>{current.answer}</strong>
+                  </p>
+                )}
+                {current.kind === "build" && (
+                  <p className="mt-1">
+                    {lastCorrect ? "" : `${t("solution")}: `}
+                    <strong>{current.answer} = {current.hint}</strong>
                   </p>
                 )}
                 <p className="mt-2 text-ink-soft">{current.explanation}</p>
@@ -280,6 +286,63 @@ function ExerciseCard({ ex, locked, onAnswer }: { ex: Exercise; locked: boolean;
       )}
 
       {ex.kind === "match" && <MatchBoard ex={ex} locked={locked} onAnswer={onAnswer} />}
+      {ex.kind === "article" && <ArticleBlitz ex={ex} locked={locked} onAnswer={onAnswer} />}
+      {ex.kind === "sort" && <SortBoard ex={ex} locked={locked} onAnswer={onAnswer} />}
+      {ex.kind === "build" && <BuildBoard ex={ex} locked={locked} onAnswer={onAnswer} />}
+
+      {ex.kind === "dialog" && (
+        <div className="mt-5 grid gap-2 rounded-2xl border border-ink/10 bg-cream p-4" data-dialog>
+          {dialogTurns(ex.sentence).map((turn, i) => (
+            <div key={i} className={`flex ${turn.side ? "justify-end" : "justify-start"}`}>
+              <div className={`max-w-[85%] rounded-2xl px-4 py-2.5 ${turn.side ? "rounded-br-sm bg-sky-soft" : "rounded-bl-sm bg-paper"}`}>
+                {turn.name && <p className="text-xs font-bold text-ink-soft">{turn.name}</p>}
+                <p className="text-lg">
+                  {turn.text.split("___").map((part, k, arr) => (
+                    <span key={k}>
+                      {part}
+                      {k < arr.length - 1 && (
+                        <span className="mx-1 inline-block min-w-16 border-b-4 border-dashed border-coral px-1 text-center font-semibold text-coral">
+                          {locked ? ex.answer : "?"}
+                        </span>
+                      )}
+                    </span>
+                  ))}
+                </p>
+              </div>
+            </div>
+          ))}
+        </div>
+      )}
+
+      {ex.kind === "transform" && (
+        <div className="mt-5" data-transform>
+          <p className="rounded-2xl border border-ink/10 bg-cream p-4 font-display text-xl font-bold leading-snug sm:text-2xl">{ex.sentence}</p>
+          <p className="mt-3 font-bold text-coral">→ {ex.hint}</p>
+        </div>
+      )}
+
+      {(ex.kind === "dialog" || ex.kind === "transform") && (
+        <div className="mt-5 grid gap-3">
+          {ex.options.map((o, i) => {
+            const state = !locked ? "" : o === ex.answer ? "bg-mint-soft" : o === given ? "bg-coral-soft" : "opacity-60";
+            return (
+              <button
+                key={o}
+                disabled={locked}
+                data-o={i}
+                onClick={() => {
+                  setGiven(o);
+                  onAnswer(o);
+                }}
+                className={`btn btn-light justify-start !rounded-2xl text-left ${state}`}
+              >
+                <span className="mr-2 font-display font-bold">{"abc"[i]})</span>
+                {o}
+              </button>
+            );
+          })}
+        </div>
+      )}
 
       {ex.kind === "dictation" && <SpeakButtons text={ex.answer} reveal={locked} />}
 
@@ -555,6 +618,240 @@ function MatchBoard({ ex, locked, onAnswer }: { ex: Exercise; locked: boolean; o
             {t("clear")}
           </button>
         </div>
+      )}
+    </div>
+  );
+}
+
+/** Dialogzeilen "Name: Text"; der erste Sprecher steht links, der zweite rechts. */
+export function dialogTurns(text: string) {
+  const names: string[] = [];
+  return text.split("\n").map((line) => {
+    const m = /^([^:]{1,24}):\s*(.*)$/.exec(line);
+    const name = m ? m[1].trim() : "";
+    if (name && !names.includes(name)) names.push(name);
+    return { name, text: m ? m[2] : line, side: name ? names.indexOf(name) % 2 : 0 };
+  });
+}
+
+const ARTICLES = ["der", "die", "das"] as const;
+const ARTICLE_COLORS: Record<string, string> = { der: "bg-sky-soft", die: "bg-coral-soft", das: "bg-mint-soft" };
+const BLITZ_MS = 10000;
+
+/** Artikel-Blitz: Nomen nacheinander, je 10 Sekunden für der, die oder das. */
+function ArticleBlitz({ ex, locked, onAnswer }: { ex: Exercise; locked: boolean; onAnswer: (given: string) => void }) {
+  const t = useTranslations("learn");
+  const [running, setRunning] = useState(false);
+  const [k, setK] = useState(0);
+  const [picks, setPicks] = useState<string[]>([]);
+  const [left, setLeft] = useState(BLITZ_MS);
+  const solution = ex.answer.split(MATCH_SEP);
+
+  useEffect(() => {
+    setRunning(false);
+    setK(0);
+    setPicks([]);
+    setLeft(BLITZ_MS);
+  }, [ex.id]);
+
+  const pick = useCallback(
+    (a: string) => {
+      if (picks.length !== k) return;
+      const next = [...picks, a];
+      setPicks(next);
+      if (next.length === ex.options.length) {
+        setRunning(false);
+        onAnswer(next.join(MATCH_SEP));
+      } else {
+        setK(next.length);
+        setLeft(BLITZ_MS);
+      }
+    },
+    [k, picks, ex.options.length, onAnswer],
+  );
+
+  useEffect(() => {
+    if (!running) return;
+    const started = Date.now();
+    const id = setInterval(() => {
+      const rest = BLITZ_MS - (Date.now() - started);
+      setLeft(Math.max(0, rest));
+      if (rest <= 0) pick("–");
+    }, 100);
+    return () => clearInterval(id);
+  }, [running, k, pick]);
+
+  if (locked)
+    return (
+      <ul className="mt-5 grid gap-2 sm:grid-cols-2" data-article-result>
+        {ex.options.map((noun, i) => {
+          const ok = picks[i] === solution[i];
+          return (
+            <li key={noun} className={`flex items-baseline justify-between gap-3 rounded-2xl px-4 py-2.5 ${ok ? "bg-mint-soft" : "bg-coral-soft"}`}>
+              <span className="font-display text-lg font-bold">{solution[i]} {noun}</span>
+              <span className="text-sm text-ink-soft">{ok ? "✓" : `✗ ${picks[i] ?? "–"}`}</span>
+            </li>
+          );
+        })}
+      </ul>
+    );
+
+  if (!running)
+    return (
+      <div className="mt-5 rounded-2xl border border-ink/10 bg-sun-soft p-6 text-center" data-article-start>
+        <p className="text-lg">{t("blitzIntro", { n: ex.options.length })}</p>
+        <button type="button" className="btn btn-primary mt-4" onClick={() => setRunning(true)}>⚡ {t("blitzStart")}</button>
+      </div>
+    );
+
+  return (
+    <div className="mt-5 text-center" data-article-play>
+      <p className="text-sm font-bold text-ink-soft">{t("blitzCount", { n: k + 1, total: ex.options.length })}</p>
+      <div className="mx-auto mt-2 h-2 max-w-sm rounded-full bg-cream">
+        <div className={`h-2 rounded-full ${left < 3000 ? "bg-coral" : "bg-mint"}`} style={{ width: `${(left / BLITZ_MS) * 100}%` }} />
+      </div>
+      <p className="mt-6 font-display text-5xl font-bold" data-noun>{ex.options[k]}</p>
+      {ex.right?.[k] && <p className="mt-1 text-ink-soft">{ex.right[k]}</p>}
+      <div className="mt-6 grid grid-cols-3 gap-3">
+        {ARTICLES.map((a) => (
+          <button key={a} type="button" data-art={a} onClick={() => pick(a)} className={`btn btn-light !rounded-2xl !py-4 font-display text-2xl ${ARTICLE_COLORS[a]}`}>
+            {a}
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+const SORT_COLORS = ["bg-sky-soft", "bg-coral-soft", "bg-mint-soft"];
+
+/** Kategorien sortieren: Wort antippen (oder ziehen) und in eine Spalte legen. Antwort = Spalten-Nummer je Wort. */
+function SortBoard({ ex, locked, onAnswer }: { ex: Exercise; locked: boolean; onAnswer: (given: string) => void }) {
+  const t = useTranslations("learn");
+  const cats = ex.right ?? [];
+  const [place, setPlace] = useState<(number | null)[]>(() => ex.options.map(() => null));
+  const [sel, setSel] = useState<number | null>(null);
+  const solution = ex.answer.split(MATCH_SEP).map(Number);
+
+  useEffect(() => {
+    setPlace(ex.options.map(() => null));
+    setSel(null);
+  }, [ex.id, ex.options]);
+
+  const drop = (c: number, w = sel) => {
+    if (locked || w === null) return;
+    setPlace((p) => p.map((x, i) => (i === w ? c : x)));
+    setSel(null);
+  };
+  const chip = (w: number, inCol: boolean) => {
+    const ok = locked && place[w] === solution[w];
+    return (
+      <button
+        key={w}
+        type="button"
+        draggable={!locked}
+        onDragStart={(e) => e.dataTransfer.setData("text/plain", String(w))}
+        disabled={locked}
+        data-sw={w}
+        onClick={(e) => {
+          if (inCol && sel !== null) return; // ausgewähltes Wort in diese Spalte legen
+          e.stopPropagation();
+          if (inCol) setPlace((p) => p.map((x, i) => (i === w ? null : x)));
+          else setSel(sel === w ? null : w);
+        }}
+        className={`rounded-xl border border-ink/10 px-3 py-1.5 font-semibold ${
+          locked ? (ok ? "bg-mint-soft" : "bg-coral-soft") : inCol ? "bg-paper" : sel === w ? "bg-sun ring-2 ring-ink" : "bg-paper hover:bg-sun-soft"
+        }`}
+      >
+        {ex.options[w]}
+        {locked && !ok && <span className="ml-1 text-xs text-ink-soft">→ {cats[solution[w]]}</span>}
+      </button>
+    );
+  };
+
+  return (
+    <div className="mt-5" data-sort>
+      <p className="text-sm text-ink-soft">{t("sortHelp")}</p>
+      {!locked && (
+        <div className="mt-3 flex min-h-12 flex-wrap gap-2">{ex.options.map((_, w) => (place[w] === null ? chip(w, false) : null))}</div>
+      )}
+      <div className={`mt-4 grid gap-3 ${cats.length === 3 ? "sm:grid-cols-3" : "grid-cols-2"}`}>
+        {cats.map((c, ci) => (
+          <div
+            key={c}
+            data-col={ci}
+            onClick={() => drop(ci)}
+            onDragOver={(e) => e.preventDefault()}
+            onDrop={(e) => {
+              e.preventDefault();
+              drop(ci, Number(e.dataTransfer.getData("text/plain")));
+            }}
+            className={`min-h-32 cursor-pointer rounded-2xl border-2 border-dashed border-ink/30 p-3 ${SORT_COLORS[ci % 3]} ${sel !== null ? "ring-2 ring-sun" : ""}`}
+          >
+            <p className="font-display text-lg font-bold">{c}</p>
+            <div className="mt-2 flex flex-wrap gap-2">
+              {ex.options.map((_, w) => (place[w] === ci ? chip(w, true) : null))}
+            </div>
+          </div>
+        ))}
+      </div>
+      {!locked && (
+        <div className="mt-5 flex gap-3">
+          <button className="btn btn-primary" disabled={place.some((p) => p === null)} onClick={() => onAnswer(place.map(String).join(MATCH_SEP))}>
+            {t("check")}
+          </button>
+          <button className="btn btn-light" disabled={place.every((p) => p === null)} onClick={() => setPlace(ex.options.map(() => null))}>
+            {t("clear")}
+          </button>
+        </div>
+      )}
+    </div>
+  );
+}
+
+/** Wortbildung: Bausteine in der richtigen Reihenfolge antippen; Ablenker bleiben liegen. */
+function BuildBoard({ ex, locked, onAnswer }: { ex: Exercise; locked: boolean; onAnswer: (given: string) => void }) {
+  const t = useTranslations("learn");
+  const [picked, setPicked] = useState<number[]>([]);
+  useEffect(() => setPicked([]), [ex.id]);
+  return (
+    <div className="mt-5" data-build>
+      <p className="rounded-2xl border border-ink/10 bg-cream p-4 text-lg">
+        <span className="text-sm font-bold text-ink-soft">{t("buildMeaning")}: </span>
+        {ex.sentence}
+      </p>
+      <p className="mt-4 text-sm text-ink-soft">{t("buildHelp")}</p>
+      <div className="mt-3 flex min-h-16 flex-wrap items-center gap-2 rounded-2xl border-2 border-dashed border-ink/50 bg-cream p-3">
+        {picked.map((i, n) => (
+          <span key={i} className="flex items-center gap-2">
+            {n > 0 && <span className="font-bold text-ink-soft">+</span>}
+            <button disabled={locked} onClick={() => setPicked(picked.filter((p) => p !== i))} className="rounded-xl border border-ink/10 bg-sun px-3 py-1.5 font-semibold">
+              {ex.options[i]}
+            </button>
+          </span>
+        ))}
+        {locked && <span className="ml-2 font-display text-xl font-bold">= {ex.hint}</span>}
+      </div>
+      {!locked && (
+        <>
+          <div className="mt-3 flex flex-wrap gap-2">
+            {ex.options.map((w, i) =>
+              picked.includes(i) ? null : (
+                <button key={i} data-piece={i} onClick={() => setPicked([...picked, i])} className="rounded-xl border border-ink/10 bg-paper px-3 py-1.5 font-semibold hover:bg-sun-soft">
+                  {w}
+                </button>
+              ),
+            )}
+          </div>
+          <div className="mt-5 flex gap-3">
+            <button className="btn btn-primary" disabled={picked.length < 2} onClick={() => onAnswer(picked.map((i) => ex.options[i]).join(BUILD_SEP))}>
+              {t("check")}
+            </button>
+            <button className="btn btn-light" onClick={() => setPicked([])} disabled={picked.length === 0}>
+              {t("clear")}
+            </button>
+          </div>
+        </>
       )}
     </div>
   );

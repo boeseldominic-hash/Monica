@@ -33,7 +33,7 @@ export const BADGES: BadgeDef[] = [
   { id: "listener", pose: "lie", prop: "headphones", tone: "bg-mint-soft", need: 25, have: (c) => k(c, "listening", "dictation") },
   { id: "reader", pose: "lie", prop: "glasses", tone: "bg-mint-soft", need: 25, have: (c) => k(c, "reading") },
   { id: "detective", pose: "stand", prop: "glasses", tone: "bg-sky-soft", need: 25, have: (c) => k(c, "error") },
-  { id: "allkinds", pose: "beg", prop: "headphones", tone: "bg-sun-soft", need: 8, have: (c) => Object.values(c.kinds).filter((n) => (n ?? 0) > 0).length },
+  { id: "allkinds", pose: "beg", prop: "headphones", tone: "bg-sun-soft", need: 13, have: (c) => Object.values(c.kinds).filter((n) => (n ?? 0) > 0).length },
 ];
 
 export function badgeStatus(c: BadgeCtx) {
