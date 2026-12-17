@@ -25,8 +25,20 @@
     b.querySelectorAll("[data-filter-cat]").forEach((x) => x.addEventListener("click", () => { cat = x.dataset.filterCat; apply(); }));
   }
 
-  const q = document.querySelector("[data-quiz]");
-  if (q) {
+  // Mini-Test-Versionen: bei jedem Besuch die nächste (wie GrammarQuiz.tsx, gleicher localStorage-Schlüssel)
+  const vw = document.querySelector("[data-quiz-versions]");
+  if (vw) {
+    const vs = [...vw.querySelectorAll("[data-quiz-version]")];
+    let next = 0;
+    try {
+      const store = JSON.parse(localStorage.getItem("dcm-quiz-v1") || "{}");
+      next = typeof store[vw.dataset.slug] === "number" ? (store[vw.dataset.slug] + 1) % vs.length : 0;
+      store[vw.dataset.slug] = next; localStorage.setItem("dcm-quiz-v1", JSON.stringify(store));
+    } catch {}
+    vs.forEach((x, i) => (x.hidden = i !== next));
+  }
+
+  document.querySelectorAll("[data-quiz]").forEach((q) => {
     const items = [...q.querySelectorAll("[data-quiz-item]")];
     const res = q.querySelector("[data-quiz-result]");
     const base = new Map();
@@ -73,5 +85,5 @@
       res.hidden = true;
       const dog = res.querySelector("svg"); if (dog) dog.classList.remove("dog-happy");
     });
-  }
+  });
 })();

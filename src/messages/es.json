@@ -339,13 +339,14 @@
     "wrong": "Incorrecto",
     "right": "Correcto",
     "quiz": "Mini test",
-    "quizIntro": "Ponte a prueba: elige la respuesta correcta.",
+    "quizIntro": "Ponte a prueba: elige la respuesta correcta. Cada vez que vuelvas verás otras preguntas.",
     "correct": "¡Correcto!",
     "incorrect": "No exactamente.",
     "score": "{n} de {total} correctas",
     "retry": "Otra vez",
     "perfect": "¡Guau! Todo correcto.",
-    "levelLabel": "Nivel {level}"
+    "levelLabel": "Nivel {level}",
+    "quizVersion": "Test {n} de {total}"
   },
   "modules": {
     "kicker": "Módulos especiales",

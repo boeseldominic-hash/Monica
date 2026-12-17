@@ -339,13 +339,14 @@
     "wrong": "Wrong",
     "right": "Right",
     "quiz": "Mini quiz",
-    "quizIntro": "Test yourself: pick the right answer.",
+    "quizIntro": "Test yourself: pick the right answer. Each time you come back you get different questions.",
     "correct": "Correct!",
     "incorrect": "Not quite.",
     "score": "{n} of {total} correct",
     "retry": "Try again",
     "perfect": "Woof! All correct.",
-    "levelLabel": "Level {level}"
+    "levelLabel": "Level {level}",
+    "quizVersion": "Test {n} of {total}"
   },
   "modules": {
     "kicker": "Extra modules",

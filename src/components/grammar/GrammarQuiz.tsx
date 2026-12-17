@@ -1,18 +1,50 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { PixelSchnauzer } from "@/components/PixelSchnauzer";
 
 export type QuizItem = { q: string; options: string[]; answer: string; why: string };
+type Labels = { correct: string; incorrect: string; score: string; retry: string; perfect: string; version: string };
 
-/** Mini-Test am Ende einer Lektion. data-Attribute für die statische Vorschau. */
-export function GrammarQuiz({
-  items,
-  labels,
-}: {
-  items: QuizItem[];
-  labels: { correct: string; incorrect: string; score: string; retry: string; perfect: string };
-}) {
+/** Merkt sich pro Thema, welche Version zuletzt dran war; bei jedem Besuch kommt die nächste. */
+export const QUIZ_KEY = "dcm-quiz-v1";
+
+/**
+ * Mini-Test am Ende einer Lektion, in mehreren Versionen. Alle Versionen stehen im HTML (data-quiz-version),
+ * sichtbar ist nur eine. Bei jedem Besuch wechselt die Version. data-Attribute für die statische Vorschau.
+ */
+export function GrammarQuiz({ slug, versions, labels }: { slug: string; versions: QuizItem[][]; labels: Labels }) {
+  const [v, setV] = useState(0);
+
+  useEffect(() => {
+    try {
+      const store = JSON.parse(localStorage.getItem(QUIZ_KEY) || "{}") as Record<string, number>;
+      const next = typeof store[slug] === "number" ? (store[slug] + 1) % versions.length : 0;
+      store[slug] = next;
+      localStorage.setItem(QUIZ_KEY, JSON.stringify(store));
+      setV(next);
+    } catch {
+      /* ohne localStorage bleibt Version 1 */
+    }
+  }, [slug, versions.length]);
+
+  return (
+    <div data-quiz-versions data-slug={slug}>
+      {versions.map((items, i) => (
+        <div key={i} data-quiz-version={i} hidden={i !== v}>
+          {versions.length > 1 && (
+            <p className="mt-3 inline-block rounded-full border border-ink/10 bg-paper px-3 py-1 text-sm font-bold text-ink-soft">
+              {labels.version.replace("{n}", String(i + 1)).replace("{total}", String(versions.length))}
+            </p>
+          )}
+          <QuizVersion items={items} labels={labels} />
+        </div>
+      ))}
+    </div>
+  );
+}
+
+function QuizVersion({ items, labels }: { items: QuizItem[]; labels: Labels }) {
   const [picked, setPicked] = useState<(string | null)[]>(() => items.map(() => null));
   const done = picked.every((p) => p !== null);
   const right = picked.filter((p, i) => p === items[i].answer).length;

@@ -339,13 +339,14 @@
     "wrong": "Falsch",
     "right": "Richtig",
     "quiz": "Mini-Test",
-    "quizIntro": "Teste dich: Wähle die richtige Antwort.",
+    "quizIntro": "Teste dich: Wähle die richtige Antwort. Bei jedem Besuch bekommst du andere Fragen.",
     "correct": "Richtig!",
     "incorrect": "Nicht ganz.",
     "score": "{n} von {total} richtig",
     "retry": "Nochmal",
     "perfect": "Wuff! Alles richtig.",
-    "levelLabel": "Niveau {level}"
+    "levelLabel": "Niveau {level}",
+    "quizVersion": "Test {n} von {total}"
   },
   "modules": {
     "kicker": "Zusatzmodule",

@@ -8,6 +8,7 @@ import { PixelSchnauzer } from "@/components/PixelSchnauzer";
 import { Marked, LEGEND, legendClass } from "@/components/Marked";
 import { Link } from "@/i18n/navigation";
 import { GrammarQuiz } from "@/components/grammar/GrammarQuiz";
+import { EXTRA_QUIZ } from "@/content/grammar-quiz";
 import { routing } from "@/i18n/routing";
 import { getTopic, grammarTopics, type L } from "@/content/grammar";
 
@@ -138,8 +139,11 @@ export default async function GrammarTopicPage({ params }: { params: Promise<{ l
               <h2 className="font-display text-2xl font-bold">{t("quiz")}</h2>
               <p className="mt-1 text-ink-soft">{t("quizIntro")}</p>
               <GrammarQuiz
-                items={topic.quiz.map((q) => ({ q: q.q, options: q.options, answer: q.answer, why: q.why[l] }))}
-                labels={{ correct: t("correct"), incorrect: t("incorrect"), score: t.raw("score"), retry: t("retry"), perfect: t("perfect") }}
+                slug={topic.slug}
+                versions={[topic.quiz, ...(EXTRA_QUIZ[topic.slug] ?? [])].map((set) =>
+                  set.map((q) => ({ q: q.q, options: q.options, answer: q.answer, why: q.why[l] })),
+                )}
+                labels={{ correct: t("correct"), incorrect: t("incorrect"), score: t.raw("score"), retry: t("retry"), perfect: t("perfect"), version: t.raw("quizVersion") }}
               />
             </section>
           )}
