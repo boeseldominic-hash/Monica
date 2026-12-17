@@ -20672,6 +20672,3606 @@
   }
  },
  {
+  "id": "b2-ra177eb5d89e",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welches Problem des Einfamilienhauses nennt der Text?",
+  "options": [
+   "Es hat keinen Garten.",
+   "Es ist schlecht gebaut.",
+   "Es ist zu klein für Familien.",
+   "Es verbraucht viel Fläche und erzeugt lange Autofahrten."
+  ],
+  "answer": "Es verbraucht viel Fläche und erzeugt lange Autofahrten.",
+  "passage": "t-b2-9598680c04",
+  "explanation": {
+   "es": "Ocupa mucho suelo y genera trayectos largos en coche.",
+   "de": "„Es verbraucht viel Fläche … und erzeugt lange Wege, die meist mit dem Auto zurückgelegt werden.“",
+   "en": "It uses a lot of land and creates car journeys."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r0d348c2e516",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was werfen Kritiker den Gemeinden vor?",
+  "options": [
+   "Sie wollen den Menschen vorschreiben, wie sie leben sollen.",
+   "Sie bauen zu viele Häuser.",
+   "Sie verlangen zu hohe Steuern.",
+   "Sie vergessen die Natur."
+  ],
+  "answer": "Sie wollen den Menschen vorschreiben, wie sie leben sollen.",
+  "passage": "t-b2-9598680c04",
+  "explanation": {
+   "es": "Que quieren imponer cómo vivir.",
+   "de": "„… den Menschen vorschreiben zu wollen, wie sie zu leben haben.“",
+   "en": "Dictating how people should live."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-red3d19c1ecd",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wozu dienen die neuen Programme für ältere Menschen?",
+  "options": [
+   "Um ihr großes Haus gegen eine kleinere Wohnung zu tauschen.",
+   "Um ins Ausland zu ziehen.",
+   "Um ihr Haus zu renovieren.",
+   "Um einen Garten anzulegen."
+  ],
+  "answer": "Um ihr großes Haus gegen eine kleinere Wohnung zu tauschen.",
+  "passage": "t-b2-9598680c04",
+  "explanation": {
+   "es": "Para cambiar su casa grande por un depto. pequeño.",
+   "de": "„… ihr zu großes Haus gegen eine kleinere Wohnung zu tauschen.“",
+   "en": "To swap a big house for a smaller flat."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r026068cc619",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was macht die Software zuerst?",
+  "options": [
+   "Sie schreibt Absagen.",
+   "Sie stellt Kandidaten ein.",
+   "Sie sortiert die Bewerbungen und erstellt eine Rangliste.",
+   "Sie führt Interviews."
+  ],
+  "answer": "Sie sortiert die Bewerbungen und erstellt eine Rangliste.",
+  "passage": "t-b2-3d4c687137",
+  "explanation": {
+   "es": "Ordena las solicitudes y hace un ranking.",
+   "de": "„… prüft Abschlüsse und Berufserfahrung und erstellt eine Rangliste.“",
+   "en": "Sorts applications into a ranking."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r6749035d18c",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum kann auch Software diskriminieren?",
+  "options": [
+   "Sie ist zu langsam.",
+   "Sie wird von Männern programmiert.",
+   "Sie wurde mit alten, einseitigen Daten trainiert.",
+   "Sie liest keine Fotos."
+  ],
+  "answer": "Sie wurde mit alten, einseitigen Daten trainiert.",
+  "passage": "t-b2-3d4c687137",
+  "explanation": {
+   "es": "Se entrenó con datos antiguos sesgados.",
+   "de": "„Wenn sie mit alten Daten trainiert wurde, in denen vor allem Männer eingestellt wurden …“",
+   "en": "Trained on biased old data."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r9bf360875ab",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was fordern Datenschützer?",
+  "options": [
+   "Bewerber sollen erfahren, ob eine Maschine entschieden hat.",
+   "Mehr Personaler.",
+   "Ein Verbot von Software.",
+   "Nur noch Bewerbungen auf Papier."
+  ],
+  "answer": "Bewerber sollen erfahren, ob eine Maschine entschieden hat.",
+  "passage": "t-b2-3d4c687137",
+  "explanation": {
+   "es": "Que el candidato sepa si decidió una máquina.",
+   "de": "„… dass Bewerber erfahren müssen, ob eine Maschine über sie entschieden hat.“",
+   "en": "Transparency about machine decisions."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-ref3ecb9ba60",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wo werden jedes Jahr über tausend neue Spiele gezeigt?",
+  "options": [
+   "Auf der Messe in Essen.",
+   "In Spielecafés.",
+   "In Berlin.",
+   "Im Internet."
+  ],
+  "answer": "Auf der Messe in Essen.",
+  "passage": "t-b2-c61c57b450",
+  "explanation": {
+   "es": "En la feria de Essen.",
+   "de": "„Auf der Messe in Essen … werden jedes Jahr über tausend Neuheiten vorgestellt.“",
+   "en": "At the Essen fair."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r944b6962366",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie erklären Soziologen den Trend?",
+  "options": [
+   "Mit mehr Freizeit.",
+   "Mit niedrigen Preisen.",
+   "Mit langweiligen Computerspielen.",
+   "Mit einer Sehnsucht nach analoger Gemeinschaft."
+  ],
+  "answer": "Mit einer Sehnsucht nach analoger Gemeinschaft.",
+  "passage": "t-b2-c61c57b450",
+  "explanation": {
+   "es": "Con el anhelo de convivencia analógica.",
+   "de": "„… mit einer Sehnsucht nach analoger Gemeinschaft“.",
+   "en": "A longing for analogue togetherness."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r47c701903e1",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist an vielen modernen Spielen besonders?",
+  "options": [
+   "Sie sind kooperativ.",
+   "Sie brauchen eine App.",
+   "Sie sind nur für Kinder.",
+   "Sie sind sehr kurz."
+  ],
+  "answer": "Sie sind kooperativ.",
+  "passage": "t-b2-c61c57b450",
+  "explanation": {
+   "es": "Son cooperativos.",
+   "de": "„Moderne Spiele sind zudem oft kooperativ.“",
+   "en": "They are cooperative."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r61a5daa5cdb",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was passiert im Körper, auch wenn man nicht aufwacht?",
+  "options": [
+   "Das Gehör wird besser.",
+   "Er produziert Stresshormone.",
+   "Er wird müder.",
+   "Nichts."
+  ],
+  "answer": "Er produziert Stresshormone.",
+  "passage": "t-b2-66ab345b73",
+  "explanation": {
+   "es": "Produce hormonas del estrés.",
+   "de": "„… reagiert der Körper auf Geräusche mit Stresshormonen.“",
+   "en": "It releases stress hormones."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r61006e8c38d",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Maßnahme nennt der Text nicht?",
+  "options": [
+   "Schallschutzfenster.",
+   "Ein Verbot von Flugzeugen.",
+   "Lärmarmer Asphalt.",
+   "Tempo 30."
+  ],
+  "answer": "Ein Verbot von Flugzeugen.",
+  "passage": "t-b2-66ab345b73",
+  "explanation": {
+   "es": "No menciona prohibir aviones.",
+   "de": "Ein Flugverbot wird nicht genannt.",
+   "en": "A flight ban isn't mentioned."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r5feca83a301",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist laut Experten die wirkliche Lösung?",
+  "options": [
+   "Mehr Bäume.",
+   "Weniger Autos insgesamt.",
+   "Bessere Fenster.",
+   "Nachts zu Hause bleiben."
+  ],
+  "answer": "Weniger Autos insgesamt.",
+  "passage": "t-b2-66ab345b73",
+  "explanation": {
+   "es": "Menos coches en total.",
+   "de": "„Wirklich leiser werde es nur, wenn insgesamt weniger Autos führen.“",
+   "en": "Fewer cars overall."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rcb37c2787b3",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wer kann ohne Abitur studieren?",
+  "options": [
+   "Nur Ausländer.",
+   "Nur Menschen über 40.",
+   "Menschen mit Berufsausbildung und Berufserfahrung.",
+   "Jeder, der möchte."
+  ],
+  "answer": "Menschen mit Berufsausbildung und Berufserfahrung.",
+  "passage": "t-b2-a010947b96",
+  "explanation": {
+   "es": "Personas con formación y experiencia profesional.",
+   "de": "„… Menschen mit abgeschlossener Berufsausbildung und mehrjähriger Berufserfahrung“.",
+   "en": "People with vocational training and experience."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r0ecbbb16215",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was war für Sandra am Anfang schwierig?",
+  "options": [
+   "Die Kommilitonen.",
+   "Die Anmeldung.",
+   "Die Praxis.",
+   "Mathe."
+  ],
+  "answer": "Mathe.",
+  "passage": "t-b2-a010947b96",
+  "explanation": {
+   "es": "Las matemáticas.",
+   "de": "„Mathe war am Anfang eine echte Herausforderung.“",
+   "en": "Maths."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r069b4f5de80",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum studieren viele berufsbegleitend?",
+  "options": [
+   "Weil es schneller geht.",
+   "Um ihr Einkommen nicht zu verlieren.",
+   "Weil die Hochschule es verlangt.",
+   "Weil es Pflicht ist."
+  ],
+  "answer": "Um ihr Einkommen nicht zu verlieren.",
+  "passage": "t-b2-a010947b96",
+  "explanation": {
+   "es": "Para no perder sus ingresos.",
+   "de": "„Wer seinen Job aufgibt, verliert das Einkommen. Deshalb studieren viele berufsbegleitend.“",
+   "en": "To keep their income."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r793506ccd47",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wer kauft überraschenderweise viele Schallplatten?",
+  "options": [
+   "Musikschulen.",
+   "DJs.",
+   "Ältere Menschen.",
+   "Junge Menschen."
+  ],
+  "answer": "Junge Menschen.",
+  "passage": "t-b2-d00899f889",
+  "explanation": {
+   "es": "Gente joven.",
+   "de": "„… dass vor allem junge Menschen zu den Käufern gehören“.",
+   "en": "Young people."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r5d3d27298b8",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was bedeutet die Platte für viele junge Käufer?",
+  "options": [
+   "Ein Sammelobjekt.",
+   "Ein billiger Tonträger.",
+   "Ein Arbeitsmittel.",
+   "Ein Geschenk für die Eltern."
+  ],
+  "answer": "Ein Sammelobjekt.",
+  "passage": "t-b2-d00899f889",
+  "explanation": {
+   "es": "Un objeto de colección.",
+   "de": "„Für sie ist die Platte weniger ein Tonträger als ein Sammelobjekt.“",
+   "en": "A collector's item."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r795fd73397f",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was kritisieren manche?",
+  "options": [
+   "Die Umweltbilanz.",
+   "Den schlechten Klang.",
+   "Die kleinen Cover.",
+   "Die Musikauswahl."
+  ],
+  "answer": "Die Umweltbilanz.",
+  "passage": "t-b2-d00899f889",
+  "explanation": {
+   "es": "El impacto ambiental.",
+   "de": "„Kritiker bemängeln außerdem die Umweltbilanz, denn Vinyl wird aus Erdöl hergestellt.“",
+   "en": "The environmental impact."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r1e420ba16a5",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum ist es in der Stadt wärmer?",
+  "options": [
+   "Asphalt und Beton speichern Wärme.",
+   "Weil dort mehr Menschen wohnen.",
+   "Weil es weniger regnet.",
+   "Wegen der Fabriken."
+  ],
+  "answer": "Asphalt und Beton speichern Wärme.",
+  "passage": "t-b2-2833fb95df",
+  "explanation": {
+   "es": "El asfalto y el concreto guardan calor.",
+   "de": "„… weil Asphalt und Beton tagsüber Wärme speichern und nachts wieder abgeben.“",
+   "en": "Asphalt and concrete store heat."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r2c64b254976",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was machen Ehrenamtliche im Rahmen der Hitzepläne?",
+  "options": [
+   "Sie verteilen Ventilatoren.",
+   "Sie bauen Brunnen.",
+   "Sie rufen alleinlebende Senioren an.",
+   "Sie pflanzen Bäume."
+  ],
+  "answer": "Sie rufen alleinlebende Senioren an.",
+  "passage": "t-b2-2833fb95df",
+  "explanation": {
+   "es": "Llaman a personas mayores que viven solas.",
+   "de": "„… über die Ehrenamtliche alleinlebende Senioren anrufen.“",
+   "en": "Call elderly people living alone."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rb7cc3850c8e",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was hat Paris gemacht?",
+  "options": [
+   "Neue Straßen gebaut.",
+   "Autos verboten.",
+   "Klimaanlagen verteilt.",
+   "Schulhöfe in grüne Oasen verwandelt."
+  ],
+  "answer": "Schulhöfe in grüne Oasen verwandelt.",
+  "passage": "t-b2-2833fb95df",
+  "explanation": {
+   "es": "Convirtió patios escolares en oasis verdes.",
+   "de": "„Paris hat zum Beispiel Schulhöfe entsiegelt und in grüne Oasen verwandelt.“",
+   "en": "Turned schoolyards green."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r4dfa13680e1",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wer arbeitete früher vor allem in Teilzeit?",
+  "options": [
+   "Mütter.",
+   "Rentner.",
+   "Studenten.",
+   "Männer."
+  ],
+  "answer": "Mütter.",
+  "passage": "t-b2-455a8a7650",
+  "explanation": {
+   "es": "Sobre todo las madres.",
+   "de": "„Lange waren es vor allem Mütter …“",
+   "en": "Mainly mothers."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r4bbf3874927",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum sehen Ökonomen die Entwicklung kritisch?",
+  "options": [
+   "Weil die Steuern steigen.",
+   "Weil Firmen mehr Büros brauchen.",
+   "Wegen des Fachkräftemangels und niedriger Renten.",
+   "Weil Teilzeit teuer ist."
+  ],
+  "answer": "Wegen des Fachkräftemangels und niedriger Renten.",
+  "passage": "t-b2-455a8a7650",
+  "explanation": {
+   "es": "Por la falta de personal y pensiones bajas.",
+   "de": "„Angesichts des Fachkräftemangels fehle jede Arbeitsstunde … niedrige Rente.“",
+   "en": "Labour shortage and low pensions."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rea1c66ba67e",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Worin sind sich beide Seiten einig?",
+  "options": [
+   "Die Rente ist sicher.",
+   "Bessere Kinderbetreuung würde helfen.",
+   "Teilzeit sollte verboten werden.",
+   "Alle sollten Vollzeit arbeiten."
+  ],
+  "answer": "Bessere Kinderbetreuung würde helfen.",
+  "passage": "t-b2-455a8a7650",
+  "explanation": {
+   "es": "Mejor cuidado infantil ayudaría.",
+   "de": "„… dass bessere Kinderbetreuung vielen Eltern mehr Stunden ermöglichen würde.“",
+   "en": "Better childcare would help."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r5a94b501c14",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum wurde die Sommerzeit ursprünglich eingeführt?",
+  "options": [
+   "Für den Tourismus.",
+   "Wegen der Landwirtschaft.",
+   "Für die Schulen.",
+   "Um Energie zu sparen."
+  ],
+  "answer": "Um Energie zu sparen.",
+  "passage": "t-b2-a6aae5bc99",
+  "explanation": {
+   "es": "Para ahorrar energía.",
+   "de": "„Ursprünglich sollte die Sommerzeit Energie sparen.“",
+   "en": "To save energy."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rd1d0f53ba07",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum wurde die Zeitumstellung noch nicht abgeschafft?",
+  "options": [
+   "Es ist technisch unmöglich.",
+   "Die Staaten konnten sich nicht auf eine Zeit einigen.",
+   "Das Parlament war dagegen.",
+   "Die Bürger wollten sie behalten."
+  ],
+  "answer": "Die Staaten konnten sich nicht auf eine Zeit einigen.",
+  "passage": "t-b2-a6aae5bc99",
+  "explanation": {
+   "es": "Los países no se pusieron de acuerdo.",
+   "de": "„… die Mitgliedstaaten konnten sich nicht einigen, ob dauerhaft Sommer- oder Winterzeit gelten soll.“",
+   "en": "States can't agree which time."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r12630c417e5",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was empfehlen Schlafforscher?",
+  "options": [
+   "Zwei Umstellungen pro Jahr mehr.",
+   "Die Winterzeit.",
+   "Die Umstellung beizubehalten.",
+   "Die Sommerzeit."
+  ],
+  "answer": "Die Winterzeit.",
+  "passage": "t-b2-a6aae5bc99",
+  "explanation": {
+   "es": "El horario de invierno.",
+   "de": "„Schlafforscher plädieren für die Winterzeit.“",
+   "en": "Standard (winter) time."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r95baa2b876a",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was war das überraschende Ergebnis?",
+  "options": [
+   "Niemand hat die Börsen zurückgegeben.",
+   "Das Geld wurde immer gestohlen.",
+   "Mit mehr Geld wurden Börsen häufiger zurückgegeben.",
+   "Nur Banken waren ehrlich."
+  ],
+  "answer": "Mit mehr Geld wurden Börsen häufiger zurückgegeben.",
+  "passage": "t-b2-dd1f21f646",
+  "explanation": {
+   "es": "A más dinero, más devoluciones.",
+   "de": "„Je mehr Geld in der Börse war, desto häufiger meldeten sich die Finder.“",
+   "en": "More money, more returns."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r66ea0dc21b3",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie erklären die Forscher das?",
+  "options": [
+   "Die Visitenkarte war wichtig.",
+   "Menschen wollen sich nicht als Dieb sehen.",
+   "Menschen haben Angst vor der Polizei.",
+   "Menschen wollen eine Belohnung."
+  ],
+  "answer": "Menschen wollen sich nicht als Dieb sehen.",
+  "passage": "t-b2-dd1f21f646",
+  "explanation": {
+   "es": "No quieren verse como ladrones.",
+   "de": "„… dass Menschen sich nicht als Dieb sehen wollen.“",
+   "en": "People don't want to see themselves as thieves."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r77b39a84edf",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Rolle spielte der Schlüssel?",
+  "options": [
+   "Er war wertvoll.",
+   "Keine.",
+   "Finder dachten, der Besitzer braucht ihn dringend.",
+   "Er öffnete die Börse."
+  ],
+  "answer": "Finder dachten, der Besitzer braucht ihn dringend.",
+  "passage": "t-b2-dd1f21f646",
+  "explanation": {
+   "es": "Pensaban que el dueño lo necesitaba.",
+   "de": "„Viele Finder dachten offenbar, dass der Besitzer ihn dringend braucht.“",
+   "en": "They assumed the owner needed it."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rc4562ea92d8",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie viele unserer täglichen Handlungen laufen automatisch ab?",
+  "options": [
+   "Die Hälfte.",
+   "Fast alle.",
+   "Etwa zehn Prozent.",
+   "Etwa vierzig Prozent."
+  ],
+  "answer": "Etwa vierzig Prozent.",
+  "passage": "t-b2-f5af3ea4a8",
+  "explanation": {
+   "es": "Alrededor del 40 %.",
+   "de": "„Etwa vierzig Prozent unserer täglichen Handlungen laufen automatisch ab.“",
+   "en": "About forty percent."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rd63398cc2f4",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was wird empfohlen, um eine neue Gewohnheit aufzubauen?",
+  "options": [
+   "Möglichst viel auf einmal ändern.",
+   "Nur am Wochenende üben.",
+   "Sie an eine bestehende Gewohnheit koppeln.",
+   "Eine App kaufen."
+  ],
+  "answer": "Sie an eine bestehende Gewohnheit koppeln.",
+  "passage": "t-b2-f5af3ea4a8",
+  "explanation": {
+   "es": "Unirla a un hábito existente.",
+   "de": "„… sollte sie deshalb an eine bestehende koppeln“.",
+   "en": "Link it to an existing habit."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-red1f539034b",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie sollte man mit Rückschlägen umgehen?",
+  "options": [
+   "Aufgeben.",
+   "Mit einer anderen Gewohnheit beginnen.",
+   "Einfach wieder anfangen, ohne Selbstvorwürfe.",
+   "Sich bestrafen."
+  ],
+  "answer": "Einfach wieder anfangen, ohne Selbstvorwürfe.",
+  "passage": "t-b2-f5af3ea4a8",
+  "explanation": {
+   "es": "Volver a empezar sin reprocharse.",
+   "de": "„… nach einer Pause einfach wieder anzufangen, statt sich selbst Vorwürfe zu machen.“",
+   "en": "Restart without self-blame."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rfcde8b5d058",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wer gibt oft die Hausaufgabenhilfe?",
+  "options": [
+   "Lehrer.",
+   "Studenten.",
+   "Eltern.",
+   "Rentner."
+  ],
+  "answer": "Rentner.",
+  "passage": "t-b2-36db3c2138",
+  "explanation": {
+   "es": "Jubilados.",
+   "de": "„… Hausaufgabenhilfe, die oft von Rentnern übernommen wird.“",
+   "en": "Pensioners."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-re483ff96dea",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Lücke sollen die Häuser schließen?",
+  "options": [
+   "Die hohe Arbeitslosigkeit.",
+   "Den Mangel an Schulen.",
+   "Die fehlende Unterstützung zwischen Generationen.",
+   "Den Mangel an Cafés."
+  ],
+  "answer": "Die fehlende Unterstützung zwischen Generationen.",
+  "passage": "t-b2-36db3c2138",
+  "explanation": {
+   "es": "La falta de apoyo entre generaciones.",
+   "de": "Früher unterstützten sich Generationen, heute sind viele Ältere einsam.",
+   "en": "Missing support between generations."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rdc15651abf6",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist aus dem Jugendlichen geworden?",
+  "options": [
+   "Er studiert.",
+   "Er ist Schreiner in Rente.",
+   "Er leitet das Haus.",
+   "Er macht eine Lehre als Tischler."
+  ],
+  "answer": "Er macht eine Lehre als Tischler.",
+  "passage": "t-b2-36db3c2138",
+  "explanation": {
+   "es": "Hace un aprendizaje de carpintero.",
+   "de": "„… inzwischen macht der junge Mann eine Lehre als Tischler.“",
+   "en": "A joinery apprenticeship."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rfa4ccfe37af",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was passierte lange mit einem Teil des europäischen Plastikmülls?",
+  "options": [
+   "Er wurde nach Asien exportiert.",
+   "Er wurde zu Kleidung verarbeitet.",
+   "Er wurde in Europa recycelt.",
+   "Er wurde im Meer versenkt."
+  ],
+  "answer": "Er wurde nach Asien exportiert.",
+  "passage": "t-b2-8f78d693fd",
+  "explanation": {
+   "es": "Se exportaba a Asia.",
+   "de": "„… ein erheblicher Teil des europäischen Plastikmülls wurde lange Zeit nach Asien exportiert.“",
+   "en": "It was exported to Asia."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rcb89522140f",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was bedeutet Herstellerverantwortung hier?",
+  "options": [
+   "Firmen dürfen kein Plastik mehr verkaufen.",
+   "Firmen beteiligen sich an Reinigungskosten.",
+   "Firmen zahlen keine Steuern.",
+   "Firmen müssen Müll selbst sammeln."
+  ],
+  "answer": "Firmen beteiligen sich an Reinigungskosten.",
+  "passage": "t-b2-8f78d693fd",
+  "explanation": {
+   "es": "Las empresas pagan parte de la limpieza.",
+   "de": "„… müssen sich an den Kosten für die Reinigung von Parks und Stränden beteiligen.“",
+   "en": "They share cleaning costs."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rb426b55d176",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist bei den neuen Recyclingtechnologien unklar?",
+  "options": [
+   "Ob sie im großen Maßstab funktionieren.",
+   "Wer sie erfunden hat.",
+   "Ob sie legal sind.",
+   "Wie viel sie kosten."
+  ],
+  "answer": "Ob sie im großen Maßstab funktionieren.",
+  "passage": "t-b2-8f78d693fd",
+  "explanation": {
+   "es": "Si funcionan a gran escala.",
+   "de": "„Ob diese Verfahren im großen Maßstab funktionieren, ist allerdings noch unklar.“",
+   "en": "Whether they work at scale."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r2953e568e1a",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was müssen Unternehmen künftig in Stellenanzeigen angeben?",
+  "options": [
+   "Das Gehalt oder eine Gehaltsspanne.",
+   "Das Alter der Mitarbeiter.",
+   "Die Arbeitszeiten.",
+   "Den Firmengewinn."
+  ],
+  "answer": "Das Gehalt oder eine Gehaltsspanne.",
+  "passage": "t-b2-a907d247a9",
+  "explanation": {
+   "es": "El sueldo o un rango salarial.",
+   "de": "„… welches Gehalt oder welche Gehaltsspanne sie bieten.“",
+   "en": "The salary or range."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r1eb8cf18ae5",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wer kritisiert die Richtlinie?",
+  "options": [
+   "Arbeitgeberverbände.",
+   "Frauenverbände.",
+   "Die Beschäftigten.",
+   "Gewerkschaften."
+  ],
+  "answer": "Arbeitgeberverbände.",
+  "passage": "t-b2-a907d247a9",
+  "explanation": {
+   "es": "Las asociaciones patronales.",
+   "de": "„Arbeitgeberverbände kritisieren den zusätzlichen Aufwand.“",
+   "en": "Employers' associations."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rf9d6894087b",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was zeigen Erfahrungen aus Skandinavien?",
+  "options": [
+   "Transparenz kann die Lohnlücke verkleinern.",
+   "Transparenz hat keine Wirkung.",
+   "Die Gehälter sinken.",
+   "Firmen verlassen das Land."
+  ],
+  "answer": "Transparenz kann die Lohnlücke verkleinern.",
+  "passage": "t-b2-a907d247a9",
+  "explanation": {
+   "es": "La transparencia puede reducir la brecha.",
+   "de": "„… dass Transparenz die Lücke tatsächlich verkleinern kann“.",
+   "en": "Transparency can shrink the gap."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r7f2a20ecd1c",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist an offenen Bibliotheken besonders?",
+  "options": [
+   "Sie haben keine Bücher.",
+   "Sie sind kostenlos.",
+   "Man kann sie auch ohne Personal betreten.",
+   "Sie sind nur für Kinder."
+  ],
+  "answer": "Man kann sie auch ohne Personal betreten.",
+  "passage": "t-b2-075617e0b7",
+  "explanation": {
+   "es": "Se puede entrar sin personal presente.",
+   "de": "„… auch abends und am Wochenende betreten, wenn kein Personal da ist.“",
+   "en": "Access without staff present."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r30aff563a9d",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum sind Bibliotheken für viele Menschen wichtig?",
+  "options": [
+   "Man kann dort billig essen.",
+   "Man kann dort schlafen.",
+   "Man kann dort sein, ohne etwas kaufen zu müssen.",
+   "Man bekommt dort Geld."
+  ],
+  "answer": "Man kann dort sein, ohne etwas kaufen zu müssen.",
+  "passage": "t-b2-075617e0b7",
+  "explanation": {
+   "es": "Uno puede estar sin comprar nada.",
+   "de": "„… an denen man sich aufhalten kann, ohne etwas kaufen zu müssen.“",
+   "en": "You can stay without buying anything."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r9c883478016",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie lösen viele Bibliotheken Konflikte?",
+  "options": [
+   "Mit kürzeren Öffnungszeiten.",
+   "Mit getrennten Ruhezonen.",
+   "Mit Eintrittsgeld.",
+   "Mit Verboten für Kinder."
+  ],
+  "answer": "Mit getrennten Ruhezonen.",
+  "passage": "t-b2-075617e0b7",
+  "explanation": {
+   "es": "Con zonas de silencio separadas.",
+   "de": "„Viele Häuser richten deshalb getrennte Ruhezonen ein.“",
+   "en": "Separate quiet zones."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r48d013cb7e6",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Für wen ist „Social Prescribing“ vor allem gedacht?",
+  "options": [
+   "Für Menschen mit schweren Unfällen.",
+   "Für Künstler.",
+   "Für Menschen mit leichten Depressionen, Schmerzen oder Einsamkeit.",
+   "Für Kinder."
+  ],
+  "answer": "Für Menschen mit leichten Depressionen, Schmerzen oder Einsamkeit.",
+  "passage": "t-b2-b88db036a9",
+  "explanation": {
+   "es": "Para depresión leve, dolor crónico o soledad.",
+   "de": "„… an Menschen mit leichten Depressionen, chronischen Schmerzen oder Einsamkeit.“",
+   "en": "Mild depression, pain, loneliness."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r1f905a2f026",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was machen Link Worker?",
+  "options": [
+   "Sie bezahlen die Kurse.",
+   "Sie verschreiben Medikamente.",
+   "Sie unterrichten Kunst.",
+   "Sie helfen, ein passendes Angebot zu finden."
+  ],
+  "answer": "Sie helfen, ein passendes Angebot zu finden.",
+  "passage": "t-b2-b88db036a9",
+  "explanation": {
+   "es": "Ayudan a encontrar una oferta adecuada.",
+   "de": "„Link Worker helfen den Patienten, ein passendes Angebot in ihrer Nähe zu finden.“",
+   "en": "Help find suitable activities."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r803b2624783",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Frage ist noch offen?",
+  "options": [
+   "Ob Ärzte es erlauben.",
+   "Ob Patienten teilnehmen wollen.",
+   "Ob es Pilotprojekte gibt.",
+   "Wer die Kurse dauerhaft bezahlt."
+  ],
+  "answer": "Wer die Kurse dauerhaft bezahlt.",
+  "passage": "t-b2-b88db036a9",
+  "explanation": {
+   "es": "Quién pagará los cursos a largo plazo.",
+   "de": "„Offen ist auch, wer die Kurse dauerhaft bezahlen soll.“",
+   "en": "Who pays long-term."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r5f810b0e18e",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welchen Vorteil von Bargeld nennt der Text?",
+  "options": [
+   "Es ist schneller.",
+   "Man bekommt Zinsen.",
+   "Es ist sauberer.",
+   "Es hilft, den Überblick über Ausgaben zu behalten."
+  ],
+  "answer": "Es hilft, den Überblick über Ausgaben zu behalten.",
+  "passage": "t-b2-2c0ded1750",
+  "explanation": {
+   "es": "Ayuda a controlar los gastos.",
+   "de": "„… hilft, den Überblick über die eigenen Ausgaben zu behalten.“",
+   "en": "Helps track spending."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rb4f6976d67c",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum verschwinden Geldautomaten auf dem Land?",
+  "options": [
+   "Sie sind zu laut.",
+   "Banken schließen Filialen.",
+   "Niemand will Bargeld.",
+   "Sie werden oft gestohlen."
+  ],
+  "answer": "Banken schließen Filialen.",
+  "passage": "t-b2-2c0ded1750",
+  "explanation": {
+   "es": "Los bancos cierran sucursales.",
+   "de": "„…, weil Banken Filialen schließen.“",
+   "en": "Banks close branches."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r976a8b494f2",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wovor haben Datenschützer beim digitalen Euro Angst?",
+  "options": [
+   "Dass Bargeld sofort abgeschafft wird.",
+   "Vor hohen Gebühren.",
+   "Dass Zahlungen überwacht werden könnten.",
+   "Vor Hackern."
+  ],
+  "answer": "Dass Zahlungen überwacht werden könnten.",
+  "passage": "t-b2-2c0ded1750",
+  "explanation": {
+   "es": "Que se vigilen los pagos.",
+   "de": "„… fürchten, dass Zahlungen damit überwacht werden könnten.“",
+   "en": "Payment surveillance."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-re502194de0b",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum verbreiten sich Falschmeldungen schnell?",
+  "options": [
+   "Sie sind besser geschrieben.",
+   "Sie werden bezahlt.",
+   "Sie sind kürzer.",
+   "Sie lösen Gefühle wie Angst oder Empörung aus."
+  ],
+  "answer": "Sie lösen Gefühle wie Angst oder Empörung aus.",
+  "passage": "t-b2-a74965b2fe",
+  "explanation": {
+   "es": "Provocan emociones como miedo o indignación.",
+   "de": "„…, weil sie Gefühle wie Angst oder Empörung auslösen.“",
+   "en": "They trigger strong emotions."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r69965a8b11e",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wozu dient die umgekehrte Bildersuche?",
+  "options": [
+   "Um Videos zu erstellen.",
+   "Um Bilder schöner zu machen.",
+   "Um Texte zu übersetzen.",
+   "Um herauszufinden, wo ein Bild zuerst aufgetaucht ist."
+  ],
+  "answer": "Um herauszufinden, wo ein Bild zuerst aufgetaucht ist.",
+  "passage": "t-b2-a74965b2fe",
+  "explanation": {
+   "es": "Para saber dónde apareció primero una imagen.",
+   "de": "„… wo ein Bild zuerst aufgetaucht ist.“",
+   "en": "To find an image's origin."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-ra021dada094",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum wird die Aufgabe schwieriger?",
+  "options": [
+   "Die Schulen unterrichten es nicht.",
+   "Soziale Netzwerke verschwinden.",
+   "KI kann täuschend echte Bilder und Videos erstellen.",
+   "Es gibt weniger Faktenchecker."
+  ],
+  "answer": "KI kann täuschend echte Bilder und Videos erstellen.",
+  "passage": "t-b2-a74965b2fe",
+  "explanation": {
+   "es": "La IA crea imágenes y videos muy realistas.",
+   "de": "„… täuschend echte Bilder und Videos lassen sich heute mit wenigen Klicks erstellen.“",
+   "en": "AI makes convincing fakes."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r9bacfd94ee5",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welchen Nutzen haben grüne Fassaden?",
+  "options": [
+   "Sie ersetzen Fenster.",
+   "Sie machen Gebäude höher.",
+   "Sie produzieren Strom.",
+   "Sie kühlen, binden Feinstaub und bieten Lebensraum."
+  ],
+  "answer": "Sie kühlen, binden Feinstaub und bieten Lebensraum.",
+  "passage": "t-b2-e4ad4ace8e",
+  "explanation": {
+   "es": "Enfrían, retienen polvo fino y dan hábitat.",
+   "de": "„… kühlen im Sommer die Umgebung, binden Feinstaub und bieten Vögeln und Insekten Lebensraum.“",
+   "en": "Cooling, dust capture, habitat."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r6b915eec39c",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum ist Begrünung bei alten Gebäuden schwierig?",
+  "options": [
+   "Sie müssen das zusätzliche Gewicht tragen können.",
+   "Es ist verboten.",
+   "Sie sind zu klein.",
+   "Pflanzen wachsen dort nicht."
+  ],
+  "answer": "Sie müssen das zusätzliche Gewicht tragen können.",
+  "passage": "t-b2-e4ad4ace8e",
+  "explanation": {
+   "es": "Deben soportar el peso extra.",
+   "de": "„… die Konstruktion muss das zusätzliche Gewicht tragen können.“",
+   "en": "The structure must carry the weight."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rf7abbf5cae4",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Womit vergleicht die Expertin grüne Gebäude?",
+  "options": [
+   "Mit Wolkenkratzern.",
+   "Mit Elektroautos.",
+   "Mit Gärten.",
+   "Mit Solaranlagen."
+  ],
+  "answer": "Mit Solaranlagen.",
+  "passage": "t-b2-e4ad4ace8e",
+  "explanation": {
+   "es": "Con los paneles solares.",
+   "de": "„Eine Expertin vergleicht es mit Solaranlagen.“",
+   "en": "With solar panels."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r4af3745c8f5",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was bieten Reiseveranstalter für Alleinreisende an?",
+  "options": [
+   "Reisen nur nach Japan.",
+   "Gruppenreisen ohne Einzelzimmerzuschlag.",
+   "Private Reiseführer.",
+   "Kostenlose Flüge."
+  ],
+  "answer": "Gruppenreisen ohne Einzelzimmerzuschlag.",
+  "passage": "t-b2-7d8ed9c1e6",
+  "explanation": {
+   "es": "Viajes en grupo sin cargo por habitación individual.",
+   "de": "„… Gruppenreisen für Alleinreisende …, bei denen kein Einzelzimmerzuschlag anfällt.“",
+   "en": "Group trips without single supplement."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rc79661365a7",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was hat Julia beim Alleinreisen positiv erlebt?",
+  "options": [
+   "Sie hatte immer Begleitung.",
+   "Es war billiger.",
+   "Man kommt leichter mit Einheimischen ins Gespräch.",
+   "Sie hat sich nie gelangweilt, weil sie viel geschlafen hat."
+  ],
+  "answer": "Man kommt leichter mit Einheimischen ins Gespräch.",
+  "passage": "t-b2-7d8ed9c1e6",
+  "explanation": {
+   "es": "Es más fácil hablar con la gente local.",
+   "de": "„… man kommt viel leichter mit Einheimischen ins Gespräch.“",
+   "en": "Easier to meet locals."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r5b76f8d0184",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was empfehlen Reiseexperten?",
+  "options": [
+   "Nur in Gruppen zu reisen.",
+   "Nur kurze Reisen zu machen.",
+   "Kein Handy mitzunehmen.",
+   "Dokumente digital zu speichern und den Aufenthaltsort mitzuteilen."
+  ],
+  "answer": "Dokumente digital zu speichern und den Aufenthaltsort mitzuteilen.",
+  "passage": "t-b2-7d8ed9c1e6",
+  "explanation": {
+   "es": "Guardar copias digitales y avisar dónde se está.",
+   "de": "„… Kopien wichtiger Dokumente digital zu speichern und … den eigenen Aufenthaltsort mitzuteilen.“",
+   "en": "Save document copies and share your location."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r5002068b8ac",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie bezahlen Besucher in Repair-Cafés meistens?",
+  "options": [
+   "Mit einer festen Gebühr.",
+   "Mit einem Mitgliedsbeitrag.",
+   "Mit einer freiwilligen Spende.",
+   "Gar nicht, alles ist verboten."
+  ],
+  "answer": "Mit einer freiwilligen Spende.",
+  "passage": "t-b2-deb1a914fe",
+  "explanation": {
+   "es": "Con una donación voluntaria.",
+   "de": "„Bezahlt wird meist nur mit einer freiwilligen Spende für Kaffee und Kuchen.“",
+   "en": "With a voluntary donation."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r02363a16f59",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was berichten viele Besucher?",
+  "options": [
+   "Dass die Reparaturen zu teuer sind.",
+   "Dass die Helfer unfreundlich sind.",
+   "Dass sie ihre Geräte zum ersten Mal verstanden haben.",
+   "Dass sie lieber neue Geräte kaufen."
+  ],
+  "answer": "Dass sie ihre Geräte zum ersten Mal verstanden haben.",
+  "passage": "t-b2-deb1a914fe",
+  "explanation": {
+   "es": "Que entendieron sus aparatos por primera vez.",
+   "de": "„… dass sie zum ersten Mal verstanden haben, wie ihre Geräte funktionieren.“",
+   "en": "That they understood their devices for the first time."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-re615e8edaef",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was kritisieren manche Menschen an Herstellern?",
+  "options": [
+   "Sie bauen zu einfache Geräte.",
+   "Sie erschweren Reparaturen absichtlich.",
+   "Sie bieten zu viele Ersatzteile an.",
+   "Sie unterstützen Repair-Cafés."
+  ],
+  "answer": "Sie erschweren Reparaturen absichtlich.",
+  "passage": "t-b2-deb1a914fe",
+  "explanation": {
+   "es": "Dificultan las reparaciones a propósito.",
+   "de": "„… dass manche Hersteller Reparaturen absichtlich erschweren“.",
+   "en": "They deliberately make repairs harder."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r92a515fd1b2",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum freuen sich Naturschützer über die Rückkehr des Wolfes?",
+  "options": [
+   "Weil er Schafe schützt.",
+   "Weil er Touristen anlockt.",
+   "Weil er Menschen angreift.",
+   "Weil er die Bestände von Rehen und Wildschweinen reguliert."
+  ],
+  "answer": "Weil er die Bestände von Rehen und Wildschweinen reguliert.",
+  "passage": "t-b2-3de4f1195c",
+  "explanation": {
+   "es": "Porque regula las poblaciones de corzos y jabalíes.",
+   "de": "„Der Wolf reguliert die Bestände von Rehen und Wildschweinen …“",
+   "en": "Because it regulates deer and boar populations."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-reea5cba793a",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist das Problem mit den staatlichen Zuschüssen?",
+  "options": [
+   "Sie gehen nur an Naturschützer.",
+   "Es gibt keine.",
+   "Die Schutzmaßnahmen sind trotzdem teuer und aufwendig.",
+   "Sie sind zu hoch."
+  ],
+  "answer": "Die Schutzmaßnahmen sind trotzdem teuer und aufwendig.",
+  "passage": "t-b2-3de4f1195c",
+  "explanation": {
+   "es": "Las medidas de protección siguen siendo caras y laboriosas.",
+   "de": "„… doch diese sind teuer und aufwendig.“",
+   "en": "Protection is still expensive and laborious."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r9083692a2bb",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was sagen Experten über Wölfe und Menschen?",
+  "options": [
+   "Wölfe greifen oft Menschen an.",
+   "Wölfe suchen die Nähe von Menschen.",
+   "Das ist nicht erforscht.",
+   "Wölfe sind Menschen gegenüber meist scheu."
+  ],
+  "answer": "Wölfe sind Menschen gegenüber meist scheu.",
+  "passage": "t-b2-3de4f1195c",
+  "explanation": {
+   "es": "Los lobos suelen ser tímidos con las personas.",
+   "de": "„… dass Wölfe Menschen gegenüber in der Regel scheu sind.“",
+   "en": "Wolves are usually shy of people."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r71863fe49ce",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was stellten viele Unternehmen während der Pandemie fest?",
+  "options": [
+   "Die Kosten stiegen.",
+   "Alle wollten ins Büro zurück.",
+   "Die Produktivität sank stark.",
+   "Die Produktivität sank kaum."
+  ],
+  "answer": "Die Produktivität sank kaum.",
+  "passage": "t-b2-f292a65f59",
+  "explanation": {
+   "es": "La productividad apenas bajó.",
+   "de": "„… dass die Produktivität kaum sank.“",
+   "en": "Productivity barely dropped."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-re27c96cdcd4",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welchen Nachteil des Homeoffice nennen manche Beschäftigte?",
+  "options": [
+   "Zu wenig Flexibilität.",
+   "Einsamkeit und verschwimmende Grenzen zwischen Arbeit und Freizeit.",
+   "Höhere Fahrtkosten.",
+   "Zu viele Besprechungen."
+  ],
+  "answer": "Einsamkeit und verschwimmende Grenzen zwischen Arbeit und Freizeit.",
+  "passage": "t-b2-f292a65f59",
+  "explanation": {
+   "es": "Soledad y límites borrosos entre trabajo y ocio.",
+   "de": "„… von Einsamkeit und davon, dass Arbeit und Freizeit immer stärker verschwimmen.“",
+   "en": "Loneliness and blurred work-life boundaries."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r810ffbf6f21",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist laut Fachleuten beim hybriden Modell entscheidend?",
+  "options": [
+   "Dass niemand ins Büro kommt.",
+   "Dass Teams die Regeln gemeinsam festlegen.",
+   "Dass der Chef alles bestimmt.",
+   "Dass alle jeden Tag im Büro sind."
+  ],
+  "answer": "Dass Teams die Regeln gemeinsam festlegen.",
+  "passage": "t-b2-f292a65f59",
+  "explanation": {
+   "es": "Que los equipos fijen las reglas juntos.",
+   "de": "„Entscheidend sei, dass Teams die Regeln gemeinsam festlegen …“",
+   "en": "That teams set the rules together."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r0112243273b",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie viele Kleidungspakete werden ungefähr zurückgeschickt?",
+  "options": [
+   "Fast jedes zweite.",
+   "Jedes vierte.",
+   "Jedes zehnte.",
+   "Fast keines."
+  ],
+  "answer": "Fast jedes zweite.",
+  "passage": "t-b2-4e13fd4077",
+  "explanation": {
+   "es": "Casi uno de cada dos.",
+   "de": "„… bei Kleidung sogar fast jedes zweite.“",
+   "en": "Almost every second one."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r0b05d9bcdc0",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum wird zurückgeschickte Ware manchmal entsorgt?",
+  "options": [
+   "Weil die Kunden es wünschen.",
+   "Weil sie immer kaputt ist.",
+   "Weil die Prüfung teurer wäre als das Produkt.",
+   "Weil das Gesetz es verlangt."
+  ],
+  "answer": "Weil die Prüfung teurer wäre als das Produkt.",
+  "passage": "t-b2-4e13fd4077",
+  "explanation": {
+   "es": "Porque revisarla costaría más que el producto.",
+   "de": "„… weil die Prüfung teurer wäre als das Produkt selbst.“",
+   "en": "Because checking it would cost more than the product."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rce9011134ba",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was hat die Einführung von Rücksendegebühren bewirkt?",
+  "options": [
+   "Höhere Löhne für Zusteller.",
+   "Leere Innenstädte.",
+   "Mehr Retouren.",
+   "Weniger Retouren."
+  ],
+  "answer": "Weniger Retouren.",
+  "passage": "t-b2-4e13fd4077",
+  "explanation": {
+   "es": "Menos devoluciones.",
+   "de": "„… die Zahl der Retouren ist dort tatsächlich gesunken.“",
+   "en": "Fewer returns."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r89e41cb9a8a",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was passiert unter anderem im Gehirn während des Schlafs?",
+  "options": [
+   "Es schaltet sich komplett ab.",
+   "Es produziert blaues Licht.",
+   "Gelerntes wird im Langzeitgedächtnis gespeichert.",
+   "Es vergisst alle Erlebnisse."
+  ],
+  "answer": "Gelerntes wird im Langzeitgedächtnis gespeichert.",
+  "passage": "t-b2-ebfbf9201e",
+  "explanation": {
+   "es": "Se guarda lo aprendido en la memoria a largo plazo.",
+   "de": "„… speichert Gelerntes im Langzeitgedächtnis.“",
+   "en": "Learning is stored in long-term memory."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rf063b5087b8",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum sind Bildschirme am Abend problematisch?",
+  "options": [
+   "Sie wärmen das Zimmer.",
+   "Sie verbrauchen viel Strom.",
+   "Sie machen zu laut.",
+   "Ihr blaues Licht hemmt die Melatonin-Produktion."
+  ],
+  "answer": "Ihr blaues Licht hemmt die Melatonin-Produktion.",
+  "passage": "t-b2-ebfbf9201e",
+  "explanation": {
+   "es": "Su luz azul inhibe la producción de melatonina.",
+   "de": "„Das blaue Licht … hemmt die Produktion des Schlafhormons Melatonin.“",
+   "en": "Blue light inhibits melatonin."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r8525eff332c",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was gilt für Schlaftabletten?",
+  "options": [
+   "Sie ersetzen ein Schlaflabor.",
+   "Nur kurzfristig und nach ärztlicher Beratung.",
+   "Man sollte sie jeden Abend nehmen.",
+   "Sie sind völlig harmlos."
+  ],
+  "answer": "Nur kurzfristig und nach ärztlicher Beratung.",
+  "passage": "t-b2-ebfbf9201e",
+  "explanation": {
+   "es": "Solo a corto plazo y con consejo médico.",
+   "de": "„… sollten nur kurzfristig und nach ärztlicher Beratung eingenommen werden …“",
+   "en": "Only short-term and with medical advice."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rdf27c1d7cf0",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie werden die Mitglieder eines Bürgerrats ausgewählt?",
+  "options": [
+   "Durch eine Wahl.",
+   "Durch eine Prüfung.",
+   "Per Los.",
+   "Von Parteien."
+  ],
+  "answer": "Per Los.",
+  "passage": "t-b2-22e19373ff",
+  "explanation": {
+   "es": "Por sorteo.",
+   "de": "„… werden Bürgerinnen und Bürger per Los ausgewählt …“",
+   "en": "By lot."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r2735cb3a15e",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welchen Vorteil nennen Befürworter?",
+  "options": [
+   "Nur Experten diskutieren.",
+   "Es kostet nichts.",
+   "Es kommen auch Menschen zu Wort, die sich sonst nicht engagieren.",
+   "Die Empfehlungen sind immer bindend."
+  ],
+  "answer": "Es kommen auch Menschen zu Wort, die sich sonst nicht engagieren.",
+  "passage": "t-b2-22e19373ff",
+  "explanation": {
+   "es": "También hablan personas que normalmente no participan.",
+   "de": "„… dass so auch Menschen zu Wort kommen, die sich sonst nie politisch engagieren würden.“",
+   "en": "People who otherwise never engage get a voice."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r881ff3fa716",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was befürchten Kritiker?",
+  "options": [
+   "Dass die Enttäuschung wächst, wenn Empfehlungen ignoriert werden.",
+   "Dass die Treffen zu kurz sind.",
+   "Dass zu viele Menschen teilnehmen.",
+   "Dass die Teilnehmer streiten."
+  ],
+  "answer": "Dass die Enttäuschung wächst, wenn Empfehlungen ignoriert werden.",
+  "passage": "t-b2-22e19373ff",
+  "explanation": {
+   "es": "Que crezca la decepción si se ignoran las recomendaciones.",
+   "de": "„Dann, so die Sorge, wachse am Ende eher die Enttäuschung.“",
+   "en": "Growing disappointment if recommendations are ignored."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r043568aa92b",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum sind Lastenräder in der Stadt oft schneller als Autos?",
+  "options": [
+   "Weil sie schneller fahren.",
+   "Weil sie auf Autobahnen fahren dürfen.",
+   "Weil sie keinen Motor haben.",
+   "Weil die Parkplatzsuche entfällt."
+  ],
+  "answer": "Weil die Parkplatzsuche entfällt.",
+  "passage": "t-b2-c56aeb126a",
+  "explanation": {
+   "es": "Porque no hay que buscar aparcamiento.",
+   "de": "„… weil die Parkplatzsuche entfällt.“",
+   "en": "Because there is no searching for parking."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r8a7b38f861a",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welches Problem wird genannt?",
+  "options": [
+   "Radwege sind oft zu schmal.",
+   "Lastenräder sind zu langsam.",
+   "Es gibt keine Zuschüsse.",
+   "Sie können keine Kinder transportieren."
+  ],
+  "answer": "Radwege sind oft zu schmal.",
+  "passage": "t-b2-c56aeb126a",
+  "explanation": {
+   "es": "Los carriles bici suelen ser demasiado estrechos.",
+   "de": "„Radwege sind häufig zu schmal für die breiten Fahrzeuge …“",
+   "en": "Bike lanes are often too narrow."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r66bf40e6a25",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wozu dienen Leihsysteme?",
+  "options": [
+   "Um auszuprobieren, ob sich ein Kauf lohnt.",
+   "Um Autos zu reparieren.",
+   "Um Radwege zu bauen.",
+   "Um Lastenräder zu verkaufen."
+  ],
+  "answer": "Um auszuprobieren, ob sich ein Kauf lohnt.",
+  "passage": "t-b2-c56aeb126a",
+  "explanation": {
+   "es": "Para probar si vale la pena comprar uno.",
+   "de": "„So können Interessierte ausprobieren, ob sich die Anschaffung für sie lohnt.“",
+   "en": "To try out whether buying one is worthwhile."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r370f52398b1",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was dachte man früher über Mehrsprachigkeit?",
+  "options": [
+   "Dass sie Kinder intelligenter macht.",
+   "Dass sie für Erwachsene schwerer ist.",
+   "Dass sie nur in der Schule möglich ist.",
+   "Dass sie Kinder verwirren könnte."
+  ],
+  "answer": "Dass sie Kinder verwirren könnte.",
+  "passage": "t-b2-4ad1a5dab8",
+  "explanation": {
+   "es": "Que podía confundir a los niños.",
+   "de": "„… nur eine Sprache zu sprechen, um sie nicht zu verwirren.“",
+   "en": "That it could confuse children."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r5df963ea81d",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was bedeutet es, wenn Kinder Sprachen mischen?",
+  "options": [
+   "Sie brauchen Therapie.",
+   "Es ist ein normaler Teil der Entwicklung.",
+   "Sie sind verwirrt.",
+   "Sie sollten eine Sprache aufgeben."
+  ],
+  "answer": "Es ist ein normaler Teil der Entwicklung.",
+  "passage": "t-b2-4ad1a5dab8",
+  "explanation": {
+   "es": "Es una parte normal del desarrollo.",
+   "de": "„… das ist ein normaler Teil der Entwicklung und kein Zeichen von Verwirrung.“",
+   "en": "It is a normal part of development."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r0e7b294b7f6",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wann wird es oft schwierig?",
+  "options": [
+   "In der Schulzeit, wenn die Umgebungssprache dominiert.",
+   "Wenn die Großeltern zu Besuch sind.",
+   "Im Urlaub.",
+   "Im Babyalter."
+  ],
+  "answer": "In der Schulzeit, wenn die Umgebungssprache dominiert.",
+  "passage": "t-b2-4ad1a5dab8",
+  "explanation": {
+   "es": "En la etapa escolar, cuando domina el idioma del entorno.",
+   "de": "„Schwierig wird es oft in der Schulzeit, wenn die Umgebungssprache dominiert …“",
+   "en": "At school age, when the local language dominates."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r8e3bc43b910",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie hat Kopenhagen den Bio-Anteil erhöht, ohne dass die Preise stark stiegen?",
+  "options": [
+   "Durch Verzicht auf Gemüse.",
+   "Durch kleinere Kantinen.",
+   "Durch staatliche Subventionen allein.",
+   "Durch mehr frisches Kochen und weniger Verschwendung."
+  ],
+  "answer": "Durch mehr frisches Kochen und weniger Verschwendung.",
+  "passage": "t-b2-60ebe6a73a",
+  "explanation": {
+   "es": "Cocinando más fresco y tirando menos.",
+   "de": "„… weil mehr frisch gekocht und weniger weggeworfen wurde.“",
+   "en": "More fresh cooking and less waste."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rd1d4aba13e1",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie viel Essen landet in manchen Kantinen im Müll?",
+  "options": [
+   "Die Hälfte.",
+   "Drei Viertel.",
+   "Bis zu einem Viertel.",
+   "Fast nichts."
+  ],
+  "answer": "Bis zu einem Viertel.",
+  "passage": "t-b2-60ebe6a73a",
+  "explanation": {
+   "es": "Hasta una cuarta parte.",
+   "de": "„… landet bis zu einem Viertel des Essens im Müll.“",
+   "en": "Up to a quarter."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-ra9e07c354a3",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist das Ziel laut Ernährungsexperten?",
+  "options": [
+   "Nur noch Bio-Essen zu verkaufen.",
+   "Kantinen zu schließen.",
+   "Die gesunde Wahl zur einfachen Wahl zu machen.",
+   "Fleisch zu verbieten."
+  ],
+  "answer": "Die gesunde Wahl zur einfachen Wahl zu machen.",
+  "passage": "t-b2-60ebe6a73a",
+  "explanation": {
+   "es": "Hacer que la opción sana sea la fácil.",
+   "de": "„Es gehe darum, die gesunde Wahl zur einfachen Wahl zu machen.“",
+   "en": "Make the healthy choice the easy choice."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r05396f6d7c8",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum haben manche Kinder Schwierigkeiten beim Lesen?",
+  "options": [
+   "Weil Bücher verboten sind.",
+   "Weil sie zu alt sind.",
+   "Unter anderem wegen einer anderen Familiensprache oder fehlender Bücher.",
+   "Weil sie zu viel lesen."
+  ],
+  "answer": "Unter anderem wegen einer anderen Familiensprache oder fehlender Bücher.",
+  "passage": "t-b2-cda65c062e",
+  "explanation": {
+   "es": "Entre otras cosas por otra lengua familiar o falta de libros.",
+   "de": "„Manche Kinder wachsen mit einer anderen Familiensprache auf, in anderen Familien gibt es kaum Bücher …“",
+   "en": "Another home language or a lack of books, among others."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r08ec3dab10c",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Worum geht es laut Renate am Anfang vor allem?",
+  "options": [
+   "Um Schnelligkeit.",
+   "Um Noten.",
+   "Um Rechtschreibung.",
+   "Um Freude an Geschichten."
+  ],
+  "answer": "Um Freude an Geschichten.",
+  "passage": "t-b2-cda65c062e",
+  "explanation": {
+   "es": "Despertar el gusto por las historias.",
+   "de": "„… darum, Freude an Geschichten zu wecken.“",
+   "en": "Joy in stories."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r2a2b3e4feb0",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was betonen die Schulen?",
+  "options": [
+   "Ehrenamtliche ersetzen Lehrkräfte vollständig.",
+   "Ehrenamtliche ergänzen Fachpersonal, ersetzen es aber nicht.",
+   "Lesepaten sind unnötig.",
+   "Lesepaten sollten Noten geben."
+  ],
+  "answer": "Ehrenamtliche ergänzen Fachpersonal, ersetzen es aber nicht.",
+  "passage": "t-b2-cda65c062e",
+  "explanation": {
+   "es": "Los voluntarios complementan, pero no sustituyen al personal.",
+   "de": "„… dass Ehrenamtliche fehlendes Fachpersonal nicht ersetzen können, sondern nur ergänzen.“",
+   "en": "Volunteers complement but do not replace staff."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r46b3e8785b5",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum ist Urlaub für Influencer schwierig?",
+  "options": [
+   "Weil Reisen verboten ist.",
+   "Weil sie zu viele Termine haben.",
+   "Weil sie kein Geld haben.",
+   "Weil sie ohne Beiträge schnell Reichweite verlieren."
+  ],
+  "answer": "Weil sie ohne Beiträge schnell Reichweite verlieren.",
+  "passage": "t-b2-930b315323",
+  "explanation": {
+   "es": "Porque sin publicar pierden alcance rápidamente.",
+   "de": "„… wer längere Zeit nichts postet, verliert schnell Reichweite.“",
+   "en": "They quickly lose reach without posts."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r42efa798f00",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was gilt für bezahlte Beiträge?",
+  "options": [
+   "Sie dürfen nur Erwachsene sehen.",
+   "Sie sind steuerfrei.",
+   "Sie müssen als Werbung gekennzeichnet werden.",
+   "Sie sind verboten."
+  ],
+  "answer": "Sie müssen als Werbung gekennzeichnet werden.",
+  "passage": "t-b2-930b315323",
+  "explanation": {
+   "es": "Deben marcarse como publicidad.",
+   "de": "„Bezahlte Beiträge müssen als Werbung gekennzeichnet werden …“",
+   "en": "They must be labelled as advertising."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rd3d57e60c6e",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was fordern Verbraucherschützer?",
+  "options": [
+   "Höhere Gehälter für Influencer.",
+   "Mehr Werbung.",
+   "Medienkompetenz in der Schule.",
+   "Influencer zu verbieten."
+  ],
+  "answer": "Medienkompetenz in der Schule.",
+  "passage": "t-b2-930b315323",
+  "explanation": {
+   "es": "Competencia mediática en la escuela.",
+   "de": "„Medienkompetenz sollte deshalb … schon in der Schule ein Thema sein.“",
+   "en": "Media literacy at school."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r42575fa2093",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum stehen in manchen ländlichen Regionen Häuser leer?",
+  "options": [
+   "Weil es zu viele Familien gibt.",
+   "Weil junge Menschen wegziehen.",
+   "Weil sie zu teuer sind.",
+   "Weil sie verboten wurden."
+  ],
+  "answer": "Weil junge Menschen wegziehen.",
+  "passage": "t-b2-1b481f9696",
+  "explanation": {
+   "es": "Porque los jóvenes se van.",
+   "de": "„Vor allem junge Menschen ziehen für Ausbildung und Arbeit weg …“",
+   "en": "Because young people move away."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r9b4e5d2b097",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was hat das Interesse am Landleben erhöht?",
+  "options": [
+   "Höhere Mieten auf dem Land.",
+   "Die Möglichkeit, von zu Hause zu arbeiten.",
+   "Weniger Internet in der Stadt.",
+   "Neue Autobahnen."
+  ],
+  "answer": "Die Möglichkeit, von zu Hause zu arbeiten.",
+  "passage": "t-b2-1b481f9696",
+  "explanation": {
+   "es": "La posibilidad de trabajar desde casa.",
+   "de": "„Seit viele Menschen … von zu Hause arbeiten können, wächst tatsächlich das Interesse am Landleben.“",
+   "en": "Being able to work from home."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r6f28fed2f6a",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist laut Fachleuten außerdem entscheidend?",
+  "options": [
+   "Dass nur Rentner einziehen.",
+   "Dass alle Häuser abgerissen werden.",
+   "Dass Zugezogene offen aufgenommen werden.",
+   "Dass es keine Busse gibt."
+  ],
+  "answer": "Dass Zugezogene offen aufgenommen werden.",
+  "passage": "t-b2-1b481f9696",
+  "explanation": {
+   "es": "Que se acoja abiertamente a los recién llegados.",
+   "de": "„… dass die Alteingesessenen die Zugezogenen offen aufnehmen …“",
+   "en": "That newcomers are openly welcomed."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rc223ce9bbf7",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum wandern viele junge Menschen?",
+  "options": [
+   "Als Ausgleich zum digitalen Alltag.",
+   "Um Fotos zu verkaufen.",
+   "Weil es Pflicht ist.",
+   "Um Geld zu sparen."
+  ],
+  "answer": "Als Ausgleich zum digitalen Alltag.",
+  "passage": "t-b2-7a75e45ecc",
+  "explanation": {
+   "es": "Como contrapeso a la vida digital.",
+   "de": "„Ein Grund ist der Wunsch nach einem Ausgleich zum digitalen Alltag.“",
+   "en": "To balance digital everyday life."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rd9b4bd90e15",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Nebenwirkung wird genannt?",
+  "options": [
+   "Weniger Stress.",
+   "Neue Wanderwege.",
+   "Überfüllte Parkplätze und Müll in der Natur.",
+   "Zu wenig Besucher in den Bergen."
+  ],
+  "answer": "Überfüllte Parkplätze und Müll in der Natur.",
+  "passage": "t-b2-7a75e45ecc",
+  "explanation": {
+   "es": "Aparcamientos llenos y basura en la naturaleza.",
+   "de": "„… Parkplätze sind überfüllt, und manchmal wird Müll in der Natur zurückgelassen.“",
+   "en": "Crowded car parks and litter."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r3b04e91b8f4",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum hat die Bergwacht mehr Einsätze?",
+  "options": [
+   "Oft wegen falscher Schuhe oder schlechter Planung.",
+   "Wegen weniger Wanderer.",
+   "Wegen besserer Ausrüstung.",
+   "Wegen zu viel Wasser."
+  ],
+  "answer": "Oft wegen falscher Schuhe oder schlechter Planung.",
+  "passage": "t-b2-7a75e45ecc",
+  "explanation": {
+   "es": "A menudo por calzado inadecuado o mala planificación.",
+   "de": "„… oft wegen falscher Schuhe oder schlechter Planung.“",
+   "en": "Often wrong shoes or poor planning."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r3437ed59422",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist der Hintergrund für den Einsatz von Pflegerobotern?",
+  "options": [
+   "Billige Technik aus Japan.",
+   "Der Fachkräftemangel in der Pflege.",
+   "Der Wunsch der Patienten.",
+   "Zu viele Pflegekräfte."
+  ],
+  "answer": "Der Fachkräftemangel in der Pflege.",
+  "passage": "t-b2-14d62d12da",
+  "explanation": {
+   "es": "La falta de personal de enfermería.",
+   "de": "„Hintergrund ist der Fachkräftemangel.“",
+   "en": "The shortage of skilled care workers."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rf46552cace7",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was befürchten Kritiker?",
+  "options": [
+   "Dass Roboter zu langsam sind.",
+   "Dass Roboter zu teuer sind.",
+   "Dass Pflegekräfte zu viel Zeit haben.",
+   "Dass Technik als billiger Ersatz für Menschen dient."
+  ],
+  "answer": "Dass Technik als billiger Ersatz für Menschen dient.",
+  "passage": "t-b2-14d62d12da",
+  "explanation": {
+   "es": "Que la tecnología sustituya a las personas como opción barata.",
+   "de": "„… dass Technik als billiger Ersatz für Menschen eingesetzt werden könnte.“",
+   "en": "Technology as a cheap substitute for people."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r36a4be58bc0",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was betonen Ethiker?",
+  "options": [
+   "Niemand soll gegen seinen Willen von einer Maschine versorgt werden.",
+   "Roboter sollen nur nachts arbeiten.",
+   "Pflegekräfte sollen nicht mitentscheiden.",
+   "Roboter sollen überall Pflicht werden."
+  ],
+  "answer": "Niemand soll gegen seinen Willen von einer Maschine versorgt werden.",
+  "passage": "t-b2-14d62d12da",
+  "explanation": {
+   "es": "Nadie debe ser atendido por una máquina contra su voluntad.",
+   "de": "„… dass niemand gegen seinen Willen von einer Maschine versorgt werden sollte …“",
+   "en": "No one should be cared for by a machine against their will."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-re4ab59a98fe",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum fahren viele Eltern ihre Kinder zur Schule?",
+  "options": [
+   "Weil die Kinder nicht laufen können.",
+   "Weil es billiger ist.",
+   "Weil die Schule es verlangt.",
+   "Aus Sorge um die Sicherheit."
+  ],
+  "answer": "Aus Sorge um die Sicherheit.",
+  "passage": "t-b2-eafb3a3460",
+  "explanation": {
+   "es": "Por preocupación por su seguridad.",
+   "de": "„… oft aus Sorge um deren Sicherheit.“",
+   "en": "Out of concern for safety."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rb4e83aac1a7",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist ein Laufbus?",
+  "options": [
+   "Ein Taxi für Kinder.",
+   "Ein Fahrrad für mehrere Personen.",
+   "Eine Gruppe von Kindern, die mit einem Erwachsenen zu Fuß geht.",
+   "Ein kleiner Schulbus."
+  ],
+  "answer": "Eine Gruppe von Kindern, die mit einem Erwachsenen zu Fuß geht.",
+  "passage": "t-b2-eafb3a3460",
+  "explanation": {
+   "es": "Un grupo de niños que va a pie con un adulto.",
+   "de": "„Eine Gruppe von Kindern geht gemeinsam einen festen Weg, begleitet von einem Erwachsenen …“",
+   "en": "A group of children walking with an adult."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rbf5d7bda24b",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum begrüßen Kinderärzte den Fußweg?",
+  "options": [
+   "Weil Kinder dann länger schlafen.",
+   "Weil Eltern Geld sparen.",
+   "Weil Bewegung die Konzentration fördert.",
+   "Weil es weniger Hausaufgaben gibt."
+  ],
+  "answer": "Weil Bewegung die Konzentration fördert.",
+  "passage": "t-b2-eafb3a3460",
+  "explanation": {
+   "es": "Porque el movimiento favorece la concentración.",
+   "de": "„… Bewegung am Morgen fördert die Konzentration im Unterricht.“",
+   "en": "Movement improves concentration."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r190e8c046a6",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum kaufen viele Menschen Wasser in Flaschen?",
+  "options": [
+   "Unter anderem wegen Geschmack, Kohlensäure oder Misstrauen gegenüber alten Leitungen.",
+   "Weil es keine Kontrollen gibt.",
+   "Weil Leitungswasser verboten ist.",
+   "Weil es billiger ist."
+  ],
+  "answer": "Unter anderem wegen Geschmack, Kohlensäure oder Misstrauen gegenüber alten Leitungen.",
+  "passage": "t-b2-12bc9878ad",
+  "explanation": {
+   "es": "Entre otras cosas por el sabor, el gas o desconfianza de tuberías viejas.",
+   "de": "„Manche schätzen den Geschmack oder die Kohlensäure, andere vertrauen alten Leitungen … nicht.“",
+   "en": "Taste, fizz or distrust of old pipes."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rccc3c5857ec",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was zeigen Tests?",
+  "options": [
+   "Leitungswasser ist meist genauso gut.",
+   "Es gibt keine Unterschiede im Preis.",
+   "Leitungswasser ist gefährlich.",
+   "Mineralwasser ist immer gesünder."
+  ],
+  "answer": "Leitungswasser ist meist genauso gut.",
+  "passage": "t-b2-12bc9878ad",
+  "explanation": {
+   "es": "El agua del grifo suele ser igual de buena.",
+   "de": "„… dass Leitungswasser in den meisten Fällen genauso gut ist …“",
+   "en": "Tap water is usually just as good."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rf3a9a66113d",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was kann man in einem Altbau tun?",
+  "options": [
+   "Die Leitungen abstellen.",
+   "Das Wasser auf Bleirohre prüfen lassen.",
+   "Nur Flaschenwasser trinken.",
+   "Mehr Kohlensäure hinzufügen."
+  ],
+  "answer": "Das Wasser auf Bleirohre prüfen lassen.",
+  "passage": "t-b2-12bc9878ad",
+  "explanation": {
+   "es": "Hacer analizar el agua por si hay tuberías de plomo.",
+   "de": "„… kann das Wasser auch prüfen lassen, um sicherzugehen, dass keine alten Bleirohre vorhanden sind.“",
+   "en": "Have the water tested for lead pipes."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r415b49fbae8",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Für wen können Sprachassistenten besonders hilfreich sein?",
+  "options": [
+   "Für Datenschützer.",
+   "Nur für Programmierer.",
+   "Für ältere oder sehbehinderte Menschen.",
+   "Für Kinder unter drei Jahren."
+  ],
+  "answer": "Für ältere oder sehbehinderte Menschen.",
+  "passage": "t-b2-14b1205d32",
+  "explanation": {
+   "es": "Para personas mayores o con discapacidad visual.",
+   "de": "„Für ältere oder sehbehinderte Menschen können sie eine echte Hilfe sein …“",
+   "en": "For older or visually impaired people."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-ref52ff6d7e6",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum sehen Datenschützer die Geräte kritisch?",
+  "options": [
+   "Weil sie keine Musik spielen.",
+   "Weil sie zu leise sind.",
+   "Weil sie zu teuer sind.",
+   "Weil die Mikrofone ständig zuhören."
+  ],
+  "answer": "Weil die Mikrofone ständig zuhören.",
+  "passage": "t-b2-14b1205d32",
+  "explanation": {
+   "es": "Porque los micrófonos escuchan constantemente.",
+   "de": "„… hören die Mikrofone ständig zu.“",
+   "en": "Because the microphones are always listening."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r1575c9a8032",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was raten Experten?",
+  "options": [
+   "Aufnahmen nie zu löschen.",
+   "Das Mikrofon immer anzulassen.",
+   "Sensible Funktionen nicht über Sprachbefehle zu steuern.",
+   "Die Haustür per Sprachbefehl zu öffnen."
+  ],
+  "answer": "Sensible Funktionen nicht über Sprachbefehle zu steuern.",
+  "passage": "t-b2-14b1205d32",
+  "explanation": {
+   "es": "No controlar funciones sensibles por voz.",
+   "de": "„… sensible Funktionen wie das Öffnen der Haustür nicht über Sprachbefehle zu steuern.“",
+   "en": "Not to control sensitive functions by voice."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rcf20934b8c7",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum haben Verlage finanzielle Probleme?",
+  "options": [
+   "Weil Papier billiger geworden ist.",
+   "Weil sie zu viele Leser haben.",
+   "Weil Werbung verboten wurde.",
+   "Weil sie online weniger mit Anzeigen verdienen."
+  ],
+  "answer": "Weil sie online weniger mit Anzeigen verdienen.",
+  "passage": "t-b2-81433c3314",
+  "explanation": {
+   "es": "Porque ganan menos con anuncios en internet.",
+   "de": "„… mit Anzeigen im Internet verdienen sie deutlich weniger …“",
+   "en": "They earn less from online ads."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r99f6b47f997",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum sehen Experten eine Gefahr für die Demokratie?",
+  "options": [
+   "Weil es zu viele Podcasts gibt.",
+   "Weil eine wichtige Kontrolle auf lokaler Ebene fehlt.",
+   "Weil junge Menschen nicht wählen.",
+   "Weil Zeitungen zu teuer sind."
+  ],
+  "answer": "Weil eine wichtige Kontrolle auf lokaler Ebene fehlt.",
+  "passage": "t-b2-81433c3314",
+  "explanation": {
+   "es": "Porque falta un control importante a nivel local.",
+   "de": "„… fehlt eine wichtige Kontrolle.“",
+   "en": "An important local check is missing."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rc8648dda337",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was befürchten Kritiker einer staatlichen Förderung?",
+  "options": [
+   "Dass die Unabhängigkeit der Presse leidet.",
+   "Dass niemand mehr liest.",
+   "Dass es zu viele Journalisten gibt.",
+   "Dass Zeitungen zu dick werden."
+  ],
+  "answer": "Dass die Unabhängigkeit der Presse leidet.",
+  "passage": "t-b2-81433c3314",
+  "explanation": {
+   "es": "Que se resienta la independencia de la prensa.",
+   "de": "„… dass dadurch die Unabhängigkeit der Presse gefährdet sein könnte …“",
+   "en": "That press independence suffers."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rc89b1a95c58",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum entscheiden sich manche Menschen für ein Tiny House?",
+  "options": [
+   "Um Kosten zu sparen oder einfacher zu leben.",
+   "Weil es keine Bauvorschriften gibt.",
+   "Weil sie größer sind als Wohnungen.",
+   "Um viele Dinge zu besitzen."
+  ],
+  "answer": "Um Kosten zu sparen oder einfacher zu leben.",
+  "passage": "t-b2-6a2cbf1f86",
+  "explanation": {
+   "es": "Para ahorrar o vivir de forma más sencilla.",
+   "de": "„Manche wollen Kosten sparen … Andere suchen bewusst ein einfacheres Leben …“",
+   "en": "To save money or live more simply."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r4cdb17e01df",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Hürde gibt es in Deutschland?",
+  "options": [
+   "Ein geeignetes Grundstück zu finden, ist schwierig.",
+   "Sie verbrauchen zu viel Energie.",
+   "Tiny Houses sind verboten.",
+   "Es gibt keine Hersteller."
+  ],
+  "answer": "Ein geeignetes Grundstück zu finden, ist schwierig.",
+  "passage": "t-b2-6a2cbf1f86",
+  "explanation": {
+   "es": "Es difícil encontrar un terreno adecuado.",
+   "de": "„Ein geeignetes Grundstück zu finden, ist schwierig …“",
+   "en": "Finding suitable land is hard."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r5003f99683c",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was kritisieren manche an Tiny Houses?",
+  "options": [
+   "Sie sind zu billig.",
+   "Sie haben kein Bad.",
+   "Sie verbrauchen einzeln auf großen Grundstücken relativ viel Fläche.",
+   "Sie sind zu laut."
+  ],
+  "answer": "Sie verbrauchen einzeln auf großen Grundstücken relativ viel Fläche.",
+  "passage": "t-b2-6a2cbf1f86",
+  "explanation": {
+   "es": "Ocupan bastante superficie si están solas en terrenos grandes.",
+   "de": "„… dass Tiny Houses pro Person relativ viel Fläche verbrauchen …“",
+   "en": "They use a lot of land per person."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rd7deafcb95f",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie reagieren Personalverantwortliche auf Antworten wie „Ich bin zu perfektionistisch“?",
+  "options": [
+   "Sie stellen die Person sofort ein.",
+   "Sie verstehen sie nicht.",
+   "Sie sind begeistert.",
+   "Sie durchschauen sie sofort."
+  ],
+  "answer": "Sie durchschauen sie sofort.",
+  "passage": "t-b2-fc7384f056",
+  "explanation": {
+   "es": "Las detectan enseguida.",
+   "de": "„Personalverantwortliche durchschauen solche Antworten jedoch sofort.“",
+   "en": "They see through them immediately."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r02141ce9c2c",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was macht eine gute Antwort auf die Frage nach Schwächen aus?",
+  "options": [
+   "Man nennt eine echte Schwäche und erklärt, was man dagegen tut.",
+   "Man spricht nur über Stärken.",
+   "Man nennt keine Schwäche.",
+   "Man lügt."
+  ],
+  "answer": "Man nennt eine echte Schwäche und erklärt, was man dagegen tut.",
+  "passage": "t-b2-fc7384f056",
+  "explanation": {
+   "es": "Nombrar una debilidad real y explicar qué se hace al respecto.",
+   "de": "„Eine gute Antwort nennt … eine echte, aber nicht entscheidende Schwäche und erklärt, was man dagegen unternimmt.“",
+   "en": "Name a real weakness and what you do about it."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r8b425d49da1",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was kann mit Lücken im Lebenslauf geschehen?",
+  "options": [
+   "Man muss sie verstecken.",
+   "Man sollte Abschlüsse erfinden.",
+   "Sie führen immer zur Absage.",
+   "Man kann sie kurz erklären."
+  ],
+  "answer": "Man kann sie kurz erklären.",
+  "passage": "t-b2-fc7384f056",
+  "explanation": {
+   "es": "Se pueden explicar brevemente.",
+   "de": "„Lücken im Lebenslauf muss man nicht verstecken, sondern kann sie kurz erklären …“",
+   "en": "You can briefly explain them."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r019b4da45e9",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was erhalten die Teilnehmenden eines FSJ?",
+  "options": [
+   "Ein volles Gehalt.",
+   "Ein Taschengeld, Sozialversicherung und Seminare.",
+   "Nichts.",
+   "Einen Studienplatz."
+  ],
+  "answer": "Ein Taschengeld, Sozialversicherung und Seminare.",
+  "passage": "t-b2-4c948d374d",
+  "explanation": {
+   "es": "Una paga, seguro social y seminarios.",
+   "de": "„Dafür erhalten sie ein Taschengeld, sind sozialversichert und besuchen begleitende Seminare.“",
+   "en": "Pocket money, insurance and seminars."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rb3c811b119d",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Wirkung hat das FSJ laut vielen Teilnehmenden?",
+  "options": [
+   "Sie wurden arbeitslos.",
+   "Sie verloren die Motivation.",
+   "Sie wurden selbstständiger.",
+   "Sie vergaßen ihre Berufswünsche."
+  ],
+  "answer": "Sie wurden selbstständiger.",
+  "passage": "t-b2-4c948d374d",
+  "explanation": {
+   "es": "Se volvieron más independientes.",
+   "de": "„… dass sie in dieser Zeit selbstständiger geworden sind …“",
+   "en": "They became more independent."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rc52ccb55de8",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was argumentieren Gegner eines Pflichtjahres?",
+  "options": [
+   "Dass es zu kurz wäre.",
+   "Dass junge Menschen zu alt sind.",
+   "Dass Zwang die Motivation zerstören könnte.",
+   "Dass es zu wenig Einrichtungen gibt."
+  ],
+  "answer": "Dass Zwang die Motivation zerstören könnte.",
+  "passage": "t-b2-4c948d374d",
+  "explanation": {
+   "es": "Que la obligación podría destruir la motivación.",
+   "de": "„… weil Zwang die Motivation zerstören könne.“",
+   "en": "Compulsion could destroy motivation."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rbed93e2d686",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was bedeutet das Mindesthaltbarkeitsdatum?",
+  "options": [
+   "Es gilt nur für Fleisch.",
+   "Bis zu diesem Tag bleiben Geschmack und Konsistenz garantiert.",
+   "Danach ist das Produkt giftig.",
+   "Das Produkt muss an diesem Tag gegessen werden."
+  ],
+  "answer": "Bis zu diesem Tag bleiben Geschmack und Konsistenz garantiert.",
+  "passage": "t-b2-70d47791b3",
+  "explanation": {
+   "es": "Hasta ese día se garantizan sabor y consistencia.",
+   "de": "„Es garantiert lediglich, dass Geschmack und Konsistenz bis zu diesem Tag unverändert bleiben.“",
+   "en": "Taste and texture are guaranteed until that date."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r3dedbbe4023",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Bei welchem Produkt sollte man sich an das Datum halten?",
+  "options": [
+   "Bei Nudeln.",
+   "Bei Joghurt.",
+   "Bei Schokolade.",
+   "Bei frischem Hackfleisch."
+  ],
+  "answer": "Bei frischem Hackfleisch.",
+  "passage": "t-b2-70d47791b3",
+  "explanation": {
+   "es": "En la carne picada fresca.",
+   "de": "„… beim Verbrauchsdatum, das etwa auf frischem Hackfleisch steht: Hier sollte man sich daran halten.“",
+   "en": "Fresh minced meat."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r6d685bd33de",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wo liegt laut Experten der größte Hebel gegen Verschwendung?",
+  "options": [
+   "In der Landwirtschaft.",
+   "In Restaurants.",
+   "In den Supermärkten.",
+   "Zu Hause."
+  ],
+  "answer": "Zu Hause.",
+  "passage": "t-b2-70d47791b3",
+  "explanation": {
+   "es": "En casa.",
+   "de": "„… dass der größte Hebel zu Hause liegt …“",
+   "en": "At home."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r986b866c9d3",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum ist es gefährlich, dasselbe Passwort für viele Dienste zu verwenden?",
+  "options": [
+   "Weil es zu lang wird.",
+   "Weil man es leichter vergisst.",
+   "Weil es verboten ist.",
+   "Weil Täter nach einem Hack auch andere Konten öffnen können."
+  ],
+  "answer": "Weil Täter nach einem Hack auch andere Konten öffnen können.",
+  "passage": "t-b2-6ea75007d2",
+  "explanation": {
+   "es": "Porque tras un hackeo pueden acceder a otras cuentas.",
+   "de": "„… können die Täter mit den erbeuteten Daten auch auf das E-Mail-Konto … zugreifen.“",
+   "en": "Attackers can open other accounts after a hack."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rdbbb36a7311",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist ein Passwort-Manager?",
+  "options": [
+   "Ein Mitarbeiter der Bank.",
+   "Ein Virus.",
+   "Eine Liste auf Papier.",
+   "Ein Programm, das Zugangsdaten verschlüsselt speichert."
+  ],
+  "answer": "Ein Programm, das Zugangsdaten verschlüsselt speichert.",
+  "passage": "t-b2-6ea75007d2",
+  "explanation": {
+   "es": "Un programa que guarda las contraseñas cifradas.",
+   "de": "„Sie speichern alle Zugangsdaten verschlüsselt …“",
+   "en": "A program that stores credentials encrypted."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r4aefafdd439",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was bringt die Zwei-Faktor-Authentifizierung?",
+  "options": [
+   "Man braucht kein Passwort mehr.",
+   "Das Konto bleibt meist geschützt, auch wenn das Passwort gestohlen wird.",
+   "Man kann Passwörter teilen.",
+   "Das Handy wird schneller."
+  ],
+  "answer": "Das Konto bleibt meist geschützt, auch wenn das Passwort gestohlen wird.",
+  "passage": "t-b2-6ea75007d2",
+  "explanation": {
+   "es": "La cuenta suele seguir protegida aunque roben la contraseña.",
+   "de": "„Selbst wenn ein Passwort gestohlen wird, bleibt das Konto so in den meisten Fällen geschützt.“",
+   "en": "The account stays protected even if the password is stolen."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r272a49535fe",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist die Idee der 15-Minuten-Stadt?",
+  "options": [
+   "Alles Wichtige ist in fünfzehn Minuten zu Fuß oder mit dem Rad erreichbar.",
+   "Man darf nur fünfzehn Minuten draußen sein.",
+   "Busse fahren alle fünfzehn Minuten.",
+   "Alle Wege dauern genau fünfzehn Minuten mit dem Auto."
+  ],
+  "answer": "Alles Wichtige ist in fünfzehn Minuten zu Fuß oder mit dem Rad erreichbar.",
+  "passage": "t-b2-3f69cad0aa",
+  "explanation": {
+   "es": "Todo lo importante a quince minutos a pie o en bici.",
+   "de": "„Alles Wichtige in fünfzehn Minuten zu Fuß oder mit dem Fahrrad erreichen …“",
+   "en": "Everything important within 15 minutes on foot or by bike."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rf2e47fa5af5",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was befürchten Kritiker?",
+  "options": [
+   "Dass es zu viele Parks gibt.",
+   "Dass Autos verboten werden.",
+   "Dass Schulen schließen.",
+   "Dass steigende Mieten ärmere Bewohner verdrängen."
+  ],
+  "answer": "Dass steigende Mieten ärmere Bewohner verdrängen.",
+  "passage": "t-b2-3f69cad0aa",
+  "explanation": {
+   "es": "Que el alza de alquileres expulse a los más pobres.",
+   "de": "„… dass die Aufwertung von Vierteln die Mieten steigen lässt und ärmere Bewohner verdrängt werden.“",
+   "en": "Rising rents pushing out poorer residents."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-re3b00ccf44d",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was betonen Stadtplaner?",
+  "options": [
+   "Es geht um Verbote.",
+   "Nur Paris kann das umsetzen.",
+   "Niemand darf sein Viertel verlassen.",
+   "Es geht um zusätzliche Möglichkeiten, nicht um Verbote."
+  ],
+  "answer": "Es geht um zusätzliche Möglichkeiten, nicht um Verbote.",
+  "passage": "t-b2-3f69cad0aa",
+  "explanation": {
+   "es": "Se trata de más posibilidades, no de prohibiciones.",
+   "de": "„… dass es um zusätzliche Möglichkeiten gehe, nicht um Verbote.“",
+   "en": "It is about more options, not bans."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rbe4ba182025",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was müssen die Spieler in einem Escape Room tun?",
+  "options": [
+   "Einen Raum dekorieren.",
+   "Rätsel lösen, um hinauszukommen.",
+   "Einen Film ansehen.",
+   "Sich ausruhen."
+  ],
+  "answer": "Rätsel lösen, um hinauszukommen.",
+  "passage": "t-b2-6c3df686e8",
+  "explanation": {
+   "es": "Resolver acertijos para salir.",
+   "de": "„Dazu müssen sie Rätsel lösen …“",
+   "en": "Solve puzzles to get out."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r0d47f738bba",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum buchen Firmen Escape Rooms?",
+  "options": [
+   "Um Geld zu sparen.",
+   "Für Teamarbeit und um Rollen in der Gruppe zu erkennen.",
+   "Weil sie Mitarbeiter einschließen wollen.",
+   "Für Bewerbungsgespräche."
+  ],
+  "answer": "Für Teamarbeit und um Rollen in der Gruppe zu erkennen.",
+  "passage": "t-b2-6c3df686e8",
+  "explanation": {
+   "es": "Para el trabajo en equipo y ver los roles del grupo.",
+   "de": "„… man in einer Stunde viel über die Rollen in einer Gruppe lernt …“",
+   "en": "Teamwork and seeing group roles."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r4a6119c9741",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was gilt im Notfall?",
+  "options": [
+   "Das Spiel beginnt von vorne.",
+   "Man muss warten, bis die Zeit vorbei ist.",
+   "Man muss die Polizei rufen.",
+   "Die Tür lässt sich jederzeit öffnen."
+  ],
+  "answer": "Die Tür lässt sich jederzeit öffnen.",
+  "passage": "t-b2-6c3df686e8",
+  "explanation": {
+   "es": "La puerta se puede abrir en cualquier momento.",
+   "de": "„… in einem Notfall lässt sich die Tür jederzeit öffnen.“",
+   "en": "The door can be opened at any time."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r4709b40eaf0",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Temperatur soll in Büros möglichst nicht überschritten werden?",
+  "options": [
+   "Vierzig Grad.",
+   "Zwanzig Grad.",
+   "Sechsundzwanzig Grad.",
+   "Dreißig Grad."
+  ],
+  "answer": "Sechsundzwanzig Grad.",
+  "passage": "t-b2-adbaf4b9fc",
+  "explanation": {
+   "es": "Veintiséis grados.",
+   "de": "„… soll die Temperatur in Büros möglichst nicht über sechsundzwanzig Grad steigen.“",
+   "en": "Twenty-six degrees."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r038d2428cd7",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was fordern Gewerkschaften?",
+  "options": [
+   "Mehr Heizungen.",
+   "Verbindliche Hitzeschutzpläne.",
+   "Längere Arbeitstage.",
+   "Hitzefrei für alle Kinder."
+  ],
+  "answer": "Verbindliche Hitzeschutzpläne.",
+  "passage": "t-b2-adbaf4b9fc",
+  "explanation": {
+   "es": "Planes obligatorios de protección contra el calor.",
+   "de": "„Gewerkschaften fordern deshalb verbindliche Hitzeschutzpläne …“",
+   "en": "Binding heat protection plans."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rcc7c5f133d8",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wovor warnen Mediziner?",
+  "options": [
+   "Vor zu kalten Büros.",
+   "Vor Ventilatoren.",
+   "Vor weniger Konzentration und mehr Unfällen bei Hitze.",
+   "Vor zu vielen Pausen."
+  ],
+  "answer": "Vor weniger Konzentration und mehr Unfällen bei Hitze.",
+  "passage": "t-b2-adbaf4b9fc",
+  "explanation": {
+   "es": "De menos concentración y más accidentes con calor.",
+   "de": "„… dass hohe Temperaturen die Konzentration verringern und das Unfallrisiko erhöhen.“",
+   "en": "Less concentration and more accidents."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r50b95af950d",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was passiert manchmal bei Menschen mit Demenz?",
+  "options": [
+   "Sie singen alte Lieder mit und erinnern sich.",
+   "Sie werden geheilt.",
+   "Sie lernen ein Instrument.",
+   "Sie vergessen alle Lieder."
+  ],
+  "answer": "Sie singen alte Lieder mit und erinnern sich.",
+  "passage": "t-b2-59d5baaf7e",
+  "explanation": {
+   "es": "Cantan canciones antiguas y recuerdan.",
+   "de": "„Bewohner, die kaum noch sprechen, singen plötzlich alte Volkslieder mit …“",
+   "en": "They sing old songs and remember."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rc697c7665b0",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Braucht man für Musiktherapie Vorkenntnisse?",
+  "options": [
+   "Ja, man muss ein Instrument spielen.",
+   "Nein, Vorkenntnisse sind nicht nötig.",
+   "Nur bei Kindern.",
+   "Ja, man muss Noten lesen können."
+  ],
+  "answer": "Nein, Vorkenntnisse sind nicht nötig.",
+  "passage": "t-b2-59d5baaf7e",
+  "explanation": {
+   "es": "No, no hacen falta conocimientos previos.",
+   "de": "„… dass man für die Therapie keine musikalischen Vorkenntnisse braucht.“",
+   "en": "No, no prior knowledge is needed."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r23153bdf9fc",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wann übernehmen Krankenkassen die Kosten?",
+  "options": [
+   "Nie.",
+   "Immer.",
+   "Nur in bestimmten Fällen.",
+   "Nur für Musiker."
+  ],
+  "answer": "Nur in bestimmten Fällen.",
+  "passage": "t-b2-59d5baaf7e",
+  "explanation": {
+   "es": "Solo en ciertos casos.",
+   "de": "„… übernehmen die Krankenkassen die Kosten bislang nur in bestimmten Fällen …“",
+   "en": "Only in certain cases."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r8402540e443",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wer übernimmt meistens die Pflege der Eltern?",
+  "options": [
+   "Nachbarn.",
+   "Enkelkinder.",
+   "Söhne.",
+   "Töchter und Schwiegertöchter."
+  ],
+  "answer": "Töchter und Schwiegertöchter.",
+  "passage": "t-b2-a13e3705fe",
+  "explanation": {
+   "es": "Hijas y nueras.",
+   "de": "„Meist sind es Töchter und Schwiegertöchter, die diese Aufgabe übernehmen …“",
+   "en": "Daughters and daughters-in-law."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r631a3e51059",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Folge hat die Pflege oft für die Pflegenden?",
+  "options": [
+   "Weniger Arbeitszeit und Nachteile bei der Rente.",
+   "Mehr Freizeit.",
+   "Ein höheres Gehalt.",
+   "Eine höhere Rente."
+  ],
+  "answer": "Weniger Arbeitszeit und Nachteile bei der Rente.",
+  "passage": "t-b2-a13e3705fe",
+  "explanation": {
+   "es": "Menos horas de trabajo y desventajas en la jubilación.",
+   "de": "„Viele reduzieren ihre Arbeitszeit …, was Folgen für die eigene Rente hat.“",
+   "en": "Reduced hours and pension disadvantages."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r95f28959a62",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was raten Experten?",
+  "options": [
+   "Keine Beratung anzunehmen.",
+   "Alles allein zu machen.",
+   "Erst in der Krise zu sprechen.",
+   "Frühzeitig in der Familie zu sprechen und Verantwortung zu verteilen."
+  ],
+  "answer": "Frühzeitig in der Familie zu sprechen und Verantwortung zu verteilen.",
+  "passage": "t-b2-a13e3705fe",
+  "explanation": {
+   "es": "Hablar pronto en familia y repartir la responsabilidad.",
+   "de": "„… frühzeitig in der Familie über Wünsche und Möglichkeiten zu sprechen … und die Verantwortung auf mehrere Schultern zu verteilen.“",
+   "en": "Talk early and share responsibility."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-rbc2ed2b303f",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Worüber klagen Anwohner?",
+  "options": [
+   "Über zu wenig Strom.",
+   "Über zu niedrige Preise.",
+   "Über zu viele Vögel.",
+   "Über Lärm, Schattenwurf und die veränderte Landschaft."
+  ],
+  "answer": "Über Lärm, Schattenwurf und die veränderte Landschaft.",
+  "passage": "t-b2-f93e250705",
+  "explanation": {
+   "es": "Del ruido, las sombras y el cambio del paisaje.",
+   "de": "„Anwohner klagen über Lärm, Schattenwurf und die Veränderung der Landschaft.“",
+   "en": "Noise, shadow flicker and landscape change."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r3e5cd5ba0b8",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wann steigt die Zustimmung zu Windrädern deutlich?",
+  "options": [
+   "Wenn die Verfahren länger dauern.",
+   "Wenn Investoren von außen kommen.",
+   "Wenn sie größer sind.",
+   "Wenn Gemeinden und Bürger finanziell profitieren."
+  ],
+  "answer": "Wenn Gemeinden und Bürger finanziell profitieren.",
+  "passage": "t-b2-f93e250705",
+  "explanation": {
+   "es": "Cuando municipios y ciudadanos se benefician económicamente.",
+   "de": "„… dass die Zustimmung deutlich steigt, wenn Gemeinden und Bürger finanziell profitieren …“",
+   "en": "When communities profit financially."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r895e787869e",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wodurch entsteht laut Text vor allem Akzeptanz?",
+  "options": [
+   "Durch höhere Windräder.",
+   "Durch Werbung.",
+   "Durch Transparenz und Teilhabe.",
+   "Durch Verbote."
+  ],
+  "answer": "Durch Transparenz und Teilhabe.",
+  "passage": "t-b2-f93e250705",
+  "explanation": {
+   "es": "Por la transparencia y la participación.",
+   "de": "„Akzeptanz entsteht also vor allem durch Transparenz und Teilhabe.“",
+   "en": "Transparency and participation."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r36578ee9311",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was war der Auslöser für Lenas Experiment?",
+  "options": [
+   "Eine Dokumentation über die Textilindustrie.",
+   "Eine Wette mit Freunden.",
+   "Ein Geldproblem.",
+   "Ein Umzug."
+  ],
+  "answer": "Eine Dokumentation über die Textilindustrie.",
+  "passage": "t-b2-314a290519",
+  "explanation": {
+   "es": "Un documental sobre la industria textil.",
+   "de": "„Auslöser war eine Dokumentation über die Textilindustrie …“",
+   "en": "A documentary on the textile industry."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-re2f4a7546f5",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie löste Lena das Problem bei der Hochzeit?",
+  "options": [
+   "Sie kaufte doch ein neues Kleid.",
+   "Sie nähte selbst ein Kleid.",
+   "Sie ging nicht hin.",
+   "Sie lieh sich ein Kleid von einer Freundin."
+  ],
+  "answer": "Sie lieh sich ein Kleid von einer Freundin.",
+  "passage": "t-b2-314a290519",
+  "explanation": {
+   "es": "Pidió prestado un vestido a una amiga.",
+   "de": "„Sie lieh sich ein Kleid von einer Freundin …“",
+   "en": "She borrowed a dress from a friend."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "b2-r3672db132ff",
+  "level": "B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was fragt sich Lena heute vor jedem Kauf?",
+  "options": [
+   "Ob das Teil billig ist.",
+   "Ob sie es wirklich braucht und oft tragen wird.",
+   "Ob es modern ist.",
+   "Ob ihre Freundinnen es mögen."
+  ],
+  "answer": "Ob sie es wirklich braucht und oft tragen wird.",
+  "passage": "t-b2-314a290519",
+  "explanation": {
+   "es": "Si de verdad lo necesita y lo llevará a menudo.",
+   "de": "„… ob sie das Teil wirklich brauche und mindestens dreißigmal tragen werde.“",
+   "en": "Whether she really needs it and will wear it often."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
   "id": "b2-h92ca25c1161",
   "level": "B2",
   "kind": "reading",
