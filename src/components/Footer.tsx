@@ -21,7 +21,6 @@ export async function Footer() {
         </div>
         <ul className="grid gap-2 text-sm font-semibold sm:justify-self-end">
           <li><Link href="/lernen" className="hover:text-sun">{t("platform")}</Link></li>
-          <li><Link href="/grammatik" className="hover:text-sun">{t("grammar")}</Link></li>
           <li><Link href="/datenschutz" className="hover:text-sun">{t("privacy")}</Link></li>
           <li><Link href="/agb" className="hover:text-sun">{t("terms")}</Link></li>
           {showAdmin && (
