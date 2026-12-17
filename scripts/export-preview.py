@@ -42,15 +42,22 @@ SEARCH = ('<meta name="claude:search" content="Preview of a playful three-langua
 
 # Mini-Übung auf der Startseite ohne React nachbauen
 DEMO = """<script>{const d=document.querySelector('[data-demo]');if(d){
-const ok=+d.dataset.correct,blank=d.querySelector('[data-blank]'),fb=d.querySelector('[data-feedback]'),
-bs=[...d.querySelectorAll('[data-opt]')],dog=d.querySelector('svg');
-bs.forEach(b=>b.addEventListener('click',()=>{const i=+b.dataset.opt,r=i===ok;
-bs.forEach(x=>{x.classList.remove('bg-mint','bg-coral','text-white');x.classList.add('btn-light')});
-b.classList.remove('btn-light');b.classList.add(...(r?['bg-mint']:['bg-coral','text-white']));
-blank.textContent=b.textContent;blank.classList.remove('border-ink/30','border-mint','bg-mint-soft','border-coral','bg-coral-soft');
-blank.classList.add(...(r?['border-mint','bg-mint-soft']:['border-coral','bg-coral-soft']));
-fb.hidden=false;fb.textContent=r?d.dataset.ok:d.dataset.ko;fb.classList.remove('bg-mint-soft','bg-coral-soft');fb.classList.add(r?'bg-mint-soft':'bg-coral-soft');
-if(dog){dog.classList.remove('dog-happy');void dog.offsetWidth;if(r)dog.classList.add('dog-happy')}}))}}</script>"""
+const demos=JSON.parse(d.dataset.demos),q=s=>d.querySelector(s),blank=q('[data-blank]'),fb=q('[data-feedback]'),
+lv=q('[data-level]'),bf=q('[data-before]'),af=q('[data-after]'),body=q('[data-body]'),bs=[...d.querySelectorAll('[data-opt]')],
+dots=[...d.querySelectorAll('[data-dot]')],dog=d.querySelector('svg');let idx=0,picked=null,hover=false,timer;
+const reset=()=>{blank.textContent=' ';blank.className=blank.className.replace(/border-(mint|coral) bg-(mint|coral)-soft/,'border-ink/30');
+bs.forEach(x=>{x.classList.remove('bg-mint','bg-coral','text-white','text-ink');x.classList.add('btn-light')});fb.hidden=true};
+const show=i=>{idx=i;picked=null;const x=demos[i],[b,a]=x.question.split('___');reset();lv.textContent=x.level;bf.textContent=b;af.textContent=a;
+bs.forEach((btn,k)=>btn.textContent=x.options[k]);dots.forEach((dt,k)=>{dt.classList.toggle('w-6',k===i);dt.classList.toggle('bg-ink',k===i);dt.classList.toggle('w-2.5',k!==i);dt.classList.toggle('bg-ink/20',k!==i)});
+body.animate([{opacity:0,transform:'translateY(8px)'},{opacity:1,transform:'none'}],{duration:250});schedule()};
+const schedule=()=>{clearTimeout(timer);if(hover&&picked===null)return;timer=setTimeout(()=>show((idx+1)%demos.length),picked===null?6000:4500)};
+d.addEventListener('mouseenter',()=>{hover=true;schedule()});d.addEventListener('mouseleave',()=>{hover=false;schedule()});
+dots.forEach(dt=>dt.addEventListener('click',()=>show(+dt.dataset.dot)));
+bs.forEach(b=>b.addEventListener('click',()=>{const i=+b.dataset.opt,x=demos[idx],r=i===x.correct;picked=i;reset();
+b.classList.remove('btn-light');b.classList.add(...(r?['bg-mint','text-ink']:['bg-coral','text-white']));
+blank.textContent=b.textContent;blank.className=blank.className.replace('border-ink/30',r?'border-mint bg-mint-soft':'border-coral bg-coral-soft');
+fb.hidden=false;fb.textContent=r?x.ok:x.ko;fb.classList.remove('bg-mint-soft','bg-coral-soft');fb.classList.add(r?'bg-mint-soft':'bg-coral-soft');
+if(dog){dog.classList.remove('dog-happy');void dog.offsetWidth;if(r)dog.classList.add('dog-happy')}schedule()}));schedule()}}</script>"""
 
 def get(path):
     return urllib.request.urlopen(base + path).read().decode()

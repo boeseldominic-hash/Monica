@@ -136,16 +136,58 @@
       }
     ],
     "soon": "Bald verfügbar",
-    "demoQuestion": "Ich gebe ___ Hund einen Knochen.",
-    "demoOptions": [
-      "der",
-      "dem",
-      "den"
-    ],
-    "demoCorrect": "Richtig! Dativ: dem Hund. +10 Punkte",
-    "demoWrong": "Falsch. Nach „geben“ steht die Person im Dativ: dem Hund.",
     "demoTry": "Probier's aus:",
-    "open": "Plattform ausprobieren"
+    "open": "Plattform ausprobieren",
+    "demos": [
+      {
+        "level": "A1 · sein",
+        "question": "Wir ___ aus Mexiko.",
+        "options": [
+          "bist",
+          "sind",
+          "ist"
+        ],
+        "correct": 1,
+        "ok": "Richtig! wir sind. +10 Punkte",
+        "ko": "Falsch. Zu „wir“ gehört „sind“: Wir sind aus Mexiko."
+      },
+      {
+        "level": "A2 · Dativ",
+        "question": "Ich gebe ___ Hund einen Knochen.",
+        "options": [
+          "der",
+          "dem",
+          "den"
+        ],
+        "correct": 1,
+        "ok": "Richtig! Dativ: dem Hund. +10 Punkte",
+        "ko": "Falsch. Nach „geben“ steht die Person im Dativ: dem Hund."
+      },
+      {
+        "level": "B1 · Konnektoren",
+        "question": "Ich bleibe zu Hause, ___ es regnet.",
+        "options": [
+          "obwohl",
+          "weil",
+          "damit"
+        ],
+        "correct": 1,
+        "ok": "Richtig! „weil“ nennt den Grund. +10 Punkte",
+        "ko": "Falsch. Gesucht ist der Grund: „weil“."
+      },
+      {
+        "level": "C1 · Konjunktiv II",
+        "question": "Wenn ich das gewusst ___, wäre ich gekommen.",
+        "options": [
+          "hatte",
+          "hätte",
+          "habe"
+        ],
+        "correct": 1,
+        "ok": "Richtig! Irreale Vergangenheit: hätte gewusst. +10 Punkte",
+        "ko": "Falsch. Für etwas Irreales in der Vergangenheit steht „hätte“ + Partizip."
+      }
+    ]
   },
   "pricing": {
     "kicker": "Preise",

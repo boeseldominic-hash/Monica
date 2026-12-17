@@ -5,7 +5,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { PixelSchnauzer } from "@/components/PixelSchnauzer";
 import { Reveal } from "@/components/Reveal";
-import { ExerciseDemo } from "@/components/ExerciseDemo";
+import { ExerciseDemo, type Demo } from "@/components/ExerciseDemo";
 import { MonicaPhoto } from "@/components/MonicaPhoto";
 import { FlipWords } from "@/components/FlipWords";
 import { ModuleCards } from "@/components/ModuleCards";
@@ -197,14 +197,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               </Reveal>
               <div className="grid gap-5">
                 <Reveal delay={0.1}>
-                  <ExerciseDemo
-                    question={t("portal.demoQuestion")}
-                    options={t.raw("portal.demoOptions") as string[]}
-                    correctIndex={1}
-                    correctText={t("portal.demoCorrect")}
-                    wrongText={t("portal.demoWrong")}
-                    tryLabel={t("portal.demoTry")}
-                  />
+                  <ExerciseDemo demos={t.raw("portal.demos") as Demo[]} tryLabel={t("portal.demoTry")} />
                 </Reveal>
                 <div className="grid gap-4 sm:grid-cols-2">
                   {features.map((f, i) => (

@@ -136,16 +136,58 @@
       }
     ],
     "soon": "Próximamente",
-    "demoQuestion": "Ich gebe ___ Hund einen Knochen.",
-    "demoOptions": [
-      "der",
-      "dem",
-      "den"
-    ],
-    "demoCorrect": "¡Correcto! Dativo: dem Hund. +10 puntos",
-    "demoWrong": "Incorrecto. Después de „geben“ la persona va en dativo: dem Hund.",
     "demoTry": "Pruébalo:",
-    "open": "Probar la plataforma"
+    "open": "Probar la plataforma",
+    "demos": [
+      {
+        "level": "A1 · sein",
+        "question": "Wir ___ aus Mexiko.",
+        "options": [
+          "bist",
+          "sind",
+          "ist"
+        ],
+        "correct": 1,
+        "ok": "¡Correcto! wir sind. +10 puntos",
+        "ko": "Incorrecto. Con „wir“ se usa „sind“: Wir sind aus Mexiko."
+      },
+      {
+        "level": "A2 · Dativo",
+        "question": "Ich gebe ___ Hund einen Knochen.",
+        "options": [
+          "der",
+          "dem",
+          "den"
+        ],
+        "correct": 1,
+        "ok": "¡Correcto! Dativo: dem Hund. +10 puntos",
+        "ko": "Incorrecto. Después de „geben“ la persona va en dativo: dem Hund."
+      },
+      {
+        "level": "B1 · Conectores",
+        "question": "Ich bleibe zu Hause, ___ es regnet.",
+        "options": [
+          "obwohl",
+          "weil",
+          "damit"
+        ],
+        "correct": 1,
+        "ok": "¡Correcto! „weil“ da la razón. +10 puntos",
+        "ko": "Incorrecto. Aquí buscamos la razón: „weil“ (porque)."
+      },
+      {
+        "level": "C1 · Konjunktiv II",
+        "question": "Wenn ich das gewusst ___, wäre ich gekommen.",
+        "options": [
+          "hatte",
+          "hätte",
+          "habe"
+        ],
+        "correct": 1,
+        "ok": "¡Correcto! Irreal en el pasado: hätte gewusst. +10 puntos",
+        "ko": "Incorrecto. Para algo irreal en el pasado se usa „hätte“ + participio."
+      }
+    ]
   },
   "pricing": {
     "kicker": "Precios",

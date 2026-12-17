@@ -136,16 +136,58 @@
       }
     ],
     "soon": "Coming soon",
-    "demoQuestion": "Ich gebe ___ Hund einen Knochen.",
-    "demoOptions": [
-      "der",
-      "dem",
-      "den"
-    ],
-    "demoCorrect": "Correct! Dative: dem Hund. +10 points",
-    "demoWrong": "Incorrect. After “geben” the person takes the dative: dem Hund.",
     "demoTry": "Try it:",
-    "open": "Try the platform"
+    "open": "Try the platform",
+    "demos": [
+      {
+        "level": "A1 · sein",
+        "question": "Wir ___ aus Mexiko.",
+        "options": [
+          "bist",
+          "sind",
+          "ist"
+        ],
+        "correct": 1,
+        "ok": "Correct! wir sind. +10 points",
+        "ko": "Incorrect. With “wir” you use “sind”: Wir sind aus Mexiko."
+      },
+      {
+        "level": "A2 · Dative",
+        "question": "Ich gebe ___ Hund einen Knochen.",
+        "options": [
+          "der",
+          "dem",
+          "den"
+        ],
+        "correct": 1,
+        "ok": "Correct! Dative: dem Hund. +10 points",
+        "ko": "Incorrect. After “geben” the person takes the dative: dem Hund."
+      },
+      {
+        "level": "B1 · Connectors",
+        "question": "Ich bleibe zu Hause, ___ es regnet.",
+        "options": [
+          "obwohl",
+          "weil",
+          "damit"
+        ],
+        "correct": 1,
+        "ok": "Correct! “weil” gives the reason. +10 points",
+        "ko": "Incorrect. We need the reason here: “weil” (because)."
+      },
+      {
+        "level": "C1 · Konjunktiv II",
+        "question": "Wenn ich das gewusst ___, wäre ich gekommen.",
+        "options": [
+          "hatte",
+          "hätte",
+          "habe"
+        ],
+        "correct": 1,
+        "ok": "Correct! Unreal past: hätte gewusst. +10 points",
+        "ko": "Incorrect. For something unreal in the past, use “hätte” + participle."
+      }
+    ]
   },
   "pricing": {
     "kicker": "Pricing",
