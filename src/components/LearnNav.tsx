@@ -16,7 +16,7 @@ export function LearnNav() {
   const t = useTranslations("learnNav");
   const path = usePathname();
   return (
-    <div className="border-b border-ink/10 bg-sun-soft">
+    <div className="border-b-2 border-ink bg-sun-soft">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-2 px-5 py-2.5">
         <span className="mr-2 hidden shrink-0 font-display text-sm font-bold text-ink-soft sm:block">{t("label")}</span>
         {TABS.map((tab) => {
@@ -37,7 +37,7 @@ export function LearnNav() {
         <Link href="/schueler" className="ml-auto shrink-0 rounded-full border-2 border-transparent px-3.5 py-1 text-sm font-bold hover:border-ink hover:bg-paper">
           {t("bookings")}
         </Link>
-        <Link href="/login" className="shrink-0 rounded-full border border-ink/15 bg-paper px-3.5 py-1 text-sm font-bold hover:bg-sun">
+        <Link href="/login" className="shrink-0 rounded-full border-2 border-ink bg-paper px-3.5 py-1 text-sm font-bold hover:bg-sun">
           {t("login")}
         </Link>
       </div>

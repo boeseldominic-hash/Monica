@@ -47,8 +47,8 @@
       list.innerHTML = "";
       if (empty) empty.hidden = items.length > 0;
       items.forEach((a) => list.appendChild(h(`<li class="card p-5 ${a.correct ? "bg-paper" : "bg-coral-soft/50"}">
-        <div class="flex flex-wrap items-center gap-2 text-xs font-bold"><span class="rounded-full border border-ink/15 bg-sun-soft px-2.5 py-0.5">${a.ex.level}</span>
-        <span class="rounded-full border border-ink/15 bg-sky-soft px-2.5 py-0.5">${esc(a.ex.topic)}</span>
+        <div class="flex flex-wrap items-center gap-2 text-xs font-bold"><span class="rounded-full border-2 border-ink bg-sun-soft px-2.5 py-0.5">${a.ex.level}</span>
+        <span class="rounded-full border-2 border-ink bg-sky-soft px-2.5 py-0.5">${esc(a.ex.topic)}</span>
         <span class="ml-auto rounded-full px-2.5 py-0.5 ${a.correct ? "bg-mint text-ink" : "bg-coral text-white"}">${a.correct ? "✓ +" + a.points : "✗"}</span></div>
         <p class="mt-3 font-display text-xl font-bold">${esc(a.ex.kind === "order" ? a.ex.answer : a.ex.kind === "match" ? a.ex.explanation : a.ex.kind === "reading" ? (a.ex.passage?.title || "") + ": " + a.ex.sentence + " → " + a.ex.answer : a.ex.sentence.replace("___", "[" + a.ex.answer + "]"))}</p>
         ${a.correct || a.ex.kind === "match" ? "" : `<p class="mt-1 text-sm">${t("yourAnswer")}: <span class="font-semibold line-through decoration-coral decoration-2">${esc(a.given)}</span></p>`}
@@ -96,16 +96,16 @@
     const done = results.length > i;
     const r = done ? results[i] : null;
     const [before, after = ""] = ex.sentence.split("___");
-    const dots = items.map((_, k) => `<span class="h-2.5 w-7 rounded-full border border-ink/15 ${k < results.length ? (results[k].correct ? "bg-mint" : "bg-coral") : k === i ? "bg-sun" : "bg-paper"}"></span>`).join("");
+    const dots = items.map((_, k) => `<span class="h-2.5 w-7 rounded-full border-2 border-ink ${k < results.length ? (results[k].correct ? "bg-mint" : "bg-coral") : k === i ? "bg-sun" : "bg-paper"}"></span>`).join("");
     let body = "";
     if (ex.kind === "reading" && ex.passage) {
       const paras = ex.passage.text.split(/\n\s*\n/).map((p) => `<p class="mt-3 whitespace-pre-line leading-relaxed">${esc(p)}</p>`).join("");
       if (ex.passage.listen) {
         const can = "speechSynthesis" in window;
-        body += `<div data-listen class="mt-5 rounded-2xl border border-ink/15 bg-sky-soft p-5"><div class="flex flex-wrap items-center gap-3"><span aria-hidden="true" class="grid h-11 w-11 place-items-center rounded-full border border-ink/15 bg-paper text-xl">🎧</span><h3 class="font-display text-xl font-bold">${esc(ex.passage.title)}</h3></div>
+        body += `<div data-listen class="mt-5 rounded-2xl border-2 border-ink bg-sky-soft p-5"><div class="flex flex-wrap items-center gap-3"><span aria-hidden="true" class="grid h-11 w-11 place-items-center rounded-full border-2 border-ink bg-paper text-xl">🎧</span><h3 class="font-display text-xl font-bold">${esc(ex.passage.title)}</h3></div>
           ${can ? `<div class="mt-4 flex flex-wrap items-center gap-3"><button type="button" data-play class="btn btn-primary">▶ ${t("listen.play")}</button><button type="button" data-slow class="btn btn-light">${t("listen.slow")}</button><button type="button" data-stop class="btn btn-light hidden">■ ${t("listen.stop")}</button><span data-plays class="font-pixel text-sm text-ink-soft"></span></div>` : `<p class="mt-3 text-sm text-ink-soft">${t("listen.noVoice")}</p>`}
           ${done ? `<details open class="mt-4 rounded-xl border-2 border-ink/30 bg-paper p-4"><summary class="cursor-pointer font-semibold">${t("listen.transcript")}</summary>${paras}</details>` : ""}</div>`;
-      } else body += `<article class="mt-5 max-h-[22rem] overflow-y-auto rounded-2xl border border-ink/15 bg-cream p-5"><h3 class="font-display text-xl font-bold">${esc(ex.passage.title)}</h3>${paras}</article>`;
+      } else body += `<article class="mt-5 max-h-[22rem] overflow-y-auto rounded-2xl border-2 border-ink bg-cream p-5"><h3 class="font-display text-xl font-bold">${esc(ex.passage.title)}</h3>${paras}</article>`;
       body += `
         <p class="mt-5 font-display text-xl font-bold leading-snug sm:text-2xl">${esc(ex.sentence)}</p>
         <div class="mt-4 grid gap-3">${ex.options.map((o, k) => `<button data-o="${k}" ${done ? "disabled" : ""} class="btn btn-light justify-start !rounded-2xl text-left ${done ? (o === ex.answer ? "bg-mint-soft" : o === r.given ? "bg-coral-soft" : "opacity-60") : ""}"><span class="mr-2 font-display font-bold">${"abcd"[k]})</span>${esc(o)}</button>`).join("")}</div>`;
@@ -118,7 +118,7 @@
     if (ex.kind === "choice") {
       body += `<div class="mt-6 grid gap-3 sm:grid-cols-2">${ex.options.map((o, k) => `<button data-o="${k}" ${done ? "disabled" : ""} class="btn btn-light justify-start !rounded-2xl text-left text-lg ${done ? (o === ex.answer ? "bg-mint-soft" : o === r.given ? "bg-coral-soft" : "opacity-60") : ""}">${esc(o)}</button>`).join("")}</div>`;
     } else if (ex.kind === "gap") {
-      body += `<form data-f class="mt-6 flex flex-col gap-3 sm:flex-row"><input ${done ? `disabled value="${esc(r.given)}"` : ""} placeholder="${t("typeHere")}" autocapitalize="off" autocomplete="off" spellcheck="false" class="flex-1 rounded-2xl border border-ink/15 bg-cream px-4 py-3 text-lg outline-none focus:bg-paper focus:ring-4 focus:ring-sun">${done ? "" : `<button class="btn btn-primary">${t("check")}</button>`}</form>`;
+      body += `<form data-f class="mt-6 flex flex-col gap-3 sm:flex-row"><input ${done ? `disabled value="${esc(r.given)}"` : ""} placeholder="${t("typeHere")}" autocapitalize="off" autocomplete="off" spellcheck="false" class="flex-1 rounded-2xl border-2 border-ink bg-cream px-4 py-3 text-lg outline-none focus:bg-paper focus:ring-4 focus:ring-sun">${done ? "" : `<button class="btn btn-primary">${t("check")}</button>`}</form>`;
     } else if (ex.kind === "order") {
       body += `<div class="mt-5"><p class="text-sm text-ink-soft">${t("tapWords")}</p><div data-picked class="mt-3 flex min-h-16 flex-wrap gap-2 rounded-2xl border-2 border-dashed border-ink/50 bg-cream p-3"></div><div data-pool class="mt-3 flex flex-wrap gap-2"></div>
         ${done ? `<p class="mt-4 text-ink-soft">${t("yourAnswer")}: <span class="font-semibold text-ink">${esc(r.given)}</span></p>` : `<div class="mt-5 flex gap-3"><button data-check class="btn btn-primary" disabled>${t("check")}</button><button data-clear class="btn btn-light">${t("clear")}</button></div>`}</div>`;
@@ -129,7 +129,7 @@
       <div class="mt-4"><button data-next class="btn btn-primary">${i + 1 < items.length ? t("next") : t("finish")}</button></div></div>` : "";
     root.innerHTML = `${note}<div class="grid gap-8 md:grid-cols-[1fr_180px] md:items-start"><div>
       <div class="mb-4 flex items-center justify-between gap-4"><p class="text-sm font-bold text-ink-soft">${t("progress", { n: i + 1, total: items.length })}</p><div class="flex gap-1.5">${dots}</div></div>
-      <div class="card bg-paper p-6 sm:p-8"><div class="flex flex-wrap items-center gap-2"><span class="rounded-full border border-ink/15 bg-sky-soft px-3 py-0.5 text-xs font-bold">${esc(ex.topic)}</span><p class="text-sm font-bold text-ink-soft">${esc(ex.instruction)}</p></div>${body}</div>${fb}</div>
+      <div class="card bg-paper p-6 sm:p-8"><div class="flex flex-wrap items-center gap-2"><span class="rounded-full border-2 border-ink bg-sky-soft px-3 py-0.5 text-xs font-bold">${esc(ex.topic)}</span><p class="text-sm font-bold text-ink-soft">${esc(ex.instruction)}</p></div>${body}</div>${fb}</div>
       <div class="hidden justify-center md:flex"><div class="w-[170px] ${r?.correct ? "dog-happy" : ""}">${dogSvg}</div></div></div>`;
 
     const lb = root.querySelector("[data-listen]");
@@ -149,8 +149,8 @@
     if (ex.kind === "order") {
       const picked = [], pk = root.querySelector("[data-picked]"), pool = root.querySelector("[data-pool]"), chk = root.querySelector("[data-check]");
       const draw = () => {
-        pk.innerHTML = picked.map((k) => `<button data-k="${k}" class="rounded-xl border border-ink/15 bg-sun px-3 py-1.5 font-semibold">${esc(ex.options[k])}</button>`).join("");
-        pool.innerHTML = done ? "" : ex.options.map((w, k) => (picked.includes(k) ? "" : `<button data-w="${k}" class="rounded-xl border border-ink/15 bg-paper px-3 py-1.5 font-semibold hover:bg-sun-soft">${esc(w)}</button>`)).join("");
+        pk.innerHTML = picked.map((k) => `<button data-k="${k}" class="rounded-xl border-2 border-ink bg-sun px-3 py-1.5 font-semibold">${esc(ex.options[k])}</button>`).join("");
+        pool.innerHTML = done ? "" : ex.options.map((w, k) => (picked.includes(k) ? "" : `<button data-w="${k}" class="rounded-xl border-2 border-ink bg-paper px-3 py-1.5 font-semibold hover:bg-sun-soft">${esc(w)}</button>`)).join("");
         pk.querySelectorAll("[data-k]").forEach((b) => (b.onclick = () => { if (done) return; picked.splice(picked.indexOf(+b.dataset.k), 1); draw(); }));
         pool.querySelectorAll("[data-w]").forEach((b) => (b.onclick = () => { picked.push(+b.dataset.w); draw(); }));
         if (chk) chk.disabled = picked.length !== ex.options.length;
@@ -163,12 +163,12 @@
       let pairs = done ? right.map((_, k) => { const g = r.given.split(SEP)[k]; const i = ex.options.indexOf(g); return i >= 0 ? i : null; }) : right.map(() => null);
       let sel = null;
       const draw = () => {
-        const left = ex.options.map((w, l) => { const k = pairs.indexOf(l); return `<button data-l="${l}" ${done ? "disabled" : ""} class="rounded-2xl border border-ink/15 px-3 py-2.5 text-left font-semibold ${k >= 0 ? COLORS[k % 5] : "bg-paper"} ${sel === l ? "ring-2 ring-ink" : ""}">${esc(w)}</button>`; }).join("");
+        const left = ex.options.map((w, l) => { const k = pairs.indexOf(l); return `<button data-l="${l}" ${done ? "disabled" : ""} class="rounded-2xl border-2 border-ink px-3 py-2.5 text-left font-semibold ${k >= 0 ? COLORS[k % 5] : "bg-paper"} ${sel === l ? "ring-4 ring-coral" : ""}">${esc(w)}</button>`; }).join("");
         const rightH = right.map((w, k) => {
           const p = pairs[k], ok = done && p !== null && ex.options[p] === sol[k];
           const st = done ? (ok ? "bg-mint-soft" : "bg-coral-soft") : p !== null ? COLORS[k % 5] : "bg-cream";
           const sub = done ? `<span class="block text-xs font-bold">${ok ? "✓ " + esc(sol[k]) : "✗ " + (p !== null ? esc(ex.options[p]) : "–") + " → " + esc(sol[k])}</span>` : p !== null ? `<span class="block text-xs font-bold text-ink-soft">↔ ${esc(ex.options[p])}</span>` : "";
-          return `<button data-r="${k}" ${done ? "disabled" : ""} class="rounded-2xl border border-ink/15 px-3 py-2.5 text-left ${st}"><span class="block">${esc(w)}</span>${sub}</button>`;
+          return `<button data-r="${k}" ${done ? "disabled" : ""} class="rounded-2xl border-2 border-ink px-3 py-2.5 text-left ${st}"><span class="block">${esc(w)}</span>${sub}</button>`;
         }).join("");
         board.innerHTML = `<div class="grid content-start gap-2">${left}</div><div class="grid content-start gap-2">${rightH}</div>`;
         if (done) return;
@@ -191,7 +191,7 @@
     save({ points: p.points + earned, answered: p.answered + entries.length, correct: p.correct + entries.filter((e) => e.correct).length,
       seen: [...new Set([...p.seen, ...entries.map((e) => e.ex.id)])], archive: [...entries, ...p.archive].slice(0, 300) });
     root.innerHTML = note + centered(`<p class="font-display text-4xl font-bold">${t("roundDone")}</p><p class="mt-2 text-lg">${t("roundScore", { correct: results.filter((r) => r.correct).length, total: results.length })}</p>
-      <p class="mt-3 inline-block rounded-full border border-ink/15 bg-sun px-4 py-1 font-display text-2xl font-bold">${t("pointsEarned", { points: earned })}</p>
+      <p class="mt-3 inline-block rounded-full border-2 border-ink bg-sun px-4 py-1 font-display text-2xl font-bold">${t("pointsEarned", { points: earned })}</p>
       ${perfect ? `<p class="mt-3 font-bold text-mint">${t("perfect", { bonus: 10 })}</p>` : ""}
       <div class="mt-6 flex flex-wrap justify-center gap-3"><button data-again class="btn btn-primary">${t("again")}</button><a class="btn btn-light" href="${links.archive}">${t("archive")}</a><a class="btn btn-light" href="${links.dash}">${t("back")}</a></div>`);
     root.querySelector("[data-again]").onclick = start;

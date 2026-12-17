@@ -23,7 +23,7 @@ const FEATURE_COLORS = ["bg-coral-soft", "bg-sun-soft", "bg-mint-soft", "bg-sky-
 function SectionHead({ kicker, title, subtitle, center = false }: { kicker: string; title: string; subtitle?: string; center?: boolean }) {
   return (
     <div className={center ? "mx-auto max-w-2xl text-center" : "max-w-2xl"}>
-      <span className="inline-block rounded-full border border-ink/15 bg-paper px-3 py-0.5 font-pixel text-sm">{kicker}</span>
+      <span className="inline-block rounded-full border-2 border-ink bg-paper px-3 py-0.5 font-pixel text-sm">{kicker}</span>
       <h2 className="mt-4 font-display text-4xl font-bold leading-[1.05] sm:text-5xl">{title}</h2>
       {subtitle && <p className="mt-4 text-lg text-ink-soft">{subtitle}</p>}
     </div>
@@ -53,7 +53,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           <FloatingChips />
           <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-5 pb-20 pt-14 md:grid-cols-[1.15fr_1fr] md:pt-20">
             <Reveal>
-              <span className="inline-flex items-center gap-2 rounded-full border border-ink/15 bg-sun px-3 py-1 text-sm font-bold shadow-[2px_2px_0_0_var(--color-ink)]">
+              <span className="inline-flex items-center gap-2 rounded-full border-2 border-ink bg-sun px-3 py-1 text-sm font-bold shadow-[2px_2px_0_0_var(--color-ink)]">
                 <span className="h-2 w-2 animate-pulse rounded-full bg-coral" /> {t("hero.eyebrow")}
               </span>
               <h1 className="mt-6 font-display text-5xl font-semibold leading-[1.02] sm:text-6xl lg:text-7xl">
@@ -77,7 +77,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               <ul className="mt-9 flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold">
                 {badges.map((b) => (
                   <li key={b} className="flex items-center gap-2">
-                    <span className="grid h-5 w-5 place-items-center rounded-full border border-ink/15 bg-mint text-[10px]">✓</span>
+                    <span className="grid h-5 w-5 place-items-center rounded-full border-2 border-ink bg-mint text-[10px]">✓</span>
                     {b}
                   </li>
                 ))}
@@ -109,7 +109,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                     className={`card flex items-center gap-5 p-5 ${i === 1 ? "md:ml-10" : ""} ${i === 2 ? "md:ml-4" : ""}`}
                     style={{ rotate: `${[-1.5, 1, -0.5][i]}deg` }}
                   >
-                    <span className={`grid h-14 w-14 shrink-0 place-items-center rounded-2xl border border-ink/15 font-display text-2xl font-bold ${["bg-coral text-white", "bg-sun", "bg-mint"][i]}`}>
+                    <span className={`grid h-14 w-14 shrink-0 place-items-center rounded-2xl border-2 border-ink font-display text-2xl font-bold ${["bg-coral text-white", "bg-sun", "bg-mint"][i]}`}>
                       {["MX", "3", "A1"][i]}
                     </span>
                     <div>
@@ -133,7 +133,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               {steps.map((s, i) => (
                 <Reveal key={s.title} delay={i * 0.08}>
                   <li className="card relative h-full p-6 pt-10">
-                    <span className="absolute -top-6 left-6 grid h-12 w-12 place-items-center rounded-full border border-ink/15 bg-coral font-display text-xl font-bold text-white shadow-[3px_3px_0_0_var(--color-ink)]">
+                    <span className="absolute -top-6 left-6 grid h-12 w-12 place-items-center rounded-full border-2 border-ink bg-coral font-display text-xl font-bold text-white shadow-[3px_3px_0_0_var(--color-ink)]">
                       {i + 1}
                     </span>
                     <h3 className="font-display text-xl font-bold">{s.title}</h3>
@@ -156,7 +156,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                 <Reveal key={l.code} delay={(i % 3) * 0.08}>
                   <article className="card group h-full p-6 transition-transform hover:-translate-y-1 hover:rotate-[-0.6deg]">
                     <div className="flex items-center gap-4">
-                      <span className={`grid h-16 w-16 place-items-center rounded-2xl border border-ink/15 font-display text-3xl font-bold ${LEVEL_COLORS[i]}`}>
+                      <span className={`grid h-16 w-16 place-items-center rounded-2xl border-2 border-ink font-display text-3xl font-bold ${LEVEL_COLORS[i]}`}>
                         {l.code}
                       </span>
                       <div>
@@ -170,7 +170,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                     </div>
                     <p className="mt-4 text-ink-soft">{l.text}</p>
                     <span
-                      className={`mt-4 inline-block rounded-full border border-ink/15 px-3 py-0.5 text-xs font-bold ${
+                      className={`mt-4 inline-block rounded-full border-2 border-ink px-3 py-0.5 text-xs font-bold ${
                         i < 3 ? "bg-coral text-white" : "border-dashed bg-paper"
                       }`}
                     >
@@ -194,7 +194,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                 {features.map((f, i) => (
                   <Reveal key={f.title} delay={i * 0.07}>
                     <div className="card h-full p-5">
-                      <span className={`grid h-11 w-11 place-items-center rounded-xl border border-ink/15 font-display text-lg font-bold ${FEATURE_COLORS[i]}`}>
+                      <span className={`grid h-11 w-11 place-items-center rounded-xl border-2 border-ink font-display text-lg font-bold ${FEATURE_COLORS[i]}`}>
                         {FEATURE_ICONS[i]}
                       </span>
                       <h3 className="mt-3 font-display text-lg font-bold">{f.title}</h3>
@@ -221,7 +221,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         </section>
 
         {/* ZUSATZMODULE */}
-        <section id="modules" className="scroll-mt-20 border-b border-ink/10 bg-ink text-cream">
+        <section id="modules" className="scroll-mt-20 border-b-2 border-ink bg-ink text-cream">
           <div className="mx-auto max-w-6xl px-5 py-24">
             <Reveal>
               <div className="max-w-2xl">
@@ -262,7 +262,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                   alt="Dominic"
                   width={320}
                   height={320}
-                  className="size-28 shrink-0 -rotate-3 rounded-full border border-ink/15 bg-sun object-cover"
+                  className="size-28 shrink-0 -rotate-3 rounded-full border-2 border-ink bg-sun object-cover"
                   style={{ boxShadow: "var(--shadow-pop)" }}
                 />
                 <div className="flex-1">
@@ -301,7 +301,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         </section>
 
         {/* FAQ */}
-        <section id="faq" className="scroll-mt-20 border-t border-ink/10 bg-coral-soft">
+        <section id="faq" className="scroll-mt-20 border-t-2 border-ink bg-coral-soft">
           <div className="mx-auto grid max-w-6xl gap-12 px-5 py-24 md:grid-cols-[0.8fr_1.2fr]">
             <Reveal>
               <SectionHead kicker={t("faq.kicker")} title={t("faq.title")} />
@@ -312,7 +312,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                   <details className="card group p-5 open:bg-paper">
                     <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-display text-lg font-bold">
                       {f.q}
-                      <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full border border-ink/15 bg-sun transition-transform group-open:rotate-45">+</span>
+                      <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full border-2 border-ink bg-sun transition-transform group-open:rotate-45">+</span>
                     </summary>
                     <p className="mt-3 text-ink-soft">{f.a}</p>
                   </details>
@@ -331,8 +331,8 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               <a href={bookHref(locale)} className="btn btn-primary mt-8 text-lg">
                 {t("cta.button")} →
               </a>
-              <span className="absolute -left-4 top-6 rotate-[-12deg] rounded-lg border border-ink/15 bg-sun px-2 py-1 font-pixel text-sm">¡Vamos!</span>
-              <span className="absolute -right-3 bottom-8 rotate-[10deg] rounded-lg border border-ink/15 bg-paper px-2 py-1 font-pixel text-sm">Los geht&apos;s!</span>
+              <span className="absolute -left-4 top-6 rotate-[-12deg] rounded-lg border-2 border-ink bg-sun px-2 py-1 font-pixel text-sm">¡Vamos!</span>
+              <span className="absolute -right-3 bottom-8 rotate-[10deg] rounded-lg border-2 border-ink bg-paper px-2 py-1 font-pixel text-sm">Los geht&apos;s!</span>
             </div>
           </Reveal>
         </section>
@@ -365,7 +365,7 @@ function PriceCard({
     <Reveal>
       <div className={`card relative flex h-full flex-col p-6 ${color} ${highlight ? "lg:-translate-y-3" : ""}`} style={highlight ? { boxShadow: "var(--shadow-pop-lg)" } : undefined}>
         {badge && (
-          <span className="absolute -top-4 right-5 rotate-3 rounded-full border border-ink/15 bg-coral px-3 py-0.5 text-xs font-bold text-white">{badge}</span>
+          <span className="absolute -top-4 right-5 rotate-3 rounded-full border-2 border-ink bg-coral px-3 py-0.5 text-xs font-bold text-white">{badge}</span>
         )}
         <h3 className="font-display text-lg font-bold">{title}</h3>
         <p className="mt-4 font-display text-5xl font-bold">
@@ -398,7 +398,7 @@ function FloatingChips() {
       {CHIPS.map((c) => (
         <span
           key={c.w}
-          className={`absolute animate-float rounded-xl border border-ink/15 px-3 py-1 font-pixel text-sm opacity-90 shadow-[2px_2px_0_0_var(--color-ink)] ${c.c} ${c.pos}`}
+          className={`absolute animate-float rounded-xl border-2 border-ink px-3 py-1 font-pixel text-sm opacity-90 shadow-[2px_2px_0_0_var(--color-ink)] ${c.c} ${c.pos}`}
           style={{ ["--r" as string]: c.r, animationDelay: c.d }}
         >
           {c.w}

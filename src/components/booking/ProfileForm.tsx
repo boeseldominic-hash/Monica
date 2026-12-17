@@ -30,7 +30,7 @@ export function ProfileForm({ preview, initial }: { preview: boolean; initial: P
     setMsg(res.ok ? t("saved") : t("error"));
   }
 
-  const input = "rounded-xl border border-ink/15 bg-cream px-3 py-2 font-normal outline-none focus:bg-paper focus:ring-4 focus:ring-sun";
+  const input = "rounded-xl border-2 border-ink bg-cream px-3 py-2 font-normal outline-none focus:bg-paper focus:ring-4 focus:ring-sun";
   return (
     <section className="card bg-paper p-6" data-profile>
       <h2 className="font-display text-2xl font-bold">{t("title")}</h2>

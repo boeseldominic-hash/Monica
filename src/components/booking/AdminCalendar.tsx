@@ -123,7 +123,7 @@ export function AdminCalendar({ locale, preview, initial, timeOff: initialOff }:
     if (whole) return a === z ? `${d(a)} · ${t("cal.wholeDay")}` : `${d(a)} – ${d(z)}`;
     return `${d(a)} ${fmtTime(o.startsAt, locale, TZ)} – ${a === z ? "" : d(z) + " "}${fmtTime(o.endsAt, locale, TZ)}`;
   };
-  const input = "rounded-xl border border-ink/15 bg-cream px-3 py-2 font-normal outline-none focus:bg-paper focus:ring-4 focus:ring-sun";
+  const input = "rounded-xl border-2 border-ink bg-cream px-3 py-2 font-normal outline-none focus:bg-paper focus:ring-4 focus:ring-sun";
 
   return (
     <div className="grid gap-6" data-admin-calendar>
@@ -243,7 +243,7 @@ export function AdminCalendar({ locale, preview, initial, timeOff: initialOff }:
             <button type="button" data-off-save onClick={addOff} className="btn btn-primary mt-4">
               {t("cal.saveOff")}
             </button>
-            {msg && <p className="mt-3 rounded-xl border border-ink/15 bg-paper p-2 text-sm font-semibold" role="status" data-off-msg>{msg}</p>}
+            {msg && <p className="mt-3 rounded-xl border-2 border-ink bg-paper p-2 text-sm font-semibold" role="status" data-off-msg>{msg}</p>}
           </section>
 
           <section className="card bg-paper p-5" data-holidays>

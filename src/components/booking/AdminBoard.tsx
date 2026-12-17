@@ -193,7 +193,7 @@ function HoursEditor({ teacher, locale, preview, initial, meet }: { teacher: Tea
             <span className="w-28 font-semibold capitalize">{dayName(d)}</span>
             {rules.map((r, i) =>
               r.weekday !== d ? null : (
-                <span key={i} className="flex items-center gap-1 rounded-xl border border-ink/15 bg-cream px-2 py-1 text-sm">
+                <span key={i} className="flex items-center gap-1 rounded-xl border-2 border-ink bg-cream px-2 py-1 text-sm">
                   <input type="time" step={1800} value={r.start} onChange={(e) => setRule(i, { start: e.target.value })} className="bg-transparent" aria-label="start" />–
                   <input type="time" step={1800} value={r.end} onChange={(e) => setRule(i, { end: e.target.value })} className="bg-transparent" aria-label="end" />
                   <button type="button" onClick={() => setRules((x) => x.filter((_, k) => k !== i))} aria-label={t("admin.remove")} className="px-1 font-bold text-coral">×</button>
@@ -209,20 +209,20 @@ function HoursEditor({ teacher, locale, preview, initial, meet }: { teacher: Tea
       <h3 className="mt-5 font-display text-lg font-bold">{t("admin.blocked")}</h3>
       <div className="mt-2 flex flex-wrap gap-2">
         {blocked.map((d) => (
-          <span key={d} className="rounded-full border border-ink/15 bg-coral-soft px-3 py-0.5 text-sm">
+          <span key={d} className="rounded-full border-2 border-ink bg-coral-soft px-3 py-0.5 text-sm">
             {d} <button type="button" onClick={() => setBlocked((b) => b.filter((x) => x !== d))} className="font-bold" aria-label={t("admin.remove")}>×</button>
           </span>
         ))}
       </div>
       <div className="mt-2 flex gap-2">
-        <input type="date" value={newDay} onChange={(e) => setNewDay(e.target.value)} className="rounded-xl border border-ink/15 bg-cream px-2 py-1" />
+        <input type="date" value={newDay} onChange={(e) => setNewDay(e.target.value)} className="rounded-xl border-2 border-ink bg-cream px-2 py-1" />
         <button type="button" className="btn btn-light !py-1 text-sm" onClick={() => { if (newDay && !blocked.includes(newDay)) setBlocked((b) => [...b, newDay].sort()); setNewDay(""); }}>
           {t("admin.addDay")}
         </button>
       </div>
       <label className="mt-5 grid gap-1 text-sm font-bold">
         {t("admin.meetLink")}
-        <input value={link} onChange={(e) => setLink(e.target.value)} placeholder="https://meet.google.com/abc-defg-hij" className="rounded-xl border border-ink/15 bg-cream px-3 py-2 font-normal" />
+        <input value={link} onChange={(e) => setLink(e.target.value)} placeholder="https://meet.google.com/abc-defg-hij" className="rounded-xl border-2 border-ink bg-cream px-3 py-2 font-normal" />
         <span className="font-normal text-ink-soft">{t("admin.meetHint")}</span>
       </label>
       <div className="mt-5 flex items-center gap-3">
@@ -249,14 +249,14 @@ function CreditForm({ students }: { students: Student[] }) {
       <h2 className="font-display text-2xl font-bold">{t("admin.credits")}</h2>
       <p className="mt-1 text-sm text-ink-soft">{t("admin.creditsText")}</p>
       <div className="mt-4 flex flex-wrap items-end gap-3">
-        <select value={student} onChange={(e) => setStudent(e.target.value)} className="rounded-xl border border-ink/15 bg-paper px-3 py-2">
+        <select value={student} onChange={(e) => setStudent(e.target.value)} className="rounded-xl border-2 border-ink bg-paper px-3 py-2">
           <option value="">{t("admin.chooseStudent")}</option>
           {students.map((s) => (
             <option key={s.id} value={s.id}>{s.full_name || s.email}</option>
           ))}
         </select>
-        <label className="grid text-sm font-bold">{t("admin.hours")}<input type="number" min={-50} max={50} value={hours} onChange={(e) => setHours(Number(e.target.value))} className="w-24 rounded-xl border border-ink/15 bg-paper px-3 py-2" /></label>
-        <label className="grid text-sm font-bold">{t("admin.months")}<input type="number" min={1} max={24} value={months} onChange={(e) => setMonths(Number(e.target.value))} className="w-24 rounded-xl border border-ink/15 bg-paper px-3 py-2" /></label>
+        <label className="grid text-sm font-bold">{t("admin.hours")}<input type="number" min={-50} max={50} value={hours} onChange={(e) => setHours(Number(e.target.value))} className="w-24 rounded-xl border-2 border-ink bg-paper px-3 py-2" /></label>
+        <label className="grid text-sm font-bold">{t("admin.months")}<input type="number" min={1} max={24} value={months} onChange={(e) => setMonths(Number(e.target.value))} className="w-24 rounded-xl border-2 border-ink bg-paper px-3 py-2" /></label>
         <button type="button" className="btn btn-primary" onClick={grant}>{t("admin.grant")}</button>
         {msg && <span className="font-semibold">{msg}</span>}
       </div>

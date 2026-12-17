@@ -10,7 +10,7 @@ export async function Footer() {
   // Link zu Monicas Übersicht: in der Vorschau immer, sonst nur für Admin
   const showAdmin = !isSupabaseConfigured || (await getViewer())?.role === "admin";
   return (
-    <footer className="relative mt-10 border-t border-ink/10 bg-ink text-cream">
+    <footer className="relative mt-10 border-t-2 border-ink bg-ink text-cream">
       <div className="absolute -top-[76px] right-8 sm:right-16">
         <PixelSchnauzer size={110} mood="sleep" />
       </div>

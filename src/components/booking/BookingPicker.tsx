@@ -186,11 +186,11 @@ export function BookingPicker({
                 data-kind={k}
                 aria-pressed={kind === k}
                 onClick={() => setKind(k)}
-                className={`card p-5 text-left transition ${COLORS[k]} ${kind === k ? "ring-2 ring-ink" : "opacity-80 hover:opacity-100"}`}
+                className={`card p-5 text-left transition ${COLORS[k]} ${kind === k ? "ring-4 ring-coral" : "opacity-80 hover:opacity-100"}`}
               >
                 <span className="block font-display text-lg font-bold">{t(`kinds.${k}.name`)}</span>
                 <span className="mt-1 block text-sm text-ink-soft">{t(`kinds.${k}.desc`)}</span>
-                <span className="mt-3 inline-block rounded-full border border-ink/15 bg-paper px-3 py-0.5 text-sm font-bold">
+                <span className="mt-3 inline-block rounded-full border-2 border-ink bg-paper px-3 py-0.5 text-sm font-bold">
                   {p ? t("pack.meta", { n: p.size, price: p.price }) : t("meta", { minutes: KIND[k as BookingKind].minutes, price: KIND[k as BookingKind].price })}
                 </span>
               </button>
@@ -253,7 +253,7 @@ export function BookingPicker({
                           disabled={full}
                           aria-pressed={on}
                           onClick={() => toggle(s)}
-                          className={`rounded-xl border border-ink/15 px-2 py-2 font-semibold ${on ? "bg-coral text-white" : "bg-paper hover:bg-sun-soft"} disabled:opacity-40`}
+                          className={`rounded-xl border-2 border-ink px-2 py-2 font-semibold ${on ? "bg-coral text-white" : "bg-paper hover:bg-sun-soft"} disabled:opacity-40`}
                         >
                           {fmtTime(s, locale, tz)}
                         </button>
@@ -321,11 +321,11 @@ export function BookingPicker({
                   maxLength={500}
                   rows={3}
                   placeholder={t("notePlaceholder")}
-                  className="rounded-2xl border border-ink/15 bg-cream px-4 py-3 font-normal outline-none focus:bg-paper focus:ring-4 focus:ring-sun"
+                  className="rounded-2xl border-2 border-ink bg-cream px-4 py-3 font-normal outline-none focus:bg-paper focus:ring-4 focus:ring-sun"
                 />
               </label>
               <p className="mt-4 text-sm text-ink-soft">{!pack && base === "lesson" && credits > 0 ? t("credit", { n: credits }) : t("pay")}</p>
-              {error && <p className="mt-4 rounded-xl border border-ink/15 bg-coral-soft p-3 font-semibold" role="alert">{t(`errors.${error}` as "errors.failed")}</p>}
+              {error && <p className="mt-4 rounded-xl border-2 border-ink bg-coral-soft p-3 font-semibold" role="alert">{t(`errors.${error}` as "errors.failed")}</p>}
               <button type="button" data-submit onClick={submit} disabled={state === "sending"} className="btn btn-primary mt-5">
                 {state === "sending" ? t("sending") : pack ? t("pack.submit") : t("submit")}
               </button>

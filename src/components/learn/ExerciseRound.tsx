@@ -127,7 +127,7 @@ export function ExerciseRound({ level }: { level: Track }) {
                 {items.map((it, i) => (
                   <span
                     key={it.id}
-                    className={`h-2.5 w-7 rounded-full border border-ink/15 ${
+                    className={`h-2.5 w-7 rounded-full border-2 border-ink ${
                       i < results.length ? (results[i].correct ? "bg-mint" : "bg-coral") : i === index ? "bg-sun" : "bg-paper"
                     }`}
                   />
@@ -185,7 +185,7 @@ export function ExerciseRound({ level }: { level: Track }) {
         <Centered mood="happy">
           <p className="font-display text-4xl font-bold">{t("roundDone")}</p>
           <p className="mt-2 text-lg">{t("roundScore", { correct: results.filter((r) => r.correct).length, total: results.length })}</p>
-          <p className="mt-3 inline-block rounded-full border border-ink/15 bg-sun px-4 py-1 font-display text-2xl font-bold">
+          <p className="mt-3 inline-block rounded-full border-2 border-ink bg-sun px-4 py-1 font-display text-2xl font-bold">
             {t("pointsEarned", { points: earned })}
           </p>
           {results.every((r) => r.correct) && <p className="mt-3 font-bold text-mint">{t("perfect", { bonus: PERFECT_BONUS })}</p>}
@@ -227,7 +227,7 @@ function ExerciseCard({ ex, locked, onAnswer }: { ex: Exercise; locked: boolean;
   return (
     <div className="card bg-paper p-6 sm:p-8">
       <div className="flex flex-wrap items-center gap-2">
-        <span className="rounded-full border border-ink/15 bg-sky-soft px-3 py-0.5 text-xs font-bold">{ex.topic}</span>
+        <span className="rounded-full border-2 border-ink bg-sky-soft px-3 py-0.5 text-xs font-bold">{ex.topic}</span>
         <p className="text-sm font-bold text-ink-soft">{ex.instruction}</p>
       </div>
 
@@ -236,7 +236,7 @@ function ExerciseCard({ ex, locked, onAnswer }: { ex: Exercise; locked: boolean;
           {ex.passage.listen ? (
             <ListenPlayer title={ex.passage.title} text={ex.passage.text} reveal={locked} />
           ) : (
-            <article className="mt-5 max-h-[22rem] overflow-y-auto rounded-2xl border border-ink/15 bg-cream p-5">
+            <article className="mt-5 max-h-[22rem] overflow-y-auto rounded-2xl border-2 border-ink bg-cream p-5">
               <h3 className="font-display text-xl font-bold">{ex.passage.title}</h3>
               {ex.passage.text.split(/\n\s*\n/).map((para, i) => (
                 <p key={i} className="mt-3 whitespace-pre-line leading-relaxed">{para}</p>
@@ -317,7 +317,7 @@ function ExerciseCard({ ex, locked, onAnswer }: { ex: Exercise; locked: boolean;
             autoCapitalize="off"
             autoCorrect="off"
             spellCheck={false}
-            className="flex-1 rounded-2xl border border-ink/15 bg-cream px-4 py-3 text-lg outline-none focus:bg-paper focus:ring-4 focus:ring-sun"
+            className="flex-1 rounded-2xl border-2 border-ink bg-cream px-4 py-3 text-lg outline-none focus:bg-paper focus:ring-4 focus:ring-sun"
           />
           {!locked && (
             <button type="submit" className="btn btn-primary" disabled={!given.trim()}>
@@ -336,7 +336,7 @@ function ExerciseCard({ ex, locked, onAnswer }: { ex: Exercise; locked: boolean;
                 key={i}
                 disabled={locked}
                 onClick={() => setPicked(picked.filter((p) => p !== i))}
-                className="rounded-xl border border-ink/15 bg-sun px-3 py-1.5 font-semibold"
+                className="rounded-xl border-2 border-ink bg-sun px-3 py-1.5 font-semibold"
               >
                 {ex.options[i]}
               </button>
@@ -350,7 +350,7 @@ function ExerciseCard({ ex, locked, onAnswer }: { ex: Exercise; locked: boolean;
                   disabled={locked}
                   data-pool
                   onClick={() => setPicked([...picked, i])}
-                  className="rounded-xl border border-ink/15 bg-paper px-3 py-1.5 font-semibold hover:bg-sun-soft"
+                  className="rounded-xl border-2 border-ink bg-paper px-3 py-1.5 font-semibold hover:bg-sun-soft"
                 >
                   {w}
                 </button>
@@ -436,8 +436,8 @@ function MatchBoard({ ex, locked, onAnswer }: { ex: Exercise; locked: boolean; o
               disabled={locked}
               data-left={l}
               onClick={() => pickLeft(l)}
-              className={`rounded-2xl border border-ink/15 px-3 py-2.5 text-left font-semibold ${colorOfLeft(l) || "bg-paper"} ${
-                sel === l ? "ring-2 ring-ink" : ""
+              className={`rounded-2xl border-2 border-ink px-3 py-2.5 text-left font-semibold ${colorOfLeft(l) || "bg-paper"} ${
+                sel === l ? "ring-4 ring-coral" : ""
               }`}
             >
               {w}
@@ -455,7 +455,7 @@ function MatchBoard({ ex, locked, onAnswer }: { ex: Exercise; locked: boolean; o
                 disabled={locked}
                 data-right={r}
                 onClick={() => pickRight(r)}
-                className={`rounded-2xl border border-ink/15 px-3 py-2.5 text-left ${state}`}
+                className={`rounded-2xl border-2 border-ink px-3 py-2.5 text-left ${state}`}
               >
                 <span className="block">{w}</span>
                 {p !== null && !locked && <span className="block text-xs font-bold text-ink-soft">↔ {ex.options[p]}</span>}

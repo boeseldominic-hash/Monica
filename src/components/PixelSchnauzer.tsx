@@ -152,7 +152,7 @@ export function PixelSchnauzer({
       {text && (
         <div
           key={bubble}
-          className={`absolute -top-12 ${bubbleSide === "right" ? "left-1/2" : "right-1/2"} z-10 whitespace-nowrap rounded-xl border border-ink/15 bg-paper px-3 py-1.5 font-pixel text-sm shadow-[3px_3px_0_0_var(--color-ink)] animate-[float_4s_ease-in-out_infinite]`}
+          className={`absolute -top-12 ${bubbleSide === "right" ? "left-1/2" : "right-1/2"} z-10 whitespace-nowrap rounded-xl border-2 border-ink bg-paper px-3 py-1.5 font-pixel text-sm shadow-[3px_3px_0_0_var(--color-ink)] animate-[float_4s_ease-in-out_infinite]`}
           aria-live="polite"
         >
           {text}

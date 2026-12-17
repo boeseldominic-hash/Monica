@@ -42,7 +42,7 @@ export default async function GrammarTopicPage({ params }: { params: Promise<{ l
         <article className="mx-auto max-w-4xl px-5 py-14">
           <Link href="/grammatik" className="font-semibold text-ink-soft hover:text-coral">← {t("back")}</Link>
           <div className="mt-6 flex items-center gap-3">
-            <span className="rounded-full border border-ink/15 bg-sun px-3 py-0.5 font-display text-sm font-bold">{topic.level}</span>
+            <span className="rounded-full border-2 border-ink bg-sun px-3 py-0.5 font-display text-sm font-bold">{topic.level}</span>
             <span className="text-sm text-ink-soft">{t("draft")}</span>
           </div>
           <h1 className="mt-4 font-display text-4xl font-semibold break-words sm:text-6xl">{topic.title[l]}</h1>
@@ -52,7 +52,7 @@ export default async function GrammarTopicPage({ params }: { params: Promise<{ l
             <section className="mt-10 flex flex-col items-start gap-4 sm:flex-row sm:items-end">
               <PixelSchnauzer size={130} className="shrink-0" />
               <div className="card relative flex-1 p-6 sm:mb-6">
-                <span aria-hidden className="absolute -top-3 left-10 h-5 w-5 rotate-45 border-t-2 border-l border-ink/10 bg-paper sm:top-auto sm:-bottom-3 sm:-left-3 sm:rotate-[-45deg]" />
+                <span aria-hidden className="absolute -top-3 left-10 h-5 w-5 rotate-45 border-t-2 border-l-2 border-ink bg-paper sm:top-auto sm:-bottom-3 sm:-left-3 sm:rotate-[-45deg]" />
                 <p className="font-pixel text-sm text-ink-soft">{t("millyHello")}</p>
                 <h2 className="mt-2 font-display text-2xl font-bold">{t("what")}</h2>
                 <p className="mt-2 text-lg leading-relaxed">{topic.what[l]}</p>
@@ -66,7 +66,7 @@ export default async function GrammarTopicPage({ params }: { params: Promise<{ l
               <ol className="mt-4 grid gap-4 md:grid-cols-3">
                 {topic.steps.map((s, i) => (
                   <li key={i} className="card relative p-5 pt-7">
-                    <span className="absolute -top-4 left-5 grid h-9 w-9 place-items-center rounded-full border border-ink/15 bg-sun font-display font-bold">{i + 1}</span>
+                    <span className="absolute -top-4 left-5 grid h-9 w-9 place-items-center rounded-full border-2 border-ink bg-sun font-display font-bold">{i + 1}</span>
                     <p className="text-lg leading-relaxed"><Marked text={s[l]} /></p>
                   </li>
                 ))}
@@ -79,7 +79,7 @@ export default async function GrammarTopicPage({ params }: { params: Promise<{ l
             <p className="mt-3 text-lg leading-relaxed">{topic.rule[l]}</p>
             {topic.table && (
               <div className="mt-6 overflow-x-auto">
-                <table className="w-full min-w-[480px] border-separate border-spacing-0 overflow-hidden rounded-2xl border border-ink/15 text-left">
+                <table className="w-full min-w-[480px] border-separate border-spacing-0 overflow-hidden rounded-2xl border-2 border-ink text-left">
                   <thead className="bg-ink text-cream">
                     <tr>{topic.table.head.map((h, i) => <th key={i} className="px-4 py-2.5 font-display font-semibold">{h}</th>)}</tr>
                   </thead>
@@ -144,7 +144,7 @@ export default async function GrammarTopicPage({ params }: { params: Promise<{ l
             </section>
           )}
 
-          <section className="mt-10 flex flex-col items-center gap-6 rounded-3xl border border-ink/15 bg-mint-soft p-6 sm:flex-row sm:p-8">
+          <section className="mt-10 flex flex-col items-center gap-6 rounded-3xl border-2 border-ink bg-mint-soft p-6 sm:flex-row sm:p-8">
             <PixelSchnauzer size={110} />
             <div className="flex-1">
               <h2 className="font-display text-xl font-bold">{t("tip")}</h2>
