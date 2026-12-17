@@ -25,7 +25,7 @@ export function GrammarBrowser({
   const [cat, setCat] = useState("all");
   const shown = topics.filter((g) => (level === "all" || g.level === level) && (cat === "all" || g.cat === cat));
   const chip = (active: boolean) =>
-    `rounded-full border-2 border-ink px-3.5 py-1 text-sm font-semibold transition-colors ${active ? "bg-ink text-cream" : "bg-paper hover:bg-sun-soft"}`;
+    `rounded-full border border-ink/10 px-3.5 py-1 text-sm font-semibold transition-colors ${active ? "bg-ink text-cream" : "bg-paper hover:bg-sun-soft"}`;
 
   return (
     <div data-grammar-browser>
@@ -58,7 +58,7 @@ export function GrammarBrowser({
         return (
           <section key={lv} data-level-section={lv} className="mt-12" hidden={!visible.length}>
             <h2 className="flex items-center gap-3 font-display text-2xl font-semibold">
-              <span className={`grid h-11 w-11 place-items-center rounded-xl border-2 border-ink font-display text-lg font-bold ${LEVEL_BG[lv]}`}>{lv}</span>
+              <span className={`grid h-11 w-11 place-items-center rounded-xl border border-ink/10 font-display text-lg font-bold ${LEVEL_BG[lv]}`}>{lv}</span>
             </h2>
             <div className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {list.map((g) => (

@@ -37,7 +37,7 @@ export function GrammarQuiz({
                     data-opt={o}
                     disabled={p !== null}
                     onClick={() => setPicked((arr) => arr.map((x, j) => (j === i ? o : x)))}
-                    className={`rounded-xl border-2 border-ink px-4 py-2 font-semibold transition-transform enabled:hover:-translate-y-0.5 ${state}`}
+                    className={`rounded-xl border border-ink/10 px-4 py-2 font-semibold transition-transform enabled:hover:-translate-y-0.5 ${state}`}
                   >
                     <span lang="de">{o}</span>
                   </button>
@@ -58,7 +58,7 @@ export function GrammarQuiz({
         data-score-template={labels.score}
         data-perfect={labels.perfect}
         hidden={!done}
-        className="flex flex-wrap items-center gap-4 rounded-3xl border-2 border-ink bg-sun-soft p-5"
+        className="flex flex-wrap items-center gap-4 rounded-3xl border border-ink/10 bg-sun-soft p-5"
       >
         <PixelSchnauzer size={80} mood={done && right === items.length ? "happy" : "idle"} />
         <p className="flex-1 font-display text-xl font-bold" data-score>

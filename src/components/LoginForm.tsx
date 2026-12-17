@@ -22,7 +22,7 @@ export function LoginForm({ locale, next: nextPath }: { locale: string; next?: s
   }
 
   if (state === "sent") {
-    return <p className="mt-6 rounded-2xl border-2 border-ink bg-mint-soft p-4 font-semibold">{t("sent")}</p>;
+    return <p className="mt-6 rounded-2xl border border-ink/10 bg-mint-soft p-4 font-semibold">{t("sent")}</p>;
   }
 
   return (
@@ -34,7 +34,7 @@ export function LoginForm({ locale, next: nextPath }: { locale: string; next?: s
           required
           value={email}
           onChange={(e) => setEmail(e.target.value)}
-          className="rounded-xl border-2 border-ink bg-cream px-4 py-3 text-base font-normal outline-none focus:bg-paper"
+          className="rounded-xl border border-ink/10 bg-cream px-4 py-3 text-base font-normal outline-none focus:bg-paper"
           autoComplete="email"
         />
       </label>

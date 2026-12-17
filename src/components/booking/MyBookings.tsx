@@ -95,7 +95,7 @@ export function MyBookings({ locale, preview, initial, credits: serverCredits }:
           <Link href="/buchen?art=lesson" className="btn btn-primary">{t("mine.book")}</Link>
         </div>
       </div>
-      <div data-mine-msg role="status">{msg && <p className="rounded-xl border-2 border-ink bg-paper p-3 font-semibold">{msg}</p>}</div>
+      <div data-mine-msg role="status">{msg && <p className="rounded-xl border border-ink/10 bg-paper p-3 font-semibold">{msg}</p>}</div>
       <section>
         <h2 className="font-display text-2xl font-bold">{t("mine.upcoming")}</h2>
         <div data-mine-up>

@@ -78,7 +78,7 @@ export function LearnDashboard({ stats, preview }: { stats: Stats | null; previe
               href={`/lernen/ueben/${l.toLowerCase()}`}
               className={`card group flex items-center gap-4 p-5 transition-transform hover:-translate-y-1 ${COLORS[i]}`}
             >
-              <span className="flex size-16 shrink-0 items-center justify-center rounded-2xl border-2 border-ink bg-paper font-display text-2xl font-bold">
+              <span className="flex size-16 shrink-0 items-center justify-center rounded-2xl border border-ink/10 bg-paper font-display text-2xl font-bold">
                 {l}
               </span>
               <span className="flex-1">

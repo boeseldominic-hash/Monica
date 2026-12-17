@@ -46,9 +46,9 @@ export function ListenPlayer({ title, text, reveal }: { title: string; text: str
   };
 
   return (
-    <div className="mt-5 rounded-2xl border-2 border-ink bg-sky-soft p-5" data-listen>
+    <div className="mt-5 rounded-2xl border border-ink/10 bg-sky-soft p-5" data-listen>
       <div className="flex flex-wrap items-center gap-3">
-        <span aria-hidden className="grid h-11 w-11 place-items-center rounded-full border-2 border-ink bg-paper text-xl">🎧</span>
+        <span aria-hidden className="grid h-11 w-11 place-items-center rounded-full border border-ink/10 bg-paper text-xl">🎧</span>
         <h3 className="font-display text-xl font-bold">{title}</h3>
       </div>
       {supported ? (

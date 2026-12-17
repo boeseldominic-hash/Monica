@@ -7,34 +7,21 @@ import Image from "next/image";
 export function MonicaPhoto({ label, src }: { label: string; src?: string }) {
   return (
     <div className="relative">
-      <div className="absolute -right-4 -top-4 h-full w-full rounded-[2rem] border-2 border-ink bg-coral" aria-hidden />
-      {/* Rahmen: helles Passepartout mit dicker Kontur, innen Sonnenhintergrund für das freigestellte Foto */}
-      <div className="relative rounded-[2rem] border-[3px] border-ink bg-paper p-3 sm:p-4">
-        <div className="relative aspect-[4/5] overflow-hidden rounded-[1.4rem] border-2 border-ink bg-sun">
-          <div
-            className="absolute inset-0 opacity-60"
-            style={{ background: "repeating-conic-gradient(from 0deg at 50% 45%, #ffd56b 0deg 10deg, transparent 10deg 20deg)" }}
-            aria-hidden
-          />
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_40%,var(--color-sun-soft)_0,transparent_60%)]" aria-hidden />
+      <div className="tile tile-salmon p-4 sm:p-5">
+        <div className="relative aspect-[4/5] overflow-hidden rounded-[1.3rem] bg-sun">
+          <div className="absolute left-1/2 top-[38%] aspect-square w-[85%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-sun-soft/70" aria-hidden />
           {src ? (
             <Image src={src} alt={label} fill sizes="(min-width: 768px) 28rem, 90vw" className="object-cover object-top" priority />
           ) : (
-            <div className="relative flex h-full flex-col-reverse items-center justify-center gap-4">
-              <svg viewBox="0 0 120 120" className="w-1/2 opacity-80" aria-hidden>
-                <circle cx="60" cy="44" r="24" fill="var(--color-ink)" opacity="0.85" />
-                <path d="M16 118c4-30 22-44 44-44s40 14 44 44" fill="var(--color-ink)" opacity="0.85" />
-              </svg>
-              <span className="rounded-full border-2 border-dashed border-ink bg-paper/70 px-3 py-1 font-pixel text-sm">{label}</span>
+            <div className="relative flex h-full items-center justify-center">
+              <span className="rounded-full bg-paper/70 px-3 py-1 text-sm font-semibold">{label}</span>
             </div>
           )}
         </div>
-        <p className="pt-3 pr-2 text-right font-pixel text-base sm:pt-4">¡Hola! Ich bin Monica</p>
+        <span className="pill-glass absolute left-8 top-8 !bg-paper/85 !text-ink">MX → DE</span>
+        <p className="pt-4 text-right font-display text-lg font-semibold">¡Hola! Ich bin Monica</p>
       </div>
-      <span className="absolute -left-5 top-8 rotate-[-10deg] rounded-xl border-2 border-ink bg-mint px-3 py-1 font-pixel text-sm shadow-[2px_2px_0_0_var(--color-ink)]">
-        MX → DE
-      </span>
-      <span className="absolute -right-6 top-1/2 rotate-[8deg] animate-wiggle rounded-xl border-2 border-ink bg-paper px-3 py-1 font-display text-sm font-bold shadow-[2px_2px_0_0_var(--color-ink)]">
+      <span className="absolute -right-5 top-1/2 rotate-[6deg] animate-wiggle rounded-full bg-paper px-3.5 py-1.5 font-display text-sm font-bold shadow-[var(--shadow-pop)]">
         A1 · A2 · B1 · B2 · C1 · C2
       </span>
     </div>
