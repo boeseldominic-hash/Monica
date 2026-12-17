@@ -490,7 +490,9 @@
     "label": "Platform",
     "bookings": "My bookings",
     "progress": "Progress",
-    "messages": "Messages"
+    "messages": "Messages",
+    "groupLearn": "Learn",
+    "groupMine": "My area"
   },
   "learnModules": {
     "title": "Add-on modules",
