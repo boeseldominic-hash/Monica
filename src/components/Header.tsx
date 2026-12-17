@@ -16,8 +16,8 @@ export function Header() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 border-b-2 border-ink bg-cream/90 backdrop-blur">
-      <div className="mx-auto flex max-w-6xl items-center gap-4 px-5 py-3">
+    <header className="sticky top-0 z-40 px-3 pt-3">
+      <div className="mx-auto flex max-w-6xl items-center gap-4 rounded-2xl border border-ink/[.07] bg-paper/90 px-4 py-2.5 shadow-[0_8px_30px_-12px_rgb(31_29_36/.18)] backdrop-blur">
         <Link href="/" className="shrink-0" aria-label="Deutsch con Monica">
           <Logo />
         </Link>
@@ -27,7 +27,7 @@ export function Header() {
               {t(s)}
             </Link>
           ))}
-          <Link href="/lernen" className="rounded-full border-2 border-ink bg-sun px-3.5 py-1 hover:bg-sun-soft">
+          <Link href="/lernen" className="rounded-full border border-ink/15 bg-sun px-3.5 py-1 hover:bg-sun-soft">
             {t("platform")}
           </Link>
         </nav>
@@ -38,7 +38,7 @@ export function Header() {
           </a>
           <button
             type="button"
-            className="rounded-lg border-2 border-ink bg-paper px-2.5 py-1.5 text-sm font-bold lg:hidden"
+            className="rounded-lg border border-ink/15 bg-paper px-2.5 py-1.5 text-sm font-bold lg:hidden"
             aria-expanded={open}
             onClick={() => setOpen((o) => !o)}
           >
@@ -47,7 +47,7 @@ export function Header() {
         </div>
       </div>
       {open && (
-        <nav className="border-t-2 border-ink bg-paper px-5 py-4 lg:hidden">
+        <nav className="mx-auto mt-2 max-w-6xl rounded-2xl border border-ink/[.07] bg-paper px-5 py-4 shadow-[0_8px_30px_-12px_rgb(31_29_36/.18)] lg:hidden">
           <ul className="grid gap-3 font-semibold">
             {SECTIONS.map((s) => (
               <li key={s}>
@@ -57,7 +57,7 @@ export function Header() {
               </li>
             ))}
             <li>
-              <Link href="/lernen" onClick={() => setOpen(false)} className="inline-block rounded-full border-2 border-ink bg-sun px-3.5 py-1">
+              <Link href="/lernen" onClick={() => setOpen(false)} className="inline-block rounded-full border border-ink/15 bg-sun px-3.5 py-1">
                 {t("platform")}
               </Link>
             </li>

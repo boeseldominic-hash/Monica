@@ -64,7 +64,7 @@ export default async function GoetheLevelPage({ params }: { params: Promise<{ lo
               <ul className="mt-1 list-disc pl-6" lang="de">
                 {w.points.map((p) => <li key={p}>{p}</li>)}
               </ul>
-              <details className="mt-4 rounded-2xl border-2 border-ink bg-mint-soft p-4">
+              <details className="mt-4 rounded-2xl border border-ink/15 bg-mint-soft p-4">
                 <summary className="cursor-pointer font-display font-bold">{t("model")}</summary>
                 <p className="mt-3 whitespace-pre-line leading-relaxed" lang="de">{w.model}</p>
               </details>
@@ -83,7 +83,7 @@ export default async function GoetheLevelPage({ params }: { params: Promise<{ lo
               <p className="mt-3" lang="de">{s.prompt}</p>
               <p className="mt-4 font-semibold">{t("phrases")}:</p>
               <ul className="mt-2 flex flex-wrap gap-2" lang="de">
-                {s.phrases.map((p) => <li key={p} className="rounded-full border-2 border-ink bg-sun-soft px-3 py-0.5 text-sm">{p}</li>)}
+                {s.phrases.map((p) => <li key={p} className="rounded-full border border-ink/15 bg-sun-soft px-3 py-0.5 text-sm">{p}</li>)}
               </ul>
             </article>
           ))}

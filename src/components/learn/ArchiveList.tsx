@@ -26,7 +26,7 @@ export function ArchiveList({ items }: { items: ArchiveItem[] | null }) {
           <button
             key={l}
             onClick={() => setFilter(l)}
-            className={`rounded-full border-2 border-ink px-4 py-1 font-display font-bold ${filter === l ? "bg-ink text-cream" : "bg-paper"}`}
+            className={`rounded-full border border-ink/15 px-4 py-1 font-display font-bold ${filter === l ? "bg-ink text-cream" : "bg-paper"}`}
           >
             {l === "all" ? t("allLevels") : l}
           </button>
@@ -39,8 +39,8 @@ export function ArchiveList({ items }: { items: ArchiveItem[] | null }) {
           {shown.map((a) => (
             <li key={`${a.ex.id}-${a.at}`} className={`card p-5 ${a.correct ? "bg-paper" : "bg-coral-soft/50"}`}>
               <div className="flex flex-wrap items-center gap-2 text-xs font-bold">
-                <span className="rounded-full border-2 border-ink bg-sun-soft px-2.5 py-0.5">{a.ex.level}</span>
-                <span className="rounded-full border-2 border-ink bg-sky-soft px-2.5 py-0.5">{a.ex.topic}</span>
+                <span className="rounded-full border border-ink/15 bg-sun-soft px-2.5 py-0.5">{a.ex.level}</span>
+                <span className="rounded-full border border-ink/15 bg-sky-soft px-2.5 py-0.5">{a.ex.topic}</span>
                 <span className={`ml-auto rounded-full px-2.5 py-0.5 ${a.correct ? "bg-mint text-ink" : "bg-coral text-white"}`}>
                   {a.correct ? `✓ +${a.points}` : "✗"}
                 </span>

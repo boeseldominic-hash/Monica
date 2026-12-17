@@ -128,14 +128,14 @@
       const cr = credits();
       picker.innerHTML = `<p class="rounded-2xl border-2 border-dashed border-ink/40 bg-paper p-3 text-sm text-ink-soft">${t("previewNote")}</p>
         <section><h2 class="font-display text-2xl font-bold">${t("step1")}</h2><div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">${PICK.map((x) => `
-          <button type="button" data-kind="${x}" class="card p-5 text-left ${COLORS[x]} ${st.kind === x ? "ring-4 ring-coral" : "opacity-80"}"><span class="block font-display text-lg font-bold">${t(`kinds.${x}.name`)}</span>
-          <span class="mt-1 block text-sm text-ink-soft">${t(`kinds.${x}.desc`)}</span><span class="mt-3 inline-block rounded-full border-2 border-ink bg-paper px-3 py-0.5 text-sm font-bold">${PACKS[x] ? t("pack.meta", { n: PACKS[x].size, price: PACKS[x].price }) : t("meta", { minutes: KIND[x].minutes, price: KIND[x].price })}</span></button>`).join("")}</div></section>
+          <button type="button" data-kind="${x}" class="card p-5 text-left ${COLORS[x]} ${st.kind === x ? "ring-2 ring-ink" : "opacity-80"}"><span class="block font-display text-lg font-bold">${t(`kinds.${x}.name`)}</span>
+          <span class="mt-1 block text-sm text-ink-soft">${t(`kinds.${x}.desc`)}</span><span class="mt-3 inline-block rounded-full border border-ink/15 bg-paper px-3 py-0.5 text-sm font-bold">${PACKS[x] ? t("pack.meta", { n: PACKS[x].size, price: PACKS[x].price }) : t("meta", { minutes: KIND[x].minutes, price: KIND[x].price })}</span></button>`).join("")}</div></section>
         <section class="min-w-0"><div class="flex flex-wrap items-baseline justify-between gap-2"><h2 class="font-display text-2xl font-bold">${pack ? t("pack.step2", { n: pack.size }) : t("step2")}</h2><p class="text-sm text-ink-soft">${t("timezone", { tz: tz.replace(/_/g, " ") })}</p></div>
           ${pack ? `<p class="mt-1 max-w-2xl text-ink-soft">${t("pack.hint", { months: pack.months })}</p>` : ""}
           ${slots.length ? `<div class="mt-4 grid gap-6 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)]">${cal}<div class="min-w-0">
             ${times.length ? `<p class="font-display text-xl font-bold">${fDay(times[0])}</p><div class="mt-3 grid grid-cols-3 gap-2 sm:grid-cols-4" data-times>${times.map((s) => {
               const on = st.picked.includes(s), full = !on && pack && st.picked.length >= max;
-              return `<button type="button" data-slot="${s}" ${full ? "disabled" : ""} class="rounded-xl border-2 border-ink px-2 py-2 font-semibold ${on ? "bg-coral text-white" : "bg-paper"} disabled:opacity-40">${fTime(s)}</button>`; }).join("")}</div>` : `<p class="text-ink-soft">${t("cal.pickDay")}</p>`}
+              return `<button type="button" data-slot="${s}" ${full ? "disabled" : ""} class="rounded-xl border border-ink/15 px-2 py-2 font-semibold ${on ? "bg-coral text-white" : "bg-paper"} disabled:opacity-40">${fTime(s)}</button>`; }).join("")}</div>` : `<p class="text-ink-soft">${t("cal.pickDay")}</p>`}
             ${pack ? `<div class="card mt-6 bg-sun-soft p-5" data-picked><p class="font-display text-lg font-bold">${t("pack.picked", { n: picked.length, size: pack.size })}</p>
               ${picked.length ? `<ul class="mt-3 grid gap-1.5 text-sm">${picked.map((s) => `<li class="flex items-center justify-between gap-2 rounded-xl bg-paper px-3 py-1.5"><span>${fDay(s)} · ${fTime(s)}</span><button type="button" data-unpick="${s}" class="px-1 font-bold text-ink-soft">✕</button></li>`).join("")}</ul>` : `<p class="mt-2 text-sm text-ink-soft">${t("pack.empty")}</p>`}
               ${picked.length && picked.length < pack.size ? `<button type="button" data-weekly class="btn btn-light mt-4 !py-2 text-sm">${t("pack.weekly")}</button>` : ""}</div>` : ""}
@@ -144,7 +144,7 @@
           ${pack ? `<p class="mt-3 text-lg font-semibold">${t("pack.summary", { name: t(`kinds.${st.kind}.name`), n: picked.length, rest: pack.size - picked.length, price: pack.price })}</p>`
             : `<p class="mt-3 text-lg font-semibold">${t("summary", { kind: t(`kinds.${base}.name`), date: fDay(picked[0]), time: fTime(picked[0]) })}</p>
           ${tz !== "America/Mexico_City" ? `<p class="text-sm text-ink-soft">${t("teacherTime", { time: fTime(picked[0], "America/Mexico_City") })}</p>` : ""}`}
-          <label class="mt-5 grid gap-1.5 text-sm font-bold">${t("note")}<textarea data-note rows="3" maxlength="500" placeholder="${esc(t("notePlaceholder"))}" class="rounded-2xl border-2 border-ink bg-cream px-4 py-3 font-normal">${esc(st.note)}</textarea></label>
+          <label class="mt-5 grid gap-1.5 text-sm font-bold">${t("note")}<textarea data-note rows="3" maxlength="500" placeholder="${esc(t("notePlaceholder"))}" class="rounded-2xl border border-ink/15 bg-cream px-4 py-3 font-normal">${esc(st.note)}</textarea></label>
           <p class="mt-4 text-sm text-ink-soft">${!pack && base === "lesson" && cr > 0 ? t("credit", { n: cr }) : t("pay")}</p><button type="button" data-submit class="btn btn-primary mt-5">${pack ? t("pack.submit") : t("submit")}</button></section>` : ""}`;
       wireMonth(picker, st, draw);
       picker.querySelectorAll("[data-kind]").forEach((b) => (b.onclick = () => { st.kind = b.dataset.kind; st.day = null; st.month = null; st.picked = []; draw(); }));
@@ -191,7 +191,7 @@
         <p class="mt-1 text-sm text-ink-soft"><span class="font-bold">${t(`status.${b.status}`)}</span> · ${b.price} USD · ${paidLabel(b)}</p></div>
         ${act ? (Date.parse(b.startsAt) - now >= 864e5 ? `<button type="button" data-cancel="${b.id}" class="btn btn-light !py-2 text-sm">${t("mine.cancel")}</button>` : `<span class="max-w-56 text-xs text-ink-soft">${t("mine.tooLate")}</span>`) : ""}</li>`;
       const cEl = document.querySelector("[data-credits]"); if (cEl) cEl.textContent = t("mine.creditsText", { n: credits() });
-      mine.querySelector("[data-mine-msg]").innerHTML = msg ? `<p class="rounded-xl border-2 border-ink bg-paper p-3 font-semibold">${msg}</p>` : "";
+      mine.querySelector("[data-mine-msg]").innerHTML = msg ? `<p class="rounded-xl border border-ink/15 bg-paper p-3 font-semibold">${msg}</p>` : "";
       mine.querySelector("[data-mine-up]").innerHTML = up.length ? `<ul class="mt-4 grid gap-3">${up.map((b) => row(b, true)).join("")}</ul>` : `<p class="mt-3 text-ink-soft">${t("mine.none")}</p>`;
       mine.querySelector("[data-mine-past]").innerHTML = past.length ? `<h2 class="font-display text-2xl font-bold">${t("mine.past")}</h2><ul class="mt-4 grid gap-3">${past.map((b) => row(b, false)).join("")}</ul>` : "";
       mine.querySelectorAll("[data-cancel]").forEach((btn) => (btn.onclick = () => {
@@ -285,7 +285,7 @@
         legend: `<span class="inline-flex items-center gap-1.5"><span class="h-2 w-3 rounded bg-sun"></span>${t("status.requested")}</span><span class="inline-flex items-center gap-1.5"><span class="h-2 w-3 rounded bg-mint"></span>${t("status.confirmed")}</span><span class="inline-flex items-center gap-1.5"><span class="h-2 w-3 rounded bg-coral"></span>${t("cal.off")}</span>`,
       });
       const dayB = byDay.get(st.day) || [], dayO = offOn(st.day), f = st.form;
-      const inp = "rounded-xl border-2 border-ink bg-cream px-3 py-2 font-normal";
+      const inp = "rounded-xl border border-ink/15 bg-cream px-3 py-2 font-normal";
       acal.innerHTML = `<p class="rounded-2xl border-2 border-dashed border-ink/40 bg-paper p-3 text-sm text-ink-soft">${t("admin.preview")}</p>
         <div class="flex flex-wrap items-center gap-2">${["monica", "dominic"].map((x) => `<button type="button" data-teacher="${x}" class="btn !py-1.5 text-sm ${st.teacher === x ? "btn-primary" : "btn-light"}">${t(x === "monica" ? "admin.teacherMonica" : "admin.teacherDominic")}</button>`).join("")}<span class="ml-auto text-sm text-ink-soft">${t("cal.mexicoTime")}</span></div>
         <div class="grid items-start gap-6 xl:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)]">${cal}<div class="grid content-start gap-6">
@@ -301,7 +301,7 @@
               ${f.whole ? "" : `<label class="grid gap-1">${t("cal.startTime")}<input type="time" data-off-start step="1800" value="${f.start}" class="${inp}"></label><label class="grid gap-1">${t("cal.endTime")}<input type="time" data-off-end step="1800" value="${f.end}" class="${inp}"></label>`}
               <label class="col-span-2 grid gap-1">${t("cal.reason")}<input type="text" data-off-note maxlength="200" value="${esc(f.note)}" placeholder="${esc(t("cal.reasonPlaceholder"))}" class="${inp}"></label></div>
             <button type="button" data-off-save class="btn btn-primary mt-4">${t("cal.saveOff")}</button>
-            ${st.msg ? `<p class="mt-3 rounded-xl border-2 border-ink bg-paper p-2 text-sm font-semibold" data-off-msg>${st.msg}</p>` : ""}</section>
+            ${st.msg ? `<p class="mt-3 rounded-xl border border-ink/15 bg-paper p-2 text-sm font-semibold" data-off-msg>${st.msg}</p>` : ""}</section>
           <section class="card bg-paper p-5" data-holidays><h2 class="font-display text-xl font-bold">${t("cal.holidaysTitle")}</h2><p class="mt-1 text-sm text-ink-soft">${t("cal.holidaysText")}</p>
             <ul class="mt-3 grid gap-1.5 text-sm">${holidays.map((h) => `<li class="flex items-center gap-2 rounded-xl bg-cream px-3 py-1.5"><span class="w-16 shrink-0 tabular-nums text-ink-soft">${dShort(h.day)}</span>
               <span class="flex-1">${t("holidays." + h.key)}${h.official ? "" : ` <span class="ml-1 text-xs text-ink-soft">(${t("cal.custom")})</span>`}</span>
@@ -376,14 +376,14 @@
       box.innerHTML = `<h2 class="font-display text-2xl font-bold">${t("admin.availability")}: ${t(teacher === "monica" ? "admin.teacherMonica" : "admin.teacherDominic")}</h2>
         <p class="mt-1 text-sm text-ink-soft">${t("admin.availabilityText", { tz: av.timezone.replace(/_/g, " ") })}</p>
         <ul class="mt-4 grid gap-2">${order.map((d) => `<li class="flex flex-wrap items-center gap-2 border-b border-ink/10 pb-2"><span class="w-28 font-semibold capitalize">${dayName(d)}</span>
-          ${st.rules.map((r, i) => (r.weekday !== d ? "" : `<span class="flex items-center gap-1 rounded-xl border-2 border-ink bg-cream px-2 py-1 text-sm">
+          ${st.rules.map((r, i) => (r.weekday !== d ? "" : `<span class="flex items-center gap-1 rounded-xl border border-ink/15 bg-cream px-2 py-1 text-sm">
             <input type="time" step="1800" value="${r.start}" data-rule="${i}" data-f="start" class="bg-transparent">–<input type="time" step="1800" value="${r.end}" data-rule="${i}" data-f="end" class="bg-transparent">
             <button type="button" data-del="${i}" class="px-1 font-bold text-coral">×</button></span>`)).join("")}
           <button type="button" data-add="${d}" class="text-sm font-semibold underline">${t("admin.addTime")}</button></li>`).join("")}</ul>
         <h3 class="mt-5 font-display text-lg font-bold">${t("admin.blocked")}</h3>
-        <div class="mt-2 flex flex-wrap gap-2">${st.blocked.map((d) => `<span class="rounded-full border-2 border-ink bg-coral-soft px-3 py-0.5 text-sm">${d} <button type="button" data-unblock="${d}" class="font-bold">×</button></span>`).join("")}</div>
-        <div class="mt-2 flex gap-2"><input type="date" data-newday class="rounded-xl border-2 border-ink bg-cream px-2 py-1"><button type="button" data-block class="btn btn-light !py-1 text-sm">${t("admin.addDay")}</button></div>
-        <label class="mt-5 grid gap-1 text-sm font-bold">${t("admin.meetLink")}<input data-link value="${esc(st.link)}" placeholder="https://meet.google.com/abc-defg-hij" class="rounded-xl border-2 border-ink bg-cream px-3 py-2 font-normal"><span class="font-normal text-ink-soft">${t("admin.meetHint")}</span></label>
+        <div class="mt-2 flex flex-wrap gap-2">${st.blocked.map((d) => `<span class="rounded-full border border-ink/15 bg-coral-soft px-3 py-0.5 text-sm">${d} <button type="button" data-unblock="${d}" class="font-bold">×</button></span>`).join("")}</div>
+        <div class="mt-2 flex gap-2"><input type="date" data-newday class="rounded-xl border border-ink/15 bg-cream px-2 py-1"><button type="button" data-block class="btn btn-light !py-1 text-sm">${t("admin.addDay")}</button></div>
+        <label class="mt-5 grid gap-1 text-sm font-bold">${t("admin.meetLink")}<input data-link value="${esc(st.link)}" placeholder="https://meet.google.com/abc-defg-hij" class="rounded-xl border border-ink/15 bg-cream px-3 py-2 font-normal"><span class="font-normal text-ink-soft">${t("admin.meetHint")}</span></label>
         <div class="mt-5 flex items-center gap-3"><button type="button" class="btn btn-primary" data-save>${t("admin.save")}</button>${st.msg ? `<span class="font-semibold" role="status">${st.msg}</span>` : ""}</div>`;
       box.querySelectorAll("[data-rule]").forEach((inp) => (inp.onchange = () => { st.rules[+inp.dataset.rule][inp.dataset.f] = inp.value; st.msg = ""; }));
       box.querySelectorAll("[data-del]").forEach((b) => (b.onclick = () => { st.rules.splice(+b.dataset.del, 1); st.msg = ""; draw(); }));

@@ -14,7 +14,7 @@ export function LanguageSwitcher() {
   const router = useRouter();
 
   return (
-    <div role="group" aria-label={t("language")} className="flex rounded-full border-2 border-ink bg-paper p-0.5 text-xs font-bold">
+    <div role="group" aria-label={t("language")} className="flex rounded-full border border-ink/15 bg-paper p-0.5 text-xs font-bold">
       {routing.locales.map((l) => (
         <button
           key={l}

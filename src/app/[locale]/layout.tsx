@@ -2,11 +2,11 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { Fredoka, Figtree, Pixelify_Sans } from "next/font/google";
+import { Bricolage_Grotesque, Figtree, Pixelify_Sans } from "next/font/google";
 import { routing } from "@/i18n/routing";
 import "../globals.css";
 
-const fredoka = Fredoka({ subsets: ["latin"], variable: "--font-fredoka", display: "swap" });
+const bricolage = Bricolage_Grotesque({ subsets: ["latin"], variable: "--font-bricolage", display: "swap" });
 const figtree = Figtree({ subsets: ["latin"], variable: "--font-figtree", display: "swap" });
 const pixelify = Pixelify_Sans({ subsets: ["latin"], variable: "--font-pixelify", display: "swap" });
 
@@ -42,7 +42,7 @@ export default async function LocaleLayout({
   setRequestLocale(locale);
 
   return (
-    <html lang={locale} className={`${fredoka.variable} ${figtree.variable} ${pixelify.variable}`}>
+    <html lang={locale} className={`${bricolage.variable} ${figtree.variable} ${pixelify.variable}`}>
       <body className="min-h-dvh">
         <NextIntlClientProvider>{children}</NextIntlClientProvider>
       </body>
