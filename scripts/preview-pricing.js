@@ -32,6 +32,42 @@
     if (d.plus) own("[data-pc-total]").forEach((e) => (e.textContent = fill(d.tplTotal, { total: fmt(r2(x.final + priceFor(S0, d.plus, null).final)) })));
   });
 
+  // Abo-Seite (/abo): Plan und Module wählen, Summe mit Rabatten (Vorschau-Schüler); Zahlung nur simuliert
+  const sub = document.querySelector("[data-sub]");
+  if (sub && window.SUBT) {
+    const ST = window.SUBT, tt = (k, v = {}) => fill(k.split(".").reduce((o, x) => o?.[x], ST) ?? k, v);
+    const st = { plan: "month", mods: [] };
+    const q = () => {
+      const S = load(), k = st.plan === "year" ? 12 : 1;
+      const lines = [priceFor(S, st.plan === "year" ? "portalYear" : "portal", ME), ...st.mods.map((m) => { const x = priceFor(S, m, ME); return { base: r2(x.base * k), final: r2(x.final * k), percent: x.percent }; })];
+      return { total: r2(lines.reduce((a, l) => a + l.final, 0)), base: r2(lines.reduce((a, l) => a + l.base, 0)) };
+    };
+    const draw = () => {
+      const per = st.plan === "year" ? tt("perYear") : tt("perMonth"), S = load(), k = st.plan === "year" ? 12 : 1;
+      sub.querySelectorAll("[data-plan]").forEach((b) => { const on = b.dataset.plan === st.plan; b.classList.toggle("btn-primary", on); b.classList.toggle("btn-light", !on); b.setAttribute("aria-pressed", String(on)); });
+      sub.querySelectorAll("[data-sub-module]").forEach((c) => {
+        const m = c.dataset.subModule, x = priceFor(S, m, ME), lab = c.closest("label");
+        c.checked = st.mods.includes(m);
+        lab.classList.toggle("border-ink", c.checked); lab.classList.toggle("bg-sun-soft", c.checked); lab.classList.toggle("border-ink/10", !c.checked);
+        lab.lastElementChild.innerHTML = `+${fmt(r2(x.final * k))} USD${per}${x.percent ? ` <s class="ml-1 text-ink-soft">${fmt(r2(x.base * k))}</s>` : ""}`;
+      });
+      const r = q(), tot = sub.querySelector("[data-sub-total]");
+      tot.innerHTML = `${fmt(r.total)} <span class="text-lg">USD${per}</span>`;
+      let was = tot.nextElementSibling;
+      if (was && was.tagName === "P" && was.querySelector("s")) was.remove();
+      if (r.base > r.total) tot.insertAdjacentHTML("afterend", `<p class="text-sm font-bold text-coral"><s class="text-ink-soft">${fmt(r.base)} USD</s></p>`);
+    };
+    sub.querySelectorAll("[data-plan]").forEach((b) => (b.onclick = () => { st.plan = b.dataset.plan; draw(); }));
+    sub.querySelectorAll("[data-sub-module]").forEach((c) => (c.onchange = () => { const m = c.dataset.subModule; st.mods = st.mods.includes(m) ? st.mods.filter((x) => x !== m) : [...st.mods, m]; draw(); }));
+    const startBtn = sub.querySelector("[data-sub-start]");
+    if (startBtn) startBtn.onclick = () => {
+      let m = sub.querySelector("[data-sub-msg]");
+      if (!m) { m = document.createElement("p"); m.dataset.subMsg = ""; m.className = "rounded-xl border border-ink/10 bg-paper p-3 font-semibold"; sub.children[0].after(m); }
+      m.textContent = tt("previewDone");
+    };
+    draw();
+  }
+
   // Monicas Preis-Seite
   const P = window.PRICING, root = document.querySelector("[data-pricing]");
   if (!P || !root) return;

@@ -50,6 +50,9 @@ export async function AreaShell({
                   {access === "login" && (
                     <Link href="/login" className="btn btn-primary">Login</Link>
                   )}
+                  {access === "subscribe" && (
+                    <Link href="/abo" className="btn btn-primary">{t("subscribeCta")}</Link>
+                  )}
                   <Link href="/" className="btn btn-light">{t("back")}</Link>
                 </div>
               </div>

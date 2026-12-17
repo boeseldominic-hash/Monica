@@ -1,4 +1,6 @@
-import { NextResponse } from "next/server";
+import { NextResponse, after } from "next/server";
+import { notifyBookingRequested } from "@/lib/notify";
+import { saveTimezone } from "@/lib/profile-tz";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
 import { createClient } from "@/lib/supabase/server";
 import { KIND, type BookingKind } from "@/lib/booking/slots";
@@ -9,7 +11,7 @@ const ERRORS = ["login_required", "too_soon", "too_far", "trial_used", "unavaila
 
 /** Termin anfragen. Die Prüfung (Zeiten, Überschneidung, Guthaben) macht die Datenbank. */
 export async function POST(req: Request) {
-  const body = (await req.json().catch(() => ({}))) as { art?: BookingKind; startsAt?: string; note?: string };
+  const body = (await req.json().catch(() => ({}))) as { art?: BookingKind; startsAt?: string; note?: string; tz?: string };
   if (!body.art || !(body.art in KIND) || !body.startsAt || Number.isNaN(Date.parse(body.startsAt)))
     return NextResponse.json({ error: "invalid" }, { status: 400 });
   // Ohne Datenbank speichert die Vorschau die Buchung nur im Browser.
@@ -24,5 +26,9 @@ export async function POST(req: Request) {
     const code = ERRORS.find((e) => error.message.includes(e)) ?? "failed";
     return NextResponse.json({ error: code }, { status: 409 });
   }
+  after(async () => {
+    await saveTimezone(user.id, body.tz);
+    await notifyBookingRequested([data as string]);
+  });
   return NextResponse.json({ id: data });
 }

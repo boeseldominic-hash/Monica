@@ -300,7 +300,8 @@
       "Students",
       "Calendar"
     ],
-    "back": "Back to home"
+    "back": "Back to home",
+    "subscribeCta": "Subscribe"
   },
   "grammar": {
     "title": "Grammar portal",
@@ -589,7 +590,14 @@
       "tooLate": "You can cancel up to 24 hours before. After that, please message Monica directly.",
       "paid": "paid",
       "unpaid": "unpaid",
-      "withCredit": "from credit"
+      "withCredit": "from credit",
+      "pay": "Pay now",
+      "payPack": "Pay for pack ({price} USD)",
+      "packOpen": "Payment due",
+      "paidThanks": "Thank you! Your payment has arrived. The receipt comes by email.",
+      "payPreview": "Preview: payment only simulated, nothing was charged.",
+      "payError": "The payment couldn't be started. Please try again later.",
+      "payHint": "You can pay as soon as Monica has confirmed the lesson."
     },
     "status": {
       "requested": "Requested",
@@ -924,5 +932,42 @@
       "platform": "Learning platform and add-on modules"
     },
     "platformNote": "Modules are always charged on top of the platform subscription. Discounts on subscriptions apply once payment runs through the website."
+  },
+  "subscription": {
+    "title": "Platform subscription",
+    "subtitle": "All exercises from A1 to C2, grammar, archive and statistics. You can add extra modules.",
+    "plan": "Billing",
+    "month": "Monthly",
+    "year": "Yearly",
+    "perMonth": "/month",
+    "perYear": "/year",
+    "modules": "Add-on modules",
+    "moduleYearNote": "With the yearly plan, modules are charged for 12 months.",
+    "total": "Total",
+    "start": "Continue to payment",
+    "login": "Please log in first to subscribe.",
+    "loginBtn": "Log in",
+    "active": "Your subscription is active",
+    "renews": "Renews on {date}",
+    "ends": "Ends on {date}",
+    "includes": "Includes",
+    "manage": "Manage or cancel",
+    "manageHint": "Payment method, invoices, module changes and cancellation are handled by Stripe.",
+    "paidThanks": "Thank you! Your subscription is active. Have fun learning with Milly!",
+    "previewNote": "Preview: once set up, this goes to Stripe. Nothing is charged.",
+    "previewDone": "Preview: on the real site you'd now go to Stripe.",
+    "error": "That didn't work. Please try again later.",
+    "hasSub": "You already have a subscription. Use “Manage” to change it.",
+    "packIncluded": "With a lesson pack, the platform is included until {date}.",
+    "products": {
+      "portal": "Platform",
+      "portalYear": "Platform (year)",
+      "med": "Medicine",
+      "tech": "Engineering",
+      "jur": "Law",
+      "goethe": "Goethe exam"
+    },
+    "cta": "Subscribe",
+    "secure": "Secure payment with Stripe. Cancel anytime at the end of the period."
   }
 }

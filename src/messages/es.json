@@ -300,7 +300,8 @@
       "Estudiantes",
       "Calendario"
     ],
-    "back": "Volver al inicio"
+    "back": "Volver al inicio",
+    "subscribeCta": "Suscribirme"
   },
   "grammar": {
     "title": "Portal de gramática",
@@ -589,7 +590,14 @@
       "tooLate": "Puedes cancelar hasta 24 horas antes. Después, escríbele a Monica directamente.",
       "paid": "pagada",
       "unpaid": "pendiente",
-      "withCredit": "con saldo"
+      "withCredit": "con saldo",
+      "pay": "Pagar ahora",
+      "payPack": "Pagar paquete ({price} USD)",
+      "packOpen": "Pago pendiente",
+      "paidThanks": "¡Gracias! Recibimos tu pago. El recibo llega por correo.",
+      "payPreview": "Vista previa: pago solo simulado, no se cobró nada.",
+      "payError": "No se pudo iniciar el pago. Inténtalo más tarde, por favor.",
+      "payHint": "Puedes pagar en cuanto Monica confirme la cita."
     },
     "status": {
       "requested": "Solicitada",
@@ -924,5 +932,42 @@
       "platform": "Plataforma y módulos extra"
     },
     "platformNote": "Los módulos siempre se pagan además de la suscripción a la plataforma. Los descuentos en suscripciones valen en cuanto el pago funcione en la web."
+  },
+  "subscription": {
+    "title": "Suscripción a la plataforma",
+    "subtitle": "Todos los ejercicios de A1 a C2, gramática, archivo y estadísticas. Puedes añadir módulos extra.",
+    "plan": "Facturación",
+    "month": "Mensual",
+    "year": "Anual",
+    "perMonth": "/mes",
+    "perYear": "/año",
+    "modules": "Módulos extra",
+    "moduleYearNote": "Con la suscripción anual, los módulos se cobran por 12 meses.",
+    "total": "Total",
+    "start": "Continuar al pago",
+    "login": "Para suscribirte, primero inicia sesión.",
+    "loginBtn": "Entrar",
+    "active": "Tu suscripción está activa",
+    "renews": "Se renueva el {date}",
+    "ends": "Termina el {date}",
+    "includes": "Incluye",
+    "manage": "Gestionar o cancelar",
+    "manageHint": "Método de pago, facturas, cambio de módulos y cancelación se hacen en Stripe.",
+    "paidThanks": "¡Gracias! Tu suscripción está activa. ¡Que disfrutes aprendiendo con Milly!",
+    "previewNote": "Vista previa: cuando todo esté configurado, aquí se pasa a Stripe. No se cobra nada.",
+    "previewDone": "Vista previa: en la página real ahora irías a Stripe.",
+    "error": "No funcionó. Inténtalo más tarde, por favor.",
+    "hasSub": "Ya tienes una suscripción. Los cambios se hacen en «Gestionar».",
+    "packIncluded": "Con un paquete de clases, la plataforma está incluida hasta el {date}.",
+    "products": {
+      "portal": "Plataforma",
+      "portalYear": "Plataforma (año)",
+      "med": "Medicina",
+      "tech": "Técnica/Ingeniería",
+      "jur": "Derecho",
+      "goethe": "Examen Goethe"
+    },
+    "cta": "Suscribirme",
+    "secure": "Pago seguro con Stripe. Cancela cuando quieras al final del periodo."
   }
 }

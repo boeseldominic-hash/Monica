@@ -1,4 +1,5 @@
-import { NextResponse } from "next/server";
+import { NextResponse, after } from "next/server";
+import { notifyStatus } from "@/lib/notify";
 import { checkAccess } from "@/lib/auth";
 import { createAdminClient } from "@/lib/supabase/admin";
 
@@ -17,7 +18,12 @@ export async function POST(req: Request) {
     // Paketstunden: das ganze Paket gilt als bezahlt
     const { data: one } = await db.from("bookings").select("package_id").eq("id", id).single();
     if (one?.package_id) {
-      await db.from("packages").update({ paid: true }).eq("id", one.package_id);
+      const { data: pk } = await db.from("packages").update({ paid: true }).eq("id", one.package_id).select("student_id, valid_until").single();
+      // Paket-Schüler nutzen die Lernplattform inklusive, solange das Paket gilt (nie verkürzen)
+      if (pk) {
+        const { data: pr } = await db.from("profiles").select("portal_access_until").eq("id", pk.student_id).single();
+        if (!pr?.portal_access_until || Date.parse(pr.portal_access_until) < Date.parse(pk.valid_until)) await db.from("profiles").update({ portal_access_until: pk.valid_until }).eq("id", pk.student_id);
+      }
       const { error } = await db.from("bookings").update({ paid: true }).eq("package_id", one.package_id);
       return NextResponse.json({ ok: !error, package: one.package_id });
     }
@@ -33,5 +39,6 @@ export async function POST(req: Request) {
     const pkg = b.packages as unknown as { valid_until: string } | null;
     await db.from("lesson_credits").insert({ student_id: b.student_id, delta: 1, reason: "refund", booking_id: id, valid_until: pkg?.valid_until ?? null });
   }
+  if (!error && (status === "confirmed" || status === "declined" || status === "cancelled") && b?.status !== status) after(() => notifyStatus(id, status));
   return NextResponse.json({ ok: !error });
 }

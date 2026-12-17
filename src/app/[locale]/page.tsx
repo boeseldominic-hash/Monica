@@ -302,6 +302,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                       <span className="text-lg font-bold text-white/70"> USD{t("pricing.perMonth")}</span>
                     </p>
                     <Discounted p={P("portal")} tags={tags} light />
+                    <a href={`/${locale}/abo`} className="btn btn-primary mt-4">{t("area.subscribeCta")}</a>
                   </div>
                 </div>
               </Reveal>

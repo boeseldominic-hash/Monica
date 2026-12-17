@@ -4,17 +4,34 @@ import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { canCancel } from "@/lib/booking/slots";
-import { fmtDay, fmtTime, loadPreview, loadPreviewCredits, savePreviewCredits, updatePreview, type UiBooking } from "./store";
+import { fmtDay, fmtTime, loadPreview, loadPreviewCredits, savePreview, savePreviewCredits, updatePreview, type UiBooking } from "./store";
 
 const STATUS_COLOR: Record<string, string> = {
   requested: "bg-sun-soft", confirmed: "bg-mint-soft", declined: "bg-coral-soft", cancelled: "bg-paper", done: "bg-sky-soft", no_show: "bg-coral-soft",
 };
 
-export function MyBookings({ locale, preview, initial, credits: serverCredits }: { locale: string; preview: boolean; initial: UiBooking[]; credits: number }) {
+export function MyBookings({
+  locale,
+  preview,
+  initial,
+  credits: serverCredits,
+  canPay = false,
+  paid = false,
+}: {
+  locale: string;
+  preview: boolean;
+  initial: UiBooking[];
+  credits: number;
+  /** Stripe eingerichtet (oder Vorschau): Knopf "Jetzt bezahlen" */
+  canPay?: boolean;
+  /** Rückkehr von Stripe nach erfolgreicher Zahlung */
+  paid?: boolean;
+}) {
   const t = useTranslations("booking");
   const [list, setList] = useState<UiBooking[]>(initial);
   const [ask, setAsk] = useState<string | null>(null);
-  const [msg, setMsg] = useState<string | null>(null);
+  const [msg, setMsg] = useState<string | null>(paid ? t("mine.paidThanks") : null);
+  const [paying, setPaying] = useState<string | null>(null);
 
   const [credits, setCredits] = useState(serverCredits);
   useEffect(() => {
@@ -27,6 +44,31 @@ export function MyBookings({ locale, preview, initial, credits: serverCredits }:
   const active = (b: UiBooking) => b.status === "requested" || b.status === "confirmed";
   const upcoming = list.filter((b) => active(b) && Date.parse(b.startsAt) + b.minutes * 60000 > now).sort((a, b) => a.startsAt.localeCompare(b.startsAt));
   const past = list.filter((b) => !upcoming.includes(b)).sort((a, b) => b.startsAt.localeCompare(a.startsAt));
+
+  // Offene Pakete: mindestens eine Stunde bestätigt, noch nicht bezahlt
+  const openPacks = [...new Map(list.filter((b) => b.packageId && !b.paid).map((b) => [b.packageId!, b])).values()].filter((b) =>
+    list.some((x) => x.packageId === b.packageId && x.status === "confirmed"),
+  );
+  const payable = (b: UiBooking) => b.status === "confirmed" && !b.paid && !b.paidWithCredit && !b.packageId;
+
+  async function pay(target: { bookingId?: string; packageId?: string }) {
+    const key = target.bookingId ?? target.packageId!;
+    if (preview) {
+      const all = loadPreview().map((x) => (x.id === target.bookingId || (target.packageId && x.packageId === target.packageId) ? { ...x, paid: true } : x));
+      savePreview(all);
+      setList(all);
+      setMsg(t("mine.payPreview"));
+      return;
+    }
+    setPaying(key);
+    const res = await fetch("/api/zahlung/checkout", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ ...target, locale }) });
+    const data = (await res.json().catch(() => ({}))) as { url?: string };
+    if (data.url) location.href = data.url;
+    else {
+      setPaying(null);
+      setMsg(t("mine.payError"));
+    }
+  }
 
   async function cancel(b: UiBooking) {
     setAsk(null);
@@ -62,6 +104,11 @@ export function MyBookings({ locale, preview, initial, credits: serverCredits }:
       </div>
       {showActions && (
         <div className="flex flex-wrap gap-2">
+          {canPay && payable(b) && (
+            <button type="button" data-pay={b.id} disabled={paying === b.id} onClick={() => pay({ bookingId: b.id })} className="btn btn-primary !py-2 text-sm">
+              {t("mine.pay")}
+            </button>
+          )}
           {b.status === "confirmed" && b.meetLink && (
             <a href={b.meetLink} target="_blank" rel="noopener noreferrer" className="btn btn-primary !py-2 text-sm">{t("mine.meet")}</a>
           )}
@@ -95,6 +142,20 @@ export function MyBookings({ locale, preview, initial, credits: serverCredits }:
           <Link href="/buchen?art=lesson" className="btn btn-primary">{t("mine.book")}</Link>
         </div>
       </div>
+      {canPay && openPacks.length > 0 && (
+        <div className="grid gap-3" data-open-packs>
+          {openPacks.map((b) => (
+            <div key={b.packageId} className="card flex flex-wrap items-center justify-between gap-3 bg-coral-soft p-5">
+              <p className="font-display text-lg font-bold">
+                {t("mine.packOpen")} · {t("admin.pack", { n: b.packSize ?? 5 })}
+              </p>
+              <button type="button" data-pay-pack={b.packageId} disabled={paying === b.packageId} onClick={() => pay({ packageId: b.packageId! })} className="btn btn-primary !py-2 text-sm">
+                {t("mine.payPack", { price: Math.round(b.price * (b.packSize ?? 5) * 100) / 100 })}
+              </button>
+            </div>
+          ))}
+        </div>
+      )}
       <div data-mine-msg role="status">{msg && <p className="rounded-xl border border-ink/10 bg-paper p-3 font-semibold">{msg}</p>}</div>
       <section>
         <h2 className="font-display text-2xl font-bold">{t("mine.upcoming")}</h2>

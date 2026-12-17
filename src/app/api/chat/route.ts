@@ -1,4 +1,5 @@
-import { NextResponse } from "next/server";
+import { NextResponse, after } from "next/server";
+import { notifyMessage } from "@/lib/notify";
 import { getViewer } from "@/lib/auth";
 import { MAX_CHAT, toMessage } from "@/lib/chat";
 import { loadThread } from "@/lib/chat-server";
@@ -35,5 +36,6 @@ export async function POST(req: Request) {
     .select("id, from_admin, body, created_at, read_at")
     .single();
   if (error || !data) return NextResponse.json({ error: "failed" }, { status: 403 });
+  after(() => notifyMessage(student, admin, body));
   return NextResponse.json({ message: toMessage(data) });
 }

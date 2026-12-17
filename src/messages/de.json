@@ -300,7 +300,8 @@
       "Schüler",
       "Kalender"
     ],
-    "back": "Zur Startseite"
+    "back": "Zur Startseite",
+    "subscribeCta": "Abo abschließen"
   },
   "grammar": {
     "title": "Grammatikportal",
@@ -589,7 +590,14 @@
       "tooLate": "Absagen geht bis 24 Stunden vorher. Danach schreib Monica bitte direkt.",
       "paid": "bezahlt",
       "unpaid": "noch offen",
-      "withCredit": "aus Guthaben"
+      "withCredit": "aus Guthaben",
+      "pay": "Jetzt bezahlen",
+      "payPack": "Paket bezahlen ({price} USD)",
+      "packOpen": "Offene Zahlung",
+      "paidThanks": "Danke! Deine Zahlung ist eingegangen. Die Quittung kommt per E-Mail.",
+      "payPreview": "Vorschau: Zahlung nur simuliert, es wurde nichts abgebucht.",
+      "payError": "Die Zahlung konnte nicht gestartet werden. Bitte versuche es später noch einmal.",
+      "payHint": "Bezahlen kannst du, sobald Monica den Termin bestätigt hat."
     },
     "status": {
       "requested": "Angefragt",
@@ -924,5 +932,42 @@
       "platform": "Lernplattform und Zusatzmodule"
     },
     "platformNote": "Module kosten immer zusätzlich zum Plattform-Abo. Rabatte auf Abos gelten, sobald die Zahlung über die Website läuft."
+  },
+  "subscription": {
+    "title": "Lernplattform-Abo",
+    "subtitle": "Alle Übungen von A1 bis C2, Grammatik, Archiv und Statistik. Zusatzmodule kannst du dazubuchen.",
+    "plan": "Abrechnung",
+    "month": "Monatlich",
+    "year": "Jährlich",
+    "perMonth": "/Monat",
+    "perYear": "/Jahr",
+    "modules": "Zusatzmodule",
+    "moduleYearNote": "Beim Jahresabo werden Module für 12 Monate berechnet.",
+    "total": "Gesamt",
+    "start": "Weiter zur Zahlung",
+    "login": "Zum Abschließen bitte zuerst anmelden.",
+    "loginBtn": "Anmelden",
+    "active": "Dein Abo ist aktiv",
+    "renews": "Verlängert sich am {date}",
+    "ends": "Endet am {date}",
+    "includes": "Enthalten",
+    "manage": "Abo verwalten oder kündigen",
+    "manageHint": "Zahlungsmethode, Rechnungen, Module ändern und Kündigung laufen über Stripe.",
+    "paidThanks": "Danke! Dein Abo ist aktiv. Viel Spaß beim Lernen mit Milly!",
+    "previewNote": "Vorschau: Hier geht es nach der Einrichtung zu Stripe. Es wird nichts abgebucht.",
+    "previewDone": "Vorschau: In der echten Seite würdest du jetzt zu Stripe weitergeleitet.",
+    "error": "Das hat nicht geklappt. Bitte versuche es später noch einmal.",
+    "hasSub": "Du hast schon ein Abo. Änderungen machst du über „Abo verwalten“.",
+    "packIncluded": "Mit einem Stundenpaket ist die Plattform bis {date} inklusive.",
+    "products": {
+      "portal": "Lernplattform",
+      "portalYear": "Lernplattform (Jahr)",
+      "med": "Medizin",
+      "tech": "Technik/Ingenieure",
+      "jur": "Recht",
+      "goethe": "Goethe-Prüfung"
+    },
+    "cta": "Abo abschließen",
+    "secure": "Sichere Zahlung über Stripe. Jederzeit zum Ende des Zeitraums kündbar."
   }
 }

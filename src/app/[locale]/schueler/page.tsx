@@ -5,11 +5,13 @@ import { ProfileForm } from "@/components/booking/ProfileForm";
 import { createClient } from "@/lib/supabase/server";
 import { checkAccess } from "@/lib/auth";
 import { loadStudentData } from "@/lib/booking/server";
+import { isStripeConfigured } from "@/lib/stripe";
 
 export const dynamic = "force-dynamic";
 
-export default async function StudentPage({ params }: { params: Promise<{ locale: string }> }) {
+export default async function StudentPage({ params, searchParams }: { params: Promise<{ locale: string }>; searchParams: Promise<{ bezahlt?: string }> }) {
   const { locale } = await params;
+  const { bezahlt } = await searchParams;
   setRequestLocale(locale);
   const t = await getTranslations("area");
   const tb = await getTranslations("booking");
@@ -24,7 +26,7 @@ export default async function StudentPage({ params }: { params: Promise<{ locale
   return (
     <AreaShell title={tb("mine.title")} subtitle={viewer ? t("hello", { name: viewer.fullName ?? viewer.email ?? "" }) : undefined} access={access} allowPreview>
       <div className="grid gap-10">
-        <MyBookings locale={locale} preview={access === "preview"} initial={data.bookings} credits={data.credits} />
+        <MyBookings locale={locale} preview={access === "preview"} initial={data.bookings} credits={data.credits} canPay={isStripeConfigured || access === "preview"} paid={bezahlt === "1"} />
         <ProfileForm preview={access === "preview"} initial={profile} />
       </div>
     </AreaShell>

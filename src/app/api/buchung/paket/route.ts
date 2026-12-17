@@ -1,4 +1,6 @@
-import { NextResponse } from "next/server";
+import { NextResponse, after } from "next/server";
+import { notifyPackageRequested } from "@/lib/notify";
+import { saveTimezone } from "@/lib/profile-tz";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
 import { createClient } from "@/lib/supabase/server";
 
@@ -8,7 +10,7 @@ const ERRORS = ["login_required", "too_soon", "too_far", "unavailable", "taken",
 
 /** Paket (5 oder 10 Stunden) anfragen und die gewählten Termine auf einmal einplanen. */
 export async function POST(req: Request) {
-  const body = (await req.json().catch(() => ({}))) as { size?: number; starts?: string[]; note?: string };
+  const body = (await req.json().catch(() => ({}))) as { size?: number; starts?: string[]; note?: string; tz?: string };
   const size = body.size;
   const starts = (body.starts ?? []).filter((s) => !Number.isNaN(Date.parse(s)));
   if ((size !== 5 && size !== 10) || starts.length < 1 || starts.length > size || starts.length !== (body.starts ?? []).length)
@@ -22,5 +24,9 @@ export async function POST(req: Request) {
     const code = ERRORS.find((e) => error.message.includes(e)) ?? "failed";
     return NextResponse.json({ error: code }, { status: 409 });
   }
+  after(async () => {
+    await saveTimezone(user.id, body.tz);
+    await notifyPackageRequested(data as string);
+  });
   return NextResponse.json({ id: data });
 }

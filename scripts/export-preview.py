@@ -15,7 +15,7 @@ LEVELS = ["a1", "a2", "b1", "b2", "c1", "c2"]
 MODULE_PAGES = {"lernen/module/medizin": "med", "lernen/module/technik": "tech", "lernen/module/recht": "jur"}
 MODULE_PAGES.update({f"lernen/module/goethe/{l}": f"g-{l}" for l in LEVELS})
 LEARN = ["lernen", "lernen/archiv", "lernen/vokabeln", "lernen/module", "lernen/module/goethe"] + list(MODULE_PAGES) + [f"lernen/ueben/{l}" for l in LEVELS]
-BOOK = ["buchen", "schueler", "admin", "admin/kalender", "admin/preise"]
+BOOK = ["buchen", "schueler", "admin", "admin/kalender", "admin/preise", "abo"]
 CHAT = ["nachrichten", "admin/nachrichten"]
 PAGES = ["", "grammatik", "datenschutz", "agb"] + [f"grammatik/{s}" for s in SLUGS] + LEARN + BOOK + CHAT + ["admin/insights", "lernen/statistik"]
 ALL_MESSAGES = {l: json.loads((pathlib.Path(__file__).parent.parent / f"src/messages/{l}.json").read_text()) for l in LOCALES}
@@ -141,7 +141,8 @@ for loc in LOCALES:
             script += "<script>window.LEARN=%s;</script><script>%s</script>" % (json.dumps(data, ensure_ascii=False).replace("</", "<\\/"), LEARN_JS)
         # Preise/Rabatte (Startseite, Buchung, Monicas Preis-Seite) vor dem Buchungs-Script
         pdata = {"t": ALL_MESSAGES[loc]["pricingAdmin"], "locale": loc, "students": [{"id": c["id"], "name": c["name"]} for c in CHAT_DEMO]}
-        script += "<script>window.PRICING=%s;</script><script>%s</script>" % (json.dumps(pdata, ensure_ascii=False).replace("</", "<\\/"), PRICING_JS)
+        pdata["sub"] = ALL_MESSAGES[loc]["subscription"] if page == "abo" else None
+        script += "<script>window.PRICING=%s;window.SUBT=window.PRICING.sub;</script><script>%s</script>" % (json.dumps(pdata, ensure_ascii=False).replace("</", "<\\/"), PRICING_JS)
         if page in BOOK:
             data = {"t": ALL_MESSAGES[loc]["booking"], "locale": loc, "page": page, "avail": AVAIL,
                     "links": {"mine": fname(loc, "schueler"), "book": fname(loc, "buchen")}}

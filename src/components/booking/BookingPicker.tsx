@@ -127,8 +127,8 @@ export function BookingPicker({
     setState("sending");
     setError(null);
     const req = pack
-      ? fetch("/api/buchung/paket", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ size: pack.size, starts: pickedSorted, note }) })
-      : fetch("/api/buchung", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ art: base, startsAt: picked[0], note }) });
+      ? fetch("/api/buchung/paket", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ size: pack.size, starts: pickedSorted, note, tz }) })
+      : fetch("/api/buchung", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ art: base, startsAt: picked[0], note, tz }) });
     const res = await req.catch(() => null);
     const data = res ? ((await res.json().catch(() => ({}))) as { error?: string; preview?: boolean }) : { preview };
     if (data.error) {

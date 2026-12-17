@@ -194,11 +194,19 @@
       const row = (b, act) => `<li class="card flex flex-col gap-3 p-5 sm:flex-row sm:items-center ${COL[b.status]}" data-booking-row="${b.status}"><div class="flex-1">
         <p class="font-display text-lg font-bold">${t(`kinds.${b.kind}.name`)}${b.packSize ? " · " + t("admin.pack", { n: b.packSize }) : ""}</p><p class="font-semibold">${fDay(b.startsAt)} · ${fTime(b.startsAt)}</p>
         <p class="mt-1 text-sm text-ink-soft"><span class="font-bold">${t(`status.${b.status}`)}</span> · ${b.price} USD · ${paidLabel(b)}</p></div>
+        ${act && b.status === "confirmed" && !b.paid && !b.paidWithCredit && !b.packageId ? `<button type="button" data-pay="${b.id}" class="btn btn-primary !py-2 text-sm">${t("mine.pay")}</button>` : ""}
         ${act ? (Date.parse(b.startsAt) - now >= 864e5 ? `<button type="button" data-cancel="${b.id}" class="btn btn-light !py-2 text-sm">${t("mine.cancel")}</button>` : `<span class="max-w-56 text-xs text-ink-soft">${t("mine.tooLate")}</span>`) : ""}</li>`;
       const cEl = document.querySelector("[data-credits]"); if (cEl) cEl.textContent = t("mine.creditsText", { n: credits() });
+      // Offene Pakete (mindestens eine Stunde bestätigt, nicht bezahlt) – Zahlung in der Vorschau nur simuliert
+      const packs = [...new Map(all.filter((b) => b.packageId && !b.paid).map((b) => [b.packageId, b])).values()].filter((b) => all.some((x) => x.packageId === b.packageId && x.status === "confirmed"));
+      let pk = mine.querySelector("[data-open-packs]");
+      if (!pk) { pk = document.createElement("div"); pk.dataset.openPacks = ""; pk.className = "grid gap-3"; mine.querySelector("[data-mine-msg]").before(pk); }
+      pk.innerHTML = packs.map((b) => `<div class="card flex flex-wrap items-center justify-between gap-3 bg-coral-soft p-5"><p class="font-display text-lg font-bold">${t("mine.packOpen")} · ${t("admin.pack", { n: b.packSize || 5 })}</p><button type="button" data-pay-pack="${b.packageId}" class="btn btn-primary !py-2 text-sm">${t("mine.payPack", { price: Math.round(b.price * (b.packSize || 5) * 100) / 100 })}</button></div>`).join("");
       mine.querySelector("[data-mine-msg]").innerHTML = msg ? `<p class="rounded-xl border border-ink/10 bg-paper p-3 font-semibold">${msg}</p>` : "";
       mine.querySelector("[data-mine-up]").innerHTML = up.length ? `<ul class="mt-4 grid gap-3">${up.map((b) => row(b, true)).join("")}</ul>` : `<p class="mt-3 text-ink-soft">${t("mine.none")}</p>`;
       mine.querySelector("[data-mine-past]").innerHTML = past.length ? `<h2 class="font-display text-2xl font-bold">${t("mine.past")}</h2><ul class="mt-4 grid gap-3">${past.map((b) => row(b, false)).join("")}</ul>` : "";
+      mine.querySelectorAll("[data-pay]").forEach((btn) => (btn.onclick = () => { save(load().map((b) => (b.id === btn.dataset.pay ? { ...b, paid: true } : b))); draw(t("mine.payPreview")); }));
+      mine.querySelectorAll("[data-pay-pack]").forEach((btn) => (btn.onclick = () => { save(load().map((b) => (b.packageId === btn.dataset.payPack ? { ...b, paid: true } : b))); draw(t("mine.payPreview")); }));
       mine.querySelectorAll("[data-cancel]").forEach((btn) => (btn.onclick = () => {
         if (btn.dataset.ask) {
           const hit = load().find((b) => b.id === btn.dataset.cancel);
