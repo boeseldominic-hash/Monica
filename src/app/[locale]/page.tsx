@@ -367,7 +367,7 @@ function PriceCard({
     <Reveal>
       <div className={`relative flex h-full flex-col rounded-[1.6rem] p-6 ${color} ${highlight ? "lg:-translate-y-3" : "shadow-[var(--shadow-pop)]"}`}>
         {badge && (
-          <span className="absolute right-5 top-5 rounded-full bg-sun px-3 py-1 text-xs font-bold text-ink">{badge}</span>
+          <span className="mb-3 self-start rounded-full bg-sun px-3 py-1 text-xs font-bold text-ink">{badge}</span>
         )}
         <h3 className="font-display text-lg font-bold">{title}</h3>
         <p className="mt-4 font-display text-5xl font-bold">
