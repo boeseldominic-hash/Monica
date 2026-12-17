@@ -33,7 +33,7 @@ export function ProgressStats({ entries, totals }: { entries: StatEntry[] | null
   if (!s.answered)
     return (
       <div className="card flex flex-col items-center gap-6 bg-paper p-8 text-center sm:flex-row sm:text-left" data-stats-empty>
-        <PixelSchnauzer size={130} mood="idle" />
+        <PixelSchnauzer size={130} mood="idle" pose="sit" prop="cap" />
         <div>
           <p className="text-lg font-semibold">{t("empty")}</p>
           <Link href="/lernen" className="btn btn-primary mt-5">{t("start")}</Link>
@@ -114,7 +114,7 @@ export function ProgressStats({ entries, totals }: { entries: StatEntry[] | null
       </div>
 
       <section className="card flex flex-col items-center gap-5 bg-sun-soft p-6 sm:flex-row" data-stats-tip>
-        <PixelSchnauzer size={110} mood={s.weakest ? "idle" : "happy"} />
+        <PixelSchnauzer size={110} pose="sit" mood={s.weakest ? "idle" : "happy"} />
         <div>
           <p className="font-display text-xl font-bold">{t("tip.title")}</p>
           <p className="mt-1">{s.weakest ? t(`tip.${s.weakest}`) : t("tip.good")}</p>

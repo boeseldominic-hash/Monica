@@ -50,7 +50,7 @@ export default async function GrammarTopicPage({ params }: { params: Promise<{ l
 
           {topic.what && (
             <section className="mt-10 flex flex-col items-start gap-4 sm:flex-row sm:items-end">
-              <PixelSchnauzer size={130} className="shrink-0" />
+              <PixelSchnauzer size={130} pose="sit" prop="glasses" className="shrink-0" />
               <div className="card relative flex-1 p-6 sm:mb-6">
                 <span aria-hidden className="absolute -top-3 left-10 h-5 w-5 rotate-45 border-t-2 border-l border-ink/10 bg-paper sm:top-auto sm:-bottom-3 sm:-left-3 sm:rotate-[-45deg]" />
                 <p className="font-pixel text-sm text-ink-soft">{t("millyHello")}</p>
@@ -145,7 +145,7 @@ export default async function GrammarTopicPage({ params }: { params: Promise<{ l
           )}
 
           <section className="mt-10 flex flex-col items-center gap-6 rounded-3xl border border-ink/10 bg-mint-soft p-6 sm:flex-row sm:p-8">
-            <PixelSchnauzer size={110} />
+            <PixelSchnauzer size={110} pose="sit" />
             <div className="flex-1">
               <h2 className="font-display text-xl font-bold">{t("tip")}</h2>
               <p className="mt-2 text-lg">{topic.tip[l]}</p>

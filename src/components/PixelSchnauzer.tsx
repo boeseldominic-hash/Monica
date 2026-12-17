@@ -6,13 +6,13 @@ import { useEffect, useState } from "react";
  * Milly, Monicas Schnauzerdame, als flache Illustration im Memphis-Stil.
  * (Der Komponentenname bleibt aus Kompatibilität PixelSchnauzer.)
  */
-import { MillyPaths, type DogMood } from "./MillyPaths";
-export type { DogMood };
+import { MillyPaths, type DogMood, type DogPose, type DogProp } from "./MillyPaths";
+export type { DogMood, DogPose, DogProp };
 
-export function MillyArt({ mood = "idle" }: { mood?: DogMood }) {
+export function MillyArt({ mood = "idle", pose = "stand", prop = "none" }: { mood?: DogMood; pose?: DogPose; prop?: DogProp }) {
   return (
     <svg viewBox="0 0 224 180" className={`block h-auto w-full ${mood === "happy" ? "dog-happy" : ""}`} aria-hidden>
-      <MillyPaths mood={mood} />
+      <MillyPaths mood={mood} pose={pose} prop={prop} />
     </svg>
   );
 }
@@ -24,7 +24,11 @@ export function PixelSchnauzer({
   bubbleSide = "right",
   className = "",
   label = "Milly",
+  pose = "stand",
+  prop = "none",
 }: {
+  pose?: DogPose;
+  prop?: DogProp;
   size?: number;
   mood?: DogMood;
   bubbles?: string[];
@@ -63,10 +67,10 @@ export function PixelSchnauzer({
         </div>
       )}
       <button type="button" onClick={pet} aria-label={label} className="block w-full cursor-pointer rounded-xl">
-        <MillyArt mood={current} />
+        <MillyArt mood={current} pose={current === "happy" && pose === "sit" ? "beg" : pose} prop={prop} />
       </button>
       {current === "sleep" && (
-        <span aria-hidden className="absolute -top-3 right-2 animate-float font-display text-lg font-bold text-ink-soft">z<span className="text-sm">z</span></span>
+        <span aria-hidden className="absolute right-0 top-[30%] animate-float font-display text-lg font-bold text-ink-soft">z<span className="text-sm">z</span></span>
       )}
     </div>
   );

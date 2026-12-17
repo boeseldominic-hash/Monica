@@ -176,7 +176,7 @@ export function ExerciseRound({ level }: { level: Track }) {
             )}
           </div>
           <div className="hidden justify-center md:flex">
-            <PixelSchnauzer size={170} mood={lastCorrect ? "happy" : "idle"} />
+            <PixelSchnauzer size={170} pose="sit" mood={lastCorrect ? "happy" : "idle"} />
           </div>
         </div>
       )}
@@ -203,7 +203,7 @@ export function ExerciseRound({ level }: { level: Track }) {
 function Centered({ mood, children }: { mood: "idle" | "happy" | "sleep"; children: React.ReactNode }) {
   return (
     <div className="card flex flex-col items-center gap-4 p-10 text-center">
-      <PixelSchnauzer size={150} mood={mood} />
+      <PixelSchnauzer size={150} pose="sit" mood={mood} />
       <div>{children}</div>
     </div>
   );

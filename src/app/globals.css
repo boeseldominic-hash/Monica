@@ -71,8 +71,30 @@
 .dog-tongue { animation: pant 0.5s ease-in-out infinite; }
 .dog-body { transform-box: fill-box; transform-origin: bottom; animation: breathe 2.6s ease-in-out infinite; }
 .dog-happy { animation: hop 0.7s ease-out 2; }
+.milly-head { transform-box: view-box; transform-origin: 156px 64px; animation: m-tilt 7s ease-in-out infinite; }
+.milly-ear { transform-box: fill-box; transform-origin: 70% 90%; animation: m-ear 5s ease-in-out infinite; }
+.milly-breathe { transform-box: fill-box; transform-origin: 50% 100%; animation: breathe 2.8s ease-in-out infinite; }
+.milly-breathe-slow { transform-box: fill-box; transform-origin: 50% 100%; animation: breathe 4.2s ease-in-out infinite; }
+.milly-bounce { animation: m-bounce 1.6s ease-in-out infinite; }
+.milly-paws { transform-box: fill-box; transform-origin: 0% 50%; animation: m-paws 1.6s ease-in-out infinite; }
+.milly-tassel { transform-box: fill-box; transform-origin: 0% 0%; animation: m-ear 3s ease-in-out infinite; }
+@keyframes m-tilt { 0%, 30%, 100% { transform: rotate(0deg); } 40%, 58% { transform: rotate(-7deg); } 68% { transform: rotate(3deg); } }
+@keyframes m-ear { 0%, 86%, 100% { transform: rotate(0deg); } 90% { transform: rotate(-14deg); } 94% { transform: rotate(6deg); } }
+@keyframes m-bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+@keyframes m-paws { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-12deg); } }
 .milly-tail { transform-box: fill-box; transform-origin: 80% 95%; animation: wag2 0.9s ease-in-out infinite; }
-.dog-happy .milly-tail { animation-duration: 0.25s; }
+.dog-happy .milly-head { transform-box: view-box; transform-origin: 156px 64px; animation: m-tilt 7s ease-in-out infinite; }
+.milly-ear { transform-box: fill-box; transform-origin: 70% 90%; animation: m-ear 5s ease-in-out infinite; }
+.milly-breathe { transform-box: fill-box; transform-origin: 50% 100%; animation: breathe 2.8s ease-in-out infinite; }
+.milly-breathe-slow { transform-box: fill-box; transform-origin: 50% 100%; animation: breathe 4.2s ease-in-out infinite; }
+.milly-bounce { animation: m-bounce 1.6s ease-in-out infinite; }
+.milly-paws { transform-box: fill-box; transform-origin: 0% 50%; animation: m-paws 1.6s ease-in-out infinite; }
+.milly-tassel { transform-box: fill-box; transform-origin: 0% 0%; animation: m-ear 3s ease-in-out infinite; }
+@keyframes m-tilt { 0%, 30%, 100% { transform: rotate(0deg); } 40%, 58% { transform: rotate(-7deg); } 68% { transform: rotate(3deg); } }
+@keyframes m-ear { 0%, 86%, 100% { transform: rotate(0deg); } 90% { transform: rotate(-14deg); } 94% { transform: rotate(6deg); } }
+@keyframes m-bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+@keyframes m-paws { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-12deg); } }
+.milly-tail { animation-duration: 0.25s; }
 @keyframes wag2 { 0%,100% { transform: rotate(-10deg); } 50% { transform: rotate(14deg); } }
 .dog-happy .dog-tail { animation-duration: 0.2s; }
 

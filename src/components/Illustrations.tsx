@@ -28,7 +28,7 @@ export function CalendarPlan({ className = "" }: P) {
       <circle cx="196" cy="60" r="26" fill="#ffffff"/>
       <circle cx="196" cy="60" r="26" fill="none" stroke="#1c1b3a" strokeWidth="4"/>
       <path d="M196 44 L196 60 L208 66" stroke="#1c1b3a" strokeWidth="4" fill="none" strokeLinecap="round"/>
-      <MillyAt x={168} y={128} w={132} mood="happy" />
+      <MillyAt x={176} y={120} w={124} pose="sit" />
     </svg>
   );
 }
@@ -55,7 +55,7 @@ export function LaptopLearner({ className = "" }: P) {
         <path d="M0 -14 L4 -4 L15 -4 L6 3 L9 14 L0 7 L-9 14 L-6 3 L-15 -4 L-4 -4 Z" fill="#ffd25e" />
       </g>
       </g>
-      <MillyAt x={-4} y={130} w={132} />
+      <MillyAt x={-4} y={126} w={130} pose="sit" prop="glasses" />
     </svg>
   );
 }
@@ -82,7 +82,7 @@ export function VideoCall({ className = "" }: P) {
         <path d="M244 30 L252 42 L236 31 Z" fill={INK} />
         <text x="225" y="22" textAnchor="middle" fontSize="14" fontWeight="700" fill="#fff">Hallo!</text>
       </g>
-      <MillyAt x={170} y={118} w={134} mood="happy" />
+      <MillyAt x={176} y={114} w={130} mood="happy" pose="beg" prop="headphones" />
     </svg>
   );
 }

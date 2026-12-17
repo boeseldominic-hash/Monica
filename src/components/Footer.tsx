@@ -12,7 +12,7 @@ export async function Footer() {
   return (
     <footer className="relative mt-10 border-t border-ink/10 bg-ink text-cream">
       <div className="absolute -top-[76px] right-8 sm:right-16">
-        <PixelSchnauzer size={110} mood="sleep" />
+        <PixelSchnauzer size={150} mood="sleep" />
       </div>
       <div className="mx-auto grid max-w-6xl gap-8 px-5 py-12 sm:grid-cols-[1.4fr_1fr]">
         <div>

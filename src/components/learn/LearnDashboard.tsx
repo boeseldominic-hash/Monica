@@ -43,7 +43,7 @@ export function LearnDashboard({ stats, preview }: { stats: Stats | null; previe
         <p className="rounded-2xl border-2 border-dashed border-ink/40 bg-paper/70 px-4 py-3 text-sm text-ink-soft">{t("previewNote")}</p>
       )}
       <div className="card flex flex-col items-center gap-6 bg-ink p-7 text-cream sm:flex-row">
-        <PixelSchnauzer size={120} mood="happy" />
+        <PixelSchnauzer size={120} pose="beg" />
         <div className="grid flex-1 grid-cols-3 gap-4 text-center sm:text-left">
           <Stat label={t("points")} value={s.points} big k="points" />
           <Stat label={t("answered")} value={s.answered} k="answered" />

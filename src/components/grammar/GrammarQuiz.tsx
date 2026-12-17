@@ -60,7 +60,7 @@ export function GrammarQuiz({
         hidden={!done}
         className="flex flex-wrap items-center gap-4 rounded-3xl border border-ink/10 bg-sun-soft p-5"
       >
-        <PixelSchnauzer size={80} mood={done && right === items.length ? "happy" : "idle"} />
+        <PixelSchnauzer size={80} pose="sit" prop="glasses" mood={done && right === items.length ? "happy" : "idle"} />
         <p className="flex-1 font-display text-xl font-bold" data-score>
           {right === items.length ? labels.perfect : labels.score.replace("{n}", String(right)).replace("{total}", String(items.length))}
         </p>

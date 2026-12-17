@@ -287,7 +287,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                         {t("pricing.yearly", { price: pricing.portalYearly })} · {t("pricing.included")}
                       </p>
                     </div>
-                    <PixelSchnauzer size={96} />
+                    <PixelSchnauzer size={104} pose="sit" prop="cap" />
                   </div>
                   <p className="font-display text-5xl font-bold text-sun">
                     {pricing.portalMonthly}

@@ -88,7 +88,7 @@ export default async function GoetheLevelPage({ params }: { params: Promise<{ lo
             </article>
           ))}
         </div>
-        <div className="mt-8 flex justify-center"><PixelSchnauzer size={110} bubbles={["Viel Erfolg!", "¡Mucho éxito!"]} /></div>
+        <div className="mt-8 flex justify-center"><PixelSchnauzer size={110} pose="sit" prop="cap" bubbles={["Viel Erfolg!", "¡Mucho éxito!"]} /></div>
       </section>
     </AreaShell>
   );

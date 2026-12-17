@@ -24,7 +24,7 @@ export default async function GrammarIndex({ params }: { params: Promise<{ local
               <h1 className="font-display text-4xl font-semibold break-words sm:text-6xl">{t("title")}</h1>
               <p className="mt-4 text-lg text-ink-soft">{t("subtitle")}</p>
             </div>
-            <PixelSchnauzer size={150} bubbles={["der · die · das", "Dativ?", "Partizip!"]} />
+            <PixelSchnauzer size={150} pose="sit" prop="glasses" bubbles={["der · die · das", "Dativ?", "Partizip!"]} />
           </div>
           <GrammarBrowser
             topics={grammarTopics.map((g) => ({ slug: g.slug, level: g.level, cat: g.category ?? "satz", title: g.title[l], summary: g.summary[l] }))}
