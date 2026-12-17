@@ -9,13 +9,13 @@ const L = "#eef0f5"; // Bart, Beine
 const F = "#cfd3df"; // ferne Beine
 const INK = "#1c1b3a";
 
-function Head({ mood, prop, dx = 0, dy = 0, lying = false }: { mood: DogMood; prop: DogProp; dx?: number; dy?: number; lying?: boolean }) {
+function Head({ mood, prop, dx = 0, dy = 0, lying = false, still = false, bigCap = false }: { mood: DogMood; prop: DogProp; dx?: number; dy?: number; lying?: boolean; still?: boolean; bigCap?: boolean }) {
   const beard = lying
     ? "M182 48 C192 48 206 50 216 52 C218 60 214 70 208 76 L206 80 L201 76 L197 82 L193 77 L188 82 L185 76 L179 80 L178 74 C172 70 172 54 182 48 Z"
     : "M182 48 C192 48 206 50 216 52 C218 60 214 70 208 76 L206 84 L201 78 L197 88 L193 79 L188 87 L185 78 L179 83 L178 74 C172 70 172 54 182 48 Z";
   return (
     <g transform={dx || dy ? `translate(${dx} ${dy})` : undefined}>
-      <g className={lying ? "" : "milly-head"}>
+      <g className={lying || still ? "" : "milly-head"}>
         <path d="M142 38 C142 20 154 10 170 10 C184 10 192 18 194 28 L210 32 C217 34 218 48 212 52 L196 56 C192 66 182 70 170 70 C154 70 142 56 142 38 Z" fill={G} />
         <path className="milly-ear" d="M148 18 C146 8 154 2 162 4 C170 6 172 16 168 26 L160 34 C154 30 150 26 148 18 Z" fill={D} />
         <path d={beard} fill={L} />
@@ -39,12 +39,12 @@ function Head({ mood, prop, dx = 0, dy = 0, lying = false }: { mood: DogMood; pr
           </g>
         )}
         {prop === "cap" && (
-          <g>
+          <g transform={bigCap ? "translate(170 6) scale(1.4) translate(-172 -14)" : undefined}>
             <path d="M146 12 L172 2 L198 12 L172 22 Z" fill={INK} />
             <path d="M156 15 L156 24 C164 30 182 30 188 24 L188 15 L172 21 Z" fill={INK} />
             <g className="milly-tassel">
-              <path d="M172 12 L196 16 L196 30" stroke="#ffd25e" strokeWidth="2" fill="none" />
-              <circle cx="196" cy="31" r="3" fill="#ffd25e" />
+              <path d="M172 12 L196 16 L196 30" stroke={bigCap ? "#e2604a" : "#ffd25e"} strokeWidth="2" fill="none" />
+              <circle cx="196" cy="31" r="3" fill={bigCap ? "#e2604a" : "#ffd25e"} />
             </g>
           </g>
         )}
@@ -147,6 +147,16 @@ export function MillyAt({ x, y, w, mood = "idle", pose = "stand", prop = "none",
       <g transform={flip ? "translate(224 0) scale(-1 1)" : undefined}>
         <MillyPaths mood={mood} pose={pose} prop={prop} />
       </g>
+    </svg>
+  );
+}
+
+/** Logo: Millys Kopf mit schwarzem Doktorhut, ohne Animation. */
+export function MillyLogoMark({ className = "" }: { className?: string }) {
+  return (
+    <svg viewBox="136 -14 88 98" className={className} aria-hidden="true">
+      <Head mood="idle" prop="cap" still bigCap />
+      <path d="M150 64 C156 74 166 80 178 82 L180 74 C170 72 162 68 156 60 Z" fill="#f6a08c" />
     </svg>
   );
 }
