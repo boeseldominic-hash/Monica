@@ -65,6 +65,38 @@
     render();
   }
 
+  // Meine Vokabeln (wie src/lib/exercises/vocab.ts + VocabList.tsx)
+  const voc = document.querySelector("[data-vocab]");
+  if (voc) {
+    const GROUPS = [...LEVELS, "MED", "TECH", "JUR"];
+    const COLORS = { A1: "bg-mint-soft", A2: "bg-sky-soft", B1: "bg-coral-soft", B2: "bg-sun-soft", C1: "bg-mint-soft", C2: "bg-sky-soft", MED: "bg-coral-soft", TECH: "bg-sky-soft", JUR: "bg-sun-soft" };
+    const gname = (g) => L.t.vocabGroups?.[g] ?? g;
+    const seen = new Map();
+    load().archive.forEach(({ ex }) => {
+      if (ex.kind !== "match" || !ex.right) return;
+      ex.answer.split(" / ").forEach((w, i) => { const tr = ex.right[i]; const k = w.trim().toLowerCase();
+        if (w && tr && !seen.has(k)) seen.set(k, { de: w.trim(), tr, group: ex.level.startsWith("G-") ? ex.level.slice(2) : ex.level }); });
+    });
+    const bare = (x) => x.replace(/^(der|die|das)\s+/i, "").toLowerCase();
+    const vocab = [...seen.values()].sort((a, b) => GROUPS.indexOf(a.group) - GROUPS.indexOf(b.group) || bare(a.de).localeCompare(bare(b.de), "de"));
+    let filter = "all", q = "";
+    const groups = GROUPS.filter((g) => vocab.some((v) => v.group === g));
+    const draw = () => {
+      const n = q.trim().toLowerCase();
+      const shown = vocab.filter((v) => (filter === "all" || v.group === filter) && (!n || v.de.toLowerCase().includes(n) || v.tr.toLowerCase().includes(n)));
+      voc.querySelector("[data-vocab-body]").innerHTML = !vocab.length ? `<p class="card mt-6 p-8 text-lg">${esc(t("vocabEmpty"))}</p>` :
+        GROUPS.map((g) => { const ws = shown.filter((v) => v.group === g); if (!ws.length) return "";
+          return `<section class="mt-8"><h2 class="flex items-baseline gap-3 font-display text-2xl font-semibold">${esc(gname(g))}<span class="text-sm font-bold text-ink-soft">${esc(t("vocabCount", { n: ws.length }))}</span></h2>
+          <ul class="mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">${ws.map((v) => `<li class="flex items-baseline justify-between gap-3 rounded-2xl px-4 py-3 ${COLORS[g]}"><span class="font-display text-lg font-semibold">${esc(v.de)}</span><span class="text-right text-sm text-ink-soft">${esc(v.tr)}</span></li>`).join("")}</ul></section>`; }).join("");
+      voc.querySelectorAll("[data-vf]").forEach((b) => { const on = b.dataset.vf === filter; b.classList.toggle("bg-ink", on); b.classList.toggle("text-cream", on); b.classList.toggle("bg-paper", !on); });
+    };
+    voc.innerHTML = `<div class="flex flex-wrap items-center gap-2">${["all", ...groups].map((g) => `<button data-vf="${g}" class="rounded-full border border-ink/10 px-4 py-1 font-display font-bold bg-paper">${esc(g === "all" ? t("allLevels") : gname(g))}</button>`).join("")}
+      <input data-vq placeholder="${esc(t("vocabSearch"))}" class="ml-auto w-full rounded-full border border-ink/10 bg-paper px-4 py-1.5 sm:w-64"></div><div data-vocab-body></div>`;
+    voc.querySelectorAll("[data-vf]").forEach((b) => b.addEventListener("click", () => { filter = b.dataset.vf; draw(); }));
+    voc.querySelector("[data-vq]").addEventListener("input", (e) => { q = e.target.value; draw(); });
+    draw();
+  }
+
   // Übungsrunde
   const root = document.querySelector("[data-round]");
   if (!root || !L.rounds) return;

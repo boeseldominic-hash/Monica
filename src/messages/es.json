@@ -440,6 +440,16 @@
       "transcript": "Texto del audio",
       "noVoice": "Tu navegador no puede leer en voz alta. Verás el texto después de responder.",
       "plays": "Escuchado {n}×"
+    },
+    "vocabTitle": "Mi vocabulario",
+    "vocabText": "Todas las palabras de tus ejercicios de relacionar, con traducción y ordenadas de A1 a C2.",
+    "vocabEmpty": "Todavía no hay palabras. Resuelve una ronda con un ejercicio de relacionar y aparecerán aquí.",
+    "vocabSearch": "Buscar palabra…",
+    "vocabCount": "{n} palabras",
+    "vocabGroups": {
+      "MED": "Medicina",
+      "TECH": "Técnica",
+      "JUR": "Derecho"
     }
   },
   "learnNav": {
@@ -447,6 +457,7 @@
     "grammar": "Gramática",
     "modules": "Módulos",
     "archive": "Archivo",
+    "vocab": "Mi vocabulario",
     "login": "Entrar",
     "label": "Plataforma",
     "bookings": "Mis citas",

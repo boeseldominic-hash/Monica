@@ -8,6 +8,7 @@ const TABS = [
   { key: "grammar", href: "/grammatik", match: (p: string) => p.startsWith("/grammatik") },
   { key: "modules", href: "/lernen/module", match: (p: string) => p.startsWith("/lernen/module") },
   { key: "archive", href: "/lernen/archiv", match: (p: string) => p.startsWith("/lernen/archiv") },
+  { key: "vocab", href: "/lernen/vokabeln", match: (p: string) => p.startsWith("/lernen/vokabeln") },
   { key: "progress", href: "/lernen/statistik", match: (p: string) => p.startsWith("/lernen/statistik") },
 ] as const;
 

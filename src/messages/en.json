@@ -440,6 +440,16 @@
       "transcript": "Transcript",
       "noVoice": "Your browser can't read aloud. You'll see the text after answering.",
       "plays": "Played {n}×"
+    },
+    "vocabTitle": "My vocabulary",
+    "vocabText": "Every word from your matching exercises, with translation, sorted from A1 to C2.",
+    "vocabEmpty": "No words yet. Finish a round with a matching exercise and they'll show up here.",
+    "vocabSearch": "Search word…",
+    "vocabCount": "{n} words",
+    "vocabGroups": {
+      "MED": "Medicine",
+      "TECH": "Engineering",
+      "JUR": "Law"
     }
   },
   "learnNav": {
@@ -447,6 +457,7 @@
     "grammar": "Grammar",
     "modules": "Modules",
     "archive": "Archive",
+    "vocab": "My vocabulary",
     "login": "Log in",
     "label": "Platform",
     "bookings": "My bookings",

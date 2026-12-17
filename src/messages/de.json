@@ -440,6 +440,16 @@
       "transcript": "Hörtext",
       "noVoice": "Dein Browser kann nicht vorlesen. Den Text siehst du nach der Antwort.",
       "plays": "{n}× gehört"
+    },
+    "vocabTitle": "Meine Vokabeln",
+    "vocabText": "Alle Wörter aus deinen Zuordnen-Übungen, mit Übersetzung und sortiert von A1 bis C2.",
+    "vocabEmpty": "Noch keine Wörter. Löse eine Runde mit einer Zuordnen-Übung, dann erscheinen sie hier.",
+    "vocabSearch": "Wort suchen …",
+    "vocabCount": "{n} Wörter",
+    "vocabGroups": {
+      "MED": "Medizin",
+      "TECH": "Technik",
+      "JUR": "Recht"
     }
   },
   "learnNav": {
@@ -447,6 +457,7 @@
     "grammar": "Grammatik",
     "modules": "Module",
     "archive": "Archiv",
+    "vocab": "Meine Vokabeln",
     "login": "Anmelden",
     "label": "Lernplattform",
     "bookings": "Meine Termine",
