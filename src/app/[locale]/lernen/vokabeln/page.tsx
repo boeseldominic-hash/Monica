@@ -5,6 +5,8 @@ import { VocabList } from "@/components/learn/VocabList";
 import { checkAccess } from "@/lib/auth";
 import { createClient } from "@/lib/supabase/server";
 import { localize, poolItem } from "@/lib/exercises/pool";
+import type { SrsCard } from "@/lib/exercises/srs";
+import { loadSrsCards } from "@/lib/learn-server";
 
 export const dynamic = "force-dynamic";
 
@@ -17,7 +19,9 @@ export default async function VocabPage({ params }: { params: Promise<{ locale: 
   const { access, viewer } = await checkAccess("portal");
 
   let items: ArchiveItem[] | null = null;
+  let srs: Record<string, SrsCard> | null = null;
   if (access === "ok" && viewer) {
+    srs = await loadSrsCards(viewer.id);
     const supabase = await createClient();
     // Zuordnen-Übungen haben die ID m-<NIVEAU>-…; nur die brauchen wir
     const { data } = await supabase
@@ -38,7 +42,7 @@ export default async function VocabPage({ params }: { params: Promise<{ locale: 
 
   return (
     <AreaShell title={t("vocabTitle")} subtitle={t("vocabText")} access={access} allowPreview learnNav>
-      <VocabList items={items} />
+      <VocabList items={items} srs={srs} />
     </AreaShell>
   );
 }

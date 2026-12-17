@@ -448,7 +448,7 @@
       "plays": "Played {n}×"
     },
     "vocabTitle": "My vocabulary",
-    "vocabText": "Every word from your matching exercises, with translation, sorted from A1 to C2.",
+    "vocabText": "Every word from your matching exercises, plus a trainer that quizzes you at just the right intervals.",
     "vocabEmpty": "No words yet. Finish a round with a matching exercise and they'll show up here.",
     "vocabSearch": "Search word…",
     "vocabCount": "{n} words",
@@ -969,5 +969,119 @@
     },
     "cta": "Subscribe",
     "secure": "Secure payment with Stripe. Cancel anytime at the end of the period."
+  },
+  "trainer": {
+    "tabList": "List",
+    "tabTrain": "Practice",
+    "source": "Words:",
+    "mine": "My words",
+    "level": "{level} vocabulary",
+    "due": "{n} due",
+    "fresh": "{n} new",
+    "known": "{n} learned",
+    "intro": "Milly quizzes you: you see the translation and type the German word. Words you know come back in a few days, words you don't come back right away. That's how they stick.",
+    "noWords": "No words here yet. Pick a vocabulary set above or solve matching exercises.",
+    "nothing": "You're done for today.",
+    "nextDate": "Next review: {date}.",
+    "start": "Let's go ({n} words)",
+    "progress": "{i} of {n}",
+    "prompt": "What's this in German?",
+    "placeholder": "German word, nouns with article",
+    "check": "Check",
+    "dontKnow": "I don't know",
+    "next": "Next",
+    "listen": "Listen",
+    "right": "Correct!",
+    "notQuite": "Not quite",
+    "exact": "Exactly: {word}",
+    "close": "Almost, that counts: {word}",
+    "article": "Watch the article: {word}",
+    "wrong": "The answer is: {word}",
+    "again": "This word comes back later in this round.",
+    "box": "Level {n} of {max}",
+    "doneTitle": "Done!",
+    "doneText": "You knew {right} of {total} words on the first try. Milly will let you know when they're due again.",
+    "more": "Practice more words",
+    "overview": "Back to overview"
+  },
+  "streak": {
+    "title": "Streak",
+    "days": "{n, plural, one {# day} other {# days}} in a row",
+    "today": "You've already practiced today. Milly is proud of you! Come back tomorrow.",
+    "keep": "Do a round or a few words today to keep your streak going.",
+    "start": "Solve a round or review some words today to start your streak.",
+    "best": "Best: {n, plural, one {# day} other {# days}}",
+    "badges": "My badges"
+  },
+  "badges": {
+    "title": "Badges",
+    "text": "Milly hands out badges when you keep at it. {done} of {total} collected.",
+    "done": "Earned",
+    "items": {
+      "first": {
+        "name": "First steps",
+        "text": "Solve your first exercise."
+      },
+      "streak3": {
+        "name": "Three in a row",
+        "text": "Practice 3 days in a row."
+      },
+      "streak7": {
+        "name": "One week",
+        "text": "Practice 7 days in a row."
+      },
+      "streak14": {
+        "name": "Two weeks",
+        "text": "Practice 14 days in a row."
+      },
+      "streak30": {
+        "name": "One month",
+        "text": "Practice 30 days in a row."
+      },
+      "answered100": {
+        "name": "100 exercises",
+        "text": "Solve 100 exercises."
+      },
+      "answered500": {
+        "name": "500 exercises",
+        "text": "Solve 500 exercises."
+      },
+      "answered1000": {
+        "name": "1000 exercises",
+        "text": "Solve 1000 exercises."
+      },
+      "words25": {
+        "name": "25 words",
+        "text": "Get 25 words to level 4 in the trainer."
+      },
+      "words100": {
+        "name": "100 words",
+        "text": "Get 100 words to level 4 in the trainer."
+      },
+      "words250": {
+        "name": "250 words",
+        "text": "Get 250 words to level 4 in the trainer."
+      },
+      "points1000": {
+        "name": "1000 points",
+        "text": "Collect 1000 points."
+      },
+      "listener": {
+        "name": "Good ears",
+        "text": "Solve 25 listening or dictation exercises."
+      },
+      "reader": {
+        "name": "Bookworm",
+        "text": "Answer 25 reading questions."
+      },
+      "detective": {
+        "name": "Sharp nose",
+        "text": "Find 25 mistakes in sentences."
+      },
+      "allkinds": {
+        "name": "Tried it all",
+        "text": "Try all 8 exercise types."
+      }
+    }
   }
 }

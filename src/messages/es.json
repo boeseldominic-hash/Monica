@@ -448,7 +448,7 @@
       "plays": "Escuchado {n}×"
     },
     "vocabTitle": "Mi vocabulario",
-    "vocabText": "Todas las palabras de tus ejercicios de relacionar, con traducción y ordenadas de A1 a C2.",
+    "vocabText": "Todas las palabras de tus ejercicios de relacionar y un entrenador que te pregunta en el momento justo.",
     "vocabEmpty": "Todavía no hay palabras. Resuelve una ronda con un ejercicio de relacionar y aparecerán aquí.",
     "vocabSearch": "Buscar palabra…",
     "vocabCount": "{n} palabras",
@@ -969,5 +969,119 @@
     },
     "cta": "Suscribirme",
     "secure": "Pago seguro con Stripe. Cancela cuando quieras al final del periodo."
+  },
+  "trainer": {
+    "tabList": "Lista",
+    "tabTrain": "Practicar",
+    "source": "Palabras:",
+    "mine": "Mis palabras",
+    "level": "Vocabulario {level}",
+    "due": "{n} pendientes",
+    "fresh": "{n} nuevas",
+    "known": "{n} aprendidas",
+    "intro": "Milly te pregunta: ves la traducción y escribes la palabra en alemán. Lo que sabes vuelve en unos días; lo que no sabes, enseguida otra vez. Así las palabras se quedan en la memoria.",
+    "noWords": "Aquí todavía no hay palabras. Elige arriba un vocabulario o resuelve ejercicios de relacionar.",
+    "nothing": "Por hoy ya repasaste todo.",
+    "nextDate": "Próximo repaso: {date}.",
+    "start": "¡Vamos! ({n} palabras)",
+    "progress": "{i} de {n}",
+    "prompt": "¿Cómo se dice en alemán?",
+    "placeholder": "Palabra en alemán, sustantivos con artículo",
+    "check": "Comprobar",
+    "dontKnow": "No lo sé",
+    "next": "Siguiente",
+    "listen": "Escuchar",
+    "right": "¡Correcto!",
+    "notQuite": "Todavía no",
+    "exact": "Exacto: {word}",
+    "close": "Casi, cuenta como correcto: {word}",
+    "article": "Fíjate en el artículo: {word}",
+    "wrong": "Lo correcto es: {word}",
+    "again": "La palabra vuelve a salir en esta ronda.",
+    "box": "Nivel {n} de {max}",
+    "doneTitle": "¡Listo!",
+    "doneText": "Sabías {right} de {total} palabras al primer intento. Milly te avisa cuando toque repasarlas.",
+    "more": "Practicar más palabras",
+    "overview": "Volver al resumen"
+  },
+  "streak": {
+    "title": "Racha",
+    "days": "{n, plural, one {# día} other {# días}} seguidos",
+    "today": "Hoy ya practicaste. ¡Milly está orgullosa de ti! Vuelve mañana.",
+    "keep": "Practica hoy una ronda o unas palabras para que tu racha siga.",
+    "start": "Resuelve hoy una ronda o repasa vocabulario y empieza tu racha.",
+    "best": "Récord: {n, plural, one {# día} other {# días}}",
+    "badges": "Mis insignias"
+  },
+  "badges": {
+    "title": "Insignias",
+    "text": "Milly te da insignias cuando eres constante. {done} de {total} conseguidas.",
+    "done": "Conseguida",
+    "items": {
+      "first": {
+        "name": "Primeros pasos",
+        "text": "Resuelve tu primer ejercicio."
+      },
+      "streak3": {
+        "name": "Tres seguidos",
+        "text": "Practica 3 días seguidos."
+      },
+      "streak7": {
+        "name": "Una semana",
+        "text": "Practica 7 días seguidos."
+      },
+      "streak14": {
+        "name": "Dos semanas",
+        "text": "Practica 14 días seguidos."
+      },
+      "streak30": {
+        "name": "Un mes",
+        "text": "Practica 30 días seguidos."
+      },
+      "answered100": {
+        "name": "100 ejercicios",
+        "text": "Resuelve 100 ejercicios."
+      },
+      "answered500": {
+        "name": "500 ejercicios",
+        "text": "Resuelve 500 ejercicios."
+      },
+      "answered1000": {
+        "name": "1000 ejercicios",
+        "text": "Resuelve 1000 ejercicios."
+      },
+      "words25": {
+        "name": "25 palabras",
+        "text": "Lleva 25 palabras al nivel 4 en el entrenador."
+      },
+      "words100": {
+        "name": "100 palabras",
+        "text": "Lleva 100 palabras al nivel 4 en el entrenador."
+      },
+      "words250": {
+        "name": "250 palabras",
+        "text": "Lleva 250 palabras al nivel 4 en el entrenador."
+      },
+      "points1000": {
+        "name": "1000 puntos",
+        "text": "Junta 1000 puntos."
+      },
+      "listener": {
+        "name": "Buen oído",
+        "text": "Resuelve 25 ejercicios de audio o dictado."
+      },
+      "reader": {
+        "name": "Ratón de biblioteca",
+        "text": "Responde 25 preguntas de lectura."
+      },
+      "detective": {
+        "name": "Buen olfato",
+        "text": "Encuentra 25 errores en frases."
+      },
+      "allkinds": {
+        "name": "Probé de todo",
+        "text": "Prueba los 8 tipos de ejercicio."
+      }
+    }
   }
 }

@@ -6,14 +6,19 @@ import { Link } from "@/i18n/navigation";
 import { PixelSchnauzer } from "@/components/PixelSchnauzer";
 import { loadProgress } from "@/lib/exercises/local";
 import { computeStats, type LearnStats, type StatEntry } from "@/lib/exercises/stats";
+import { activityDays, streakInfo } from "@/lib/exercises/streak";
+import { localStamps } from "./StreakCard";
+
+/** Serie zählt Übungen und Vokabel-Wiederholungen. */
+const withStreak = (s: LearnStats, stamps: string[]): LearnStats => ({ ...s, streak: streakInfo(activityDays(stamps)).current });
 
 const pct = (x: number | null) => (x === null ? "–" : `${Math.round(x * 100)} %`);
 
 /** Mein Fortschritt: Punkte, Serie, Aktivität, Niveaus und Übungsarten. */
-export function ProgressStats({ entries, totals }: { entries: StatEntry[] | null; totals: { points: number; answered: number; correct: number } | null }) {
+export function ProgressStats({ entries, totals, extraDays = [] }: { entries: StatEntry[] | null; totals: { points: number; answered: number; correct: number } | null; extraDays?: string[] }) {
   const t = useTranslations("stats");
   const locale = useLocale();
-  const [s, setS] = useState<LearnStats | null>(entries ? computeStats(entries, totals ?? undefined) : null);
+  const [s, setS] = useState<LearnStats | null>(entries ? withStreak(computeStats(entries, totals ?? undefined), [...entries.map((e) => e.at), ...extraDays]) : null);
 
   useEffect(() => {
     if (entries) return;
@@ -26,7 +31,7 @@ export function ProgressStats({ entries, totals }: { entries: StatEntry[] | null
       points: a.points,
       at: a.at,
     }));
-    setS(computeStats(list, { points: p.points, answered: p.answered, correct: p.correct }));
+    setS(withStreak(computeStats(list, { points: p.points, answered: p.answered, correct: p.correct }), localStamps()));
   }, [entries]);
 
   if (!s) return <div data-progress />;

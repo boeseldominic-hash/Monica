@@ -27,8 +27,12 @@
   const perDay = new Map();
   entries.forEach((e) => { const k = localDay(new Date(e.at)); perDay.set(k, (perDay.get(k) || 0) + 1); });
   const days = Array.from({ length: 14 }, (_, i) => ({ day: back(13 - i), count: perDay.get(back(13 - i)) || 0 }));
+  // Serie zählt auch Tage mit Vokabel-Wiederholung (dcm-srs-v1)
+  let srsDays = [];
+  try { srsDays = JSON.parse(localStorage.getItem("dcm-srs-v1") || "{}").days || []; } catch {}
+  const all = new Set([...perDay.keys(), ...srsDays]);
   let streak = 0;
-  for (let i = perDay.has(back(0)) ? 0 : 1; perDay.has(back(i)); i++) streak++;
+  for (let i = all.has(back(0)) ? 0 : 1; all.has(back(i)); i++) streak++;
   const active30 = Array.from({ length: 30 }, (_, i) => back(i)).filter((d) => perDay.has(d)).length;
   const group = (key) => {
     const m = new Map();

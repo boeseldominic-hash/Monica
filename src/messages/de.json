@@ -448,7 +448,7 @@
       "plays": "{n}× gehört"
     },
     "vocabTitle": "Meine Vokabeln",
-    "vocabText": "Alle Wörter aus deinen Zuordnen-Übungen, mit Übersetzung und sortiert von A1 bis C2.",
+    "vocabText": "Alle Wörter aus deinen Zuordnen-Übungen und ein Trainer, der dich im richtigen Abstand abfragt.",
     "vocabEmpty": "Noch keine Wörter. Löse eine Runde mit einer Zuordnen-Übung, dann erscheinen sie hier.",
     "vocabSearch": "Wort suchen …",
     "vocabCount": "{n} Wörter",
@@ -969,5 +969,119 @@
     },
     "cta": "Abo abschließen",
     "secure": "Sichere Zahlung über Stripe. Jederzeit zum Ende des Zeitraums kündbar."
+  },
+  "trainer": {
+    "tabList": "Liste",
+    "tabTrain": "Trainieren",
+    "source": "Wörter:",
+    "mine": "Meine Wörter",
+    "level": "Wortschatz {level}",
+    "due": "{n} fällig",
+    "fresh": "{n} neu",
+    "known": "{n} sitzen",
+    "intro": "Milly fragt dich ab: Du siehst die Übersetzung und tippst das deutsche Wort. Was du weißt, kommt erst in ein paar Tagen wieder, was du nicht weißt, gleich nochmal. So bleiben die Wörter im Kopf.",
+    "noWords": "Hier sind noch keine Wörter. Wähle oben einen Wortschatz oder löse Zuordnen-Übungen.",
+    "nothing": "Für heute ist alles wiederholt.",
+    "nextDate": "Nächste Wiederholung: {date}.",
+    "start": "Los geht's ({n} Wörter)",
+    "progress": "{i} von {n}",
+    "prompt": "Wie heißt das auf Deutsch?",
+    "placeholder": "Deutsches Wort, Nomen mit Artikel",
+    "check": "Prüfen",
+    "dontKnow": "Weiß ich nicht",
+    "next": "Weiter",
+    "listen": "Anhören",
+    "right": "Richtig!",
+    "notQuite": "Noch nicht ganz",
+    "exact": "Genau: {word}",
+    "close": "Fast richtig, das zählt: {word}",
+    "article": "Achte auf den Artikel: {word}",
+    "wrong": "Richtig ist: {word}",
+    "again": "Das Wort kommt in dieser Runde gleich nochmal.",
+    "box": "Stufe {n} von {max}",
+    "doneTitle": "Geschafft!",
+    "doneText": "{right} von {total} Wörtern auf Anhieb gewusst. Milly sagt Bescheid, wenn sie wieder dran sind.",
+    "more": "Weitere Wörter üben",
+    "overview": "Zur Übersicht"
+  },
+  "streak": {
+    "title": "Lernserie",
+    "days": "{n, plural, one {# Tag} other {# Tage}} am Stück",
+    "today": "Heute hast du schon geübt. Milly ist stolz auf dich! Komm morgen wieder.",
+    "keep": "Übe heute eine Runde oder ein paar Vokabeln, damit deine Serie weiterläuft.",
+    "start": "Löse heute eine Runde oder wiederhole Vokabeln und starte deine Serie.",
+    "best": "Rekord: {n, plural, one {# Tag} other {# Tage}}",
+    "badges": "Meine Abzeichen"
+  },
+  "badges": {
+    "title": "Abzeichen",
+    "text": "Milly verleiht dir Abzeichen, wenn du dranbleibst. {done} von {total} gesammelt.",
+    "done": "Geschafft",
+    "items": {
+      "first": {
+        "name": "Erste Schritte",
+        "text": "Löse deine erste Übung."
+      },
+      "streak3": {
+        "name": "Drei am Stück",
+        "text": "Übe 3 Tage hintereinander."
+      },
+      "streak7": {
+        "name": "Eine Woche dabei",
+        "text": "Übe 7 Tage hintereinander."
+      },
+      "streak14": {
+        "name": "Zwei Wochen dabei",
+        "text": "Übe 14 Tage hintereinander."
+      },
+      "streak30": {
+        "name": "Ein Monat dabei",
+        "text": "Übe 30 Tage hintereinander."
+      },
+      "answered100": {
+        "name": "100 Übungen",
+        "text": "Löse 100 Übungen."
+      },
+      "answered500": {
+        "name": "500 Übungen",
+        "text": "Löse 500 Übungen."
+      },
+      "answered1000": {
+        "name": "1000 Übungen",
+        "text": "Löse 1000 Übungen."
+      },
+      "words25": {
+        "name": "25 Wörter sitzen",
+        "text": "Bring 25 Wörter im Vokabeltrainer auf Stufe 4."
+      },
+      "words100": {
+        "name": "100 Wörter sitzen",
+        "text": "Bring 100 Wörter im Vokabeltrainer auf Stufe 4."
+      },
+      "words250": {
+        "name": "250 Wörter sitzen",
+        "text": "Bring 250 Wörter im Vokabeltrainer auf Stufe 4."
+      },
+      "points1000": {
+        "name": "1000 Punkte",
+        "text": "Sammle 1000 Punkte."
+      },
+      "listener": {
+        "name": "Gutes Gehör",
+        "text": "Löse 25 Hör- oder Diktatübungen."
+      },
+      "reader": {
+        "name": "Leseratte",
+        "text": "Beantworte 25 Fragen zu Lesetexten."
+      },
+      "detective": {
+        "name": "Spürnase",
+        "text": "Finde 25 Fehler in Sätzen."
+      },
+      "allkinds": {
+        "name": "Alles ausprobiert",
+        "text": "Probiere alle 8 Übungsarten aus."
+      }
+    }
   }
 }

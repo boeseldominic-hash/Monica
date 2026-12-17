@@ -39,6 +39,7 @@ def vocab_dict(loc):
 
 CHAT_DEMO = json.loads((pathlib.Path(__file__).parent.parent / "src/content/chat-demo.json").read_text())
 STATS_JS = (pathlib.Path(__file__).parent / "preview-stats.js").read_text()
+SRS_JS = (pathlib.Path(__file__).parent / "preview-srs.js").read_text()
 # Startwerte der Wochenzeiten (wie DEMO_AVAILABILITY in src/lib/booking/slots.ts)
 AVAIL = {"monica": {"timezone": "America/Mexico_City", "leadHours": 12, "horizonDays": 92, "blocked": [],
                     "rules": [{"weekday": d, "start": a, "end": b} for d in (1, 2, 3, 4) for a, b in (("09:00", "13:00"), ("16:00", "19:00"))] + [{"weekday": 5, "start": "09:00", "end": "13:00"}]},
@@ -139,6 +140,13 @@ for loc in LOCALES:
             elif page == "lernen/vokabeln":
                 data["dict"] = vocab_dict(loc)
             script += "<script>window.LEARN=%s;</script><script>%s</script>" % (json.dumps(data, ensure_ascii=False).replace("</", "<\\/"), LEARN_JS)
+        # Vokabeltrainer, Lernserie, Abzeichen
+        if page in ("lernen", "lernen/vokabeln", "lernen/statistik"):
+            m = ALL_MESSAGES[loc]
+            data = {"t": {"trainer": m["trainer"], "streak": m["streak"], "badges": m["badges"]}, "locale": loc,
+                    "vocab": {l.upper(): VOCAB_SRC.get(l.upper(), []) for l in LEVELS} if page == "lernen/vokabeln" else {},
+                    "dict": vocab_dict(loc) if page == "lernen/vokabeln" else {}}
+            script += "<script>window.SRS=%s;</script><script>%s</script>" % (json.dumps(data, ensure_ascii=False).replace("</", "<\\/"), SRS_JS)
         # Preise/Rabatte (Startseite, Buchung, Monicas Preis-Seite) vor dem Buchungs-Script
         pdata = {"t": ALL_MESSAGES[loc]["pricingAdmin"], "locale": loc, "students": [{"id": c["id"], "name": c["name"]} for c in CHAT_DEMO]}
         pdata["sub"] = ALL_MESSAGES[loc]["subscription"] if page == "abo" else None

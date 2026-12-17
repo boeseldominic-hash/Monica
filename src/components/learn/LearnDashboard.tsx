@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { PixelSchnauzer } from "@/components/PixelSchnauzer";
@@ -11,7 +11,7 @@ type Stats = { points: number; answered: number; correct: number };
 const COLORS = ["bg-mint-soft", "bg-sun-soft", "bg-sky-soft", "bg-coral-soft", "bg-lilac/40", "bg-paper"];
 
 /** Startseite der Lernplattform: Punkte, Niveauwahl, Archiv. */
-export function LearnDashboard({ stats, preview }: { stats: Stats | null; preview: boolean }) {
+export function LearnDashboard({ stats, preview, streak }: { stats: Stats | null; preview: boolean; streak?: ReactNode }) {
   const t = useTranslations("learn");
   const h = useTranslations("learnHub");
   const [s, setS] = useState<Stats>(stats ?? { points: 0, answered: 0, correct: 0 });
@@ -68,6 +68,8 @@ export function LearnDashboard({ stats, preview }: { stats: Stats | null; previe
           </button>
         )}
       </div>
+
+      {streak}
 
       <section>
         <h2 className="font-display text-3xl font-bold">{t("chooseLevel")}</h2>
