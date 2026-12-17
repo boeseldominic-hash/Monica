@@ -42,7 +42,6 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   const levels = t.raw("levels.items") as Level[];
   const features = t.raw("portal.features") as Item[];
   const faqs = t.raw("faq.items") as Faq[];
-  const bubbles = t.raw("dog.bubbles") as string[];
   const modules = t.raw("modules.items") as Item[];
 
   return (
@@ -85,11 +84,8 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             </Reveal>
             <Reveal delay={0.15} className="relative mx-auto w-full max-w-md">
               <MonicaPhoto label={t("hero.photo")} src="/monica.webp" />
-              <span className="float-word -left-7 top-20 z-10 bg-sky text-white" style={{ ["--r" as string]: "-8deg" }} aria-hidden>Hallo</span>
-              <span className="float-word -top-4 right-12 z-10 bg-sun text-ink" style={{ ["--r" as string]: "6deg", animationDelay: "1s" }} aria-hidden>Danke!</span>
-              <span className="float-word -right-7 bottom-28 z-10 bg-mint text-white" style={{ ["--r" as string]: "-5deg", animationDelay: "2s" }} aria-hidden>Brezel</span>
               <div className="absolute -bottom-12 -left-10 sm:-left-20">
-                <PixelSchnauzer size={190} bubbles={bubbles} label={t("dog.name")} />
+                <PixelSchnauzer size={190} label={t("dog.name")} />
               </div>
             </Reveal>
           </div>

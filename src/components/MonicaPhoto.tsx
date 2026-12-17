@@ -18,12 +18,8 @@ export function MonicaPhoto({ label, src }: { label: string; src?: string }) {
             </div>
           )}
         </div>
-        <span className="pill-glass absolute left-8 top-8 !bg-paper/85 !text-ink">MX → DE</span>
         <p className="pt-4 text-right font-display text-lg font-semibold">¡Hola! Ich bin Monica</p>
       </div>
-      <span className="absolute -right-5 top-1/2 rotate-[6deg] animate-wiggle rounded-full bg-paper px-3.5 py-1.5 font-display text-sm font-bold shadow-[var(--shadow-pop)]">
-        A1 · A2 · B1 · B2 · C1 · C2
-      </span>
     </div>
   );
 }
