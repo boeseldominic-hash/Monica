@@ -47,15 +47,44 @@ export async function getViewer(): Promise<Viewer | null> {
   };
 }
 
-export type Access = "ok" | "preview" | "login" | "forbidden" | "subscribe";
+export type Access = "ok" | "preview" | "login" | "forbidden" | "subscribe" | "grammar";
+
+/** Wie lange eine bezahlte Stunde das Grammatikportal freischaltet (ab dem Termin). */
+export const GRAMMAR_DAYS_AFTER_LESSON = 90;
+
+/**
+ * Grammatikportal: mit Plattform-Abo oder als Unterrichtsschüler, d. h. eine bezahlte Stunde
+ * (auch per Guthaben) liegt höchstens 90 Tage zurück oder steht noch an, oder ein bezahltes Paket ist gültig.
+ */
+async function hasLessonAccess(viewer: Viewer): Promise<boolean> {
+  const supabase = await createClient();
+  const since = new Date(Date.now() - GRAMMAR_DAYS_AFTER_LESSON * 86400000).toISOString();
+  const [{ count: lessons }, { count: packs }] = await Promise.all([
+    supabase
+      .from("bookings")
+      .select("id", { count: "exact", head: true })
+      .eq("student_id", viewer.id)
+      .or("paid.eq.true,paid_with_credit.eq.true")
+      .in("status", ["requested", "confirmed", "done"])
+      .gte("starts_at", since),
+    supabase
+      .from("packages")
+      .select("id", { count: "exact", head: true })
+      .eq("student_id", viewer.id)
+      .eq("paid", true)
+      .gt("valid_until", new Date().toISOString()),
+  ]);
+  return (lessons ?? 0) > 0 || (packs ?? 0) > 0;
+}
 
 /** Prüft, ob der Nutzer eine Seite sehen darf. */
-export async function checkAccess(need: "account" | "portal" | "admin" | ModuleKey): Promise<{ access: Access; viewer: Viewer | null }> {
+export async function checkAccess(need: "account" | "portal" | "admin" | "grammar" | ModuleKey): Promise<{ access: Access; viewer: Viewer | null }> {
   if (!isSupabaseConfigured) return { access: "preview", viewer: null };
   const viewer = await getViewer();
   if (!viewer) return { access: "login", viewer };
   if (need === "admin" && viewer.role !== "admin") return { access: "forbidden", viewer };
   if (need === "portal" && !viewer.hasPortalAccess) return { access: "subscribe", viewer };
+  if (need === "grammar") return { access: viewer.hasPortalAccess || (await hasLessonAccess(viewer)) ? "ok" : "grammar", viewer };
   // Module setzen das Plattform-Abo voraus
   if (need !== "account" && need !== "portal" && need !== "admin" && !(viewer.hasPortalAccess && viewer.modules.includes(need)))
     return { access: "subscribe", viewer };

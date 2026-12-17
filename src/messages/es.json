@@ -349,7 +349,12 @@
     "retry": "Otra vez",
     "perfect": "¡Guau! Todo correcto.",
     "levelLabel": "Nivel {level}",
-    "quizVersion": "Test {n} de {total}"
+    "quizVersion": "Test {n} de {total}",
+    "lockTitle": "El portal de gramática es para estudiantes",
+    "lockText": "Todas las lecciones con ejemplos, tablas y mini tests están incluidas en la suscripción a la plataforma o si tomas clases con Monica: después de cada clase pagada, el portal está abierto 90 días.",
+    "lockLogin": "¿Ya eres estudiante? Inicia sesión.",
+    "lockAbo": "Suscripción a la plataforma",
+    "lockLesson": "Reservar clase"
   },
   "modules": {
     "kicker": "Módulos especiales",
