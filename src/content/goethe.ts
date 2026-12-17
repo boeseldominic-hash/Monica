@@ -1,7 +1,7 @@
 /**
  * Goethe-Prüfungsvorbereitung: Aufbau der Prüfungen und Aufgaben zum Schreiben und Sprechen.
  * Eigene Aufgaben im Stil der Prüfung, keine Originalaufgaben des Goethe-Instituts.
- * Zeiten: Stand laut Prüfungsübersicht des Goethe-Instituts (vor dem Start noch einmal prüfen).
+ * Zeiten: Summen geprüft gegen die Prüfungsübersicht des Goethe-Instituts (PDF, Dezember 2026): schriftlich A1 65, A2 90, B1 165, B2 180, C1 190, C2 195 Min., mündlich je ca. 15.
  */
 import type { L, Level } from "./grammar";
 import { tx } from "./grammar-lessons";
@@ -142,9 +142,9 @@ export const GOETHE: GoetheLevel[] = [
     level: "C1",
     exam: "Goethe-Zertifikat C1",
     parts: [
-      { ...lesen("Textos largos, académicos y periodísticos.", "Längere wissenschaftliche und journalistische Texte.", "Longer academic and journalistic texts."), minutes: "65" },
-      { ...hoeren("Entrevistas, conferencias y debates.", "Interviews, Vorträge und Diskussionen.", "Interviews, lectures and discussions."), minutes: "40" },
-      { ...schreiben("Texto argumentativo y correo formal.", "Erörternder Text und formelle E-Mail.", "Argumentative text and formal email."), minutes: "75" },
+      { ...lesen("Textos largos, académicos y periodísticos.", "Längere wissenschaftliche und journalistische Texte.", "Longer academic and journalistic texts."), minutes: "70" },
+      { ...hoeren("Entrevistas, conferencias y debates.", "Interviews, Vorträge und Diskussionen.", "Interviews, lectures and discussions."), minutes: "ca. 40" },
+      { ...schreiben("Texto argumentativo y correo formal.", "Erörternder Text und formelle E-Mail.", "Argumentative text and formal email."), minutes: "80" },
       { ...sprechen("Presentación y debate (en pareja).", "Vortrag und Diskussion (zu zweit).", "Talk and discussion (in pairs)."), minutes: "ca. 15" },
     ],
     writing: [
