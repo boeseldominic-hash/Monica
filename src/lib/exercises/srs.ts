@@ -80,6 +80,24 @@ export function checkWord(de: string, given: string): "exact" | "close" | "artic
   return "wrong";
 }
 
+export type TrainerVerdict = "exact" | "close" | "synonym" | "article" | "wrong";
+
+/**
+ * Wie checkWord, akzeptiert aber auch Synonyme (zählt als richtig, nennt das gesuchte Wort).
+ * word = das Wort, auf das sich der Hinweis bezieht (bei Artikelfehler am Synonym das Synonym).
+ */
+export function checkAnswer(de: string, given: string, alts: string[] = []): { result: TrainerVerdict; word: string } {
+  const r = checkWord(de, given);
+  if (r === "exact" || r === "close") return { result: r, word: de };
+  for (const a of alts) {
+    const ra = checkWord(a, given);
+    if (ra === "exact" || ra === "close") return { result: "synonym", word: de };
+  }
+  if (r === "article") return { result: r, word: de };
+  for (const a of alts) if (checkWord(a, given) === "article") return { result: "article", word: a };
+  return { result: "wrong", word: de };
+}
+
 /** Speicher im Browser (Vorschau und Zwischenspeicher für angemeldete Schüler). */
 export const SRS_KEY = "dcm-srs-v1";
 export function loadSrs(): SrsState {

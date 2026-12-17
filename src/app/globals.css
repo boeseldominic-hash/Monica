@@ -143,6 +143,16 @@ body {
 .btn-glass { background: rgb(255 255 255 / 0.28); color: #fff; }
 .btn-glass:hover { background: rgb(255 255 255 / 0.4); }
 
+/* Anheben beim Hover ohne Zittern: Die unsichtbare Fläche ::after füllt die Lücke,
+   damit die Maus am Rand nicht aus der Karte fällt und sie zurückspringt. */
+.lift { position: relative; transition: transform 0.2s ease; }
+.lift:hover:not(:disabled) { transform: translateY(-4px); }
+.lift-tilt:hover { transform: translateY(-4px) rotate(-0.5deg); }
+.lift-sm:hover:not(:disabled) { transform: translateY(-2px); }
+.lift:hover:not(:disabled)::after { content: ""; position: absolute; inset: -10px; z-index: -1; border-radius: inherit; }
+.btn { position: relative; }
+.btn:hover::after { content: ""; position: absolute; inset: -6px; z-index: -1; border-radius: inherit; }
+
 .card {
   background: var(--color-paper);
   border: 0;

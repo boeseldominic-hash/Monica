@@ -28,6 +28,9 @@ PRICING_JS = (pathlib.Path(__file__).parent / "preview-pricing.js").read_text()
 VOCAB_SRC = json.loads((pathlib.Path(__file__).parent.parent / "src/content/pool/vokabeln.json").read_text())
 
 
+SYN_SRC = json.loads((pathlib.Path(__file__).parent.parent / "src/content/synonyme.json").read_text())
+
+
 def vocab_dict(loc):
     """Deutsches Wort (klein) -> Übersetzung in der Seitensprache (Deutsch zeigt Englisch), wie translateVocab."""
     d = {}
@@ -147,7 +150,8 @@ for loc in LOCALES:
             m = ALL_MESSAGES[loc]
             data = {"t": {"trainer": m["trainer"], "streak": m["streak"], "badges": m["badges"]}, "locale": loc,
                     "vocab": {l.upper(): VOCAB_SRC.get(l.upper(), []) for l in LEVELS} if page == "lernen/vokabeln" else {},
-                    "dict": vocab_dict(loc) if page == "lernen/vokabeln" else {}}
+                    "dict": vocab_dict(loc) if page == "lernen/vokabeln" else {},
+                    "syn": SYN_SRC if page == "lernen/vokabeln" else []}
             script += "<script>window.SRS=%s;</script><script>%s</script>" % (json.dumps(data, ensure_ascii=False).replace("</", "<\\/"), SRS_JS)
         # Preise/Rabatte (Startseite, Buchung, Monicas Preis-Seite) vor dem Buchungs-Script
         pdata = {"t": ALL_MESSAGES[loc]["pricingAdmin"], "locale": loc, "students": [{"id": c["id"], "name": c["name"]} for c in CHAT_DEMO]}

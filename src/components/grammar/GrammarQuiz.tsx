@@ -69,7 +69,7 @@ function QuizVersion({ items, labels }: { items: QuizItem[]; labels: Labels }) {
                     data-opt={o}
                     disabled={p !== null}
                     onClick={() => setPicked((arr) => arr.map((x, j) => (j === i ? o : x)))}
-                    className={`rounded-xl border border-ink/10 px-4 py-2 font-semibold transition-transform enabled:hover:-translate-y-0.5 ${state}`}
+                    className={`rounded-xl border border-ink/10 px-4 py-2 font-semibold lift lift-sm ${state}`}
                   >
                     <span lang="de">{o}</span>
                   </button>

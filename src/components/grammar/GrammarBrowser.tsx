@@ -68,7 +68,7 @@ export function GrammarBrowser({
                   data-topic-level={g.level}
                   data-topic-cat={g.cat}
                   hidden={!shown.includes(g)}
-                  className="card group block h-full p-6 transition-transform hover:-translate-y-1 hover:rotate-[-0.5deg]"
+                  className="card group block h-full p-6 lift lift-tilt"
                 >
                   <span className="text-xs font-semibold tracking-wide text-ink-soft uppercase">{cats.find((c) => c.key === g.cat)?.label}</span>
                   <h3 className="mt-1 font-display text-xl font-bold group-hover:text-coral">{g.title}</h3>

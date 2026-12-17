@@ -1031,7 +1031,8 @@
     "doneTitle": "Done!",
     "doneText": "You knew {right} of {total} words on the first try. Milly will let you know when they're due again.",
     "more": "Practice more words",
-    "overview": "Back to overview"
+    "overview": "Back to overview",
+    "synonym": "Also correct! But the word we were looking for was: {word}"
   },
   "streak": {
     "title": "Streak",

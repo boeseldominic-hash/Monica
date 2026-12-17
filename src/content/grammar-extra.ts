@@ -14,9 +14,9 @@ export const EXTRA_TOPICS: GrammarTopic[] = [
     title: tx("Pronombres personales", "Personalpronomen", "Personal pronouns"),
     summary: tx("ich, du, er, sie, es … y cuándo usar Sie.", "ich, du, er, sie, es … und wann man Sie sagt.", "ich, du, er, sie, es … and when to say Sie."),
     what: tx(
-      "Los pronombres personales reemplazan a una persona o cosa: Monica → sie. En alemán son obligatorios delante del verbo, aunque en español muchas veces los omitimos.",
-      "Personalpronomen ersetzen eine Person oder Sache: Monica → sie. Im Deutschen sind sie vor dem Verb Pflicht, auch wenn man sie im Spanischen oft weglässt.",
-      "Personal pronouns replace a person or thing: Monica → sie. In German they're required before the verb, even where Spanish leaves them out.",
+      "Los pronombres personales reemplazan a una persona o cosa: Monica → sie.\n1. ich, du, er/sie/es, wir, ihr, sie, Sie: son las formas básicas.\n2. Siempre van con el verbo: en español dices «trabajo», en alemán siempre «ich arbeite».\n3. Sie con mayúscula: es el «usted».",
+      "Personalpronomen ersetzen eine Person oder Sache: Monica → sie.\n1. ich, du, er/sie/es, wir, ihr, sie, Sie: das sind die Grundformen.\n2. Sie stehen immer beim Verb: Im Spanischen sagt man „trabajo“, im Deutschen immer „ich arbeite“.\n3. Sie mit großem S: die höfliche Form.",
+      "Personal pronouns replace a person or thing: Monica → sie.\n1. ich, du, er/sie/es, wir, ihr, sie, Sie: these are the basic forms.\n2. They always go with the verb: Spanish says “trabajo”, German always says “ich arbeite”.\n3. Sie with a capital S: the polite “you”.",
     ),
     steps: [
       tx("Elige la persona: ich, du, er/sie/es, wir, ihr, sie/Sie.", "Wähle die Person: ich, du, er/sie/es, wir, ihr, sie/Sie.", "Pick the person: ich, du, er/sie/es, wir, ihr, sie/Sie."),
@@ -57,9 +57,9 @@ export const EXTRA_TOPICS: GrammarTopic[] = [
     title: tx("Orden de la oración y preguntas", "Satzstellung und Fragen", "Word order and questions"),
     summary: tx("El verbo en la posición 2 y cómo hacer preguntas.", "Das Verb auf Position 2 und wie man Fragen stellt.", "The verb in position 2 and how to ask questions."),
     what: tx(
-      "La regla de oro del alemán: en una oración normal el verbo conjugado siempre está en la posición 2. Lo que va primero puede cambiar, el verbo no.",
-      "Die goldene Regel im Deutschen: Im normalen Satz steht das konjugierte Verb immer auf Position 2. Was davor steht, kann wechseln, das Verb nicht.",
-      "The golden rule of German: in a normal sentence the conjugated verb is always in position 2. What comes first can change, the verb can't.",
+      "La regla de oro del alemán:\n1. El verbo conjugado va siempre en la posición 2.\n2. En la posición 1 puede ir el sujeto, un tiempo o un lugar: Heute arbeite ich.\n3. Si algo que no es el sujeto va primero, el sujeto pasa detrás del verbo.",
+      "Die goldene Regel im Deutschen:\n1. Das konjugierte Verb steht immer auf Position 2.\n2. Auf Position 1 kann das Subjekt, eine Zeit oder ein Ort stehen: Heute arbeite ich.\n3. Steht etwas anderes als das Subjekt vorne, kommt das Subjekt hinter das Verb.",
+      "The golden rule of German:\n1. The conjugated verb is always in position 2.\n2. Position 1 can be the subject, a time or a place: Heute arbeite ich.\n3. If something other than the subject comes first, the subject moves behind the verb.",
     ),
     steps: [
       tx("Oración normal: algo en posición 1, verbo en 2: Ich [v:lerne] heute. / Heute [v:lerne] ich.", "Aussagesatz: etwas auf Position 1, Verb auf 2: Ich [v:lerne] heute. / Heute [v:lerne] ich.", "Statement: something in position 1, verb in 2: Ich [v:lerne] heute. / Heute [v:lerne] ich."),
@@ -91,9 +91,9 @@ export const EXTRA_TOPICS: GrammarTopic[] = [
     title: tx("Negación: nicht y kein", "Negation: nicht und kein", "Negation: nicht and kein"),
     summary: tx("Cuándo se dice nicht y cuándo kein.", "Wann man nicht sagt und wann kein.", "When to say nicht and when kein."),
     what: tx(
-      "En español solo tienes no. En alemán hay dos palabras: kein niega un sustantivo (no un/ningún), nicht niega todo lo demás: verbos, adjetivos y sustantivos con der/die/das.",
-      "Im Spanischen gibt es nur no. Im Deutschen gibt es zwei Wörter: kein verneint ein Nomen ohne bestimmten Artikel, nicht verneint alles andere: Verben, Adjektive und Nomen mit der/die/das.",
-      "Spanish has only no. German has two words: kein negates a noun with ein or no article, nicht negates everything else: verbs, adjectives and nouns with der/die/das.",
+      "En español solo tienes no. En alemán hay dos palabras:\n1. kein: niega un sustantivo (no un/ningún).\n2. nicht: niega todo lo demás: verbos, adjetivos y sustantivos con der/die/das.",
+      "Im Spanischen gibt es nur no. Im Deutschen gibt es zwei Wörter:\n1. kein: verneint ein Nomen ohne bestimmten Artikel.\n2. nicht: verneint alles andere: Verben, Adjektive und Nomen mit der/die/das.",
+      "Spanish has only no. German has two words:\n1. kein: negates a noun with ein or no article.\n2. nicht: negates everything else: verbs, adjectives and nouns with der/die/das.",
     ),
     steps: [
       tx("¿Hay ein o ningún artículo delante del sustantivo? → kein: ein Auto → [n:kein] Auto.", "Steht ein oder kein Artikel vor dem Nomen? → kein: ein Auto → [n:kein] Auto.", "Is there ein or no article before the noun? → kein: ein Auto → [n:kein] Auto."),
@@ -125,9 +125,9 @@ export const EXTRA_TOPICS: GrammarTopic[] = [
     title: tx("Posesivos: mein, dein, sein…", "Possessivartikel: mein, dein, sein …", "Possessives: mein, dein, sein …"),
     summary: tx("Cómo decir mi, tu, su en alemán.", "So sagst du, wem etwas gehört.", "How to say my, your, his, her in German."),
     what: tx(
-      "Los posesivos dicen de quién es algo: mein Hund (mi perro). Funcionan como ein: llevan las mismas terminaciones. ¡Ojo! su en español puede ser sein, ihr o Ihr.",
-      "Possessivartikel sagen, wem etwas gehört: mein Hund. Sie funktionieren wie ein und haben dieselben Endungen. Achtung: Das spanische su kann sein, ihr oder Ihr sein.",
-      "Possessives say who something belongs to: mein Hund (my dog). They work like ein and take the same endings. Careful: Spanish su can be sein, ihr or Ihr.",
+      "Los posesivos dicen de quién es algo: mein Hund (mi perro).\n1. mein, dein, sein, ihr, unser, euer, ihr, Ihr: una forma para cada persona.\n2. Llevan las mismas terminaciones que ein: meine Katze, meinen Hund.\n3. Cuidado: el «su» del español puede ser sein (de él), ihr (de ella / de ellos) o Ihr (de usted).",
+      "Possessivartikel sagen, wem etwas gehört: mein Hund.\n1. mein, dein, sein, ihr, unser, euer, ihr, Ihr: eine Form für jede Person.\n2. Sie haben dieselben Endungen wie ein: meine Katze, meinen Hund.\n3. Achtung: Das spanische „su“ kann sein, ihr oder Ihr sein.",
+      "Possessives say who something belongs to: mein Hund (my dog).\n1. mein, dein, sein, ihr, unser, euer, ihr, Ihr: one form for each person.\n2. They take the same endings as ein: meine Katze, meinen Hund.\n3. Careful: Spanish “su” can be sein (his), ihr (her / their) or Ihr (your, polite).",
     ),
     steps: [
       tx("Elige el posesivo según el dueño: ich → mein, du → dein, er → sein, sie → ihr, wir → unser, ihr → euer, Sie → Ihr.", "Wähle nach dem Besitzer: ich → mein, du → dein, er → sein, sie → ihr, wir → unser, ihr → euer, Sie → Ihr.", "Choose by owner: ich → mein, du → dein, er → sein, sie → ihr, wir → unser, ihr → euer, Sie → Ihr."),
@@ -166,9 +166,9 @@ export const EXTRA_TOPICS: GrammarTopic[] = [
     title: tx("El plural", "Der Plural", "The plural"),
     summary: tx("Las cinco formas de hacer plurales.", "Die fünf Pluralformen.", "The five plural patterns."),
     what: tx(
-      "En español casi siempre agregas -s. En alemán hay varias terminaciones: -e, -er, -(e)n, -s o ninguna, a veces con diéresis. El artículo siempre es die.",
-      "Im Spanischen hängt man fast immer -s an. Im Deutschen gibt es mehrere Endungen: -e, -er, -(e)n, -s oder keine, manchmal mit Umlaut. Der Artikel ist immer die.",
-      "In Spanish you nearly always add -s. German has several endings: -e, -er, -(e)n, -s or none, sometimes with an umlaut. The article is always die.",
+      "En español casi siempre añades -s. En alemán hay varias terminaciones:\n1. -e: der Tag → die Tage (a veces con diéresis: der Stuhl → die Stühle).\n2. -er: das Kind → die Kinder (a menudo con diéresis: das Buch → die Bücher).\n3. -(e)n: die Frau → die Frauen.\n4. -s: das Auto → die Autos.\n5. Sin terminación: der Lehrer → die Lehrer.\nEl artículo en plural es siempre die. Lo mejor: aprende cada sustantivo con su plural.",
+      "Im Spanischen hängt man fast immer -s an. Im Deutschen gibt es mehrere Endungen:\n1. -e: der Tag → die Tage (manchmal mit Umlaut: der Stuhl → die Stühle).\n2. -er: das Kind → die Kinder (oft mit Umlaut: das Buch → die Bücher).\n3. -(e)n: die Frau → die Frauen.\n4. -s: das Auto → die Autos.\n5. Keine Endung: der Lehrer → die Lehrer.\nDer Artikel im Plural ist immer die. Am besten lernst du jedes Nomen mit Plural.",
+      "Spanish nearly always adds -s. German has several endings:\n1. -e: der Tag → die Tage (sometimes with an umlaut: der Stuhl → die Stühle).\n2. -er: das Kind → die Kinder (often with an umlaut: das Buch → die Bücher).\n3. -(e)n: die Frau → die Frauen.\n4. -s: das Auto → die Autos.\n5. No ending: der Lehrer → die Lehrer.\nThe plural article is always die. Best: learn every noun with its plural.",
     ),
     steps: [
       tx("Aprende el plural con la palabra: der Tisch, die Tisch[p:e].", "Lerne den Plural mit dem Wort: der Tisch, die Tisch[p:e].", "Learn the plural with the word: der Tisch, die Tisch[p:e]."),
@@ -210,9 +210,9 @@ export const EXTRA_TOPICS: GrammarTopic[] = [
     title: tx("Verbos separables", "Trennbare Verben", "Separable verbs"),
     summary: tx("aufstehen, einkaufen, anrufen: el prefijo se va al final.", "aufstehen, einkaufen, anrufen: Die Vorsilbe geht ans Ende.", "aufstehen, einkaufen, anrufen: the prefix moves to the end."),
     what: tx(
-      "Muchos verbos alemanes tienen un prefijo que se separa: aufstehen (levantarse) → Ich stehe um 7 Uhr auf. El prefijo cambia el significado del verbo.",
-      "Viele deutsche Verben haben eine Vorsilbe, die sich abtrennt: aufstehen → Ich stehe um 7 Uhr auf. Die Vorsilbe ändert die Bedeutung des Verbs.",
-      "Many German verbs have a prefix that splits off: aufstehen (get up) → Ich stehe um 7 Uhr auf. The prefix changes the verb's meaning.",
+      "Muchos verbos tienen un prefijo que se separa: aufstehen (levantarse).\n1. El verbo va en la posición 2: Ich stehe …\n2. El prefijo va al final de la oración: Ich stehe um 7 Uhr auf.\n3. El prefijo cambia el significado: kommen (venir), ankommen (llegar), mitkommen (acompañar).",
+      "Viele Verben haben eine Vorsilbe, die sich abtrennt: aufstehen.\n1. Das Verb steht auf Position 2: Ich stehe …\n2. Die Vorsilbe geht ans Satzende: Ich stehe um 7 Uhr auf.\n3. Die Vorsilbe ändert die Bedeutung: kommen, ankommen, mitkommen.",
+      "Many verbs have a prefix that splits off: aufstehen (get up).\n1. The verb goes in position 2: Ich stehe …\n2. The prefix goes to the end of the sentence: Ich stehe um 7 Uhr auf.\n3. The prefix changes the meaning: kommen (come), ankommen (arrive), mitkommen (come along).",
     ),
     steps: [
       tx("Reconoce el prefijo: an-, auf-, aus-, ein-, mit-, zu-, zurück- … (llevan el acento).", "Erkenne die Vorsilbe: an-, auf-, aus-, ein-, mit-, zu-, zurück- … (sie ist betont).", "Spot the prefix: an-, auf-, aus-, ein-, mit-, zu-, zurück- … (it's stressed)."),
@@ -244,9 +244,9 @@ export const EXTRA_TOPICS: GrammarTopic[] = [
     title: tx("El imperativo", "Der Imperativ", "The imperative"),
     summary: tx("Dar órdenes, consejos e instrucciones.", "Aufforderungen, Tipps und Anleitungen.", "Giving orders, advice and instructions."),
     what: tx(
-      "El imperativo sirve para pedir u ordenar algo: Komm! (¡ven!), Kommt! (¡vengan!, a varios amigos), Kommen Sie! (¡venga usted!).",
-      "Mit dem Imperativ bittest oder forderst du jemanden auf: Komm! Kommt! Kommen Sie!",
-      "The imperative is for asking or telling someone to do something: Komm! (come, to one friend), Kommt! (to several friends), Kommen Sie! (polite).",
+      "Con el imperativo pides o mandas algo. Hay tres formas:\n1. du (un amigo): Komm!\n2. ihr (varios amigos): Kommt!\n3. Sie (usted / ustedes): Kommen Sie!",
+      "Mit dem Imperativ bittest oder forderst du jemanden auf. Es gibt drei Formen:\n1. du (eine Person, die du duzt): Komm!\n2. ihr (mehrere Personen, die du duzt): Kommt!\n3. Sie (höflich): Kommen Sie!",
+      "The imperative is for asking or telling someone to do something. There are three forms:\n1. du (one friend): Komm!\n2. ihr (several friends): Kommt!\n3. Sie (polite): Kommen Sie!",
     ),
     steps: [
       tx("du: toma la forma de du y quita -st y du: du kommst → [v:Komm]!", "du: Nimm die du-Form und streich -st und du: du kommst → [v:Komm]!", "du: take the du form, drop -st and du: du kommst → [v:Komm]!"),
@@ -278,9 +278,9 @@ export const EXTRA_TOPICS: GrammarTopic[] = [
     title: tx("Hora y fechas: am, um, im", "Zeitangaben: am, um, im", "Time words: am, um, im"),
     summary: tx("¿am Montag o im Montag? Preposiciones de tiempo.", "am Montag oder im Montag? Präpositionen der Zeit.", "am Montag or im Montag? Prepositions of time."),
     what: tx(
-      "Para decir cuándo pasa algo usas preposiciones de tiempo. Las tres más importantes son um (hora), am (día, parte del día) e im (mes, estación).",
-      "Wenn du sagst, wann etwas passiert, brauchst du Zeitpräpositionen. Die drei wichtigsten sind um (Uhrzeit), am (Tag, Tageszeit) und im (Monat, Jahreszeit).",
-      "To say when something happens you use time prepositions. The three key ones are um (clock time), am (day, part of day) and im (month, season).",
+      "Para decir cuándo pasa algo usas preposiciones de tiempo. Las tres más importantes:\n1. um: la hora.\n2. am: el día o la parte del día.\n3. im: el mes o la estación.",
+      "Wenn du sagst, wann etwas passiert, brauchst du Zeitpräpositionen. Die drei wichtigsten:\n1. um: Uhrzeit.\n2. am: Tag oder Tageszeit.\n3. im: Monat oder Jahreszeit.",
+      "To say when something happens you use time prepositions. The three key ones:\n1. um: clock time.\n2. am: day or part of the day.\n3. im: month or season.",
     ),
     steps: [
       tx("Hora exacta → [v:um]: um 8 Uhr, um Mitternacht.", "Uhrzeit → [v:um]: um 8 Uhr, um Mitternacht.", "Clock time → [v:um]: um 8 Uhr, um Mitternacht."),
@@ -314,9 +314,9 @@ export const EXTRA_TOPICS: GrammarTopic[] = [
     title: tx("war, hatte y los modales en pasado", "war, hatte und Modalverben im Präteritum", "war, hatte and modals in the past"),
     summary: tx("El pasado corto que también se usa al hablar.", "Die kurze Vergangenheit, die man auch beim Sprechen benutzt.", "The short past forms that are also used in speech."),
     what: tx(
-      "Al hablar casi siempre usas el Perfekt. Pero con sein, haben y los modales se prefiere el Präteritum, porque es más corto: Ich war müde (estaba cansado), Ich musste arbeiten.",
-      "Beim Sprechen nimmst du meistens das Perfekt. Bei sein, haben und den Modalverben benutzt man aber lieber das Präteritum, weil es kürzer ist: Ich war müde. Ich musste arbeiten.",
-      "In speech you mostly use the Perfekt. But with sein, haben and modals people prefer the Präteritum because it's shorter: Ich war müde. Ich musste arbeiten.",
+      "Al hablar del pasado normalmente usas el Perfekt. Pero hay excepciones:\n1. sein: Ich war müde (estaba cansado).\n2. haben: Ich hatte Zeit (tenía tiempo).\n3. Verbos modales: Ich musste arbeiten (tenía que trabajar).\nCon estos verbos se prefiere el Präteritum porque es más corto.",
+      "Beim Sprechen über die Vergangenheit nimmst du meistens das Perfekt. Es gibt aber Ausnahmen:\n1. sein: Ich war müde.\n2. haben: Ich hatte Zeit.\n3. Modalverben: Ich musste arbeiten.\nBei diesen Verben nimmt man lieber das Präteritum, weil es kürzer ist.",
+      "When talking about the past you mostly use the Perfekt. But there are exceptions:\n1. sein: Ich war müde (I was tired).\n2. haben: Ich hatte Zeit (I had time).\n3. Modal verbs: Ich musste arbeiten (I had to work).\nWith these verbs people prefer the Präteritum because it's shorter.",
     ),
     steps: [
       tx("sein → [v:war], haben → [v:hatte].", "sein → [v:war], haben → [v:hatte].", "sein → [v:war], haben → [v:hatte]."),
@@ -357,9 +357,9 @@ export const EXTRA_TOPICS: GrammarTopic[] = [
     title: tx("Verbos reflexivos", "Reflexive Verben", "Reflexive verbs"),
     summary: tx("sich freuen, sich waschen, sich treffen.", "sich freuen, sich waschen, sich treffen.", "sich freuen, sich waschen, sich treffen."),
     what: tx(
-      "Los verbos reflexivos llevan un pronombre que se refiere al sujeto, como levantarse o ducharse en español: Ich dusche mich. No siempre coinciden con el español.",
-      "Reflexive Verben haben ein Pronomen, das sich auf das Subjekt bezieht: Ich dusche mich. Sie passen nicht immer zum Spanischen.",
-      "Reflexive verbs have a pronoun that refers back to the subject, like Spanish ducharse: Ich dusche mich. They don't always match Spanish.",
+      "Los verbos reflexivos llevan un pronombre que se refiere al sujeto, como ducharse: Ich dusche mich.\n1. Los pronombres son mich, dich, sich, uns, euch, sich.\n2. No siempre coinciden con el español: sich freuen (alegrarse) sí, pero «quedarse» es bleiben, sin sich.",
+      "Reflexive Verben haben ein Pronomen, das sich auf das Subjekt bezieht: Ich dusche mich.\n1. Die Pronomen sind mich, dich, sich, uns, euch, sich.\n2. Sie passen nicht immer zum Spanischen: sich freuen = alegrarse, aber „quedarse“ heißt bleiben, ohne sich.",
+      "Reflexive verbs have a pronoun that refers back to the subject, like Spanish ducharse: Ich dusche mich.\n1. The pronouns are mich, dich, sich, uns, euch, sich.\n2. They don't always match Spanish: sich freuen = alegrarse, but “quedarse” is bleiben, without sich.",
     ),
     steps: [
       tx("Conjuga el verbo normal: ich freue, du freust …", "Konjugiere das Verb normal: ich freue, du freust …", "Conjugate the verb as usual: ich freue, du freust …"),
@@ -402,9 +402,9 @@ export const EXTRA_TOPICS: GrammarTopic[] = [
     title: tx("Comparativo y superlativo", "Komparativ und Superlativ", "Comparative and superlative"),
     summary: tx("größer als, am größten: comparar cosas.", "größer als, am größten: vergleichen.", "größer als, am größten: comparing things."),
     what: tx(
-      "Con el comparativo comparas dos cosas (más grande que), con el superlativo dices cuál es la mejor o la mayor (el más grande). En alemán no se usa más: se agrega una terminación.",
-      "Mit dem Komparativ vergleichst du zwei Dinge, mit dem Superlativ sagst du, was am meisten ist. Im Deutschen nimmt man kein mehr, sondern eine Endung.",
-      "The comparative compares two things (bigger than), the superlative says which is the most (the biggest). German doesn't use more: it adds an ending.",
+      "Para comparar, el alemán no usa «más», sino una terminación:\n1. Comparativo (comparar dos cosas): adjetivo + -er + als: größer als (más grande que).\n2. Superlativo (lo máximo): am + adjetivo + -sten: am größten (el más grande).\n3. Algunos son irregulares: gut → besser → am besten.",
+      "Zum Vergleichen nimmt man im Deutschen kein „mehr“, sondern eine Endung:\n1. Komparativ (zwei Dinge vergleichen): Adjektiv + -er + als: größer als.\n2. Superlativ (das Höchste): am + Adjektiv + -sten: am größten.\n3. Manche sind unregelmäßig: gut → besser → am besten.",
+      "To compare, German doesn't use “more” but an ending:\n1. Comparative (compare two things): adjective + -er + als: größer als (bigger than).\n2. Superlative (the most): am + adjective + -sten: am größten (the biggest).\n3. Some are irregular: gut → besser → am besten.",
     ),
     steps: [
       tx("Comparativo: adjetivo + -er + als: schnell → schnell[v:er] als.", "Komparativ: Adjektiv + -er + als: schnell → schnell[v:er] als.", "Comparative: adjective + -er + als: schnell → schnell[v:er] als."),
@@ -445,9 +445,9 @@ export const EXTRA_TOPICS: GrammarTopic[] = [
     title: tx("Verbos con preposición", "Verben mit Präpositionen", "Verbs with prepositions"),
     summary: tx("warten auf, denken an, sich freuen über.", "warten auf, denken an, sich freuen über.", "warten auf, denken an, sich freuen über."),
     what: tx(
-      "Muchos verbos van con una preposición fija: warten auf (esperar a), denken an (pensar en). La preposición a menudo no es la misma que en español y decide el caso.",
-      "Viele Verben haben eine feste Präposition: warten auf, denken an. Die Präposition ist oft anders als im Spanischen und bestimmt den Fall.",
-      "Many verbs come with a fixed preposition: warten auf (wait for), denken an (think of). The preposition often differs from Spanish and decides the case.",
+      "Muchos verbos van con una preposición fija: warten auf (esperar), denken an (pensar en).\n1. La preposición suele ser distinta del español: hay que aprenderla junto con el verbo.\n2. La preposición decide el caso: warten auf + acusativo, träumen von + dativo.",
+      "Viele Verben haben eine feste Präposition: warten auf, denken an.\n1. Die Präposition ist oft anders als im Spanischen: Lerne sie zusammen mit dem Verb.\n2. Die Präposition bestimmt den Fall: warten auf + Akkusativ, träumen von + Dativ.",
+      "Many verbs come with a fixed preposition: warten auf (wait for), denken an (think of).\n1. The preposition often differs from Spanish: learn it together with the verb.\n2. The preposition decides the case: warten auf + accusative, träumen von + dative.",
     ),
     steps: [
       tx("Aprende el verbo con su preposición y caso: warten auf + Akk.", "Lerne Verb, Präposition und Fall zusammen: warten auf + Akk.", "Learn verb, preposition and case together: warten auf + Akk."),
@@ -491,9 +491,9 @@ export const EXTRA_TOPICS: GrammarTopic[] = [
     title: tx("El Präteritum", "Das Präteritum", "The Präteritum (simple past)"),
     summary: tx("El pasado de los cuentos, libros y noticias.", "Die Vergangenheit in Geschichten, Büchern und Nachrichten.", "The past tense of stories, books and news."),
     what: tx(
-      "El Präteritum es el pasado escrito: lo encuentras en cuentos (Es war einmal …), novelas, periódicos y biografías. Al hablar se usa más el Perfekt.",
-      "Das Präteritum ist die geschriebene Vergangenheit: in Märchen (Es war einmal …), Romanen, Zeitungen und Lebensläufen. Beim Sprechen nimmt man meistens das Perfekt.",
-      "The Präteritum is the written past: you find it in fairy tales (Es war einmal …), novels, newspapers and biographies. In speech the Perfekt is more common.",
+      "El Präteritum es el pasado escrito.\n1. Dónde aparece: cuentos (Es war einmal …), novelas, periódicos y currículums.\n2. Al hablar: se usa más el Perfekt (excepto sein, haben y los modales).",
+      "Das Präteritum ist die geschriebene Vergangenheit.\n1. Wo man es findet: Märchen (Es war einmal …), Romane, Zeitungen und Lebensläufe.\n2. Beim Sprechen: Man nimmt meistens das Perfekt (außer bei sein, haben und Modalverben).",
+      "The Präteritum is the written past.\n1. Where you find it: fairy tales (Es war einmal …), novels, newspapers and CVs.\n2. In speech: the Perfekt is more common (except for sein, haben and modals).",
     ),
     steps: [
       tx("Verbos regulares: raíz + -te: machen → er mach[v:te], wir mach[v:ten].", "Regelmäßige Verben: Stamm + -te: machen → er mach[v:te], wir mach[v:ten].", "Regular verbs: stem + -te: machen → er mach[v:te], wir mach[v:ten]."),
@@ -534,9 +534,9 @@ export const EXTRA_TOPICS: GrammarTopic[] = [
     title: tx("El pluscuamperfecto", "Das Plusquamperfekt", "The past perfect"),
     summary: tx("Lo que pasó antes de otra cosa en el pasado.", "Was vor etwas anderem in der Vergangenheit passiert ist.", "What happened before something else in the past."),
     what: tx(
-      "El Plusquamperfekt cuenta algo que pasó antes de otro momento del pasado, igual que había comido en español: Als ich ankam, war der Zug schon abgefahren.",
-      "Das Plusquamperfekt erzählt etwas, das vor einem anderen Moment in der Vergangenheit passiert ist: Als ich ankam, war der Zug schon abgefahren.",
-      "The Plusquamperfekt tells about something that happened before another past moment, like had eaten in English: Als ich ankam, war der Zug schon abgefahren.",
+      "El Plusquamperfekt es el pluscuamperfecto: algo que pasó antes de otro momento del pasado.\n1. Forma: hatte/war + participio: Ich hatte gegessen (había comido).\n2. Ejemplo: Als ich ankam, war der Zug schon abgefahren (el tren ya se había ido).",
+      "Das Plusquamperfekt erzählt etwas, das vor einem anderen Moment in der Vergangenheit passiert ist.\n1. Form: hatte/war + Partizip: Ich hatte gegessen.\n2. Beispiel: Als ich ankam, war der Zug schon abgefahren.",
+      "The Plusquamperfekt tells about something that happened before another past moment, like “had eaten”.\n1. Form: hatte/war + participle: Ich hatte gegessen.\n2. Example: Als ich ankam, war der Zug schon abgefahren (the train had already left).",
     ),
     steps: [
       tx("Elige haben o sein, como en el Perfekt.", "Wähle haben oder sein, wie im Perfekt.", "Pick haben or sein, as in the Perfekt."),
@@ -568,9 +568,9 @@ export const EXTRA_TOPICS: GrammarTopic[] = [
     title: tx("El futuro con werden", "Futur I mit werden", "The future with werden"),
     summary: tx("Planes, promesas y suposiciones.", "Pläne, Versprechen und Vermutungen.", "Plans, promises and guesses."),
     what: tx(
-      "El Futur I se forma con werden + infinitivo. Muchas veces el alemán usa el presente para el futuro (Morgen fahre ich), pero werden sirve para promesas, predicciones y suposiciones.",
-      "Das Futur I bildet man mit werden + Infinitiv. Oft nimmt man im Deutschen einfach das Präsens (Morgen fahre ich), aber werden passt für Versprechen, Vorhersagen und Vermutungen.",
-      "The Futur I is werden + infinitive. German often just uses the present for the future (Morgen fahre ich), but werden is used for promises, predictions and guesses.",
+      "El Futur I se forma con werden + infinitivo: Ich werde lernen.\n1. A menudo basta el presente para el futuro: Morgen fahre ich nach Berlin.\n2. werden se usa sobre todo para promesas (Ich werde dich anrufen), predicciones (Es wird regnen) y suposiciones (Er wird krank sein).",
+      "Das Futur I bildet man mit werden + Infinitiv: Ich werde lernen.\n1. Oft reicht das Präsens für die Zukunft: Morgen fahre ich nach Berlin.\n2. werden nimmt man vor allem für Versprechen (Ich werde dich anrufen), Vorhersagen (Es wird regnen) und Vermutungen (Er wird krank sein).",
+      "The Futur I is werden + infinitive: Ich werde lernen.\n1. The present is often enough for the future: Morgen fahre ich nach Berlin.\n2. werden is used mainly for promises (Ich werde dich anrufen), predictions (Es wird regnen) and guesses (Er wird krank sein).",
     ),
     steps: [
       tx("Conjuga werden en posición 2: ich [v:werde], du [v:wirst], er [v:wird].", "Konjugiere werden auf Position 2: ich [v:werde], du [v:wirst], er [v:wird].", "Conjugate werden in position 2: ich [v:werde], du [v:wirst], er [v:wird]."),
@@ -602,9 +602,9 @@ export const EXTRA_TOPICS: GrammarTopic[] = [
     title: tx("Infinitivo con zu", "Infinitiv mit zu", "Infinitive with zu"),
     summary: tx("Es ist schön, dich zu sehen.", "Es ist schön, dich zu sehen.", "Es ist schön, dich zu sehen."),
     what: tx(
-      "Después de muchos verbos y expresiones viene un infinitivo con zu: Ich versuche, mehr zu lesen (intento leer más). Es como el de o a del español: tratar de, empezar a.",
-      "Nach vielen Verben und Ausdrücken folgt ein Infinitiv mit zu: Ich versuche, mehr zu lesen.",
-      "Many verbs and expressions are followed by an infinitive with zu: Ich versuche, mehr zu lesen (I try to read more). It works like English to.",
+      "Después de muchos verbos y expresiones viene un infinitivo con zu: Ich versuche, mehr zu lesen.\n1. zu va justo antes del infinitivo, al final: … mehr zu lesen.\n2. Verbos separables: zu va en medio: anzurufen.\n3. Después de los verbos modales no hay zu: Ich kann lesen.",
+      "Nach vielen Verben und Ausdrücken folgt ein Infinitiv mit zu: Ich versuche, mehr zu lesen.\n1. zu steht direkt vor dem Infinitiv am Ende: … mehr zu lesen.\n2. Trennbare Verben: zu steht in der Mitte: anzurufen.\n3. Nach Modalverben gibt es kein zu: Ich kann lesen.",
+      "Many verbs and expressions are followed by an infinitive with zu: Ich versuche, mehr zu lesen (I try to read more).\n1. zu goes right before the infinitive at the end: … mehr zu lesen.\n2. Separable verbs: zu goes in the middle: anzurufen.\n3. After modal verbs there's no zu: Ich kann lesen.",
     ),
     steps: [
       tx("Usa zu después de verbos como versuchen, anfangen, vergessen, Lust haben, es ist wichtig …", "Nimm zu nach Verben wie versuchen, anfangen, vergessen, Lust haben, es ist wichtig …", "Use zu after verbs like versuchen, anfangen, vergessen, Lust haben, es ist wichtig …"),
@@ -636,9 +636,9 @@ export const EXTRA_TOPICS: GrammarTopic[] = [
     title: tx("Oraciones temporales: als, wenn, nachdem", "Temporale Nebensätze: als, wenn, nachdem", "Time clauses: als, wenn, nachdem"),
     summary: tx("¿Cuándo pasó? als, wenn, während, bevor, nachdem.", "Wann ist es passiert? als, wenn, während, bevor, nachdem.", "When did it happen? als, wenn, während, bevor, nachdem."),
     what: tx(
-      "Las oraciones temporales dicen cuándo pasa algo. El gran problema para hispanohablantes: cuando puede ser als o wenn en alemán.",
-      "Temporale Nebensätze sagen, wann etwas passiert. Das große Problem für Spanischsprechende: cuando kann im Deutschen als oder wenn sein.",
-      "Time clauses say when something happens. The big trap: English when can be als or wenn in German.",
+      "Las oraciones temporales dicen cuándo pasa algo. La gran trampa: «cuando» puede ser als o wenn.\n1. als: una sola vez en el pasado: Als ich klein war, …\n2. wenn: algo que se repite (siempre que) o algo en el presente o futuro: Wenn ich Zeit habe, …\n3. Otras: während (mientras), bevor (antes de que), nachdem (después de que). El verbo va al final.",
+      "Temporale Nebensätze sagen, wann etwas passiert. Die große Falle: „cuando“ kann als oder wenn sein.\n1. als: einmal in der Vergangenheit: Als ich klein war, …\n2. wenn: etwas Wiederholtes (immer wenn) oder Gegenwart und Zukunft: Wenn ich Zeit habe, …\n3. Weitere: während, bevor, nachdem. Das Verb steht am Ende.",
+      "Time clauses say when something happens. The big trap: “when” can be als or wenn.\n1. als: a single time in the past: Als ich klein war, …\n2. wenn: something repeated (whenever) or in the present or future: Wenn ich Zeit habe, …\n3. Others: während (while), bevor (before), nachdem (after). The verb goes to the end.",
     ),
     steps: [
       tx("Una sola vez en el pasado → [v:als]: Als ich 18 war, …", "Einmal in der Vergangenheit → [v:als]: Als ich 18 war, …", "Once in the past → [v:als]: Als ich 18 war, …"),
@@ -670,9 +670,9 @@ export const EXTRA_TOPICS: GrammarTopic[] = [
     title: tx("dafür, darauf, worüber…", "da- und wo-Wörter", "da- and wo- words"),
     summary: tx("Cómo referirte a cosas con verbos de preposición.", "So verweist du auf Sachen bei Verben mit Präposition.", "Referring to things with prepositional verbs."),
     what: tx(
-      "Cuando un verbo lleva preposición (warten auf) y hablas de una cosa, no usas auf es sino darauf. Para preguntar por una cosa: worauf? Para personas se queda la preposición + pronombre.",
-      "Hat ein Verb eine Präposition (warten auf) und es geht um eine Sache, sagst du nicht auf es, sondern darauf. Für Fragen nach Sachen: worauf? Bei Personen bleibt Präposition + Pronomen.",
-      "When a verb has a preposition (warten auf) and you mean a thing, you don't say auf es but darauf. To ask about a thing: worauf? For people, keep preposition + pronoun.",
+      "Cuando un verbo lleva preposición (warten auf), depende de si hablas de una cosa o de una persona:\n1. Cosa: da(r) + preposición: Ich warte darauf (no «auf es»).\n2. Pregunta por una cosa: wo(r) + preposición: Worauf wartest du?\n3. Persona: preposición + pronombre: Ich warte auf ihn. Auf wen wartest du?",
+      "Hat ein Verb eine Präposition (warten auf), kommt es darauf an, ob es um eine Sache oder eine Person geht:\n1. Sache: da(r) + Präposition: Ich warte darauf (nicht „auf es“).\n2. Frage nach einer Sache: wo(r) + Präposition: Worauf wartest du?\n3. Person: Präposition + Pronomen: Ich warte auf ihn. Auf wen wartest du?",
+      "When a verb has a preposition (warten auf), it depends on whether you mean a thing or a person:\n1. Thing: da(r) + preposition: Ich warte darauf (not “auf es”).\n2. Asking about a thing: wo(r) + preposition: Worauf wartest du?\n3. Person: preposition + pronoun: Ich warte auf ihn. Auf wen wartest du?",
     ),
     steps: [
       tx("¿Es una cosa o una idea? Usa da + preposición: [v:dafür], [v:damit].", "Geht es um eine Sache oder Idee? Nimm da + Präposition: [v:dafür], [v:damit].", "Is it a thing or idea? Use da + preposition: [v:dafür], [v:damit]."),
@@ -706,9 +706,9 @@ export const EXTRA_TOPICS: GrammarTopic[] = [
     title: tx("Futur II: algo ya habrá pasado", "Futur II", "Future perfect (Futur II)"),
     summary: tx("habrá terminado, se habrá olvidado: futuro y suposiciones.", "wird fertig geworden sein: Zukunft und Vermutungen.", "will have finished: future and guesses about the past."),
     what: tx(
-      "El Futur II dice que algo estará terminado en un momento futuro (habré terminado) o expresa una suposición sobre el pasado (se habrá olvidado).",
-      "Das Futur II sagt, dass etwas zu einem Zeitpunkt in der Zukunft abgeschlossen ist, oder es drückt eine Vermutung über die Vergangenheit aus.",
-      "Futur II says something will be finished at a future point (will have finished) or expresses a guess about the past (must have forgotten).",
+      "El Futur II se forma con werden + participio + haben/sein: Ich werde gegessen haben. Tiene dos usos:\n1. Algo terminado en un momento del futuro: Morgen werde ich das Buch gelesen haben (habré leído).\n2. Una suposición sobre el pasado: Er wird es vergessen haben (lo habrá olvidado).",
+      "Das Futur II bildet man mit werden + Partizip + haben/sein. Es hat zwei Bedeutungen:\n1. Etwas ist zu einem Zeitpunkt in der Zukunft fertig: Morgen werde ich das Buch gelesen haben.\n2. Eine Vermutung über die Vergangenheit: Er wird es vergessen haben.",
+      "The Futur II is werden + participle + haben/sein. It has two uses:\n1. Something will be finished at a future point: Morgen werde ich das Buch gelesen haben (will have read).\n2. A guess about the past: Er wird es vergessen haben (he must have forgotten).",
     ),
     steps: [
       tx("Conjuga werden en posición 2: Er [v:wird] …", "Konjugiere werden auf Position 2: Er [v:wird] …", "Conjugate werden in position 2: Er [v:wird] …"),
@@ -742,9 +742,9 @@ export const EXTRA_TOPICS: GrammarTopic[] = [
     title: tx("Modales subjetivos", "Subjektiver Gebrauch der Modalverben", "Subjective use of modal verbs"),
     summary: tx("Er muss krank sein: suposiciones y rumores.", "Er muss krank sein: Vermutungen und Behauptungen.", "Er muss krank sein: guesses and claims."),
     what: tx(
-      "Los modales también expresan qué tan seguro estás de algo o lo que otros afirman: Er muss krank sein (seguro que está enfermo), Sie soll reich sein (dicen que es rica).",
-      "Modalverben zeigen auch, wie sicher du dir bist oder was andere behaupten: Er muss krank sein (fast sicher), Sie soll reich sein (man sagt es).",
-      "Modals can also show how sure you are or what others claim: Er muss krank sein (he must be ill), Sie soll reich sein (she is said to be rich).",
+      "Los modales también pueden mostrar qué tan seguro estás o qué dicen otros:\n1. muss: casi seguro: Er muss krank sein (debe de estar enfermo).\n2. dürfte / könnte: probable / posible: Sie könnte zu Hause sein.\n3. soll: lo dicen otros: Sie soll reich sein (dicen que es rica).\n4. will: lo dice él mismo, pero no lo crees: Er will alles wissen.",
+      "Modalverben zeigen auch, wie sicher du bist oder was andere sagen:\n1. muss: fast sicher: Er muss krank sein.\n2. dürfte / könnte: wahrscheinlich / möglich: Sie könnte zu Hause sein.\n3. soll: andere sagen es: Sie soll reich sein.\n4. will: er sagt es selbst, du glaubst es nicht ganz: Er will alles wissen.",
+      "Modals can also show how sure you are or what others say:\n1. muss: almost certain: Er muss krank sein (he must be ill).\n2. dürfte / könnte: probable / possible: Sie könnte zu Hause sein.\n3. soll: others say so: Sie soll reich sein (she is said to be rich).\n4. will: he claims it, you're not convinced: Er will alles wissen.",
     ),
     steps: [
       tx("Elige el grado de seguridad: [v:muss] (casi seguro) > [v:dürfte] (probable) > [v:kann/könnte] (posible).", "Wähle die Sicherheit: [v:muss] (fast sicher) > [v:dürfte] (wahrscheinlich) > [v:kann/könnte] (möglich).", "Choose the certainty: [v:muss] (almost certain) > [v:dürfte] (probable) > [v:kann/könnte] (possible)."),
@@ -776,9 +776,9 @@ export const EXTRA_TOPICS: GrammarTopic[] = [
     title: tx("Comparaciones irreales: als ob", "Irreale Vergleichssätze: als ob", "Unreal comparisons: als ob"),
     summary: tx("Er tut so, als ob er alles wüsste.", "Er tut so, als ob er alles wüsste.", "Er tut so, als ob er alles wüsste."),
     what: tx(
-      "Con als ob (o als wenn) comparas con algo que no es real: como si. Er tut so, als ob er krank wäre = hace como si estuviera enfermo.",
-      "Mit als ob (oder als wenn) vergleichst du mit etwas, das nicht real ist: Er tut so, als ob er krank wäre.",
-      "With als ob (or als wenn) you compare with something unreal: as if. Er tut so, als ob er krank wäre = he acts as if he were ill.",
+      "Con als ob comparas con algo que no es real («como si»).\n1. Forma: als ob + … + verbo en Konjunktiv II al final: Er tut so, als ob er krank wäre.\n2. Variante corta: als + verbo justo después: Er tut so, als wäre er krank.",
+      "Mit als ob vergleichst du mit etwas, das nicht real ist.\n1. Form: als ob + … + Verb im Konjunktiv II am Ende: Er tut so, als ob er krank wäre.\n2. Kurze Variante: als + Verb direkt danach: Er tut so, als wäre er krank.",
+      "With als ob you compare with something unreal (“as if”).\n1. Form: als ob + … + verb in Konjunktiv II at the end: Er tut so, als ob er krank wäre.\n2. Short version: als + verb right after: Er tut so, als wäre er krank.",
     ),
     steps: [
       tx("Empieza con als ob después de una expresión como Es sieht so aus, Er tut so.", "Beginne mit als ob nach einem Ausdruck wie Es sieht so aus, Er tut so.", "Start with als ob after phrases like Es sieht so aus, Er tut so."),
@@ -812,9 +812,9 @@ export const EXTRA_TOPICS: GrammarTopic[] = [
     title: tx("Condicionales sin wenn", "Konditionalsätze ohne wenn", "Conditionals without wenn"),
     summary: tx("Hätte ich das gewusst, …: el verbo al principio.", "Hätte ich das gewusst, …: das Verb am Anfang.", "Hätte ich das gewusst, …: the verb up front."),
     what: tx(
-      "En registro culto puedes omitir wenn y poner el verbo al principio: Hätte ich das gewusst, wäre ich gekommen (de haberlo sabido, habría venido). Suena elegante y es típico en textos escritos.",
-      "In gehobener Sprache kannst du wenn weglassen und das Verb an den Anfang stellen: Hätte ich das gewusst, wäre ich gekommen. Das klingt elegant und ist typisch für Geschriebenes.",
-      "In elevated style you can drop wenn and put the verb first: Hätte ich das gewusst, wäre ich gekommen (had I known, I would have come). It sounds elegant and is typical of writing.",
+      "En lenguaje culto puedes quitar wenn:\n1. El verbo pasa al principio: Hätte ich das gewusst, … (= Wenn ich das gewusst hätte, …).\n2. La segunda parte suele empezar con so o dann: …, (so) wäre ich gekommen.\nSuena elegante y es típico de textos escritos.",
+      "In gehobener Sprache kannst du wenn weglassen:\n1. Das Verb kommt an den Anfang: Hätte ich das gewusst, … (= Wenn ich das gewusst hätte, …).\n2. Der zweite Teil beginnt oft mit so oder dann: …, (so) wäre ich gekommen.\nDas klingt elegant und ist typisch für Geschriebenes.",
+      "In elevated style you can drop wenn:\n1. The verb moves to the front: Hätte ich das gewusst, … (= Wenn ich das gewusst hätte, …).\n2. The second part often starts with so or dann: …, (so) wäre ich gekommen.\nIt sounds elegant and is typical of writing.",
     ),
     steps: [
       tx("Quita wenn y pon el verbo conjugado en la posición 1: Wenn ich Zeit hätte → [v:Hätte] ich Zeit, …", "Streich wenn und stell das konjugierte Verb auf Position 1: Wenn ich Zeit hätte → [v:Hätte] ich Zeit, …", "Drop wenn and put the conjugated verb in position 1: Wenn ich Zeit hätte → [v:Hätte] ich Zeit, …"),

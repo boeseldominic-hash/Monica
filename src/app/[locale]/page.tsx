@@ -168,7 +168,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {levels.map((l, i) => (
                 <Reveal key={l.code} delay={(i % 3) * 0.08}>
-                  <article className={`h-full rounded-[1.6rem] p-6 transition-transform hover:-translate-y-1 ${LEVEL_COLORS[i]}`}>
+                  <article className={`h-full rounded-[1.6rem] p-6 lift ${LEVEL_COLORS[i]}`}>
                     <div className="flex items-center gap-4">
                       <span className="grid h-16 w-16 place-items-center rounded-2xl bg-paper font-display text-3xl font-bold">{l.code}</span>
                       <div>

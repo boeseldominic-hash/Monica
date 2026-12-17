@@ -78,7 +78,7 @@ export function LearnDashboard({ stats, preview, streak }: { stats: Stats | null
             <Link
               key={l}
               href={`/lernen/ueben/${l.toLowerCase()}`}
-              className={`card group flex items-center gap-4 p-5 transition-transform hover:-translate-y-1 ${COLORS[i]}`}
+              className={`card group flex items-center gap-4 p-5 lift ${COLORS[i]}`}
             >
               <span className="flex size-16 shrink-0 items-center justify-center rounded-2xl border border-ink/10 bg-paper font-display text-2xl font-bold">
                 {l}
@@ -103,7 +103,7 @@ export function LearnDashboard({ stats, preview, streak }: { stats: Stats | null
 
 function HubCard({ href, title, text, color }: { href: "/grammatik" | "/lernen/module" | "/lernen/archiv"; title: string; text: string; color: string }) {
   return (
-    <Link href={href} className={`card flex items-center justify-between gap-4 p-6 transition-transform hover:-translate-y-1 ${color}`}>
+    <Link href={href} className={`card flex items-center justify-between gap-4 p-6 lift ${color}`}>
       <span>
         <span className="block font-display text-2xl font-bold">{title}</span>
         <span className="text-ink-soft">{text}</span>

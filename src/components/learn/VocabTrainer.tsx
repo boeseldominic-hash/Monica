@@ -3,10 +3,11 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { PixelSchnauzer } from "@/components/PixelSchnauzer";
-import { buildSession, checkWord, loadSrs, localDay, MAX_BOX, review, saveSrs, srsKey, srsSummary, type SrsCard } from "@/lib/exercises/srs";
+import { synonymsFor } from "@/lib/exercises/synonyms";
+import { buildSession, checkAnswer, loadSrs, localDay, MAX_BOX, review, saveSrs, srsKey, srsSummary, type SrsCard } from "@/lib/exercises/srs";
 
 export type TrainerWord = { de: string; tr: string; group: string };
-type Result = ReturnType<typeof checkWord> | "skip";
+type Result = ReturnType<typeof checkAnswer>["result"] | "skip";
 
 /**
  * Vokabeltrainer: zeigt die Übersetzung, der Schüler tippt das deutsche Wort.
@@ -21,6 +22,7 @@ export function VocabTrainer({ sources, initial, online }: { sources: { id: stri
   const [pos, setPos] = useState(0);
   const [given, setGiven] = useState("");
   const [result, setResult] = useState<Result | null>(null);
+  const [hintWord, setHintWord] = useState("");
   const [score, setScore] = useState({ right: 0, total: 0 });
   const [retried, setRetried] = useState<Set<string>>(new Set());
   const input = useRef<HTMLInputElement>(null);
@@ -45,8 +47,10 @@ export function VocabTrainer({ sources, initial, online }: { sources: { id: stri
 
   function answer(skip = false) {
     if (!word || result) return;
-    const r: Result = skip ? "skip" : checkWord(word.de, given);
-    const ok = r === "exact" || r === "close";
+    const checked = skip ? { result: "skip" as const, word: word.de } : checkAnswer(word.de, given, synonymsFor(word.de, word.tr));
+    const r: Result = checked.result;
+    setHintWord(checked.word);
+    const ok = r === "exact" || r === "close" || r === "synonym";
     const key = srsKey(word.de);
     const card = review(cards[key], ok);
     const next = { ...cards, [key]: card };
@@ -86,7 +90,7 @@ export function VocabTrainer({ sources, initial, online }: { sources: { id: stri
 
   // ── Sitzung läuft ──
   if (queue && word) {
-    const ok = result === "exact" || result === "close";
+    const ok = result === "exact" || result === "close" || result === "synonym";
     const box = cards[srsKey(word.de)]?.box ?? 0;
     return (
       <div className="card mx-auto mt-6 max-w-xl bg-paper p-6 sm:p-8" data-trainer-card>
@@ -135,7 +139,7 @@ export function VocabTrainer({ sources, initial, online }: { sources: { id: stri
             <PixelSchnauzer size={70} mood={ok ? "happy" : "sad"} pose="sit" />
             <div className="flex-1">
               <p className="font-display text-xl font-bold">{ok ? t("right") : t("notQuite")}</p>
-              <p className="mt-1">{t(result === "skip" ? "wrong" : result, { word: word.de })}</p>
+              <p className="mt-1">{t(result === "skip" ? "wrong" : result, { word: hintWord || word.de })}</p>
               {!ok && <p className="mt-1 text-sm text-ink-soft">{t("again")}</p>}
               {ok && <p className="mt-1 text-sm text-ink-soft">{t("box", { n: box, max: MAX_BOX })}</p>}
             </div>

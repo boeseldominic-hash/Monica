@@ -1031,7 +1031,8 @@
     "doneTitle": "Geschafft!",
     "doneText": "{right} von {total} Wörtern auf Anhieb gewusst. Milly sagt Bescheid, wenn sie wieder dran sind.",
     "more": "Weitere Wörter üben",
-    "overview": "Zur Übersicht"
+    "overview": "Zur Übersicht",
+    "synonym": "Auch richtig! Gesucht war aber: {word}"
   },
   "streak": {
     "title": "Lernserie",

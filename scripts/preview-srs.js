@@ -134,6 +134,19 @@
   const grade = (ans, g) => { if (norm(ans) === norm(g)) return "exact"; if (!norm(g)) return "wrong"; if (plain(ans) === plain(g)) return "close"; return norm(ans).length >= 5 && dist(plain(ans), plain(g)) <= 1 ? "close" : "wrong"; };
   const ART = /^(der|die|das)\s+/i;
   const check = (de, g) => { const r = grade(de, g); if (r !== "wrong") return r; if (ART.test(de) && grade(de.replace(ART, ""), g.trim().replace(ART, "")) !== "wrong") return "article"; return "wrong"; };
+  // Synonyme wie synonyms.ts: gleiche Gruppe in synonyme.json oder gleiche Übersetzung im Wortschatz
+  const strip = (s) => s.trim().toLowerCase().replace(/^(el|la|los|las|un|una|the|a|an|to)\s+/, "").replace(/[.,!?¿¡;:()]/g, "").replace(/\s+/g, " ");
+  const trIdx = new Map();
+  Object.values(S.vocab || {}).forEach((list) => list.forEach(([de, es, en]) => [es, en].forEach((x) => { if (!x) return; const k = strip(x); if (!trIdx.has(k)) trIdx.set(k, new Set()); trIdx.get(k).add(de); })));
+  const synonyms = (de, tr) => { const out = new Set(), low = de.trim().toLowerCase();
+    (S.syn || []).forEach((g) => { if (g.some((w) => w.toLowerCase() === low)) g.forEach((w) => out.add(w)); });
+    (trIdx.get(strip(tr)) || []).forEach((w) => out.add(w));
+    return [...out].filter((w) => w.toLowerCase() !== low); };
+  const checkAnswer = (de, tr, g) => { const r = check(de, g); if (r === "exact" || r === "close") return { r, word: de };
+    const alts = synonyms(de, tr);
+    if (alts.some((a) => { const x = check(a, g); return x === "exact" || x === "close"; })) return { r: "synonym", word: de };
+    if (r === "article") return { r, word: de };
+    const a = alts.find((a) => check(a, g) === "article"); return a ? { r: "article", word: a } : { r: "wrong", word: de }; };
 
   function overview() {
     const src = sources();
@@ -181,8 +194,9 @@
       let answered = false;
       const answer = (skip) => {
         answered = true;
-        const r = skip ? "skip" : check(w.de, input.value);
-        const ok = r === "exact" || r === "close";
+        const c = skip ? { r: "skip", word: w.de } : checkAnswer(w.de, w.tr, input.value);
+        const r = c.r;
+        const ok = r === "exact" || r === "close" || r === "synonym";
         const k = key(w.de), old = srs.cards[k];
         const b = ok ? Math.min(MAX_BOX, (old?.box ?? 0) + 1) : 0;
         srs.cards[k] = { box: b, due: addDays(new Date(), ok ? INTERVALS[b] : 0), right: (old?.right ?? 0) + (ok ? 1 : 0), wrong: (old?.wrong ?? 0) + (ok ? 0 : 1), last: new Date().toISOString() };
@@ -196,7 +210,7 @@
         box.querySelector("[data-skip]").remove();
         const res = box.querySelector("[data-res]");
         res.className = `mt-5 flex items-center gap-4 rounded-2xl p-4 ${ok ? "bg-mint-soft" : "bg-coral-soft"}`;
-        res.innerHTML = `<div class="flex-1"><p class="font-display text-xl font-bold">${esc(ok ? t("right") : t("notQuite"))}</p><p class="mt-1">${esc(t(r === "skip" ? "wrong" : r, { word: w.de }))}</p>
+        res.innerHTML = `<div class="flex-1"><p class="font-display text-xl font-bold">${esc(ok ? t("right") : t("notQuite"))}</p><p class="mt-1">${esc(t(r === "skip" ? "wrong" : r, { word: c.word }))}</p>
           <p class="mt-1 text-sm text-ink-soft">${esc(ok ? t("box", { n: b, max: MAX_BOX }) : t("again"))}</p></div><button type="button" class="btn btn-light !px-3 !py-2 text-sm" aria-label="${esc(t("listen"))}">🔊</button>`;
         res.querySelector("button").addEventListener("click", () => speak(w.de));
         btn.focus();

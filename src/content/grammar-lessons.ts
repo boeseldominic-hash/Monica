@@ -11,9 +11,9 @@ export const LESSONS: Record<string, GrammarLesson> = {
   artikel: {
     category: "nomen",
     what: tx(
-      "El artículo es la palabrita delante del sustantivo: der, die o das. Te dice el género de la palabra. En alemán casi siempre lo necesitas, igual que el o la en español.",
-      "Der Artikel ist das kleine Wort vor dem Nomen: der, die oder das. Er zeigt das Geschlecht des Wortes. Im Deutschen brauchst du ihn fast immer, so wie el oder la im Spanischen.",
-      "The article is the little word in front of a noun: der, die or das. It shows the word's gender. In German you almost always need it, just like el or la in Spanish.",
+      "El artículo es la palabrita delante del sustantivo. Te dice el género:\n1. der: masculino (der Tisch).\n2. die: femenino (die Lampe).\n3. das: neutro (das Buch).\nEn plural siempre die. Casi siempre lo necesitas, igual que «el» o «la».",
+      "Der Artikel ist das kleine Wort vor dem Nomen. Er zeigt das Geschlecht:\n1. der: maskulin (der Tisch).\n2. die: feminin (die Lampe).\n3. das: neutral (das Buch).\nIm Plural immer die. Du brauchst ihn fast immer, so wie el oder la im Spanischen.",
+      "The article is the little word in front of a noun. It shows the gender:\n1. der: masculine (der Tisch).\n2. die: feminine (die Lampe).\n3. das: neuter (das Buch).\nIn the plural always die. You almost always need it, just like el or la in Spanish.",
     ),
     steps: [
       tx("Busca el género en el diccionario: m = [m:der], f = [f:die], n = [n:das].", "Schau das Geschlecht im Wörterbuch nach: m = [m:der], f = [f:die], n = [n:das].", "Look up the gender in the dictionary: m = [m:der], f = [f:die], n = [n:das]."),
@@ -35,9 +35,9 @@ export const LESSONS: Record<string, GrammarLesson> = {
   praesens: {
     category: "verben",
     what: tx(
-      "El presente (Präsens) sirve para lo que pasa ahora, lo que haces normalmente y muchas veces también para el futuro: Morgen fahre ich nach Berlin.",
-      "Das Präsens benutzt du für das, was jetzt passiert, was du normalerweise machst, und oft auch für die Zukunft: Morgen fahre ich nach Berlin.",
-      "The present tense (Präsens) is for what happens now, what you usually do, and often for the future too: Morgen fahre ich nach Berlin.",
+      "El presente (Präsens) tiene tres usos:\n1. Lo que pasa ahora: Ich lerne Deutsch.\n2. Lo que haces normalmente: Ich trinke jeden Morgen Kaffee.\n3. Muchas veces el futuro: Morgen fahre ich nach Berlin.",
+      "Das Präsens hat drei Aufgaben:\n1. Was jetzt passiert: Ich lerne Deutsch.\n2. Was du normalerweise machst: Ich trinke jeden Morgen Kaffee.\n3. Oft auch die Zukunft: Morgen fahre ich nach Berlin.",
+      "The present tense (Präsens) has three uses:\n1. What happens now: Ich lerne Deutsch.\n2. What you usually do: Ich trinke jeden Morgen Kaffee.\n3. Often the future too: Morgen fahre ich nach Berlin.",
     ),
     steps: [
       tx("Toma el infinitivo y quita -en: lernen → lern-.", "Nimm den Infinitiv und streiche -en: lernen → lern-.", "Take the infinitive and drop -en: lernen → lern-."),
@@ -59,9 +59,9 @@ export const LESSONS: Record<string, GrammarLesson> = {
   akkusativ: {
     category: "nomen",
     what: tx(
-      "El acusativo es el caso del objeto directo: la cosa o persona que recibe la acción. Pregunta: ¿wen oder was? (¿a quién o qué?).",
-      "Der Akkusativ ist der Fall für das direkte Objekt: die Sache oder Person, mit der etwas gemacht wird. Frage: Wen oder was?",
-      "The accusative is the case of the direct object: the thing or person the action is done to. Ask: wen oder was? (whom or what?).",
+      "El acusativo es el caso del objeto directo: la persona o cosa que recibe la acción.\n1. Pregunta: Wen oder was? (¿a quién o qué?).\n2. Solo cambia el masculino: der → den, ein → einen: Ich kaufe den Tisch.\n3. Femenino, neutro y plural se quedan igual: die, das, die.",
+      "Der Akkusativ ist der Fall für das direkte Objekt: die Person oder Sache, mit der etwas gemacht wird.\n1. Frage: Wen oder was?\n2. Nur maskulin ändert sich: der → den, ein → einen: Ich kaufe den Tisch.\n3. Feminin, neutral und Plural bleiben gleich: die, das, die.",
+      "The accusative is the case of the direct object: the person or thing the action is done to.\n1. Ask: wen oder was? (whom or what?).\n2. Only the masculine changes: der → den, ein → einen: Ich kaufe den Tisch.\n3. Feminine, neuter and plural stay the same: die, das, die.",
     ),
     steps: [
       tx("Busca el verbo y pregunta: ¿wen oder was? Ich kaufe … → ¿qué? → el objeto.", "Finde das Verb und frag: Wen oder was? Ich kaufe … → was? → das Objekt.", "Find the verb and ask: wen oder was? Ich kaufe … → what? → the object."),
@@ -83,9 +83,9 @@ export const LESSONS: Record<string, GrammarLesson> = {
   dativ: {
     category: "nomen",
     what: tx(
-      "El dativo es el caso del objeto indirecto: la persona que recibe algo. Pregunta: ¿wem? (¿a quién?). Además, algunas preposiciones como mit, bei, von y zu siempre llevan dativo.",
-      "Der Dativ ist der Fall für das indirekte Objekt: die Person, die etwas bekommt. Frage: Wem? Außerdem stehen manche Präpositionen wie mit, bei, von und zu immer mit Dativ.",
-      "The dative is the case of the indirect object: the person who receives something. Ask: wem? (to whom?). Some prepositions such as mit, bei, von and zu always take the dative too.",
+      "El dativo es el caso del objeto indirecto: la persona que recibe algo.\n1. Pregunta: Wem? (¿a quién?): Ich gebe dem Kind ein Buch.\n2. Artículos: der/das → dem, die → der, plural → den (+ -n en el sustantivo).\n3. Algunas preposiciones van siempre con dativo: mit, bei, von, zu, aus, nach, seit.",
+      "Der Dativ ist der Fall für das indirekte Objekt: die Person, die etwas bekommt.\n1. Frage: Wem? Ich gebe dem Kind ein Buch.\n2. Artikel: der/das → dem, die → der, Plural → den (+ -n am Nomen).\n3. Manche Präpositionen stehen immer mit Dativ: mit, bei, von, zu, aus, nach, seit.",
+      "The dative is the case of the indirect object: the person who receives something.\n1. Ask: wem? (to whom?): Ich gebe dem Kind ein Buch.\n2. Articles: der/das → dem, die → der, plural → den (+ -n on the noun).\n3. Some prepositions always take the dative: mit, bei, von, zu, aus, nach, seit.",
     ),
     steps: [
       tx("Pregunta „¿wem?“: Ich gebe … das Buch → ¿a quién? → dativo.", "Frag „Wem?“: Ich gebe … das Buch → wem? → Dativ.", "Ask „wem?“: Ich gebe … das Buch → to whom? → dative."),
@@ -107,9 +107,9 @@ export const LESSONS: Record<string, GrammarLesson> = {
   perfekt: {
     category: "verben",
     what: tx(
-      "El Perfekt es el pasado que más se usa al hablar. Se parece al pretérito perfecto español (he comido), pero en alemán se usa también para todo lo que en español dirías en pretérito (comí).",
-      "Das Perfekt ist die Vergangenheit, die man beim Sprechen am meisten benutzt. Es ähnelt dem spanischen pretérito perfecto (he comido), steht im Deutschen aber auch dort, wo man im Spanischen comí sagt.",
-      "The Perfekt is the past tense used most in speech. It looks like the Spanish pretérito perfecto (he comido), but German also uses it where Spanish would say comí.",
+      "El Perfekt es el pasado que más se usa al hablar. Sirve para «he comido» y también para «comí».\n1. Forma: haben o sein en la posición 2 + participio al final: Ich habe Pizza gegessen.\n2. Con sein: verbos de movimiento o cambio: Ich bin nach Berlin gefahren.\n3. Con haben: casi todos los demás.",
+      "Das Perfekt ist die Vergangenheit, die man beim Sprechen am meisten benutzt. Es steht für „he comido“ und auch für „comí“.\n1. Form: haben oder sein auf Position 2 + Partizip am Ende: Ich habe Pizza gegessen.\n2. Mit sein: Verben der Bewegung oder Veränderung: Ich bin nach Berlin gefahren.\n3. Mit haben: fast alle anderen.",
+      "The Perfekt is the past tense used most in speech. It covers Spanish “he comido” and also “comí”.\n1. Form: haben or sein in position 2 + participle at the end: Ich habe Pizza gegessen.\n2. With sein: verbs of movement or change: Ich bin nach Berlin gefahren.\n3. With haben: almost all others.",
     ),
     steps: [
       tx("Elige el auxiliar: haben casi siempre; sein con movimiento o cambio de estado (gehen, fahren, werden).", "Wähle das Hilfsverb: meistens haben; sein bei Bewegung oder Veränderung (gehen, fahren, werden).", "Pick the helper verb: usually haben; sein for movement or change of state (gehen, fahren, werden)."),
@@ -131,9 +131,9 @@ export const LESSONS: Record<string, GrammarLesson> = {
   modalverben: {
     category: "verben",
     what: tx(
-      "Los verbos modales (können, müssen, wollen, dürfen, sollen, mögen) dicen si algo es posible, necesario, deseado o permitido. Siempre van con otro verbo en infinitivo.",
-      "Modalverben (können, müssen, wollen, dürfen, sollen, mögen) sagen, ob etwas möglich, nötig, gewünscht oder erlaubt ist. Sie stehen immer mit einem zweiten Verb im Infinitiv.",
-      "Modal verbs (können, müssen, wollen, dürfen, sollen, mögen) say whether something is possible, necessary, wanted or allowed. They always come with a second verb in the infinitive.",
+      "Los verbos modales dicen si algo es posible, necesario, deseado o permitido:\n1. können: poder (capacidad, posibilidad).\n2. müssen: tener que.\n3. wollen: querer.\n4. dürfen: tener permiso.\n5. sollen: deber (alguien lo dice).\n6. mögen / möchten: gustar / quisiera.\nEl modal va en la posición 2 y el segundo verbo en infinitivo al final: Ich kann gut schwimmen.",
+      "Modalverben sagen, ob etwas möglich, nötig, gewünscht oder erlaubt ist:\n1. können: Fähigkeit, Möglichkeit.\n2. müssen: Notwendigkeit.\n3. wollen: Wunsch, Plan.\n4. dürfen: Erlaubnis.\n5. sollen: jemand anderes sagt es.\n6. mögen / möchten: gern haben / höflicher Wunsch.\nDas Modalverb steht auf Position 2, das zweite Verb im Infinitiv am Ende: Ich kann gut schwimmen.",
+      "Modal verbs say whether something is possible, necessary, wanted or allowed:\n1. können: can (ability, possibility).\n2. müssen: must, have to.\n3. wollen: want to.\n4. dürfen: may, be allowed to.\n5. sollen: should (someone else says so).\n6. mögen / möchten: like / would like.\nThe modal goes in position 2 and the second verb in the infinitive at the end: Ich kann gut schwimmen.",
     ),
     steps: [
       tx("Conjuga el modal en posición 2: ich [v:kann], du [v:kannst], er [v:kann] (ich y er sin terminación).", "Konjugiere das Modalverb auf Position 2: ich [v:kann], du [v:kannst], er [v:kann] (ich und er ohne Endung).", "Conjugate the modal in position 2: ich [v:kann], du [v:kannst], er [v:kann] (ich and er have no ending)."),
@@ -155,9 +155,9 @@ export const LESSONS: Record<string, GrammarLesson> = {
   wechselpraepositionen: {
     category: "praepositionen",
     what: tx(
-      "Las preposiciones de dos vías (in, an, auf, über, unter, vor, hinter, neben, zwischen) pueden llevar acusativo o dativo. Depende de si hay movimiento hacia un lugar o no.",
-      "Wechselpräpositionen (in, an, auf, über, unter, vor, hinter, neben, zwischen) stehen mal mit Akkusativ, mal mit Dativ. Es kommt darauf an, ob eine Bewegung zu einem Ziel passiert.",
-      "Two-way prepositions (in, an, auf, über, unter, vor, hinter, neben, zwischen) take either the accusative or the dative. It depends on whether there is movement towards a place.",
+      "in, an, auf, über, unter, vor, hinter, neben y zwischen van a veces con acusativo y a veces con dativo:\n1. ¿Wohin? (¿adónde?), hay movimiento hacia un lugar → acusativo: Ich lege das Buch auf den Tisch.\n2. ¿Wo? (¿dónde?), algo está en un lugar → dativo: Das Buch liegt auf dem Tisch.",
+      "in, an, auf, über, unter, vor, hinter, neben und zwischen stehen mal mit Akkusativ, mal mit Dativ:\n1. Wohin? Bewegung zu einem Ziel → Akkusativ: Ich lege das Buch auf den Tisch.\n2. Wo? Etwas ist an einem Ort → Dativ: Das Buch liegt auf dem Tisch.",
+      "in, an, auf, über, unter, vor, hinter, neben and zwischen take either the accusative or the dative:\n1. Wohin? (where to?), movement towards a place → accusative: Ich lege das Buch auf den Tisch.\n2. Wo? (where?), something is at a place → dative: Das Buch liegt auf dem Tisch.",
     ),
     steps: [
       tx("Pregunta: ¿wohin? (¿a dónde?) o ¿wo? (¿dónde?).", "Frag: Wohin? oder Wo?", "Ask: wohin? (where to?) or wo? (where?)."),
@@ -179,9 +179,9 @@ export const LESSONS: Record<string, GrammarLesson> = {
   nebensaetze: {
     category: "satz",
     what: tx(
-      "Una oración subordinada (Nebensatz) depende de otra oración. Empieza con una conjunción como weil, dass, wenn u obwohl, y su verbo conjugado se va al final.",
-      "Ein Nebensatz hängt von einem anderen Satz ab. Er beginnt mit einer Konjunktion wie weil, dass, wenn oder obwohl, und das konjugierte Verb steht am Ende.",
-      "A subordinate clause (Nebensatz) depends on another clause. It starts with a conjunction such as weil, dass, wenn or obwohl, and its conjugated verb goes to the end.",
+      "Una oración subordinada depende de otra oración.\n1. Empieza con una conjunción: weil (porque), dass (que), wenn (si/cuando), obwohl (aunque).\n2. El verbo conjugado va al final: …, weil ich müde bin.\n3. Hay una coma entre las dos oraciones.",
+      "Ein Nebensatz hängt von einem anderen Satz ab.\n1. Er beginnt mit einer Konjunktion: weil, dass, wenn, obwohl.\n2. Das konjugierte Verb steht am Ende: …, weil ich müde bin.\n3. Zwischen den Sätzen steht ein Komma.",
+      "A subordinate clause depends on another clause.\n1. It starts with a conjunction: weil (because), dass (that), wenn (if/when), obwohl (although).\n2. The conjugated verb goes to the end: …, weil ich müde bin.\n3. A comma separates the two clauses.",
     ),
     steps: [
       tx("Empieza con la conjunción después de una coma: …, weil …", "Beginne nach einem Komma mit der Konjunktion: …, weil …", "Start with the conjunction after a comma: …, weil …"),
@@ -203,9 +203,9 @@ export const LESSONS: Record<string, GrammarLesson> = {
   adjektivendungen: {
     category: "adjektive",
     what: tx(
-      "Cuando un adjetivo va delante del sustantivo, recibe una terminación: der rot[v:e] Ball. La terminación depende del artículo, del género y del caso.",
-      "Steht ein Adjektiv vor dem Nomen, bekommt es eine Endung: der rot[v:e] Ball. Die Endung hängt vom Artikel, vom Geschlecht und vom Fall ab.",
-      "When an adjective stands in front of a noun, it gets an ending: der rot[v:e] Ball. The ending depends on the article, the gender and the case.",
+      "Cuando un adjetivo va delante de un sustantivo, lleva una terminación: der rot[v:e] Ball. La terminación depende de:\n1. El artículo: der/die/das, ein/eine o ninguno.\n2. El género: masculino, femenino, neutro o plural.\n3. El caso: nominativo, acusativo, dativo o genitivo.\nDespués de sein no hay terminación: Der Ball ist rot.",
+      "Steht ein Adjektiv vor dem Nomen, bekommt es eine Endung: der rot[v:e] Ball. Die Endung hängt ab von:\n1. dem Artikel: der/die/das, ein/eine oder keiner.\n2. dem Geschlecht: maskulin, feminin, neutral oder Plural.\n3. dem Fall: Nominativ, Akkusativ, Dativ oder Genitiv.\nNach sein gibt es keine Endung: Der Ball ist rot.",
+      "When an adjective stands in front of a noun, it gets an ending: der rot[v:e] Ball. The ending depends on:\n1. The article: der/die/das, ein/eine or none.\n2. The gender: masculine, feminine, neuter or plural.\n3. The case: nominative, accusative, dative or genitive.\nAfter sein there's no ending: Der Ball ist rot.",
     ),
     steps: [
       tx("Con der/die/das: -e en nominativo singular (y acusativo f/n), en todo lo demás -en.", "Mit der/die/das: -e im Nominativ Singular (und Akkusativ f/n), sonst überall -en.", "With der/die/das: -e in nominative singular (and accusative f/n), -en everywhere else."),
@@ -227,9 +227,9 @@ export const LESSONS: Record<string, GrammarLesson> = {
   "konjunktiv-ii": {
     category: "verben",
     what: tx(
-      "El Konjunktiv II expresa deseos, situaciones irreales y peticiones amables, como el condicional y el subjuntivo en español: Ich hätte gern …, Wenn ich Zeit hätte, …",
-      "Der Konjunktiv II drückt Wünsche, irreale Situationen und höfliche Bitten aus: Ich hätte gern …, Wenn ich Zeit hätte, …",
-      "Konjunktiv II expresses wishes, unreal situations and polite requests, like the Spanish conditional and subjunctive: Ich hätte gern …, Wenn ich Zeit hätte, …",
+      "El Konjunktiv II es como el condicional y el subjuntivo del español. Tiene tres usos:\n1. Deseos: Ich hätte gern einen Kaffee.\n2. Situaciones irreales: Wenn ich Zeit hätte, würde ich reisen.\n3. Peticiones amables: Könnten Sie mir helfen?",
+      "Der Konjunktiv II hat drei Aufgaben:\n1. Wünsche: Ich hätte gern einen Kaffee.\n2. Irreale Situationen: Wenn ich Zeit hätte, würde ich reisen.\n3. Höfliche Bitten: Könnten Sie mir helfen?",
+      "Konjunktiv II is like the Spanish conditional and subjunctive. It has three uses:\n1. Wishes: Ich hätte gern einen Kaffee.\n2. Unreal situations: Wenn ich Zeit hätte, würde ich reisen.\n3. Polite requests: Könnten Sie mir helfen?",
     ),
     steps: [
       tx("Con la mayoría de los verbos usa würde + infinitivo: Ich [v:würde] gern [v:reisen].", "Bei den meisten Verben nimmst du würde + Infinitiv: Ich [v:würde] gern [v:reisen].", "For most verbs use würde + infinitive: Ich [v:würde] gern [v:reisen]."),
@@ -251,9 +251,9 @@ export const LESSONS: Record<string, GrammarLesson> = {
   passiv: {
     category: "verben",
     what: tx(
-      "La voz pasiva pone la acción en el centro, no a la persona que la hace: Das Haus wird gebaut (la casa se está construyendo). Se usa mucho en noticias, instrucciones y textos técnicos.",
-      "Das Passiv stellt die Handlung in den Mittelpunkt, nicht die Person, die sie macht: Das Haus wird gebaut. Man findet es oft in Nachrichten, Anleitungen und Fachtexten.",
-      "The passive puts the action in focus, not the person doing it: Das Haus wird gebaut (the house is being built). It's common in news, instructions and technical texts.",
+      "La voz pasiva pone la acción en el centro, no a la persona que la hace.\n1. Forma: werden + participio: Das Haus wird gebaut (la casa se está construyendo).\n2. Quién lo hace (si importa): von + dativo: von den Arbeitern.\n3. Dónde aparece: noticias, instrucciones y textos técnicos.",
+      "Das Passiv stellt die Handlung in den Mittelpunkt, nicht die Person.\n1. Form: werden + Partizip: Das Haus wird gebaut.\n2. Wer es macht (wenn wichtig): von + Dativ: von den Arbeitern.\n3. Wo man es findet: Nachrichten, Anleitungen und Fachtexte.",
+      "The passive puts the action in focus, not the person doing it.\n1. Form: werden + participle: Das Haus wird gebaut (the house is being built).\n2. Who does it (if it matters): von + dative: von den Arbeitern.\n3. Where you find it: news, instructions and technical texts.",
     ),
     steps: [
       tx("Conjuga werden en posición 2: Das Auto [v:wird] …", "Konjugiere werden auf Position 2: Das Auto [v:wird] …", "Conjugate werden in position 2: Das Auto [v:wird] …"),
@@ -275,9 +275,9 @@ export const LESSONS: Record<string, GrammarLesson> = {
   relativsaetze: {
     category: "satz",
     what: tx(
-      "Una oración relativa da más información sobre un sustantivo, como que en español: der Mann, der dort wohnt (el hombre que vive allí). El pronombre relativo cambia según género y caso.",
-      "Ein Relativsatz gibt mehr Informationen über ein Nomen: der Mann, der dort wohnt. Das Relativpronomen ändert sich nach Geschlecht und Fall.",
-      "A relative clause gives more information about a noun, like that or who in English: der Mann, der dort wohnt. The relative pronoun changes with gender and case.",
+      "Una oración relativa da más información sobre un sustantivo, como «que» o «quien»: der Mann, der dort wohnt.\n1. El pronombre tiene el género del sustantivo: der Mann, der …; die Frau, die …\n2. El caso depende de su función en la relativa: der Mann, den ich kenne.\n3. El verbo va al final.",
+      "Ein Relativsatz gibt mehr Informationen über ein Nomen: der Mann, der dort wohnt.\n1. Das Pronomen hat das Geschlecht des Nomens: der Mann, der …; die Frau, die …\n2. Der Fall hängt von seiner Rolle im Relativsatz ab: der Mann, den ich kenne.\n3. Das Verb steht am Ende.",
+      "A relative clause gives more information about a noun, like “who” or “that”: der Mann, der dort wohnt.\n1. The pronoun takes the noun's gender: der Mann, der …; die Frau, die …\n2. Its case depends on its role in the relative clause: der Mann, den ich kenne.\n3. The verb goes to the end.",
     ),
     steps: [
       tx("Género y número vienen del sustantivo: die Frau → [f:die], das Kind → [n:das].", "Geschlecht und Zahl kommen vom Nomen: die Frau → [f:die], das Kind → [n:das].", "Gender and number come from the noun: die Frau → [f:die], das Kind → [n:das]."),
@@ -299,9 +299,9 @@ export const LESSONS: Record<string, GrammarLesson> = {
   genitiv: {
     category: "nomen",
     what: tx(
-      "El genitivo expresa posesión o pertenencia, como de en español: das Auto des Vaters (el coche del padre). También va con preposiciones como wegen, trotz y während.",
-      "Der Genitiv zeigt Besitz oder Zugehörigkeit: das Auto des Vaters. Er steht auch nach Präpositionen wie wegen, trotz und während.",
-      "The genitive expresses possession or belonging, like of or 's: das Auto des Vaters (the father's car). It also follows prepositions such as wegen, trotz and während.",
+      "El genitivo expresa posesión o pertenencia («de»).\n1. Artículos: der/das → des (+ -s en el sustantivo), die → der: das Auto des Vaters, die Tasche der Frau.\n2. Nombres propios: solo -s: Monicas Buch.\n3. Algunas preposiciones van con genitivo: wegen, trotz, während.",
+      "Der Genitiv zeigt Besitz oder Zugehörigkeit.\n1. Artikel: der/das → des (+ -s am Nomen), die → der: das Auto des Vaters, die Tasche der Frau.\n2. Namen: nur -s: Monicas Buch.\n3. Manche Präpositionen stehen mit Genitiv: wegen, trotz, während.",
+      "The genitive expresses possession or belonging (of, 's).\n1. Articles: der/das → des (+ -s on the noun), die → der: das Auto des Vaters, die Tasche der Frau.\n2. Names: just -s: Monicas Buch.\n3. Some prepositions take the genitive: wegen, trotz, während.",
     ),
     steps: [
       tx("Masculino y neutro: [m:des] y el sustantivo recibe -s o -es: des Vater[m:s].", "Maskulin und neutral: [m:des], und das Nomen bekommt -s oder -es: des Vater[m:s].", "Masculine and neuter: [m:des], and the noun gets -s or -es: des Vater[m:s]."),
@@ -323,9 +323,9 @@ export const LESSONS: Record<string, GrammarLesson> = {
   "zweiteilige-konnektoren": {
     category: "satz",
     what: tx(
-      "Los conectores dobles unen dos ideas con dos partes: sowohl … als auch (tanto … como), weder … noch (ni … ni), entweder … oder (o … o), nicht nur … sondern auch (no solo … sino también).",
-      "Zweiteilige Konnektoren verbinden zwei Ideen mit zwei Teilen: sowohl … als auch, weder … noch, entweder … oder, nicht nur … sondern auch.",
-      "Two-part connectors link two ideas with two pieces: sowohl … als auch (both … and), weder … noch (neither … nor), entweder … oder (either … or), nicht nur … sondern auch (not only … but also).",
+      "Estos conectores tienen dos partes y unen dos ideas:\n1. sowohl … als auch: tanto … como.\n2. weder … noch: ni … ni.\n3. entweder … oder: o … o.\n4. nicht nur … sondern auch: no solo … sino también.\n5. zwar … aber: es cierto que … pero.",
+      "Diese Konnektoren haben zwei Teile und verbinden zwei Ideen:\n1. sowohl … als auch: beides.\n2. weder … noch: keins von beiden.\n3. entweder … oder: eins von beiden.\n4. nicht nur … sondern auch: das eine und dazu das andere.\n5. zwar … aber: Einschränkung.",
+      "These connectors have two parts and link two ideas:\n1. sowohl … als auch: both … and.\n2. weder … noch: neither … nor.\n3. entweder … oder: either … or.\n4. nicht nur … sondern auch: not only … but also.\n5. zwar … aber: admittedly … but.",
     ),
     steps: [
       tx("Elige el significado: suma (sowohl … als auch), negación doble (weder … noch) o alternativa (entweder … oder).", "Wähle die Bedeutung: beides (sowohl … als auch), keins von beiden (weder … noch) oder eins von beiden (entweder … oder).", "Pick the meaning: both (sowohl … als auch), neither (weder … noch) or one of two (entweder … oder)."),
@@ -347,9 +347,9 @@ export const LESSONS: Record<string, GrammarLesson> = {
   "n-deklination": {
     category: "nomen",
     what: tx(
-      "La n-declinación es un grupo de sustantivos masculinos que reciben -n o -en en todos los casos excepto en nominativo: der Student, aber den Student[m:en].",
-      "Die n-Deklination ist eine Gruppe maskuliner Nomen, die in allen Fällen außer dem Nominativ -n oder -en bekommen: der Student, aber den Student[m:en].",
-      "The n-declension is a group of masculine nouns that take -n or -en in every case except the nominative: der Student, but den Student[m:en].",
+      "La n-Deklination es un grupo de sustantivos masculinos con una terminación especial:\n1. En todos los casos excepto el nominativo llevan -n o -en: der Student, den Student[m:en], dem Student[m:en].\n2. Son sobre todo personas y animales: der Junge, der Kollege, der Mensch, der Löwe.\n3. Muchos terminan en -e, -ent, -ist o -ant.",
+      "Die n-Deklination ist eine Gruppe maskuliner Nomen mit einer besonderen Endung:\n1. In allen Fällen außer dem Nominativ bekommen sie -n oder -en: der Student, den Student[m:en], dem Student[m:en].\n2. Es sind vor allem Personen und Tiere: der Junge, der Kollege, der Mensch, der Löwe.\n3. Viele enden auf -e, -ent, -ist oder -ant.",
+      "The n-declension is a group of masculine nouns with a special ending:\n1. In every case except the nominative they take -n or -en: der Student, den Student[m:en], dem Student[m:en].\n2. They're mostly people and animals: der Junge, der Kollege, der Mensch, der Löwe.\n3. Many end in -e, -ent, -ist or -ant.",
     ),
     steps: [
       tx("Reconócelos: masculinos en -e (der Junge, der Kollege), en -ent, -ant, -ist (der Student, der Polizist) y algunos más (der Mensch, der Herr).", "Erkenne sie: maskulin auf -e (der Junge, der Kollege), auf -ent, -ant, -ist (der Student, der Polizist) und einige mehr (der Mensch, der Herr).", "Spot them: masculine in -e (der Junge, der Kollege), in -ent, -ant, -ist (der Student, der Polizist) and a few more (der Mensch, der Herr)."),
@@ -371,9 +371,9 @@ export const LESSONS: Record<string, GrammarLesson> = {
   nominalstil: {
     category: "stil",
     what: tx(
-      "El estilo nominal convierte verbos en sustantivos para sonar más formal y compacto: Weil es regnet → wegen des Regens. Es típico en textos académicos, informes y noticias.",
-      "Im Nominalstil werden Verben zu Nomen, damit der Text formeller und kürzer klingt: Weil es regnet → wegen des Regens. Typisch für Fachtexte, Berichte und Nachrichten.",
-      "Nominal style turns verbs into nouns to sound more formal and compact: Weil es regnet → wegen des Regens. It's typical of academic texts, reports and news.",
+      "En el estilo nominal los verbos se convierten en sustantivos.\n1. Ejemplo: Weil es regnet → wegen des Regens.\n2. Efecto: el texto suena más formal y más corto.\n3. Dónde aparece: textos académicos, informes y noticias.",
+      "Im Nominalstil werden Verben zu Nomen.\n1. Beispiel: Weil es regnet → wegen des Regens.\n2. Wirkung: Der Text klingt formeller und kürzer.\n3. Wo man es findet: Fachtexte, Berichte und Nachrichten.",
+      "Nominal style turns verbs into nouns.\n1. Example: Weil es regnet → wegen des Regens.\n2. Effect: the text sounds more formal and compact.\n3. Where you find it: academic texts, reports and news.",
     ),
     steps: [
       tx("Convierte el verbo en sustantivo: entscheiden → [f:die] Entscheidung, ankommen → [f:die] Ankunft.", "Mach aus dem Verb ein Nomen: entscheiden → [f:die] Entscheidung, ankommen → [f:die] Ankunft.", "Turn the verb into a noun: entscheiden → [f:die] Entscheidung, ankommen → [f:die] Ankunft."),
@@ -395,9 +395,9 @@ export const LESSONS: Record<string, GrammarLesson> = {
   partizipialattribute: {
     category: "adjektive",
     what: tx(
-      "Un atributo participial es un participio usado como adjetivo delante del sustantivo. Sustituye una oración relativa: das Kind, das lacht → das lachend[v:e] Kind.",
-      "Ein Partizipialattribut ist ein Partizip, das wie ein Adjektiv vor dem Nomen steht. Es ersetzt einen Relativsatz: das Kind, das lacht → das lachend[v:e] Kind.",
-      "A participial attribute is a participle used as an adjective in front of a noun. It replaces a relative clause: das Kind, das lacht → das lachend[v:e] Kind.",
+      "Un atributo participial es un participio que funciona como adjetivo delante del sustantivo. Reemplaza una oración relativa:\n1. Participio I (activo, ahora): das Kind, das lacht → das lachend[v:e] Kind.\n2. Participio II (pasivo, terminado): das Haus, das renoviert wurde → das renoviert[v:e] Haus.\nLleva terminación de adjetivo.",
+      "Ein Partizipialattribut ist ein Partizip, das wie ein Adjektiv vor dem Nomen steht. Es ersetzt einen Relativsatz:\n1. Partizip I (aktiv, gleichzeitig): das Kind, das lacht → das lachend[v:e] Kind.\n2. Partizip II (passiv, abgeschlossen): das Haus, das renoviert wurde → das renoviert[v:e] Haus.\nEs bekommt eine Adjektivendung.",
+      "A participial attribute is a participle used as an adjective in front of a noun. It replaces a relative clause:\n1. Participle I (active, ongoing): das Kind, das lacht → das lachend[v:e] Kind.\n2. Participle II (passive, finished): das Haus, das renoviert wurde → das renoviert[v:e] Haus.\nIt takes an adjective ending.",
     ),
     steps: [
       tx("Acción activa y simultánea → Partizip I (infinitivo + d): lachen → lachen[v:d].", "Aktiv und gleichzeitig → Partizip I (Infinitiv + d): lachen → lachen[v:d].", "Active and simultaneous → Partizip I (infinitive + d): lachen → lachen[v:d]."),
@@ -419,9 +419,9 @@ export const LESSONS: Record<string, GrammarLesson> = {
   "konjunktiv-i": {
     category: "verben",
     what: tx(
-      "El Konjunktiv I se usa en el discurso indirecto, sobre todo en noticias: Der Minister sagt, er sei zufrieden. Muestra que repites lo que otra persona dijo, sin decir si es verdad.",
-      "Den Konjunktiv I benutzt man für die indirekte Rede, vor allem in Nachrichten: Der Minister sagt, er sei zufrieden. Er zeigt, dass du wiedergibst, was jemand gesagt hat, ohne es zu bewerten.",
-      "Konjunktiv I is used for reported speech, especially in the news: Der Minister sagt, er sei zufrieden. It shows you're passing on what someone said without vouching for it.",
+      "El Konjunktiv I sirve para el estilo indirecto, sobre todo en las noticias.\n1. Uso: repites lo que dijo alguien sin decir si es verdad: Der Minister sagt, er sei zufrieden.\n2. Forma: raíz del verbo + -e: er habe, er komme; sein → er sei.\n3. Si es igual al indicativo, se usa el Konjunktiv II: sie hätten.",
+      "Den Konjunktiv I benutzt man für die indirekte Rede, vor allem in Nachrichten.\n1. Zweck: Du gibst wieder, was jemand gesagt hat, ohne es zu bewerten: Der Minister sagt, er sei zufrieden.\n2. Form: Verbstamm + -e: er habe, er komme; sein → er sei.\n3. Ist die Form gleich wie der Indikativ, nimmt man den Konjunktiv II: sie hätten.",
+      "Konjunktiv I is used for reported speech, especially in the news.\n1. Purpose: you pass on what someone said without vouching for it: Der Minister sagt, er sei zufrieden.\n2. Form: verb stem + -e: er habe, er komme; sein → er sei.\n3. If it looks like the indicative, use Konjunktiv II: sie hätten.",
     ),
     steps: [
       tx("Toma la raíz del infinitivo y agrega -e: haben → er hab[v:e], kommen → er komm[v:e].", "Nimm den Infinitivstamm und hänge -e an: haben → er hab[v:e], kommen → er komm[v:e].", "Take the infinitive stem and add -e: haben → er hab[v:e], kommen → er komm[v:e]."),
@@ -443,9 +443,9 @@ export const LESSONS: Record<string, GrammarLesson> = {
   "passiv-ersatzformen": {
     category: "stil",
     what: tx(
-      "Las alternativas a la pasiva expresan lo mismo que una pasiva (a menudo con können o müssen) pero de otra forma: Das Problem ist zu lösen = Das Problem kann/muss gelöst werden.",
-      "Passiv-Ersatzformen sagen dasselbe wie ein Passiv (oft mit können oder müssen), nur anders: Das Problem ist zu lösen = Das Problem kann/muss gelöst werden.",
-      "Passive alternatives say the same as a passive (often with können or müssen) in another way: Das Problem ist zu lösen = Das Problem kann/muss gelöst werden.",
+      "Estas formas dicen lo mismo que una pasiva (a menudo con können o müssen), pero de otra manera:\n1. sein + zu + infinitivo: Das Problem ist zu lösen (= kann/muss gelöst werden).\n2. sich lassen + infinitivo: Das lässt sich ändern (= kann geändert werden).\n3. Adjetivo en -bar: Das ist machbar (= kann gemacht werden).",
+      "Passiv-Ersatzformen sagen dasselbe wie ein Passiv (oft mit können oder müssen), nur anders:\n1. sein + zu + Infinitiv: Das Problem ist zu lösen (= kann/muss gelöst werden).\n2. sich lassen + Infinitiv: Das lässt sich ändern (= kann geändert werden).\n3. Adjektiv auf -bar: Das ist machbar (= kann gemacht werden).",
+      "Passive alternatives say the same as a passive (often with können or müssen) in another way:\n1. sein + zu + infinitive: Das Problem ist zu lösen (= kann/muss gelöst werden).\n2. sich lassen + infinitive: Das lässt sich ändern (= kann geändert werden).\n3. Adjective in -bar: Das ist machbar (= kann gemacht werden).",
     ),
     steps: [
       tx("sein + zu + infinitivo = posibilidad o necesidad: Der Antrag [v:ist] bis Freitag [v:abzugeben].", "sein + zu + Infinitiv = Möglichkeit oder Pflicht: Der Antrag [v:ist] bis Freitag [v:abzugeben].", "sein + zu + infinitive = possibility or obligation: Der Antrag [v:ist] bis Freitag [v:abzugeben]."),
@@ -467,9 +467,9 @@ export const LESSONS: Record<string, GrammarLesson> = {
   funktionsverbgefuege: {
     category: "stil",
     what: tx(
-      "Un Funktionsverbgefüge es una combinación fija de sustantivo + verbo que significa lo mismo que un verbo simple, pero suena más formal: eine Entscheidung treffen = entscheiden.",
-      "Ein Funktionsverbgefüge ist eine feste Verbindung aus Nomen und Verb, die dasselbe bedeutet wie ein einfaches Verb, aber formeller klingt: eine Entscheidung treffen = entscheiden.",
-      "A Funktionsverbgefüge is a fixed noun + verb combination that means the same as a simple verb but sounds more formal: eine Entscheidung treffen = entscheiden.",
+      "Un Funktionsverbgefüge es una combinación fija de sustantivo + verbo.\n1. Significa lo mismo que un verbo simple: eine Entscheidung treffen = entscheiden.\n2. Suena más formal: típico de textos oficiales y de trabajo.\n3. El verbo pierde casi todo su significado; el sentido está en el sustantivo.",
+      "Ein Funktionsverbgefüge ist eine feste Verbindung aus Nomen + Verb.\n1. Es bedeutet dasselbe wie ein einfaches Verb: eine Entscheidung treffen = entscheiden.\n2. Es klingt formeller: typisch für Amts- und Berufstexte.\n3. Das Verb verliert fast seine Bedeutung; der Sinn steckt im Nomen.",
+      "A Funktionsverbgefüge is a fixed noun + verb combination.\n1. It means the same as a simple verb: eine Entscheidung treffen = entscheiden.\n2. It sounds more formal: typical of official and work texts.\n3. The verb loses most of its meaning; the sense is in the noun.",
     ),
     steps: [
       tx("El significado está en el sustantivo: Kritik üben = kritisieren.", "Die Bedeutung steckt im Nomen: Kritik üben = kritisieren.", "The meaning sits in the noun: Kritik üben = kritisieren."),
@@ -491,9 +491,9 @@ export const LESSONS: Record<string, GrammarLesson> = {
   modalpartikeln: {
     category: "stil",
     what: tx(
-      "Las partículas modales (doch, ja, mal, eben, halt, denn, wohl) no cambian el contenido de la frase, pero sí el tono: suavizan, refuerzan o muestran sorpresa. Son típicas del alemán hablado.",
-      "Modalpartikeln (doch, ja, mal, eben, halt, denn, wohl) ändern nicht den Inhalt, aber den Ton: Sie machen freundlicher, stärker oder zeigen Überraschung. Typisch für gesprochenes Deutsch.",
-      "Modal particles (doch, ja, mal, eben, halt, denn, wohl) don't change the content of a sentence, but they change its tone: softer, stronger or surprised. They're typical of spoken German.",
+      "Las partículas modales no cambian el contenido, sino el tono. Son típicas del alemán hablado:\n1. mal: suaviza: Komm mal her!\n2. doch: insiste o reprocha: Komm doch mit!\n3. ja: algo que ambos ya saben: Das ist ja toll!\n4. denn: hace la pregunta más amable: Wie geht's denn?\n5. halt / eben: así es, no se puede cambiar.\n6. wohl: suposición.",
+      "Modalpartikeln ändern nicht den Inhalt, sondern den Ton. Sie sind typisch für gesprochenes Deutsch:\n1. mal: macht freundlicher: Komm mal her!\n2. doch: drängt oder widerspricht: Komm doch mit!\n3. ja: etwas, das beide schon wissen: Das ist ja toll!\n4. denn: macht Fragen freundlicher: Wie geht's denn?\n5. halt / eben: Es ist so, man kann es nicht ändern.\n6. wohl: Vermutung.",
+      "Modal particles don't change the content, only the tone. They're typical of spoken German:\n1. mal: softens: Komm mal her!\n2. doch: urges or contradicts: Komm doch mit!\n3. ja: something both people already know: Das ist ja toll!\n4. denn: makes questions friendlier: Wie geht's denn?\n5. halt / eben: that's how it is, can't be changed.\n6. wohl: a guess.",
     ),
     steps: [
       tx("Decide el tono: mal suaviza una petición, doch insiste, ja indica algo conocido, denn muestra interés en preguntas.", "Wähle den Ton: mal macht eine Bitte weicher, doch betont, ja zeigt Bekanntes, denn zeigt Interesse in Fragen.", "Choose the tone: mal softens a request, doch insists, ja marks something known, denn shows interest in questions."),

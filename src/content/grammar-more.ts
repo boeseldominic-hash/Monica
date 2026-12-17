@@ -14,9 +14,9 @@ export const MORE_TOPICS: GrammarTopic[] = [
     title: tx("Preposiciones con acusativo o dativo", "Präpositionen mit Akkusativ oder Dativ", "Prepositions with accusative or dative"),
     summary: tx("für, ohne, durch … y mit, bei, nach, zu …", "für, ohne, durch … und mit, bei, nach, zu …", "für, ohne, durch … and mit, bei, nach, zu …"),
     what: tx(
-      "Muchas preposiciones tienen un caso fijo. Algunas siempre van con acusativo, otras siempre con dativo. No importa si hay movimiento o no: el caso nunca cambia.",
-      "Viele Präpositionen haben einen festen Kasus. Manche stehen immer mit Akkusativ, andere immer mit Dativ. Bewegung spielt hier keine Rolle: Der Kasus ändert sich nie.",
-      "Many prepositions have a fixed case. Some always take the accusative, others always the dative. Movement doesn't matter here: the case never changes.",
+      "Muchas preposiciones tienen un caso fijo. Aquí el movimiento no importa:\n1. Siempre acusativo: durch, für, gegen, ohne, um.\n2. Siempre dativo: aus, bei, mit, nach, seit, von, zu.",
+      "Viele Präpositionen haben einen festen Fall. Bewegung spielt hier keine Rolle:\n1. Immer Akkusativ: durch, für, gegen, ohne, um.\n2. Immer Dativ: aus, bei, mit, nach, seit, von, zu.",
+      "Many prepositions have a fixed case. Movement doesn't matter here:\n1. Always accusative: durch, für, gegen, ohne, um.\n2. Always dative: aus, bei, mit, nach, seit, von, zu.",
     ),
     steps: [
       tx("Aprende el grupo del acusativo: durch, für, gegen, ohne, um (truco: DOGFU).", "Lerne die Akkusativ-Gruppe: durch, für, gegen, ohne, um (Merkwort: DOGFU).", "Learn the accusative group: durch, für, gegen, ohne, um (mnemonic: DOGFU)."),
@@ -58,9 +58,9 @@ export const MORE_TOPICS: GrammarTopic[] = [
     title: tx("Conectores: und, aber, denn, deshalb", "Konnektoren: und, aber, denn, deshalb", "Connectors: und, aber, denn, deshalb"),
     summary: tx("Unir dos oraciones principales y dónde va el verbo.", "Zwei Hauptsätze verbinden und wo das Verb steht.", "Joining two main clauses and where the verb goes."),
     what: tx(
-      "Algunos conectores unen dos oraciones sin cambiar el orden: und, aber, oder, denn, sondern. Otros (deshalb, trotzdem, dann) ocupan la posición 1 y el verbo viene justo después.",
-      "Manche Konnektoren verbinden zwei Sätze, ohne die Wortstellung zu ändern: und, aber, oder, denn, sondern. Andere (deshalb, trotzdem, dann) stehen auf Position 1, und das Verb kommt direkt danach.",
-      "Some connectors join two clauses without changing word order: und, aber, oder, denn, sondern. Others (deshalb, trotzdem, dann) take position 1, and the verb follows directly.",
+      "Hay dos grupos de conectores:\n1. und, aber, oder, denn, sondern: unen dos oraciones sin cambiar el orden.\n2. deshalb, trotzdem, dann: ocupan la posición 1 y el verbo viene justo después.",
+      "Es gibt zwei Gruppen von Konnektoren:\n1. und, aber, oder, denn, sondern: verbinden zwei Sätze, ohne die Wortstellung zu ändern.\n2. deshalb, trotzdem, dann: stehen auf Position 1, das Verb kommt direkt danach.",
+      "There are two groups of connectors:\n1. und, aber, oder, denn, sondern: join two clauses without changing word order.\n2. deshalb, trotzdem, dann: take position 1, and the verb follows directly.",
     ),
     steps: [
       tx("Posición 0 (no cuentan): und, aber, oder, denn, sondern → Ich bin müde, denn ich [v:habe] viel gearbeitet.", "Position 0 (zählen nicht): und, aber, oder, denn, sondern → Ich bin müde, denn ich [v:habe] viel gearbeitet.", "Position 0 (don't count): und, aber, oder, denn, sondern → Ich bin müde, denn ich [v:habe] viel gearbeitet."),
@@ -93,9 +93,9 @@ export const MORE_TOPICS: GrammarTopic[] = [
     title: tx("Preguntas indirectas", "Indirekte Fragen", "Indirect questions"),
     summary: tx("Können Sie mir sagen, wo …? / Ich weiß nicht, ob …", "Können Sie mir sagen, wo …? / Ich weiß nicht, ob …", "Können Sie mir sagen, wo …? / Ich weiß nicht, ob …"),
     what: tx(
-      "Una pregunta indirecta está dentro de otra oración. Suena más cortés: en vez de «¿Dónde está la estación?» dices «¿Puede decirme dónde está la estación?». En alemán el verbo va al final.",
-      "Eine indirekte Frage steckt in einem anderen Satz. Sie klingt höflicher: Statt „Wo ist der Bahnhof?“ sagst du „Können Sie mir sagen, wo der Bahnhof ist?“. Das Verb steht am Ende.",
-      "An indirect question sits inside another sentence. It sounds more polite: instead of “Where is the station?” you say “Can you tell me where the station is?”. The verb goes to the end.",
+      "Una pregunta indirecta va dentro de otra oración y suena más amable.\n1. Pregunta con palabra interrogativa: Wo ist der Bahnhof? → Können Sie mir sagen, wo der Bahnhof ist?\n2. Pregunta de sí/no: con ob: Ist er da? → Weißt du, ob er da ist?\n3. El verbo va al final.",
+      "Eine indirekte Frage steckt in einem anderen Satz und klingt höflicher.\n1. W-Frage: Wo ist der Bahnhof? → Können Sie mir sagen, wo der Bahnhof ist?\n2. Ja/Nein-Frage: mit ob: Ist er da? → Weißt du, ob er da ist?\n3. Das Verb steht am Ende.",
+      "An indirect question sits inside another sentence and sounds more polite.\n1. Question word: Wo ist der Bahnhof? → Können Sie mir sagen, wo der Bahnhof ist?\n2. Yes/no question: with ob: Ist er da? → Weißt du, ob er da ist?\n3. The verb goes to the end.",
     ),
     steps: [
       tx("Empieza con una frase introductoria: Können Sie mir sagen, … / Ich weiß nicht, … / Weißt du, …", "Beginne mit einem Einleitungssatz: Können Sie mir sagen, … / Ich weiß nicht, … / Weißt du, …", "Start with an introductory clause: Können Sie mir sagen, … / Ich weiß nicht, … / Weißt du, …"),
@@ -127,9 +127,9 @@ export const MORE_TOPICS: GrammarTopic[] = [
     title: tx("El verbo lassen", "Das Verb lassen", "The verb lassen"),
     summary: tx("Dejar, permitir y mandar hacer algo.", "Erlauben, nicht tun und etwas machen lassen.", "Let, leave and have something done."),
     what: tx(
-      "lassen tiene varios significados: dejar algo en un lugar (Ich lasse das Handy zu Hause), permitir (Sie lässt mich fahren) y mandar hacer algo a otra persona (Ich lasse mein Auto reparieren).",
-      "lassen hat mehrere Bedeutungen: etwas irgendwo nicht mitnehmen (Ich lasse das Handy zu Hause), erlauben (Sie lässt mich fahren) und etwas von jemand anderem machen lassen (Ich lasse mein Auto reparieren).",
-      "lassen has several meanings: leave something somewhere (Ich lasse das Handy zu Hause), allow (Sie lässt mich fahren) and have someone else do something (Ich lasse mein Auto reparieren).",
+      "lassen tiene tres significados principales:\n1. Dejar algo en un lugar: Ich lasse das Handy zu Hause.\n2. Permitir: Sie lässt mich fahren (me deja manejar).\n3. Hacer que otro lo haga: Ich lasse mein Auto reparieren (llevo el coche a reparar).",
+      "lassen hat drei wichtige Bedeutungen:\n1. Etwas irgendwo nicht mitnehmen: Ich lasse das Handy zu Hause.\n2. Erlauben: Sie lässt mich fahren.\n3. Jemand anderen etwas machen lassen: Ich lasse mein Auto reparieren.",
+      "lassen has three main meanings:\n1. Leave something somewhere: Ich lasse das Handy zu Hause.\n2. Allow: Sie lässt mich fahren (she lets me drive).\n3. Have someone else do something: Ich lasse mein Auto reparieren (I'm having my car repaired).",
     ),
     steps: [
       tx("Conjuga lassen con cambio de vocal: ich lasse, du [v:lässt], er [v:lässt].", "Konjugiere lassen mit Vokalwechsel: ich lasse, du [v:lässt], er [v:lässt].", "Conjugate lassen with a vowel change: ich lasse, du [v:lässt], er [v:lässt]."),
@@ -161,9 +161,9 @@ export const MORE_TOPICS: GrammarTopic[] = [
     title: tx("Finalidad: um … zu y damit", "Finalsätze: um … zu und damit", "Purpose clauses: um … zu and damit"),
     summary: tx("Decir para qué haces algo.", "Sagen, wozu man etwas macht.", "Saying what something is for."),
     what: tx(
-      "Para expresar finalidad («para…») hay dos opciones. um … zu con infinitivo cuando el sujeto es el mismo; damit con oración completa cuando el sujeto cambia (o también si es el mismo).",
-      "Für einen Zweck („wozu?“) gibt es zwei Möglichkeiten: um … zu mit Infinitiv, wenn das Subjekt gleich bleibt, und damit mit ganzem Nebensatz, wenn das Subjekt wechselt (oder auch, wenn es gleich ist).",
-      "To express purpose (“in order to”) there are two options: um … zu with an infinitive when the subject is the same, and damit with a full clause when the subject changes (or also when it's the same).",
+      "Para decir «para qué» hay dos opciones:\n1. um … zu + infinitivo: cuando el sujeto es el mismo.\n2. damit + oración completa: cuando el sujeto cambia (también vale si es el mismo).",
+      "Für einen Zweck („wozu?“) gibt es zwei Möglichkeiten:\n1. um … zu + Infinitiv: wenn das Subjekt gleich bleibt.\n2. damit + ganzer Nebensatz: wenn das Subjekt wechselt (geht auch, wenn es gleich ist).",
+      "To say what something is for (“in order to”) there are two options:\n1. um … zu + infinitive: when the subject stays the same.\n2. damit + full clause: when the subject changes (also fine when it's the same).",
     ),
     steps: [
       tx("¿Mismo sujeto? → um + … + zu + infinitivo: Ich lerne, um die Prüfung zu [v:bestehen].", "Gleiches Subjekt? → um + … + zu + Infinitiv: Ich lerne, um die Prüfung zu [v:bestehen].", "Same subject? → um + … + zu + infinitive: Ich lerne, um die Prüfung zu [v:bestehen]."),
@@ -195,9 +195,9 @@ export const MORE_TOPICS: GrammarTopic[] = [
     title: tx("Concesión: obwohl y trotzdem", "Konzessivsätze: obwohl und trotzdem", "Concession: obwohl and trotzdem"),
     summary: tx("Decir «aunque» y «a pesar de eso».", "„Obwohl“ und „trotzdem“ richtig verwenden.", "Saying “although” and “nevertheless”."),
     what: tx(
-      "Una concesión expresa un contraste inesperado: «Aunque llueve, vamos a la playa». obwohl abre una oración subordinada (verbo al final); trotzdem está en la oración principal (verbo justo después).",
-      "Ein Konzessivsatz drückt einen unerwarteten Gegensatz aus: „Obwohl es regnet, gehen wir an den Strand.“ obwohl leitet einen Nebensatz ein (Verb am Ende); trotzdem steht im Hauptsatz (Verb direkt danach).",
-      "A concessive clause expresses an unexpected contrast: “Although it's raining, we're going to the beach.” obwohl starts a subordinate clause (verb last); trotzdem stands in the main clause (verb right after).",
+      "Una concesión expresa un contraste inesperado: «Aunque llueve, vamos a la playa». Hay dos formas:\n1. obwohl: abre una oración subordinada (verbo al final).\n2. trotzdem: está en la oración principal (verbo justo después).",
+      "Ein Konzessivsatz drückt einen unerwarteten Gegensatz aus: „Obwohl es regnet, gehen wir an den Strand.“ Es gibt zwei Formen:\n1. obwohl: leitet einen Nebensatz ein (Verb am Ende).\n2. trotzdem: steht im Hauptsatz (Verb direkt danach).",
+      "A concessive clause expresses an unexpected contrast: “Although it's raining, we're going to the beach.” There are two forms:\n1. obwohl: starts a subordinate clause (verb last).\n2. trotzdem: stands in the main clause (verb right after).",
     ),
     steps: [
       tx("obwohl + … + verbo al final: Obwohl ich müde [v:bin], …", "obwohl + … + Verb am Ende: Obwohl ich müde [v:bin], …", "obwohl + … + verb last: Obwohl ich müde [v:bin], …"),
@@ -230,9 +230,9 @@ export const MORE_TOPICS: GrammarTopic[] = [
     title: tx("Preposiciones con genitivo", "Präpositionen mit Genitiv", "Prepositions with the genitive"),
     summary: tx("wegen, trotz, während, aufgrund, innerhalb …", "wegen, trotz, während, aufgrund, innerhalb …", "wegen, trotz, während, aufgrund, innerhalb …"),
     what: tx(
-      "En la lengua escrita y formal muchas preposiciones rigen genitivo. Son típicas de noticias, cartas formales y exámenes B2.",
-      "In der geschriebenen und formellen Sprache stehen viele Präpositionen mit Genitiv. Sie sind typisch für Nachrichten, formelle Briefe und B2-Prüfungen.",
-      "In written and formal German many prepositions take the genitive. They're typical of news, formal letters and B2 exams.",
+      "En el alemán escrito y formal muchas preposiciones van con genitivo:\n1. Las más comunes: wegen (por), trotz (a pesar de), während (durante), statt (en vez de).\n2. Formales: innerhalb, außerhalb, aufgrund, anstelle.\n3. Al hablar, a menudo se usa el dativo en su lugar: wegen dem Wetter.\nSon típicas de noticias, cartas formales y del examen B2.",
+      "In der geschriebenen und formellen Sprache stehen viele Präpositionen mit Genitiv:\n1. Die häufigsten: wegen, trotz, während, statt.\n2. Formeller: innerhalb, außerhalb, aufgrund, anstelle.\n3. Beim Sprechen hört man oft Dativ: wegen dem Wetter.\nSie sind typisch für Nachrichten, formelle Briefe und B2-Prüfungen.",
+      "In written and formal German many prepositions take the genitive:\n1. The most common: wegen (because of), trotz (despite), während (during), statt (instead of).\n2. More formal: innerhalb, außerhalb, aufgrund, anstelle.\n3. In speech people often use the dative instead: wegen dem Wetter.\nThey're typical of news, formal letters and B2 exams.",
     ),
     steps: [
       tx("Las más frecuentes: wegen (por), trotz (a pesar de), während (durante), statt (en lugar de).", "Die häufigsten: wegen, trotz, während, statt.", "The most common: wegen (because of), trotz (despite), während (during), statt (instead of)."),
@@ -274,9 +274,9 @@ export const MORE_TOPICS: GrammarTopic[] = [
     title: tx("Pasiva de estado (sein + participio)", "Zustandspassiv (sein + Partizip II)", "Stative passive (sein + past participle)"),
     summary: tx("Die Tür wird geöffnet vs. Die Tür ist geöffnet.", "Die Tür wird geöffnet vs. Die Tür ist geöffnet.", "Die Tür wird geöffnet vs. Die Tür ist geöffnet."),
     what: tx(
-      "La pasiva con werden describe un proceso (algo se está haciendo). La pasiva con sein describe el resultado, un estado: la acción ya terminó.",
-      "Das Passiv mit werden beschreibt einen Vorgang: Etwas wird gerade gemacht. Das Passiv mit sein beschreibt das Ergebnis, einen Zustand: Die Handlung ist schon fertig.",
-      "The passive with werden describes a process: something is being done. The passive with sein describes the result, a state: the action is already finished.",
+      "Hay dos pasivas:\n1. werden + participio: un proceso, algo se está haciendo: Die Tür wird geöffnet (la están abriendo).\n2. sein + participio: el resultado, un estado: Die Tür ist geöffnet (ya está abierta).",
+      "Es gibt zwei Passivformen:\n1. werden + Partizip: ein Vorgang, etwas wird gerade gemacht: Die Tür wird geöffnet.\n2. sein + Partizip: das Ergebnis, ein Zustand: Die Tür ist geöffnet.",
+      "There are two passives:\n1. werden + participle: a process, something is being done: Die Tür wird geöffnet (is being opened).\n2. sein + participle: the result, a state: Die Tür ist geöffnet (is open).",
     ),
     steps: [
       tx("Proceso: werden + participio: Das Geschäft [v:wird] um 9 Uhr geöffnet.", "Vorgang: werden + Partizip II: Das Geschäft [v:wird] um 9 Uhr geöffnet.", "Process: werden + participle: Das Geschäft [v:wird] um 9 Uhr geöffnet."),
@@ -308,9 +308,9 @@ export const MORE_TOPICS: GrammarTopic[] = [
     title: tx("Verbos modales en perfecto (doble infinitivo)", "Modalverben im Perfekt (doppelter Infinitiv)", "Modal verbs in the perfect (double infinitive)"),
     summary: tx("Ich habe arbeiten müssen.", "Ich habe arbeiten müssen.", "Ich habe arbeiten müssen."),
     what: tx(
-      "Cuando un verbo modal acompaña a otro verbo en perfecto, no se usa el participio gemusst sino el infinitivo müssen. Así quedan dos infinitivos al final.",
-      "Steht ein Modalverb mit einem zweiten Verb im Perfekt, nimmt man nicht das Partizip gemusst, sondern den Infinitiv müssen. So stehen am Ende zwei Infinitive.",
-      "When a modal verb goes with another verb in the perfect, you don't use the participle gemusst but the infinitive müssen. So there are two infinitives at the end.",
+      "Cuando un modal va con otro verbo en Perfekt:\n1. No se usa el participio gemusst, sino el infinitivo müssen.\n2. Al final quedan dos infinitivos: Ich habe arbeiten müssen.\n3. El auxiliar es siempre haben.\nSin otro verbo sí se usa el participio: Ich habe es gemusst.",
+      "Steht ein Modalverb mit einem zweiten Verb im Perfekt:\n1. Man nimmt nicht das Partizip gemusst, sondern den Infinitiv müssen.\n2. Am Ende stehen zwei Infinitive: Ich habe arbeiten müssen.\n3. Das Hilfsverb ist immer haben.\nOhne zweites Verb nimmt man das Partizip: Ich habe es gemusst.",
+      "When a modal goes with another verb in the Perfekt:\n1. You don't use the participle gemusst but the infinitive müssen.\n2. Two infinitives end up at the end: Ich habe arbeiten müssen.\n3. The auxiliary is always haben.\nWithout another verb you do use the participle: Ich habe es gemusst.",
     ),
     steps: [
       tx("Auxiliar haben en posición 2: Ich [v:habe] …", "Hilfsverb haben auf Position 2: Ich [v:habe] …", "Auxiliary haben in position 2: Ich [v:habe] …"),
@@ -342,9 +342,9 @@ export const MORE_TOPICS: GrammarTopic[] = [
     title: tx("Consecuencia: sodass, so … dass, folglich", "Konsekutivsätze: sodass, so … dass, folglich", "Result clauses: sodass, so … dass, folglich"),
     summary: tx("Expresar consecuencias de forma variada.", "Folgen abwechslungsreich ausdrücken.", "Expressing consequences in varied ways."),
     what: tx(
-      "Una oración consecutiva dice qué resulta de algo. En B2 ya no basta con deshalb: se esperan sodass, so … dass y conectores formales como folglich o infolgedessen.",
-      "Ein Konsekutivsatz sagt, was aus etwas folgt. Auf B2 reicht deshalb nicht mehr: Erwartet werden sodass, so … dass und formelle Konnektoren wie folglich oder infolgedessen.",
-      "A result clause says what follows from something. At B2 deshalb is no longer enough: sodass, so … dass and formal connectors like folglich or infolgedessen are expected.",
+      "Una oración consecutiva dice qué resulta de algo. En B2 ya no basta con deshalb:\n1. sodass: Es regnete stark, sodass wir zu Hause blieben.\n2. so + adjetivo + dass: Es war so kalt, dass wir zu Hause blieben.\n3. Conectores formales (posición 1): folglich, infolgedessen.",
+      "Ein Konsekutivsatz sagt, was aus etwas folgt. Auf B2 reicht deshalb nicht mehr:\n1. sodass: Es regnete stark, sodass wir zu Hause blieben.\n2. so + Adjektiv + dass: Es war so kalt, dass wir zu Hause blieben.\n3. Formelle Konnektoren (Position 1): folglich, infolgedessen.",
+      "A result clause says what follows from something. At B2 deshalb is no longer enough:\n1. sodass: Es regnete stark, sodass wir zu Hause blieben.\n2. so + adjective + dass: Es war so kalt, dass wir zu Hause blieben.\n3. Formal connectors (position 1): folglich, infolgedessen.",
     ),
     steps: [
       tx("sodass + verbo al final: Es regnete stark, sodass das Spiel [v:ausfiel].", "sodass + Verb am Ende: Es regnete stark, sodass das Spiel [v:ausfiel].", "sodass + verb last: Es regnete stark, sodass das Spiel [v:ausfiel]."),
@@ -376,9 +376,9 @@ export const MORE_TOPICS: GrammarTopic[] = [
     title: tx("Participios como adjetivos", "Partizipien als Adjektive", "Participles as adjectives"),
     summary: tx("das lachende Kind, das reparierte Auto", "das lachende Kind, das reparierte Auto", "das lachende Kind, das reparierte Auto"),
     what: tx(
-      "Los participios pueden funcionar como adjetivos delante de un sustantivo. El participio I (infinitivo + d) es activo y simultáneo; el participio II es pasivo o terminado.",
-      "Partizipien können wie Adjektive vor einem Nomen stehen. Partizip I (Infinitiv + d) ist aktiv und gleichzeitig; Partizip II ist passiv oder abgeschlossen.",
-      "Participles can act like adjectives before a noun. Participle I (infinitive + d) is active and simultaneous; participle II is passive or completed.",
+      "Los participios pueden funcionar como adjetivos delante de un sustantivo:\n1. Participio I (infinitivo + d): activo y simultáneo.\n2. Participio II: pasivo o terminado.",
+      "Partizipien können wie Adjektive vor einem Nomen stehen:\n1. Partizip I (Infinitiv + d): aktiv und gleichzeitig.\n2. Partizip II: passiv oder abgeschlossen.",
+      "Participles can act like adjectives before a noun:\n1. Participle I (infinitive + d): active and simultaneous.\n2. Participle II: passive or completed.",
     ),
     steps: [
       tx("Partizip I: infinitivo + d: lachen → lachend → das lachend[n:e] Kind (el niño que ríe).", "Partizip I: Infinitiv + d: lachen → lachend → das lachend[n:e] Kind (das Kind, das lacht).", "Participle I: infinitive + d: lachen → lachend → das lachend[n:e] Kind (the child who is laughing)."),
@@ -411,9 +411,9 @@ export const MORE_TOPICS: GrammarTopic[] = [
     title: tx("Oraciones modales: indem, dadurch dass, ohne dass", "Modalsätze: indem, dadurch dass, ohne dass", "Modal clauses: indem, dadurch dass, ohne dass"),
     summary: tx("Decir cómo se hace algo o qué falta.", "Sagen, wie man etwas macht oder was fehlt.", "Saying how something is done or what is missing."),
     what: tx(
-      "Las oraciones modales responden a «¿cómo?» o «¿de qué manera?». indem y dadurch dass indican el medio; ohne dass / ohne … zu indican algo que no ocurre; (an)statt dass / (an)statt … zu una alternativa.",
-      "Modalsätze antworten auf „Wie?“ oder „Auf welche Weise?“. indem und dadurch, dass nennen das Mittel; ohne dass / ohne … zu etwas, das nicht passiert; (an)statt dass / (an)statt … zu eine Alternative.",
-      "Modal clauses answer “how?” or “in what way?”. indem and dadurch, dass give the means; ohne dass / ohne … zu something that doesn't happen; (an)statt dass / (an)statt … zu an alternative.",
+      "Las oraciones modales responden a «¿cómo?» o «¿de qué manera?»:\n1. indem / dadurch, dass: el medio.\n2. ohne dass / ohne … zu: algo que no ocurre.\n3. (an)statt dass / (an)statt … zu: una alternativa.",
+      "Modalsätze antworten auf „Wie?“ oder „Auf welche Weise?“:\n1. indem / dadurch, dass: das Mittel.\n2. ohne dass / ohne … zu: etwas, das nicht passiert.\n3. (an)statt dass / (an)statt … zu: eine Alternative.",
+      "Modal clauses answer “how?” or “in what way?”:\n1. indem / dadurch, dass: the means.\n2. ohne dass / ohne … zu: something that doesn't happen.\n3. (an)statt dass / (an)statt … zu: an alternative.",
     ),
     steps: [
       tx("Medio: Man spart Energie, indem man das Licht [v:ausschaltet].", "Mittel: Man spart Energie, indem man das Licht [v:ausschaltet].", "Means: Man spart Energie, indem man das Licht [v:ausschaltet]."),
@@ -445,9 +445,9 @@ export const MORE_TOPICS: GrammarTopic[] = [
     title: tx("Relativas con was, wer y worüber/womit", "Relativsätze mit was, wer und worüber/womit", "Relative clauses with was, wer and worüber/womit"),
     summary: tx("alles, was …; worüber …; Wer …, der …", "alles, was …; worüber …; Wer …, der …", "alles, was …; worüber …; Wer …, der …"),
     what: tx(
-      "Normalmente una relativa empieza con der/die/das. Hay tres excepciones. 1) Después de alles, nichts, etwas, das Beste o de una frase completa se usa was (lo que). 2) Si el verbo lleva preposición, se forma una palabra con wo + preposición: womit (con lo que), wofür (para lo que). Si la preposición empieza con vocal, se mete una r para poder pronunciarlo: worüber, worauf. 3) wer (quien) y was (lo que) sin palabra antes hablan de cualquier persona o cosa.",
-      "Normalerweise beginnt ein Relativsatz mit der/die/das. Es gibt drei Ausnahmen. 1) Nach alles, nichts, etwas, das Beste oder einem ganzen Satz steht was. 2) Hat das Verb eine Präposition, bildet man ein Wort aus wo + Präposition: womit, wofür. Beginnt die Präposition mit einem Vokal, kommt ein r dazwischen, damit man es aussprechen kann: worüber, worauf. 3) wer und was ohne Wort davor meinen irgendeine Person oder Sache.",
-      "A relative clause normally starts with der/die/das. There are three exceptions. 1) After alles, nichts, etwas, das Beste or a whole sentence, use was (what/which). 2) If the verb has a preposition, join wo + preposition into one word: womit (with which), wofür (for which). If the preposition starts with a vowel, add an r so it's easy to say: worüber, worauf. 3) wer (whoever) and was (whatever) with no word before them mean any person or thing.",
+      "Normalmente una relativa empieza con der/die/das. Hay tres excepciones:\n1. was (lo que): después de alles, nichts, etwas, das Beste o de una frase completa.\n2. wo + preposición: si el verbo lleva preposición, se forma una palabra: womit (con lo que), wofür (para lo que). Si la preposición empieza con vocal, se mete una r: worüber, worauf.\n3. wer (quien) y was (lo que) sin palabra antes: hablan de cualquier persona o cosa.",
+      "Normalerweise beginnt ein Relativsatz mit der/die/das. Es gibt drei Ausnahmen:\n1. was: nach alles, nichts, etwas, das Beste oder einem ganzen Satz.\n2. wo + Präposition: Hat das Verb eine Präposition, bildet man ein Wort: womit, wofür. Beginnt die Präposition mit einem Vokal, kommt ein r dazwischen: worüber, worauf.\n3. wer und was ohne Wort davor: meinen irgendeine Person oder Sache.",
+      "A relative clause normally starts with der/die/das. There are three exceptions:\n1. was (what/which): after alles, nichts, etwas, das Beste or a whole sentence.\n2. wo + preposition: if the verb has a preposition, join them into one word: womit (with which), wofür (for which). If the preposition starts with a vowel, add an r: worüber, worauf.\n3. wer (whoever) and was (whatever) with no word before them: mean any person or thing.",
     ),
     steps: [
       tx("Tras alles/nichts/etwas/das Beste: Das ist alles, was ich [v:weiß].", "Nach alles/nichts/etwas/das Beste: Das ist alles, was ich [v:weiß].", "After alles/nichts/etwas/das Beste: Das ist alles, was ich [v:weiß]."),
@@ -479,9 +479,9 @@ export const MORE_TOPICS: GrammarTopic[] = [
     title: tx("Contraste: während, wohingegen, hingegen, dagegen", "Gegensätze: während, wohingegen, hingegen, dagegen", "Contrast: während, wohingegen, hingegen, dagegen"),
     summary: tx("Comparar y contrastar en textos argumentativos.", "In Erörterungen vergleichen und gegenüberstellen.", "Comparing and contrasting in argumentative texts."),
     what: tx(
-      "En textos de nivel C1 se contrastan dos hechos con precisión. Los subordinantes (während, wohingegen) mandan el verbo al final; los adverbios (hingegen, dagegen, jedoch) pueden ir en posición 1 o en el centro.",
-      "In C1-Texten stellt man zwei Sachverhalte genau gegenüber. Subjunktionen (während, wohingegen) schicken das Verb ans Ende; Adverbien (hingegen, dagegen, jedoch) stehen auf Position 1 oder im Mittelfeld.",
-      "In C1 texts you contrast two facts precisely. Subordinators (während, wohingegen) send the verb to the end; adverbs (hingegen, dagegen, jedoch) go in position 1 or mid-clause.",
+      "En textos de nivel C1 se contrastan dos hechos con precisión. Hay dos grupos:\n1. Subordinantes (während, wohingegen): mandan el verbo al final.\n2. Adverbios (hingegen, dagegen, jedoch): van en posición 1 o en el centro.",
+      "In C1-Texten stellt man zwei Sachverhalte genau gegenüber. Es gibt zwei Gruppen:\n1. Subjunktionen (während, wohingegen): schicken das Verb ans Ende.\n2. Adverbien (hingegen, dagegen, jedoch): stehen auf Position 1 oder im Mittelfeld.",
+      "In C1 texts you contrast two facts precisely. There are two groups:\n1. Subordinators (während, wohingegen): send the verb to the end.\n2. Adverbs (hingegen, dagegen, jedoch): go in position 1 or mid-clause.",
     ),
     steps: [
       tx("Subordinada: Im Norden regnet es, während es im Süden sonnig [v:ist].", "Nebensatz: Im Norden regnet es, während es im Süden sonnig [v:ist].", "Subordinate: Im Norden regnet es, während es im Süden sonnig [v:ist]."),
@@ -513,9 +513,9 @@ export const MORE_TOPICS: GrammarTopic[] = [
     title: tx("Sustantivos y adjetivos con preposición fija", "Nomen und Adjektive mit festen Präpositionen", "Nouns and adjectives with fixed prepositions"),
     summary: tx("Interesse an, Angst vor, stolz auf, abhängig von …", "Interesse an, Angst vor, stolz auf, abhängig von …", "Interesse an, Angst vor, stolz auf, abhängig von …"),
     what: tx(
-      "Como los verbos, muchos sustantivos y adjetivos llevan una preposición fija. En C1 son clave para el estilo nominal y para la sección de vocabulario del examen.",
-      "Wie Verben haben viele Nomen und Adjektive eine feste Präposition. Auf C1 sind sie wichtig für den Nominalstil und den Wortschatzteil der Prüfung.",
-      "Like verbs, many nouns and adjectives take a fixed preposition. At C1 they're key for nominal style and the exam's vocabulary section.",
+      "Igual que los verbos, muchos sustantivos y adjetivos llevan una preposición fija:\n1. Sustantivos: die Angst vor, das Interesse an, die Bitte um.\n2. Adjetivos: stolz auf, zufrieden mit, abhängig von.\nEn C1 son clave para el estilo nominal y la parte de vocabulario del examen.",
+      "Wie Verben haben viele Nomen und Adjektive eine feste Präposition:\n1. Nomen: die Angst vor, das Interesse an, die Bitte um.\n2. Adjektive: stolz auf, zufrieden mit, abhängig von.\nAuf C1 sind sie wichtig für den Nominalstil und den Wortschatzteil der Prüfung.",
+      "Like verbs, many nouns and adjectives take a fixed preposition:\n1. Nouns: die Angst vor, das Interesse an, die Bitte um.\n2. Adjectives: stolz auf, zufrieden mit, abhängig von.\nAt C1 they're key for nominal style and the exam's vocabulary section.",
     ),
     steps: [
       tx("Aprende el par completo con su caso: das Interesse an + dat., die Angst vor + dat., der Einfluss auf + ac.", "Lerne das Paar mit Kasus: das Interesse an + Dat., die Angst vor + Dat., der Einfluss auf + Akk.", "Learn the pair with its case: das Interesse an + dat., die Angst vor + dat., der Einfluss auf + acc."),
@@ -558,9 +558,9 @@ export const MORE_TOPICS: GrammarTopic[] = [
     title: tx("Construcciones de participio abreviadas", "Verkürzte Partizipialkonstruktionen", "Reduced participle constructions"),
     summary: tx("In Berlin angekommen, rief sie an.", "In Berlin angekommen, rief sie an.", "In Berlin angekommen, rief sie an."),
     what: tx(
-      "En el registro literario y periodístico una subordinada completa se puede reducir a un participio con sus complementos. Suena elegante y compacto.",
-      "Im literarischen und journalistischen Stil kann man einen ganzen Nebensatz auf ein Partizip mit Ergänzungen verkürzen. Das klingt elegant und knapp.",
-      "In literary and journalistic style a whole subordinate clause can be reduced to a participle with its complements. It sounds elegant and concise.",
+      "En el estilo literario y periodístico se puede acortar una oración subordinada a un participio:\n1. Participio I (al mismo tiempo): Laut lachend verließ er den Raum.\n2. Participio II (antes / pasivo): In Berlin angekommen, rief sie ihre Mutter an.\nSuena elegante y conciso.",
+      "Im literarischen und journalistischen Stil kann man einen Nebensatz auf ein Partizip verkürzen:\n1. Partizip I (gleichzeitig): Laut lachend verließ er den Raum.\n2. Partizip II (vorher / passiv): In Berlin angekommen, rief sie ihre Mutter an.\nDas klingt elegant und knapp.",
+      "In literary and journalistic style a subordinate clause can be shortened to a participle:\n1. Participle I (at the same time): Laut lachend verließ er den Raum.\n2. Participle II (before / passive): In Berlin angekommen, rief sie ihre Mutter an.\nIt sounds elegant and concise.",
     ),
     steps: [
       tx("Parte de una subordinada con el mismo sujeto: Als sie in Berlin angekommen war, rief sie an.", "Geh von einem Nebensatz mit gleichem Subjekt aus: Als sie in Berlin angekommen war, rief sie an.", "Start from a subordinate clause with the same subject: Als sie in Berlin angekommen war, rief sie an."),
@@ -592,9 +592,9 @@ export const MORE_TOPICS: GrammarTopic[] = [
     title: tx("Preposiciones del registro culto", "Präpositionen der gehobenen Sprache", "Prepositions of formal register"),
     summary: tx("angesichts, ungeachtet, zufolge, mittels, kraft …", "angesichts, ungeachtet, zufolge, mittels, kraft …", "angesichts, ungeachtet, zufolge, mittels, kraft …"),
     what: tx(
-      "En textos jurídicos, académicos y periodísticos aparecen preposiciones poco usadas en la conversación. Casi todas rigen genitivo; algunas pueden ir pospuestas.",
-      "In juristischen, wissenschaftlichen und journalistischen Texten erscheinen Präpositionen, die man im Gespräch kaum benutzt. Fast alle stehen mit Genitiv; manche können nachgestellt werden.",
-      "Legal, academic and journalistic texts use prepositions rarely heard in conversation. Almost all take the genitive; some can follow their noun.",
+      "En textos jurídicos, académicos y periodísticos aparecen preposiciones que casi no se oyen al hablar:\n1. Casi todas van con genitivo: angesichts, hinsichtlich, mittels, zwecks.\n2. Algunas pueden ir detrás del sustantivo: dem Vertrag gemäß, der Umwelt zuliebe.",
+      "In juristischen, wissenschaftlichen und journalistischen Texten gibt es Präpositionen, die man im Gespräch kaum hört:\n1. Fast alle stehen mit Genitiv: angesichts, hinsichtlich, mittels, zwecks.\n2. Manche können hinter dem Nomen stehen: dem Vertrag gemäß, der Umwelt zuliebe.",
+      "Legal, academic and journalistic texts use prepositions rarely heard in conversation:\n1. Almost all take the genitive: angesichts, hinsichtlich, mittels, zwecks.\n2. Some can follow their noun: dem Vertrag gemäß, der Umwelt zuliebe.",
     ),
     steps: [
       tx("angesichts (ante), ungeachtet (pese a), mittels (mediante), kraft (en virtud de), zwecks (con el fin de) + genitivo.", "angesichts, ungeachtet, mittels, kraft, zwecks + Genitiv.", "angesichts (in view of), ungeachtet (notwithstanding), mittels (by means of), kraft (by virtue of), zwecks (for the purpose of) + genitive."),
@@ -626,9 +626,9 @@ export const MORE_TOPICS: GrammarTopic[] = [
     title: tx("Formación de palabras: prefijos y sufijos", "Wortbildung: Präfixe und Suffixe", "Word formation: prefixes and suffixes"),
     summary: tx("-bar, -los, -haft, ver-, zer-, miss- …", "-bar, -los, -haft, ver-, zer-, miss- …", "-bar, -los, -haft, ver-, zer-, miss- …"),
     what: tx(
-      "El alemán crea palabras nuevas combinando bases con prefijos y sufijos. Si conoces su significado, entiendes palabras que nunca has visto, una habilidad clave en C2.",
-      "Das Deutsche bildet neue Wörter aus Stämmen mit Präfixen und Suffixen. Wer deren Bedeutung kennt, versteht Wörter, die er nie gesehen hat. Das ist auf C2 entscheidend.",
-      "German builds new words from stems plus prefixes and suffixes. If you know what they mean, you understand words you've never seen. That's key at C2.",
+      "El alemán forma palabras nuevas a partir de una raíz:\n1. Prefijos cambian el significado: un- (unklar), ver- (verkaufen), miss- (Missverständnis).\n2. Sufijos cambian la clase de palabra: -ung (die Lösung), -heit/-keit (die Freiheit), -bar (machbar).\n3. Compuestos unen palabras: das Haus + die Tür → die Haustür.\nSi conoces estas piezas, entiendes palabras que nunca has visto.",
+      "Das Deutsche bildet neue Wörter aus einem Stamm:\n1. Präfixe ändern die Bedeutung: un- (unklar), ver- (verkaufen), miss- (Missverständnis).\n2. Suffixe ändern die Wortart: -ung (die Lösung), -heit/-keit (die Freiheit), -bar (machbar).\n3. Komposita verbinden Wörter: das Haus + die Tür → die Haustür.\nWer diese Teile kennt, versteht Wörter, die er nie gesehen hat.",
+      "German builds new words from a stem:\n1. Prefixes change the meaning: un- (unklar), ver- (verkaufen), miss- (Missverständnis).\n2. Suffixes change the word class: -ung (die Lösung), -heit/-keit (die Freiheit), -bar (machbar).\n3. Compounds join words: das Haus + die Tür → die Haustür.\nIf you know these pieces, you understand words you've never seen.",
     ),
     steps: [
       tx("Sufijos de adjetivo: -bar (se puede: lesbar), -los (sin: arbeitslos), -haft (como: kindhaft), -sam (tendencia: sparsam).", "Adjektivsuffixe: -bar (kann man: lesbar), -los (ohne: arbeitslos), -haft (wie: kindhaft), -sam (Neigung: sparsam).", "Adjective suffixes: -bar (can be: lesbar), -los (without: arbeitslos), -haft (like: kindhaft), -sam (tendency: sparsam)."),
@@ -670,9 +670,9 @@ export const MORE_TOPICS: GrammarTopic[] = [
     title: tx("Correlatos: es y da(r)- antes de una subordinada", "Korrelate: es und da(r)- vor Nebensätzen", "Correlates: es and da(r)- before clauses"),
     summary: tx("Ich lege Wert darauf, dass … / Es freut mich, dass …", "Ich lege Wert darauf, dass … / Es freut mich, dass …", "Ich lege Wert darauf, dass … / Es freut mich, dass …"),
     what: tx(
-      "Un correlato anuncia en la oración principal una subordinada que viene después. Con verbos de preposición se usa da(r)- + preposición; como sujeto u objeto se usa es. Saber cuándo es obligatorio, opcional o imposible es una marca de nivel C2.",
-      "Ein Korrelat kündigt im Hauptsatz einen folgenden Nebensatz an. Bei Verben mit Präposition steht da(r)- + Präposition, als Subjekt oder Objekt steht es. Zu wissen, wann es Pflicht, freiwillig oder falsch ist, zeigt C2-Niveau.",
-      "A correlate announces a following clause in the main clause. With prepositional verbs use da(r)- + preposition; as subject or object use es. Knowing when it's required, optional or wrong marks C2 level.",
+      "Un correlato anuncia en la oración principal una subordinada que viene después. Hay dos formas:\n1. da(r)- + preposición: con verbos de preposición.\n2. es: como sujeto u objeto.\nSaber cuándo es obligatorio, opcional o imposible es una marca de nivel C2.",
+      "Ein Korrelat kündigt im Hauptsatz einen folgenden Nebensatz an. Es gibt zwei Formen:\n1. da(r)- + Präposition: bei Verben mit Präposition.\n2. es: als Subjekt oder Objekt.\nZu wissen, wann es Pflicht, freiwillig oder falsch ist, zeigt C2-Niveau.",
+      "A correlate announces a following clause in the main clause. There are two forms:\n1. da(r)- + preposition: with prepositional verbs.\n2. es: as subject or object.\nKnowing when it's required, optional or wrong marks C2 level.",
     ),
     steps: [
       tx("Verbo con preposición → da(r)-: Es kommt darauf an, ob … / Ich bestehe darauf, dass …", "Verb mit Präposition → da(r)-: Es kommt darauf an, ob … / Ich bestehe darauf, dass …", "Verb with preposition → da(r)-: Es kommt darauf an, ob … / Ich bestehe darauf, dass …"),

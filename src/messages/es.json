@@ -1031,7 +1031,8 @@
     "doneTitle": "¡Listo!",
     "doneText": "Sabías {right} de {total} palabras al primer intento. Milly te avisa cuando toque repasarlas.",
     "more": "Practicar más palabras",
-    "overview": "Volver al resumen"
+    "overview": "Volver al resumen",
+    "synonym": "¡También es correcto! Pero la palabra buscada era: {word}"
   },
   "streak": {
     "title": "Racha",

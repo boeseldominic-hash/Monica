@@ -6,6 +6,7 @@ import { LearnNav } from "@/components/LearnNav";
 import { Footer } from "@/components/Footer";
 import { PixelSchnauzer } from "@/components/PixelSchnauzer";
 import { Marked, LEGEND, legendClass } from "@/components/Marked";
+import { WhatText } from "@/components/grammar/WhatText";
 import { Link } from "@/i18n/navigation";
 import { GrammarQuiz } from "@/components/grammar/GrammarQuiz";
 import { EXTRA_QUIZ } from "@/content/grammar-quiz";
@@ -63,7 +64,7 @@ export default async function GrammarTopicPage({ params }: { params: Promise<{ l
                     <span aria-hidden className="absolute -top-3 left-10 h-5 w-5 rotate-45 border-t-2 border-l border-ink/10 bg-paper sm:top-auto sm:-bottom-3 sm:-left-3 sm:rotate-[-45deg]" />
                     <p className="font-pixel text-sm text-ink-soft">{t("millyHello")}</p>
                     <h2 className="mt-2 font-display text-2xl font-bold">{t("what")}</h2>
-                    <p className="mt-2 text-lg leading-relaxed">{topic.what[l]}</p>
+                    <WhatText text={topic.what[l]} />
                   </div>
                 </section>
               )}

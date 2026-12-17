@@ -26,7 +26,7 @@ export default async function GoethePage({ params }: { params: Promise<{ locale:
       <h2 className="mt-8 font-display text-2xl font-bold">{t("choose")}</h2>
       <div className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {GOETHE.map((g) => (
-          <Link key={g.level} href={`/lernen/module/goethe/${g.level.toLowerCase()}`} className={`card group block p-6 transition-transform hover:-translate-y-1 ${BG[g.level]}`}>
+          <Link key={g.level} href={`/lernen/module/goethe/${g.level.toLowerCase()}`} className={`card group block p-6 lift ${BG[g.level]}`}>
             <span className="grid h-12 w-12 place-items-center rounded-xl border border-ink/10 bg-paper font-display text-lg font-bold">{g.level}</span>
             <h3 className="mt-4 font-display text-xl font-bold group-hover:text-coral">{t("levelCard", { level: g.level })}</h3>
             <p className="mt-1 text-ink-soft">{g.exam}</p>
