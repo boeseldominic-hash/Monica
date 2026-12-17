@@ -1,6 +1,6 @@
 "use client";
 
-import type { BookingKind, BookingStatus, Teacher } from "@/lib/booking/slots";
+import type { Availability, BookingKind, BookingStatus, Teacher } from "@/lib/booking/slots";
 
 /** Buchung, wie sie die Oberfläche braucht (aus der Datenbank oder, in der Vorschau, aus dem Browser). */
 export type UiBooking = {
@@ -64,3 +64,22 @@ export function loadPreviewTimeOff(): TimeOff[] {
   }
 }
 export const savePreviewTimeOff = (list: TimeOff[]) => localStorage.setItem(OFF, JSON.stringify(list));
+
+/** Wochenzeiten und Sperrtage, die Monica in der Vorschau geändert hat (nur in diesem Browser). */
+const AVAIL = "dcm-avail-v1";
+type AvailPatch = Pick<Availability, "rules" | "blocked">;
+export function loadPreviewAvail(fallback: Availability): Availability {
+  try {
+    const all = JSON.parse(localStorage.getItem(AVAIL) || "{}") as Record<string, AvailPatch>;
+    return all[fallback.teacher] ? { ...fallback, ...all[fallback.teacher] } : fallback;
+  } catch {
+    return fallback;
+  }
+}
+export function savePreviewAvail(teacher: Teacher, patch: AvailPatch) {
+  let all: Record<string, AvailPatch> = {};
+  try {
+    all = JSON.parse(localStorage.getItem(AVAIL) || "{}");
+  } catch {}
+  localStorage.setItem(AVAIL, JSON.stringify({ ...all, [teacher]: patch }));
+}

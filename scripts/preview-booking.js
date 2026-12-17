@@ -10,6 +10,10 @@
   });
   const t = (k, v = {}) => plural(k.split(".").reduce((o, p) => o?.[p], B.t) ?? k, v).replace(/\{(\w+)\}/g, (_, x) => v[x]);
   const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+  // Wochenzeiten, die Monica in der Vorschau geändert hat
+  const AV = "dcm-avail-v1";
+  const loadAv = () => { try { return JSON.parse(localStorage.getItem(AV) || "{}"); } catch { return {}; } };
+  for (const [k, v] of Object.entries(loadAv())) if (B.avail[k]) Object.assign(B.avail[k], v);
   const KEY = "dcm-bookings-v1";
   const load = () => { try { return JSON.parse(localStorage.getItem(KEY) || "[]"); } catch { return []; } };
   const save = (l) => localStorage.setItem(KEY, JSON.stringify(l));
@@ -304,6 +308,36 @@
     };
     draw();
   }
-  // Zeiten-Editor: in der Vorschau nur zum Ansehen
-  document.querySelectorAll("[data-save]").forEach((b) => (b.onclick = () => (b.textContent = t("admin.saved"))));
+  // ── Meine Zeiten (wie HoursEditor in AdminBoard.tsx), gespeichert in diesem Browser ──
+  document.querySelectorAll("[data-hours]").forEach((box) => {
+    const teacher = box.dataset.hours, av = B.avail[teacher];
+    const st = { rules: av.rules.map((r) => ({ ...r })), blocked: [...av.blocked], link: box.querySelector("input:not([type])")?.value || "", msg: "" };
+    const order = [1, 2, 3, 4, 5, 6, 0];
+    const dayName = (d) => new Intl.DateTimeFormat(loc, { weekday: "long", timeZone: "UTC" }).format(new Date(Date.UTC(2024, 0, 7 + d)));
+    const draw = () => {
+      box.innerHTML = `<h2 class="font-display text-2xl font-bold">${t("admin.availability")}: ${t(teacher === "monica" ? "admin.teacherMonica" : "admin.teacherDominic")}</h2>
+        <p class="mt-1 text-sm text-ink-soft">${t("admin.availabilityText", { tz: av.timezone.replace(/_/g, " ") })}</p>
+        <ul class="mt-4 grid gap-2">${order.map((d) => `<li class="flex flex-wrap items-center gap-2 border-b border-ink/10 pb-2"><span class="w-28 font-semibold capitalize">${dayName(d)}</span>
+          ${st.rules.map((r, i) => (r.weekday !== d ? "" : `<span class="flex items-center gap-1 rounded-xl border-2 border-ink bg-cream px-2 py-1 text-sm">
+            <input type="time" step="1800" value="${r.start}" data-rule="${i}" data-f="start" class="bg-transparent">–<input type="time" step="1800" value="${r.end}" data-rule="${i}" data-f="end" class="bg-transparent">
+            <button type="button" data-del="${i}" class="px-1 font-bold text-coral">×</button></span>`)).join("")}
+          <button type="button" data-add="${d}" class="text-sm font-semibold underline">${t("admin.addTime")}</button></li>`).join("")}</ul>
+        <h3 class="mt-5 font-display text-lg font-bold">${t("admin.blocked")}</h3>
+        <div class="mt-2 flex flex-wrap gap-2">${st.blocked.map((d) => `<span class="rounded-full border-2 border-ink bg-coral-soft px-3 py-0.5 text-sm">${d} <button type="button" data-unblock="${d}" class="font-bold">×</button></span>`).join("")}</div>
+        <div class="mt-2 flex gap-2"><input type="date" data-newday class="rounded-xl border-2 border-ink bg-cream px-2 py-1"><button type="button" data-block class="btn btn-light !py-1 text-sm">${t("admin.addDay")}</button></div>
+        <label class="mt-5 grid gap-1 text-sm font-bold">${t("admin.meetLink")}<input data-link value="${esc(st.link)}" placeholder="https://meet.google.com/abc-defg-hij" class="rounded-xl border-2 border-ink bg-cream px-3 py-2 font-normal"><span class="font-normal text-ink-soft">${t("admin.meetHint")}</span></label>
+        <div class="mt-5 flex items-center gap-3"><button type="button" class="btn btn-primary" data-save>${t("admin.save")}</button>${st.msg ? `<span class="font-semibold" role="status">${st.msg}</span>` : ""}</div>`;
+      box.querySelectorAll("[data-rule]").forEach((inp) => (inp.onchange = () => { st.rules[+inp.dataset.rule][inp.dataset.f] = inp.value; st.msg = ""; }));
+      box.querySelectorAll("[data-del]").forEach((b) => (b.onclick = () => { st.rules.splice(+b.dataset.del, 1); st.msg = ""; draw(); }));
+      box.querySelectorAll("[data-add]").forEach((b) => (b.onclick = () => { st.rules.push({ weekday: +b.dataset.add, start: "09:00", end: "12:00" }); st.msg = ""; draw(); }));
+      box.querySelectorAll("[data-unblock]").forEach((b) => (b.onclick = () => { st.blocked = st.blocked.filter((x) => x !== b.dataset.unblock); draw(); }));
+      box.querySelector("[data-block]").onclick = () => { const v = box.querySelector("[data-newday]").value; if (v && !st.blocked.includes(v)) st.blocked = [...st.blocked, v].sort(); draw(); };
+      box.querySelector("[data-link]").oninput = (e) => (st.link = e.target.value);
+      box.querySelector("[data-save]").onclick = () => {
+        const all = loadAv(); all[teacher] = { rules: st.rules.filter((r) => r.end > r.start), blocked: st.blocked };
+        localStorage.setItem(AV, JSON.stringify(all)); st.msg = t("admin.saved"); draw();
+      };
+    };
+    draw();
+  });
 })();

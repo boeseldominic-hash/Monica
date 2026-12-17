@@ -5,7 +5,7 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { LoginForm } from "@/components/LoginForm";
 import { DEMO_AVAILABILITY, KIND, PACKS, PICK_KINDS, freeSlots, isPack, type BookingKind, type PickKind } from "@/lib/booking/slots";
-import { fmtDay, fmtTime, loadPreview, loadPreviewCredits, loadPreviewTimeOff, savePreview, savePreviewCredits } from "./store";
+import { fmtDay, fmtTime, loadPreview, loadPreviewCredits, loadPreviewAvail, loadPreviewTimeOff, savePreview, savePreviewCredits } from "./store";
 import { MonthGrid, dayKey } from "./MonthGrid";
 
 const COLORS: Record<PickKind, string> = { trial: "bg-mint-soft", lesson: "bg-paper", pack5: "bg-sun-soft", pack10: "bg-sun-soft", native: "bg-sky-soft" };
@@ -57,7 +57,7 @@ export function BookingPicker({
       const off = loadPreviewTimeOff()
         .filter((o) => o.teacher === teacher)
         .map((o) => ({ startsAt: o.startsAt, minutes: (Date.parse(o.endsAt) - Date.parse(o.startsAt)) / 60000 }));
-      setSlots(freeSlots(DEMO_AVAILABILITY[teacher], [...busy, ...off], minutes));
+      setSlots(freeSlots(loadPreviewAvail(DEMO_AVAILABILITY[teacher]), [...busy, ...off], minutes));
       setTeacherTz(DEMO_AVAILABILITY[teacher].timezone);
       return;
     }

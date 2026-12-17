@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import type { Availability, Rule, Teacher } from "@/lib/booking/slots";
-import { fmtDay, fmtTime, loadPreview, updatePreview, type UiBooking } from "./store";
+import { fmtDay, fmtTime, loadPreview, loadPreviewAvail, savePreviewAvail, updatePreview, type UiBooking } from "./store";
 
 type Student = { id: string; full_name: string | null; email: string | null };
 type Action = "confirm" | "decline" | "cancel" | "done" | "no_show" | "paid";
@@ -137,8 +137,19 @@ function HoursEditor({ teacher, locale, preview, initial, meet }: { teacher: Tea
   const dayName = (d: number) => new Intl.DateTimeFormat(locale, { weekday: "long", timeZone: "UTC" }).format(new Date(Date.UTC(2024, 0, 7 + d)));
   const setRule = (i: number, patch: Partial<Rule>) => setRules((r) => r.map((x, k) => (k === i ? { ...x, ...patch } : x)));
 
+  // Vorschau: zuletzt gespeicherte Zeiten aus diesem Browser
+  useEffect(() => {
+    if (!preview) return;
+    const a = loadPreviewAvail(initial);
+    setRules(a.rules);
+    setBlocked(a.blocked);
+  }, [preview, initial]);
+
   async function save() {
-    if (preview) return setMsg(t("admin.saved"));
+    if (preview) {
+      savePreviewAvail(teacher, { rules: rules.filter((r) => r.end > r.start), blocked });
+      return setMsg(t("admin.saved"));
+    }
     const res = await fetch("/api/admin/zeiten", { method: "PUT", headers: { "content-type": "application/json" }, body: JSON.stringify({ teacher, rules, blocked, meetLink: link }) });
     setMsg(res.ok ? t("admin.saved") : t("admin.saveError"));
   }
