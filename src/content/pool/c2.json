@@ -20890,6 +20890,3606 @@
   }
  },
  {
+  "id": "c2-recf9790c451",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Rolle spielte der Zweifel bei Descartes?",
+  "options": [
+   "Er erhob ihn zum Ausgangspunkt gesicherter Erkenntnis.",
+   "Er lehnte ihn ab.",
+   "Er beschäftigte sich nicht damit.",
+   "Er hielt ihn für Schwäche."
+  ],
+  "answer": "Er erhob ihn zum Ausgangspunkt gesicherter Erkenntnis.",
+  "passage": "t-c2-db1ee02d40",
+  "explanation": {
+   "es": "Lo convirtió en punto de partida del conocimiento seguro.",
+   "de": "„Descartes erhob den methodischen Zweifel zum Ausgangspunkt jeder gesicherten Erkenntnis …“",
+   "en": "The starting point of certain knowledge."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r9f9d29bd850",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was haben Psychologen über Menschen mit geringem Fachwissen festgestellt?",
+  "options": [
+   "Sie vermeiden Talkshows.",
+   "Sie sind die besten Experten.",
+   "Sie zweifeln besonders stark.",
+   "Sie neigen dazu, ihre Fähigkeiten zu überschätzen."
+  ],
+  "answer": "Sie neigen dazu, ihre Fähigkeiten zu überschätzen.",
+  "passage": "t-c2-db1ee02d40",
+  "explanation": {
+   "es": "Tienden a sobrestimar sus capacidades.",
+   "de": "„… dass gerade Menschen mit geringem Fachwissen dazu neigen, ihre Fähigkeiten zu überschätzen …“",
+   "en": "They overestimate their abilities."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rd5cb88e257c",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Folge hat es laut Autor, wenn Revisionen als Wortbruch gelten?",
+  "options": [
+   "Entscheidungen werden schneller.",
+   "Der Zweifel verschwindet aus der Wissenschaft.",
+   "Die Akteure werden zur Unaufrichtigkeit erzogen.",
+   "Politiker werden ehrlicher."
+  ],
+  "answer": "Die Akteure werden zur Unaufrichtigkeit erzogen.",
+  "passage": "t-c2-db1ee02d40",
+  "explanation": {
+   "es": "Se educa a los actores en la falta de sinceridad.",
+   "de": "„… erzieht ihre Akteure letztlich zur Unaufrichtigkeit.“",
+   "en": "It trains actors to be insincere."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-re032990a7fc",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum schätzt der wahre Sammler laut Benjamin seine Gegenstände?",
+  "options": [
+   "Wegen ihres hohen Preises.",
+   "Wegen der Geschichten, die sich an sie heften.",
+   "Weil sie modern sind.",
+   "Wegen ihres Gebrauchswerts."
+  ],
+  "answer": "Wegen der Geschichten, die sich an sie heften.",
+  "passage": "t-c2-f15efe1540",
+  "explanation": {
+   "es": "Por las historias ligadas a ellos.",
+   "de": "„… nicht ihres Gebrauchswerts wegen …, sondern wegen der Geschichten, die sich an sie heften.“",
+   "en": "For the stories attached to them."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r2976167e12e",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Woher rührt die Melancholie des Sammelns?",
+  "options": [
+   "Gegenstände verlieren ihren Gebrauchswert.",
+   "Sammler sind immer arm.",
+   "Sammlungen sind nie vollständig und zerfallen nach dem Tod des Sammlers.",
+   "Sammeln ist verboten."
+  ],
+  "answer": "Sammlungen sind nie vollständig und zerfallen nach dem Tod des Sammlers.",
+  "passage": "t-c2-f15efe1540",
+  "explanation": {
+   "es": "Ninguna colección está completa y se deshace tras la muerte del coleccionista.",
+   "de": "„… keine Sammlung ist je vollständig, und mit dem Tod des Sammlers zerfällt meist der Zusammenhang …“",
+   "en": "Incompleteness and dispersal after death."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rdd8186afed2",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wofür spricht die Renaissance der Schallplatte laut Text?",
+  "options": [
+   "Für bessere Klangqualität.",
+   "Für niedrigere Preise.",
+   "Für ein fortbestehendes Bedürfnis nach greifbarem Besitz.",
+   "Für das Ende des Streamings."
+  ],
+  "answer": "Für ein fortbestehendes Bedürfnis nach greifbarem Besitz.",
+  "passage": "t-c2-f15efe1540",
+  "explanation": {
+   "es": "Por una necesidad persistente de poseer objetos tangibles.",
+   "de": "„… dass das Bedürfnis nach greifbarem Besitz nicht so leicht verschwindet.“",
+   "en": "A lasting need for tangible possessions."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r92c3373a4e3",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was soll Eisenhower gesagt haben?",
+  "options": [
+   "Zeitmanagement ist überflüssig.",
+   "Alles Dringende ist wichtig.",
+   "Man soll E-Mails sofort beantworten.",
+   "Das Wichtige ist selten dringend und das Dringende selten wichtig."
+  ],
+  "answer": "Das Wichtige ist selten dringend und das Dringende selten wichtig.",
+  "passage": "t-c2-21e5d5296e",
+  "explanation": {
+   "es": "Lo importante rara vez es urgente y lo urgente rara vez importante.",
+   "de": "„… das Wichtige sei selten dringend und das Dringende selten wichtig.“",
+   "en": "Important is rarely urgent and vice versa."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rf0f028f0923",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was besagt der Dringlichkeitseffekt?",
+  "options": [
+   "Menschen bevorzugen Aufgaben mit kurzer Frist, auch wenn sie weniger lohnend sind.",
+   "Dringende Aufgaben werden immer zuletzt erledigt.",
+   "Menschen meiden kurze Fristen.",
+   "Fristen haben keinen Einfluss."
+  ],
+  "answer": "Menschen bevorzugen Aufgaben mit kurzer Frist, auch wenn sie weniger lohnend sind.",
+  "passage": "t-c2-21e5d5296e",
+  "explanation": {
+   "es": "Preferimos tareas con plazo corto aunque compensen menos.",
+   "de": "„… dass Menschen Aufgaben mit kurzer Frist selbst dann bevorzugen, wenn diese objektiv weniger lohnend sind.“",
+   "en": "We favour short deadlines over value."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r4c83da2dded",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was hat laut Autor eine Organisation, in der alles dringend ist?",
+  "options": [
+   "Keine Prioritäten, sondern Lärm.",
+   "Besonders viel Erfolg.",
+   "Klare Prioritäten.",
+   "Zufriedene Mitarbeitende."
+  ],
+  "answer": "Keine Prioritäten, sondern Lärm.",
+  "passage": "t-c2-21e5d5296e",
+  "explanation": {
+   "es": "No tiene prioridades, solo ruido.",
+   "de": "„… hat in Wahrheit keine Prioritäten, sondern lediglich Lärm.“",
+   "en": "No priorities, only noise."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r5e3ccb96830",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum sind Nutzen- und Lustfreundschaften laut Aristoteles vergänglich?",
+  "options": [
+   "Weil sie erlöschen, sobald Nutzen oder Vergnügen wegfallen.",
+   "Weil sie gesetzlich begrenzt sind.",
+   "Weil sie nur online existieren.",
+   "Weil sie zu anstrengend sind."
+  ],
+  "answer": "Weil sie erlöschen, sobald Nutzen oder Vergnügen wegfallen.",
+  "passage": "t-c2-6a8343f8b5",
+  "explanation": {
+   "es": "Porque se apagan cuando desaparece el beneficio o el placer.",
+   "de": "„… denn sie erlöschen, sobald der Nutzen oder das Vergnügen wegfällt.“",
+   "en": "They end when benefit or pleasure ends."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-ra09bb19ae73",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was bedeutet die Redewendung vom gemeinsam gegessenen Salz im Text?",
+  "options": [
+   "Dass Freundschaft teuer ist.",
+   "Dass Freunde zusammen kochen sollten.",
+   "Dass echte Freundschaft Zeit und gemeinsame Erfahrung erfordert.",
+   "Dass Salz ungesund ist."
+  ],
+  "answer": "Dass echte Freundschaft Zeit und gemeinsame Erfahrung erfordert.",
+  "passage": "t-c2-6a8343f8b5",
+  "explanation": {
+   "es": "Que la verdadera amistad requiere tiempo y experiencias compartidas.",
+   "de": "„… erfordere Zeit und gemeinsame Erfahrung, denn man müsse … erst zusammen das sprichwörtliche Salz gegessen haben.“",
+   "en": "Real friendship needs time and shared experience."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-ra8c7aa2ce62",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was zeigen Langzeitstudien?",
+  "options": [
+   "Oberflächliche Kontakte sind wichtiger.",
+   "Einkommen ist der beste Vorhersagewert für Gesundheit.",
+   "Freundschaften haben keinen Einfluss.",
+   "Die Qualität enger Beziehungen sagt Gesundheit und Zufriedenheit im Alter besser voraus als Einkommen."
+  ],
+  "answer": "Die Qualität enger Beziehungen sagt Gesundheit und Zufriedenheit im Alter besser voraus als Einkommen.",
+  "passage": "t-c2-6a8343f8b5",
+  "explanation": {
+   "es": "La calidad de las relaciones cercanas predice mejor la salud y satisfacción en la vejez que los ingresos.",
+   "de": "„… dass die Qualität enger Beziehungen ein besserer Vorhersagewert … ist als Einkommen oder Status.“",
+   "en": "Close ties predict wellbeing better than income."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-red24444249c",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was versteht man unter „taubem Gestein“?",
+  "options": [
+   "Besonders hartes Gestein.",
+   "Gestein, das kein Erz enthält.",
+   "Lautes Gestein.",
+   "Gestein unter Wasser."
+  ],
+  "answer": "Gestein, das kein Erz enthält.",
+  "passage": "t-c2-1d4936b32e",
+  "explanation": {
+   "es": "Roca que no contiene mineral.",
+   "de": "„Bergleute sprechen vom ‚tauben Gestein‘, wenn es kein Erz enthält …“",
+   "en": "Rock without ore."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r29984069fbd",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Woher stammen Redewendungen wie „auf dem Holzweg sein“?",
+  "options": [
+   "Aus der Informatik.",
+   "Aus dem Vokabular alter Handwerke.",
+   "Aus der Werbung.",
+   "Aus dem Englischen."
+  ],
+  "answer": "Aus dem Vokabular alter Handwerke.",
+  "passage": "t-c2-1d4936b32e",
+  "explanation": {
+   "es": "Del vocabulario de oficios antiguos.",
+   "de": "„… des Vokabulars längst vergessener Handwerke.“",
+   "en": "From old crafts' vocabulary."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r6f07d53b173",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie bewertet der Autor neue Begriffe aus der Betriebswirtschaft?",
+  "options": [
+   "Sie sind leichter verständlich.",
+   "Sie stammen aus dem Bergbau.",
+   "Sie sind besonders poetisch.",
+   "Ihnen fehlt häufig die bildhafte Kraft älterer Fachsprachen."
+  ],
+  "answer": "Ihnen fehlt häufig die bildhafte Kraft älterer Fachsprachen.",
+  "passage": "t-c2-1d4936b32e",
+  "explanation": {
+   "es": "Suelen carecer de la fuerza visual de los lenguajes técnicos antiguos.",
+   "de": "„… wobei ihnen die bildhafte Kraft der älteren Fachsprachen häufig abgeht.“",
+   "en": "They lack the older imagery."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r8811963c23e",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was meinte Weber mit der „Entzauberung der Welt“?",
+  "options": [
+   "Den Verlust des Glaubens an geheimnisvolle Mächte durch Rationalisierung.",
+   "Das Ende der Märchen.",
+   "Den Untergang der Wissenschaft.",
+   "Eine religiöse Erneuerung."
+  ],
+  "answer": "Den Verlust des Glaubens an geheimnisvolle Mächte durch Rationalisierung.",
+  "passage": "t-c2-2e7ae978b4",
+  "explanation": {
+   "es": "La pérdida de la fe en fuerzas misteriosas por la racionalización.",
+   "de": "„… desto mehr verschwinde der Glaube an geheimnisvolle, unberechenbare Mächte.“",
+   "en": "Rationalisation erodes belief in mysterious powers."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r909a68b31c8",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Worin sieht Hartmut Rosa das Grundproblem der Gegenwart?",
+  "options": [
+   "In zu viel Freizeit.",
+   "In der Religion.",
+   "In der Bürokratie allein.",
+   "In der sozialen Beschleunigung, die Resonanz erschwert."
+  ],
+  "answer": "In der sozialen Beschleunigung, die Resonanz erschwert.",
+  "passage": "t-c2-2e7ae978b4",
+  "explanation": {
+   "es": "En la aceleración social, que dificulta la resonancia.",
+   "de": "„… sieht das Grundproblem der Gegenwart in der sozialen Beschleunigung …“",
+   "en": "Social acceleration hindering resonance."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r02a0be2d0b8",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was werfen Kritiker solchen Zeitdiagnosen vor?",
+  "options": [
+   "Sie ignorierten die Antike.",
+   "Sie seien zu kurz.",
+   "Sie verklärten die Vergangenheit und unterschlügen Freiheitsgewinne.",
+   "Sie seien zu optimistisch."
+  ],
+  "answer": "Sie verklärten die Vergangenheit und unterschlügen Freiheitsgewinne.",
+  "passage": "t-c2-2e7ae978b4",
+  "explanation": {
+   "es": "Que idealizan el pasado y omiten las ganancias de libertad.",
+   "de": "„… die Vergangenheit zu verklären und die enormen Freiheitsgewinne der Moderne zu unterschlagen …“",
+   "en": "Romanticising the past, ignoring freedoms gained."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r659de47ff3a",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum verachtete Nietzsche das Mitleid?",
+  "options": [
+   "Weil es zu teuer sei.",
+   "Weil es das Leiden vermehre und den Bemitleideten herabsetze.",
+   "Weil es nur Tiere betreffe.",
+   "Weil es politisch nützlich sei."
+  ],
+  "answer": "Weil es das Leiden vermehre und den Bemitleideten herabsetze.",
+  "passage": "t-c2-25fb1ede5c",
+  "explanation": {
+   "es": "Porque aumentaría el sufrimiento y rebajaría al compadecido.",
+   "de": "„… als eine Haltung, die das Leiden vermehre und den Bemitleideten herabsetze …“",
+   "en": "It multiplies suffering and demeans."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r580baa6cd32",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Womit vergleicht Paul Bloom die Empathie?",
+  "options": [
+   "Mit einem Scheinwerfer, der auf Einzelne fällt.",
+   "Mit einer Waage.",
+   "Mit einem Kompass.",
+   "Mit einem Spiegel."
+  ],
+  "answer": "Mit einem Scheinwerfer, der auf Einzelne fällt.",
+  "passage": "t-c2-25fb1ede5c",
+  "explanation": {
+   "es": "Con un foco que ilumina a individuos concretos.",
+   "de": "„Sie wirke wie ein Scheinwerfer, der grell auf einzelne, identifizierbare Opfer falle …“",
+   "en": "A spotlight on individuals."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r29bfc460103",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wofür plädiert Bloom?",
+  "options": [
+   "Für die Abschaffung von Hilfsorganisationen.",
+   "Für mehr Spenden an Einzelne.",
+   "Für ein rational gesteuertes Mitgefühl, das sich am Nutzen orientiert.",
+   "Für völlige Gefühllosigkeit."
+  ],
+  "answer": "Für ein rational gesteuertes Mitgefühl, das sich am Nutzen orientiert.",
+  "passage": "t-c2-25fb1ede5c",
+  "explanation": {
+   "es": "Por una compasión guiada por la razón y orientada a la utilidad real.",
+   "de": "„… für ein rational gesteuertes Mitgefühl, das sich am tatsächlichen Nutzen orientiert.“",
+   "en": "Rationally guided compassion."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r515ea83d463",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was besagt Goodharts Gesetz?",
+  "options": [
+   "Nur Ökonomen dürfen messen.",
+   "Was man misst, verbessert sich automatisch.",
+   "Kennzahlen sind immer zuverlässig.",
+   "Eine Kennzahl verliert ihre Aussagekraft, sobald sie zum Ziel wird."
+  ],
+  "answer": "Eine Kennzahl verliert ihre Aussagekraft, sobald sie zum Ziel wird.",
+  "passage": "t-c2-104586cf80",
+  "explanation": {
+   "es": "Un indicador pierde su valor como medida cuando se convierte en objetivo.",
+   "de": "„Sobald eine Kennzahl zum Ziel erhoben wird, verliert sie ihre Aussagekraft als Maß.“",
+   "en": "A measure that becomes a target stops measuring."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rc1d3d245c64",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welches Beispiel für Fehlanreize nennt der Text?",
+  "options": [
+   "Forscher veröffentlichen weniger.",
+   "Schulen schaffen Tests ab.",
+   "Lehrkräfte trainieren für Tests statt für Verständnis.",
+   "Krankenhäuser lehnen alle Eingriffe ab."
+  ],
+  "answer": "Lehrkräfte trainieren für Tests statt für Verständnis.",
+  "passage": "t-c2-104586cf80",
+  "explanation": {
+   "es": "Los docentes entrenan para los exámenes en lugar de fomentar la comprensión.",
+   "de": "„Lehrkräfte trainieren für Tests, statt Verständnis zu fördern …“",
+   "en": "Teaching to the test."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r981f06aaafb",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wann wird Messung laut Muller problematisch?",
+  "options": [
+   "Wenn sie Praktikern als Diagnose dient.",
+   "Wenn sie geheim bleibt.",
+   "Wenn sie zu selten erfolgt.",
+   "Wenn sie an Belohnungen und Sanktionen gekoppelt und von außen zur Kontrolle eingesetzt wird."
+  ],
+  "answer": "Wenn sie an Belohnungen und Sanktionen gekoppelt und von außen zur Kontrolle eingesetzt wird.",
+  "passage": "t-c2-104586cf80",
+  "explanation": {
+   "es": "Cuando se vincula a premios y sanciones y se usa desde fuera para controlar.",
+   "de": "„Problematisch werde sie erst, wenn sie an Belohnungen und Sanktionen gekoppelt und von außen zur Kontrolle eingesetzt werde …“",
+   "en": "When tied to rewards and external control."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r65fb5017e02",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Weltsicht steht hinter Eichendorffs Vorstellung?",
+  "options": [
+   "Die Natur als beseelter Gesprächspartner des Menschen.",
+   "Die Natur als gefährlicher Feind.",
+   "Die Natur als Mechanismus.",
+   "Der Mensch als Beherrscher der Natur."
+  ],
+  "answer": "Die Natur als beseelter Gesprächspartner des Menschen.",
+  "passage": "t-c2-41ac29c75d",
+  "explanation": {
+   "es": "La naturaleza como interlocutora con alma.",
+   "de": "„… eine Weltsicht, die der Natur eine Seele zuschreibt und den Menschen … als ihren Gesprächspartner begreift.“",
+   "en": "Nature as an ensouled partner."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r86a326a11f5",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "In welcher Form kehrt die romantische Position laut Text zurück?",
+  "options": [
+   "In der Werbung.",
+   "In der Rückkehr zur Mechanik.",
+   "In Forschung über kommunizierende Bäume und Debatten über Rechte der Natur.",
+   "In neuen Gedichtbänden."
+  ],
+  "answer": "In Forschung über kommunizierende Bäume und Debatten über Rechte der Natur.",
+  "passage": "t-c2-41ac29c75d",
+  "explanation": {
+   "es": "En la investigación sobre árboles que se comunican y el debate sobre derechos de la naturaleza.",
+   "de": "Biologen erforschen den Austausch von Bäumen, Juristen diskutieren Rechte für Flüsse und Wälder.",
+   "en": "Tree research and rights-of-nature debates."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r50fc9541025",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was entgegnen die Befürworter den Skeptikern?",
+  "options": [
+   "Es gehe um Mystik.",
+   "Ein rein instrumentelles Naturverhältnis sei an seine Grenzen gestoßen.",
+   "Wissenschaft sei überflüssig.",
+   "Bäume könnten sprechen."
+  ],
+  "answer": "Ein rein instrumentelles Naturverhältnis sei an seine Grenzen gestoßen.",
+  "passage": "t-c2-41ac29c75d",
+  "explanation": {
+   "es": "Que una relación puramente instrumental con la naturaleza ha llegado a su límite.",
+   "de": "„… dass ein rein instrumentelles Verhältnis zur Natur an seine Grenzen gestoßen sei.“",
+   "en": "A purely instrumental view has hit its limits."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r75e4b46e108",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was besagt die Theorie der Schweigespirale?",
+  "options": [
+   "Die Mehrheit spricht immer am lautesten.",
+   "Soziale Netzwerke fördern Schweigen nicht.",
+   "Menschen achten nicht auf die Meinung anderer.",
+   "Menschen äußern sich seltener, wenn sie fürchten, isoliert zu sein."
+  ],
+  "answer": "Menschen äußern sich seltener, wenn sie fürchten, isoliert zu sein.",
+  "passage": "t-c2-98e1568a6e",
+  "explanation": {
+   "es": "La gente se expresa menos si teme quedar aislada.",
+   "de": "„… äußern sich seltener, wenn sie befürchten, mit ihrer Ansicht isoliert dazustehen.“",
+   "en": "People fall silent when fearing isolation."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r95d2f04aa1f",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum könnte der Mechanismus im digitalen Raum verstärkt wirken?",
+  "options": [
+   "Weil Algorithmen Meinungen verbieten.",
+   "Weil dort nur Gemäßigte aktiv sind.",
+   "Weil Empörung schnell und massenhaft sichtbar wird.",
+   "Weil dort niemand schreibt."
+  ],
+  "answer": "Weil Empörung schnell und massenhaft sichtbar wird.",
+  "passage": "t-c2-98e1568a6e",
+  "explanation": {
+   "es": "Porque la indignación se hace visible rápida y masivamente.",
+   "de": "„… weil Empörung schnell und massenhaft sichtbar wird.“",
+   "en": "Outrage becomes visible fast and en masse."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rb8a80be04a0",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist laut Text unstrittig?",
+  "options": [
+   "Dass Umfragen immer falsch sind.",
+   "Dass die Meinungsfreiheit abgeschafft ist.",
+   "Dass Demokratie hörbare gemäßigte Stimmen braucht.",
+   "Dass die lauteste Meinung richtig ist."
+  ],
+  "answer": "Dass Demokratie hörbare gemäßigte Stimmen braucht.",
+  "passage": "t-c2-98e1568a6e",
+  "explanation": {
+   "es": "Que la democracia necesita que se oigan las voces moderadas.",
+   "de": "„… dass eine Demokratie darauf angewiesen ist, dass auch die gemäßigten, abwägenden Stimmen hörbar bleiben.“",
+   "en": "Democracy needs moderate voices heard."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rf1c902101cd",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche These vertrat Philippe Ariès?",
+  "options": [
+   "Schulen gab es schon immer.",
+   "Die Kindheit im modernen Sinne ist eine relativ junge Erfindung.",
+   "Kinder wurden im Mittelalter besonders behütet.",
+   "Kindheit hat es nie gegeben."
+  ],
+  "answer": "Die Kindheit im modernen Sinne ist eine relativ junge Erfindung.",
+  "passage": "t-c2-8af4671d1d",
+  "explanation": {
+   "es": "La infancia en sentido moderno es un invento relativamente reciente.",
+   "de": "„… die Kindheit im modernen Sinne sei eine verhältnismäßig junge Erfindung.“",
+   "en": "Modern childhood is a recent invention."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-ra953a3b4e48",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Womit widerlegten Historiker Ariès teilweise?",
+  "options": [
+   "Mit Briefen, Spielzeugfunden und Grabinschriften.",
+   "Mit Fernsehsendungen.",
+   "Mit Statistiken über Schulen.",
+   "Mit Interviews."
+  ],
+  "answer": "Mit Briefen, Spielzeugfunden und Grabinschriften.",
+  "passage": "t-c2-8af4671d1d",
+  "explanation": {
+   "es": "Con cartas, juguetes hallados e inscripciones funerarias.",
+   "de": "„… anhand von Briefen, Spielzeugfunden und Grabinschriften gezeigt …“",
+   "en": "Letters, toys and gravestones."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-re3307ee1b5d",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche paradoxe Entwicklung beobachten manche Soziologen?",
+  "options": [
+   "Kinder werden weniger behütet und haben weniger Medienkontakt.",
+   "Kindheit wird stark behütet, zugleich sind Kinder früh mit Erwachseneninhalten konfrontiert.",
+   "Kinder arbeiten wieder wie im Mittelalter.",
+   "Schulen verschwinden."
+  ],
+  "answer": "Kindheit wird stark behütet, zugleich sind Kinder früh mit Erwachseneninhalten konfrontiert.",
+  "passage": "t-c2-8af4671d1d",
+  "explanation": {
+   "es": "La infancia está muy protegida y a la vez expuesta pronto a contenidos adultos.",
+   "de": "„Einerseits wird die Kindheit so stark behütet … andererseits sind Kinder … früh mit Inhalten der Erwachsenenwelt konfrontiert.“",
+   "en": "Over-protected yet exposed early."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r7f09499ff1f",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Unterscheidung treffen Psychologen?",
+  "options": [
+   "Zwischen dem Streben nach hohen Standards und an Fehlerfreiheit gekoppeltem Selbstwert.",
+   "Zwischen Kindern und Erwachsenen.",
+   "Zwischen Arbeit und Freizeit.",
+   "Zwischen Fleiß und Faulheit."
+  ],
+  "answer": "Zwischen dem Streben nach hohen Standards und an Fehlerfreiheit gekoppeltem Selbstwert.",
+  "passage": "t-c2-f98a1b1dbf",
+  "explanation": {
+   "es": "Entre aspirar a estándares altos y vincular la autoestima a la perfección.",
+   "de": "„… zwischen dem Streben nach hohen Standards … und einer Haltung, bei der der Selbstwert … an fehlerfreie Ergebnisse gekoppelt ist.“",
+   "en": "High standards vs. self-worth tied to flawlessness."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r5f20b90787e",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum neigen Perfektionisten zum Aufschieben?",
+  "options": [
+   "Weil sie keine Aufgaben bekommen.",
+   "Weil sie faul sind.",
+   "Weil sie zu viel Zeit haben.",
+   "Weil sie nur das Vollkommene gelten lassen und den Beginn scheuen."
+  ],
+  "answer": "Weil sie nur das Vollkommene gelten lassen und den Beginn scheuen.",
+  "passage": "t-c2-f98a1b1dbf",
+  "explanation": {
+   "es": "Porque solo aceptan lo perfecto y temen empezar.",
+   "de": "„… denn wer nur das Vollkommene gelten lässt, scheut den Beginn jeder Aufgabe.“",
+   "en": "Only perfection counts, so they avoid starting."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-reda6796008e",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was meinte Winnicott mit der „hinreichend guten Mutter“?",
+  "options": [
+   "Eine berufstätige Mutter.",
+   "Eine Mutter, deren Unvollkommenheit dem Kind hilft, mit Enttäuschungen umzugehen.",
+   "Eine Mutter, die sich nicht kümmert.",
+   "Eine Mutter, die perfekt ist."
+  ],
+  "answer": "Eine Mutter, deren Unvollkommenheit dem Kind hilft, mit Enttäuschungen umzugehen.",
+  "passage": "t-c2-f98a1b1dbf",
+  "explanation": {
+   "es": "Una madre cuya imperfección ayuda al niño a manejar decepciones.",
+   "de": "„… die gerade dadurch, dass sie nicht vollkommen ist, ihrem Kind ermöglicht, mit Enttäuschungen umzugehen.“",
+   "en": "Imperfection helps the child cope."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r1f68c899451",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was zeigte die Studie über Londoner Taxifahrer?",
+  "options": [
+   "Sie hatten einen vergrößerten Hippocampus.",
+   "Sie verirrten sich häufiger.",
+   "Sie hatten einen kleineren Hippocampus.",
+   "Sie nutzten nur Navigationsgeräte."
+  ],
+  "answer": "Sie hatten einen vergrößerten Hippocampus.",
+  "passage": "t-c2-abeb9288aa",
+  "explanation": {
+   "es": "Tenían un hipocampo más grande.",
+   "de": "„… wiesen Londoner Taxifahrer … einen vergrößerten Hippocampus auf …“",
+   "en": "An enlarged hippocampus."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r9f099e0c327",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was geschieht laut Experimenten, wenn man passiv Navigationsanweisungen folgt?",
+  "options": [
+   "Man wird klüger.",
+   "Man verirrt sich häufiger.",
+   "Die Hirnaktivität im Hippocampus nimmt ab.",
+   "Der Hippocampus wächst."
+  ],
+  "answer": "Die Hirnaktivität im Hippocampus nimmt ab.",
+  "passage": "t-c2-abeb9288aa",
+  "explanation": {
+   "es": "Disminuye la actividad del hipocampo.",
+   "de": "„… dass die Aktivität dieser Region abnimmt, wenn Menschen passiv Anweisungen … folgen.“",
+   "en": "Hippocampal activity drops."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r61b23d4ba1d",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was war die „Dérive“ der Situationisten?",
+  "options": [
+   "Ein Navigationsgerät.",
+   "Ein Taxiunternehmen.",
+   "Eine neue Landkarte.",
+   "Ziellose Streifzüge, um die Stadt jenseits ihrer Funktion zu erfahren."
+  ],
+  "answer": "Ziellose Streifzüge, um die Stadt jenseits ihrer Funktion zu erfahren.",
+  "passage": "t-c2-abeb9288aa",
+  "explanation": {
+   "es": "Deambular sin rumbo para vivir la ciudad más allá de su función.",
+   "de": "„… machten aus dem ziellosen Umherschweifen, der ‚Dérive‘, gar eine künstlerische Praxis …“",
+   "en": "Aimless drifting as an art practice."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r9a872bdd558",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche drei Pflichten beschreibt Mauss?",
+  "options": [
+   "Arbeiten, essen, schlafen.",
+   "Geben, nehmen und erwidern.",
+   "Kaufen, verkaufen, sparen.",
+   "Leihen, zurückgeben, vergessen."
+  ],
+  "answer": "Geben, nehmen und erwidern.",
+  "passage": "t-c2-0cf93f8cf0",
+  "explanation": {
+   "es": "Dar, recibir y corresponder.",
+   "de": "„Die Pflicht zu geben, zu nehmen und zu erwidern stiftet soziale Bindungen …“",
+   "en": "To give, receive and reciprocate."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-ra44844be71d",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was geschah beim Potlatch?",
+  "options": [
+   "Man feierte Geburtstage.",
+   "Man tauschte Waren auf einem Markt.",
+   "Man sammelte Steuern ein.",
+   "Häuptlinge verschenkten oder zerstörten Besitz, um Ansehen zu gewinnen."
+  ],
+  "answer": "Häuptlinge verschenkten oder zerstörten Besitz, um Ansehen zu gewinnen.",
+  "passage": "t-c2-0cf93f8cf0",
+  "explanation": {
+   "es": "Los jefes regalaban o destruían bienes para ganar prestigio.",
+   "de": "„… verschenkten oder zerstörten Häuptlinge demonstrativ große Mengen an Besitz, um ihr Ansehen zu mehren …“",
+   "en": "Chiefs gave away or destroyed wealth for prestige."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rfac920f5aaa",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie nutzen Marketingexperten die Logik der Gabe?",
+  "options": [
+   "Durch Gratisproben, die ein Gefühl der Verpflichtung erzeugen.",
+   "Durch hohe Preise.",
+   "Durch Verzicht auf Werbung.",
+   "Durch Rabattverbote."
+  ],
+  "answer": "Durch Gratisproben, die ein Gefühl der Verpflichtung erzeugen.",
+  "passage": "t-c2-0cf93f8cf0",
+  "explanation": {
+   "es": "Con muestras gratis que generan una sensación de obligación.",
+   "de": "„… wenn sie Gratisproben verteilen, die ein diffuses Gefühl der Verpflichtung erzeugen.“",
+   "en": "Free samples create a sense of obligation."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r9fdc923de59",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was besagt Hemingways Eisbergtheorie?",
+  "options": [
+   "Texte sollen lang sein.",
+   "Das Ungesagte verleiht dem Text seine Tiefe.",
+   "Man soll über Eisberge schreiben.",
+   "Ein Autor soll alles erklären."
+  ],
+  "answer": "Das Ungesagte verleiht dem Text seine Tiefe.",
+  "passage": "t-c2-ae522d1503",
+  "explanation": {
+   "es": "Lo no dicho da profundidad al texto.",
+   "de": "„… denn das Ungesagte verleihe dem Text seine Tiefe …“",
+   "en": "The unsaid gives depth."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r879b9f5a43f",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was zeigte das Lego-Experiment?",
+  "options": [
+   "Lego ist zu schwierig.",
+   "Menschen entfernen lieber Steine.",
+   "Die meisten fügten Steine hinzu, obwohl Entfernen genügt hätte.",
+   "Niemand konnte die Aufgabe lösen."
+  ],
+  "answer": "Die meisten fügten Steine hinzu, obwohl Entfernen genügt hätte.",
+  "passage": "t-c2-ae522d1503",
+  "explanation": {
+   "es": "La mayoría añadió piezas aunque quitar una habría bastado.",
+   "de": "„… die meisten fügten weitere Steine hinzu, obwohl das Entfernen eines einzigen Steins genügt hätte.“",
+   "en": "Most added pieces instead of removing one."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r4590200b731",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum erfordert das Weglassen laut Text Mut?",
+  "options": [
+   "Weil man Wesentliches von Entbehrlichem unterscheiden muss und selten Anerkennung erhält.",
+   "Weil es verboten ist.",
+   "Weil es teuer ist.",
+   "Weil es länger dauert."
+  ],
+  "answer": "Weil man Wesentliches von Entbehrlichem unterscheiden muss und selten Anerkennung erhält.",
+  "passage": "t-c2-ae522d1503",
+  "explanation": {
+   "es": "Porque hay que distinguir lo esencial de lo prescindible y rara vez se reconoce.",
+   "de": "„… es setzt voraus, das Wesentliche vom Entbehrlichen unterscheiden zu können, und es bringt selten Anerkennung.“",
+   "en": "It needs judgement and brings little credit."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r8df897953c9",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wovor warnte Volkhard Knigge?",
+  "options": [
+   "Vor einem ritualisierten Gedenken, das zur leeren Pflichtübung erstarrt.",
+   "Vor dem Geschichtsunterricht.",
+   "Vor zu wenig Gedenkstätten.",
+   "Vor Stolpersteinen."
+  ],
+  "answer": "Vor einem ritualisierten Gedenken, das zur leeren Pflichtübung erstarrt.",
+  "passage": "t-c2-488db0d744",
+  "explanation": {
+   "es": "De un recuerdo ritualizado que se convierte en una obligación vacía.",
+   "de": "„… dass ritualisiertes Gedenken zur leeren Pflichtübung erstarren könne …“",
+   "en": "Ritualised remembrance becoming empty."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r1d328555bc6",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Veränderung bringt der Tod der letzten Zeitzeugen mit sich?",
+  "options": [
+   "Der Verlust des persönlichen Zeugnisses.",
+   "Mehr Lehrbücher.",
+   "Neue Gedenkstätten.",
+   "Ein Ende des Geschichtsunterrichts."
+  ],
+  "answer": "Der Verlust des persönlichen Zeugnisses.",
+  "passage": "t-c2-488db0d744",
+  "explanation": {
+   "es": "La pérdida del testimonio personal.",
+   "de": "„… verliert die Erinnerung zudem ihre unmittelbarste Form, das persönliche Zeugnis …“",
+   "en": "Loss of personal testimony."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r818a2319074",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wovor warnen Gegner einer Aktualisierung der Erinnerungsarbeit?",
+  "options": [
+   "Vor Propaganda im Internet.",
+   "Vor zu viel Gegenwart im Unterricht.",
+   "Vor jungen Menschen.",
+   "Vor einer Relativierung der Einzigartigkeit der Verbrechen."
+  ],
+  "answer": "Vor einer Relativierung der Einzigartigkeit der Verbrechen.",
+  "passage": "t-c2-488db0d744",
+  "explanation": {
+   "es": "De relativizar el carácter único de los crímenes.",
+   "de": "„… durch solche Aktualisierungen die Einzigartigkeit der historischen Verbrechen zu relativieren.“",
+   "en": "Relativising the crimes' uniqueness."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rf0ee4f0bf7d",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Woher stammt der Begriff Serendipität?",
+  "options": [
+   "Aus einem persischen Märchen von drei Prinzen.",
+   "Von Alexander Fleming.",
+   "Aus dem Lateinischen für Glück.",
+   "Aus der Chemie."
+  ],
+  "answer": "Aus einem persischen Märchen von drei Prinzen.",
+  "passage": "t-c2-de00c1f4f2",
+  "explanation": {
+   "es": "De un cuento persa de tres príncipes.",
+   "de": "„… nach einem persischen Märchen von drei Prinzen …“",
+   "en": "A Persian tale of three princes."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rfe857172014",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was meinte Pasteur mit seinem Satz über den Zufall?",
+  "options": [
+   "Zufall ist reines Glück.",
+   "Man sollte nie planen.",
+   "Zufälle sind gefährlich.",
+   "Nur ein vorbereiteter Geist erkennt die Bedeutung eines Zufalls."
+  ],
+  "answer": "Nur ein vorbereiteter Geist erkennt die Bedeutung eines Zufalls.",
+  "passage": "t-c2-de00c1f4f2",
+  "explanation": {
+   "es": "Solo una mente preparada reconoce el valor de un azar.",
+   "de": "„… der Zufall begünstige nur den vorbereiteten Geist.“",
+   "en": "Chance favours the prepared mind."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rda527779d77",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was kritisieren Wissenschaftsforscher an der heutigen Forschungsförderung?",
+  "options": [
+   "Sie hat keine Fristen.",
+   "Sie fördert zu riskante Projekte.",
+   "Sie vergibt zu viel Geld.",
+   "Sie lässt dem Unerwarteten wenig Raum und verleitet zu risikoarmen Projekten."
+  ],
+  "answer": "Sie lässt dem Unerwarteten wenig Raum und verleitet zu risikoarmen Projekten.",
+  "passage": "t-c2-de00c1f4f2",
+  "explanation": {
+   "es": "Deja poco espacio a lo inesperado y lleva a proyectos de bajo riesgo.",
+   "de": "„… dass die heutige Forschungsförderung dem Unerwarteten wenig Raum lässt … was zu risikoarmen Projekten verleitet …“",
+   "en": "Little room for the unexpected."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rd7e4f767f03",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum wurde „alternativlos“ zum Unwort des Jahres?",
+  "options": [
+   "Weil es suggeriere, es gebe keine Alternativen und keinen Diskussionsbedarf.",
+   "Weil es zu lang ist.",
+   "Weil es nie benutzt wurde.",
+   "Weil es aus dem Englischen stammt."
+  ],
+  "answer": "Weil es suggeriere, es gebe keine Alternativen und keinen Diskussionsbedarf.",
+  "passage": "t-c2-3cf069d910",
+  "explanation": {
+   "es": "Porque sugiere que no hay alternativas ni necesidad de debate.",
+   "de": "„… suggeriere …, dass es … keine Alternativen und damit auch keine Notwendigkeit einer Diskussion gebe.“",
+   "en": "It implies no alternatives, no debate."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r3a0fb72119b",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wovor warnen Politikwissenschaftler?",
+  "options": [
+   "Dass Diskussionen zu lange dauern.",
+   "Dass Finanzmärkte zu langsam sind.",
+   "Dass populistische Bewegungen sich als einzige Alternative inszenieren können.",
+   "Dass es zu viele Parteien gibt."
+  ],
+  "answer": "Dass populistische Bewegungen sich als einzige Alternative inszenieren können.",
+  "passage": "t-c2-3cf069d910",
+  "explanation": {
+   "es": "Que los movimientos populistas se presenten como la única alternativa real.",
+   "de": "„… populistischer Bewegungen …, die sich dann als einzige echte Alternative inszenieren können.“",
+   "en": "Populists posing as the only alternative."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r5aeb9b407e1",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Worauf kommt es laut den Verteidigern letztlich an?",
+  "options": [
+   "Ob die Märkte zufrieden sind.",
+   "Ob es überhaupt Zwänge gibt.",
+   "Ob man die zugrunde liegenden Wertentscheidungen offenlegt.",
+   "Ob man schnell genug entscheidet."
+  ],
+  "answer": "Ob man die zugrunde liegenden Wertentscheidungen offenlegt.",
+  "passage": "t-c2-3cf069d910",
+  "explanation": {
+   "es": "Si se exponen las decisiones de valor subyacentes.",
+   "de": "„… als vielmehr, ob man die zugrunde liegenden Wertentscheidungen offenlege.“",
+   "en": "Disclosing the value choices."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r84149b4117a",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was bedeutete Muße für die antiken Griechen?",
+  "options": [
+   "Eine Strafe.",
+   "Die eigentliche Bestimmung eines freien Menschen.",
+   "Faulheit.",
+   "Körperliche Arbeit."
+  ],
+  "answer": "Die eigentliche Bestimmung eines freien Menschen.",
+  "passage": "t-c2-880af8a531",
+  "explanation": {
+   "es": "El verdadero destino de una persona libre.",
+   "de": "„… sondern die eigentliche Bestimmung eines freien Menschen.“",
+   "en": "The true purpose of a free person."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r434c7a73407",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was geschieht laut Text heute mit der Freizeit?",
+  "options": [
+   "Sie wird zunehmend optimiert.",
+   "Sie wird abgeschafft.",
+   "Sie wird länger.",
+   "Sie wird vollständig der Muße gewidmet."
+  ],
+  "answer": "Sie wird zunehmend optimiert.",
+  "passage": "t-c2-880af8a531",
+  "explanation": {
+   "es": "Se optimiza cada vez más.",
+   "de": "„Selbst die Freizeit wird zunehmend optimiert …“",
+   "en": "It is increasingly optimised."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rdaef568e5a0",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist Muße laut Josef Pieper?",
+  "options": [
+   "Eine Form der Faulheit.",
+   "Eine Haltung des inneren Empfangens.",
+   "Eine Sportart.",
+   "Eine Arbeitstechnik."
+  ],
+  "answer": "Eine Haltung des inneren Empfangens.",
+  "passage": "t-c2-880af8a531",
+  "explanation": {
+   "es": "Una actitud de receptividad interior.",
+   "de": "„Muße bedeute nicht Faulheit, sondern eine Haltung des inneren Empfangens …“",
+   "en": "An attitude of inner receptiveness."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-ra17c0855cf9",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was zeigen psychologische Experimente über Erzählungen?",
+  "options": [
+   "Geschichten werden schnell vergessen.",
+   "Daten überzeugen stärker.",
+   "Statistiken sind leichter zu merken.",
+   "In Erzählungen eingebettete Informationen werden besser erinnert und überzeugen mehr."
+  ],
+  "answer": "In Erzählungen eingebettete Informationen werden besser erinnert und überzeugen mehr.",
+  "passage": "t-c2-b4c941153d",
+  "explanation": {
+   "es": "La información dentro de un relato se recuerda mejor y convence más.",
+   "de": "„… dass Informationen, die in eine Erzählung eingebettet sind, besser erinnert werden und stärker überzeugen …“",
+   "en": "Stories are remembered and persuade better."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r06c31e98200",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum sind Verschwörungserzählungen anziehend?",
+  "options": [
+   "Weil sie kurz sind.",
+   "Weil sie wissenschaftlich belegt sind.",
+   "Weil sie lustig sind.",
+   "Weil sie eindeutige Schuldige und eine klare Ordnung bieten."
+  ],
+  "answer": "Weil sie eindeutige Schuldige und eine klare Ordnung bieten.",
+  "passage": "t-c2-b4c941153d",
+  "explanation": {
+   "es": "Porque ofrecen culpables claros y un orden nítido.",
+   "de": "„Sie bieten eindeutige Schuldige, verborgene Absichten und eine Auflösung, die … eine klare Ordnung überstülpt.“",
+   "en": "Clear culprits and order."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-re8ca40b6217",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was kritisiert Galen Strawson?",
+  "options": [
+   "Das Storytelling in der Werbung.",
+   "Die Evolutionstheorie.",
+   "Dass Menschen zu wenig lesen.",
+   "Die Annahme, ein gelungenes Leben setze eine kohärente Lebensgeschichte voraus."
+  ],
+  "answer": "Die Annahme, ein gelungenes Leben setze eine kohärente Lebensgeschichte voraus.",
+  "passage": "t-c2-b4c941153d",
+  "explanation": {
+   "es": "La idea de que una vida lograda requiere una biografía coherente.",
+   "de": "„… die verbreitete Annahme kritisiert, ein gelungenes Leben setze eine kohärente Lebensgeschichte voraus.“",
+   "en": "That a good life needs a coherent narrative."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r1d4da20f8ce",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was versteht man unter „Non-finito“?",
+  "options": [
+   "Ein Werk ohne Titel.",
+   "Ein besonders teures Kunstwerk.",
+   "Das bewusst oder unfreiwillig Unvollendete in der Kunst.",
+   "Eine verlorene Sinfonie."
+  ],
+  "answer": "Das bewusst oder unfreiwillig Unvollendete in der Kunst.",
+  "passage": "t-c2-b32c5c8719",
+  "explanation": {
+   "es": "Lo inacabado, intencionado o no, en el arte.",
+   "de": "„… den Begriff des ‚Non-finito‘, des bewusst oder unfreiwillig Unvollendeten …“",
+   "en": "The deliberately or accidentally unfinished."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rb3b45c36674",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum war das Fragment für die Frühromantiker wertvoll?",
+  "options": [
+   "Weil es schneller entsteht.",
+   "Weil es den Betrachter zum Mitdenken und Weiterspinnen auffordert.",
+   "Weil es leichter zu verstehen ist.",
+   "Weil es billiger war."
+  ],
+  "answer": "Weil es den Betrachter zum Mitdenken und Weiterspinnen auffordert.",
+  "passage": "t-c2-b32c5c8719",
+  "explanation": {
+   "es": "Porque invita al espectador a pensar y continuar la obra.",
+   "de": "„… weil es den Betrachter zum Mitdenken und Weiterspinnen auffordere.“",
+   "en": "It invites the viewer to think further."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rfa236acc84f",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Folgerung zieht der Autor für die Gegenwart?",
+  "options": [
+   "Jedes Studium muss beendet werden.",
+   "Eine Kultur, die das Unvollendete würdigt, wäre gnädiger mit Brüchen in Biografien.",
+   "Unfertiges sollte verboten werden.",
+   "Kunst sollte immer vollendet sein."
+  ],
+  "answer": "Eine Kultur, die das Unvollendete würdigt, wäre gnädiger mit Brüchen in Biografien.",
+  "passage": "t-c2-b32c5c8719",
+  "explanation": {
+   "es": "Una cultura que valore lo inacabado sería más indulgente con las rupturas biográficas.",
+   "de": "„… wäre womöglich auch gnädiger mit den Brüchen in individuellen Biografien.“",
+   "en": "More forgiving of broken biographies."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rdaf47b5a497",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was argumentiert Byung-Chul Han?",
+  "options": [
+   "Transparenz schafft immer Vertrauen.",
+   "Geheimnisse sollten verboten werden.",
+   "Totale Sichtbarkeit ist eher ein Zeichen verlorenen Vertrauens.",
+   "Wikileaks hat nichts bewirkt."
+  ],
+  "answer": "Totale Sichtbarkeit ist eher ein Zeichen verlorenen Vertrauens.",
+  "passage": "t-c2-4184cfb688",
+  "explanation": {
+   "es": "La visibilidad total sería más bien signo de pérdida de confianza.",
+   "de": "„… dass totale Sichtbarkeit keineswegs Vertrauen schaffe, sondern … ein Zeichen seines Verlusts sei …“",
+   "en": "Total visibility signals lost trust."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rfb9672ba399",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum erschwert vollständige Transparenz Verhandlungen?",
+  "options": [
+   "Weil keine Seite öffentlich das Gesicht verlieren will.",
+   "Weil Akten verloren gehen.",
+   "Weil Diplomaten nicht lesen können.",
+   "Weil sie zu teuer ist."
+  ],
+  "answer": "Weil keine Seite öffentlich das Gesicht verlieren will.",
+  "passage": "t-c2-4184cfb688",
+  "explanation": {
+   "es": "Porque ninguna parte quiere quedar mal en público.",
+   "de": "„… kommen schwerer zu Kompromissen, weil keine Seite das Gesicht verlieren will.“",
+   "en": "No side wants to lose face."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r013a967f4ce",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Worin besteht laut Text die Herausforderung?",
+  "options": [
+   "Alle Verhandlungen öffentlich zu machen.",
+   "Nur Unternehmen zu kontrollieren.",
+   "Macht zu kontrollieren und zugleich Räume für offenes Nachdenken zu schützen.",
+   "Transparenz ganz abzuschaffen."
+  ],
+  "answer": "Macht zu kontrollieren und zugleich Räume für offenes Nachdenken zu schützen.",
+  "passage": "t-c2-4184cfb688",
+  "explanation": {
+   "es": "Controlar el poder y a la vez proteger espacios para pensar y negociar.",
+   "de": "„… Transparenz dort einzufordern, wo Macht kontrolliert werden muss, und zugleich Räume zu schützen …“",
+   "en": "Check power while protecting deliberation."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r19c9274ec5b",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie sah Rousseau die Umgangsformen der Pariser Salons?",
+  "options": [
+   "Als Vorbild für Kinder.",
+   "Als wissenschaftliche Methode.",
+   "Als Ausdruck echter Güte.",
+   "Als Kunst der Verstellung und Symptom moralischer Verderbnis."
+  ],
+  "answer": "Als Kunst der Verstellung und Symptom moralischer Verderbnis.",
+  "passage": "t-c2-ed140fa20e",
+  "explanation": {
+   "es": "Como arte del disimulo y síntoma de corrupción moral.",
+   "de": "„… ein Symptom moralischer Verderbnis, eine Kunst der Verstellung …“",
+   "en": "Pretence and moral corruption."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rac8b0fcab52",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum stellt Comte-Sponville die Höflichkeit an den Anfang?",
+  "options": [
+   "Weil sie die ursprünglichste Tugend ist, durch die das Kind andere anerkennen lernt.",
+   "Weil sie am leichtesten ist.",
+   "Weil sie die wichtigste Tugend ist.",
+   "Weil sie aus Paris stammt."
+  ],
+  "answer": "Weil sie die ursprünglichste Tugend ist, durch die das Kind andere anerkennen lernt.",
+  "passage": "t-c2-ed140fa20e",
+  "explanation": {
+   "es": "Porque es la virtud más originaria, con la que el niño aprende a reconocer a los demás.",
+   "de": "„… nicht die wichtigste, wohl aber die ursprünglichste Tugend, denn durch sie lerne das Kind, die Gegenwart anderer anzuerkennen …“",
+   "en": "It is the most primordial virtue."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r943bd7c4322",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Folgerung zieht der Text für polarisierte Debatten?",
+  "options": [
+   "Höflichkeit verhindert Wahrheit.",
+   "Authentizität ist wertlos.",
+   "Man sollte nur noch schweigen.",
+   "Formen sind die Bedingung dafür, dass Wahrheiten gehört werden können."
+  ],
+  "answer": "Formen sind die Bedingung dafür, dass Wahrheiten gehört werden können.",
+  "passage": "t-c2-ed140fa20e",
+  "explanation": {
+   "es": "Las formas son condición para que las verdades puedan oírse.",
+   "de": "„… sondern die Bedingung dafür, dass Wahrheiten überhaupt noch ausgesprochen und gehört werden können.“",
+   "en": "Manners let truths be heard."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rca33a99af97",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was bezeichnen Hobsbawm und Ranger als „erfundene Tradition“?",
+  "options": [
+   "Religiöse Feste.",
+   "Bräuche, die tatsächlich uralt sind.",
+   "Erfindungen der Industrie.",
+   "Rituale, die geschaffen oder umgedeutet wurden, um Kontinuität zu suggerieren."
+  ],
+  "answer": "Rituale, die geschaffen oder umgedeutet wurden, um Kontinuität zu suggerieren.",
+  "passage": "t-c2-aac8520ebf",
+  "explanation": {
+   "es": "Rituales creados o reinterpretados para sugerir continuidad.",
+   "de": "„… zahlreiche Rituale geschaffen oder umgedeutet wurden, um Kontinuität … zu suggerieren.“",
+   "en": "Rituals created to suggest continuity."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r6b3a168b6a9",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Woher stammt der Kilt in seiner heutigen Form laut Text?",
+  "options": [
+   "Von schottischen Königen.",
+   "Aus der Antike.",
+   "Von einem englischen Industriellen im 18. Jahrhundert.",
+   "Aus dem Mittelalter."
+  ],
+  "answer": "Von einem englischen Industriellen im 18. Jahrhundert.",
+  "passage": "t-c2-aac8520ebf",
+  "explanation": {
+   "es": "De un industrial inglés del siglo XVIII.",
+   "de": "„… geht auf einen englischen Industriellen zurück, der ihn im achtzehnten Jahrhundert … entwarf.“",
+   "en": "An 18th-century English industrialist."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-ref7494c027c",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was legt die fortdauernde Wirkung erfundener Traditionen nahe?",
+  "options": [
+   "Dass Tradition eher auf gemeinsamer Praxis als auf historischer Wahrheit beruht.",
+   "Dass Feste abgeschafft werden sollten.",
+   "Dass Menschen die Wahrheit nicht kennen wollen.",
+   "Dass alle Traditionen falsch sind."
+  ],
+  "answer": "Dass Tradition eher auf gemeinsamer Praxis als auf historischer Wahrheit beruht.",
+  "passage": "t-c2-aac8520ebf",
+  "explanation": {
+   "es": "Que la tradición se basa más en la práctica común que en la verdad histórica.",
+   "de": "„… dass Tradition weniger auf historischer Wahrheit als auf gemeinsamer Praxis beruht.“",
+   "en": "Shared practice over historical truth."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r2b6c917ff7d",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was bedeutet das Sprichwort „Einmal ist keinmal“ im Text?",
+  "options": [
+   "Dass ein einmaliges Leben leicht und folgenlos erscheint.",
+   "Dass man nie scheitert.",
+   "Dass man alles zweimal tun sollte.",
+   "Dass Wiederholung langweilig ist."
+  ],
+  "answer": "Dass ein einmaliges Leben leicht und folgenlos erscheint.",
+  "passage": "t-c2-5f70c502f4",
+  "explanation": {
+   "es": "Que una vida única parece ligera y sin consecuencias.",
+   "de": "„… erscheint alles, was wir tun, merkwürdig leicht und folgenlos. Einmal ist keinmal …“",
+   "en": "A single life seems weightless."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r44899925810",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie unterscheiden sich Tomas und Teresa?",
+  "options": [
+   "Beide sind Chirurgen.",
+   "Beide meiden Verantwortung.",
+   "Tomas sucht Bindung, Teresa Freiheit.",
+   "Tomas sucht Leichtigkeit, Teresa sehnt sich nach dem Gewicht der Treue."
+  ],
+  "answer": "Tomas sucht Leichtigkeit, Teresa sehnt sich nach dem Gewicht der Treue.",
+  "passage": "t-c2-5f70c502f4",
+  "explanation": {
+   "es": "Tomas busca ligereza; Teresa anhela el peso de la fidelidad.",
+   "de": "„Tomas sucht die Leichtigkeit … während seine Frau Teresa sich nach dem Gewicht der Treue … sehnt.“",
+   "en": "Lightness versus the weight of fidelity."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rec05d64c6c9",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was beschreiben Soziologen als „Kultur der Optionalität“?",
+  "options": [
+   "Eine Kultur, in der man schnell entscheidet.",
+   "Eine Kultur ohne Optionen.",
+   "Eine Kultur, in der die Möglichkeit, anders zu entscheiden, höher geschätzt wird als die Entscheidung.",
+   "Eine Kultur der Pflichten."
+  ],
+  "answer": "Eine Kultur, in der die Möglichkeit, anders zu entscheiden, höher geschätzt wird als die Entscheidung.",
+  "passage": "t-c2-5f70c502f4",
+  "explanation": {
+   "es": "Una cultura que valora más poder decidir distinto que decidir.",
+   "de": "„… in der die Möglichkeit, sich anders zu entscheiden, mitunter höher geschätzt wird als die Entscheidung selbst.“",
+   "en": "Valuing options over commitment."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rf41583f5650",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum war das Verhältnis vieler Emigranten zur deutschen Sprache ambivalent?",
+  "options": [
+   "Weil sie im Exil verboten war.",
+   "Weil sie zu schwer war.",
+   "Weil sie zugleich Heimat und Sprache der Verfolger war.",
+   "Weil sie sie nicht beherrschten."
+  ],
+  "answer": "Weil sie zugleich Heimat und Sprache der Verfolger war.",
+  "passage": "t-c2-5e01832a17",
+  "explanation": {
+   "es": "Porque era a la vez hogar e idioma de los perseguidores.",
+   "de": "„Zugleich war diese Sprache die der Verfolger, was das Verhältnis … zutiefst ambivalent machte.“",
+   "en": "It was both home and the persecutors' tongue."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r0b015009bb5",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was dokumentierte Victor Klemperer?",
+  "options": [
+   "Die Grammatik des Deutschen.",
+   "Die Geschichte des Exils.",
+   "Wie die Nationalsozialisten Wörter umdeuteten und ideologisch durchtränkten.",
+   "Gedichte von Paul Celan."
+  ],
+  "answer": "Wie die Nationalsozialisten Wörter umdeuteten und ideologisch durchtränkten.",
+  "passage": "t-c2-5e01832a17",
+  "explanation": {
+   "es": "Cómo los nazis resignificaron palabras y las impregnaron de ideología.",
+   "de": "„… wie die Nationalsozialisten Wörter umdeuteten und mit ihrer Ideologie durchtränkten …“",
+   "en": "How the Nazis twisted words."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rb679fe84011",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was beschreiben mehrsprachige Autorinnen an ihrer Zwischenposition?",
+  "options": [
+   "Sie sei nur ein Vorteil.",
+   "Sie sei nur schmerzlich.",
+   "Sie sei schmerzlich und produktiv zugleich.",
+   "Sie sei bedeutungslos."
+  ],
+  "answer": "Sie sei schmerzlich und produktiv zugleich.",
+  "passage": "t-c2-5e01832a17",
+  "explanation": {
+   "es": "Que es dolorosa y productiva a la vez.",
+   "de": "„… beschreiben die Zwischenposition als schmerzlich und produktiv zugleich …“",
+   "en": "Painful and productive at once."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r3a8073b3c17",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was stellte das MIT-Forschungsprojekt fest?",
+  "options": [
+   "Autonome Autos sind unmöglich.",
+   "Moralische Intuitionen variieren erheblich zwischen Kulturen.",
+   "Nur junge Menschen nahmen teil.",
+   "Alle Kulturen entscheiden gleich."
+  ],
+  "answer": "Moralische Intuitionen variieren erheblich zwischen Kulturen.",
+  "passage": "t-c2-e61231af44",
+  "explanation": {
+   "es": "Las intuiciones morales varían mucho entre culturas.",
+   "de": "„… dass die moralischen Intuitionen erheblich zwischen Kulturen variieren …“",
+   "en": "Moral intuitions vary across cultures."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r69c444f4e41",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was legte die deutsche Ethikkommission fest?",
+  "options": [
+   "Autonome Autos werden verboten.",
+   "Insassen haben immer Vorrang.",
+   "Junge Menschen sollen Vorrang haben.",
+   "Eine Qualifizierung nach persönlichen Merkmalen ist unzulässig."
+  ],
+  "answer": "Eine Qualifizierung nach persönlichen Merkmalen ist unzulässig.",
+  "passage": "t-c2-e61231af44",
+  "explanation": {
+   "es": "Que es inadmisible valorar según rasgos personales.",
+   "de": "„… jede Qualifizierung nach persönlichen Merkmalen wie Alter, Geschlecht oder körperlicher Verfassung unzulässig sei.“",
+   "en": "No ranking by personal traits."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r9eb76c340d2",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Worin sehen Kritiker die eigentlichen ethischen Herausforderungen?",
+  "options": [
+   "In der Farbe der Fahrzeuge.",
+   "In der Philosophie der Antike.",
+   "In alltäglichen Abwägungen wie Vorsicht, Haftung und Wertsetzung.",
+   "In seltenen Extremfällen."
+  ],
+  "answer": "In alltäglichen Abwägungen wie Vorsicht, Haftung und Wertsetzung.",
+  "passage": "t-c2-e61231af44",
+  "explanation": {
+   "es": "En las decisiones cotidianas: prudencia, responsabilidad y valores.",
+   "de": "„Die eigentlichen ethischen Herausforderungen lägen nicht in seltenen Extremfällen, sondern in alltäglichen Abwägungen …“",
+   "en": "Everyday trade-offs."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rb652a77588a",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie erklärte Georg Simmel den Reiz der Ruine?",
+  "options": [
+   "Durch ein neues Gleichgewicht zwischen Natur und Geist.",
+   "Durch religiöse Gründe.",
+   "Durch ihren Wert als Baumaterial.",
+   "Durch ihre Nützlichkeit."
+  ],
+  "answer": "Durch ein neues Gleichgewicht zwischen Natur und Geist.",
+  "passage": "t-c2-81cc335a03",
+  "explanation": {
+   "es": "Por un nuevo equilibrio entre naturaleza y espíritu.",
+   "de": "„… dass in der Ruine Natur und Geist in ein neues Gleichgewicht träten …“",
+   "en": "A new balance of nature and spirit."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r828d1c29a16",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was kritisieren manche an der „Lost Places“-Bewegung?",
+  "options": [
+   "Dass sie Ruinen renoviert.",
+   "Dass sie zu gefährlich ist.",
+   "Eine oberflächliche Ästhetisierung, die soziale Geschichten ausblendet.",
+   "Dass sie zu wenig Bilder produziert."
+  ],
+  "answer": "Eine oberflächliche Ästhetisierung, die soziale Geschichten ausblendet.",
+  "passage": "t-c2-81cc335a03",
+  "explanation": {
+   "es": "Una estetización superficial que oculta las historias sociales.",
+   "de": "„… eine oberflächliche Ästhetisierung …, die die sozialen Geschichten hinter dem Verfall ausblende …“",
+   "en": "Superficial aestheticisation ignoring social history."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-re1cdbae60a9",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wofür halten andere die Faszination für Ruinen?",
+  "options": [
+   "Für eine Folge des Tourismus.",
+   "Für eine Mode ohne Bedeutung.",
+   "Für ein Symptom einer Gesellschaft, die sich ihrer Endlichkeit bewusst wird.",
+   "Für ein Interesse an Architektur."
+  ],
+  "answer": "Für ein Symptom einer Gesellschaft, die sich ihrer Endlichkeit bewusst wird.",
+  "passage": "t-c2-81cc335a03",
+  "explanation": {
+   "es": "Para un síntoma de una sociedad consciente de su finitud.",
+   "de": "„… ein Symptom einer Gesellschaft, die ihrer eigenen Endlichkeit bewusst wird …“",
+   "en": "Awareness of finitude."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rf236701f815",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was meinte Goethe mit „dulden heißt beleidigen“?",
+  "options": [
+   "Toleranz sei immer positiv.",
+   "Beleidigungen seien erlaubt.",
+   "Man solle niemanden tolerieren.",
+   "Bloßes Dulden setze den anderen herab und solle zur Anerkennung führen."
+  ],
+  "answer": "Bloßes Dulden setze den anderen herab und solle zur Anerkennung führen.",
+  "passage": "t-c2-0e404e6266",
+  "explanation": {
+   "es": "El mero tolerar rebaja al otro y debería llevar al reconocimiento.",
+   "de": "„… sie müsse zur Anerkennung führen, denn dulden heiße beleidigen.“",
+   "en": "Mere toleration demeans; it should become recognition."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-ra6763f943a3",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wodurch unterscheidet sich Toleranz von Gleichgültigkeit?",
+  "options": [
+   "Toleranz setzt eine Ablehnung voraus, die überwunden wird.",
+   "Toleranz bedeutet Zustimmung.",
+   "Gleichgültigkeit ist aktiver.",
+   "Es gibt keinen Unterschied."
+  ],
+  "answer": "Toleranz setzt eine Ablehnung voraus, die überwunden wird.",
+  "passage": "t-c2-0e404e6266",
+  "explanation": {
+   "es": "La tolerancia presupone un rechazo que se supera.",
+   "de": "„Toleranz setzt also eine Ablehnung voraus und ist nicht mit Gleichgültigkeit zu verwechseln …“",
+   "en": "Toleration presupposes disapproval."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rda51477dd3a",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was kennzeichnet die Respektkonzeption nach Forst?",
+  "options": [
+   "Bürger begegnen sich als Gleiche und gestehen einander abweichende Überzeugungen zu.",
+   "Eine Obrigkeit gewährt Freiheiten gnädig.",
+   "Man teilt alle Überzeugungen.",
+   "Minderheiten haben keine Rechte."
+  ],
+  "answer": "Bürger begegnen sich als Gleiche und gestehen einander abweichende Überzeugungen zu.",
+  "passage": "t-c2-0e404e6266",
+  "explanation": {
+   "es": "Los ciudadanos se tratan como iguales y se conceden convicciones distintas.",
+   "de": "„Bei der Respektkonzeption hingegen begegnen sich Bürger als Gleiche …“",
+   "en": "Citizens as equals granting each other dissent."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r30ee452ad02",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was geschieht in der Phase der Inkubation?",
+  "options": [
+   "Man legt das Problem scheinbar beiseite, während das Gehirn unbewusst weiterarbeitet.",
+   "Man prüft die Idee.",
+   "Man hat den plötzlichen Einfall.",
+   "Man sammelt Informationen."
+  ],
+  "answer": "Man legt das Problem scheinbar beiseite, während das Gehirn unbewusst weiterarbeitet.",
+  "passage": "t-c2-7ecbab8fe4",
+  "explanation": {
+   "es": "Se aparta el problema mientras el cerebro sigue trabajando inconscientemente.",
+   "de": "„… die Inkubation, in der man es scheinbar beiseitelegt … dass das Gehirn unbewusst an Lösungen arbeitet …“",
+   "en": "The brain works unconsciously."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rf4228e79958",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Worauf beruhen kreative Leistungen laut Studien meist?",
+  "options": [
+   "Auf profundem Fachwissen.",
+   "Auf reinem Zufall.",
+   "Auf Tagträumen allein.",
+   "Auf göttlicher Eingebung."
+  ],
+  "answer": "Auf profundem Fachwissen.",
+  "passage": "t-c2-7ecbab8fe4",
+  "explanation": {
+   "es": "En un profundo conocimiento especializado.",
+   "de": "„… dass kreative Leistungen selten aus dem Nichts entstehen, sondern auf profundem Fachwissen beruhen.“",
+   "en": "Deep expertise."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r7b576cad870",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was betonte Csikszentmihalyi?",
+  "options": [
+   "Kreativität sei rein individuell.",
+   "Nur Genies sind kreativ.",
+   "Experten verhindern Kreativität.",
+   "Kreativität entstehe im Zusammenspiel von Person, Fachgebiet und Experten."
+  ],
+  "answer": "Kreativität entstehe im Zusammenspiel von Person, Fachgebiet und Experten.",
+  "passage": "t-c2-7ecbab8fe4",
+  "explanation": {
+   "es": "La creatividad surge de la interacción entre persona, disciplina y expertos.",
+   "de": "„… im Zusammenspiel einer Person mit einem Fachgebiet und einem Kreis von Experten entstehe …“",
+   "en": "Person, domain and field together."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r5325a2386ca",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie nutzte Sokrates die Ironie?",
+  "options": [
+   "Um Gedichte zu schreiben.",
+   "Um Menschen zu beleidigen.",
+   "Er gab sich unwissend, um die Gewissheit anderer zu erschüttern.",
+   "Um Geld zu verdienen."
+  ],
+  "answer": "Er gab sich unwissend, um die Gewissheit anderer zu erschüttern.",
+  "passage": "t-c2-dc965bfd54",
+  "explanation": {
+   "es": "Se hacía el ignorante para sacudir la certeza ajena.",
+   "de": "„… der sich als unwissend ausgab, um die vermeintliche Gewissheit seiner Gesprächspartner zu erschüttern …“",
+   "en": "Feigning ignorance to shake certainty."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r7ee49a1ab0a",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Gefahr sah Kierkegaard in der Ironie?",
+  "options": [
+   "Sie sei verboten.",
+   "Sie mache Menschen traurig.",
+   "Wer alles ironisiert, verliert die Fähigkeit zur verbindlichen Hingabe.",
+   "Sie sei zu kompliziert."
+  ],
+  "answer": "Wer alles ironisiert, verliert die Fähigkeit zur verbindlichen Hingabe.",
+  "passage": "t-c2-dc965bfd54",
+  "explanation": {
+   "es": "Quien todo lo ironiza pierde la capacidad de comprometerse.",
+   "de": "„… verliert jedoch die Fähigkeit, sich verbindlich auf etwas einzulassen.“",
+   "en": "Losing the capacity for commitment."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r951802bd30b",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was erhoffte sich David Foster Wallace?",
+  "options": [
+   "Mehr Ironie im Fernsehen.",
+   "Rebellen, die Aufrichtigkeit und Sentimentalität riskieren.",
+   "Eine Rückkehr zu Sokrates.",
+   "Das Ende der Literatur."
+  ],
+  "answer": "Rebellen, die Aufrichtigkeit und Sentimentalität riskieren.",
+  "passage": "t-c2-dc965bfd54",
+  "explanation": {
+   "es": "Rebeldes que se atrevan a arriesgar sinceridad y sentimentalismo.",
+   "de": "„… eine neue Generation von Rebellen, die den Mut hätten, Sentimentalität und Aufrichtigkeit zu riskieren.“",
+   "en": "Rebels risking sincerity."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rb366416039e",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was stellte das Bundesverfassungsgericht fest?",
+  "options": [
+   "Künftige Generationen haben keine Rechte.",
+   "Der Staat muss Freiheitschancen über Generationen verhältnismäßig verteilen.",
+   "Emissionen sind unbegrenzt erlaubt.",
+   "Nur die heutige Generation zählt."
+  ],
+  "answer": "Der Staat muss Freiheitschancen über Generationen verhältnismäßig verteilen.",
+  "passage": "t-c2-fcc1be4cd5",
+  "explanation": {
+   "es": "El Estado debe repartir proporcionalmente las oportunidades de libertad entre generaciones.",
+   "de": "„… der Staat verpflichtet sei, Freiheitschancen über die Generationen hinweg verhältnismäßig zu verteilen.“",
+   "en": "Fairly distribute freedom across generations."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r9c33cbbe6dd",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist das Nicht-Identitäts-Problem?",
+  "options": [
+   "Generationen verstehen sich nicht.",
+   "Menschen kennen ihre Vorfahren nicht.",
+   "Künftige Menschen haben keine Identität.",
+   "Heutige Entscheidungen bestimmen, wer geboren wird, daher ist schwer zu sagen, wer geschädigt wurde."
+  ],
+  "answer": "Heutige Entscheidungen bestimmen, wer geboren wird, daher ist schwer zu sagen, wer geschädigt wurde.",
+  "passage": "t-c2-fcc1be4cd5",
+  "explanation": {
+   "es": "Las decisiones actuales determinan quién nace, por lo que es difícil decir quién fue dañado.",
+   "de": "„Da unsere heutigen Entscheidungen beeinflussen, welche Menschen überhaupt geboren werden, lässt sich schwer behaupten, ein bestimmter künftiger Mensch sei … geschädigt worden …“",
+   "en": "Choices shape who exists, complicating harm."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rd79be5bab8c",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was befürchten Kritiker institutioneller Lösungen?",
+  "options": [
+   "Dass sie die demokratische Entscheidungsfreiheit der Lebenden einschränken.",
+   "Dass Wales sie abschafft.",
+   "Dass sie zu billig sind.",
+   "Dass sie zu wenig Macht haben."
+  ],
+  "answer": "Dass sie die demokratische Entscheidungsfreiheit der Lebenden einschränken.",
+  "passage": "t-c2-fcc1be4cd5",
+  "explanation": {
+   "es": "Que limiten la libertad de decisión democrática de los vivos.",
+   "de": "„… dass solche Gremien die demokratische Entscheidungsfreiheit der Lebenden unangemessen einschränken könnten.“",
+   "en": "Restricting today's democratic choice."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r77107f60a02",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum hielt Weber die Bürokratie für technisch überlegen?",
+  "options": [
+   "Weil sie wenig kostet.",
+   "Weil sie persönlich ist.",
+   "Weil sie schnell ist.",
+   "Weil sie auf festen Regeln, Aktenmäßigkeit und Fachkompetenz beruht."
+  ],
+  "answer": "Weil sie auf festen Regeln, Aktenmäßigkeit und Fachkompetenz beruht.",
+  "passage": "t-c2-0fcf73144b",
+  "explanation": {
+   "es": "Porque se basa en reglas fijas, expedientes y competencia técnica.",
+   "de": "„… weil sie auf festen Regeln, Aktenmäßigkeit und Fachkompetenz beruht.“",
+   "en": "Rules, records and expertise."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r7a2e8910659",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Worin liegt die Stärke der Unpersönlichkeit?",
+  "options": [
+   "Sie bevorzugt Bekannte.",
+   "Sie spart Papier.",
+   "Sie macht Verwaltung freundlicher.",
+   "Sie behandelt Menschen ohne Ansehen der Person."
+  ],
+  "answer": "Sie behandelt Menschen ohne Ansehen der Person.",
+  "passage": "t-c2-0fcf73144b",
+  "explanation": {
+   "es": "Trata a las personas sin distinción.",
+   "de": "„Sie behandelt Menschen ohne Ansehen der Person, unabhängig von Herkunft, Beziehungen oder Bestechungsgeldern.“",
+   "en": "Impartial treatment."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-re8fc1efa035",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Worauf wies David Graeber hin?",
+  "options": [
+   "Gegner der Bürokratie erzeugen oft neue Regelwerke, etwa in Unternehmen.",
+   "Kafka habe übertrieben.",
+   "Private Unternehmen seien regelfrei.",
+   "Bürokratie sei überflüssig."
+  ],
+  "answer": "Gegner der Bürokratie erzeugen oft neue Regelwerke, etwa in Unternehmen.",
+  "passage": "t-c2-0fcf73144b",
+  "explanation": {
+   "es": "Los críticos de la burocracia suelen crear nuevos reglamentos, por ejemplo en empresas.",
+   "de": "„… dass gerade jene, die lautstark Bürokratieabbau fordern, häufig neue Formen von Regelwerken hervorbringen …“",
+   "en": "Anti-bureaucrats create new rules."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r4a1a406833b",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Seit wann setzte sich laut Taylor das Ideal der Authentizität durch?",
+  "options": [
+   "Seit der Romantik.",
+   "Seit dem Internet.",
+   "Seit der Antike.",
+   "Seit dem Mittelalter."
+  ],
+  "answer": "Seit der Romantik.",
+  "passage": "t-c2-68ad177ab3",
+  "explanation": {
+   "es": "Desde el Romanticismo.",
+   "de": "„Erst mit der Romantik setzte sich die Vorstellung durch …“",
+   "en": "Since Romanticism."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rca201643c64",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was meint „inszenierte Authentizität“?",
+  "options": [
+   "Echte, unveränderte Traditionen.",
+   "Theaterstücke über Touristen.",
+   "Fotos ohne Filter.",
+   "Gastgeber stellen gezielt vermeintlich ursprüngliche Kulissen her."
+  ],
+  "answer": "Gastgeber stellen gezielt vermeintlich ursprüngliche Kulissen her.",
+  "passage": "t-c2-68ad177ab3",
+  "explanation": {
+   "es": "Los anfitriones crean a propósito escenarios supuestamente originales.",
+   "de": "„… bei der Gastgeber gezielt jene vermeintlich ursprünglichen Kulissen herstellen, die Reisende erwarten.“",
+   "en": "Hosts stage 'original' settings."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r19c4fc1c951",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was betonen viele Philosophen und Psychologen über Identität?",
+  "options": [
+   "Sie sei ein verborgener Kern.",
+   "Sie sei angeboren und unveränderlich.",
+   "Sie bilde sich im Austausch mit anderen und in wechselnden Rollen heraus.",
+   "Sie existiere nicht."
+  ],
+  "answer": "Sie bilde sich im Austausch mit anderen und in wechselnden Rollen heraus.",
+  "passage": "t-c2-68ad177ab3",
+  "explanation": {
+   "es": "Se forma en el intercambio con otros y en roles cambiantes.",
+   "de": "„… dass sich Identität vielmehr im Austausch mit anderen und in wechselnden Rollen herausbildet.“",
+   "en": "Identity forms through others and roles."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r41ebb911edd",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was zeigte die Pandemie in Bezug auf Effizienz?",
+  "options": [
+   "Lagerbestände sind überflüssig.",
+   "Just in time ist immer die beste Lösung.",
+   "Systeme ohne Reserven brechen bei Störungen schnell zusammen.",
+   "Effiziente Systeme sind unzerstörbar."
+  ],
+  "answer": "Systeme ohne Reserven brechen bei Störungen schnell zusammen.",
+  "passage": "t-c2-bf4aa2fb00",
+  "explanation": {
+   "es": "Los sistemas sin reservas colapsan rápido ante perturbaciones.",
+   "de": "„Ein System ohne Reserven … bricht aber bei unerwarteten Störungen umso schneller zusammen.“",
+   "en": "Systems without slack collapse fast."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r280f300c7cf",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was bedeutet „Antifragilität“?",
+  "options": [
+   "Systeme, die durch Erschütterungen sogar wachsen.",
+   "Systeme ohne Vielfalt.",
+   "Besonders effiziente Systeme.",
+   "Systeme, die bei Erschütterungen zerbrechen."
+  ],
+  "answer": "Systeme, die durch Erschütterungen sogar wachsen.",
+  "passage": "t-c2-bf4aa2fb00",
+  "explanation": {
+   "es": "Sistemas que incluso se fortalecen con las sacudidas.",
+   "de": "„… Systeme …, die durch Erschütterungen nicht nur nicht beschädigt werden, sondern sogar an ihnen wachsen.“",
+   "en": "Systems that grow from shocks."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r9aac96a0855",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Lehre zieht der Text?",
+  "options": [
+   "Effizienz absolut zu setzen.",
+   "Auf Vorsorge zu verzichten.",
+   "Nur Monokulturen zu fördern.",
+   "Effizienz gegen Widerstandsfähigkeit abzuwägen."
+  ],
+  "answer": "Effizienz gegen Widerstandsfähigkeit abzuwägen.",
+  "passage": "t-c2-bf4aa2fb00",
+  "explanation": {
+   "es": "Sopesar la eficiencia frente a la resiliencia.",
+   "de": "„… Effizienz nicht absolut zu setzen, sondern sie gegen Widerstandsfähigkeit abzuwägen …“",
+   "en": "Balance efficiency against resilience."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r33f4167ba20",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was argumentierten Horkheimer und Adorno?",
+  "options": [
+   "Die Aufklärung habe den Mythos endgültig besiegt.",
+   "Vernunft sei überflüssig.",
+   "Aufklärung könne selbst in Mythologie umschlagen.",
+   "Mythen seien wissenschaftlich korrekt."
+  ],
+  "answer": "Aufklärung könne selbst in Mythologie umschlagen.",
+  "passage": "t-c2-e2da528b21",
+  "explanation": {
+   "es": "Que la Ilustración puede convertirse a su vez en mitología.",
+   "de": "„… dass dieser Prozess selbst in Mythologie umschlagen könne.“",
+   "en": "Enlightenment can revert to myth."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-ra6f654ee922",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie sah Hans Blumenberg den Mythos?",
+  "options": [
+   "Als reine Unterhaltung.",
+   "Als bleibende Weise, mit der Übermacht der Wirklichkeit umzugehen.",
+   "Als gefährliche Lüge.",
+   "Als überwundene Vorstufe der Vernunft."
+  ],
+  "answer": "Als bleibende Weise, mit der Übermacht der Wirklichkeit umzugehen.",
+  "passage": "t-c2-e2da528b21",
+  "explanation": {
+   "es": "Como un modo duradero de afrontar la prepotencia de la realidad.",
+   "de": "„… als eine bleibende Weise, mit der Übermacht der Wirklichkeit umzugehen.“",
+   "en": "An enduring way to cope with reality."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r68dd4eaa62b",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wo finden sich laut Text heutige Beispiele für die Arbeit am Mythos?",
+  "options": [
+   "In Superheldenfilmen und politischen Erzählungen.",
+   "In Statistiken.",
+   "In Gesetzestexten.",
+   "Nur in Museen."
+  ],
+  "answer": "In Superheldenfilmen und politischen Erzählungen.",
+  "passage": "t-c2-e2da528b21",
+  "explanation": {
+   "es": "En películas de superhéroes y relatos políticos.",
+   "de": "„Superheldenfilme greifen auf archaische Muster zurück, und politische Bewegungen bedienen sich mythischer Erzählungen …“",
+   "en": "Superhero films and political narratives."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rbd1913a2486",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Woher stammt der Ausdruck „die Tücke des Objekts“?",
+  "options": [
+   "Von Friedrich Theodor Vischer.",
+   "Von Bruno Latour.",
+   "Von einem Druckerhersteller.",
+   "Aus der Werbung."
+  ],
+  "answer": "Von Friedrich Theodor Vischer.",
+  "passage": "t-c2-39cdfb601f",
+  "explanation": {
+   "es": "De Friedrich Theodor Vischer.",
+   "de": "„Der Schriftsteller Friedrich Theodor Vischer erfand für dieses Phänomen … den Ausdruck ‚die Tücke des Objekts‘.“",
+   "en": "Friedrich Theodor Vischer."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rb44fc8e405f",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was zeigt das Beispiel des Bodenschwellers?",
+  "options": [
+   "Dinge können als Akteure Verhalten verändern.",
+   "Autofahrer fahren zu langsam.",
+   "Dinge sind immer passiv.",
+   "Polizisten sind überflüssig."
+  ],
+  "answer": "Dinge können als Akteure Verhalten verändern.",
+  "passage": "t-c2-39cdfb601f",
+  "explanation": {
+   "es": "Los objetos pueden actuar y cambiar comportamientos.",
+   "de": "„… übernimmt die Funktion eines Polizisten und verändert Verhalten, ohne zu sprechen.“",
+   "en": "Objects can change behaviour."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-re2c5459942d",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was warfen Kritiker Latour vor?",
+  "options": [
+   "Er unterschätze Algorithmen.",
+   "Er sei zu humorvoll.",
+   "Er habe keine Beispiele.",
+   "Er verwische Unterschiede zwischen Menschen und Dingen und relativiere menschliche Verantwortung."
+  ],
+  "answer": "Er verwische Unterschiede zwischen Menschen und Dingen und relativiere menschliche Verantwortung.",
+  "passage": "t-c2-39cdfb601f",
+  "explanation": {
+   "es": "Que difumina la diferencia entre personas y cosas y relativiza la responsabilidad humana.",
+   "de": "„… die Unterschiede zwischen Menschen und Dingen zu verwischen und die spezifisch menschliche Verantwortung zu relativieren.“",
+   "en": "Blurring humans and things."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r32c4f202a56",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was versteht man unter Empörungsökonomie?",
+  "options": [
+   "Eine Wirtschaft ohne Gefühle.",
+   "Ein System, in dem Aufmerksamkeit Währung ist und Plattformen von Erregung profitieren.",
+   "Eine Form der Steuerpolitik.",
+   "Den Handel mit Streitschriften."
+  ],
+  "answer": "Ein System, in dem Aufmerksamkeit Währung ist und Plattformen von Erregung profitieren.",
+  "passage": "t-c2-dc55af4f17",
+  "explanation": {
+   "es": "Un sistema donde la atención es moneda y las plataformas ganan con la indignación.",
+   "de": "„… in der Aufmerksamkeit die zentrale Währung ist und Plattformen von emotionaler Erregung profitieren.“",
+   "en": "Attention as currency, outrage as profit."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r3e23c02a597",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Gefahr birgt es, wenn alles skandalisiert wird?",
+  "options": [
+   "Mehr Reformen.",
+   "Eine Abstumpfung.",
+   "Weniger Beiträge.",
+   "Mehr Sachlichkeit."
+  ],
+  "answer": "Eine Abstumpfung.",
+  "passage": "t-c2-dc55af4f17",
+  "explanation": {
+   "es": "El embotamiento.",
+   "de": "„… andererseits droht eine Abstumpfung, wenn alles gleichermaßen skandalisiert wird.“",
+   "en": "Desensitisation."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-re177604debe",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wann wird Empörung laut Nussbaum fruchtbar?",
+  "options": [
+   "Wenn sie in geduldige, konstruktive Arbeit übergeht.",
+   "Wenn sie schnell vergeht.",
+   "Wenn sie viral geht.",
+   "Wenn sie zu Vergeltung führt."
+  ],
+  "answer": "Wenn sie in geduldige, konstruktive Arbeit übergeht.",
+  "passage": "t-c2-dc55af4f17",
+  "explanation": {
+   "es": "Cuando se convierte en trabajo paciente y constructivo.",
+   "de": "„Fruchtbar werde Empörung erst, wenn sie in geduldige, konstruktive Arbeit an den Verhältnissen übergehe.“",
+   "en": "When it becomes patient, constructive work."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rdbf1e4d44b4",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was beklagen Leseforscher?",
+  "options": [
+   "Dass Bildschirme zu klein sind.",
+   "Dass Bücher zu teuer sind.",
+   "Dass zu wenig gelesen wird.",
+   "Einen Verlust der Fähigkeit zum vertieften Lesen."
+  ],
+  "answer": "Einen Verlust der Fähigkeit zum vertieften Lesen.",
+  "passage": "t-c2-cab5f625ca",
+  "explanation": {
+   "es": "La pérdida de la capacidad de lectura profunda.",
+   "de": "„… dass diese Gewohnheiten die Fähigkeit zum vertieften Lesen untergraben könnten.“",
+   "en": "Loss of deep reading."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rde2ffbbd0ff",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was sagt Wolf über das Gehirn und das Lesen?",
+  "options": [
+   "Das Gehirn ist von Natur aus zum Lesen ausgestattet.",
+   "Lesen schadet dem Gehirn.",
+   "Das Gehirn muss eigens Schaltkreise aufbauen, die je nach Gebrauch gestärkt werden.",
+   "Nur Kinder können lesen lernen."
+  ],
+  "answer": "Das Gehirn muss eigens Schaltkreise aufbauen, die je nach Gebrauch gestärkt werden.",
+  "passage": "t-c2-cab5f625ca",
+  "explanation": {
+   "es": "El cerebro debe crear circuitos que se fortalecen o debilitan según el uso.",
+   "de": "„… müsse dafür eigens Schaltkreise aufbauen, die je nach Gebrauch gestärkt oder geschwächt würden.“",
+   "en": "Reading circuits are built and shaped by use."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r9ee21c131cc",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was meint Wolf mit „biliterater“ Kompetenz?",
+  "options": [
+   "Bewusst zwischen schnellem Überfliegen und langsamem Lesen wechseln zu können.",
+   "Nur auf Papier zu lesen.",
+   "Nur digital zu lesen.",
+   "Zwei Sprachen lesen zu können."
+  ],
+  "answer": "Bewusst zwischen schnellem Überfliegen und langsamem Lesen wechseln zu können.",
+  "passage": "t-c2-cab5f625ca",
+  "explanation": {
+   "es": "Poder alternar conscientemente entre lectura rápida y lectura lenta.",
+   "de": "„… die Fähigkeit, je nach Zweck bewusst zwischen schnellem, digitalem Überfliegen und langsamem, konzentriertem Lesen zu wechseln.“",
+   "en": "Switching between skimming and deep reading."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r8e264bb3661",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was verbindet für Murakami Laufen und Schreiben?",
+  "options": [
+   "Beide sind schnell erledigt.",
+   "Beide erfordern Ausdauer, Disziplin und tägliche monotone Anstrengung.",
+   "Beide machen berühmt.",
+   "Beide sind Mannschaftssport."
+  ],
+  "answer": "Beide erfordern Ausdauer, Disziplin und tägliche monotone Anstrengung.",
+  "passage": "t-c2-d744071d88",
+  "explanation": {
+   "es": "Ambos requieren resistencia, disciplina y esfuerzo monótono diario.",
+   "de": "„Beides erfordere Ausdauer, Disziplin und die Bereitschaft, sich tagtäglich einer monotonen Anstrengung zu unterziehen …“",
+   "en": "Endurance, discipline, daily monotony."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rb13d6989fcb",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie deuten Soziologen den Laufboom unter anderem?",
+  "options": [
+   "Als medizinische Notwendigkeit.",
+   "Als Ausdruck einer Leistungsgesellschaft, die auch die Freizeit optimiert.",
+   "Als reine Mode.",
+   "Als Rückkehr zur Natur."
+  ],
+  "answer": "Als Ausdruck einer Leistungsgesellschaft, die auch die Freizeit optimiert.",
+  "passage": "t-c2-d744071d88",
+  "explanation": {
+   "es": "Como expresión de una sociedad del rendimiento que optimiza incluso el ocio.",
+   "de": "„… als Ausdruck einer Leistungsgesellschaft, die selbst die Freizeit dem Gebot der Selbstoptimierung unterwirft.“",
+   "en": "A performance society optimising leisure."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-ra88546dcfac",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Worin könnte laut Text der Reiz des Laufens liegen?",
+  "options": [
+   "In der Teilnahme an Wettkämpfen.",
+   "Nur in den Bestzeiten.",
+   "In seiner Doppeldeutigkeit als Disziplin und Fluchtraum.",
+   "In den teuren Schuhen."
+  ],
+  "answer": "In seiner Doppeldeutigkeit als Disziplin und Fluchtraum.",
+  "passage": "t-c2-d744071d88",
+  "explanation": {
+   "es": "En su ambigüedad: disciplina y espacio de huida.",
+   "de": "„… Instrument der Selbstdisziplinierung und zugleich Fluchtraum vor eben jenen Zwängen …“",
+   "en": "Both discipline and escape."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r13670f1d8e7",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Verzerrung weist die Mercator-Projektion auf?",
+  "options": [
+   "Sie verzerrt die Winkel.",
+   "Sie verzerrt die Flächen erheblich.",
+   "Sie ist flächentreu.",
+   "Sie zeigt keine Küsten."
+  ],
+  "answer": "Sie verzerrt die Flächen erheblich.",
+  "passage": "t-c2-f5013877f5",
+  "explanation": {
+   "es": "Distorsiona mucho las superficies.",
+   "de": "„… bildet Winkel korrekt ab, verzerrt jedoch die Flächen erheblich …“",
+   "en": "It distorts areas."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r8eed73db1ed",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum kann es keine perfekte Karte geben?",
+  "options": [
+   "Weil Satelliten fehlen.",
+   "Weil Kartografen ungenau arbeiten.",
+   "Weil Grenzen sich ständig ändern.",
+   "Weil sich die Kugelform der Erde nicht verzerrungsfrei auf eine Ebene übertragen lässt."
+  ],
+  "answer": "Weil sich die Kugelform der Erde nicht verzerrungsfrei auf eine Ebene übertragen lässt.",
+  "passage": "t-c2-f5013877f5",
+  "explanation": {
+   "es": "Porque la forma esférica de la Tierra no puede trasladarse a un plano sin distorsión.",
+   "de": "„… da die Kugelgestalt der Erde sich nicht ohne Verzerrung auf eine Ebene übertragen lässt.“",
+   "en": "A sphere cannot be flattened without distortion."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rf8170880ce1",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was forderte Brian Harley?",
+  "options": [
+   "Karten abzuschaffen.",
+   "Karten wie Texte mit Rhetorik und verborgenen Interessen zu lesen.",
+   "Die Mercator-Projektion beizubehalten.",
+   "Nur noch digitale Karten zu nutzen."
+  ],
+  "answer": "Karten wie Texte mit Rhetorik und verborgenen Interessen zu lesen.",
+  "passage": "t-c2-f5013877f5",
+  "explanation": {
+   "es": "Leer los mapas como textos con retórica e intereses ocultos.",
+   "de": "„… Karten wie Texte zu lesen, deren Rhetorik und verborgene Interessen es zu entschlüsseln gelte.“",
+   "en": "Read maps like texts."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r1bfb0f45622",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was unterscheidet die beiden Denksysteme nach Kahneman?",
+  "options": [
+   "Das eine ist schnell und intuitiv, das andere langsam und analytisch.",
+   "Beide sind gleich schnell.",
+   "Das eine ist emotional, das andere körperlich.",
+   "Das eine ist männlich, das andere weiblich."
+  ],
+  "answer": "Das eine ist schnell und intuitiv, das andere langsam und analytisch.",
+  "passage": "t-c2-079f7ad4c3",
+  "explanation": {
+   "es": "Uno es rápido e intuitivo; el otro, lento y analítico.",
+   "de": "„Das schnelle, intuitive System … während das langsame, analytische System Anstrengung erfordert …“",
+   "en": "Fast intuitive vs. slow analytical."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r1523e0befc7",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie nutzen populistische Bewegungen diese Neigung?",
+  "options": [
+   "Indem sie schweigen.",
+   "Indem sie komplexe Entwicklungen auf einen einzigen Schuldigen zurückführen.",
+   "Indem sie wissenschaftlich argumentieren.",
+   "Indem sie Statistiken veröffentlichen."
+  ],
+  "answer": "Indem sie komplexe Entwicklungen auf einen einzigen Schuldigen zurückführen.",
+  "passage": "t-c2-079f7ad4c3",
+  "explanation": {
+   "es": "Reduciendo fenómenos complejos a un único culpable.",
+   "de": "„… indem sie vielschichtige Entwicklungen … auf einen einzigen Schuldigen zurückführen.“",
+   "en": "Blaming a single culprit."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-ra27be7d79e1",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wann ist eine Vereinfachung laut Text legitim?",
+  "options": [
+   "Nur in der Politik.",
+   "Immer.",
+   "Solange sie das Wesentliche nicht unterschlägt.",
+   "Nie."
+  ],
+  "answer": "Solange sie das Wesentliche nicht unterschlägt.",
+  "passage": "t-c2-079f7ad4c3",
+  "explanation": {
+   "es": "Mientras no omita lo esencial.",
+   "de": "„Eine Vereinfachung ist nur so lange legitim, wie sie das Wesentliche nicht unterschlägt.“",
+   "en": "As long as essentials remain."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r415a1479aff",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie wird der Fremde in vielen alten Erzählungen imaginiert?",
+  "options": [
+   "Als Händler.",
+   "Als möglicherweise verkleideter Gott oder Engel.",
+   "Als Dieb.",
+   "Als Feind."
+  ],
+  "answer": "Als möglicherweise verkleideter Gott oder Engel.",
+  "passage": "t-c2-cf6f76763e",
+  "explanation": {
+   "es": "Como un dios o ángel posiblemente disfrazado.",
+   "de": "„… als möglicherweise verkleideter Gott oder Engel imaginiert …“",
+   "en": "A possibly disguised god or angel."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-racfc910108b",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was kennzeichnet die unbedingte Gastfreundschaft nach Derrida?",
+  "options": [
+   "Sie empfängt den Anderen ohne Befragung oder Gegenleistung.",
+   "Sie fragt nach Namen und Herkunft.",
+   "Sie gilt nur für Verwandte.",
+   "Sie ist gesetzlich geregelt."
+  ],
+  "answer": "Sie empfängt den Anderen ohne Befragung oder Gegenleistung.",
+  "passage": "t-c2-cf6f76763e",
+  "explanation": {
+   "es": "Recibe al otro sin interrogarlo ni pedir nada a cambio.",
+   "de": "„Die unbedingte Gastfreundschaft hingegen empfängt den Anderen, ohne ihn zu befragen oder Gegenleistungen zu verlangen.“",
+   "en": "Welcoming without questions or conditions."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r1f01e5bce6b",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum hielt Derrida die unbedingte Gastfreundschaft für unverzichtbar?",
+  "options": [
+   "Weil sie leicht umzusetzen sei.",
+   "Weil sie als Maßstab für jede konkrete Regelung diene.",
+   "Weil sie Gesetze ersetze.",
+   "Weil sie Geld spare."
+  ],
+  "answer": "Weil sie als Maßstab für jede konkrete Regelung diene.",
+  "passage": "t-c2-cf6f76763e",
+  "explanation": {
+   "es": "Porque sirve de criterio para medir toda regulación concreta.",
+   "de": "„… weil sie als Maßstab diene, an dem sich jede konkrete Regelung messen lassen müsse.“",
+   "en": "As a yardstick for all rules."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r1f4fd2d9794",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum wurde die Zeit im 19. Jahrhundert vereinheitlicht?",
+  "options": [
+   "Wegen der Landwirtschaft.",
+   "Wegen der Schulen.",
+   "Wegen der Kirchen.",
+   "Wegen der Eisenbahn und ihrer Fahrpläne."
+  ],
+  "answer": "Wegen der Eisenbahn und ihrer Fahrpläne.",
+  "passage": "t-c2-6f653975df",
+  "explanation": {
+   "es": "Por el ferrocarril y sus horarios.",
+   "de": "„Erst die Eisenbahn machte eine Vereinheitlichung notwendig …“",
+   "en": "Because of railway timetables."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rcd1e8a6de87",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie unterschied sich vorindustrielle Arbeit laut Thompson?",
+  "options": [
+   "Sie war an Aufgaben wie Ernte oder Melkzeit orientiert.",
+   "Sie war unbezahlt.",
+   "Sie fand nur nachts statt.",
+   "Sie richtete sich nach der Uhr."
+  ],
+  "answer": "Sie war an Aufgaben wie Ernte oder Melkzeit orientiert.",
+  "passage": "t-c2-6f653975df",
+  "explanation": {
+   "es": "Se orientaba a tareas como la cosecha o el ordeño.",
+   "de": "„Während vorindustrielle Arbeit an Aufgaben orientiert war, etwa an der Ernte oder der Melkzeit …“",
+   "en": "Task-oriented work."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r0ecdcc76cac",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist ein „sozialer Jetlag“?",
+  "options": [
+   "Zu viele soziale Kontakte.",
+   "Müdigkeit nach Flugreisen.",
+   "Der Widerspruch zwischen gesellschaftlichen Zeitvorgaben und der inneren Uhr.",
+   "Eine Krankheit von Piloten."
+  ],
+  "answer": "Der Widerspruch zwischen gesellschaftlichen Zeitvorgaben und der inneren Uhr.",
+  "passage": "t-c2-6f653975df",
+  "explanation": {
+   "es": "El desfase entre los horarios sociales y el reloj interno.",
+   "de": "„… wenn sie früh aufstehen müssen, obwohl ihr Körper noch auf Schlaf eingestellt ist.“",
+   "en": "Social schedules clashing with body clocks."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rb896501f04b",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Worin unterscheidet sich Scham von Schuld?",
+  "options": [
+   "Scham betrifft das ganze Selbst, Schuld eine bestimmte Handlung.",
+   "Es gibt keinen Unterschied.",
+   "Schuld ist schmerzhafter.",
+   "Scham bezieht sich auf eine Handlung, Schuld auf das Selbst."
+  ],
+  "answer": "Scham betrifft das ganze Selbst, Schuld eine bestimmte Handlung.",
+  "passage": "t-c2-97c3ceb86b",
+  "explanation": {
+   "es": "La vergüenza afecta al yo entero; la culpa, a una acción concreta.",
+   "de": "„Anders als Schuld, die sich auf eine bestimmte Handlung bezieht, betrifft Scham das ganze Selbst …“",
+   "en": "Shame concerns the self, guilt an act."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r1138ae65e96",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was zeigte Norbert Elias?",
+  "options": [
+   "Dass man im Mittelalter keine Scham kannte.",
+   "Dass sich Schamgrenzen über Jahrhunderte verschoben und Kontrolle nach innen verlagert wurde.",
+   "Dass Schamgrenzen unveränderlich sind.",
+   "Dass Scham nur in Europa existiert."
+  ],
+  "answer": "Dass sich Schamgrenzen über Jahrhunderte verschoben und Kontrolle nach innen verlagert wurde.",
+  "passage": "t-c2-97c3ceb86b",
+  "explanation": {
+   "es": "Que los umbrales de vergüenza se desplazaron y el control se interiorizó.",
+   "de": "„… wie sich die Schamgrenzen in Europa über Jahrhunderte verschoben haben … Die Kontrolle … verlagerte sich in das Innere …“",
+   "en": "Shifting thresholds, internalised control."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rad3451c29e6",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wodurch verliert Scham laut Brené Brown ihre zerstörerische Kraft?",
+  "options": [
+   "Durch Verschweigen.",
+   "Durch Empathie und offene Gespräche.",
+   "Durch öffentliche Bloßstellung.",
+   "Durch Bestrafung."
+  ],
+  "answer": "Durch Empathie und offene Gespräche.",
+  "passage": "t-c2-97c3ceb86b",
+  "explanation": {
+   "es": "Con empatía y conversaciones abiertas.",
+   "de": "„… durch Empathie und offene Gespräche ihre zerstörerische Kraft verliere.“",
+   "en": "Through empathy and open talk."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r4b70ab4c887",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie beschrieb Edmund Burke das Erhabene?",
+  "options": [
+   "Als lustvollen Schrecken angesichts gewaltiger Kraft ohne unmittelbare Bedrohung.",
+   "Als Langeweile.",
+   "Als harmonische Schönheit.",
+   "Als moralische Pflicht."
+  ],
+  "answer": "Als lustvollen Schrecken angesichts gewaltiger Kraft ohne unmittelbare Bedrohung.",
+  "passage": "t-c2-52bd89e6ca",
+  "explanation": {
+   "es": "Como un terror placentero ante una gran fuerza sin amenaza directa.",
+   "de": "„… als eine Art lustvollen Schrecken … ohne selbst unmittelbar bedroht zu sein.“",
+   "en": "Delightful terror without danger."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r5baa42802ec",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was erfährt der Mensch laut Kant im Angesicht des Erhabenen?",
+  "options": [
+   "Nur Freude.",
+   "Seine physische Ohnmacht, aber auch die Überlegenheit seiner Vernunft.",
+   "Nur seine Ohnmacht.",
+   "Angst vor der Kunst."
+  ],
+  "answer": "Seine physische Ohnmacht, aber auch die Überlegenheit seiner Vernunft.",
+  "passage": "t-c2-52bd89e6ca",
+  "explanation": {
+   "es": "Su impotencia física, pero también la superioridad de su razón.",
+   "de": "„… erfahre der Mensch zwar seine physische Ohnmacht, zugleich aber die Überlegenheit seiner Vernunft …“",
+   "en": "Physical powerlessness and rational superiority."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r230c96d7358",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was zeigen Studien über Erfahrungen der Ehrfurcht?",
+  "options": [
+   "Sie sind nur in den Bergen möglich.",
+   "Sie machen egoistischer.",
+   "Sie haben keine Wirkung.",
+   "Sie verkleinern das Ich-Gefühl und fördern prosoziales Verhalten."
+  ],
+  "answer": "Sie verkleinern das Ich-Gefühl und fördern prosoziales Verhalten.",
+  "passage": "t-c2-52bd89e6ca",
+  "explanation": {
+   "es": "Reducen el sentido del yo y fomentan la conducta prosocial.",
+   "de": "„… das Ich-Gefühl verkleinern und die Bereitschaft zu prosozialem Verhalten erhöhen.“",
+   "en": "Smaller self, more prosocial."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r8e2c824d9ae",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was sagte Keynes 1930 voraus?",
+  "options": [
+   "Dass der Konsum sinken würde.",
+   "Dass seine Enkel nur noch fünfzehn Stunden pro Woche arbeiten müssten.",
+   "Dass Arbeitszeiten steigen würden.",
+   "Dass Maschinen verboten würden."
+  ],
+  "answer": "Dass seine Enkel nur noch fünfzehn Stunden pro Woche arbeiten müssten.",
+  "passage": "t-c2-4efdd84672",
+  "explanation": {
+   "es": "Que sus nietos solo trabajarían quince horas semanales.",
+   "de": "„… dass seine Enkel … nur noch fünfzehn Stunden pro Woche arbeiten müssten …“",
+   "en": "A 15-hour week for his grandchildren."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r68e8d6a26ae",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was sind „Bullshit-Jobs“ nach Graeber?",
+  "options": [
+   "Schlecht bezahlte Jobs.",
+   "Tätigkeiten, deren Sinnlosigkeit selbst den Beschäftigten bewusst ist.",
+   "Jobs in der Landwirtschaft.",
+   "Gefährliche Berufe."
+  ],
+  "answer": "Tätigkeiten, deren Sinnlosigkeit selbst den Beschäftigten bewusst ist.",
+  "passage": "t-c2-4efdd84672",
+  "explanation": {
+   "es": "Trabajos cuya inutilidad reconocen los propios empleados.",
+   "de": "„… Tätigkeiten, deren Sinnlosigkeit selbst den Beschäftigten bewusst sei.“",
+   "en": "Jobs even holders see as pointless."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r0281ea73fa5",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum bezweifeln manche, dass Arbeit durch Geld ersetzbar ist?",
+  "options": [
+   "Weil Maschinen nicht funktionieren.",
+   "Weil niemand ein Grundeinkommen will.",
+   "Weil Arbeit eine wichtige Quelle von Anerkennung, Struktur und Sinn ist.",
+   "Weil Geld wertlos wird."
+  ],
+  "answer": "Weil Arbeit eine wichtige Quelle von Anerkennung, Struktur und Sinn ist.",
+  "passage": "t-c2-4efdd84672",
+  "explanation": {
+   "es": "Porque el trabajo es fuente importante de reconocimiento, estructura y sentido.",
+   "de": "„… da sie für viele Menschen eine wesentliche Quelle von Anerkennung, Struktur und Sinn darstelle.“",
+   "en": "Work gives recognition, structure, meaning."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r55262c59d36",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was bezeichnete der Begriff Nostalgie ursprünglich?",
+  "options": [
+   "Eine Freude an alten Dingen.",
+   "Einen Kunststil.",
+   "Eine Krankheit, das quälende Heimweh von Söldnern.",
+   "Eine Form der Musik."
+  ],
+  "answer": "Eine Krankheit, das quälende Heimweh von Söldnern.",
+  "passage": "t-c2-afdf12d006",
+  "explanation": {
+   "es": "Una enfermedad: la añoranza de los mercenarios.",
+   "de": "„… der damit eine Krankheit beschrieb: das quälende Heimweh von Söldnern …“",
+   "en": "A disease of soldiers' homesickness."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r33c05b2cf8f",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was kennzeichnet die reflexive Nostalgie nach Boym?",
+  "options": [
+   "Sie will die Vergangenheit wiederherstellen.",
+   "Sie verweilt bei der Sehnsucht im Bewusstsein der Unwiederbringlichkeit.",
+   "Sie ist nationalistisch.",
+   "Sie ignoriert die Vergangenheit."
+  ],
+  "answer": "Sie verweilt bei der Sehnsucht im Bewusstsein der Unwiederbringlichkeit.",
+  "passage": "t-c2-afdf12d006",
+  "explanation": {
+   "es": "Se detiene en el anhelo, consciente de que el pasado no vuelve.",
+   "de": "„Die reflexive Nostalgie hingegen verweilt bei der Sehnsucht selbst … im Bewusstsein, dass die Vergangenheit unwiederbringlich ist …“",
+   "en": "Dwelling on longing, knowing it is gone."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r93199c38b52",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche positive Funktion hat Nostalgie laut Psychologen?",
+  "options": [
+   "Sie verhindert Veränderungen.",
+   "Sie verursacht Krankheiten.",
+   "Sie macht Menschen konsumfeindlich.",
+   "Sie stärkt Kontinuität und Sinn und mildert Einsamkeit."
+  ],
+  "answer": "Sie stärkt Kontinuität und Sinn und mildert Einsamkeit.",
+  "passage": "t-c2-afdf12d006",
+  "explanation": {
+   "es": "Refuerza la continuidad y el sentido y alivia la soledad.",
+   "de": "„Sie stärken das Gefühl von Kontinuität und Sinn, mildern Einsamkeit …“",
+   "en": "Continuity, meaning, less loneliness."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-reb9a18e99ae",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie erklärt die Inkongruenztheorie Komik?",
+  "options": [
+   "Durch körperliche Reflexe.",
+   "Durch Überlegenheit über andere.",
+   "Durch verdrängte Wünsche.",
+   "Durch den Widerspruch zwischen Erwartung und tatsächlichem Ereignis."
+  ],
+  "answer": "Durch den Widerspruch zwischen Erwartung und tatsächlichem Ereignis.",
+  "passage": "t-c2-9317940314",
+  "explanation": {
+   "es": "Por la contradicción entre lo esperado y lo que ocurre.",
+   "de": "„… durch den überraschenden Widerspruch zwischen einer Erwartung und dem, was tatsächlich eintritt.“",
+   "en": "Mismatch between expectation and outcome."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r2397d388bce",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie deutete Freud den Witz?",
+  "options": [
+   "Als Zeichen von Intelligenz.",
+   "Als Form der Höflichkeit.",
+   "Als Krankheit.",
+   "Als Ventil für verdrängte Wünsche und Aggressionen."
+  ],
+  "answer": "Als Ventil für verdrängte Wünsche und Aggressionen.",
+  "passage": "t-c2-9317940314",
+  "explanation": {
+   "es": "Como válvula para deseos y agresiones reprimidos.",
+   "de": "„… deutete ihn als Ventil für verdrängte Wünsche und Aggressionen.“",
+   "en": "A release for repressed drives."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r31832f5a87d",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum blühte der politische Witz in autoritären Regimen?",
+  "options": [
+   "Weil er verbotene Kritik ermöglichte und Solidarität stiftete.",
+   "Weil es keine Zeitungen gab.",
+   "Weil Witze erlaubt waren.",
+   "Weil Diktatoren Humor liebten."
+  ],
+  "answer": "Weil er verbotene Kritik ermöglichte und Solidarität stiftete.",
+  "passage": "t-c2-9317940314",
+  "explanation": {
+   "es": "Porque permitía críticas prohibidas y creaba solidaridad.",
+   "de": "„Er bot eine Möglichkeit, Kritik zu äußern, die offen nicht ausgesprochen werden durfte, und stiftete … Solidarität.“",
+   "en": "Covert criticism and solidarity."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-r29a17eb221c",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was meinte Wittgenstein mit „Familienähnlichkeiten“?",
+  "options": [
+   "Dass sich Gemeinsamkeiten überlappen und kreuzen, ohne eine einzige gemeinsame Eigenschaft.",
+   "Dass Begriffe genau definiert sind.",
+   "Dass Familien gerne spielen.",
+   "Dass alle Spiele eine gemeinsame Eigenschaft haben."
+  ],
+  "answer": "Dass sich Gemeinsamkeiten überlappen und kreuzen, ohne eine einzige gemeinsame Eigenschaft.",
+  "passage": "t-c2-1c50405813",
+  "explanation": {
+   "es": "Que las similitudes se solapan y cruzan sin una propiedad común única.",
+   "de": "„… so überlappen und kreuzen sich die Gemeinsamkeiten der Dinge, die wir mit einem Begriff bezeichnen.“",
+   "en": "Overlapping similarities, no single common trait."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rf4a8f606792",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum hat die Einsicht Folgen für das Recht?",
+  "options": [
+   "Weil Richter Wittgenstein lesen müssen.",
+   "Weil das Recht präzise Begriffe benötigt, aber ständig mit Grenzfällen konfrontiert wird.",
+   "Weil Spiele verboten sind.",
+   "Weil das Recht keine Begriffe braucht."
+  ],
+  "answer": "Weil das Recht präzise Begriffe benötigt, aber ständig mit Grenzfällen konfrontiert wird.",
+  "passage": "t-c2-1c50405813",
+  "explanation": {
+   "es": "Porque el derecho necesita conceptos precisos pero afronta continuamente casos límite.",
+   "de": "„… das Recht, das auf präzise Begriffe angewiesen ist und doch fortwährend mit Grenzfällen konfrontiert wird.“",
+   "en": "Law needs precision but faces borderline cases."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "c2-rb2d38a2d483",
+  "level": "C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was zeigte Eleanor Rosch?",
+  "options": [
+   "Pinguine sind keine Vögel.",
+   "Menschen organisieren Begriffe um typische Beispiele, sogenannte Prototypen.",
+   "Wittgenstein hatte Unrecht.",
+   "Begriffe haben scharfe Grenzen."
+  ],
+  "answer": "Menschen organisieren Begriffe um typische Beispiele, sogenannte Prototypen.",
+  "passage": "t-c2-1c50405813",
+  "explanation": {
+   "es": "Las personas organizan los conceptos en torno a ejemplos típicos: prototipos.",
+   "de": "„… dass Menschen Begriffe um typische Beispiele, sogenannte Prototypen, herum organisieren.“",
+   "en": "Concepts centre on prototypes."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
   "id": "c2-ha79bfa419bc",
   "level": "C2",
   "kind": "reading",
