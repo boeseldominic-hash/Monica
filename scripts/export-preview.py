@@ -16,12 +16,15 @@ MODULE_PAGES = {"lernen/module/medizin": "med", "lernen/module/technik": "tech",
 MODULE_PAGES.update({f"lernen/module/goethe/{l}": f"g-{l}" for l in LEVELS})
 LEARN = ["lernen", "lernen/archiv", "lernen/vokabeln", "lernen/module", "lernen/module/goethe"] + list(MODULE_PAGES) + [f"lernen/ueben/{l}" for l in LEVELS]
 BOOK = ["buchen", "schueler", "admin", "admin/kalender"]
-PAGES = ["", "grammatik", "datenschutz", "agb"] + [f"grammatik/{s}" for s in SLUGS] + LEARN + BOOK + ["admin/insights", "lernen/statistik"]
+CHAT = ["nachrichten", "admin/nachrichten"]
+PAGES = ["", "grammatik", "datenschutz", "agb"] + [f"grammatik/{s}" for s in SLUGS] + LEARN + BOOK + CHAT + ["admin/insights", "lernen/statistik"]
 ALL_MESSAGES = {l: json.loads((pathlib.Path(__file__).parent.parent / f"src/messages/{l}.json").read_text()) for l in LOCALES}
 MESSAGES = {l: m["learn"] for l, m in ALL_MESSAGES.items()}
 LEARN_JS = (pathlib.Path(__file__).parent / "preview-learn.js").read_text()
 GRAMMAR_JS = (pathlib.Path(__file__).parent / "preview-grammar.js").read_text()
 BOOK_JS = (pathlib.Path(__file__).parent / "preview-booking.js").read_text()
+CHAT_JS = (pathlib.Path(__file__).parent / "preview-chat.js").read_text()
+CHAT_DEMO = json.loads((pathlib.Path(__file__).parent.parent / "src/content/chat-demo.json").read_text())
 STATS_JS = (pathlib.Path(__file__).parent / "preview-stats.js").read_text()
 # Startwerte der Wochenzeiten (wie DEMO_AVAILABILITY in src/lib/booking/slots.ts)
 AVAIL = {"monica": {"timezone": "America/Mexico_City", "leadHours": 12, "horizonDays": 92, "blocked": [],
@@ -89,6 +92,7 @@ for loc in LOCALES:
         html = re.sub(r"<link[^>]+(?:stylesheet|preload|modulepreload)[^>]*>", "", html)
         html = re.sub(r'srcSet="[^"]*"|srcset="[^"]*"', "", html)
         html = re.sub(r'src="/_next/image\?url=%2F([^&"]+)[^"]*"', lambda m: f'src="{m.group(1)}"', html)
+        html = re.sub(r'src="/([\w.-]+\.(?:webp|png|jpg|svg))"', r'src="\1"', html)
         html = html.replace('style="opacity:0.001;transform:translateY(28px)"', "")
 
         def link(m):
@@ -104,7 +108,10 @@ for loc in LOCALES:
         html = re.sub(r'href="/(es|de|en)(/[^"#]*)?(#[^"]*)?"', link, html)
         switch = {l: fname(l, page) for l in LOCALES}
         script = ("<script>{const m=%s;document.querySelectorAll('button[lang]').forEach(b=>"
-                  "b.addEventListener('click',()=>location.href=m[b.lang]));}</script>") % json.dumps(switch) + DEMO
+                  "b.addEventListener('click',()=>location.href=m[b.lang]));"
+          "const mt=document.querySelector('[data-menu-toggle]'),mm=document.querySelector('[data-mobile-menu]');"
+          "if(mt&&mm){mt.addEventListener('click',()=>{const o=mm.classList.toggle('hidden');mt.setAttribute('aria-expanded',String(!o));});"
+          "mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>mm.classList.add('hidden')));}}</script>") % json.dumps(switch) + DEMO
         html = html.replace("</title>", "</title>" + SEARCH, 1)
         html = html.replace("</head>", FONTS + f"<style>{css}</style></head>", 1)
         if page in LEARN:
@@ -121,6 +128,10 @@ for loc in LOCALES:
         if page == "lernen/statistik":
             data = {"t": ALL_MESSAGES[loc]["stats"], "locale": loc, "links": {"learn": fname(loc, "lernen"), "grammar": fname(loc, "grammatik")}}
             script += "<script>window.STATS=%s;</script><script>%s</script>" % (json.dumps(data, ensure_ascii=False).replace("</", "<\\/"), STATS_JS)
+        # Chat auf allen Seiten (Abzeichen in der Navigation), Gespräche auf den Nachrichtenseiten
+        data = {"t": ALL_MESSAGES[loc]["chat"], "locale": loc, "page": page, "me": ALL_MESSAGES[loc]["booking"]["previewStudent"], "demo": CHAT_DEMO,
+                "links": {"admin": fname(loc, "admin/nachrichten"), "student": fname(loc, "nachrichten")}}
+        script += "<script>window.CHAT=%s;</script><script>%s</script>" % (json.dumps(data, ensure_ascii=False).replace("</", "<\\/"), CHAT_JS)
         if page.startswith("grammatik"):
             script += "<script>%s</script>" % GRAMMAR_JS
         html = html.replace("</body>", script + "</body>", 1)

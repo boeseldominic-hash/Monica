@@ -40,14 +40,15 @@ export function Header() {
             type="button"
             className="rounded-lg border border-ink/10 bg-paper px-2.5 py-1.5 text-sm font-bold lg:hidden"
             aria-expanded={open}
+            data-menu-toggle
             onClick={() => setOpen((o) => !o)}
           >
             {t("menu")}
           </button>
         </div>
       </div>
-      {open && (
-        <nav className="border-t border-ink/10 bg-paper px-5 py-4 lg:hidden">
+      {/* Immer im HTML (auch für die statische Vorschau), nur ein- und ausgeblendet */}
+      <nav data-mobile-menu className={`border-t border-ink/10 bg-paper px-5 py-4 lg:hidden ${open ? "" : "hidden"}`}>
           <ul className="grid gap-3 font-semibold">
             {SECTIONS.map((s) => (
               <li key={s}>
@@ -67,8 +68,7 @@ export function Header() {
               </a>
             </li>
           </ul>
-        </nav>
-      )}
+      </nav>
     </header>
   );
 }

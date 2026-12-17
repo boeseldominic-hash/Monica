@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 import type { Availability, Rule, Teacher } from "@/lib/booking/slots";
 import { downloadCsv, fmtDay, fmtTime, loadPreview, loadPreviewAvail, savePreviewAvail, updatePreview, type UiBooking } from "./store";
 
@@ -25,6 +26,7 @@ export function AdminBoard({
   students: Student[];
 }) {
   const t = useTranslations("booking");
+  const tc = useTranslations("chat");
   const [list, setList] = useState<UiBooking[]>(initial);
   useEffect(() => {
     if (preview) setList(loadPreview());
@@ -92,6 +94,14 @@ export function AdminBoard({
           <p className="text-sm text-ink-soft">
             {t("admin.student")}: {b.studentName ?? ""} {b.studentEmail ? `<${b.studentEmail}>` : ""}
             {b.studentLevel ? ` · ${b.studentLevel}` : ""}
+            {!preview && b.studentId && (
+              <>
+                {" · "}
+                <Link href={{ pathname: "/admin/nachrichten", query: { s: b.studentId } }} className="font-bold text-ink underline">
+                  {tc("message")}
+                </Link>
+              </>
+            )}
           </p>
         )}
         {b.note && <p className="mt-1 rounded-lg bg-cream p-2 text-sm">„{b.note}“</p>}

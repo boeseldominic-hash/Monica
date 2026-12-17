@@ -1,5 +1,6 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { AreaShell } from "@/components/AreaShell";
+import { AskMonica } from "@/components/chat/AskMonica";
 import { BookingPicker } from "@/components/booking/BookingPicker";
 import { checkAccess } from "@/lib/auth";
 import { loadStudentData } from "@/lib/booking/server";
@@ -24,6 +25,7 @@ export default async function BookingPage({
   return (
     // Die Buchungsseite ist für alle sichtbar; angemeldet wird erst beim Absenden.
     <AreaShell title={t("title")} subtitle={t("subtitle")} access={access === "login" ? "ok" : access} allowPreview>
+      <AskMonica />
       <BookingPicker locale={locale} initialKind={kind} preview={access === "preview"} loggedIn={Boolean(viewer)} credits={credits} />
     </AreaShell>
   );

@@ -1,6 +1,8 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
+import { previewUnread } from "./chat/store";
 import { Link, usePathname } from "@/i18n/navigation";
 
 const TABS = [
@@ -16,6 +18,14 @@ const TABS = [
 export function LearnNav() {
   const t = useTranslations("learnNav");
   const path = usePathname();
+  // Ungelesene Nachrichten von Monica als kleines Abzeichen
+  const [unread, setUnread] = useState(0);
+  useEffect(() => {
+    fetch("/api/chat/ungelesen", { cache: "no-store" })
+      .then((r) => r.json())
+      .then((d: { count?: number; preview?: boolean }) => setUnread(d.preview ? previewUnread(false) : d.count ?? 0))
+      .catch(() => {});
+  }, [path]);
   return (
     <div className="border-b border-ink/10 bg-sun-soft">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-2 px-5 py-2.5">
@@ -35,7 +45,18 @@ export function LearnNav() {
             </Link>
           );
         })}
-        <Link href="/schueler" className="ml-auto shrink-0 rounded-full border-2 border-transparent px-3.5 py-1 text-sm font-bold hover:border-ink hover:bg-paper">
+        <Link
+          href="/nachrichten"
+          aria-current={path.startsWith("/nachrichten") ? "page" : undefined}
+          className={`ml-auto inline-flex shrink-0 items-center gap-1.5 rounded-full border-2 px-3.5 py-1 text-sm font-bold ${
+            path.startsWith("/nachrichten") ? "border-ink bg-ink text-cream" : "border-transparent hover:border-ink hover:bg-paper"
+          }`}
+          data-nav-messages
+        >
+          {t("messages")}
+          {unread > 0 && <span className="rounded-full bg-coral px-1.5 text-xs text-white" data-unread>{unread}</span>}
+        </Link>
+        <Link href="/schueler" className=" shrink-0 rounded-full border-2 border-transparent px-3.5 py-1 text-sm font-bold hover:border-ink hover:bg-paper">
           {t("bookings")}
         </Link>
         <Link href="/login" className="shrink-0 rounded-full border border-ink/10 bg-paper px-3.5 py-1 text-sm font-bold hover:bg-sun">

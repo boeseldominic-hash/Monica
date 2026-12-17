@@ -461,7 +461,8 @@
     "login": "Log in",
     "label": "Platform",
     "bookings": "My bookings",
-    "progress": "Progress"
+    "progress": "Progress",
+    "messages": "Messages"
   },
   "learnModules": {
     "title": "Add-on modules",
@@ -712,7 +713,8 @@
     "tabs": {
       "bookings": "Bookings",
       "insights": "Insights",
-      "calendar": "Calendar"
+      "calendar": "Calendar",
+      "messages": "Messages"
     },
     "demo": "Preview: this is sample data. Once the database is connected, Monica's real numbers appear here.",
     "tiles": {
@@ -813,5 +815,43 @@
     "saved": "Saved.",
     "error": "Saving failed.",
     "levelHint": "Not sure? Monica will assess your level in the trial lesson."
+  },
+  "chat": {
+    "title": "Messages",
+    "subtitle": "Write to Monica directly, for example before your first booking or with questions about your lessons.",
+    "with": "Monica",
+    "replyTime": "Usually replies within 24 hours, in German or Spanish.",
+    "placeholder": "Write your message …",
+    "send": "Send",
+    "you": "You",
+    "read": "Read",
+    "sent": "Sent",
+    "empty": "No messages yet. Just ask Monica your question, for example about your level or the trial lesson.",
+    "suggestions": [
+      "Which level is right for me?",
+      "How does the trial lesson work?",
+      "Can I write in Spanish?"
+    ],
+    "failed": "The message could not be sent. Please try again.",
+    "tooLong": "2000 characters at most.",
+    "askTitle": "Questions before you book?",
+    "askText": "Send Monica a message. She will help you find the right lesson.",
+    "askCta": "Message Monica",
+    "inbox": "Inbox",
+    "inboxEmpty": "No conversations yet.",
+    "booked": "Has booked",
+    "noLevel": "Level open",
+    "unread": "{n} new",
+    "pick": "Pick a conversation on the left.",
+    "back": "All conversations",
+    "start": "New conversation",
+    "startHint": "Students with a booking who have not written to you yet:",
+    "noMessagesYet": "No messages yet. Write first.",
+    "youMonica": "You (Monica)",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "previewNote": "Preview: messages are only stored in this browser. You can reply as Monica under “Monica's overview” → Messages.",
+    "previewNoteAdmin": "Preview: sample conversations, stored only in this browser. Whatever you write as a student under “Messages” shows up here.",
+    "message": "Message"
   }
 }

@@ -461,7 +461,8 @@
     "login": "Entrar",
     "label": "Plataforma",
     "bookings": "Mis citas",
-    "progress": "Progreso"
+    "progress": "Progreso",
+    "messages": "Mensajes"
   },
   "learnModules": {
     "title": "Módulos adicionales",
@@ -712,7 +713,8 @@
     "tabs": {
       "bookings": "Citas",
       "insights": "Estadísticas",
-      "calendar": "Calendario"
+      "calendar": "Calendario",
+      "messages": "Mensajes"
     },
     "demo": "Vista previa: estos son datos de ejemplo. Cuando la base de datos esté conectada, aquí verás los números reales de Monica.",
     "tiles": {
@@ -813,5 +815,43 @@
     "saved": "Guardado.",
     "error": "No se pudo guardar.",
     "levelHint": "¿No estás seguro? Monica determina tu nivel en la clase de prueba."
+  },
+  "chat": {
+    "title": "Mensajes",
+    "subtitle": "Escríbele directamente a Monica, por ejemplo antes de tu primera reserva o si tienes dudas sobre tus clases.",
+    "with": "Monica",
+    "replyTime": "Suele responder en menos de 24 horas, en alemán o en español.",
+    "placeholder": "Escribe tu mensaje …",
+    "send": "Enviar",
+    "you": "Tú",
+    "read": "Leído",
+    "sent": "Enviado",
+    "empty": "Todavía no hay mensajes. Hazle tu pregunta a Monica, por ejemplo sobre tu nivel o la clase de prueba.",
+    "suggestions": [
+      "¿Qué nivel tengo?",
+      "¿Cómo es la clase de prueba?",
+      "¿Puedo escribir en español?"
+    ],
+    "failed": "No se pudo enviar el mensaje. Inténtalo de nuevo.",
+    "tooLong": "Máximo 2000 caracteres.",
+    "askTitle": "¿Tienes preguntas antes de reservar?",
+    "askText": "Escríbele a Monica. Ella te ayuda a encontrar la clase adecuada.",
+    "askCta": "Escribir a Monica",
+    "inbox": "Bandeja de entrada",
+    "inboxEmpty": "Todavía no hay conversaciones.",
+    "booked": "Ha reservado",
+    "noLevel": "Nivel por definir",
+    "unread": "{n} nuevo(s)",
+    "pick": "Elige una conversación a la izquierda.",
+    "back": "Todas las conversaciones",
+    "start": "Nueva conversación",
+    "startHint": "Alumnos con reserva que todavía no te han escrito:",
+    "noMessagesYet": "Todavía no hay mensajes. Escribe tú primero.",
+    "youMonica": "Tú (Monica)",
+    "today": "Hoy",
+    "yesterday": "Ayer",
+    "previewNote": "Vista previa: los mensajes solo se guardan en este navegador. Puedes responder como Monica en «Vista de Monica» → Mensajes.",
+    "previewNoteAdmin": "Vista previa: conversaciones de ejemplo, guardadas solo en este navegador. Lo que escribas como alumno en «Mensajes» aparece aquí.",
+    "message": "Mensaje"
   }
 }

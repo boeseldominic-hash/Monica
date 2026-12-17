@@ -461,7 +461,8 @@
     "login": "Anmelden",
     "label": "Lernplattform",
     "bookings": "Meine Termine",
-    "progress": "Fortschritt"
+    "progress": "Fortschritt",
+    "messages": "Nachrichten"
   },
   "learnModules": {
     "title": "Zusatzmodule",
@@ -712,7 +713,8 @@
     "tabs": {
       "bookings": "Termine",
       "insights": "Insights",
-      "calendar": "Kalender"
+      "calendar": "Kalender",
+      "messages": "Nachrichten"
     },
     "demo": "Vorschau: Das sind Beispieldaten. Sobald die Datenbank verbunden ist, stehen hier Monicas echte Zahlen.",
     "tiles": {
@@ -813,5 +815,43 @@
     "saved": "Gespeichert.",
     "error": "Speichern hat nicht geklappt.",
     "levelHint": "Unsicher? Monica bestimmt dein Niveau in der Probestunde."
+  },
+  "chat": {
+    "title": "Nachrichten",
+    "subtitle": "Schreib Monica direkt, zum Beispiel vor deiner ersten Buchung oder bei Fragen zu deinen Stunden.",
+    "with": "Monica",
+    "replyTime": "Antwortet meist innerhalb von 24 Stunden, auf Deutsch oder Spanisch.",
+    "placeholder": "Schreib deine Nachricht …",
+    "send": "Senden",
+    "you": "Du",
+    "read": "Gelesen",
+    "sent": "Gesendet",
+    "empty": "Noch keine Nachrichten. Stell Monica einfach deine Frage, zum Beispiel zu deinem Niveau oder zur Probestunde.",
+    "suggestions": [
+      "Welches Niveau passt zu mir?",
+      "Wie läuft die Probestunde ab?",
+      "Kann ich auch auf Spanisch schreiben?"
+    ],
+    "failed": "Die Nachricht konnte nicht gesendet werden. Bitte versuch es noch einmal.",
+    "tooLong": "Höchstens 2000 Zeichen.",
+    "askTitle": "Noch Fragen vor der Buchung?",
+    "askText": "Schreib Monica eine Nachricht. Sie hilft dir, die passende Stunde zu finden.",
+    "askCta": "Monica schreiben",
+    "inbox": "Postfach",
+    "inboxEmpty": "Noch keine Gespräche.",
+    "booked": "Hat gebucht",
+    "noLevel": "Niveau offen",
+    "unread": "{n} neu",
+    "pick": "Wähle links ein Gespräch.",
+    "back": "Alle Gespräche",
+    "start": "Neues Gespräch",
+    "startHint": "Schüler mit Buchung, die dir noch nicht geschrieben haben:",
+    "noMessagesYet": "Noch keine Nachrichten. Schreib als Erste.",
+    "youMonica": "Du (Monica)",
+    "today": "Heute",
+    "yesterday": "Gestern",
+    "previewNote": "Vorschau: Nachrichten bleiben nur in diesem Browser. Antworten kannst du als Monica unter „Monicas Übersicht“ → Nachrichten.",
+    "previewNoteAdmin": "Vorschau: Beispielgespräche, gespeichert nur in diesem Browser. Was du als Schüler unter „Nachrichten“ schreibst, landet hier.",
+    "message": "Nachricht"
   }
 }

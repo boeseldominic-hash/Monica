@@ -1,0 +1,20 @@
+[
+  {
+    "id": "demo-carlos", "name": "Carlos Méndez", "level": null, "booked": false,
+    "messages": [
+      { "fromAdmin": false, "minutesAgo": 95, "read": false, "body": "Hola Monica, nunca he estudiado alemán. ¿La clase de prueba también es para principiantes totales?" }
+    ]
+  },
+  {
+    "id": "demo-lucia", "name": "Lucía Hernández", "level": "A2", "booked": true,
+    "messages": [
+      { "fromAdmin": false, "minutesAgo": 1580, "read": true, "body": "¡Hola Monica! Reservé el paquete de 5 clases. ¿Podemos practicar más el Perfekt?" },
+      { "fromAdmin": true, "minutesAgo": 1500, "read": true, "body": "¡Hola Lucía! Claro que sí. Para el jueves preparo ejercicios con Perfekt. Bis bald!" },
+      { "fromAdmin": false, "minutesAgo": 240, "read": false, "body": "Danke! Ich freue mich 😊" }
+    ]
+  },
+  {
+    "id": "demo-sofia", "name": "Sofía Ramírez", "level": "B1", "booked": true,
+    "messages": []
+  }
+]
