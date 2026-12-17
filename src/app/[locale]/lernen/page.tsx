@@ -1,5 +1,6 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { AreaShell } from "@/components/AreaShell";
+import { AskMonica } from "@/components/chat/AskMonica";
 import { LearnDashboard } from "@/components/learn/LearnDashboard";
 import { checkAccess } from "@/lib/auth";
 import { createClient } from "@/lib/supabase/server";
@@ -23,6 +24,7 @@ export default async function PortalPage({ params }: { params: Promise<{ locale:
   return (
     <AreaShell title={t("title")} subtitle={t("subtitle")} access={access} allowPreview learnNav>
       <LearnDashboard stats={stats} preview={access === "preview"} />
+      <AskMonica variant="portal" className="mt-10" />
     </AreaShell>
   );
 }

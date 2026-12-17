@@ -852,6 +852,10 @@
     "yesterday": "Yesterday",
     "previewNote": "Preview: messages are only stored in this browser. You can reply as Monica under “Monica's overview” → Messages.",
     "previewNoteAdmin": "Preview: sample conversations, stored only in this browser. Whatever you write as a student under “Messages” shows up here.",
-    "message": "Message"
+    "message": "Message",
+    "faqTitle": "Your question isn't here?",
+    "faqText": "Send Monica a message directly, in German or Spanish.",
+    "portalTitle": "Questions about an exercise or grammar?",
+    "portalText": "Write to Monica. She usually replies within 24 hours."
   }
 }

@@ -20352,6 +20352,2166 @@
   }
  },
  {
+  "id": "a1-rce5c4adb94e",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was feiert Paula?",
+  "options": [
+   "Silvester.",
+   "Ihren Geburtstag.",
+   "Ein Examen.",
+   "Eine Hochzeit."
+  ],
+  "answer": "Ihren Geburtstag.",
+  "passage": "t-a1-2d8ddd1535",
+  "explanation": {
+   "es": "\"feiere ich meinen Geburtstag\" = celebro mi cumpleaños.",
+   "de": "Sie schreibt: „feiere ich meinen Geburtstag“.",
+   "en": "\"I'm celebrating my birthday.\""
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-rb5207d0f1e9",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wann endet die Party?",
+  "options": [
+   "Um 20 Uhr.",
+   "Um 2 Uhr.",
+   "Am Sonntag.",
+   "Um 1 Uhr."
+  ],
+  "answer": "Um 1 Uhr.",
+  "passage": "t-a1-2d8ddd1535",
+  "explanation": {
+   "es": "\"endet um 1 Uhr\" = termina a la 1.",
+   "de": "„und endet um 1 Uhr“.",
+   "en": "\"ends at 1 o'clock.\""
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-ra07fde67ad1",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wo wohnt Paula?",
+  "options": [
+   "Im Erdgeschoss.",
+   "Im 2. Stock.",
+   "Im 1. Stock.",
+   "Im 3. Stock."
+  ],
+  "answer": "Im 2. Stock.",
+  "passage": "t-a1-2d8ddd1535",
+  "explanation": {
+   "es": "\"Ich wohne im 2. Stock.\" = vivo en el segundo piso.",
+   "de": "„Ich wohne im 2. Stock.“",
+   "en": "\"I live on the 2nd floor.\""
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r5df3c350377",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wohin fährt Herr Klein?",
+  "options": [
+   "Nach Köln.",
+   "Nach Hamburg.",
+   "Nach Berlin.",
+   "Nach München."
+  ],
+  "answer": "Nach Hamburg.",
+  "passage": "t-a1-21fac659fd",
+  "explanation": {
+   "es": "\"möchte nach Hamburg fahren\" = quiere ir a Hamburgo.",
+   "de": "„Herr Klein möchte nach Hamburg fahren.“",
+   "en": "\"wants to go to Hamburg.\""
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r56123d57d65",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Von welchem Gleis fährt der Zug?",
+  "options": [
+   "Gleis 15.",
+   "Gleis 7.",
+   "Gleis 14.",
+   "Gleis 4."
+  ],
+  "answer": "Gleis 7.",
+  "passage": "t-a1-21fac659fd",
+  "explanation": {
+   "es": "\"von Gleis 7\" = del andén 7.",
+   "de": "„Der Zug fährt … von Gleis 7.“",
+   "en": "\"from platform 7.\""
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-rd33b81c9d8b",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was macht Herr Klein, weil der Zug zu spät ist?",
+  "options": [
+   "Er trinkt einen Kaffee.",
+   "Er kauft eine neue Fahrkarte.",
+   "Er geht nach Hause.",
+   "Er fährt mit dem Bus."
+  ],
+  "answer": "Er trinkt einen Kaffee.",
+  "passage": "t-a1-21fac659fd",
+  "explanation": {
+   "es": "Toma un café y espera.",
+   "de": "„Herr Klein trinkt im Bahnhof einen Kaffee und wartet.“",
+   "en": "He drinks a coffee and waits."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-rca7118c53a9",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie ist das Zimmer?",
+  "options": [
+   "Hell, mit einem großen Fenster.",
+   "Sehr teuer.",
+   "Dunkel und klein.",
+   "Ohne Fenster."
+  ],
+  "answer": "Hell, mit einem großen Fenster.",
+  "passage": "t-a1-3ba4c019e5",
+  "explanation": {
+   "es": "\"hell\" = luminoso; tiene una ventana grande.",
+   "de": "„Das Zimmer ist hell und hat ein großes Fenster.“",
+   "en": "It is bright and has a big window."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r4d3ff0df536",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist nicht so gut?",
+  "options": [
+   "Das Bad ist sehr klein.",
+   "Das Zimmer.",
+   "Die Küche.",
+   "Die Miete ist hoch."
+  ],
+  "answer": "Das Bad ist sehr klein.",
+  "passage": "t-a1-3ba4c019e5",
+  "explanation": {
+   "es": "\"Leider\" = lamentablemente: el baño es muy pequeño.",
+   "de": "„Leider ist das Bad sehr klein.“",
+   "en": "\"Unfortunately the bathroom is very small.\""
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-radc72293fee",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie viel kostet die Wohnung?",
+  "options": [
+   "4200 Euro.",
+   "420 Euro.",
+   "240 Euro.",
+   "520 Euro."
+  ],
+  "answer": "420 Euro.",
+  "passage": "t-a1-3ba4c019e5",
+  "explanation": {
+   "es": "\"420 Euro im Monat\" = 420 euros al mes.",
+   "de": "„Sie kostet 420 Euro im Monat.“",
+   "en": "\"420 euros a month.\""
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r998911dbd02",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wo ist Mia?",
+  "options": [
+   "Zu Hause.",
+   "In Italien.",
+   "In Valencia.",
+   "Bei der Oma."
+  ],
+  "answer": "In Valencia.",
+  "passage": "t-a1-0b24269db6",
+  "explanation": {
+   "es": "\"ich bin jetzt … in Valencia\" = estoy en Valencia.",
+   "de": "„ich bin jetzt mit Mama und Papa in Valencia“.",
+   "en": "She is in Valencia."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-re927ded74f1",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was macht die Familie jeden Morgen?",
+  "options": [
+   "Sie essen Eis.",
+   "Sie schlafen lange.",
+   "Sie fliegen nach Hause.",
+   "Sie gehen an den Strand."
+  ],
+  "answer": "Sie gehen an den Strand.",
+  "passage": "t-a1-0b24269db6",
+  "explanation": {
+   "es": "\"Jeden Morgen gehen wir an den Strand.\" = cada mañana vamos a la playa.",
+   "de": "„Jeden Morgen gehen wir an den Strand.“",
+   "en": "\"Every morning we go to the beach.\""
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-ra0a04950903",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wann fliegt die Familie nach Hause?",
+  "options": [
+   "Am Freitag.",
+   "Am Mittwoch.",
+   "Am Sonntag.",
+   "Am Montag."
+  ],
+  "answer": "Am Freitag.",
+  "passage": "t-a1-0b24269db6",
+  "explanation": {
+   "es": "\"Am Freitag\" = el viernes.",
+   "de": "„Am Freitag fliegen wir nach Hause.“",
+   "en": "\"On Friday.\""
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r844120d34ff",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was möchte Maria kochen?",
+  "options": [
+   "Pizza.",
+   "Reis mit Gemüse.",
+   "Spaghetti mit Tomatensoße.",
+   "Suppe."
+  ],
+  "answer": "Spaghetti mit Tomatensoße.",
+  "passage": "t-a1-17f20fee92",
+  "explanation": {
+   "es": "Quiere cocinar espaguetis con salsa de tomate.",
+   "de": "„Sie möchte Spaghetti mit Tomatensoße kochen.“",
+   "en": "She wants to cook spaghetti with tomato sauce."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r722871b9db6",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist im Kühlschrank?",
+  "options": [
+   "Nichts.",
+   "Nudeln und Zwiebeln.",
+   "Tomaten und Käse.",
+   "Butter und Milch."
+  ],
+  "answer": "Butter und Milch.",
+  "passage": "t-a1-17f20fee92",
+  "explanation": {
+   "es": "\"Es gibt nur Butter und Milch.\" = solo hay mantequilla y leche.",
+   "de": "„Es gibt nur Butter und Milch.“",
+   "en": "\"There is only butter and milk.\""
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r7277f74b689",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Bis wann ist der Supermarkt offen?",
+  "options": [
+   "Bis 24 Uhr.",
+   "Bis 22 Uhr.",
+   "Bis 20 Uhr.",
+   "Bis 18 Uhr."
+  ],
+  "answer": "Bis 22 Uhr.",
+  "passage": "t-a1-17f20fee92",
+  "explanation": {
+   "es": "\"bis 22 Uhr geöffnet\" = abierto hasta las 22 h.",
+   "de": "„Der Supermarkt ist bis 22 Uhr geöffnet.“",
+   "en": "\"open until 10 p.m.\""
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r0be2a3c3208",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie alt ist Ahmed?",
+  "options": [
+   "Zwölf.",
+   "Elf.",
+   "Sechzehn.",
+   "Zehn."
+  ],
+  "answer": "Zwölf.",
+  "passage": "t-a1-3aeab0b338",
+  "explanation": {
+   "es": "\"zwölf Jahre alt\" = 12 años.",
+   "de": "„Er ist zwölf Jahre alt.“",
+   "en": "He is twelve."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r6019f151944",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Sprache spricht Ahmed nur ein bisschen?",
+  "options": [
+   "Arabisch.",
+   "Deutsch.",
+   "Englisch.",
+   "Französisch."
+  ],
+  "answer": "Deutsch.",
+  "passage": "t-a1-3aeab0b338",
+  "explanation": {
+   "es": "\"ein bisschen Deutsch\" = un poco de alemán.",
+   "de": "„ein bisschen Deutsch“.",
+   "en": "\"a little German.\""
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r0ef39f8c583",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was macht Ahmed in der Pause?",
+  "options": [
+   "Er spielt Fußball.",
+   "Er macht Mathe.",
+   "Er liest.",
+   "Er isst."
+  ],
+  "answer": "Er spielt Fußball.",
+  "passage": "t-a1-3aeab0b338",
+  "explanation": {
+   "es": "\"spielt er gern Fußball\" = le gusta jugar fútbol.",
+   "de": "„In der Pause spielt er gern Fußball.“",
+   "en": "He plays football."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r8ff75a43da9",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wann ist die Bibliothek geschlossen?",
+  "options": [
+   "Am Montag und am Sonntag.",
+   "Am Freitag.",
+   "Am Samstag.",
+   "Am Dienstag."
+  ],
+  "answer": "Am Montag und am Sonntag.",
+  "passage": "t-a1-9004017497",
+  "explanation": {
+   "es": "\"geschlossen\" = cerrado: lunes y domingo.",
+   "de": "Montag und Sonntag: geschlossen.",
+   "en": "Closed on Monday and Sunday."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r6470a2caabf",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie lange kann man ein Buch ausleihen?",
+  "options": [
+   "Zwei Wochen.",
+   "Drei Wochen.",
+   "Einen Monat.",
+   "Eine Woche."
+  ],
+  "answer": "Drei Wochen.",
+  "passage": "t-a1-9004017497",
+  "explanation": {
+   "es": "\"drei Wochen ausleihen\" = prestar tres semanas.",
+   "de": "„Bücher kann man drei Wochen ausleihen.“",
+   "en": "\"for three weeks.\""
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-ra0d55cd205f",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was bezahlen Kinder für den Ausweis?",
+  "options": [
+   "Nichts.",
+   "15 Euro.",
+   "19 Euro.",
+   "5 Euro."
+  ],
+  "answer": "Nichts.",
+  "passage": "t-a1-9004017497",
+  "explanation": {
+   "es": "\"kostenlos\" = gratis.",
+   "de": "„Für Kinder ist der Ausweis kostenlos.“",
+   "en": "\"free\" for children."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r2f40688732d",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was macht Herr Wagner im Park?",
+  "options": [
+   "Er spielt.",
+   "Er kocht.",
+   "Er liest die Zeitung.",
+   "Er macht Fotos."
+  ],
+  "answer": "Er liest die Zeitung.",
+  "passage": "t-a1-ca572f64b3",
+  "explanation": {
+   "es": "\"liest die Zeitung\" = lee el periódico.",
+   "de": "„Herr Wagner liest die Zeitung.“",
+   "en": "He reads the newspaper."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r743ea984a55",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was fotografiert Frau Wagner?",
+  "options": [
+   "Das Essen.",
+   "Die Kinder.",
+   "Die Blumen.",
+   "Den Spielplatz."
+  ],
+  "answer": "Die Blumen.",
+  "passage": "t-a1-ca572f64b3",
+  "explanation": {
+   "es": "\"Fotos von den Blumen\" = fotos de las flores.",
+   "de": "„Frau Wagner macht Fotos von den Blumen.“",
+   "en": "The flowers."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r86e9e5bde07",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wann geht die Familie nach Hause?",
+  "options": [
+   "Um zwei Uhr.",
+   "Am Abend um acht.",
+   "Um vier Uhr.",
+   "Am Mittag."
+  ],
+  "answer": "Um vier Uhr.",
+  "passage": "t-a1-ca572f64b3",
+  "explanation": {
+   "es": "\"Um vier Uhr\" = a las cuatro.",
+   "de": "„Um vier Uhr gehen sie nach Hause.“",
+   "en": "At four o'clock."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r6ee19f4f134",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wo ist Jonas?",
+  "options": [
+   "Im Bus.",
+   "Zu Hause.",
+   "Im Restaurant.",
+   "Vor dem Kino."
+  ],
+  "answer": "Vor dem Kino.",
+  "passage": "t-a1-146e71a260",
+  "explanation": {
+   "es": "\"Ich stehe vor dem Kino\" = estoy frente al cine.",
+   "de": "„Ich stehe vor dem Kino.“",
+   "en": "In front of the cinema."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r9c3dc883646",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist das Problem?",
+  "options": [
+   "Sara kommt nicht.",
+   "Das Kino ist voll.",
+   "Jonas ist krank.",
+   "Das Kino ist geschlossen."
+  ],
+  "answer": "Das Kino ist voll.",
+  "passage": "t-a1-146e71a260",
+  "explanation": {
+   "es": "\"Das Kino ist voll!\" = el cine está lleno.",
+   "de": "„Das Kino ist voll!“",
+   "en": "The cinema is full."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r6210ec412a3",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was schlägt Jonas vor?",
+  "options": [
+   "Einen Film zu Hause sehen.",
+   "Nach Hause gehen.",
+   "Morgen ins Kino gehen.",
+   "Ins Restaurant gehen."
+  ],
+  "answer": "Ins Restaurant gehen.",
+  "passage": "t-a1-146e71a260",
+  "explanation": {
+   "es": "\"Gehen wir lieber ins Restaurant?\" = ¿mejor vamos al restaurante?",
+   "de": "Er fragt: „Gehen wir lieber ins Restaurant?“",
+   "en": "He suggests going to the restaurant."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-ra3bb5caeb57",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie alt ist Bello?",
+  "options": [
+   "Zehn Jahre.",
+   "Ein Jahr.",
+   "Zwei Jahre.",
+   "Drei Jahre."
+  ],
+  "answer": "Drei Jahre.",
+  "passage": "t-a1-6d2bf1b8ae",
+  "explanation": {
+   "es": "\"drei Jahre alt\" = tres años.",
+   "de": "„Er … ist drei Jahre alt.“",
+   "en": "Three years old."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r2974af316b4",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wann geht der Besitzer mit Bello spazieren?",
+  "options": [
+   "Nur am Wochenende.",
+   "Nur mittags.",
+   "Morgens und abends.",
+   "Nie."
+  ],
+  "answer": "Morgens und abends.",
+  "passage": "t-a1-6d2bf1b8ae",
+  "explanation": {
+   "es": "\"Jeden Morgen und jeden Abend\" = cada mañana y cada noche.",
+   "de": "„Jeden Morgen und jeden Abend gehe ich mit ihm spazieren.“",
+   "en": "Every morning and every evening."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-rc16d7cdaa58",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was mag Bello nicht?",
+  "options": [
+   "Spazierengehen.",
+   "Katzen und Regen.",
+   "Den Ball.",
+   "Fleisch."
+  ],
+  "answer": "Katzen und Regen.",
+  "passage": "t-a1-6d2bf1b8ae",
+  "explanation": {
+   "es": "\"mag keine Katzen und keinen Regen\" = no le gustan los gatos ni la lluvia.",
+   "de": "„Bello mag keine Katzen und keinen Regen.“",
+   "en": "Cats and rain."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-rc7b1febea48",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was sucht Lisa?",
+  "options": [
+   "Schuhe.",
+   "Einen Pullover.",
+   "Eine Hose.",
+   "Eine Jacke."
+  ],
+  "answer": "Eine Jacke.",
+  "passage": "t-a1-5cb608cd12",
+  "explanation": {
+   "es": "Busca una chaqueta.",
+   "de": "„Lisa sucht eine Jacke für den Winter.“",
+   "en": "She is looking for a jacket."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-rf2e8b4fec52",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist das Problem mit der ersten Jacke?",
+  "options": [
+   "Sie ist zu klein.",
+   "Sie ist zu teuer.",
+   "Die Farbe ist hässlich.",
+   "Sie ist zu groß."
+  ],
+  "answer": "Sie ist zu klein.",
+  "passage": "t-a1-5cb608cd12",
+  "explanation": {
+   "es": "\"zu klein\" = demasiado pequeña.",
+   "de": "„… aber sie ist zu klein.“",
+   "en": "It is too small."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-rfc74b62fd2e",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie bezahlt Lisa?",
+  "options": [
+   "Mit dem Handy.",
+   "Bar.",
+   "Sie bezahlt nicht.",
+   "Mit Karte."
+  ],
+  "answer": "Mit Karte.",
+  "passage": "t-a1-5cb608cd12",
+  "explanation": {
+   "es": "\"mit Karte\" = con tarjeta.",
+   "de": "„Lisa bezahlt mit Karte.“",
+   "en": "By card."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-reda23fb59c2",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wann hat Herr Braun den Termin?",
+  "options": [
+   "Am Freitag um 9 Uhr.",
+   "Am Samstag.",
+   "Am Donnerstag.",
+   "Am Freitag um 12 Uhr."
+  ],
+  "answer": "Am Freitag um 9 Uhr.",
+  "passage": "t-a1-3eeebb4fe4",
+  "explanation": {
+   "es": "El viernes a las 9 hay un turno libre.",
+   "de": "„Am Freitag um 9 Uhr ist noch ein Termin frei.“",
+   "en": "Friday at 9."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r79060eb7334",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was möchte Herr Braun?",
+  "options": [
+   "Lange Haare.",
+   "Einen Bart.",
+   "Kurze Haare.",
+   "Eine neue Farbe."
+  ],
+  "answer": "Kurze Haare.",
+  "passage": "t-a1-3eeebb4fe4",
+  "explanation": {
+   "es": "\"nur kurze Haare, keine Farbe\" = solo pelo corto, sin tinte.",
+   "de": "„Er möchte nur kurze Haare, keine Farbe.“",
+   "en": "Just short hair."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-rc8414834545",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie viel kostet der Haarschnitt?",
+  "options": [
+   "25 Euro.",
+   "15 Euro.",
+   "35 Euro.",
+   "20 Euro."
+  ],
+  "answer": "25 Euro.",
+  "passage": "t-a1-3eeebb4fe4",
+  "explanation": {
+   "es": "Cuesta 25 euros.",
+   "de": "„Der Haarschnitt kostet 25 Euro.“",
+   "en": "25 euros."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r7699598c3e5",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist Murat von Beruf?",
+  "options": [
+   "Lehrer.",
+   "Apotheker.",
+   "Koch.",
+   "Busfahrer."
+  ],
+  "answer": "Busfahrer.",
+  "passage": "t-a1-a81d1f8623",
+  "explanation": {
+   "es": "Murat es conductor de autobús.",
+   "de": "„Der Vater heißt Murat und ist Busfahrer.“",
+   "en": "He is a bus driver."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r61750b34e2c",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wo arbeitet Elif?",
+  "options": [
+   "In einer Apotheke.",
+   "In Esslingen.",
+   "In einer Schule.",
+   "In einem Bus."
+  ],
+  "answer": "In einer Apotheke.",
+  "passage": "t-a1-a81d1f8623",
+  "explanation": {
+   "es": "Trabaja en una farmacia.",
+   "de": "„Die Mutter … arbeitet in einer Apotheke.“",
+   "en": "In a pharmacy."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r0e2795697a5",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wen besucht die Familie am Wochenende?",
+  "options": [
+   "Den Arzt.",
+   "Kollegen.",
+   "Die Großeltern.",
+   "Freunde."
+  ],
+  "answer": "Die Großeltern.",
+  "passage": "t-a1-a81d1f8623",
+  "explanation": {
+   "es": "Visitan a los abuelos.",
+   "de": "„… besucht die Familie oft die Großeltern in Esslingen.“",
+   "en": "The grandparents."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r6e39dca046d",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welches Fach hat Tim zuerst?",
+  "options": [
+   "Englisch.",
+   "Sport.",
+   "Mathe.",
+   "Deutsch."
+  ],
+  "answer": "Deutsch.",
+  "passage": "t-a1-70003c80d1",
+  "explanation": {
+   "es": "A las ocho tiene alemán.",
+   "de": "„Tim hat um acht Uhr Deutsch.“",
+   "en": "German at eight."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-re85612cb6e3",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was findet Tim toll?",
+  "options": [
+   "Die Hausaufgaben.",
+   "Sport.",
+   "Englisch.",
+   "Mathe."
+  ],
+  "answer": "Sport.",
+  "passage": "t-a1-70003c80d1",
+  "explanation": {
+   "es": "\"Das findet Tim toll!\" se refiere al deporte.",
+   "de": "Nach der Pause hat er Sport: „Das findet Tim toll!“",
+   "en": "He loves sports."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r877566c54de",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wann ist die Schule zu Ende?",
+  "options": [
+   "Um ein Uhr.",
+   "Um zwölf Uhr.",
+   "Um zehn Uhr.",
+   "Am Nachmittag um vier."
+  ],
+  "answer": "Um ein Uhr.",
+  "passage": "t-a1-70003c80d1",
+  "explanation": {
+   "es": "Termina a la una.",
+   "de": "„Um ein Uhr ist die Schule zu Ende.“",
+   "en": "At one o'clock."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r0693857decf",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist kaputt?",
+  "options": [
+   "Die Heizung.",
+   "Das Fenster.",
+   "Die Tür.",
+   "Der Herd."
+  ],
+  "answer": "Die Heizung.",
+  "passage": "t-a1-7d96e9fce4",
+  "explanation": {
+   "es": "La calefacción está rota.",
+   "de": "„In meiner Küche ist die Heizung kaputt.“",
+   "en": "The heating."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-rf8b7f7bfb39",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was möchte Anna?",
+  "options": [
+   "Einen neuen Herd.",
+   "Weniger Miete.",
+   "Einen Techniker.",
+   "Eine neue Wohnung."
+  ],
+  "answer": "Einen Techniker.",
+  "passage": "t-a1-7d96e9fce4",
+  "explanation": {
+   "es": "Pide que manden a un técnico.",
+   "de": "„Können Sie bitte einen Techniker schicken?“",
+   "en": "A technician."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-rf5a59b71385",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wann ist Anna am Samstag zu Hause?",
+  "options": [
+   "Nur am Morgen.",
+   "Gar nicht.",
+   "Ab 16 Uhr.",
+   "Den ganzen Tag."
+  ],
+  "answer": "Den ganzen Tag.",
+  "passage": "t-a1-7d96e9fce4",
+  "explanation": {
+   "es": "\"den ganzen Tag\" = todo el día.",
+   "de": "„Am Samstag bin ich den ganzen Tag da.“",
+   "en": "All day."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r6fa1fdbe919",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "In welcher Stadt sind Herr und Frau Costa?",
+  "options": [
+   "In Zürich.",
+   "In Wien.",
+   "In Salzburg.",
+   "In Berlin."
+  ],
+  "answer": "In Wien.",
+  "passage": "t-a1-7299018600",
+  "explanation": {
+   "es": "Están en Viena.",
+   "de": "„Herr und Frau Costa sind in Wien.“",
+   "en": "In Vienna."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r45dcb2d71db",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Bis wann gibt es Frühstück?",
+  "options": [
+   "Bis 12 Uhr.",
+   "Bis 9 Uhr.",
+   "Bis 10 Uhr.",
+   "Bis 7 Uhr."
+  ],
+  "answer": "Bis 10 Uhr.",
+  "passage": "t-a1-7299018600",
+  "explanation": {
+   "es": "De 7 a 10.",
+   "de": "„Das Frühstück ist von 7 bis 10 Uhr.“",
+   "en": "Until 10."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r6606f726d99",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist kostenlos?",
+  "options": [
+   "Das Restaurant.",
+   "Das WLAN.",
+   "Der Balkon.",
+   "Das Frühstück."
+  ],
+  "answer": "Das WLAN.",
+  "passage": "t-a1-7299018600",
+  "explanation": {
+   "es": "\"kostenlos\" = gratis: el wifi.",
+   "de": "„Das WLAN ist kostenlos.“",
+   "en": "The Wi-Fi."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-rb0f01c33d02",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Woher kommt Sofía?",
+  "options": [
+   "Aus Kolumbien.",
+   "Aus Spanien.",
+   "Aus Mexiko.",
+   "Aus Deutschland."
+  ],
+  "answer": "Aus Mexiko.",
+  "passage": "t-a1-f25fef0f29",
+  "explanation": {
+   "es": "Guadalajara está en México.",
+   "de": "Sie kommt aus Guadalajara, also aus Mexiko.",
+   "en": "Guadalajara is in Mexico."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-raad6161d844",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was sagen die Freunde über die Salsa?",
+  "options": [
+   "Sie ist langweilig.",
+   "Sie ist sehr scharf.",
+   "Sie ist kalt.",
+   "Sie ist süß."
+  ],
+  "answer": "Sie ist sehr scharf.",
+  "passage": "t-a1-f25fef0f29",
+  "explanation": {
+   "es": "\"sehr scharf\" = muy picante.",
+   "de": "„Meine Freunde finden die Salsa sehr scharf!“",
+   "en": "It is very spicy."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-ra7bf6ce36ff",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welches deutsche Essen mag Sofía besonders?",
+  "options": [
+   "Kuchen.",
+   "Kartoffeln.",
+   "Brezeln.",
+   "Würstchen."
+  ],
+  "answer": "Brezeln.",
+  "passage": "t-a1-f25fef0f29",
+  "explanation": {
+   "es": "Le gustan sobre todo los pretzels.",
+   "de": "„…, besonders Brezeln.“",
+   "en": "Pretzels."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-rd0c1e520b3a",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie alt wird Opa Karl?",
+  "options": [
+   "80 Jahre.",
+   "70 Jahre.",
+   "88 Jahre.",
+   "75 Jahre."
+  ],
+  "answer": "80 Jahre.",
+  "passage": "t-a1-6ba9aa5575",
+  "explanation": {
+   "es": "Cumple 80 años.",
+   "de": "„Opa Karl wird am Sonntag 80 Jahre alt.“",
+   "en": "80."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-ra3612f95145",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie viele Personen kommen?",
+  "options": [
+   "Zwölf.",
+   "Zwanzig.",
+   "Zehn.",
+   "Acht."
+  ],
+  "answer": "Zwölf.",
+  "passage": "t-a1-6ba9aa5575",
+  "explanation": {
+   "es": "\"zwölf Personen\" = doce personas.",
+   "de": "„Die ganze Familie kommt: zwölf Personen.“",
+   "en": "Twelve."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r9f788915d48",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was bekommt Opa?",
+  "options": [
+   "Ein Fahrrad.",
+   "Eine Uhr.",
+   "Einen Kuchen und Blumen.",
+   "Ein Buch und eine Reise."
+  ],
+  "answer": "Ein Buch und eine Reise.",
+  "passage": "t-a1-6ba9aa5575",
+  "explanation": {
+   "es": "Recibe un libro y un viaje a Italia.",
+   "de": "„Opa bekommt ein Buch und eine Reise nach Italien.“",
+   "en": "A book and a trip to Italy."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r5f757b2b7f6",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie fährt Jana normalerweise zur Arbeit?",
+  "options": [
+   "Mit dem Auto.",
+   "Mit dem Bus.",
+   "Mit dem Zug.",
+   "Zu Fuß."
+  ],
+  "answer": "Mit dem Bus.",
+  "passage": "t-a1-ff6dbb82a2",
+  "explanation": {
+   "es": "Toma el autobús número 12.",
+   "de": "„Jeden Morgen nimmt sie den Bus Nummer 12.“",
+   "en": "By bus."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r5a73b718cee",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie lange dauert die Fahrt?",
+  "options": [
+   "15 Minuten.",
+   "12 Minuten.",
+   "25 Minuten.",
+   "Eine Stunde."
+  ],
+  "answer": "25 Minuten.",
+  "passage": "t-a1-ff6dbb82a2",
+  "explanation": {
+   "es": "Dura 25 minutos.",
+   "de": "„Die Fahrt dauert 25 Minuten.“",
+   "en": "25 minutes."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r3e9b22cc741",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was macht Jana am Freitag?",
+  "options": [
+   "Sie fährt mit dem Fahrrad.",
+   "Sie nimmt ein Taxi.",
+   "Sie fährt mit dem Auto.",
+   "Sie bleibt zu Hause."
+  ],
+  "answer": "Sie fährt mit dem Fahrrad.",
+  "passage": "t-a1-ff6dbb82a2",
+  "explanation": {
+   "es": "El viernes va en bicicleta.",
+   "de": "„Am Freitag fährt sie mit dem Fahrrad.“",
+   "en": "She cycles."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r003baaaacbe",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Farbe hat das Fahrrad?",
+  "options": [
+   "Schwarz.",
+   "Blau.",
+   "Rot.",
+   "Grün."
+  ],
+  "answer": "Blau.",
+  "passage": "t-a1-ed13f3fdc8",
+  "explanation": {
+   "es": "\"blau\" = azul.",
+   "de": "„Es ist blau.“",
+   "en": "Blue."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r3b112fc62d4",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist neu am Fahrrad?",
+  "options": [
+   "Alles.",
+   "Das Licht.",
+   "Die Reifen.",
+   "Die Gänge."
+  ],
+  "answer": "Das Licht.",
+  "passage": "t-a1-ed13f3fdc8",
+  "explanation": {
+   "es": "\"ein neues Licht\" = una luz nueva.",
+   "de": "„… und ein neues Licht.“",
+   "en": "The light."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r0942f377ee9",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie kann man den Verkäufer kontaktieren?",
+  "options": [
+   "Am Bahnhof.",
+   "Per E-Mail.",
+   "Per Telefon.",
+   "Per Brief."
+  ],
+  "answer": "Per E-Mail.",
+  "passage": "t-a1-ed13f3fdc8",
+  "explanation": {
+   "es": "Hay que escribir un correo.",
+   "de": "„Bitte schreiben Sie eine E-Mail.“",
+   "en": "By email."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r4ba247f0e55",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Mit wem geht Ben in den Zoo?",
+  "options": [
+   "Mit seiner Mutter.",
+   "Mit der Klasse.",
+   "Mit seinem Opa.",
+   "Mit seiner Tante."
+  ],
+  "answer": "Mit seiner Tante.",
+  "passage": "t-a1-57b0dbca7c",
+  "explanation": {
+   "es": "Va con su tía.",
+   "de": "„Ben und seine Tante“.",
+   "en": "With his aunt."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-rffd2ee4c579",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Tiere findet Ben am lustigsten?",
+  "options": [
+   "Die Pinguine.",
+   "Die Elefanten.",
+   "Die Affen.",
+   "Die Löwen."
+  ],
+  "answer": "Die Affen.",
+  "passage": "t-a1-57b0dbca7c",
+  "explanation": {
+   "es": "Los monos le parecen los más divertidos.",
+   "de": "„Ben findet die Affen am lustigsten.“",
+   "en": "The monkeys."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-re987375e63f",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie viel kostet der Eintritt für Erwachsene?",
+  "options": [
+   "12 Euro.",
+   "16 Euro.",
+   "24 Euro.",
+   "8 Euro."
+  ],
+  "answer": "16 Euro.",
+  "passage": "t-a1-57b0dbca7c",
+  "explanation": {
+   "es": "Adultos: 16 euros.",
+   "de": "„… für Erwachsene 16 Euro.“",
+   "en": "16 euros."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-rc1fb517ac7b",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wann ist das Essen?",
+  "options": [
+   "Am Freitag um 19 Uhr.",
+   "Am Mittwoch.",
+   "Am Samstag um 19 Uhr.",
+   "Am Freitag zu Mittag."
+  ],
+  "answer": "Am Freitag um 19 Uhr.",
+  "passage": "t-a1-418b95c5c3",
+  "explanation": {
+   "es": "El viernes a las 19 h.",
+   "de": "„am Freitagabend … Wir essen um 19 Uhr.“",
+   "en": "Friday at 7 p.m."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r872ae913b76",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was soll Clara mitbringen?",
+  "options": [
+   "Nichts.",
+   "Getränke.",
+   "Guacamole.",
+   "Einen Kuchen."
+  ],
+  "answer": "Nichts.",
+  "passage": "t-a1-418b95c5c3",
+  "explanation": {
+   "es": "\"Bitte bring nichts mit\" = no traigas nada.",
+   "de": "„Bitte bring nichts mit, ich habe alles!“",
+   "en": "Nothing."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-re92912a81ca",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Bis wann soll Clara antworten?",
+  "options": [
+   "Bis Mittwoch.",
+   "Bis Freitag.",
+   "Bis Montag.",
+   "Heute."
+  ],
+  "answer": "Bis Mittwoch.",
+  "passage": "t-a1-418b95c5c3",
+  "explanation": {
+   "es": "Debe responder hasta el miércoles.",
+   "de": "„Antworte mir bitte bis Mittwoch.“",
+   "en": "By Wednesday."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r68ae0d7fb5d",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wann öffnet das Bad am Montag?",
+  "options": [
+   "Um 7 Uhr.",
+   "Um 14 Uhr.",
+   "Am Montag ist es geschlossen.",
+   "Um 21 Uhr."
+  ],
+  "answer": "Um 14 Uhr.",
+  "passage": "t-a1-7b5b635004",
+  "explanation": {
+   "es": "El lunes abre a las 14 h.",
+   "de": "„Am Montag ist es nur von 14 bis 21 Uhr offen.“",
+   "en": "At 2 p.m."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-rfd40e7e8478",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie viel bezahlen Studenten?",
+  "options": [
+   "Nichts.",
+   "5 Euro.",
+   "3,50 Euro.",
+   "3 Euro."
+  ],
+  "answer": "3,50 Euro.",
+  "passage": "t-a1-7b5b635004",
+  "explanation": {
+   "es": "Estudiantes: 3,50 euros.",
+   "de": "„für Studenten 3,50 Euro“.",
+   "en": "3.50 euros."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r07a59c6db1f",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was kostet extra?",
+  "options": [
+   "Das Kinderbecken.",
+   "Die Sauna.",
+   "Das Handtuch.",
+   "Das große Becken."
+  ],
+  "answer": "Die Sauna.",
+  "passage": "t-a1-7b5b635004",
+  "explanation": {
+   "es": "\"Die Sauna kostet extra.\" = el sauna se paga aparte.",
+   "de": "„Die Sauna kostet extra.“",
+   "en": "The sauna."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-rf7aad56c5dc",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was steht neben dem Bett?",
+  "options": [
+   "Ein kleiner Tisch mit Lampe.",
+   "Ein Schreibtisch.",
+   "Das Sofa.",
+   "Eine Pflanze."
+  ],
+  "answer": "Ein kleiner Tisch mit Lampe.",
+  "passage": "t-a1-f213412596",
+  "explanation": {
+   "es": "Junto a la cama hay una mesita con lámpara.",
+   "de": "„Neben dem Bett ist ein kleiner Tisch mit einer Lampe.“",
+   "en": "A small table with a lamp."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-ra5c308b5ea4",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wo lernt die Person Deutsch?",
+  "options": [
+   "Auf dem Sofa.",
+   "Im Bett.",
+   "Am Schreibtisch.",
+   "In der Küche."
+  ],
+  "answer": "Am Schreibtisch.",
+  "passage": "t-a1-f213412596",
+  "explanation": {
+   "es": "Estudia en el escritorio.",
+   "de": "„Am Fenster steht mein Schreibtisch. Dort lerne ich Deutsch.“",
+   "en": "At the desk."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r08696887e7d",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum hat die Person viele Pflanzen?",
+  "options": [
+   "Sie sind ein Geschenk.",
+   "Sie sind billig.",
+   "Das Zimmer ist dunkel.",
+   "Sie liebt Grün."
+  ],
+  "answer": "Sie liebt Grün.",
+  "passage": "t-a1-f213412596",
+  "explanation": {
+   "es": "\"denn ich liebe Grün\" = porque amo lo verde.",
+   "de": "„…, denn ich liebe Grün.“",
+   "en": "Because she loves green."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r56f208c335a",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie viele Brötchen kauft der Kunde?",
+  "options": [
+   "Drei.",
+   "Zwei.",
+   "Zehn.",
+   "Vier."
+  ],
+  "answer": "Vier.",
+  "passage": "t-a1-5f67d3a747",
+  "explanation": {
+   "es": "Compra cuatro panecillos.",
+   "de": "„Ich hätte gern vier Brötchen.“",
+   "en": "Four."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r8ec711a2f09",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was kauft der Kunde noch?",
+  "options": [
+   "Zwei Stück Kuchen.",
+   "Eier.",
+   "Milch.",
+   "Kaffee."
+  ],
+  "answer": "Zwei Stück Kuchen.",
+  "passage": "t-a1-5f67d3a747",
+  "explanation": {
+   "es": "También dos trozos de pastel.",
+   "de": "„Ja, zwei Stück Kuchen, bitte.“",
+   "en": "Two pieces of cake."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-rf5b3720e53b",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie viel kostet alles?",
+  "options": [
+   "10 Euro.",
+   "14 Euro.",
+   "9,40 Euro.",
+   "4,90 Euro."
+  ],
+  "answer": "9,40 Euro.",
+  "passage": "t-a1-5f67d3a747",
+  "explanation": {
+   "es": "Cuesta 9,40 euros.",
+   "de": "„Das macht 9,40 Euro.“",
+   "en": "9.40 euros."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r98b08185f5d",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Bis wann schläft Lukas am Samstag?",
+  "options": [
+   "Bis zwölf Uhr.",
+   "Bis acht Uhr.",
+   "Er schläft nicht lange.",
+   "Bis zehn Uhr."
+  ],
+  "answer": "Bis zehn Uhr.",
+  "passage": "t-a1-bb269fcb71",
+  "explanation": {
+   "es": "Duerme hasta las diez.",
+   "de": "„… schläft Lukas lange, bis zehn Uhr.“",
+   "en": "Until ten."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r080597179ec",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was machen Lukas und seine Freundin am Nachmittag?",
+  "options": [
+   "Sie gehen in eine Bar.",
+   "Sie spielen Tennis.",
+   "Sie sehen einen Film.",
+   "Sie kochen."
+  ],
+  "answer": "Sie spielen Tennis.",
+  "passage": "t-a1-bb269fcb71",
+  "explanation": {
+   "es": "Por la tarde juegan tenis.",
+   "de": "„Am Nachmittag spielen sie Tennis.“",
+   "en": "They play tennis."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-rcc11555a254",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie ist Lukas am Sonntag?",
+  "options": [
+   "Krank.",
+   "Fröhlich.",
+   "Hungrig.",
+   "Müde."
+  ],
+  "answer": "Müde.",
+  "passage": "t-a1-bb269fcb71",
+  "explanation": {
+   "es": "\"müde\" = cansado.",
+   "de": "„Am Sonntag ist Lukas müde.“",
+   "en": "Tired."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-rb59adfd0760",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was gilt für Hunde?",
+  "options": [
+   "Sie dürfen frei laufen.",
+   "Sie dürfen nur auf die Wiese.",
+   "Sie dürfen nicht in den Park.",
+   "Sie müssen an der Leine gehen."
+  ],
+  "answer": "Sie müssen an der Leine gehen.",
+  "passage": "t-a1-d60fa85778",
+  "explanation": {
+   "es": "Los perros deben ir con correa.",
+   "de": "„Hunde müssen an der Leine gehen.“",
+   "en": "They must be on a leash."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-rb62df8d3ab9",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist im Park verboten?",
+  "options": [
+   "Grillen auf der großen Wiese.",
+   "Fahrrad fahren.",
+   "Spazieren gehen.",
+   "Auf den Wegen gehen."
+  ],
+  "answer": "Fahrrad fahren.",
+  "passage": "t-a1-d60fa85778",
+  "explanation": {
+   "es": "\"nicht erlaubt\" = no permitido: bicicletas.",
+   "de": "„Fahrräder sind im Park nicht erlaubt.“",
+   "en": "Cycling."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-red1738498b4",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wo darf man grillen?",
+  "options": [
+   "Auf der großen Wiese.",
+   "Überall.",
+   "Nirgends.",
+   "Auf den Wegen."
+  ],
+  "answer": "Auf der großen Wiese.",
+  "passage": "t-a1-d60fa85778",
+  "explanation": {
+   "es": "Solo en el prado grande.",
+   "de": "„Grillen ist nur auf der großen Wiese erlaubt.“",
+   "en": "On the big meadow."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-rcc612d55231",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist Ana von Beruf?",
+  "options": [
+   "Lehrerin.",
+   "Studentin.",
+   "Krankenschwester.",
+   "Ärztin."
+  ],
+  "answer": "Krankenschwester.",
+  "passage": "t-a1-9fdb881468",
+  "explanation": {
+   "es": "Es enfermera.",
+   "de": "„… arbeite als Krankenschwester.“",
+   "en": "A nurse."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-rffb65a46aa8",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum lernt Ana Deutsch?",
+  "options": [
+   "Sie möchte in Deutschland arbeiten.",
+   "Für die Schule.",
+   "Ihr Mann ist Deutscher.",
+   "Für den Urlaub."
+  ],
+  "answer": "Sie möchte in Deutschland arbeiten.",
+  "passage": "t-a1-9fdb881468",
+  "explanation": {
+   "es": "\"Darum\" = por eso: quiere trabajar en Alemania.",
+   "de": "„Nächstes Jahr möchte ich in Deutschland arbeiten. Darum lerne ich Deutsch.“",
+   "en": "She wants to work in Germany."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r7c3f87686ca",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was findet Ana schwer?",
+  "options": [
+   "Das Lesen.",
+   "Die Grammatik.",
+   "Den Unterricht am Dienstag.",
+   "Die Lehrerin."
+  ],
+  "answer": "Die Grammatik.",
+  "passage": "t-a1-9fdb881468",
+  "explanation": {
+   "es": "\"Grammatik ist schwer\" = la gramática es difícil.",
+   "de": "„Grammatik ist schwer.“",
+   "en": "Grammar."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r64d9afe18d1",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie viel Grad sind es am Morgen?",
+  "options": [
+   "13 Grad.",
+   "3 Grad.",
+   "0 Grad.",
+   "10 Grad."
+  ],
+  "answer": "3 Grad.",
+  "passage": "t-a1-3661188481",
+  "explanation": {
+   "es": "Por la mañana hace 3 grados.",
+   "de": "„Heute Morgen ist es kalt, nur 3 Grad.“",
+   "en": "3 degrees."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-ra688b8fb141",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wo scheint die Sonne?",
+  "options": [
+   "Im Süden.",
+   "Im Norden.",
+   "In den Bergen.",
+   "Überall."
+  ],
+  "answer": "Im Süden.",
+  "passage": "t-a1-3661188481",
+  "explanation": {
+   "es": "En el sur hace sol.",
+   "de": "„Im Süden scheint die Sonne.“",
+   "en": "In the south."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r90dfc18179e",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was passiert vielleicht morgen in den Bergen?",
+  "options": [
+   "Es schneit.",
+   "Es ist heiß.",
+   "Es gibt Gewitter.",
+   "Es regnet."
+  ],
+  "answer": "Es schneit.",
+  "passage": "t-a1-3661188481",
+  "explanation": {
+   "es": "\"schneit\" = nieva.",
+   "de": "„Morgen schneit es vielleicht in den Bergen.“",
+   "en": "It may snow."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r4167c1e859d",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist Kemal von Beruf?",
+  "options": [
+   "Koch.",
+   "Verkäufer.",
+   "Fischer.",
+   "Kellner."
+  ],
+  "answer": "Koch.",
+  "passage": "t-a1-7ea7b1905e",
+  "explanation": {
+   "es": "Es cocinero.",
+   "de": "„Er ist Koch in einem Restaurant.“",
+   "en": "A cook."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r4f757bb8d3e",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wann hat Kemal frei?",
+  "options": [
+   "Am Dienstag.",
+   "Am Sonntag und am Montag.",
+   "Am Samstag.",
+   "Nie."
+  ],
+  "answer": "Am Sonntag und am Montag.",
+  "passage": "t-a1-7ea7b1905e",
+  "explanation": {
+   "es": "Descansa domingo y lunes.",
+   "de": "„Am Sonntag und am Montag hat er frei.“",
+   "en": "Sunday and Monday."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "a1-r60e4d397d18",
+  "level": "A1",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Bis wann arbeitet Kemal?",
+  "options": [
+   "Bis 15 Uhr.",
+   "Bis Mitternacht.",
+   "Bis 23 Uhr.",
+   "Bis 20 Uhr."
+  ],
+  "answer": "Bis 23 Uhr.",
+  "passage": "t-a1-7ea7b1905e",
+  "explanation": {
+   "es": "Trabaja de 15 a 23 h.",
+   "de": "„immer von 15 bis 23 Uhr“.",
+   "en": "Until 11 p.m."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
   "id": "a1-h0dcf74be4e4",
   "level": "A1",
   "kind": "reading",

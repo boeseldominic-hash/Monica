@@ -1,3 +1,4 @@
+import { AskMonica } from "@/components/chat/AskMonica";
 import Image from "next/image";
 import { Link } from "@/i18n/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -306,6 +307,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                   </details>
                 </Reveal>
               ))}
+              <AskMonica variant="faq" className="mt-3" />
             </div>
           </div>
         </section>
