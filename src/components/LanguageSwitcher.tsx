@@ -14,7 +14,7 @@ export function LanguageSwitcher() {
   const router = useRouter();
 
   return (
-    <div role="group" aria-label={t("language")} className="flex rounded-full border-2 border-ink bg-paper p-0.5 text-xs font-bold">
+    <div role="group" aria-label={t("language")} className="flex rounded-full border-[1.5px] border-ink bg-paper p-[2px] text-[10px] font-bold leading-none">
       {routing.locales.map((l) => (
         <button
           key={l}
@@ -23,7 +23,7 @@ export function LanguageSwitcher() {
           title={NAMES[l]}
           aria-pressed={l === locale}
           onClick={() => router.replace(pathname, { locale: l })}
-          className={`rounded-full px-2.5 py-1 transition-colors ${l === locale ? "bg-ink text-cream" : "hover:bg-sun-soft"}`}
+          className={`rounded-full px-1.5 py-1 transition-colors ${l === locale ? "bg-ink text-cream" : "hover:bg-sun-soft"}`}
         >
           {LABELS[l]}
         </button>
