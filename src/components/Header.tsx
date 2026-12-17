@@ -38,18 +38,20 @@ export function Header() {
           </a>
           <button
             type="button"
-            className="rounded-lg border border-ink/10 bg-paper px-2.5 py-1.5 text-sm font-bold lg:hidden"
+            className="btn btn-light menu-btn !px-3.5 !py-2 text-sm lg:hidden"
             aria-expanded={open}
             data-menu-toggle
             onClick={() => setOpen((o) => !o)}
           >
+            <span className="burger" aria-hidden="true"><i /><i /><i /></span>
             {t("menu")}
           </button>
         </div>
       </div>
       {/* Immer im HTML (auch für die statische Vorschau), nur ein- und ausgeblendet */}
-      <nav data-mobile-menu className={`border-t border-ink/10 bg-paper px-5 py-4 lg:hidden ${open ? "" : "hidden"}`}>
-          <ul className="grid gap-3 font-semibold">
+      <nav data-mobile-menu data-open={open} className="menu-panel lg:hidden" aria-hidden={!open}>
+        <div className="menu-inner">
+          <ul className="grid gap-3 border-t border-ink/10 bg-paper px-5 py-4 font-semibold">
             {SECTIONS.map((s) => (
               <li key={s}>
                 <Link href={{ pathname: "/", hash: s }} onClick={() => setOpen(false)}>
@@ -68,6 +70,7 @@ export function Header() {
               </a>
             </li>
           </ul>
+        </div>
       </nav>
     </header>
   );

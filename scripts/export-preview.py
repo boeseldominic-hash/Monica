@@ -110,8 +110,9 @@ for loc in LOCALES:
         script = ("<script>{const m=%s;document.querySelectorAll('button[lang]').forEach(b=>"
                   "b.addEventListener('click',()=>location.href=m[b.lang]));"
           "const mt=document.querySelector('[data-menu-toggle]'),mm=document.querySelector('[data-mobile-menu]');"
-          "if(mt&&mm){mt.addEventListener('click',()=>{const o=mm.classList.toggle('hidden');mt.setAttribute('aria-expanded',String(!o));});"
-          "mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>mm.classList.add('hidden')));}}</script>") % json.dumps(switch) + DEMO
+          "const so=o=>{mm.dataset.open=String(o);mm.setAttribute('aria-hidden',String(!o));mt.setAttribute('aria-expanded',String(o));};"
+          "if(mt&&mm){mt.addEventListener('click',()=>so(mm.dataset.open!=='true'));"
+          "mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>so(false)));}}</script>") % json.dumps(switch) + DEMO
         html = html.replace("</title>", "</title>" + SEARCH, 1)
         html = html.replace("</head>", FONTS + f"<style>{css}</style></head>", 1)
         if page in LEARN:
