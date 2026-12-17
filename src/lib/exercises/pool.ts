@@ -34,6 +34,9 @@ const MATCH_PAIRS = 5;
 /** Regel-Generator nur für die Niveaus A1–B2, nicht für Module. */
 const templatesOf = (t: Track) => (isLevel(t) ? templatesFor(t) : []);
 
+/** Ist die Übung eine Hörübung? */
+export const isListening = (p: { passage?: string }) => Boolean(p.passage && TEXTS[p.passage]?.listen);
+
 export function poolSize(level: Track) {
   return templatesOf(level).length ? Infinity : ALL.filter((p) => p.level === level && p.kind !== "reading").length;
 }

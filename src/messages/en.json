@@ -406,7 +406,8 @@
     "archive": "Archive",
     "login": "Log in",
     "label": "Platform",
-    "bookings": "My bookings"
+    "bookings": "My bookings",
+    "progress": "Progress"
   },
   "learnModules": {
     "title": "Add-on modules",
@@ -564,6 +565,99 @@
         "unpaid": "Unpaid"
       },
       "preview": "Preview: the data comes from this browser. With the database connected you'll see real bookings here."
+    }
+  },
+  "insights": {
+    "tabs": {
+      "bookings": "Bookings",
+      "insights": "Insights"
+    },
+    "demo": "Preview: this is sample data. Once the database is connected, Monica's real numbers appear here.",
+    "tiles": {
+      "month": "Revenue this month",
+      "lastMonth": "Last month: {usd} USD",
+      "mrr": "Subscriptions per month",
+      "mrrSub": "{n} active platform subscriptions (estimate)",
+      "students": "Students",
+      "new30": "{n} new in 30 days",
+      "learners": "Practising",
+      "learnersSub": "in the last 7 days"
+    },
+    "revenue": {
+      "title": "Revenue from lessons",
+      "note": "Paid single bookings over the last 6 months. Packages and subscriptions are added with Stripe.",
+      "unpaid": "Still open: {usd} USD from past lessons."
+    },
+    "lessons": {
+      "title": "Lessons by type",
+      "note": "Held and confirmed bookings in the last 90 days.",
+      "conversion": "Trial lesson → booked again",
+      "cancelRate": "Cancellations and no-shows"
+    },
+    "weekdays": {
+      "title": "Popular weekdays",
+      "note": "Bookings per weekday (Mexico time), 90 days."
+    },
+    "learning": {
+      "title": "Learning platform",
+      "summary": "{n} answers in 30 days, {pct} correct.",
+      "correct": "correct",
+      "empty": "No exercises solved yet."
+    },
+    "top": {
+      "title": "Most active students",
+      "note": "Points from the last 30 days.",
+      "points": "{points} points · {n} exercises"
+    },
+    "subs": {
+      "title": "Active subscriptions",
+      "portal": "Platform",
+      "goethe": "Goethe",
+      "med": "Medicine",
+      "tech": "Engineering",
+      "jur": "Law",
+      "note": "Estimated with monthly prices (platform 10, Goethe 10, subject modules 5 USD each). Yearly plans count as monthly here."
+    }
+  },
+  "stats": {
+    "title": "My progress",
+    "subtitle": "How much you practise, where you are strong and what Milly recommends next.",
+    "empty": "Your progress will appear here soon. Solve your first round and Milly will show you your stats.",
+    "start": "Keep practising",
+    "grammar": "Go to grammar",
+    "tiles": {
+      "points": "Points",
+      "answered": "Exercises",
+      "accuracy": "Correct",
+      "streak": "Streak",
+      "days": "{n, plural, one {# day} other {# days}}"
+    },
+    "activity": {
+      "title": "Your last 14 days",
+      "note": "Exercises per day. You practised on {n} of the last 30 days."
+    },
+    "levels": {
+      "title": "By level",
+      "note": "Bar = share of correct answers, followed by the number of exercises."
+    },
+    "kinds": {
+      "title": "By exercise type",
+      "choice": "Choice",
+      "gap": "Gap",
+      "order": "Word order",
+      "match": "Matching",
+      "reading": "Reading",
+      "listening": "Listening"
+    },
+    "tip": {
+      "title": "Milly's tip",
+      "good": "Great! You are confident in every exercise type. Try the next level or an extra module.",
+      "choice": "There is room to grow in the choice questions. Read the explanation after each mistake; it contains the rule.",
+      "gap": "Gap sentences are the hardest for you right now. Watch the endings and review the matching grammar topics.",
+      "order": "Word order needs practice. Remember: the verb goes in position 2 in a main clause and at the end in a subordinate clause.",
+      "match": "Matching shows gaps in vocabulary. Write new words down with their article and review them.",
+      "reading": "Reading texts are still tricky. Read the question first, then look for the right part of the text.",
+      "listening": "Listening is still hard. Play the text slowly first, then at normal speed, and listen for key words."
     }
   }
 }

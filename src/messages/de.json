@@ -406,7 +406,8 @@
     "archive": "Archiv",
     "login": "Anmelden",
     "label": "Lernplattform",
-    "bookings": "Meine Termine"
+    "bookings": "Meine Termine",
+    "progress": "Fortschritt"
   },
   "learnModules": {
     "title": "Zusatzmodule",
@@ -564,6 +565,99 @@
         "unpaid": "Noch nicht bezahlt"
       },
       "preview": "Vorschau: Die Daten kommen aus diesem Browser. Mit verbundener Datenbank siehst du hier echte Buchungen."
+    }
+  },
+  "insights": {
+    "tabs": {
+      "bookings": "Termine",
+      "insights": "Insights"
+    },
+    "demo": "Vorschau: Das sind Beispieldaten. Sobald die Datenbank verbunden ist, stehen hier Monicas echte Zahlen.",
+    "tiles": {
+      "month": "Einnahmen diesen Monat",
+      "lastMonth": "Vormonat: {usd} USD",
+      "mrr": "Abos pro Monat",
+      "mrrSub": "{n} aktive Plattform-Abos (geschätzt)",
+      "students": "Schüler",
+      "new30": "{n} neu in 30 Tagen",
+      "learners": "Aktiv beim Üben",
+      "learnersSub": "in den letzten 7 Tagen"
+    },
+    "revenue": {
+      "title": "Einnahmen aus Stunden",
+      "note": "Bezahlte Einzelbuchungen der letzten 6 Monate. Pakete und Abos kommen mit Stripe dazu.",
+      "unpaid": "Noch offen: {usd} USD aus vergangenen Stunden."
+    },
+    "lessons": {
+      "title": "Stunden nach Art",
+      "note": "Gehaltene und bestätigte Termine der letzten 90 Tage.",
+      "conversion": "Probestunde → danach gebucht",
+      "cancelRate": "Absagen und Nichterscheinen"
+    },
+    "weekdays": {
+      "title": "Beliebte Wochentage",
+      "note": "Termine je Wochentag (Zeit in Mexiko), 90 Tage."
+    },
+    "learning": {
+      "title": "Lernplattform",
+      "summary": "{n} Antworten in 30 Tagen, {pct} richtig.",
+      "correct": "richtig",
+      "empty": "Noch keine Übungen gelöst."
+    },
+    "top": {
+      "title": "Fleißigste Schüler",
+      "note": "Punkte der letzten 30 Tage.",
+      "points": "{points} Punkte · {n} Übungen"
+    },
+    "subs": {
+      "title": "Aktive Abos",
+      "portal": "Plattform",
+      "goethe": "Goethe",
+      "med": "Medizin",
+      "tech": "Technik",
+      "jur": "Recht",
+      "note": "Geschätzt mit Monatspreisen (Plattform 10, Goethe 10, Fachmodule je 5 USD). Jahresabos zählen hier wie Monatsabos."
+    }
+  },
+  "stats": {
+    "title": "Mein Fortschritt",
+    "subtitle": "Wie viel du übst, wo du stark bist und was Milly dir als Nächstes empfiehlt.",
+    "empty": "Hier siehst du bald deinen Fortschritt. Löse deine erste Runde, dann zeigt Milly dir deine Statistik.",
+    "start": "Weiter üben",
+    "grammar": "Zur Grammatik",
+    "tiles": {
+      "points": "Punkte",
+      "answered": "Übungen",
+      "accuracy": "Richtig",
+      "streak": "Serie",
+      "days": "{n, plural, one {# Tag} other {# Tage}}"
+    },
+    "activity": {
+      "title": "Deine letzten 14 Tage",
+      "note": "Übungen pro Tag. In den letzten 30 Tagen hast du an {n} Tagen geübt."
+    },
+    "levels": {
+      "title": "Nach Niveau",
+      "note": "Balken = Anteil richtiger Antworten, dahinter die Zahl der Übungen."
+    },
+    "kinds": {
+      "title": "Nach Übungsart",
+      "choice": "Auswahl",
+      "gap": "Lücke",
+      "order": "Satzbau",
+      "match": "Zuordnen",
+      "reading": "Lesen",
+      "listening": "Hören"
+    },
+    "tip": {
+      "title": "Millys Tipp",
+      "good": "Super! Du bist in allen Übungsarten sicher. Probier doch das nächste Niveau oder ein Zusatzmodul.",
+      "choice": "Bei den Auswahlfragen geht noch mehr. Lies die Erklärung nach jeder falschen Antwort, dort steht die Regel.",
+      "gap": "Die Lückensätze sind gerade am schwersten für dich. Achte auf Endungen und schau dir die passenden Grammatikthemen an.",
+      "order": "Der Satzbau braucht noch Übung. Denk an die Verbposition: im Hauptsatz an Stelle 2, im Nebensatz am Ende.",
+      "match": "Beim Zuordnen hapert es noch am Wortschatz. Schreib dir neue Wörter mit Artikel auf und wiederhole sie.",
+      "reading": "Lesetexte sind noch knifflig. Lies zuerst die Frage, dann such die Stelle im Text.",
+      "listening": "Hören ist noch schwer. Hör den Text zuerst langsam, dann normal, und achte auf Schlüsselwörter."
     }
   }
 }

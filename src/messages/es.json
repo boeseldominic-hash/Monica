@@ -406,7 +406,8 @@
     "archive": "Archivo",
     "login": "Entrar",
     "label": "Plataforma",
-    "bookings": "Mis citas"
+    "bookings": "Mis citas",
+    "progress": "Progreso"
   },
   "learnModules": {
     "title": "Módulos adicionales",
@@ -564,6 +565,99 @@
         "unpaid": "Sin pagar"
       },
       "preview": "Vista previa: los datos vienen de este navegador. Con la base de datos conectada verás aquí las reservas reales."
+    }
+  },
+  "insights": {
+    "tabs": {
+      "bookings": "Citas",
+      "insights": "Estadísticas"
+    },
+    "demo": "Vista previa: estos son datos de ejemplo. Cuando la base de datos esté conectada, aquí verás los números reales de Monica.",
+    "tiles": {
+      "month": "Ingresos este mes",
+      "lastMonth": "Mes anterior: {usd} USD",
+      "mrr": "Suscripciones al mes",
+      "mrrSub": "{n} suscripciones activas a la plataforma (estimado)",
+      "students": "Alumnos",
+      "new30": "{n} nuevos en 30 días",
+      "learners": "Practicando",
+      "learnersSub": "en los últimos 7 días"
+    },
+    "revenue": {
+      "title": "Ingresos por clases",
+      "note": "Reservas individuales pagadas de los últimos 6 meses. Paquetes y suscripciones se suman con Stripe.",
+      "unpaid": "Pendiente: {usd} USD de clases pasadas."
+    },
+    "lessons": {
+      "title": "Clases por tipo",
+      "note": "Citas realizadas y confirmadas de los últimos 90 días.",
+      "conversion": "Clase de prueba → reservó después",
+      "cancelRate": "Cancelaciones e inasistencias"
+    },
+    "weekdays": {
+      "title": "Días más populares",
+      "note": "Citas por día de la semana (hora de México), 90 días."
+    },
+    "learning": {
+      "title": "Plataforma de aprendizaje",
+      "summary": "{n} respuestas en 30 días, {pct} correctas.",
+      "correct": "correctas",
+      "empty": "Todavía no hay ejercicios resueltos."
+    },
+    "top": {
+      "title": "Alumnos más constantes",
+      "note": "Puntos de los últimos 30 días.",
+      "points": "{points} puntos · {n} ejercicios"
+    },
+    "subs": {
+      "title": "Suscripciones activas",
+      "portal": "Plataforma",
+      "goethe": "Goethe",
+      "med": "Medicina",
+      "tech": "Técnica",
+      "jur": "Derecho",
+      "note": "Estimado con precios mensuales (plataforma 10, Goethe 10, módulos 5 USD cada uno). Las suscripciones anuales cuentan aquí como mensuales."
+    }
+  },
+  "stats": {
+    "title": "Mi progreso",
+    "subtitle": "Cuánto practicas, dónde eres fuerte y qué te recomienda Milly.",
+    "empty": "Pronto verás aquí tu progreso. Resuelve tu primera ronda y Milly te mostrará tus estadísticas.",
+    "start": "Seguir practicando",
+    "grammar": "Ir a gramática",
+    "tiles": {
+      "points": "Puntos",
+      "answered": "Ejercicios",
+      "accuracy": "Correctas",
+      "streak": "Racha",
+      "days": "{n, plural, one {# día} other {# días}}"
+    },
+    "activity": {
+      "title": "Tus últimos 14 días",
+      "note": "Ejercicios por día. En los últimos 30 días practicaste {n} días."
+    },
+    "levels": {
+      "title": "Por nivel",
+      "note": "Barra = porcentaje de respuestas correctas; después, el número de ejercicios."
+    },
+    "kinds": {
+      "title": "Por tipo de ejercicio",
+      "choice": "Opción",
+      "gap": "Hueco",
+      "order": "Orden",
+      "match": "Relacionar",
+      "reading": "Lectura",
+      "listening": "Audición"
+    },
+    "tip": {
+      "title": "El consejo de Milly",
+      "good": "¡Genial! Te va bien en todos los tipos de ejercicio. Prueba el siguiente nivel o un módulo extra.",
+      "choice": "En las preguntas de opción puedes mejorar. Lee la explicación después de cada error, ahí está la regla.",
+      "gap": "Los huecos son lo más difícil para ti ahora. Fíjate en las terminaciones y repasa los temas de gramática.",
+      "order": "El orden de las palabras necesita práctica. Recuerda: el verbo va en la posición 2 en la oración principal y al final en la subordinada.",
+      "match": "Al relacionar falta vocabulario. Apunta las palabras nuevas con su artículo y repásalas.",
+      "reading": "Las lecturas todavía cuestan. Lee primero la pregunta y luego busca la parte del texto.",
+      "listening": "La audición aún es difícil. Escucha primero despacio, luego normal, y fíjate en las palabras clave."
     }
   }
 }

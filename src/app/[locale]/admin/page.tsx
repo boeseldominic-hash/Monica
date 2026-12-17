@@ -1,5 +1,6 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { AreaShell } from "@/components/AreaShell";
+import { AdminTabs } from "@/components/admin/AdminTabs";
 import { AdminBoard } from "@/components/booking/AdminBoard";
 import { checkAccess } from "@/lib/auth";
 import { loadAdminData } from "@/lib/booking/server";
@@ -16,6 +17,7 @@ export default async function AdminPage({ params }: { params: Promise<{ locale: 
   const data = access === "ok" ? await loadAdminData() : null;
   return (
     <AreaShell title={t("adminTitle")} access={access} allowPreview>
+      <AdminTabs active="bookings" />
       <AdminBoard
         locale={locale}
         preview={access === "preview"}

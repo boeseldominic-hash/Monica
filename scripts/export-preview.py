@@ -16,12 +16,13 @@ MODULE_PAGES = {"lernen/module/medizin": "med", "lernen/module/technik": "tech",
 MODULE_PAGES.update({f"lernen/module/goethe/{l}": f"g-{l}" for l in LEVELS})
 LEARN = ["lernen", "lernen/archiv", "lernen/module", "lernen/module/goethe"] + list(MODULE_PAGES) + [f"lernen/ueben/{l}" for l in LEVELS]
 BOOK = ["buchen", "schueler", "admin"]
-PAGES = ["", "grammatik", "datenschutz", "agb"] + [f"grammatik/{s}" for s in SLUGS] + LEARN + BOOK
+PAGES = ["", "grammatik", "datenschutz", "agb"] + [f"grammatik/{s}" for s in SLUGS] + LEARN + BOOK + ["admin/insights", "lernen/statistik"]
 ALL_MESSAGES = {l: json.loads((pathlib.Path(__file__).parent.parent / f"src/messages/{l}.json").read_text()) for l in LOCALES}
 MESSAGES = {l: m["learn"] for l, m in ALL_MESSAGES.items()}
 LEARN_JS = (pathlib.Path(__file__).parent / "preview-learn.js").read_text()
 GRAMMAR_JS = (pathlib.Path(__file__).parent / "preview-grammar.js").read_text()
 BOOK_JS = (pathlib.Path(__file__).parent / "preview-booking.js").read_text()
+STATS_JS = (pathlib.Path(__file__).parent / "preview-stats.js").read_text()
 # Startwerte der Wochenzeiten (wie DEMO_AVAILABILITY in src/lib/booking/slots.ts)
 AVAIL = {"monica": {"timezone": "America/Mexico_City", "leadHours": 12, "horizonDays": 28, "blocked": [],
                     "rules": [{"weekday": d, "start": a, "end": b} for d in (1, 2, 3, 4) for a, b in (("09:00", "13:00"), ("16:00", "19:00"))] + [{"weekday": 5, "start": "09:00", "end": "13:00"}]},
@@ -110,6 +111,9 @@ for loc in LOCALES:
             data = {"t": ALL_MESSAGES[loc]["booking"], "locale": loc, "page": page, "avail": AVAIL,
                     "links": {"mine": fname(loc, "schueler"), "book": fname(loc, "buchen")}}
             script += "<script>window.BOOK=%s;</script><script>%s</script>" % (json.dumps(data, ensure_ascii=False).replace("</", "<\\/"), BOOK_JS)
+        if page == "lernen/statistik":
+            data = {"t": ALL_MESSAGES[loc]["stats"], "locale": loc, "links": {"learn": fname(loc, "lernen"), "grammar": fname(loc, "grammatik")}}
+            script += "<script>window.STATS=%s;</script><script>%s</script>" % (json.dumps(data, ensure_ascii=False).replace("</", "<\\/"), STATS_JS)
         if page.startswith("grammatik"):
             script += "<script>%s</script>" % GRAMMAR_JS
         html = html.replace("</body>", script + "</body>", 1)
