@@ -85,6 +85,9 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             </Reveal>
             <Reveal delay={0.15} className="relative mx-auto w-full max-w-md">
               <MonicaPhoto label={t("hero.photo")} src="/monica.webp" />
+              <span className="float-word -left-7 top-20 z-10 bg-sky text-white" style={{ ["--r" as string]: "-8deg" }} aria-hidden>Hallo</span>
+              <span className="float-word -top-4 right-12 z-10 bg-sun text-ink" style={{ ["--r" as string]: "6deg", animationDelay: "1s" }} aria-hidden>Danke!</span>
+              <span className="float-word -right-7 bottom-28 z-10 bg-mint text-white" style={{ ["--r" as string]: "-5deg", animationDelay: "2s" }} aria-hidden>Brezel</span>
               <div className="absolute -bottom-12 -left-10 sm:-left-20">
                 <PixelSchnauzer size={190} bubbles={bubbles} label={t("dog.name")} />
               </div>
@@ -127,6 +130,8 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               <Reveal>
                 <div className="tile tile-teal flex h-full flex-col p-7">
                   <span className="pill-glass self-start">{t("hero.cta")}</span>
+                  <span className="float-word right-8 top-7 hidden bg-paper text-teal-deep sm:block" style={{ ["--r" as string]: "6deg" }} aria-hidden>Montag · lunes</span>
+                  <span className="float-word left-8 bottom-10 hidden bg-sun text-ink sm:block" style={{ ["--r" as string]: "-7deg", animationDelay: "1.4s" }} aria-hidden>Pünktlich!</span>
                   <CalendarPlan className="mt-4 max-w-md self-center" />
                 </div>
               </Reveal>
@@ -146,7 +151,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         </section>
 
         {/* NIVEAUS */}
-        <section id="levels" className="scroll-mt-20 bg-paper">
+        <section id="levels" className="scroll-mt-20 bg-paper dotted-bg">
           <div className="mx-auto max-w-6xl px-5 py-24">
             <Reveal>
               <SectionHead kicker={t("levels.kicker")} title={t("levels.title")} subtitle={t("levels.subtitle")} />
@@ -189,6 +194,8 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                   <Link href="/lernen" className="btn btn-primary mt-7 self-start">
                     {t("portal.open")} →
                   </Link>
+                  <span className="float-word left-10 bottom-28 hidden bg-paper text-peri-deep lg:block" style={{ ["--r" as string]: "-6deg" }} aria-hidden>Wunderbar!</span>
+                  <span className="float-word left-24 bottom-12 hidden bg-sun text-ink lg:block" style={{ ["--r" as string]: "5deg", animationDelay: "1.2s" }} aria-hidden>+10 Punkte</span>
                   <LaptopLearner className="mt-6 max-w-sm self-end" />
                 </div>
               </Reveal>
@@ -220,7 +227,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         </section>
 
         {/* ZUSATZMODULE */}
-        <section id="modules" className="scroll-mt-20 bg-paper">
+        <section id="modules" className="scroll-mt-20 bg-paper dotted-bg">
           <div className="mx-auto max-w-6xl px-5 py-24">
             <Reveal>
               <SectionHead kicker={t("modules.kicker")} title={t("modules.title")} subtitle={t("modules.subtitle")} />
@@ -293,7 +300,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         </section>
 
         {/* FAQ */}
-        <section id="faq" className="scroll-mt-20 bg-paper">
+        <section id="faq" className="scroll-mt-20 bg-paper dotted-bg">
           <div className="mx-auto grid max-w-6xl gap-12 px-5 py-24 md:grid-cols-[0.8fr_1.2fr]">
             <Reveal>
               <SectionHead kicker={t("faq.kicker")} title={t("faq.title")} />
@@ -327,6 +334,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                 </a>
               </div>
               <VideoCall className="max-w-md justify-self-end" />
+              <span className="float-word bottom-8 left-[46%] hidden bg-paper text-salmon-deep md:block" style={{ ["--r" as string]: "-6deg" }} aria-hidden>Gemütlichkeit</span>
             </div>
           </Reveal>
         </section>
@@ -388,7 +396,7 @@ const CHIPS = [
 
 function FloatingChips() {
   return (
-    <div className="pointer-events-none absolute inset-0 hidden min-[1400px]:block" aria-hidden>
+    <div className="pointer-events-none absolute inset-0 hidden min-[1360px]:block" aria-hidden>
       {CHIPS.map((c) => (
         <span
           key={c.w}

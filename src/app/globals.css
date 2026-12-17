@@ -79,7 +79,9 @@
 html { scroll-behavior: smooth; }
 body {
   overflow-x: clip;
-  background: var(--color-cream);
+  background-color: var(--color-cream);
+  background-image: radial-gradient(color-mix(in srgb, var(--color-ink) 9%, transparent) 1.1px, transparent 1.1px);
+  background-size: 22px 22px;
   color: var(--color-ink);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
@@ -87,7 +89,10 @@ body {
 ::selection { background: var(--color-sun); color: var(--color-ink); }
 
 @layer components {
-.dotted-bg { background-image: none; }
+.dotted-bg {
+  background-image: radial-gradient(color-mix(in srgb, var(--color-ink) 12%, transparent) 1.2px, transparent 1.2px);
+  background-size: 22px 22px;
+}
 
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; white-space: nowrap;
@@ -110,7 +115,22 @@ body {
   box-shadow: var(--shadow-pop);
 }
 /* farbige Memphis-Karten mit weißer Schrift */
-.tile { border-radius: 1.6rem; color: #fff; position: relative; overflow: hidden; }
+.tile { border-radius: 1.6rem; color: #fff; position: relative; overflow: hidden; isolation: isolate; }
+.tile::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background-image: radial-gradient(rgb(255 255 255 / 0.22) 1.3px, transparent 1.3px);
+  background-size: 18px 18px;
+}
+.tile::after {
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+  width: 16rem; height: 16rem; right: -5rem; top: -6rem; border-radius: 999px;
+  background: rgb(255 255 255 / 0.12);
+}
+.float-word {
+  position: absolute; pointer-events: none; white-space: nowrap;
+  border-radius: 999px; padding: .3rem .85rem; font-weight: 700; font-size: .85rem;
+  animation: float 6s ease-in-out infinite;
+}
 .tile-salmon { background: var(--color-coral); }
 .tile-teal { background: var(--color-mint); }
 .tile-peri { background: var(--color-sky); }
