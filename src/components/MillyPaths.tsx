@@ -1,5 +1,5 @@
 /** Milly als SVG (viewBox 0 0 224 180), Posen und Accessoires, ohne Client-Code. */
-export type DogMood = "idle" | "happy" | "sleep";
+export type DogMood = "idle" | "happy" | "sleep" | "sad";
 export type DogPose = "stand" | "sit" | "lie" | "beg";
 export type DogProp = "none" | "glasses" | "cap" | "headphones";
 
@@ -32,6 +32,12 @@ function Head({ mood, prop, dx = 0, dy = 0, lying = false, still = false, bigCap
           </g>
         )}
         <circle cx="170" cy="52" r="5" fill="#ff8fab" opacity=".55" />
+        {!lying && (
+          <g className="milly-sadface">
+            <path d="M174 31 C179 33 184 32 190 27" stroke={INK} strokeWidth="2.6" fill="none" strokeLinecap="round" />
+            <path className="milly-tear" d="M184 47 C181 52 181 56 184 57 C187 56 187 52 184 47 Z" fill="#6fc3ff" />
+          </g>
+        )}
         {prop === "glasses" && (
           <g>
             <circle cx="182" cy="40" r="8.5" fill="none" stroke={INK} strokeWidth="2.5" />

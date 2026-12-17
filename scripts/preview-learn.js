@@ -130,7 +130,7 @@
     root.innerHTML = `${note}<div class="grid gap-8 md:grid-cols-[1fr_180px] md:items-start"><div>
       <div class="mb-4 flex items-center justify-between gap-4"><p class="text-sm font-bold text-ink-soft">${t("progress", { n: i + 1, total: items.length })}</p><div class="flex gap-1.5">${dots}</div></div>
       <div class="card bg-paper p-6 sm:p-8"><div class="flex flex-wrap items-center gap-2"><span class="rounded-full border border-ink/10 bg-sky-soft px-3 py-0.5 text-xs font-bold">${esc(ex.topic)}</span><p class="text-sm font-bold text-ink-soft">${esc(ex.instruction)}</p></div>${body}</div>${fb}</div>
-      <div class="hidden justify-center md:flex"><div class="w-[170px] ${r?.correct ? "dog-happy" : ""}">${dogSvg}</div></div></div>`;
+      <div class="hidden justify-center md:flex"><div class="w-[170px] ${r ? (r.correct ? "dog-happy" : "dog-sad") : ""}">${dogSvg}</div></div></div>`;
 
     const lb = root.querySelector("[data-listen]");
     if (lb && "speechSynthesis" in window) {

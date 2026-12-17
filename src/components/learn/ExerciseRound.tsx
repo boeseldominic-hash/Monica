@@ -176,7 +176,7 @@ export function ExerciseRound({ level }: { level: Track }) {
             )}
           </div>
           <div className="hidden justify-center md:flex">
-            <PixelSchnauzer size={170} pose="sit" mood={lastCorrect ? "happy" : "idle"} />
+            <PixelSchnauzer size={170} pose="sit" mood={lastCorrect === null ? "idle" : lastCorrect ? "happy" : "sad"} />
           </div>
         </div>
       )}

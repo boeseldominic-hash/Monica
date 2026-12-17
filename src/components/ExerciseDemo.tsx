@@ -78,7 +78,7 @@ export function ExerciseDemo({ demos, tryLabel }: { demos: Demo[]; tryLabel: str
         </motion.div>
       </AnimatePresence>
       <div className="mt-6 flex min-h-24 items-end gap-4">
-        <PixelSchnauzer size={110} mood={picked !== null && isRight ? "happy" : "idle"} />
+        <PixelSchnauzer size={110} mood={picked === null ? "idle" : isRight ? "happy" : "sad"} />
         <p data-feedback hidden className="mb-4 rounded-2xl border border-ink/10 px-4 py-2 text-sm font-semibold" />
         <AnimatePresence mode="wait">
           {picked !== null && (

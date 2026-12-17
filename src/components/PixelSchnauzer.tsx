@@ -11,7 +11,7 @@ export type { DogMood, DogPose, DogProp };
 
 export function MillyArt({ mood = "idle", pose = "stand", prop = "none" }: { mood?: DogMood; pose?: DogPose; prop?: DogProp }) {
   return (
-    <svg viewBox="0 0 224 180" className={`block h-auto w-full ${mood === "happy" ? "dog-happy" : ""}`} aria-hidden>
+    <svg viewBox="0 0 224 180" className={`block h-auto w-full ${mood === "happy" ? "dog-happy" : mood === "sad" ? "dog-sad" : ""}`} aria-hidden>
       <MillyPaths mood={mood} pose={pose} prop={prop} />
     </svg>
   );
