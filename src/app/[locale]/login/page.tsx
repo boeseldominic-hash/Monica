@@ -3,7 +3,6 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { PixelSchnauzer } from "@/components/PixelSchnauzer";
 import { LoginForm } from "@/components/LoginForm";
-import { bookingUrl } from "@/config/site";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
 
 export default async function LoginPage({ params }: { params: Promise<{ locale: string }> }) {
@@ -12,7 +11,7 @@ export default async function LoginPage({ params }: { params: Promise<{ locale: 
   const t = await getTranslations("auth");
   return (
     <>
-      <Header bookingUrl={bookingUrl} />
+      <Header />
       <main className="dotted-bg">
         <div className="mx-auto max-w-md px-5 py-20">
           <div className="flex justify-center">

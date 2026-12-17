@@ -1,15 +1,18 @@
 "use client";
 
+import { bookHref } from "@/config/site";
+
 import { useState } from "react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { Logo } from "./Logo";
 
 const SECTIONS = ["about", "levels", "pricing", "faq"] as const;
 
-export function Header({ bookingUrl }: { bookingUrl: string }) {
+export function Header() {
   const t = useTranslations("nav");
+  const bookingUrl = bookHref(useLocale());
   const [open, setOpen] = useState(false);
 
   return (

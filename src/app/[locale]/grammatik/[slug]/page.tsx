@@ -8,7 +8,6 @@ import { PixelSchnauzer } from "@/components/PixelSchnauzer";
 import { Marked, LEGEND, legendClass } from "@/components/Marked";
 import { Link } from "@/i18n/navigation";
 import { GrammarQuiz } from "@/components/grammar/GrammarQuiz";
-import { bookingUrl } from "@/config/site";
 import { routing } from "@/i18n/routing";
 import { getTopic, grammarTopics, type L } from "@/content/grammar";
 
@@ -37,7 +36,7 @@ export default async function GrammarTopicPage({ params }: { params: Promise<{ l
 
   return (
     <>
-      <Header bookingUrl={bookingUrl} />
+      <Header />
       <LearnNav />
       <main className="dotted-bg">
         <article className="mx-auto max-w-4xl px-5 py-14">

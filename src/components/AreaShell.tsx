@@ -5,7 +5,6 @@ import { Footer } from "./Footer";
 import { LearnNav } from "./LearnNav";
 import { PixelSchnauzer } from "./PixelSchnauzer";
 import { Link } from "@/i18n/navigation";
-import { bookingUrl } from "@/config/site";
 import type { Access } from "@/lib/auth";
 
 /** Rahmen für Konto-Bereiche; zeigt Hinweise statt Inhalt, wenn der Zugang fehlt. */
@@ -36,7 +35,7 @@ export async function AreaShell({
 
   return (
     <>
-      <Header bookingUrl={bookingUrl} />
+      <Header />
       {learnNav && <LearnNav />}
       <main className="dotted-bg min-h-[70vh]">
         <div className="mx-auto max-w-5xl px-5 py-16">

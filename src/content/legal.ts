@@ -36,7 +36,7 @@ export const privacy: Record<Loc, LegalDoc> = {
       {
         h: "Transferencias y proveedores",
         p: [
-          "Para dar el servicio usamos proveedores que tratan datos por nuestra cuenta: Stripe (pagos), Supabase (cuentas y base de datos), Vercel (alojamiento web), Cal.com y Google (calendario y videollamadas) y Anthropic (generación y corrección de ejercicios; solo recibe tus respuestas, no tu nombre ni tu correo). Algunos de estos proveedores están fuera de México.",
+          "Para dar el servicio usamos proveedores que tratan datos por nuestra cuenta: Stripe (pagos), Supabase (cuentas y base de datos), Vercel (alojamiento web), Google (videollamadas) y Anthropic (generación y corrección de ejercicios; solo recibe tus respuestas, no tu nombre ni tu correo). Algunos de estos proveedores están fuera de México.",
           "No vendemos tus datos ni los compartimos con terceros para fines publicitarios.",
         ],
       },
@@ -83,7 +83,7 @@ export const privacy: Record<Loc, LegalDoc> = {
       {
         h: "Weitergabe und Dienstleister",
         p: [
-          "Für den Betrieb nutzen wir Dienstleister, die Daten in unserem Auftrag verarbeiten: Stripe (Zahlungen), Supabase (Konten und Datenbank), Vercel (Hosting), Cal.com und Google (Kalender und Videocalls) sowie Anthropic (Erstellen und Korrigieren von Übungen; erhält nur deine Antworten, nicht deinen Namen oder deine E-Mail). Einige davon sitzen außerhalb Mexikos.",
+          "Für den Betrieb nutzen wir Dienstleister, die Daten in unserem Auftrag verarbeiten: Stripe (Zahlungen), Supabase (Konten und Datenbank), Vercel (Hosting), Google (Videocalls) sowie Anthropic (Erstellen und Korrigieren von Übungen; erhält nur deine Antworten, nicht deinen Namen oder deine E-Mail). Einige davon sitzen außerhalb Mexikos.",
           "Wir verkaufen deine Daten nicht und geben sie nicht für Werbung an Dritte weiter.",
         ],
       },
@@ -124,7 +124,7 @@ export const privacy: Record<Loc, LegalDoc> = {
       {
         h: "Transfers and providers",
         p: [
-          "To run the service we use providers that process data on our behalf: Stripe (payments), Supabase (accounts and database), Vercel (hosting), Cal.com and Google (calendar and video calls) and Anthropic (creating and correcting exercises; it only receives your answers, not your name or email). Some of them are located outside Mexico.",
+          "To run the service we use providers that process data on our behalf: Stripe (payments), Supabase (accounts and database), Vercel (hosting), Google (video calls) and Anthropic (creating and correcting exercises; it only receives your answers, not your name or email). Some of them are located outside Mexico.",
           "We do not sell your data or share it with third parties for advertising.",
         ],
       },

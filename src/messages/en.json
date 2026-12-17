@@ -405,7 +405,8 @@
     "modules": "Modules",
     "archive": "Archive",
     "login": "Log in",
-    "label": "Platform"
+    "label": "Platform",
+    "bookings": "My bookings"
   },
   "learnModules": {
     "title": "Add-on modules",
@@ -444,5 +445,125 @@
     "phrases": "Useful phrases",
     "listening": "Listening practice coming soon.",
     "own": "Our own exam-style tasks, not original Goethe-Institut tasks."
+  },
+  "booking": {
+    "title": "Book a lesson",
+    "subtitle": "Choose the type of lesson, a day and a time. Monica confirms your booking and sends you the Google Meet link.",
+    "step1": "1. What would you like to book?",
+    "step2": "2. Choose a day",
+    "step3": "3. Choose a time",
+    "step4": "4. Send request",
+    "kinds": {
+      "trial": {
+        "name": "Trial lesson with Monica",
+        "desc": "30 minutes to get to know each other: level, goals and a first plan."
+      },
+      "lesson": {
+        "name": "Lesson with Monica",
+        "desc": "60-minute lesson, A1 to B1, in German or Spanish."
+      },
+      "native": {
+        "name": "Speaking practice with Dominic",
+        "desc": "60 minutes of conversation with a native speaker, all levels."
+      }
+    },
+    "meta": "{minutes} min · {price} USD",
+    "timezone": "Times in your time zone: {tz}",
+    "teacherTime": "In Mexico: {time}",
+    "loading": "Loading free times …",
+    "noSlots": "Nothing is free in the coming weeks right now. Please check back soon.",
+    "noSlotsDay": "Nothing is free on this day.",
+    "note": "Message for Monica (optional)",
+    "notePlaceholder": "For example: I'm A2 and want to prepare for a job interview.",
+    "summary": "{kind} on {date} at {time}",
+    "submit": "Send request",
+    "sending": "Sending …",
+    "pay": "Payment happens on the site. Until online payment is active, Monica confirms your booking and emails you the payment details.",
+    "credit": "You have {n} hours of credit. This lesson will be deducted from it.",
+    "doneTitle": "Request sent!",
+    "doneText": "You'll find the booking in your area now. Once Monica confirms it, the Google Meet link appears there too.",
+    "toMine": "Go to my bookings",
+    "another": "Book another lesson",
+    "previewNote": "Preview: without a database your request is only saved in this browser.",
+    "loginFirst": "Please log in first. All you need is your email address.",
+    "errors": {
+      "login_required": "Please log in first.",
+      "too_soon": "This time is too soon. Please choose a later one.",
+      "too_far": "This time is too far in the future.",
+      "trial_used": "You've already had a trial lesson. Feel free to book a regular lesson.",
+      "unavailable": "Nobody is available at that time.",
+      "taken": "This time was just taken. Please choose another.",
+      "failed": "That didn't work. Please try again."
+    },
+    "mine": {
+      "title": "My bookings",
+      "upcoming": "Upcoming",
+      "past": "Past",
+      "none": "You don't have any bookings yet.",
+      "book": "Book a lesson",
+      "credits": "Lesson credit",
+      "creditsText": "{n} hours",
+      "creditsHint": "Packages (5 or 10 hours) are valid for 6 or 12 months.",
+      "meet": "Open Google Meet",
+      "cancel": "Cancel",
+      "cancelAsk": "Really cancel?",
+      "cancelYes": "Yes, cancel",
+      "cancelNo": "No",
+      "cancelled": "Booking cancelled.",
+      "tooLate": "You can cancel up to 24 hours before. After that, please message Monica directly.",
+      "paid": "paid",
+      "unpaid": "unpaid",
+      "withCredit": "from credit"
+    },
+    "status": {
+      "requested": "Requested",
+      "confirmed": "Confirmed",
+      "declined": "Declined",
+      "cancelled": "Cancelled",
+      "done": "Took place",
+      "no_show": "No-show"
+    },
+    "admin": {
+      "requests": "New requests",
+      "noRequests": "No open requests.",
+      "upcoming": "Upcoming",
+      "noUpcoming": "No confirmed bookings.",
+      "past": "Recent bookings",
+      "confirm": "Confirm",
+      "decline": "Decline",
+      "cancel": "Cancel",
+      "done": "Took place",
+      "noShow": "No-show",
+      "markPaid": "Mark as paid",
+      "student": "Student",
+      "note": "Message",
+      "availability": "My hours",
+      "availabilityText": "These hours can be booked every week (time zone {tz}). Blocked days can't be booked.",
+      "teacherMonica": "Monica",
+      "teacherDominic": "Dominic (speaking practice)",
+      "addTime": "+ Time",
+      "remove": "Remove",
+      "blocked": "Blocked days",
+      "addDay": "Block day",
+      "meetLink": "Fixed Google Meet link",
+      "meetHint": "Students only see it once you confirm the booking.",
+      "save": "Save",
+      "saved": "Saved.",
+      "saveError": "Saving failed.",
+      "credits": "Add lesson credit",
+      "creditsText": "For example, when someone paid for a package by bank transfer.",
+      "hours": "Hours",
+      "months": "Valid (months)",
+      "grant": "Add",
+      "granted": "Added.",
+      "chooseStudent": "Choose student",
+      "stats": {
+        "open": "Open requests",
+        "week": "Bookings this week",
+        "month": "Revenue this month",
+        "unpaid": "Unpaid"
+      },
+      "preview": "Preview: the data comes from this browser. With the database connected you'll see real bookings here."
+    }
   }
 }

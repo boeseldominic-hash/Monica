@@ -1,0 +1,227 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import { useTranslations } from "next-intl";
+import type { Availability, Rule, Teacher } from "@/lib/booking/slots";
+import { fmtDay, fmtTime, loadPreview, updatePreview, type UiBooking } from "./store";
+
+type Student = { id: string; full_name: string | null; email: string | null };
+type Action = "confirm" | "decline" | "cancel" | "done" | "no_show" | "paid";
+const NEXT_STATUS: Record<Exclude<Action, "paid">, UiBooking["status"]> = { confirm: "confirmed", decline: "declined", cancel: "cancelled", done: "done", no_show: "no_show" };
+
+export function AdminBoard({
+  locale,
+  preview,
+  initial,
+  availability,
+  meet,
+  students,
+}: {
+  locale: string;
+  preview: boolean;
+  initial: UiBooking[];
+  availability: Record<Teacher, Availability>;
+  meet: Record<string, string | null>;
+  students: Student[];
+}) {
+  const t = useTranslations("booking");
+  const [list, setList] = useState<UiBooking[]>(initial);
+  useEffect(() => {
+    if (preview) setList(loadPreview());
+  }, [preview]);
+
+  async function act(b: UiBooking, action: Action) {
+    const patch: Partial<UiBooking> = action === "paid" ? { paid: true } : { status: NEXT_STATUS[action] };
+    if (preview) updatePreview(b.id, patch);
+    else {
+      const res = await fetch("/api/admin/buchung", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ id: b.id, action }) });
+      if (!res.ok) return;
+    }
+    setList((l) => l.map((x) => (x.id === b.id ? { ...x, ...patch } : x)));
+  }
+
+  const now = Date.now();
+  const requests = list.filter((b) => b.status === "requested" && Date.parse(b.startsAt) > now).sort((a, b) => a.startsAt.localeCompare(b.startsAt));
+  const upcoming = list.filter((b) => b.status === "confirmed" && Date.parse(b.startsAt) + b.minutes * 60000 > now).sort((a, b) => a.startsAt.localeCompare(b.startsAt));
+  const past = list.filter((b) => !requests.includes(b) && !upcoming.includes(b)).sort((a, b) => b.startsAt.localeCompare(a.startsAt)).slice(0, 20);
+
+  // Kennzahlen
+  const weekEnd = now + 7 * 86400_000;
+  const month = new Date().toISOString().slice(0, 7);
+  const counted = (b: UiBooking) => (b.status === "confirmed" || b.status === "done" || b.status === "no_show") && !b.paidWithCredit;
+  const stats = [
+    { label: t("admin.stats.open"), value: String(requests.length) },
+    { label: t("admin.stats.week"), value: String(upcoming.filter((b) => Date.parse(b.startsAt) < weekEnd).length) },
+    { label: t("admin.stats.month"), value: `${list.filter((b) => counted(b) && b.paid && b.startsAt.startsWith(month)).reduce((s, b) => s + b.price, 0)} USD` },
+    { label: t("admin.stats.unpaid"), value: `${list.filter((b) => counted(b) && !b.paid).reduce((s, b) => s + b.price, 0)} USD` },
+  ];
+
+  const row = (b: UiBooking, actions: Action[]) => (
+    <li key={b.id} className="card flex flex-col gap-3 bg-paper p-5 lg:flex-row lg:items-center" data-admin-row={b.status}>
+      <div className="flex-1">
+        <p className="font-display text-lg font-bold">
+          {fmtDay(b.startsAt, locale)} · {fmtTime(b.startsAt, locale)}
+        </p>
+        <p className="text-sm">
+          {t(`kinds.${b.kind}.name`)} · {b.minutes} min · {b.price} USD ·{" "}
+          <span className="font-bold">{b.paidWithCredit ? t("mine.withCredit") : b.paid ? t("mine.paid") : t("mine.unpaid")}</span> · {t(`status.${b.status}`)}
+        </p>
+        {(b.studentName || b.studentEmail) && (
+          <p className="text-sm text-ink-soft">
+            {t("admin.student")}: {b.studentName ?? ""} {b.studentEmail ? `<${b.studentEmail}>` : ""}
+          </p>
+        )}
+        {b.note && <p className="mt-1 rounded-lg bg-cream p-2 text-sm">„{b.note}“</p>}
+      </div>
+      <div className="flex flex-wrap gap-2">
+        {actions.map((a) =>
+          a === "paid" && (b.paid || b.paidWithCredit) ? null : (
+            <button key={a} type="button" data-action={a} onClick={() => act(b, a)} className={`btn !py-1.5 text-sm ${a === "confirm" ? "btn-primary" : "btn-light"}`}>
+              {t(`admin.${a === "paid" ? "markPaid" : a === "no_show" ? "noShow" : a}`)}
+            </button>
+          ),
+        )}
+      </div>
+    </li>
+  );
+
+  return (
+    <div className="grid gap-10">
+      {preview && <p className="rounded-2xl border-2 border-dashed border-ink/40 bg-paper p-3 text-sm text-ink-soft">{t("admin.preview")}</p>}
+      <div className="grid gap-10" data-admin-list>
+      <div className="grid grid-cols-2 gap-4 md:grid-cols-4" data-stats>
+        {stats.map((s, i) => (
+          <div key={s.label} className={`card p-5 ${["bg-sun-soft", "bg-mint-soft", "bg-sky-soft", "bg-coral-soft"][i]}`}>
+            <p className="text-xs font-bold uppercase tracking-widest text-ink-soft">{s.label}</p>
+            <p className="mt-1 font-display text-3xl font-bold">{s.value}</p>
+          </div>
+        ))}
+      </div>
+
+      <section>
+        <h2 className="font-display text-2xl font-bold">{t("admin.requests")}</h2>
+        {requests.length ? <ul className="mt-4 grid gap-3">{requests.map((b) => row(b, ["confirm", "decline"]))}</ul> : <p className="mt-3 text-ink-soft">{t("admin.noRequests")}</p>}
+      </section>
+      <section>
+        <h2 className="font-display text-2xl font-bold">{t("admin.upcoming")}</h2>
+        {upcoming.length ? <ul className="mt-4 grid gap-3">{upcoming.map((b) => row(b, ["paid", "cancel", "done", "no_show"]))}</ul> : <p className="mt-3 text-ink-soft">{t("admin.noUpcoming")}</p>}
+      </section>
+      {past.length > 0 && (
+        <section>
+          <h2 className="font-display text-2xl font-bold">{t("admin.past")}</h2>
+          <ul className="mt-4 grid gap-3">{past.map((b) => row(b, b.status === "done" || b.status === "no_show" ? ["paid"] : []))}</ul>
+        </section>
+      )}
+      </div>
+
+      <section className="grid gap-6 lg:grid-cols-2">
+        {(["monica", "dominic"] as Teacher[]).map((teacher) => (
+          <HoursEditor key={teacher} teacher={teacher} locale={locale} preview={preview} initial={availability[teacher]} meet={meet[teacher] ?? ""} />
+        ))}
+      </section>
+
+      {!preview && students.length > 0 && <CreditForm students={students} />}
+    </div>
+  );
+}
+
+function HoursEditor({ teacher, locale, preview, initial, meet }: { teacher: Teacher; locale: string; preview: boolean; initial: Availability; meet: string }) {
+  const t = useTranslations("booking");
+  const [rules, setRules] = useState<Rule[]>(initial.rules);
+  const [blocked, setBlocked] = useState<string[]>(initial.blocked);
+  const [link, setLink] = useState(meet);
+  const [newDay, setNewDay] = useState("");
+  const [msg, setMsg] = useState<string | null>(null);
+  // Montag zuerst
+  const order = [1, 2, 3, 4, 5, 6, 0];
+  const dayName = (d: number) => new Intl.DateTimeFormat(locale, { weekday: "long", timeZone: "UTC" }).format(new Date(Date.UTC(2024, 0, 7 + d)));
+  const setRule = (i: number, patch: Partial<Rule>) => setRules((r) => r.map((x, k) => (k === i ? { ...x, ...patch } : x)));
+
+  async function save() {
+    if (preview) return setMsg(t("admin.saved"));
+    const res = await fetch("/api/admin/zeiten", { method: "PUT", headers: { "content-type": "application/json" }, body: JSON.stringify({ teacher, rules, blocked, meetLink: link }) });
+    setMsg(res.ok ? t("admin.saved") : t("admin.saveError"));
+  }
+
+  return (
+    <div className="card bg-paper p-6" data-hours={teacher}>
+      <h2 className="font-display text-2xl font-bold">
+        {t("admin.availability")}: {t(teacher === "monica" ? "admin.teacherMonica" : "admin.teacherDominic")}
+      </h2>
+      <p className="mt-1 text-sm text-ink-soft">{t("admin.availabilityText", { tz: initial.timezone.replace(/_/g, " ") })}</p>
+      <ul className="mt-4 grid gap-2">
+        {order.map((d) => (
+          <li key={d} className="flex flex-wrap items-center gap-2 border-b border-ink/10 pb-2">
+            <span className="w-28 font-semibold capitalize">{dayName(d)}</span>
+            {rules.map((r, i) =>
+              r.weekday !== d ? null : (
+                <span key={i} className="flex items-center gap-1 rounded-xl border-2 border-ink bg-cream px-2 py-1 text-sm">
+                  <input type="time" step={1800} value={r.start} onChange={(e) => setRule(i, { start: e.target.value })} className="bg-transparent" aria-label="start" />–
+                  <input type="time" step={1800} value={r.end} onChange={(e) => setRule(i, { end: e.target.value })} className="bg-transparent" aria-label="end" />
+                  <button type="button" onClick={() => setRules((x) => x.filter((_, k) => k !== i))} aria-label={t("admin.remove")} className="px-1 font-bold text-coral">×</button>
+                </span>
+              ),
+            )}
+            <button type="button" onClick={() => setRules((x) => [...x, { weekday: d, start: "09:00", end: "12:00" }])} className="text-sm font-semibold underline">
+              {t("admin.addTime")}
+            </button>
+          </li>
+        ))}
+      </ul>
+      <h3 className="mt-5 font-display text-lg font-bold">{t("admin.blocked")}</h3>
+      <div className="mt-2 flex flex-wrap gap-2">
+        {blocked.map((d) => (
+          <span key={d} className="rounded-full border-2 border-ink bg-coral-soft px-3 py-0.5 text-sm">
+            {d} <button type="button" onClick={() => setBlocked((b) => b.filter((x) => x !== d))} className="font-bold" aria-label={t("admin.remove")}>×</button>
+          </span>
+        ))}
+      </div>
+      <div className="mt-2 flex gap-2">
+        <input type="date" value={newDay} onChange={(e) => setNewDay(e.target.value)} className="rounded-xl border-2 border-ink bg-cream px-2 py-1" />
+        <button type="button" className="btn btn-light !py-1 text-sm" onClick={() => { if (newDay && !blocked.includes(newDay)) setBlocked((b) => [...b, newDay].sort()); setNewDay(""); }}>
+          {t("admin.addDay")}
+        </button>
+      </div>
+      <label className="mt-5 grid gap-1 text-sm font-bold">
+        {t("admin.meetLink")}
+        <input value={link} onChange={(e) => setLink(e.target.value)} placeholder="https://meet.google.com/abc-defg-hij" className="rounded-xl border-2 border-ink bg-cream px-3 py-2 font-normal" />
+        <span className="font-normal text-ink-soft">{t("admin.meetHint")}</span>
+      </label>
+      <div className="mt-5 flex items-center gap-3">
+        <button type="button" className="btn btn-primary" onClick={save} data-save>{t("admin.save")}</button>
+        {msg && <span className="font-semibold" role="status">{msg}</span>}
+      </div>
+    </div>
+  );
+}
+
+function CreditForm({ students }: { students: Student[] }) {
+  const t = useTranslations("booking");
+  const [student, setStudent] = useState("");
+  const [hours, setHours] = useState(5);
+  const [months, setMonths] = useState(6);
+  const [msg, setMsg] = useState<string | null>(null);
+  async function grant() {
+    if (!student) return;
+    const res = await fetch("/api/admin/guthaben", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ studentId: student, hours, months }) });
+    setMsg(res.ok ? t("admin.granted") : t("admin.saveError"));
+  }
+  return (
+    <section className="card bg-sun-soft p-6">
+      <h2 className="font-display text-2xl font-bold">{t("admin.credits")}</h2>
+      <p className="mt-1 text-sm text-ink-soft">{t("admin.creditsText")}</p>
+      <div className="mt-4 flex flex-wrap items-end gap-3">
+        <select value={student} onChange={(e) => setStudent(e.target.value)} className="rounded-xl border-2 border-ink bg-paper px-3 py-2">
+          <option value="">{t("admin.chooseStudent")}</option>
+          {students.map((s) => (
+            <option key={s.id} value={s.id}>{s.full_name || s.email}</option>
+          ))}
+        </select>
+        <label className="grid text-sm font-bold">{t("admin.hours")}<input type="number" min={-50} max={50} value={hours} onChange={(e) => setHours(Number(e.target.value))} className="w-24 rounded-xl border-2 border-ink bg-paper px-3 py-2" /></label>
+        <label className="grid text-sm font-bold">{t("admin.months")}<input type="number" min={1} max={24} value={months} onChange={(e) => setMonths(Number(e.target.value))} className="w-24 rounded-xl border-2 border-ink bg-paper px-3 py-2" /></label>
+        <button type="button" className="btn btn-primary" onClick={grant}>{t("admin.grant")}</button>
+        {msg && <span className="font-semibold">{msg}</span>}
+      </div>
+    </section>
+  );
+}

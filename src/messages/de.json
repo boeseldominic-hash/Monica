@@ -405,7 +405,8 @@
     "modules": "Module",
     "archive": "Archiv",
     "login": "Anmelden",
-    "label": "Lernplattform"
+    "label": "Lernplattform",
+    "bookings": "Meine Termine"
   },
   "learnModules": {
     "title": "Zusatzmodule",
@@ -444,5 +445,125 @@
     "phrases": "Nützliche Redemittel",
     "listening": "Hörtraining kommt bald.",
     "own": "Eigene Aufgaben im Prüfungsstil, keine Originalaufgaben des Goethe-Instituts."
+  },
+  "booking": {
+    "title": "Termin buchen",
+    "subtitle": "Wähle die Art der Stunde, einen Tag und eine Uhrzeit. Monica bestätigt deinen Termin und schickt dir den Google-Meet-Link.",
+    "step1": "1. Was möchtest du buchen?",
+    "step2": "2. Tag wählen",
+    "step3": "3. Uhrzeit wählen",
+    "step4": "4. Anfragen",
+    "kinds": {
+      "trial": {
+        "name": "Probestunde mit Monica",
+        "desc": "30 Minuten zum Kennenlernen: Niveau, Ziele, erster Plan."
+      },
+      "lesson": {
+        "name": "Stunde mit Monica",
+        "desc": "60 Minuten Unterricht, A1 bis B1, auf Deutsch oder Spanisch."
+      },
+      "native": {
+        "name": "Sprechpraxis mit Dominic",
+        "desc": "60 Minuten Gespräch mit einem Muttersprachler, alle Niveaus."
+      }
+    },
+    "meta": "{minutes} Min. · {price} USD",
+    "timezone": "Uhrzeiten in deiner Zeitzone: {tz}",
+    "teacherTime": "In Mexiko: {time}",
+    "loading": "Freie Termine werden geladen …",
+    "noSlots": "In den nächsten Wochen ist gerade nichts frei. Schau bald wieder vorbei.",
+    "noSlotsDay": "An diesem Tag ist nichts frei.",
+    "note": "Nachricht an Monica (optional)",
+    "notePlaceholder": "Zum Beispiel: Ich bin A2 und möchte mich auf ein Vorstellungsgespräch vorbereiten.",
+    "summary": "{kind} am {date} um {time}",
+    "submit": "Termin anfragen",
+    "sending": "Wird gesendet …",
+    "pay": "Bezahlt wird über die Seite. Bis die Online-Zahlung aktiv ist, bestätigt Monica deinen Termin und schickt dir die Zahlungsdetails per E-Mail.",
+    "credit": "Du hast {n} Stunden Guthaben. Diese Stunde wird davon abgezogen.",
+    "doneTitle": "Anfrage gesendet!",
+    "doneText": "Du findest den Termin jetzt in deinem Bereich. Sobald Monica ihn bestätigt, siehst du dort auch den Google-Meet-Link.",
+    "toMine": "Zu meinen Terminen",
+    "another": "Noch einen Termin buchen",
+    "previewNote": "Vorschau: Ohne Datenbank wird deine Anfrage nur in diesem Browser gespeichert.",
+    "loginFirst": "Bitte melde dich zuerst an. Dafür brauchst du nur deine E-Mail-Adresse.",
+    "errors": {
+      "login_required": "Bitte melde dich zuerst an.",
+      "too_soon": "Dieser Termin ist zu kurzfristig. Bitte wähle einen späteren.",
+      "too_far": "Dieser Termin liegt zu weit in der Zukunft.",
+      "trial_used": "Du hattest schon eine Probestunde. Buche gern eine normale Stunde.",
+      "unavailable": "Zu dieser Zeit ist leider niemand verfügbar.",
+      "taken": "Dieser Termin wurde gerade vergeben. Bitte wähle einen anderen.",
+      "failed": "Das hat nicht geklappt. Bitte versuch es noch einmal."
+    },
+    "mine": {
+      "title": "Meine Termine",
+      "upcoming": "Kommende Termine",
+      "past": "Vergangene Termine",
+      "none": "Du hast noch keine Termine.",
+      "book": "Termin buchen",
+      "credits": "Stundenguthaben",
+      "creditsText": "{n} Stunden",
+      "creditsHint": "Pakete (5 oder 10 Stunden) sind 6 bzw. 12 Monate gültig.",
+      "meet": "Google Meet öffnen",
+      "cancel": "Absagen",
+      "cancelAsk": "Wirklich absagen?",
+      "cancelYes": "Ja, absagen",
+      "cancelNo": "Nein",
+      "cancelled": "Termin abgesagt.",
+      "tooLate": "Absagen geht bis 24 Stunden vorher. Danach schreib Monica bitte direkt.",
+      "paid": "bezahlt",
+      "unpaid": "noch offen",
+      "withCredit": "aus Guthaben"
+    },
+    "status": {
+      "requested": "Angefragt",
+      "confirmed": "Bestätigt",
+      "declined": "Abgelehnt",
+      "cancelled": "Abgesagt",
+      "done": "Stattgefunden",
+      "no_show": "Nicht erschienen"
+    },
+    "admin": {
+      "requests": "Neue Anfragen",
+      "noRequests": "Keine offenen Anfragen.",
+      "upcoming": "Kommende Termine",
+      "noUpcoming": "Keine bestätigten Termine.",
+      "past": "Letzte Termine",
+      "confirm": "Bestätigen",
+      "decline": "Ablehnen",
+      "cancel": "Absagen",
+      "done": "Stattgefunden",
+      "noShow": "Nicht erschienen",
+      "markPaid": "Als bezahlt markieren",
+      "student": "Schüler",
+      "note": "Nachricht",
+      "availability": "Meine Zeiten",
+      "availabilityText": "Diese Zeiten sind jede Woche buchbar (Zeitzone {tz}). Gesperrte Tage sind nicht buchbar.",
+      "teacherMonica": "Monica",
+      "teacherDominic": "Dominic (Sprechpraxis)",
+      "addTime": "+ Zeit",
+      "remove": "Entfernen",
+      "blocked": "Gesperrte Tage",
+      "addDay": "Tag sperren",
+      "meetLink": "Fester Google-Meet-Link",
+      "meetHint": "Schüler sehen ihn erst, wenn du den Termin bestätigt hast.",
+      "save": "Speichern",
+      "saved": "Gespeichert.",
+      "saveError": "Speichern hat nicht geklappt.",
+      "credits": "Stunden gutschreiben",
+      "creditsText": "Zum Beispiel, wenn jemand ein Paket per Überweisung bezahlt hat.",
+      "hours": "Stunden",
+      "months": "Gültig (Monate)",
+      "grant": "Gutschreiben",
+      "granted": "Gutgeschrieben.",
+      "chooseStudent": "Schüler wählen",
+      "stats": {
+        "open": "Offene Anfragen",
+        "week": "Termine diese Woche",
+        "month": "Umsatz im Monat",
+        "unpaid": "Noch nicht bezahlt"
+      },
+      "preview": "Vorschau: Die Daten kommen aus diesem Browser. Mit verbundener Datenbank siehst du hier echte Buchungen."
+    }
   }
 }

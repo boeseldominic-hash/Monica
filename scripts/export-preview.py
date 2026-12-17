@@ -15,10 +15,17 @@ LEVELS = ["a1", "a2", "b1", "b2", "c1", "c2"]
 MODULE_PAGES = {"lernen/module/medizin": "med", "lernen/module/technik": "tech", "lernen/module/recht": "jur"}
 MODULE_PAGES.update({f"lernen/module/goethe/{l}": f"g-{l}" for l in LEVELS})
 LEARN = ["lernen", "lernen/archiv", "lernen/module", "lernen/module/goethe"] + list(MODULE_PAGES) + [f"lernen/ueben/{l}" for l in LEVELS]
-PAGES = ["", "grammatik", "datenschutz", "agb"] + [f"grammatik/{s}" for s in SLUGS] + LEARN
-MESSAGES = {l: json.loads((pathlib.Path(__file__).parent.parent / f"src/messages/{l}.json").read_text())["learn"] for l in LOCALES}
+BOOK = ["buchen", "schueler", "admin"]
+PAGES = ["", "grammatik", "datenschutz", "agb"] + [f"grammatik/{s}" for s in SLUGS] + LEARN + BOOK
+ALL_MESSAGES = {l: json.loads((pathlib.Path(__file__).parent.parent / f"src/messages/{l}.json").read_text()) for l in LOCALES}
+MESSAGES = {l: m["learn"] for l, m in ALL_MESSAGES.items()}
 LEARN_JS = (pathlib.Path(__file__).parent / "preview-learn.js").read_text()
 GRAMMAR_JS = (pathlib.Path(__file__).parent / "preview-grammar.js").read_text()
+BOOK_JS = (pathlib.Path(__file__).parent / "preview-booking.js").read_text()
+# Startwerte der Wochenzeiten (wie DEMO_AVAILABILITY in src/lib/booking/slots.ts)
+AVAIL = {"monica": {"timezone": "America/Mexico_City", "leadHours": 12, "horizonDays": 28, "blocked": [],
+                    "rules": [{"weekday": d, "start": a, "end": b} for d in (1, 2, 3, 4) for a, b in (("09:00", "13:00"), ("16:00", "19:00"))] + [{"weekday": 5, "start": "09:00", "end": "13:00"}]},
+         "dominic": {"timezone": "America/Mexico_City", "leadHours": 12, "horizonDays": 28, "blocked": [], "rules": [{"weekday": 6, "start": "10:00", "end": "13:00"}]}}
 
 def fname(loc, page):
     if loc == "es" and page == "":
@@ -78,6 +85,8 @@ for loc in LOCALES:
 
         def link(m):
             l2, p2, hash_ = m.group(1), (m.group(2) or "").lstrip("/"), m.group(3) or ""
+            p2, _, query = p2.partition("?")
+            hash_ = (f"?{query}" if query else "") + hash_
             if p2 not in PAGES:
                 return 'href="#"'
             if l2 == loc and p2 == page and hash_:
@@ -97,6 +106,10 @@ for loc in LOCALES:
             elif page in MODULE_PAGES:
                 data["rounds"] = round_items(MODULE_PAGES[page], loc)
             script += "<script>window.LEARN=%s;</script><script>%s</script>" % (json.dumps(data, ensure_ascii=False).replace("</", "<\\/"), LEARN_JS)
+        if page in BOOK:
+            data = {"t": ALL_MESSAGES[loc]["booking"], "locale": loc, "page": page, "avail": AVAIL,
+                    "links": {"mine": fname(loc, "schueler"), "book": fname(loc, "buchen")}}
+            script += "<script>window.BOOK=%s;</script><script>%s</script>" % (json.dumps(data, ensure_ascii=False).replace("</", "<\\/"), BOOK_JS)
         if page.startswith("grammatik"):
             script += "<script>%s</script>" % GRAMMAR_JS
         html = html.replace("</body>", script + "</body>", 1)

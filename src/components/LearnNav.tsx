@@ -33,7 +33,10 @@ export function LearnNav() {
             </Link>
           );
         })}
-        <Link href="/login" className="ml-auto shrink-0 rounded-full border-2 border-ink bg-paper px-3.5 py-1 text-sm font-bold hover:bg-sun">
+        <Link href="/schueler" className="ml-auto shrink-0 rounded-full border-2 border-transparent px-3.5 py-1 text-sm font-bold hover:border-ink hover:bg-paper">
+          {t("bookings")}
+        </Link>
+        <Link href="/login" className="shrink-0 rounded-full border-2 border-ink bg-paper px-3.5 py-1 text-sm font-bold hover:bg-sun">
           {t("login")}
         </Link>
       </div>

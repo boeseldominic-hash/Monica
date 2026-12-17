@@ -1,0 +1,30 @@
+import { getTranslations, setRequestLocale } from "next-intl/server";
+import { AreaShell } from "@/components/AreaShell";
+import { BookingPicker } from "@/components/booking/BookingPicker";
+import { checkAccess } from "@/lib/auth";
+import { loadStudentData } from "@/lib/booking/server";
+import { KIND, type BookingKind } from "@/lib/booking/slots";
+
+export const dynamic = "force-dynamic";
+
+export default async function BookingPage({
+  params,
+  searchParams,
+}: {
+  params: Promise<{ locale: string }>;
+  searchParams: Promise<{ art?: string }>;
+}) {
+  const { locale } = await params;
+  const { art } = await searchParams;
+  setRequestLocale(locale);
+  const t = await getTranslations("booking");
+  const { access, viewer } = await checkAccess("account");
+  const kind: BookingKind = art && art in KIND ? (art as BookingKind) : "trial";
+  const credits = viewer ? (await loadStudentData(viewer.id)).credits : 0;
+  return (
+    // Die Buchungsseite ist für alle sichtbar; angemeldet wird erst beim Absenden.
+    <AreaShell title={t("title")} subtitle={t("subtitle")} access={access === "login" ? "ok" : access} allowPreview>
+      <BookingPicker locale={locale} initialKind={kind} preview={access === "preview"} loggedIn={Boolean(viewer)} credits={credits} />
+    </AreaShell>
+  );
+}

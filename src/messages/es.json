@@ -405,7 +405,8 @@
     "modules": "Módulos",
     "archive": "Archivo",
     "login": "Entrar",
-    "label": "Plataforma"
+    "label": "Plataforma",
+    "bookings": "Mis citas"
   },
   "learnModules": {
     "title": "Módulos adicionales",
@@ -444,5 +445,125 @@
     "phrases": "Frases útiles",
     "listening": "El entrenamiento auditivo llega pronto.",
     "own": "Tareas propias al estilo del examen, no son tareas originales del Goethe-Institut."
+  },
+  "booking": {
+    "title": "Reservar una clase",
+    "subtitle": "Elige el tipo de clase, un día y una hora. Monica confirma tu cita y te envía el enlace de Google Meet.",
+    "step1": "1. ¿Qué quieres reservar?",
+    "step2": "2. Elige el día",
+    "step3": "3. Elige la hora",
+    "step4": "4. Enviar solicitud",
+    "kinds": {
+      "trial": {
+        "name": "Clase de prueba con Monica",
+        "desc": "30 minutos para conocernos: nivel, objetivos y un primer plan."
+      },
+      "lesson": {
+        "name": "Clase con Monica",
+        "desc": "60 minutos de clase, de A1 a B1, en alemán o en español."
+      },
+      "native": {
+        "name": "Práctica oral con Dominic",
+        "desc": "60 minutos de conversación con un hablante nativo, todos los niveles."
+      }
+    },
+    "meta": "{minutes} min · {price} USD",
+    "timezone": "Horarios en tu zona horaria: {tz}",
+    "teacherTime": "En México: {time}",
+    "loading": "Cargando horarios libres …",
+    "noSlots": "Por ahora no hay horarios libres en las próximas semanas. Vuelve pronto.",
+    "noSlotsDay": "Este día no hay horarios libres.",
+    "note": "Mensaje para Monica (opcional)",
+    "notePlaceholder": "Por ejemplo: Soy A2 y quiero prepararme para una entrevista de trabajo.",
+    "summary": "{kind} el {date} a las {time}",
+    "submit": "Enviar solicitud",
+    "sending": "Enviando …",
+    "pay": "El pago se hace en la página. Mientras el pago en línea no esté activo, Monica confirma tu cita y te envía los datos de pago por correo.",
+    "credit": "Tienes {n} horas de saldo. Esta clase se descuenta de ahí.",
+    "doneTitle": "¡Solicitud enviada!",
+    "doneText": "Ya puedes ver la cita en tu área. Cuando Monica la confirme, también verás allí el enlace de Google Meet.",
+    "toMine": "Ir a mis citas",
+    "another": "Reservar otra clase",
+    "previewNote": "Vista previa: sin base de datos, tu solicitud solo se guarda en este navegador.",
+    "loginFirst": "Primero inicia sesión. Solo necesitas tu correo electrónico.",
+    "errors": {
+      "login_required": "Primero inicia sesión.",
+      "too_soon": "Este horario es demasiado pronto. Elige uno más adelante.",
+      "too_far": "Este horario está demasiado lejos en el futuro.",
+      "trial_used": "Ya tuviste una clase de prueba. Puedes reservar una clase normal.",
+      "unavailable": "A esa hora no hay nadie disponible.",
+      "taken": "Alguien acaba de reservar ese horario. Elige otro, por favor.",
+      "failed": "No funcionó. Inténtalo de nuevo."
+    },
+    "mine": {
+      "title": "Mis citas",
+      "upcoming": "Próximas citas",
+      "past": "Citas pasadas",
+      "none": "Todavía no tienes citas.",
+      "book": "Reservar clase",
+      "credits": "Saldo de horas",
+      "creditsText": "{n} horas",
+      "creditsHint": "Los paquetes (5 o 10 horas) valen 6 o 12 meses.",
+      "meet": "Abrir Google Meet",
+      "cancel": "Cancelar",
+      "cancelAsk": "¿Seguro que quieres cancelar?",
+      "cancelYes": "Sí, cancelar",
+      "cancelNo": "No",
+      "cancelled": "Cita cancelada.",
+      "tooLate": "Puedes cancelar hasta 24 horas antes. Después, escríbele a Monica directamente.",
+      "paid": "pagada",
+      "unpaid": "pendiente",
+      "withCredit": "con saldo"
+    },
+    "status": {
+      "requested": "Solicitada",
+      "confirmed": "Confirmada",
+      "declined": "Rechazada",
+      "cancelled": "Cancelada",
+      "done": "Realizada",
+      "no_show": "No asistió"
+    },
+    "admin": {
+      "requests": "Solicitudes nuevas",
+      "noRequests": "No hay solicitudes pendientes.",
+      "upcoming": "Próximas citas",
+      "noUpcoming": "No hay citas confirmadas.",
+      "past": "Citas recientes",
+      "confirm": "Confirmar",
+      "decline": "Rechazar",
+      "cancel": "Cancelar",
+      "done": "Realizada",
+      "noShow": "No asistió",
+      "markPaid": "Marcar como pagada",
+      "student": "Alumno",
+      "note": "Mensaje",
+      "availability": "Mis horarios",
+      "availabilityText": "Estos horarios se pueden reservar cada semana (zona horaria {tz}). Los días bloqueados no se pueden reservar.",
+      "teacherMonica": "Monica",
+      "teacherDominic": "Dominic (práctica oral)",
+      "addTime": "+ Horario",
+      "remove": "Quitar",
+      "blocked": "Días bloqueados",
+      "addDay": "Bloquear día",
+      "meetLink": "Enlace fijo de Google Meet",
+      "meetHint": "Los alumnos lo ven solo cuando confirmas la cita.",
+      "save": "Guardar",
+      "saved": "Guardado.",
+      "saveError": "No se pudo guardar.",
+      "credits": "Añadir horas de saldo",
+      "creditsText": "Por ejemplo, si alguien pagó un paquete por transferencia.",
+      "hours": "Horas",
+      "months": "Validez (meses)",
+      "grant": "Añadir",
+      "granted": "Añadido.",
+      "chooseStudent": "Elegir alumno",
+      "stats": {
+        "open": "Solicitudes abiertas",
+        "week": "Citas esta semana",
+        "month": "Ingresos del mes",
+        "unpaid": "Sin pagar"
+      },
+      "preview": "Vista previa: los datos vienen de este navegador. Con la base de datos conectada verás aquí las reservas reales."
+    }
   }
 }

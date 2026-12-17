@@ -1,6 +1,5 @@
 import { Header } from "./Header";
 import { Footer } from "./Footer";
-import { bookingUrl } from "@/config/site";
 import type { LegalDoc } from "@/content/legal";
 
 /** Zeigt [Platzhalter] gelb markiert, damit offene Angaben auffallen. */
@@ -17,7 +16,7 @@ function WithBlanks({ text }: { text: string }) {
 export function LegalPage({ doc }: { doc: LegalDoc }) {
   return (
     <>
-      <Header bookingUrl={bookingUrl} />
+      <Header />
       <main className="bg-paper">
         <article className="mx-auto max-w-3xl px-5 py-16">
           <h1 className="font-display text-5xl font-semibold">{doc.title}</h1>

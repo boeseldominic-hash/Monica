@@ -4,7 +4,7 @@ import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { createClient } from "@/lib/supabase/client";
 
-export function LoginForm({ locale }: { locale: string }) {
+export function LoginForm({ locale, next: nextPath }: { locale: string; next?: string }) {
   const t = useTranslations("auth");
   const [email, setEmail] = useState("");
   const [state, setState] = useState<"idle" | "sending" | "sent" | "error">("idle");
@@ -13,7 +13,7 @@ export function LoginForm({ locale }: { locale: string }) {
     e.preventDefault();
     setState("sending");
     const supabase = createClient();
-    const next = `/${locale}/schueler`;
+    const next = nextPath?.startsWith(`/${locale}/`) ? nextPath : `/${locale}/schueler`;
     const { error } = await supabase.auth.signInWithOtp({
       email,
       options: { emailRedirectTo: `${window.location.origin}/auth/callback?next=${encodeURIComponent(next)}` },

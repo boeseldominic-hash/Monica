@@ -4,7 +4,6 @@ import { LearnNav } from "@/components/LearnNav";
 import { Footer } from "@/components/Footer";
 import { PixelSchnauzer } from "@/components/PixelSchnauzer";
 import { GrammarBrowser } from "@/components/grammar/GrammarBrowser";
-import { bookingUrl } from "@/config/site";
 import { CATEGORIES, grammarTopics, type L } from "@/content/grammar";
 
 export default async function GrammarIndex({ params }: { params: Promise<{ locale: string }> }) {
@@ -16,7 +15,7 @@ export default async function GrammarIndex({ params }: { params: Promise<{ local
 
   return (
     <>
-      <Header bookingUrl={bookingUrl} />
+      <Header />
       <LearnNav />
       <main className="dotted-bg">
         <div className="mx-auto max-w-6xl px-5 py-16">

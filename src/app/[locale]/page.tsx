@@ -10,7 +10,7 @@ import { MonicaPhoto } from "@/components/MonicaPhoto";
 import { WordMarquee } from "@/components/WordMarquee";
 import { ModuleCards } from "@/components/ModuleCards";
 import { pricing } from "@/config/pricing";
-import { bookingUrl, nativeBookingUrl } from "@/config/site";
+import { bookHref } from "@/config/site";
 
 type Item = { title: string; text: string };
 type Level = { code: string; name: string; text: string };
@@ -46,7 +46,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
 
   return (
     <>
-      <Header bookingUrl={bookingUrl} />
+      <Header />
       <main>
         {/* HERO */}
         <section className="dotted-bg relative overflow-hidden">
@@ -67,7 +67,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               </h1>
               <p className="mt-7 max-w-xl text-lg text-ink-soft sm:text-xl">{t("hero.subtitle")}</p>
               <div className="mt-8 flex flex-wrap gap-4">
-                <a href={bookingUrl} className="btn btn-primary text-lg">
+                <a href={bookHref(locale)} className="btn btn-primary text-lg">
                   {t("hero.cta")} →
                 </a>
                 <a href="#method" className="btn btn-light text-lg">
@@ -241,8 +241,8 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               <SectionHead kicker={t("pricing.kicker")} title={t("pricing.title")} subtitle={t("pricing.subtitle")} center />
             </Reveal>
             <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
-              <PriceCard title={t("pricing.trial")} price={pricing.trial} note={t("pricing.trialNote")} color="bg-mint-soft" cta={t("pricing.choose")} />
-              <PriceCard title={t("pricing.single")} price={pricing.single} note={t("pricing.singleNote")} color="bg-paper" cta={t("pricing.choose")} />
+              <PriceCard title={t("pricing.trial")} price={pricing.trial} note={t("pricing.trialNote")} color="bg-mint-soft" cta={t("pricing.choose")} href={bookHref(locale, "trial")} />
+              <PriceCard title={t("pricing.single")} price={pricing.single} note={t("pricing.singleNote")} color="bg-paper" cta={t("pricing.choose")} href={bookHref(locale, "lesson")} />
               <PriceCard
                 title={t("pricing.pack5")}
                 price={pricing.pack5}
@@ -250,9 +250,10 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                 color="bg-sun-soft"
                 badge={t("pricing.popular")}
                 cta={t("pricing.choose")}
+                href={bookHref(locale, "lesson")}
                 highlight
               />
-              <PriceCard title={t("pricing.pack10")} price={pricing.pack10} note={t("pricing.perLesson", { price: pricing.pack10 / 10 })} color="bg-paper" cta={t("pricing.choose")} />
+              <PriceCard title={t("pricing.pack10")} price={pricing.pack10} note={t("pricing.perLesson", { price: pricing.pack10 / 10 })} color="bg-paper" cta={t("pricing.choose")} href={bookHref(locale, "lesson")} />
             </div>
             <Reveal delay={0.05}>
               <div className="card mt-8 flex flex-col items-start gap-6 bg-sky-soft p-7 md:flex-row md:items-center">
@@ -275,7 +276,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                     {pricing.native}
                     <span className="text-lg font-bold text-ink-soft"> USD{t("pricing.perHour")}</span>
                   </p>
-                  <a href={nativeBookingUrl} className="btn btn-light">
+                  <a href={bookHref(locale, "native")} className="btn btn-light">
                     {t("pricing.nativeCta")}
                   </a>
                 </div>
@@ -327,7 +328,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             <div className="card relative mx-auto max-w-4xl overflow-hidden bg-mint p-10 text-center sm:p-14" style={{ boxShadow: "var(--shadow-pop-lg)" }}>
               <h2 className="font-display text-5xl font-bold sm:text-6xl">{t("cta.title")}</h2>
               <p className="mx-auto mt-4 max-w-xl text-lg">{t("cta.text")}</p>
-              <a href={bookingUrl} className="btn btn-primary mt-8 text-lg">
+              <a href={bookHref(locale)} className="btn btn-primary mt-8 text-lg">
                 {t("cta.button")} →
               </a>
               <span className="absolute -left-4 top-6 rotate-[-12deg] rounded-lg border-2 border-ink bg-sun px-2 py-1 font-pixel text-sm">¡Vamos!</span>
@@ -348,8 +349,10 @@ function PriceCard({
   color,
   cta,
   badge,
+  href,
   highlight = false,
 }: {
+  href: string;
   title: string;
   price: number;
   note: string;
@@ -370,7 +373,7 @@ function PriceCard({
           <span className="text-base font-bold text-ink-soft"> USD</span>
         </p>
         <p className="mt-2 flex-1 text-sm text-ink-soft">{note}</p>
-        <a href={bookingUrl} className={`btn mt-6 w-full ${highlight ? "btn-primary" : "btn-light"}`}>
+        <a href={href} className={`btn mt-6 w-full ${highlight ? "btn-primary" : "btn-light"}`}>
           {cta}
         </a>
       </div>
