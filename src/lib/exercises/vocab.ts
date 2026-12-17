@@ -1,3 +1,4 @@
+import VOCAB from "@/content/pool/vokabeln.json";
 import { LEVELS, MATCH_SEP, type Exercise } from "./types";
 
 export type VocabEntry = { de: string; tr: string; group: string; at: string };
@@ -27,4 +28,15 @@ export function collectVocab(items: { ex: Exercise; at: string }[]): VocabEntry[
   // Sortierung: Niveau, dann alphabetisch ohne Artikel
   const bare = (s: string) => s.replace(/^(der|die|das)\s+/i, "").toLowerCase();
   return [...seen.values()].sort((a, b) => order(a.group) - order(b.group) || bare(a.de).localeCompare(bare(b.de), "de"));
+}
+
+/** Übersetzung eines deutschen Worts in der aktuellen Sprache (Deutsch zeigt Englisch), unabhängig davon,
+ * in welcher Sprache die Übung gelöst wurde. */
+const DICT = new Map<string, [string, string]>();
+for (const list of Object.values(VOCAB as Record<string, string[][]>))
+  for (const [de, es, en] of list) if (!DICT.has(de.trim().toLowerCase())) DICT.set(de.trim().toLowerCase(), [es, en]);
+
+export function translateVocab(de: string, locale: string, fallback: string) {
+  const hit = DICT.get(de.trim().toLowerCase());
+  return hit ? hit[locale === "es" ? 0 : 1] : fallback;
 }

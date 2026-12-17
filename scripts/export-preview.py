@@ -24,6 +24,18 @@ LEARN_JS = (pathlib.Path(__file__).parent / "preview-learn.js").read_text()
 GRAMMAR_JS = (pathlib.Path(__file__).parent / "preview-grammar.js").read_text()
 BOOK_JS = (pathlib.Path(__file__).parent / "preview-booking.js").read_text()
 CHAT_JS = (pathlib.Path(__file__).parent / "preview-chat.js").read_text()
+VOCAB_SRC = json.loads((pathlib.Path(__file__).parent.parent / "src/content/pool/vokabeln.json").read_text())
+
+
+def vocab_dict(loc):
+    """Deutsches Wort (klein) -> Übersetzung in der Seitensprache (Deutsch zeigt Englisch), wie translateVocab."""
+    d = {}
+    for lst in VOCAB_SRC.values():
+        for de, es, en in lst:
+            d.setdefault(de.strip().lower(), es if loc == "es" else en)
+    return d
+
+
 CHAT_DEMO = json.loads((pathlib.Path(__file__).parent.parent / "src/content/chat-demo.json").read_text())
 STATS_JS = (pathlib.Path(__file__).parent / "preview-stats.js").read_text()
 # Startwerte der Wochenzeiten (wie DEMO_AVAILABILITY in src/lib/booking/slots.ts)
@@ -121,6 +133,8 @@ for loc in LOCALES:
                 data["rounds"] = round_items(page.rsplit("/", 1)[1], loc)
             elif page in MODULE_PAGES:
                 data["rounds"] = round_items(MODULE_PAGES[page], loc)
+            elif page == "lernen/vokabeln":
+                data["dict"] = vocab_dict(loc)
             script += "<script>window.LEARN=%s;</script><script>%s</script>" % (json.dumps(data, ensure_ascii=False).replace("</", "<\\/"), LEARN_JS)
         if page in BOOK:
             data = {"t": ALL_MESSAGES[loc]["booking"], "locale": loc, "page": page, "avail": AVAIL,

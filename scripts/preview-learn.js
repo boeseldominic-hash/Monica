@@ -75,7 +75,7 @@
     load().archive.forEach(({ ex }) => {
       if (ex.kind !== "match" || !ex.right) return;
       ex.answer.split(" / ").forEach((w, i) => { const tr = ex.right[i]; const k = w.trim().toLowerCase();
-        if (w && tr && !seen.has(k)) seen.set(k, { de: w.trim(), tr, group: ex.level.startsWith("G-") ? ex.level.slice(2) : ex.level }); });
+        if (w && tr && !seen.has(k)) seen.set(k, { de: w.trim(), tr: L.dict?.[k] ?? tr, group: ex.level.startsWith("G-") ? ex.level.slice(2) : ex.level }); });
     });
     const bare = (x) => x.replace(/^(der|die|das)\s+/i, "").toLowerCase();
     const vocab = [...seen.values()].sort((a, b) => GROUPS.indexOf(a.group) - GROUPS.indexOf(b.group) || bare(a.de).localeCompare(bare(b.de), "de"));

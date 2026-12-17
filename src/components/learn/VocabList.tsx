@@ -1,9 +1,9 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { loadProgress } from "@/lib/exercises/local";
-import { collectVocab, VOCAB_GROUPS } from "@/lib/exercises/vocab";
+import { collectVocab, translateVocab, VOCAB_GROUPS } from "@/lib/exercises/vocab";
 import type { ArchiveItem } from "./ArchiveList";
 
 const COLORS: Record<string, string> = { A1: "bg-mint-soft", A2: "bg-sky-soft", B1: "bg-coral-soft", B2: "bg-sun-soft", C1: "bg-mint-soft", C2: "bg-sky-soft", MED: "bg-coral-soft", TECH: "bg-sky-soft", JUR: "bg-sun-soft" };
@@ -11,6 +11,7 @@ const COLORS: Record<string, string> = { A1: "bg-mint-soft", A2: "bg-sky-soft", 
 /** Meine Vokabeln: alle Wörter aus gelösten Zuordnen-Übungen, nach Niveau A1–C2 sortiert, mit Übersetzung. */
 export function VocabList({ items }: { items: ArchiveItem[] | null }) {
   const t = useTranslations("learn");
+  const locale = useLocale();
   const [list, setList] = useState<ArchiveItem[]>(items ?? []);
   const [filter, setFilter] = useState("all");
   const [q, setQ] = useState("");
@@ -19,7 +20,7 @@ export function VocabList({ items }: { items: ArchiveItem[] | null }) {
     if (!items) setList(loadProgress().archive);
   }, [items]);
 
-  const vocab = useMemo(() => collectVocab(list), [list]);
+  const vocab = useMemo(() => collectVocab(list).map((v) => ({ ...v, tr: translateVocab(v.de, locale, v.tr) })), [list, locale]);
   const needle = q.trim().toLowerCase();
   const shown = vocab.filter((v) => (filter === "all" || v.group === filter) && (!needle || v.de.toLowerCase().includes(needle) || v.tr.toLowerCase().includes(needle)));
   const groups = VOCAB_GROUPS.filter((g) => vocab.some((v) => v.group === g));
