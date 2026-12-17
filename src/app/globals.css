@@ -221,3 +221,7 @@ h1.font-display, h2.font-display { font-weight: 600; }
 .menu-panel[data-open="true"] li:nth-child(5) { transition-delay: 0.16s; }
 .menu-panel[data-open="true"] li:nth-child(6) { transition-delay: 0.2s; }
 @media (prefers-reduced-motion: reduce) { .menu-panel, .menu-panel li, .burger i { transition: none; } }
+
+/* Seitwärts scrollende Leisten ohne sichtbaren Scrollbalken (Handy-Navigation der Lernplattform) */
+.no-scrollbar { scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.no-scrollbar::-webkit-scrollbar { display: none; }

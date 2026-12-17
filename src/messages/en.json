@@ -211,7 +211,9 @@
     "nativeText": "Dominic is Monica's husband and a native German speaker. He isn't a teacher: there's no grammar and no exercises, just free conversation to build fluency and hear real German, at any level.",
     "nativeNote": "60 min of conversation on Google Meet",
     "nativeCta": "Book a conversation",
-    "perHour": "/hour"
+    "perHour": "/hour",
+    "was": "instead of {price} USD",
+    "off": "−{percent}%"
   },
   "faq": {
     "kicker": "FAQ",
@@ -533,11 +535,11 @@
       },
       "pack5": {
         "name": "5-lesson package with Monica",
-        "desc": "5 lessons of 60 min. at 22 USD each, valid for 6 months."
+        "desc": "5 lessons of 60 min. at {per} USD each, valid for 6 months."
       },
       "pack10": {
         "name": "10-lesson package with Monica",
-        "desc": "10 lessons of 60 min. at 20 USD each, valid for 12 months."
+        "desc": "10 lessons of 60 min. at {per} USD each, valid for 12 months."
       }
     },
     "meta": "{minutes} min · {price} USD",
@@ -716,14 +718,17 @@
       "christmas": "Christmas",
       "transmission": "Presidential inauguration"
     },
-    "previewStudent": "Student (preview)"
+    "previewStudent": "Student (preview)",
+    "discount": "Your discount: −{percent}%",
+    "instead": "instead of {price} USD"
   },
   "insights": {
     "tabs": {
       "bookings": "Bookings",
       "insights": "Insights",
       "calendar": "Calendar",
-      "messages": "Messages"
+      "messages": "Messages",
+      "prices": "Prices"
     },
     "demo": "Preview: this is sample data. Once the database is connected, Monica's real numbers appear here.",
     "tiles": {
@@ -870,5 +875,43 @@
     "faqText": "Send Monica a message directly, in German or Spanish.",
     "portalTitle": "Questions about an exercise or grammar?",
     "portalText": "Write to Monica. She usually replies within 24 hours."
+  },
+  "pricingAdmin": {
+    "title": "Prices and discounts",
+    "intro": "Change the prices of your lessons here and give discounts, to everyone or only to specific students. New prices apply to new bookings; existing bookings keep their price.",
+    "basePrices": "Base prices (USD)",
+    "save": "Save prices",
+    "saved": "Saved",
+    "products": {
+      "trial": "Trial lesson (30 min)",
+      "lesson": "Single lesson (60 min)",
+      "pack5": "5-lesson pack",
+      "pack10": "10-lesson pack",
+      "native": "Speaking practice with Dominic"
+    },
+    "discounts": "Discounts",
+    "none": "No discounts yet.",
+    "newDiscount": "New discount",
+    "for": "For whom?",
+    "everyone": "All students",
+    "percent": "Discount in %",
+    "appliesTo": "Applies to",
+    "until": "Valid until (optional)",
+    "note": "Note (only for you)",
+    "notePh": "e.g. Christmas offer",
+    "add": "Create discount",
+    "delete": "Delete",
+    "expired": "expired",
+    "forAll": "For everyone",
+    "forStudent": "Only for {name}",
+    "untilLabel": "until {date}",
+    "forever": "no end date",
+    "now": "What new students pay right now",
+    "base": "Base price",
+    "final": "Final price",
+    "previewNote": "Preview: changes are only kept in this browser. You see them right away on the home page and when booking.",
+    "error": "That didn't work. Please check your input.",
+    "youPreview": "preview student (you)",
+    "higherWins": "If several discounts apply, the highest one counts."
   }
 }

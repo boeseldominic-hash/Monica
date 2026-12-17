@@ -211,7 +211,9 @@
     "nativeText": "Dominic ist Monicas Mann und spricht Deutsch als Muttersprache. Er ist kein Lehrer: Bei ihm gibt es keine Grammatik und keine Übungen, nur freies Gespräch, damit du lockerer sprichst und echtes Deutsch hörst, auf jedem Niveau.",
     "nativeNote": "60 Min. Gespräch per Google Meet",
     "nativeCta": "Gespräch buchen",
-    "perHour": "/Stunde"
+    "perHour": "/Stunde",
+    "was": "statt {price} USD",
+    "off": "−{percent} %"
   },
   "faq": {
     "kicker": "Fragen",
@@ -533,11 +535,11 @@
       },
       "pack5": {
         "name": "5er-Paket mit Monica",
-        "desc": "5 Stunden à 60 Min. für 22 USD pro Stunde, 6 Monate gültig."
+        "desc": "5 Stunden à 60 Min. für {per} USD pro Stunde, 6 Monate gültig."
       },
       "pack10": {
         "name": "10er-Paket mit Monica",
-        "desc": "10 Stunden à 60 Min. für 20 USD pro Stunde, 12 Monate gültig."
+        "desc": "10 Stunden à 60 Min. für {per} USD pro Stunde, 12 Monate gültig."
       }
     },
     "meta": "{minutes} Min. · {price} USD",
@@ -716,14 +718,17 @@
       "christmas": "Weihnachten",
       "transmission": "Amtsübergabe des Präsidenten"
     },
-    "previewStudent": "Schüler (Vorschau)"
+    "previewStudent": "Schüler (Vorschau)",
+    "discount": "Dein Rabatt: −{percent} %",
+    "instead": "statt {price} USD"
   },
   "insights": {
     "tabs": {
       "bookings": "Termine",
       "insights": "Insights",
       "calendar": "Kalender",
-      "messages": "Nachrichten"
+      "messages": "Nachrichten",
+      "prices": "Preise"
     },
     "demo": "Vorschau: Das sind Beispieldaten. Sobald die Datenbank verbunden ist, stehen hier Monicas echte Zahlen.",
     "tiles": {
@@ -870,5 +875,43 @@
     "faqText": "Schreib Monica direkt eine Nachricht, auf Deutsch oder Spanisch.",
     "portalTitle": "Fragen zu einer Übung oder Grammatik?",
     "portalText": "Schreib Monica. Sie antwortet meist innerhalb von 24 Stunden."
+  },
+  "pricingAdmin": {
+    "title": "Preise und Rabatte",
+    "intro": "Hier änderst du die Preise deiner Stunden und gibst Rabatte, für alle oder nur für bestimmte Schüler. Neue Preise gelten für neue Buchungen; bestehende Buchungen behalten ihren Preis.",
+    "basePrices": "Grundpreise (USD)",
+    "save": "Preise speichern",
+    "saved": "Gespeichert",
+    "products": {
+      "trial": "Probestunde (30 Min.)",
+      "lesson": "Einzelstunde (60 Min.)",
+      "pack5": "5er-Paket",
+      "pack10": "10er-Paket",
+      "native": "Sprechpraxis mit Dominic"
+    },
+    "discounts": "Rabatte",
+    "none": "Noch keine Rabatte.",
+    "newDiscount": "Neuer Rabatt",
+    "for": "Für wen?",
+    "everyone": "Alle Schüler",
+    "percent": "Rabatt in %",
+    "appliesTo": "Gilt für",
+    "until": "Gültig bis (optional)",
+    "note": "Notiz (nur für dich)",
+    "notePh": "z. B. Weihnachtsaktion",
+    "add": "Rabatt anlegen",
+    "delete": "Löschen",
+    "expired": "abgelaufen",
+    "forAll": "Für alle",
+    "forStudent": "Nur für {name}",
+    "untilLabel": "bis {date}",
+    "forever": "unbefristet",
+    "now": "Das zahlen neue Schüler gerade",
+    "base": "Grundpreis",
+    "final": "Endpreis",
+    "previewNote": "Vorschau: Änderungen bleiben nur in diesem Browser. Auf der Startseite und bei der Buchung siehst du sie sofort.",
+    "error": "Das hat nicht geklappt. Bitte prüfe die Angaben.",
+    "youPreview": "Vorschau-Schüler (du)",
+    "higherWins": "Gelten mehrere Rabatte, zählt der höchste."
   }
 }

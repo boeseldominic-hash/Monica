@@ -12,6 +12,8 @@ import { FlipWords } from "@/components/FlipWords";
 import { ModuleCards } from "@/components/ModuleCards";
 import { CalendarPlan, LaptopLearner, Rocket, VideoCall } from "@/components/Illustrations";
 import { pricing } from "@/config/pricing";
+import { fmtPrice, priceFor, type Product } from "@/lib/pricing";
+import { loadPricing } from "@/lib/pricing-server";
 import { bookHref } from "@/config/site";
 
 type Item = { title: string; text: string };
@@ -32,10 +34,16 @@ function SectionHead({ kicker, title, subtitle, center = false }: { kicker: stri
   );
 }
 
+/** Preise aus der Datenbank (Monica ändert sie unter /admin/preise), alle 5 Minuten neu. */
+export const revalidate = 300;
+
 export default async function Home({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations();
+  const pr = await loadPricing(null);
+  const P = (k: Product) => priceFor(pr, k);
+  const tags = { was: t.raw("pricing.was") as string, off: t.raw("pricing.off") as string, per: t.raw("pricing.perLesson") as string };
 
   const badges = t.raw("hero.badges") as string[];
   const facts = t.raw("about.facts") as Item[];
@@ -233,19 +241,21 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               <SectionHead kicker={t("pricing.kicker")} title={t("pricing.title")} subtitle={t("pricing.subtitle")} center />
             </Reveal>
             <div className="mt-14 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
-              <PriceCard title={t("pricing.trial")} price={pricing.trial} note={t("pricing.trialNote")} color="bg-paper" cta={t("pricing.choose")} href={bookHref(locale, "trial")} />
-              <PriceCard title={t("pricing.single")} price={pricing.single} note={t("pricing.singleNote")} color="bg-paper" cta={t("pricing.choose")} href={bookHref(locale, "lesson")} />
+              <PriceCard product="trial" p={P("trial")} tags={tags} title={t("pricing.trial")} note={t("pricing.trialNote")} color="bg-paper" cta={t("pricing.choose")} href={bookHref(locale, "trial")} />
+              <PriceCard product="lesson" p={P("lesson")} tags={tags} title={t("pricing.single")} note={t("pricing.singleNote")} color="bg-paper" cta={t("pricing.choose")} href={bookHref(locale, "lesson")} />
               <PriceCard
+                product="pack5"
+                p={P("pack5")}
+                tags={tags}
+                size={5}
                 title={t("pricing.pack5")}
-                price={pricing.pack5}
-                note={t("pricing.perLesson", { price: pricing.pack5 / 5 })}
                 color="tile tile-salmon"
                 badge={t("pricing.popular")}
                 cta={t("pricing.choose")}
                 href={bookHref(locale, "pack5")}
                 highlight
               />
-              <PriceCard title={t("pricing.pack10")} price={pricing.pack10} note={t("pricing.perLesson", { price: pricing.pack10 / 10 })} color="bg-paper" cta={t("pricing.choose")} href={bookHref(locale, "pack10")} />
+              <PriceCard product="pack10" p={P("pack10")} tags={tags} size={10} title={t("pricing.pack10")} color="bg-paper" cta={t("pricing.choose")} href={bookHref(locale, "pack10")} />
             </div>
             <div className="mt-5 grid gap-5 lg:grid-cols-[1.4fr_1fr]">
               <Reveal delay={0.05}>
@@ -257,10 +267,13 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                     <p className="mt-2 text-white/90">{t("pricing.nativeText")}</p>
                     <p className="mt-2 text-sm font-bold">{t("pricing.nativeNote")}</p>
                     <div className="mt-4 flex flex-wrap items-center gap-4">
-                      <p className="font-display text-4xl font-bold">
-                        {pricing.native}
-                        <span className="text-base font-bold text-white/80"> USD{t("pricing.perHour")}</span>
-                      </p>
+                      <div data-price-card="native" data-base={P("native").base} data-tpl-was={tags.was} data-tpl-off={tags.off}>
+                        <p className="font-display text-4xl font-bold">
+                          <span data-pc-final>{fmtPrice(P("native").final)}</span>
+                          <span className="text-base font-bold text-white/80"> USD{t("pricing.perHour")}</span>
+                        </p>
+                        <Discounted p={P("native")} tags={tags} light />
+                      </div>
                       <a href={bookHref(locale, "native")} className="btn btn-primary">
                         {t("pricing.nativeCta")}
                       </a>
@@ -335,9 +348,26 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   );
 }
 
+type Tags = { was: string; off: string; per: string };
+type Priced = ReturnType<typeof priceFor>;
+const fill = (tpl: string, v: Record<string, string | number>) => tpl.replace(/\{(\w+)\}/g, (_, k) => String(v[k] ?? ""));
+
+/** Alter Preis durchgestrichen + Rabatt-Plakette; immer im HTML (versteckt), damit die Vorschau sie einblenden kann. */
+function Discounted({ p, tags, light = false }: { p: Priced; tags: Tags; light?: boolean }) {
+  return (
+    <p className={`mt-1 flex items-center gap-2 text-sm font-bold ${p.percent > 0 ? "" : "hidden"}`} data-pc-disc>
+      <s className={light ? "text-white/80" : "opacity-70"} data-pc-was>{fill(tags.was, { price: fmtPrice(p.base) })}</s>
+      <span className="rounded-full bg-sun px-2 py-0.5 text-xs text-ink" data-pc-off>{fill(tags.off, { percent: p.percent })}</span>
+    </p>
+  );
+}
+
 function PriceCard({
+  product,
+  p,
+  tags,
+  size,
   title,
-  price,
   note,
   color,
   cta,
@@ -345,10 +375,13 @@ function PriceCard({
   href,
   highlight = false,
 }: {
+  product: Product;
+  p: Priced;
+  tags: Tags;
+  size?: number;
   href: string;
   title: string;
-  price: number;
-  note: string;
+  note?: string;
   color: string;
   cta: string;
   badge?: string;
@@ -356,16 +389,27 @@ function PriceCard({
 }) {
   return (
     <Reveal>
-      <div className={`relative flex h-full flex-col rounded-[1.6rem] p-6 ${color} ${highlight ? "lg:-translate-y-3" : "shadow-[var(--shadow-pop)]"}`}>
+      <div
+        className={`relative flex h-full flex-col rounded-[1.6rem] p-6 ${color} ${highlight ? "lg:-translate-y-3" : "shadow-[var(--shadow-pop)]"}`}
+        data-price-card={product}
+        data-base={p.base}
+        data-size={size}
+        data-tpl-was={tags.was}
+        data-tpl-off={tags.off}
+        data-tpl-per={size ? tags.per : undefined}
+      >
         {badge && (
           <span className="mb-3 self-start rounded-full bg-sun px-3 py-1 text-xs font-bold text-ink">{badge}</span>
         )}
         <h3 className="font-display text-lg font-bold">{title}</h3>
         <p className="mt-4 font-display text-5xl font-bold">
-          {price}
+          <span data-pc-final>{fmtPrice(p.final)}</span>
           <span className={`text-base font-bold ${highlight ? "text-white/80" : "text-ink-soft"}`}> USD</span>
         </p>
-        <p className={`mt-2 flex-1 text-sm ${highlight ? "text-white/90" : "text-ink-soft"}`}>{note}</p>
+        <Discounted p={p} tags={tags} light={highlight} />
+        <p className={`mt-2 flex-1 text-sm ${highlight ? "text-white/90" : "text-ink-soft"}`} data-pc-note>
+          {size ? fill(tags.per, { price: fmtPrice(Math.round((p.final / size) * 100) / 100) }) : note}
+        </p>
         <a href={href} className={`btn mt-6 w-full ${highlight ? "btn-primary" : "btn-light"}`}>
           {cta}
         </a>

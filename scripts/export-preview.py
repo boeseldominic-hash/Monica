@@ -15,7 +15,7 @@ LEVELS = ["a1", "a2", "b1", "b2", "c1", "c2"]
 MODULE_PAGES = {"lernen/module/medizin": "med", "lernen/module/technik": "tech", "lernen/module/recht": "jur"}
 MODULE_PAGES.update({f"lernen/module/goethe/{l}": f"g-{l}" for l in LEVELS})
 LEARN = ["lernen", "lernen/archiv", "lernen/vokabeln", "lernen/module", "lernen/module/goethe"] + list(MODULE_PAGES) + [f"lernen/ueben/{l}" for l in LEVELS]
-BOOK = ["buchen", "schueler", "admin", "admin/kalender"]
+BOOK = ["buchen", "schueler", "admin", "admin/kalender", "admin/preise"]
 CHAT = ["nachrichten", "admin/nachrichten"]
 PAGES = ["", "grammatik", "datenschutz", "agb"] + [f"grammatik/{s}" for s in SLUGS] + LEARN + BOOK + CHAT + ["admin/insights", "lernen/statistik"]
 ALL_MESSAGES = {l: json.loads((pathlib.Path(__file__).parent.parent / f"src/messages/{l}.json").read_text()) for l in LOCALES}
@@ -24,6 +24,7 @@ LEARN_JS = (pathlib.Path(__file__).parent / "preview-learn.js").read_text()
 GRAMMAR_JS = (pathlib.Path(__file__).parent / "preview-grammar.js").read_text()
 BOOK_JS = (pathlib.Path(__file__).parent / "preview-booking.js").read_text()
 CHAT_JS = (pathlib.Path(__file__).parent / "preview-chat.js").read_text()
+PRICING_JS = (pathlib.Path(__file__).parent / "preview-pricing.js").read_text()
 VOCAB_SRC = json.loads((pathlib.Path(__file__).parent.parent / "src/content/pool/vokabeln.json").read_text())
 
 
@@ -124,7 +125,9 @@ for loc in LOCALES:
           "const mt=document.querySelector('[data-menu-toggle]'),mm=document.querySelector('[data-mobile-menu]');"
           "const so=o=>{mm.dataset.open=String(o);mm.setAttribute('aria-hidden',String(!o));mt.setAttribute('aria-expanded',String(o));};"
           "if(mt&&mm){mt.addEventListener('click',()=>so(mm.dataset.open!=='true'));"
-          "mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>so(false)));}}</script>") % json.dumps(switch) + DEMO
+          "mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>so(false)));}"
+          "const lr=document.querySelector('[data-learn-tabs]'),la=lr&&lr.querySelector('[aria-current=page]');"
+          "if(la&&lr.scrollWidth>lr.clientWidth)lr.scrollLeft=la.offsetLeft-lr.clientWidth/2+la.offsetWidth/2;}</script>") % json.dumps(switch) + DEMO
         html = html.replace("</title>", "</title>" + SEARCH, 1)
         html = html.replace("</head>", FONTS + f"<style>{css}</style></head>", 1)
         if page in LEARN:
@@ -136,6 +139,9 @@ for loc in LOCALES:
             elif page == "lernen/vokabeln":
                 data["dict"] = vocab_dict(loc)
             script += "<script>window.LEARN=%s;</script><script>%s</script>" % (json.dumps(data, ensure_ascii=False).replace("</", "<\\/"), LEARN_JS)
+        # Preise/Rabatte (Startseite, Buchung, Monicas Preis-Seite) vor dem Buchungs-Script
+        pdata = {"t": ALL_MESSAGES[loc]["pricingAdmin"], "locale": loc, "students": [{"id": c["id"], "name": c["name"]} for c in CHAT_DEMO]}
+        script += "<script>window.PRICING=%s;</script><script>%s</script>" % (json.dumps(pdata, ensure_ascii=False).replace("</", "<\\/"), PRICING_JS)
         if page in BOOK:
             data = {"t": ALL_MESSAGES[loc]["booking"], "locale": loc, "page": page, "avail": AVAIL,
                     "links": {"mine": fname(loc, "schueler"), "book": fname(loc, "buchen")}}

@@ -1,0 +1,81 @@
+// Preise und Rabatte für die statische Vorschau (wie src/lib/pricing.ts; Daten nur in diesem Browser).
+// Stellt window.DCMPrice bereit, setzt Preise auf der Startseite und baut Monicas Preis-Seite nach (window.PRICING).
+(() => {
+  const KEY = "dcm-pricing-v1", ME = "preview-student";
+  const PRODUCTS = ["trial", "lesson", "pack5", "pack10", "native"];
+  const DEF = { trial: 10, lesson: 25, pack5: 110, pack10: 200, native: 35 };
+  const load = () => { try { const r = JSON.parse(localStorage.getItem(KEY) || "null"); return { prices: { ...DEF, ...(r?.prices || {}) }, discounts: r?.discounts || [] }; } catch { return { prices: { ...DEF }, discounts: [] }; } };
+  const save = (s) => localStorage.setItem(KEY, JSON.stringify(s));
+  const today = () => new Date().toISOString().slice(0, 10);
+  const isActive = (d) => !d.validUntil || d.validUntil >= today();
+  const r2 = (n) => Math.round(n * 100) / 100;
+  const fmt = (n) => (Number.isInteger(n) ? String(n) : n.toFixed(2));
+  const priceFor = (s, p, sid = null) => {
+    let best = null;
+    for (const d of s.discounts) if (isActive(d) && d.products.includes(p) && (!d.studentId || d.studentId === sid) && (!best || d.percent > best.percent)) best = d;
+    const base = s.prices[p] ?? DEF[p], percent = best ? best.percent : 0;
+    return { base, final: r2(base * (1 - percent / 100)), percent };
+  };
+  window.DCMPrice = { load, priceFor: (p, sid = ME) => priceFor(load(), p, sid), fmt, r2, ME };
+  const fill = (tpl, v) => String(tpl || "").replace(/\{(\w+)\}/g, (_, k) => v[k] ?? "");
+
+  // Startseite: Preiskarten (nur Rabatte für alle)
+  document.querySelectorAll("[data-price-card]").forEach((card) => {
+    const x = priceFor(load(), card.dataset.priceCard, null);
+    const set = (sel, txt) => { const el = card.querySelector(sel); if (el) el.textContent = txt; };
+    set("[data-pc-final]", fmt(x.final));
+    set("[data-pc-was]", fill(card.dataset.tplWas, { price: fmt(x.base) }));
+    set("[data-pc-off]", fill(card.dataset.tplOff, { percent: x.percent }));
+    card.querySelector("[data-pc-disc]")?.classList.toggle("hidden", !x.percent);
+    if (card.dataset.size) set("[data-pc-note]", fill(card.dataset.tplPer, { price: fmt(r2(x.final / Number(card.dataset.size))) }));
+  });
+
+  // Monicas Preis-Seite
+  const P = window.PRICING, root = document.querySelector("[data-pricing]");
+  if (!P || !root) return;
+  const t = (k, v = {}) => fill(k.split(".").reduce((o, x) => o?.[x], P.t) ?? k, v);
+  const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+  const students = [{ id: ME, name: t("youPreview") }, ...P.students];
+  const fDate = (d) => new Intl.DateTimeFormat(P.locale, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(d + "T12:00:00Z"));
+  const draw = () => {
+    const s = load();
+    root.querySelectorAll("[data-price]").forEach((i) => (i.value = s.prices[i.dataset.price]));
+    root.querySelectorAll("[data-now]").forEach((box) => {
+      const x = priceFor(s, box.dataset.now, null);
+      box.innerHTML = `<p class="text-xs font-bold text-ink-soft">${t(`products.${box.dataset.now}`)}</p><p class="mt-1 font-display text-2xl font-bold">${fmt(x.final)} <span class="text-sm">USD</span></p>${x.percent ? `<p class="text-xs font-bold text-coral"><s class="text-ink-soft">${fmt(x.base)} USD</s> · −${x.percent} %</p>` : ""}`;
+    });
+    const sec = root.querySelector("[data-disc-list], [data-disc-none]");
+    const html = s.discounts.length
+      ? `<ul class="mt-4 grid gap-3" data-disc-list>${s.discounts.map((d) => `<li class="card flex flex-wrap items-center justify-between gap-3 bg-paper p-4 ${isActive(d) ? "" : "opacity-60"}" data-disc="${d.id}"><div class="min-w-0">
+          <p class="font-display text-lg font-bold">−${d.percent} % · ${d.studentId ? esc(t("forStudent", { name: d.studentName || "?" })) : t("forAll")}</p>
+          <p class="text-sm text-ink-soft">${d.products.map((p) => t(`products.${p}`)).join(", ")} · ${d.validUntil ? t("untilLabel", { date: fDate(d.validUntil) }) : t("forever")}${isActive(d) ? "" : ` <b class="text-coral">· ${t("expired")}</b>`}${d.note ? " · " + esc(d.note) : ""}</p></div>
+          <button type="button" data-disc-delete="${d.id}" class="btn btn-light !py-1.5 text-sm">${t("delete")}</button></li>`).join("")}</ul>`
+      : `<p class="mt-4 text-ink-soft" data-disc-none>${t("none")}</p>`;
+    if (sec) sec.outerHTML = html;
+    root.querySelectorAll("[data-disc-delete]").forEach((b) => (b.onclick = () => { const s2 = load(); s2.discounts = s2.discounts.filter((d) => d.id !== b.dataset.discDelete); save(s2); draw(); }));
+  };
+  const sel = root.querySelector("[data-disc-student]");
+  if (sel) sel.innerHTML = `<option value="">${t("everyone")}</option>` + students.map((x) => `<option value="${esc(x.id)}">${esc(x.name)}</option>`).join("");
+  const err = (on) => { let e = root.querySelector("[data-pricing-error]"); if (!e) { e = document.createElement("p"); e.dataset.pricingError = ""; e.className = "rounded-xl bg-coral-soft p-3 text-sm font-bold"; e.textContent = t("error"); root.prepend(e); } e.hidden = !on; };
+  err(false);
+  root.querySelector("[data-price-save]").onclick = (ev) => {
+    const s = load();
+    for (const i of root.querySelectorAll("[data-price]")) { const v = Number(String(i.value).replace(",", ".")); if (!Number.isFinite(v) || v < 0 || i.value === "") return err(true); s.prices[i.dataset.price] = r2(v); }
+    err(false); save(s); draw();
+    const b = ev.currentTarget; let ok = b.nextElementSibling;
+    if (!ok) { ok = document.createElement("span"); ok.className = "text-sm font-bold text-mint"; ok.textContent = "✓ " + t("saved"); b.after(ok); }
+    ok.hidden = false; setTimeout(() => (ok.hidden = true), 2500);
+  };
+  root.querySelector("[data-disc-add]").onclick = () => {
+    const percent = Math.round(Number(root.querySelector("[data-disc-percent]").value));
+    const products = PRODUCTS.filter((p) => root.querySelector(`[data-disc-product="${p}"]`)?.checked);
+    if (!(percent >= 1 && percent <= 100) || !products.length) return err(true);
+    const sid = sel.value || null, note = root.querySelector("[data-disc-note]").value.trim();
+    const s = load();
+    s.discounts.unshift({ id: "d-" + Date.now(), studentId: sid, studentName: students.find((x) => x.id === sid)?.name || null, percent, products, validUntil: root.querySelector("[data-disc-until]").value || null, note: note || null });
+    err(false); save(s);
+    root.querySelector("[data-disc-percent]").value = "10"; root.querySelector("[data-disc-until]").value = ""; root.querySelector("[data-disc-note]").value = "";
+    draw();
+  };
+  draw();
+})();

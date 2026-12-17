@@ -211,7 +211,9 @@
     "nativeText": "Dominic es el esposo de Monica y su lengua materna es el alemán. No es profesor: con él no hay gramática ni ejercicios, solo conversación libre para ganar soltura y escuchar alemán real, en cualquier nivel.",
     "nativeNote": "60 min de conversación por Google Meet",
     "nativeCta": "Reservar conversación",
-    "perHour": "/hora"
+    "perHour": "/hora",
+    "was": "en vez de {price} USD",
+    "off": "−{percent} %"
   },
   "faq": {
     "kicker": "Preguntas",
@@ -533,11 +535,11 @@
       },
       "pack5": {
         "name": "Paquete de 5 con Monica",
-        "desc": "5 clases de 60 min. a 22 USD por clase, válido 6 meses."
+        "desc": "5 clases de 60 min. a {per} USD por clase, válido 6 meses."
       },
       "pack10": {
         "name": "Paquete de 10 con Monica",
-        "desc": "10 clases de 60 min. a 20 USD por clase, válido 12 meses."
+        "desc": "10 clases de 60 min. a {per} USD por clase, válido 12 meses."
       }
     },
     "meta": "{minutes} min · {price} USD",
@@ -716,14 +718,17 @@
       "christmas": "Navidad",
       "transmission": "Transmisión del Poder Ejecutivo"
     },
-    "previewStudent": "Alumno (vista previa)"
+    "previewStudent": "Alumno (vista previa)",
+    "discount": "Tu descuento: −{percent} %",
+    "instead": "en vez de {price} USD"
   },
   "insights": {
     "tabs": {
       "bookings": "Citas",
       "insights": "Estadísticas",
       "calendar": "Calendario",
-      "messages": "Mensajes"
+      "messages": "Mensajes",
+      "prices": "Precios"
     },
     "demo": "Vista previa: estos son datos de ejemplo. Cuando la base de datos esté conectada, aquí verás los números reales de Monica.",
     "tiles": {
@@ -870,5 +875,43 @@
     "faqText": "Escríbele directamente a Monica, en alemán o en español.",
     "portalTitle": "¿Dudas sobre un ejercicio o la gramática?",
     "portalText": "Escríbele a Monica. Suele responder en menos de 24 horas."
+  },
+  "pricingAdmin": {
+    "title": "Precios y descuentos",
+    "intro": "Aquí cambias los precios de tus clases y das descuentos, para todos o solo para ciertos alumnos. Los precios nuevos valen para reservas nuevas; las reservas existentes mantienen su precio.",
+    "basePrices": "Precios base (USD)",
+    "save": "Guardar precios",
+    "saved": "Guardado",
+    "products": {
+      "trial": "Clase de prueba (30 min)",
+      "lesson": "Clase individual (60 min)",
+      "pack5": "Paquete de 5",
+      "pack10": "Paquete de 10",
+      "native": "Práctica oral con Dominic"
+    },
+    "discounts": "Descuentos",
+    "none": "Aún no hay descuentos.",
+    "newDiscount": "Nuevo descuento",
+    "for": "¿Para quién?",
+    "everyone": "Todos los alumnos",
+    "percent": "Descuento en %",
+    "appliesTo": "Vale para",
+    "until": "Válido hasta (opcional)",
+    "note": "Nota (solo para ti)",
+    "notePh": "p. ej. promoción de Navidad",
+    "add": "Crear descuento",
+    "delete": "Eliminar",
+    "expired": "vencido",
+    "forAll": "Para todos",
+    "forStudent": "Solo para {name}",
+    "untilLabel": "hasta {date}",
+    "forever": "sin límite",
+    "now": "Lo que pagan ahora los alumnos nuevos",
+    "base": "Precio base",
+    "final": "Precio final",
+    "previewNote": "Vista previa: los cambios solo se guardan en este navegador. Los ves enseguida en la página de inicio y al reservar.",
+    "error": "No funcionó. Revisa los datos.",
+    "youPreview": "alumno de vista previa (tú)",
+    "higherWins": "Si hay varios descuentos, cuenta el más alto."
   }
 }

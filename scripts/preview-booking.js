@@ -94,6 +94,10 @@
   const saveOff = (l) => localStorage.setItem(OFF, JSON.stringify(l));
   const PACKS = { pack5: { size: 5, price: 110, months: 6 }, pack10: { size: 10, price: 200, months: 12 } };
   const PICK = ["trial", "lesson", "pack5", "pack10", "native"];
+  // Preise mit Rabatten aus Monicas Preis-Seite (scripts/preview-pricing.js)
+  const DP = (x) => (window.DCMPrice ? window.DCMPrice.priceFor(x) : { base: PACKS[x]?.price ?? KIND[x].price, final: PACKS[x]?.price ?? KIND[x].price, percent: 0 });
+  const fp = (n) => (Number.isInteger(n) ? String(n) : n.toFixed(2));
+  const discLine = (x) => (DP(x).percent ? `<span class="mt-2 block text-xs font-bold text-coral" data-kind-discount><s class="text-ink-soft">${t("instead", { price: fp(DP(x).base) })}</s> · −${DP(x).percent} %</span>` : "");
 
   // ── Buchungsseite ──
   const picker = document.querySelector("[data-booking]");
@@ -129,7 +133,7 @@
       picker.innerHTML = `<p class="rounded-2xl border-2 border-dashed border-ink/40 bg-paper p-3 text-sm text-ink-soft">${t("previewNote")}</p>
         <section><h2 class="font-display text-2xl font-bold">${t("step1")}</h2><div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">${PICK.map((x) => `
           <button type="button" data-kind="${x}" class="card p-5 text-left ${COLORS[x]} ${st.kind === x ? "ring-2 ring-ink" : "opacity-80"}"><span class="block font-display text-lg font-bold">${t(`kinds.${x}.name`)}</span>
-          <span class="mt-1 block text-sm text-ink-soft">${t(`kinds.${x}.desc`)}</span><span class="mt-3 inline-block rounded-full border border-ink/10 bg-paper px-3 py-0.5 text-sm font-bold">${PACKS[x] ? t("pack.meta", { n: PACKS[x].size, price: PACKS[x].price }) : t("meta", { minutes: KIND[x].minutes, price: KIND[x].price })}</span></button>`).join("")}</div></section>
+          <span class="mt-1 block text-sm text-ink-soft">${t(`kinds.${x}.desc`, { per: PACKS[x] ? fp(Math.round((DP(x).final / PACKS[x].size) * 100) / 100) : "" })}</span><span class="mt-3 inline-block rounded-full border border-ink/10 bg-paper px-3 py-0.5 text-sm font-bold">${PACKS[x] ? t("pack.meta", { n: PACKS[x].size, price: fp(DP(x).final) }) : t("meta", { minutes: KIND[x].minutes, price: fp(DP(x).final) })}</span>${discLine(x)}</button>`).join("")}</div></section>
         <section class="min-w-0"><div class="flex flex-wrap items-baseline justify-between gap-2"><h2 class="font-display text-2xl font-bold">${pack ? t("pack.step2", { n: pack.size }) : t("step2")}</h2><p class="text-sm text-ink-soft">${t("timezone", { tz: tz.replace(/_/g, " ") })}</p></div>
           ${pack ? `<p class="mt-1 max-w-2xl text-ink-soft">${t("pack.hint", { months: pack.months })}</p>` : ""}
           ${slots.length ? `<div class="mt-4 grid gap-6 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)]">${cal}<div class="min-w-0">
@@ -141,9 +145,10 @@
               ${picked.length && picked.length < pack.size ? `<button type="button" data-weekly class="btn btn-light mt-4 !py-2 text-sm">${t("pack.weekly")}</button>` : ""}</div>` : ""}
           </div></div>` : `<p class="card mt-4 p-5">${t("noSlots")}</p>`}</section>
         ${picked.length ? `<section class="card bg-paper p-6" data-confirm><h2 class="font-display text-2xl font-bold">${t("step4")}</h2>
-          ${pack ? `<p class="mt-3 text-lg font-semibold">${t("pack.summary", { name: t(`kinds.${st.kind}.name`), n: picked.length, rest: pack.size - picked.length, price: pack.price })}</p>`
+          ${pack ? `<p class="mt-3 text-lg font-semibold">${t("pack.summary", { name: t(`kinds.${st.kind}.name`), n: picked.length, rest: pack.size - picked.length, price: fp(DP(st.kind).final) })}</p>`
             : `<p class="mt-3 text-lg font-semibold">${t("summary", { kind: t(`kinds.${base}.name`), date: fDay(picked[0]), time: fTime(picked[0]) })}</p>
           ${tz !== "America/Mexico_City" ? `<p class="text-sm text-ink-soft">${t("teacherTime", { time: fTime(picked[0], "America/Mexico_City") })}</p>` : ""}`}
+          ${DP(st.kind).percent ? `<p class="mt-2 text-sm font-bold text-coral" data-confirm-discount>${t("discount", { percent: DP(st.kind).percent })} · ${fp(DP(st.kind).final)} USD <s class="text-ink-soft">${t("instead", { price: fp(DP(st.kind).base) })}</s></p>` : ""}
           <label class="mt-5 grid gap-1.5 text-sm font-bold">${t("note")}<textarea data-note rows="3" maxlength="500" placeholder="${esc(t("notePlaceholder"))}" class="rounded-2xl border border-ink/10 bg-cream px-4 py-3 font-normal">${esc(st.note)}</textarea></label>
           <p class="mt-4 text-sm text-ink-soft">${!pack && base === "lesson" && cr > 0 ? t("credit", { n: cr }) : t("pay")}</p><button type="button" data-submit class="btn btn-primary mt-5">${pack ? t("pack.submit") : t("submit")}</button></section>` : ""}`;
       wireMonth(picker, st, draw);
@@ -167,7 +172,7 @@
       if (sb) sb.onclick = () => {
         const useCredit = !pack && base === "lesson" && cr > 0, pid = "pk-" + Date.now();
         save([...load(), ...picked.map((s, i) => ({ id: `p-${Date.now()}-${i}`, teacher: k.teacher, kind: base, startsAt: s, minutes: k.minutes, status: "requested",
-          price: pack ? pack.price / pack.size : k.price, paid: useCredit, paidWithCredit: useCredit, note: st.note || null, packageId: pack ? pid : null, packSize: pack ? pack.size : null, studentName: studentName() }))]);
+          price: pack ? Math.round((DP(st.kind).final / pack.size) * 100) / 100 : DP(st.kind).final, paid: useCredit, paidWithCredit: useCredit, note: st.note || null, packageId: pack ? pid : null, packSize: pack ? pack.size : null, studentName: studentName() }))]);
         if (pack) setCredits(cr + pack.size - picked.length);
         if (useCredit) setCredits(cr - 1);
         st.done = true; draw();

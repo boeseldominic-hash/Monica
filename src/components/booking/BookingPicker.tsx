@@ -7,6 +7,7 @@ import { LoginForm } from "@/components/LoginForm";
 import { DEMO_AVAILABILITY, KIND, PACKS, PICK_KINDS, freeSlots, isPack, type BookingKind, type PickKind } from "@/lib/booking/slots";
 import { fmtDay, fmtTime, loadPreview, loadPreviewCredits, loadPreviewAvail, loadPreviewTimeOff, previewStudentName, savePreview, savePreviewCredits } from "./store";
 import { MonthGrid, dayKey } from "./MonthGrid";
+import { DEFAULT_PRICING, PREVIEW_STUDENT, fmtPrice, loadPreviewPricing, priceFor, round2, type PricingState } from "@/lib/pricing";
 
 const COLORS: Record<PickKind, string> = { trial: "bg-mint-soft", lesson: "bg-paper", pack5: "bg-sun-soft", pack10: "bg-sun-soft", native: "bg-sky-soft" };
 const WEEK = 7 * 86400_000;
@@ -17,12 +18,17 @@ export function BookingPicker({
   preview,
   loggedIn,
   credits: serverCredits,
+  pricing: serverPricing = DEFAULT_PRICING,
+  studentId = null,
 }: {
   locale: string;
   initialKind: PickKind;
   preview: boolean;
   loggedIn: boolean;
   credits: number;
+  /** Preise und Rabatte (für alle und für diesen Schüler) */
+  pricing?: PricingState;
+  studentId?: string | null;
 }) {
   const t = useTranslations("booking");
   const [kind, setKind] = useState<PickKind>(initialKind);
@@ -38,10 +44,17 @@ export function BookingPicker({
   const [error, setError] = useState<string | null>(null);
   const [reload, setReload] = useState(0);
   const [credits, setCredits] = useState(serverCredits);
+  const [pricingState, setPricingState] = useState(serverPricing);
+  const who = preview ? PREVIEW_STUDENT : studentId;
+  const priceOf = (k: PickKind) => priceFor(pricingState, k, who);
+  const cur = priceOf(kind);
 
   useEffect(() => {
     setTz(Intl.DateTimeFormat().resolvedOptions().timeZone || "UTC");
-    if (preview) setCredits(loadPreviewCredits());
+    if (preview) {
+      setCredits(loadPreviewCredits());
+      setPricingState(loadPreviewPricing(serverPricing));
+    }
   }, [preview]);
 
   // Freie Termine laden (Vorschau: im Browser berechnet, eigene Buchungen und Auszeiten gelten als belegt)
@@ -131,7 +144,7 @@ export function BookingPicker({
         ...loadPreview(),
         ...pickedSorted.map((s, i) => ({
           id: `p-${Date.now()}-${i}`, teacher: info.teacher, kind: base, startsAt: s, minutes: info.minutes, status: "requested" as const,
-          price: pack ? pack.price / pack.size : info.price, paid: useCredit, paidWithCredit: useCredit, note: note || null,
+          price: pack ? round2(cur.final / pack.size) : cur.final, paid: useCredit, paidWithCredit: useCredit, note: note || null,
           packageId: pack ? pid : null, packSize: pack?.size ?? null, studentName: previewStudentName(t("previewStudent")),
         })),
       ]);
@@ -189,10 +202,15 @@ export function BookingPicker({
                 className={`card p-5 text-left transition ${COLORS[k]} ${kind === k ? "ring-2 ring-ink" : "opacity-80 hover:opacity-100"}`}
               >
                 <span className="block font-display text-lg font-bold">{t(`kinds.${k}.name`)}</span>
-                <span className="mt-1 block text-sm text-ink-soft">{t(`kinds.${k}.desc`)}</span>
+                <span className="mt-1 block text-sm text-ink-soft">{t(`kinds.${k}.desc`, { per: p ? fmtPrice(round2(priceOf(k).final / p.size)) : "" })}</span>
                 <span className="mt-3 inline-block rounded-full border border-ink/10 bg-paper px-3 py-0.5 text-sm font-bold">
-                  {p ? t("pack.meta", { n: p.size, price: p.price }) : t("meta", { minutes: KIND[k as BookingKind].minutes, price: KIND[k as BookingKind].price })}
+                  {p ? t("pack.meta", { n: p.size, price: fmtPrice(priceOf(k).final) }) : t("meta", { minutes: KIND[k as BookingKind].minutes, price: fmtPrice(priceOf(k).final) })}
                 </span>
+                {priceOf(k).percent > 0 && (
+                  <span className="mt-2 block text-xs font-bold text-coral" data-kind-discount>
+                    <s className="text-ink-soft">{t("instead", { price: fmtPrice(priceOf(k).base) })}</s> · −{priceOf(k).percent} %
+                  </span>
+                )}
               </button>
             );
           })}
@@ -301,7 +319,7 @@ export function BookingPicker({
           <h2 className="font-display text-2xl font-bold">{t("step4")}</h2>
           {pack ? (
             <p className="mt-3 text-lg font-semibold">
-              {t("pack.summary", { name: t(`kinds.${kind}.name`), n: picked.length, rest: pack.size - picked.length, price: pack.price })}
+              {t("pack.summary", { name: t(`kinds.${kind}.name`), n: picked.length, rest: pack.size - picked.length, price: fmtPrice(cur.final) })}
             </p>
           ) : (
             <>
@@ -310,6 +328,11 @@ export function BookingPicker({
               </p>
               {teacherTz !== tz && <p className="text-sm text-ink-soft">{t("teacherTime", { time: fmtTime(picked[0], locale, teacherTz) })}</p>}
             </>
+          )}
+          {cur.percent > 0 && (
+            <p className="mt-2 text-sm font-bold text-coral" data-confirm-discount>
+              {t("discount", { percent: cur.percent })} · {fmtPrice(cur.final)} USD <s className="text-ink-soft">{t("instead", { price: fmtPrice(cur.base) })}</s>
+            </p>
           )}
           {loggedIn || preview ? (
             <>

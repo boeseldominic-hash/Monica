@@ -149,7 +149,7 @@ language plpgsql security definer set search_path = public as $$
 declare
   v_teacher public.teacher := case when p_kind = 'native' then 'dominic'::public.teacher else 'monica'::public.teacher end;
   v_minutes integer := case when p_kind = 'trial' then 30 else 60 end;
-  v_price numeric := case p_kind when 'trial' then 10 when 'lesson' then 25 else 35 end;
+  v_price numeric := public.effective_price(p_kind::text, auth.uid()); -- Preise/Rabatte: Migration 0006
   v_set public.teacher_settings;
   v_local timestamp;
   v_end time;
@@ -196,7 +196,7 @@ declare
   v_set public.teacher_settings;
   v_pkg uuid;
   v_valid timestamptz := now() + case when p_size = 10 then interval '12 months' else interval '6 months' end;
-  v_price numeric := case when p_size = 10 then 200 else 110 end;
+  v_price numeric := public.effective_price('pack' || p_size, auth.uid()); -- Preise/Rabatte: Migration 0006
   v_start timestamptz;
   v_local timestamp;
   v_end time;
