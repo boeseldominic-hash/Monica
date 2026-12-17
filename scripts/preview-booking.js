@@ -235,6 +235,20 @@
     draw();
   }
 
+
+  // ── Feiertage in Mexiko (wie src/lib/booking/holidays.ts) ──
+  function mxHolidays(y) {
+    const p2 = (n) => String(n).padStart(2, "0"), iso = (m, d) => `${y}-${p2(m)}-${p2(d)}`;
+    const mon = (m, n) => { const f = new Date(Date.UTC(y, m - 1, 1)).getUTCDay(); return iso(m, 1 + ((8 - f) % 7) + (n - 1) * 7); };
+    const a = y % 19, b = Math.floor(y / 100), c = y % 100, d = Math.floor(b / 4), e = b % 4, f = Math.floor((b + 8) / 25), g = Math.floor((b - f + 1) / 3);
+    const h = (19 * a + b - d - g + 15) % 30, i = Math.floor(c / 4), k = c % 4, l = (32 + 2 * e + 2 * i - h - k) % 7, m = Math.floor((a + 11 * h + 22 * l) / 451);
+    const ea = Date.UTC(y, Math.floor((h + l - 7 * m + 114) / 31) - 1, ((h + l - 7 * m + 114) % 31) + 1), sh = (n) => new Date(ea + n * 864e5).toISOString().slice(0, 10);
+    const list = [[iso(1, 1), "newYear", 1], [mon(2, 1), "constitution", 1], [mon(3, 3), "juarez", 1], [sh(-3), "holyThursday", 0], [sh(-2), "goodFriday", 0], [iso(5, 1), "labour", 1],
+      [iso(9, 16), "independence", 1], [iso(11, 2), "deadDay", 0], [mon(11, 3), "revolution", 1], [iso(12, 12), "guadalupe", 0], [iso(12, 25), "christmas", 1]];
+    if (y >= 2024 && (y - 2024) % 6 === 0) list.push([iso(10, 1), "transmission", 1]);
+    return list.map(([day, key, official]) => ({ day, key, official: !!official }));
+  }
+  const upcomingHolidays = (today) => { const y = +today.slice(0, 4), end = `${y + 1}${today.slice(4)}`; return [...mxHolidays(y), ...mxHolidays(y + 1)].filter((h) => h.day >= today && h.day < end).sort((a, b) => a.day.localeCompare(b.day)); };
   // ── Monicas Kalender mit Auszeiten (wie src/components/booking/AdminCalendar.tsx) ──
   const acal = document.querySelector("[data-admin-calendar]");
   if (acal) {
@@ -255,13 +269,15 @@
         if (mid(o.startsAt) && mid(o.endsAt)) return a === z ? `${dShort(a)} · ${t("cal.wholeDay")}` : `${dShort(a)} – ${dShort(z)}`;
         return `${dShort(a)} ${fTime(o.startsAt, TZ)} – ${a === z ? "" : dShort(z) + " "}${fTime(o.endsAt, TZ)}`;
       };
+      const holidays = upcomingHolidays(today);
       const cal = monthHtml(st.month, {
         large: true, from: addDays(today, -62), to: addDays(today, 200), selected: st.day, enabled: () => true,
         cls: (d) => (whole(d) ? "!bg-[repeating-linear-gradient(135deg,var(--color-coral-soft)_0_6px,transparent_6px_12px)]" : ""),
         title: (d) => (byDay.get(d)?.length ? t("cal.lessons", { n: byDay.get(d).length }) : ""),
         inner: (d) => {
           const items = byDay.get(d) || [], part = !whole(d) && offOn(d).length > 0;
-          return `<span class="grid min-w-0 gap-0.5">${whole(d) ? `<span class="truncate rounded bg-coral px-1 text-[10px] font-bold text-white">${t("cal.off")}</span>` : ""}${part ? `<span class="truncate rounded bg-coral-soft px-1 text-[10px] font-bold">${t("cal.partOff")}</span>` : ""}
+          const hol = holidays.find((x) => x.day === d);
+          return `<span class="grid min-w-0 gap-0.5">${hol ? `<span class="hidden truncate text-[10px] font-semibold text-coral sm:block">${t("holidays." + hol.key)}</span>` : ""}${whole(d) ? `<span class="truncate rounded bg-coral px-1 text-[10px] font-bold text-white">${t("cal.off")}</span>` : ""}${part ? `<span class="truncate rounded bg-coral-soft px-1 text-[10px] font-bold">${t("cal.partOff")}</span>` : ""}
             ${items.slice(0, 3).map((b) => `<span class="hidden truncate rounded px-1 text-[10px] font-semibold sm:block ${CHIP[b.status] || "bg-cream"}">${fTime(b.startsAt, TZ)}</span>`).join("")}
             ${items.length ? `<span class="text-[10px] font-bold text-ink-soft ${items.length > 3 ? "" : "sm:hidden"}">${items.length > 3 ? "+" + (items.length - 3) : items.length + " ●"}</span>` : ""}</span>`;
         },
@@ -271,7 +287,7 @@
       const inp = "rounded-xl border-2 border-ink bg-cream px-3 py-2 font-normal";
       acal.innerHTML = `<p class="rounded-2xl border-2 border-dashed border-ink/40 bg-paper p-3 text-sm text-ink-soft">${t("admin.preview")}</p>
         <div class="flex flex-wrap items-center gap-2">${["monica", "dominic"].map((x) => `<button type="button" data-teacher="${x}" class="btn !py-1.5 text-sm ${st.teacher === x ? "btn-primary" : "btn-light"}">${t(x === "monica" ? "admin.teacherMonica" : "admin.teacherDominic")}</button>`).join("")}<span class="ml-auto text-sm text-ink-soft">${t("cal.mexicoTime")}</span></div>
-        <div class="grid gap-6 xl:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)]">${cal}<div class="grid content-start gap-6">
+        <div class="grid items-start gap-6 xl:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)]">${cal}<div class="grid content-start gap-6">
           <section class="card bg-paper p-5" data-day-panel><h2 class="font-display text-xl font-bold">${new Date(`${st.day}T12:00:00Z`).toLocaleDateString(loc, { weekday: "long", day: "numeric", month: "long", timeZone: "UTC" })}</h2>
             ${!dayB.length && !dayO.length ? `<p class="mt-2 text-sm text-ink-soft">${t("cal.emptyDay")}</p>` : ""}
             <ul class="mt-3 grid gap-2">${dayO.map((o) => `<li class="flex items-center gap-2 rounded-xl bg-coral-soft px-3 py-2 text-sm" data-off-row><span class="flex-1"><span class="font-bold">${t("cal.off")}</span> · ${range(o)}${o.note ? " · " + esc(o.note) : ""}</span><button type="button" data-off-remove="${o.id}" class="text-xs font-bold underline">${t("cal.remove")}</button></li>`).join("")}
@@ -284,7 +300,19 @@
               ${f.whole ? "" : `<label class="grid gap-1">${t("cal.startTime")}<input type="time" data-off-start step="1800" value="${f.start}" class="${inp}"></label><label class="grid gap-1">${t("cal.endTime")}<input type="time" data-off-end step="1800" value="${f.end}" class="${inp}"></label>`}
               <label class="col-span-2 grid gap-1">${t("cal.reason")}<input type="text" data-off-note maxlength="200" value="${esc(f.note)}" placeholder="${esc(t("cal.reasonPlaceholder"))}" class="${inp}"></label></div>
             <button type="button" data-off-save class="btn btn-primary mt-4">${t("cal.saveOff")}</button>
-            ${st.msg ? `<p class="mt-3 rounded-xl border-2 border-ink bg-paper p-2 text-sm font-semibold" data-off-msg>${st.msg}</p>` : ""}</section></div></div>`;
+            ${st.msg ? `<p class="mt-3 rounded-xl border-2 border-ink bg-paper p-2 text-sm font-semibold" data-off-msg>${st.msg}</p>` : ""}</section>
+          <section class="card bg-paper p-5" data-holidays><h2 class="font-display text-xl font-bold">${t("cal.holidaysTitle")}</h2><p class="mt-1 text-sm text-ink-soft">${t("cal.holidaysText")}</p>
+            <ul class="mt-3 grid gap-1.5 text-sm">${holidays.map((h) => `<li class="flex items-center gap-2 rounded-xl bg-cream px-3 py-1.5"><span class="w-16 shrink-0 tabular-nums text-ink-soft">${dShort(h.day)}</span>
+              <span class="flex-1">${t("holidays." + h.key)}${h.official ? "" : ` <span class="ml-1 text-xs text-ink-soft">(${t("cal.custom")})</span>`}</span>
+              ${whole(h.day) ? `<span class="text-xs font-bold text-mint">✓ ${t("cal.taken")}</span>` : `<button type="button" data-holiday="${h.day}" class="text-xs font-bold underline">${t("cal.takeOff")}</button>`}</li>`).join("")}</ul>
+            <button type="button" data-holidays-all class="btn btn-light mt-4 !py-2 text-sm">${t("cal.takeAllOfficial")}</button></section></div></div>`;
+      const take = (list) => {
+        const todo = list.filter((h) => !whole(h.day)); if (!todo.length) return;
+        saveOff([...loadOff(), ...todo.map((h, i) => ({ id: `o-${Date.now()}-${i}`, teacher: st.teacher, note: t("holidays." + h.key), startsAt: toUtc(h.day, 0, TZ).toISOString(), endsAt: toUtc(addDays(h.day, 1), 0, TZ).toISOString() }))]);
+        st.msg = t("cal.holidaysSaved", { n: todo.length }); draw();
+      };
+      acal.querySelectorAll("[data-holiday]").forEach((b) => (b.onclick = () => take(holidays.filter((h) => h.day === b.dataset.holiday))));
+      acal.querySelector("[data-holidays-all]").onclick = () => take(holidays.filter((h) => h.official));
       wireMonth(acal, st, draw);
       acal.querySelectorAll("[data-teacher]").forEach((b) => (b.onclick = () => { st.teacher = b.dataset.teacher; st.msg = ""; draw(); }));
       acal.querySelectorAll("[data-cal-day]").forEach((b) => (b.onclick = () => { st.day = b.dataset.calDay; st.form.from = st.form.to = st.day; st.msg = ""; draw(); }));
@@ -308,6 +336,35 @@
     };
     draw();
   }
+  // ── Mein Profil (wie ProfileForm.tsx), gespeichert in diesem Browser ──
+  const prof = document.querySelector("[data-profile]");
+  if (prof) {
+    const PK = "dcm-profile-v1";
+    let p = {}; try { p = JSON.parse(localStorage.getItem(PK) || "{}"); } catch {}
+    const f = { name: prof.querySelector("[data-p-name]"), level: prof.querySelector("[data-p-level]"), locale: prof.querySelector("[data-p-locale]") };
+    if (p.name != null) f.name.value = p.name;
+    if (p.level !== undefined) f.level.value = p.level || "";
+    if (p.locale) f.locale.value = p.locale;
+    const btn = prof.querySelector("[data-p-save]");
+    btn.onclick = () => {
+      localStorage.setItem(PK, JSON.stringify({ name: f.name.value, level: f.level.value || null, locale: f.locale.value }));
+      let m = prof.querySelector("[data-p-msg]");
+      if (!m) { m = document.createElement("span"); m.className = "font-semibold"; m.dataset.pMsg = ""; btn.after(m); }
+      m.textContent = btn.dataset.saved;
+    };
+  }
+
+  // ── Export als CSV ──
+  const exp = document.querySelector("[data-export]");
+  if (exp) exp.onclick = () => {
+    const cell = (v) => `"${String(v).replace(/"/g, '""')}"`, TZ = "America/Mexico_City";
+    const rows = [B.t.admin.csv, ...load().sort((a, b) => a.startsAt.localeCompare(b.startsAt)).map((b) => [
+      new Date(b.startsAt).toLocaleDateString("en-CA", { timeZone: TZ }), fTime(b.startsAt, TZ), t(`kinds.${b.kind}.name`) + (b.packSize ? ` (${t("admin.pack", { n: b.packSize })})` : ""),
+      b.teacher === "monica" ? "Monica" : "Dominic", "", "", "", t(`status.${b.status}`), String(b.price).replace(".", ","), paidLabel(b)])];
+    const blob = new Blob(["\ufeff" + rows.map((r) => r.map(cell).join(";")).join("\r\n")], { type: "text/csv;charset=utf-8" });
+    const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `termine-${new Date().toISOString().slice(0, 10)}.csv`; a.click();
+  };
+
   // ── Meine Zeiten (wie HoursEditor in AdminBoard.tsx), gespeichert in diesem Browser ──
   document.querySelectorAll("[data-hours]").forEach((box) => {
     const teacher = box.dataset.hours, av = B.avail[teacher];

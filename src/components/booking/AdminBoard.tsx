@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import type { Availability, Rule, Teacher } from "@/lib/booking/slots";
-import { fmtDay, fmtTime, loadPreview, loadPreviewAvail, savePreviewAvail, updatePreview, type UiBooking } from "./store";
+import { downloadCsv, fmtDay, fmtTime, loadPreview, loadPreviewAvail, savePreviewAvail, updatePreview, type UiBooking } from "./store";
 
 type Student = { id: string; full_name: string | null; email: string | null };
 type Action = "confirm" | "decline" | "cancel" | "done" | "no_show" | "paid";
@@ -40,6 +40,27 @@ export function AdminBoard({
     setList((l) => l.map((x) => (x.id === b.id ? { ...x, ...patch } : x)));
   }
 
+  function exportCsv() {
+    const h = t.raw("admin.csv") as string[];
+    downloadCsv(
+      list,
+      h,
+      (b) => [
+        new Date(b.startsAt).toLocaleDateString("en-CA", { timeZone: "America/Mexico_City" }),
+        fmtTime(b.startsAt, "de", "America/Mexico_City"),
+        t(`kinds.${b.kind}.name`) + (b.packSize ? ` (${t("admin.pack", { n: b.packSize })})` : ""),
+        b.teacher === "monica" ? "Monica" : "Dominic",
+        b.studentName ?? "",
+        b.studentEmail ?? "",
+        b.studentLevel ?? "",
+        t(`status.${b.status}`),
+        String(b.price).replace(".", ","),
+        b.paidWithCredit ? t("mine.withCredit") : b.paid ? t("mine.paid") : t("mine.unpaid"),
+      ],
+      `termine-${new Date().toISOString().slice(0, 10)}.csv`,
+    );
+  }
+
   const now = Date.now();
   const requests = list.filter((b) => b.status === "requested" && Date.parse(b.startsAt) > now).sort((a, b) => a.startsAt.localeCompare(b.startsAt));
   const upcoming = list.filter((b) => b.status === "confirmed" && Date.parse(b.startsAt) + b.minutes * 60000 > now).sort((a, b) => a.startsAt.localeCompare(b.startsAt));
@@ -69,6 +90,7 @@ export function AdminBoard({
         {(b.studentName || b.studentEmail) && (
           <p className="text-sm text-ink-soft">
             {t("admin.student")}: {b.studentName ?? ""} {b.studentEmail ? `<${b.studentEmail}>` : ""}
+            {b.studentLevel ? ` · ${b.studentLevel}` : ""}
           </p>
         )}
         {b.note && <p className="mt-1 rounded-lg bg-cream p-2 text-sm">„{b.note}“</p>}
@@ -88,6 +110,10 @@ export function AdminBoard({
   return (
     <div className="grid gap-10">
       {preview && <p className="rounded-2xl border-2 border-dashed border-ink/40 bg-paper p-3 text-sm text-ink-soft">{t("admin.preview")}</p>}
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <p className="text-sm text-ink-soft">{t("admin.exportText")}</p>
+        <button type="button" data-export onClick={exportCsv} className="btn btn-light !py-2 text-sm">{t("admin.export")}</button>
+      </div>
       <div className="grid gap-10" data-admin-list>
       <div className="grid grid-cols-2 gap-4 md:grid-cols-4" data-stats>
         {stats.map((s, i) => (

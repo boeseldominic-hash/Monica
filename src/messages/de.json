@@ -575,7 +575,21 @@
         "unpaid": "Noch nicht bezahlt"
       },
       "preview": "Vorschau: Die Daten kommen aus diesem Browser. Mit verbundener Datenbank siehst du hier echte Buchungen.",
-      "pack": "{n}er-Paket"
+      "pack": "{n}er-Paket",
+      "export": "Als Tabelle herunterladen (CSV)",
+      "exportText": "Alle Termine der letzten 12 Monate für Excel oder Google Sheets.",
+      "csv": [
+        "Datum",
+        "Uhrzeit (Mexiko)",
+        "Art",
+        "Mit",
+        "Schüler",
+        "E-Mail",
+        "Niveau",
+        "Status",
+        "Preis USD",
+        "Bezahlt"
+      ]
     },
     "pack": {
       "meta": "{n} × 60 Min. · {price} USD",
@@ -615,7 +629,28 @@
       "offSaved": "Auszeit gespeichert. Diese Zeit ist jetzt nicht mehr buchbar.",
       "offClash": "Auszeit gespeichert. Achtung: {n, plural, one {Ein Termin liegt} other {# Termine liegen}} schon in dieser Zeit. Bitte sag {n, plural, one {ihn} other {sie}} unter „Termine“ ab.",
       "offRemoved": "Auszeit gelöscht.",
-      "offInvalid": "Das Ende muss nach dem Anfang liegen."
+      "offInvalid": "Das Ende muss nach dem Anfang liegen.",
+      "holidaysTitle": "Feiertage in Mexiko",
+      "holidaysText": "Mit einem Tipp als Auszeit eintragen. Dann kann an dem Tag niemand buchen.",
+      "custom": "üblich",
+      "taken": "eingetragen",
+      "takeOff": "Frei nehmen",
+      "takeAllOfficial": "Alle gesetzlichen Feiertage eintragen",
+      "holidaysSaved": "{n, plural, one {Ein Feiertag ist} other {# Feiertage sind}} jetzt als Auszeit eingetragen."
+    },
+    "holidays": {
+      "newYear": "Neujahr",
+      "constitution": "Tag der Verfassung",
+      "juarez": "Geburtstag von Benito Juárez",
+      "holyThursday": "Gründonnerstag",
+      "goodFriday": "Karfreitag",
+      "labour": "Tag der Arbeit",
+      "independence": "Unabhängigkeitstag",
+      "deadDay": "Día de Muertos",
+      "revolution": "Tag der Revolution",
+      "guadalupe": "Virgen de Guadalupe",
+      "christmas": "Weihnachten",
+      "transmission": "Amtsübergabe des Präsidenten"
     }
   },
   "insights": {
@@ -711,5 +746,17 @@
       "reading": "Lesetexte sind noch knifflig. Lies zuerst die Frage, dann such die Stelle im Text.",
       "listening": "Hören ist noch schwer. Hör den Text zuerst langsam, dann normal, und achte auf Schlüsselwörter."
     }
+  },
+  "profile": {
+    "title": "Mein Profil",
+    "text": "So weiß Monica schon vor der ersten Stunde, wo du stehst.",
+    "name": "Name",
+    "level": "Mein Niveau",
+    "unknown": "Weiß ich noch nicht",
+    "locale": "Sprache der Website",
+    "save": "Speichern",
+    "saved": "Gespeichert.",
+    "error": "Speichern hat nicht geklappt.",
+    "levelHint": "Unsicher? Monica bestimmt dein Niveau in der Probestunde."
   }
 }

@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import { useTranslations } from "next-intl";
 import { zonedToUtc, type Teacher } from "@/lib/booking/slots";
 import { MonthGrid, dayKey } from "./MonthGrid";
+import { upcomingHolidays } from "@/lib/booking/holidays";
 import { fmtTime, loadPreview, loadPreviewTimeOff, savePreviewTimeOff, type TimeOff, type UiBooking } from "./store";
 
 const TZ = "America/Mexico_City";
@@ -53,6 +54,39 @@ export function AdminCalendar({ locale, preview, initial, timeOff: initialOff }:
     return myOff.some((o) => Date.parse(o.startsAt) <= a && Date.parse(o.endsAt) >= z);
   };
 
+  /** Auszeiten speichern (Vorschau: im Browser, sonst über die API) */
+  async function saveOffs(entries: TimeOff[]): Promise<TimeOff[] | null> {
+    if (preview) {
+      const next = [...loadPreviewTimeOff(), ...entries];
+      savePreviewTimeOff(next);
+      setOff(next);
+      return entries;
+    }
+    const saved: TimeOff[] = [];
+    for (const entry of entries) {
+      const res = await fetch("/api/admin/auszeit", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(entry) });
+      const data = (await res.json().catch(() => ({}))) as { id?: string };
+      if (!data.id) return null;
+      saved.push({ ...entry, id: data.id });
+    }
+    setOff((o) => [...o, ...saved]);
+    return saved;
+  }
+
+  const holidays = upcomingHolidays(today);
+  const holidayOn = (d: string) => holidays.find((h) => h.day === d);
+  async function takeHolidays(list: typeof holidays) {
+    const todo = list.filter((h) => !wholeDayOff(h.day));
+    if (!todo.length) return;
+    const ok = await saveOffs(
+      todo.map((h, i) => ({
+        id: `o-${Date.now()}-${i}`, teacher, note: t(`holidays.${h.key}`),
+        startsAt: zonedToUtc(h.day, 0, TZ).toISOString(), endsAt: zonedToUtc(addDays(h.day, 1), 0, TZ).toISOString(),
+      })),
+    );
+    setMsg(ok ? t("cal.holidaysSaved", { n: todo.length }) : t("errors.failed"));
+  }
+
   async function addOff() {
     setMsg(null);
     const to = form.to < form.from ? form.from : form.to;
@@ -60,16 +94,7 @@ export function AdminCalendar({ locale, preview, initial, timeOff: initialOff }:
     const endsAt = form.whole ? zonedToUtc(addDays(to, 1), 0, TZ).toISOString() : zonedToUtc(to, minutesOf(form.end), TZ).toISOString();
     if (Date.parse(endsAt) <= Date.parse(startsAt)) return setMsg(t("cal.offInvalid"));
     const entry: TimeOff = { id: `o-${Date.now()}`, teacher, startsAt, endsAt, note: form.note || null };
-    if (preview) {
-      const next = [...loadPreviewTimeOff(), entry];
-      savePreviewTimeOff(next);
-      setOff(next);
-    } else {
-      const res = await fetch("/api/admin/auszeit", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(entry) });
-      const data = (await res.json().catch(() => ({}))) as { id?: string };
-      if (!data.id) return setMsg(t("errors.failed"));
-      setOff((o) => [...o, { ...entry, id: data.id! }]);
-    }
+    if (!(await saveOffs([entry]))) return setMsg(t("errors.failed"));
     // Hinweis, wenn in der Auszeit schon Stunden liegen
     const clash = mine.filter((b) => b.status !== "done" && Date.parse(b.startsAt) < Date.parse(endsAt) && Date.parse(b.startsAt) + b.minutes * 60000 > Date.parse(startsAt));
     setMsg(clash.length ? t("cal.offClash", { n: clash.length }) : t("cal.offSaved"));
@@ -112,7 +137,7 @@ export function AdminCalendar({ locale, preview, initial, timeOff: initialOff }:
         <span className="ml-auto text-sm text-ink-soft">{t("cal.mexicoTime")}</span>
       </div>
 
-      <div className="grid gap-6 xl:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)]">
+      <div className="grid items-start gap-6 xl:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)]">
         <MonthGrid
           large
           locale={locale}
@@ -131,6 +156,7 @@ export function AdminCalendar({ locale, preview, initial, timeOff: initialOff }:
             const partOff = !wholeDayOff(d) && offOn(d).length > 0;
             return (
               <span className="grid min-w-0 gap-0.5">
+                {holidayOn(d) && <span className="hidden truncate text-[10px] font-semibold text-coral sm:block">{t(`holidays.${holidayOn(d)!.key}`)}</span>}
                 {wholeDayOff(d) && <span className="truncate rounded bg-coral px-1 text-[10px] font-bold text-white">{t("cal.off")}</span>}
                 {partOff && <span className="truncate rounded bg-coral-soft px-1 text-[10px] font-bold">{t("cal.partOff")}</span>}
                 {items.slice(0, 3).map((b) => (
@@ -218,6 +244,35 @@ export function AdminCalendar({ locale, preview, initial, timeOff: initialOff }:
               {t("cal.saveOff")}
             </button>
             {msg && <p className="mt-3 rounded-xl border-2 border-ink bg-paper p-2 text-sm font-semibold" role="status" data-off-msg>{msg}</p>}
+          </section>
+
+          <section className="card bg-paper p-5" data-holidays>
+            <h2 className="font-display text-xl font-bold">{t("cal.holidaysTitle")}</h2>
+            <p className="mt-1 text-sm text-ink-soft">{t("cal.holidaysText")}</p>
+            <ul className="mt-3 grid gap-1.5 text-sm">
+              {holidays.map((h) => {
+                const taken = wholeDayOff(h.day);
+                return (
+                  <li key={h.day} className="flex items-center gap-2 rounded-xl bg-cream px-3 py-1.5">
+                    <span className="w-16 shrink-0 tabular-nums text-ink-soft">{new Date(`${h.day}T12:00:00Z`).toLocaleDateString(locale, { day: "numeric", month: "short", timeZone: "UTC" })}</span>
+                    <span className="flex-1">
+                      {t(`holidays.${h.key}`)}
+                      {!h.official && <span className="ml-1 text-xs text-ink-soft">({t("cal.custom")})</span>}
+                    </span>
+                    {taken ? (
+                      <span className="text-xs font-bold text-mint">✓ {t("cal.taken")}</span>
+                    ) : (
+                      <button type="button" data-holiday={h.day} onClick={() => takeHolidays([h])} className="text-xs font-bold underline">
+                        {t("cal.takeOff")}
+                      </button>
+                    )}
+                  </li>
+                );
+              })}
+            </ul>
+            <button type="button" data-holidays-all onClick={() => takeHolidays(holidays.filter((h) => h.official))} className="btn btn-light mt-4 !py-2 text-sm">
+              {t("cal.takeAllOfficial")}
+            </button>
           </section>
         </div>
       </div>

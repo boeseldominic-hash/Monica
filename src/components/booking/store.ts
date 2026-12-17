@@ -21,6 +21,7 @@ export type UiBooking = {
   studentId?: string;
   studentName?: string | null;
   studentEmail?: string | null;
+  studentLevel?: string | null;
 };
 
 const KEY = "dcm-bookings-v1";
@@ -82,4 +83,16 @@ export function savePreviewAvail(teacher: Teacher, patch: AvailPatch) {
     all = JSON.parse(localStorage.getItem(AVAIL) || "{}");
   } catch {}
   localStorage.setItem(AVAIL, JSON.stringify({ ...all, [teacher]: patch }));
+}
+
+/** Buchungen als CSV (Excel-tauglich: Semikolon, UTF-8 mit BOM) herunterladen. */
+export function downloadCsv(list: UiBooking[], head: string[], row: (b: UiBooking) => (string | number)[], file: string) {
+  const cell = (v: string | number) => `"${String(v).replace(/"/g, '""')}"`;
+  const lines = [head, ...[...list].sort((a, b) => a.startsAt.localeCompare(b.startsAt)).map(row)].map((r) => r.map(cell).join(";"));
+  const blob = new Blob(["\ufeff" + lines.join("\r\n")], { type: "text/csv;charset=utf-8" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = file;
+  a.click();
+  URL.revokeObjectURL(a.href);
 }

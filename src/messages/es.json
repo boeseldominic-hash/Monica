@@ -575,7 +575,21 @@
         "unpaid": "Sin pagar"
       },
       "preview": "Vista previa: los datos vienen de este navegador. Con la base de datos conectada verás aquí las reservas reales.",
-      "pack": "paquete de {n}"
+      "pack": "paquete de {n}",
+      "export": "Descargar como tabla (CSV)",
+      "exportText": "Todas las citas de los últimos 12 meses para Excel o Google Sheets.",
+      "csv": [
+        "Fecha",
+        "Hora (México)",
+        "Tipo",
+        "Con",
+        "Alumno",
+        "Correo",
+        "Nivel",
+        "Estado",
+        "Precio USD",
+        "Pago"
+      ]
     },
     "pack": {
       "meta": "{n} × 60 min. · {price} USD",
@@ -615,7 +629,28 @@
       "offSaved": "Tiempo libre guardado. Ese horario ya no se puede reservar.",
       "offClash": "Tiempo libre guardado. Atención: {n, plural, one {ya hay una cita} other {ya hay # citas}} en ese tiempo. Cancélala(s) en «Citas».",
       "offRemoved": "Tiempo libre borrado.",
-      "offInvalid": "El final debe ser después del inicio."
+      "offInvalid": "El final debe ser después del inicio.",
+      "holidaysTitle": "Días festivos en México",
+      "holidaysText": "Márcalos como tiempo libre con un toque. Ese día nadie podrá reservar.",
+      "custom": "habitual",
+      "taken": "marcado",
+      "takeOff": "Tomar libre",
+      "takeAllOfficial": "Marcar todos los feriados oficiales",
+      "holidaysSaved": "{n, plural, one {Un día festivo quedó} other {# días festivos quedaron}} marcado(s) como tiempo libre."
+    },
+    "holidays": {
+      "newYear": "Año Nuevo",
+      "constitution": "Día de la Constitución",
+      "juarez": "Natalicio de Benito Juárez",
+      "holyThursday": "Jueves Santo",
+      "goodFriday": "Viernes Santo",
+      "labour": "Día del Trabajo",
+      "independence": "Día de la Independencia",
+      "deadDay": "Día de Muertos",
+      "revolution": "Día de la Revolución",
+      "guadalupe": "Virgen de Guadalupe",
+      "christmas": "Navidad",
+      "transmission": "Transmisión del Poder Ejecutivo"
     }
   },
   "insights": {
@@ -711,5 +746,17 @@
       "reading": "Las lecturas todavía cuestan. Lee primero la pregunta y luego busca la parte del texto.",
       "listening": "La audición aún es difícil. Escucha primero despacio, luego normal, y fíjate en las palabras clave."
     }
+  },
+  "profile": {
+    "title": "Mi perfil",
+    "text": "Así Monica sabe tu nivel desde antes de la primera clase.",
+    "name": "Nombre",
+    "level": "Mi nivel",
+    "unknown": "Todavía no lo sé",
+    "locale": "Idioma del sitio",
+    "save": "Guardar",
+    "saved": "Guardado.",
+    "error": "No se pudo guardar.",
+    "levelHint": "¿No estás seguro? Monica determina tu nivel en la clase de prueba."
   }
 }

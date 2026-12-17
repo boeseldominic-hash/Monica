@@ -575,7 +575,21 @@
         "unpaid": "Unpaid"
       },
       "preview": "Preview: the data comes from this browser. With the database connected you'll see real bookings here.",
-      "pack": "{n}-lesson package"
+      "pack": "{n}-lesson package",
+      "export": "Download as spreadsheet (CSV)",
+      "exportText": "All bookings from the last 12 months for Excel or Google Sheets.",
+      "csv": [
+        "Date",
+        "Time (Mexico)",
+        "Type",
+        "With",
+        "Student",
+        "Email",
+        "Level",
+        "Status",
+        "Price USD",
+        "Paid"
+      ]
     },
     "pack": {
       "meta": "{n} × 60 min. · {price} USD",
@@ -615,7 +629,28 @@
       "offSaved": "Time off saved. This time can no longer be booked.",
       "offClash": "Time off saved. Note: {n, plural, one {one booking is} other {# bookings are}} already in this time. Please cancel {n, plural, one {it} other {them}} under “Bookings”.",
       "offRemoved": "Time off deleted.",
-      "offInvalid": "The end must be after the start."
+      "offInvalid": "The end must be after the start.",
+      "holidaysTitle": "Holidays in Mexico",
+      "holidaysText": "Add them as time off with one tap. Nobody can book on that day.",
+      "custom": "customary",
+      "taken": "added",
+      "takeOff": "Take off",
+      "takeAllOfficial": "Add all official holidays",
+      "holidaysSaved": "{n, plural, one {One holiday is} other {# holidays are}} now added as time off."
+    },
+    "holidays": {
+      "newYear": "New Year's Day",
+      "constitution": "Constitution Day",
+      "juarez": "Benito Juárez's birthday",
+      "holyThursday": "Holy Thursday",
+      "goodFriday": "Good Friday",
+      "labour": "Labour Day",
+      "independence": "Independence Day",
+      "deadDay": "Day of the Dead",
+      "revolution": "Revolution Day",
+      "guadalupe": "Our Lady of Guadalupe",
+      "christmas": "Christmas",
+      "transmission": "Presidential inauguration"
     }
   },
   "insights": {
@@ -711,5 +746,17 @@
       "reading": "Reading texts are still tricky. Read the question first, then look for the right part of the text.",
       "listening": "Listening is still hard. Play the text slowly first, then at normal speed, and listen for key words."
     }
+  },
+  "profile": {
+    "title": "My profile",
+    "text": "This way Monica knows your level before the first lesson.",
+    "name": "Name",
+    "level": "My level",
+    "unknown": "I don't know yet",
+    "locale": "Website language",
+    "save": "Save",
+    "saved": "Saved.",
+    "error": "Saving failed.",
+    "levelHint": "Not sure? Monica will assess your level in the trial lesson."
   }
 }
