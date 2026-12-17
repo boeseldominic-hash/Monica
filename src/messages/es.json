@@ -739,7 +739,8 @@
     },
     "previewStudent": "Alumno (vista previa)",
     "discount": "Tu descuento: −{percent} %",
-    "instead": "en vez de {price} USD"
+    "instead": "en vez de {price} USD",
+    "placementNote": "Test de nivel: {level}"
   },
   "insights": {
     "tabs": {
@@ -1104,5 +1105,43 @@
         "text": "Prueba los 13 tipos de ejercicio."
       }
     }
+  },
+  "placement": {
+    "nav": "Test de nivel",
+    "kicker": "Test de nivel",
+    "title": "¿Qué nivel de alemán tengo?",
+    "subtitle": "Gratis y sin registro, en unos 5 a 10 minutos. Las preguntas se vuelven más difíciles mientras aciertes.",
+    "rules": [
+      "Hay 4 preguntas por nivel. Con 3 correctas subes al siguiente.",
+      "No adivines. Si no sabes algo, toca «No lo sé».",
+      "Al final verás tu nivel y cómo seguir."
+    ],
+    "start": "Empezar el test",
+    "beginner": "Todavía no hablo nada de alemán",
+    "question": "Pregunta {n}",
+    "level": "Nivel {level}",
+    "help": "Elige la opción correcta para el espacio.",
+    "dontKnow": "No lo sé",
+    "resultKicker": "Tu resultado",
+    "resultTitle": "Tu nivel: {level}",
+    "resultStart": "Empiezas en A1",
+    "resultStartText": "No pasa nada, todos empiezan aquí. Con Monica aprendes desde cero, paso a paso y con explicaciones en español.",
+    "detail": "Así te fue por nivel",
+    "detailRow": "{correct} de {total} correctas",
+    "liveTitle": "Aprender con Monica",
+    "liveText": "Monica da clases en vivo de A1 a B1. En la clase de prueba (30 minutos) hablan de tu meta y tu plan de estudio.",
+    "liveCta": "Reservar clase de prueba",
+    "practiceCta": "Practicar nivel {level}",
+    "selfTitle": "Sigue en la plataforma",
+    "selfText": "A partir de B2 sigues aprendiendo por tu cuenta en la plataforma, con lecturas, comprensión auditiva, transformación de frases y formación de palabras. Para hablar está la práctica de conversación con Dominic.",
+    "nativeCta": "Reservar práctica de conversación",
+    "again": "Repetir el test",
+    "saved": "Guardamos tu nivel en tu perfil.",
+    "disclaimer": "El test es una orientación, no un certificado oficial.",
+    "last": "Último resultado: {level}",
+    "teaserTitle": "¿Qué nivel tengo?",
+    "teaserText": "Descúbrelo en pocos minutos, gratis y sin registro.",
+    "teaserCta": "Hacer el test de nivel",
+    "bookingNote": "Test de nivel: {level}"
   }
 }

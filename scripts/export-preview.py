@@ -17,7 +17,7 @@ MODULE_PAGES.update({f"lernen/module/goethe/{l}": f"g-{l}" for l in LEVELS})
 LEARN = ["lernen", "lernen/archiv", "lernen/vokabeln", "lernen/module", "lernen/module/goethe"] + list(MODULE_PAGES) + [f"lernen/ueben/{l}" for l in LEVELS]
 BOOK = ["buchen", "schueler", "admin", "admin/kalender", "admin/preise", "abo"]
 CHAT = ["nachrichten", "admin/nachrichten"]
-PAGES = ["", "grammatik", "datenschutz", "agb"] + [f"grammatik/{s}" for s in SLUGS] + LEARN + BOOK + CHAT + ["admin/insights", "lernen/statistik"]
+PAGES = ["", "grammatik", "datenschutz", "agb"] + [f"grammatik/{s}" for s in SLUGS] + LEARN + BOOK + CHAT + ["admin/insights", "lernen/statistik", "einstufung"]
 ALL_MESSAGES = {l: json.loads((pathlib.Path(__file__).parent.parent / f"src/messages/{l}.json").read_text()) for l in LOCALES}
 MESSAGES = {l: m["learn"] for l, m in ALL_MESSAGES.items()}
 LEARN_JS = (pathlib.Path(__file__).parent / "preview-learn.js").read_text()
@@ -39,6 +39,8 @@ def vocab_dict(loc):
 
 CHAT_DEMO = json.loads((pathlib.Path(__file__).parent.parent / "src/content/chat-demo.json").read_text())
 STATS_JS = (pathlib.Path(__file__).parent / "preview-stats.js").read_text()
+PLACEMENT_JS = (pathlib.Path(__file__).parent / "preview-placement.js").read_text()
+PLACEMENT_Q = json.loads((pathlib.Path(__file__).parent.parent / "src/content/placement.json").read_text())
 SRS_JS = (pathlib.Path(__file__).parent / "preview-srs.js").read_text()
 # Startwerte der Wochenzeiten (wie DEMO_AVAILABILITY in src/lib/booking/slots.ts)
 AVAIL = {"monica": {"timezone": "America/Mexico_City", "leadHours": 12, "horizonDays": 92, "blocked": [],
@@ -158,6 +160,11 @@ for loc in LOCALES:
         if page == "lernen/statistik":
             data = {"t": ALL_MESSAGES[loc]["stats"], "locale": loc, "links": {"learn": fname(loc, "lernen"), "grammar": fname(loc, "grammatik")}}
             script += "<script>window.STATS=%s;</script><script>%s</script>" % (json.dumps(data, ensure_ascii=False).replace("</", "<\\/"), STATS_JS)
+        if page == "einstufung":
+            data = {"t": ALL_MESSAGES[loc]["placement"], "levels": ALL_MESSAGES[loc]["levels"]["items"], "questions": PLACEMENT_Q,
+                    "links": {"trial": fname(loc, "buchen") + "?art=trial", "native": fname(loc, "buchen") + "?art=native",
+                              "practice": {l.upper(): fname(loc, f"lernen/ueben/{l}") for l in LEVELS}}}
+            script += "<script>window.PLACEMENT=%s;</script><script>%s</script>" % (json.dumps(data, ensure_ascii=False).replace("</", "<\\/"), PLACEMENT_JS)
         # Chat auf allen Seiten (Abzeichen in der Navigation), Gespräche auf den Nachrichtenseiten
         data = {"t": ALL_MESSAGES[loc]["chat"], "locale": loc, "page": page, "me": ALL_MESSAGES[loc]["booking"]["previewStudent"], "demo": CHAT_DEMO,
                 "links": {"admin": fname(loc, "admin/nachrichten"), "student": fname(loc, "nachrichten")}}

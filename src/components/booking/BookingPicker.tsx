@@ -40,6 +40,15 @@ export function BookingPicker({
   const [day, setDay] = useState<string | null>(null);
   const [picked, setPicked] = useState<string[]>([]);
   const [note, setNote] = useState("");
+  // Ergebnis des Einstufungstests als Notiz für Monica vorschlagen
+  useEffect(() => {
+    if (base !== "trial") return;
+    try {
+      const r = JSON.parse(localStorage.getItem("dcm-placement-v1") || "null");
+      if (r?.level) setNote((n) => n || t("placementNote", { level: r.level }));
+    } catch {}
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [base]);
   const [state, setState] = useState<"idle" | "sending" | "done">("idle");
   const [error, setError] = useState<string | null>(null);
   const [reload, setReload] = useState(0);

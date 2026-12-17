@@ -1,0 +1,74 @@
+{
+  "A1": [
+    ["Ich ___ Maria.", "heiße", "heißt", "heißen", "heiß"],
+    ["„Wo ___ du?“ – „Ich wohne in Puebla.“", "wohnst", "wohne", "wohnt", "wohnen"],
+    ["„Wie alt ___ du?“ – „Ich bin 25.“", "bist", "bin", "ist", "sind"],
+    ["Ich habe ___ Bruder und eine Schwester.", "einen", "ein", "eine", "einer"],
+    ["Der Monat nach Januar ist der ___.", "Februar", "März", "Dezember", "Montag"],
+    ["Wir ___ aus Mexiko.", "kommen", "kommt", "komme", "kommst"],
+    ["„Hast du ein Auto?“ – „Nein, ich habe ___ Auto.“", "kein", "keine", "nicht", "nein"],
+    ["Die Kinder ___ im Park.", "spielen", "spielt", "spiele", "spielst"],
+    ["„Wie spät ist es?“ – „Es ist ___.“", "drei Uhr", "drei Jahre", "drei Euro", "drei Tage"],
+    ["Das ist ___ Lehrerin. Sie heißt Frau Weber.", "meine", "mein", "meinen", "meiner"]
+  ],
+  "A2": [
+    ["Gestern ___ ich ins Kino gegangen.", "bin", "habe", "war", "hatte"],
+    ["Ich helfe ___ Mutter in der Küche.", "meiner", "meine", "meinen", "mein"],
+    ["Ich kann heute nicht kommen, ___ ich krank bin.", "weil", "denn", "aber", "deshalb"],
+    ["Mein Bruder ist zwei Jahre ___ als ich.", "älter", "alt", "am ältesten", "älteste"],
+    ["Wir treffen uns ___ Montag.", "am", "im", "um", "in"],
+    ["Das Buch liegt ___ dem Tisch.", "auf", "zu", "nach", "aus"],
+    ["Kannst du mir bitte das Salz ___?", "geben", "gibst", "gegeben", "gab"],
+    ["Ich interessiere ___ sehr für Musik.", "mich", "mir", "sich", "dich"],
+    ["Früher ___ ich nie Zeit für Sport.", "hatte", "hat", "habe", "hätten"],
+    ["Am Wochenende fahre ich ___ meiner Tante.", "zu", "nach", "bei", "in"]
+  ],
+  "B1": [
+    ["Das ist der Mann, ___ ich gestern geholfen habe.", "dem", "den", "der", "dessen"],
+    ["Wenn ich mehr Zeit ___, würde ich mehr reisen.", "hätte", "habe", "hatte", "haben"],
+    ["Ich warte schon seit einer Stunde ___ den Bus.", "auf", "für", "an", "nach"],
+    ["Das Haus ___ im Jahr 1950 gebaut.", "wurde", "wird", "hat", "war geworden"],
+    ["___ des schlechten Wetters sind wir zu Hause geblieben.", "Wegen", "Trotz", "Statt", "Außer"],
+    ["Er hat vergessen, die Tür ___.", "abzuschließen", "abschließen", "zu abschließen", "abgeschlossen"],
+    ["Ich weiß nicht, ___ er heute noch kommt.", "ob", "wenn", "als", "welche"],
+    ["___ ich jung war, habe ich in Berlin gewohnt.", "Als", "Wenn", "Wann", "Ob"],
+    ["Sie spricht nicht nur Deutsch, ___ auch Französisch.", "sondern", "aber", "oder", "denn"],
+    ["Ich habe mir einen ___ Mantel gekauft.", "warmen", "warme", "warmer", "warmes"]
+  ],
+  "B2": [
+    ["Der Bericht muss bis Freitag ___ werden.", "fertiggestellt", "fertigstellen", "fertigzustellen", "fertiggestellt worden"],
+    ["Er tut so, als ___ er alles wüsste.", "ob", "wenn", "dass", "wie"],
+    ["Je länger ich warte, ___ nervöser werde ich.", "desto", "als", "so", "wie"],
+    ["Die Entscheidung, ___ wir lange diskutiert haben, war richtig.", "über die", "die", "der", "worüber"],
+    ["___ der Verhandlungen wurde keine Einigung erzielt.", "Während", "Seit", "Nach", "Bis"],
+    ["Die Firma hat sich ___ einen neuen Standort entschieden.", "für", "zu", "an", "über"],
+    ["Hättest du mich angerufen, ___ ich dich abgeholt.", "hätte", "würde", "wäre", "habe"],
+    ["Wir sind wegen ___ starken Regens zu Hause geblieben.", "des", "dem", "den", "der"],
+    ["Sie hat die Prüfung bestanden, ___ sie kaum gelernt hatte.", "obwohl", "weil", "damit", "sodass"],
+    ["Das Problem lässt sich nicht so leicht ___.", "lösen", "gelöst", "zu lösen", "löst"]
+  ],
+  "C1": [
+    ["Die Maßnahmen ___ sich als wirkungslos.", "erwiesen", "bewiesen", "verwiesen", "zuwiesen"],
+    ["Die Studie ___ zu dem Schluss, dass mehr Forschung nötig ist.", "kommt", "nimmt", "bringt", "führt"],
+    ["Der Antrag ist bis spätestens 30. Juni ___.", "einzureichen", "eingereicht", "einreichen", "einreichend"],
+    ["___ der Tatsache, dass die Kosten gestiegen sind, müssen wir sparen.", "Angesichts", "Anstelle", "Mittels", "Zwecks"],
+    ["Die von der Regierung ___ Reform stößt auf Kritik.", "geplante", "planende", "geplant", "geplanten"],
+    ["Das Projekt wurde aus Kostengründen auf Eis ___.", "gelegt", "gestellt", "gesetzt", "gebracht"],
+    ["Laut Polizei ___ der Fahrer viel zu schnell gefahren sein.", "soll", "will", "muss", "darf"],
+    ["Es bleibt abzuwarten, ___ sich die Lage entwickeln wird.", "wie", "welche", "worum", "dessen"],
+    ["Sie hat sich ___ ihrer Erfahrung gegen die anderen Bewerber durchgesetzt.", "aufgrund", "anhand", "anstatt", "entgegen"],
+    ["Er ist ein ___ Kenner der deutschen Literatur.", "ausgewiesener", "ausgewiesen", "ausweisender", "ausgewiesenen"]
+  ],
+  "C2": [
+    ["Seine Argumente sind nicht von der Hand zu ___.", "weisen", "legen", "nehmen", "geben"],
+    ["Die Verhandlungen gestalteten sich ___ schwierig.", "überaus", "überhaupt", "übrigens", "überdies"],
+    ["Er ließ keinen Zweifel ___ aufkommen, dass er zurücktreten würde.", "daran", "darüber", "davon", "darauf"],
+    ["Ungeachtet ___ Einwände wurde das Gesetz verabschiedet.", "zahlreicher", "zahlreichen", "zahlreiche", "zahlreich"],
+    ["Das Unternehmen sah sich ___, Stellen abzubauen.", "gezwungen", "zwingend", "erzwungen", "gezwungenen"],
+    ["Der Minister ___ die Vorwürfe entschieden zurück.", "wies", "warf", "stieß", "legte"],
+    ["Eine Koryphäe ist eine ___.", "anerkannte Expertin", "blutige Anfängerin", "scharfe Kritikerin", "neue Konkurrentin"],
+    ["Was die Finanzierung ___, sind noch viele Fragen offen.", "anbelangt", "belangt", "gelangt", "verlangt"],
+    ["Er hat sich das Rauchen endlich ___.", "abgewöhnt", "abgewohnt", "entwöhnt", "ausgewöhnt"],
+    ["Diese Zahlen sind mit Vorsicht zu ___.", "genießen", "nehmen", "sehen", "halten"]
+  ]
+}

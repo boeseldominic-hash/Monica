@@ -103,6 +103,7 @@
   const picker = document.querySelector("[data-booking]");
   if (picker) {
     const st = { kind: new URLSearchParams(location.search).get("art") || "trial", day: null, picked: [], note: "", done: false, month: null };
+    try { const pl = JSON.parse(localStorage.getItem("dcm-placement-v1") || "null"); if (st.kind === "trial" && pl?.level) st.note = t("placementNote", { level: pl.level }); } catch {}
     if (!PICK.includes(st.kind)) st.kind = "trial";
     const COLORS = { trial: "bg-mint-soft", lesson: "bg-paper", pack5: "bg-sun-soft", pack10: "bg-sun-soft", native: "bg-sky-soft" };
     const draw = () => {

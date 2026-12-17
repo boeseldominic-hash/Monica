@@ -7,6 +7,7 @@ import { PixelSchnauzer } from "./PixelSchnauzer";
 
 export async function Footer() {
   const t = await getTranslations("footer");
+  const tp = await getTranslations("placement");
   // Link zu Monicas Übersicht: in der Vorschau immer, sonst nur für Admin
   const showAdmin = !isSupabaseConfigured || (await getViewer())?.role === "admin";
   return (
@@ -21,6 +22,7 @@ export async function Footer() {
         </div>
         <ul className="grid gap-2 text-sm font-semibold sm:justify-self-end">
           <li><Link href="/lernen" className="hover:text-sun">{t("platform")}</Link></li>
+          <li><Link href="/einstufung" className="hover:text-sun">{tp("nav")}</Link></li>
           <li><Link href="/datenschutz" className="hover:text-sun">{t("privacy")}</Link></li>
           <li><Link href="/agb" className="hover:text-sun">{t("terms")}</Link></li>
           {showAdmin && (

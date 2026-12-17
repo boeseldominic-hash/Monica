@@ -739,7 +739,8 @@
     },
     "previewStudent": "Schüler (Vorschau)",
     "discount": "Dein Rabatt: −{percent} %",
-    "instead": "statt {price} USD"
+    "instead": "statt {price} USD",
+    "placementNote": "Einstufungstest: {level}"
   },
   "insights": {
     "tabs": {
@@ -1104,5 +1105,43 @@
         "text": "Probiere alle 13 Übungsarten aus."
       }
     }
+  },
+  "placement": {
+    "nav": "Einstufungstest",
+    "kicker": "Einstufungstest",
+    "title": "Welches Niveau habe ich?",
+    "subtitle": "Kostenlos und ohne Anmeldung, in etwa 5 bis 10 Minuten. Die Fragen werden schwerer, solange du richtig antwortest.",
+    "rules": [
+      "Pro Niveau kommen 4 Fragen. Mit 3 richtigen geht es eine Stufe höher.",
+      "Rate nicht. Wenn du etwas nicht weißt, tippe auf „Weiß ich nicht“.",
+      "Am Ende siehst du dein Niveau und wie es weitergeht."
+    ],
+    "start": "Test starten",
+    "beginner": "Ich kann noch kein Deutsch",
+    "question": "Frage {n}",
+    "level": "Niveau {level}",
+    "help": "Wähle die passende Lösung für die Lücke.",
+    "dontKnow": "Weiß ich nicht",
+    "resultKicker": "Dein Ergebnis",
+    "resultTitle": "Dein Niveau: {level}",
+    "resultStart": "Du startest bei A1",
+    "resultStartText": "Kein Problem, alle fangen hier an. Mit Monica lernst du von Anfang an Schritt für Schritt, auf Spanisch erklärt.",
+    "detail": "So lief es pro Niveau",
+    "detailRow": "{correct} von {total} richtig",
+    "liveTitle": "Lernen mit Monica",
+    "liveText": "Monica unterrichtet live von A1 bis B1. In der Probestunde (30 Minuten) besprecht ihr dein Ziel und deinen Lernplan.",
+    "liveCta": "Probestunde buchen",
+    "practiceCta": "Auf Niveau {level} üben",
+    "selfTitle": "Weiter auf der Lernplattform",
+    "selfText": "Ab B2 lernst du selbstständig auf der Lernplattform weiter, mit Lesetexten, Hörtraining, Umformungen und Wortbildung. Zum Sprechen gibt es die Sprechpraxis mit Dominic.",
+    "nativeCta": "Sprechpraxis buchen",
+    "again": "Test wiederholen",
+    "saved": "Wir haben dein Niveau in deinem Profil gespeichert.",
+    "disclaimer": "Der Test gibt dir eine Orientierung und ist kein offizielles Zertifikat.",
+    "last": "Letztes Ergebnis: {level}",
+    "teaserTitle": "Welches Niveau habe ich?",
+    "teaserText": "Finde es in wenigen Minuten heraus, kostenlos und ohne Anmeldung.",
+    "teaserCta": "Zum Einstufungstest",
+    "bookingNote": "Einstufungstest: {level}"
   }
 }

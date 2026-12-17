@@ -739,7 +739,8 @@
     },
     "previewStudent": "Student (preview)",
     "discount": "Your discount: −{percent}%",
-    "instead": "instead of {price} USD"
+    "instead": "instead of {price} USD",
+    "placementNote": "Placement test: {level}"
   },
   "insights": {
     "tabs": {
@@ -1104,5 +1105,43 @@
         "text": "Try all 13 exercise types."
       }
     }
+  },
+  "placement": {
+    "nav": "Placement test",
+    "kicker": "Placement test",
+    "title": "What's my German level?",
+    "subtitle": "Free, no sign-up, about 5 to 10 minutes. The questions get harder as long as you answer correctly.",
+    "rules": [
+      "There are 4 questions per level. Get 3 right and you move up a level.",
+      "Don't guess. If you don't know, tap “I don't know”.",
+      "At the end you'll see your level and what comes next."
+    ],
+    "start": "Start the test",
+    "beginner": "I don't speak any German yet",
+    "question": "Question {n}",
+    "level": "Level {level}",
+    "help": "Choose the right answer for the gap.",
+    "dontKnow": "I don't know",
+    "resultKicker": "Your result",
+    "resultTitle": "Your level: {level}",
+    "resultStart": "You start at A1",
+    "resultStartText": "No problem, everyone starts here. With Monica you learn from scratch, step by step, with explanations in Spanish or German.",
+    "detail": "How it went per level",
+    "detailRow": "{correct} of {total} correct",
+    "liveTitle": "Learn with Monica",
+    "liveText": "Monica teaches live from A1 to B1. In the trial lesson (30 minutes) you talk about your goal and your study plan.",
+    "liveCta": "Book a trial lesson",
+    "practiceCta": "Practise level {level}",
+    "selfTitle": "Continue on the platform",
+    "selfText": "From B2 you keep learning on your own on the platform, with reading, listening, sentence transformation and word building. For speaking there is conversation practice with Dominic.",
+    "nativeCta": "Book conversation practice",
+    "again": "Take the test again",
+    "saved": "Your level has been saved to your profile.",
+    "disclaimer": "The test gives you a guideline and is not an official certificate.",
+    "last": "Last result: {level}",
+    "teaserTitle": "What's my level?",
+    "teaserText": "Find out in a few minutes, free and without signing up.",
+    "teaserCta": "Take the placement test",
+    "bookingNote": "Placement test: {level}"
   }
 }

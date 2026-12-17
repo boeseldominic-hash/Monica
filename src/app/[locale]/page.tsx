@@ -84,6 +84,9 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                   {t("hero.secondary")}
                 </a>
               </div>
+              <Link href="/einstufung" className="mt-4 inline-block font-semibold text-ink-soft underline decoration-coral decoration-2 underline-offset-4 hover:text-ink" data-placement-link>
+                {t("placement.teaserTitle")} {t("placement.teaserCta")} →
+              </Link>
               <ul className="mt-9 flex flex-wrap gap-2">
                 {badges.map((b, i) => (
                   <li key={b} className={`rounded-full px-3.5 py-1.5 text-sm font-semibold ${["bg-mint-soft", "bg-sky-soft", "bg-sun-soft"][i % 3]}`}>
@@ -185,6 +188,20 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                 </Reveal>
               ))}
             </div>
+            <Reveal>
+              <div className="mt-8 flex flex-col items-start gap-5 rounded-[1.6rem] border-2 border-dashed border-ink/30 bg-cream p-6 sm:flex-row sm:items-center sm:justify-between" data-placement-teaser>
+                <div className="flex items-center gap-4">
+                  <span aria-hidden className="grid h-14 w-14 shrink-0 place-items-center rounded-2xl bg-sun font-display text-2xl font-bold">?</span>
+                  <div>
+                    <h3 className="font-display text-2xl font-semibold">{t("placement.teaserTitle")}</h3>
+                    <p className="text-ink-soft">{t("placement.teaserText")}</p>
+                  </div>
+                </div>
+                <Link href="/einstufung" className="btn btn-primary shrink-0">
+                  {t("placement.teaserCta")} →
+                </Link>
+              </div>
+            </Reveal>
           </div>
         </section>
 
