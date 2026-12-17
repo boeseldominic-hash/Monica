@@ -250,10 +250,10 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                 color="bg-sun-soft"
                 badge={t("pricing.popular")}
                 cta={t("pricing.choose")}
-                href={bookHref(locale, "lesson")}
+                href={bookHref(locale, "pack5")}
                 highlight
               />
-              <PriceCard title={t("pricing.pack10")} price={pricing.pack10} note={t("pricing.perLesson", { price: pricing.pack10 / 10 })} color="bg-paper" cta={t("pricing.choose")} href={bookHref(locale, "lesson")} />
+              <PriceCard title={t("pricing.pack10")} price={pricing.pack10} note={t("pricing.perLesson", { price: pricing.pack10 / 10 })} color="bg-paper" cta={t("pricing.choose")} href={bookHref(locale, "pack10")} />
             </div>
             <Reveal delay={0.05}>
               <div className="card mt-8 flex flex-col items-start gap-6 bg-sky-soft p-7 md:flex-row md:items-center">

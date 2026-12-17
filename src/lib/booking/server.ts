@@ -16,18 +16,22 @@ export type Booking = {
   paid: boolean;
   paidWithCredit: boolean;
   note: string | null;
+  packageId?: string | null;
+  packSize?: number | null;
   meetLink?: string | null;
 };
 
 type Row = {
   id: string; student_id: string; teacher: Teacher; kind: BookingKind; starts_at: string; minutes: number;
-  status: BookingStatus; price_usd: number | string; paid: boolean; paid_with_credit: boolean; note: string | null;
+  status: BookingStatus; price_usd: number | string; paid: boolean; paid_with_credit: boolean; note: string | null; package_id?: string | null;
+  packages?: { size: number } | null;
   profiles?: { full_name: string | null; email: string | null } | null;
 };
 
 export const toBooking = (r: Row, meet?: Record<string, string | null>): Booking => ({
   id: r.id, studentId: r.student_id, teacher: r.teacher, kind: r.kind, startsAt: r.starts_at, minutes: r.minutes,
   status: r.status, price: Number(r.price_usd), paid: r.paid, paidWithCredit: r.paid_with_credit, note: r.note,
+  packageId: r.package_id ?? null, packSize: r.packages?.size ?? null,
   studentName: r.profiles?.full_name ?? null, studentEmail: r.profiles?.email ?? null,
   // Den Meet-Link sehen Schüler erst nach der Bestätigung.
   meetLink: r.status === "confirmed" ? meet?.[r.teacher] ?? null : null,
@@ -46,7 +50,7 @@ export async function loadAvailability(teacher: Teacher): Promise<Availability> 
     teacher,
     timezone: set?.timezone ?? "America/Mexico_City",
     leadHours: set?.lead_hours ?? 12,
-    horizonDays: set?.horizon_days ?? 28,
+    horizonDays: set?.horizon_days ?? 92,
     rules: (rules ?? []).map((r) => ({ weekday: r.weekday, start: String(r.start_time).slice(0, 5), end: String(r.end_time).slice(0, 5) })),
     blocked: (blocked ?? []).map((b) => b.day as string),
   };
@@ -74,7 +78,7 @@ export async function loadStudentData(studentId: string) {
   const db = createAdminClient();
   if (!db) return { bookings: [] as Booking[], credits: 0 };
   const [{ data }, { data: credits }, meet] = await Promise.all([
-    db.from("bookings").select("*").eq("student_id", studentId).order("starts_at", { ascending: false }).limit(100),
+    db.from("bookings").select("*, packages(size)").eq("student_id", studentId).order("starts_at", { ascending: false }).limit(100),
     db.from("lesson_credits").select("delta, valid_until").eq("student_id", studentId),
     loadMeetLinks(),
   ]);
@@ -88,12 +92,13 @@ export async function loadAdminData() {
   const db = createAdminClient();
   if (!db) return null;
   const since = new Date(Date.now() - 60 * 86400_000).toISOString();
-  const [{ data }, monica, dominic, { data: settings }, { data: students }] = await Promise.all([
-    db.from("bookings").select("*, profiles:student_id(full_name, email)").gte("starts_at", since).order("starts_at"),
+  const [{ data }, monica, dominic, { data: settings }, { data: students }, { data: off }] = await Promise.all([
+    db.from("bookings").select("*, packages(size), profiles:student_id(full_name, email)").gte("starts_at", since).order("starts_at"),
     loadAvailability("monica"),
     loadAvailability("dominic"),
     db.from("teacher_settings").select("teacher, meet_link"),
     db.from("profiles").select("id, full_name, email").eq("role", "student").order("created_at", { ascending: false }).limit(500),
+    db.from("time_off").select("id, teacher, starts_at, ends_at, note").gte("ends_at", since).order("starts_at"),
   ]);
   const meet = Object.fromEntries((settings ?? []).map((s) => [s.teacher, s.meet_link as string | null]));
   return {
@@ -101,5 +106,6 @@ export async function loadAdminData() {
     availability: { monica, dominic },
     meet,
     students: (students ?? []) as { id: string; full_name: string | null; email: string | null }[],
+    timeOff: (off ?? []).map((o) => ({ id: o.id as string, teacher: o.teacher as Teacher, startsAt: o.starts_at as string, endsAt: o.ends_at as string, note: o.note as string | null })),
   };
 }

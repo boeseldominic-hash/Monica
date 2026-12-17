@@ -449,11 +449,11 @@
   },
   "booking": {
     "title": "Book a lesson",
-    "subtitle": "Choose the type of lesson, a day and a time. Monica confirms your booking and sends you the Google Meet link.",
+    "subtitle": "Choose a lesson or a package, then the day and time in the calendar. Monica confirms your dates and sends you the Google Meet link.",
     "step1": "1. What would you like to book?",
     "step2": "2. Choose a day",
     "step3": "3. Choose a time",
-    "step4": "4. Send request",
+    "step4": "3. Send request",
     "kinds": {
       "trial": {
         "name": "Trial lesson with Monica",
@@ -466,6 +466,14 @@
       "native": {
         "name": "Speaking practice with Dominic",
         "desc": "60 minutes of conversation with a native speaker, all levels."
+      },
+      "pack5": {
+        "name": "5-lesson package with Monica",
+        "desc": "5 lessons of 60 min. at 22 USD each, valid for 6 months."
+      },
+      "pack10": {
+        "name": "10-lesson package with Monica",
+        "desc": "10 lessons of 60 min. at 20 USD each, valid for 12 months."
       }
     },
     "meta": "{minutes} min · {price} USD",
@@ -494,7 +502,8 @@
       "trial_used": "You've already had a trial lesson. Feel free to book a regular lesson.",
       "unavailable": "Nobody is available at that time.",
       "taken": "This time was just taken. Please choose another.",
-      "failed": "That didn't work. Please try again."
+      "failed": "That didn't work. Please try again.",
+      "invalid": "Please check your selection."
     },
     "mine": {
       "title": "My bookings",
@@ -503,7 +512,7 @@
       "none": "You don't have any bookings yet.",
       "book": "Book a lesson",
       "credits": "Lesson credit",
-      "creditsText": "{n} hours",
+      "creditsText": "{n, plural, one {# lesson} other {# lessons}}",
       "creditsHint": "Packages (5 or 10 hours) are valid for 6 or 12 months.",
       "meet": "Open Google Meet",
       "cancel": "Cancel",
@@ -564,13 +573,55 @@
         "month": "Revenue this month",
         "unpaid": "Unpaid"
       },
-      "preview": "Preview: the data comes from this browser. With the database connected you'll see real bookings here."
+      "preview": "Preview: the data comes from this browser. With the database connected you'll see real bookings here.",
+      "pack": "{n}-lesson package"
+    },
+    "pack": {
+      "meta": "{n} × 60 min. · {price} USD",
+      "step2": "2. Choose up to {n} dates",
+      "hint": "Tap a day and choose times. You don't have to plan every lesson now: the rest is saved as credit in your area (valid for {months} months).",
+      "picked": "Your lessons: {n} of {size}",
+      "empty": "No time chosen yet.",
+      "remove": "Remove",
+      "weekly": "Repeat every week at the same time",
+      "summary": "{name}: {n} lessons planned now{rest, plural, =0 {} other {, # as credit for later}}. Price {price} USD.",
+      "submit": "Request package",
+      "doneText": "Monica will confirm your {n} dates. {rest, plural, =0 {} one {One lesson is saved as credit in your area.} other {# lessons are saved as credit in your area.}}"
+    },
+    "cal": {
+      "prev": "Previous month",
+      "next": "Next month",
+      "free": "{n} free times",
+      "legendFree": "free dates",
+      "legendPicked": "chosen by you",
+      "pickDay": "Choose a day with a green dot on the left.",
+      "mexicoTime": "Times in Mexico City",
+      "off": "Time off",
+      "partOff": "partly off",
+      "lessons": "{n} bookings",
+      "emptyDay": "No bookings on this day.",
+      "remove": "Delete",
+      "addOff": "Add time off",
+      "addOffText": "Holiday, doctor's appointment or a free afternoon: students cannot book during this time.",
+      "from": "From",
+      "to": "To",
+      "wholeDay": "Whole day",
+      "startTime": "From",
+      "endTime": "Until",
+      "reason": "Note (only for you)",
+      "reasonPlaceholder": "e.g. holiday",
+      "saveOff": "Save time off",
+      "offSaved": "Time off saved. This time can no longer be booked.",
+      "offClash": "Time off saved. Note: {n, plural, one {one booking is} other {# bookings are}} already in this time. Please cancel {n, plural, one {it} other {them}} under “Bookings”.",
+      "offRemoved": "Time off deleted.",
+      "offInvalid": "The end must be after the start."
     }
   },
   "insights": {
     "tabs": {
       "bookings": "Bookings",
-      "insights": "Insights"
+      "insights": "Insights",
+      "calendar": "Calendar"
     },
     "demo": "Preview: this is sample data. Once the database is connected, Monica's real numbers appear here.",
     "tiles": {

@@ -103,8 +103,14 @@ export const canCancel = (startsAt: string, status: BookingStatus, now = Date.no
 /** Startwerte, solange keine Datenbank verbunden ist (Vorschau). */
 export const DEMO_AVAILABILITY: Record<Teacher, Availability> = {
   monica: {
-    teacher: "monica", timezone: "America/Mexico_City", leadHours: 12, horizonDays: 28, blocked: [],
+    teacher: "monica", timezone: "America/Mexico_City", leadHours: 12, horizonDays: 92, blocked: [],
     rules: [1, 2, 3, 4].flatMap((d) => [{ weekday: d, start: "09:00", end: "13:00" }, { weekday: d, start: "16:00", end: "19:00" }]).concat([{ weekday: 5, start: "09:00", end: "13:00" }]),
   },
-  dominic: { teacher: "dominic", timezone: "America/Mexico_City", leadHours: 12, horizonDays: 28, blocked: [], rules: [{ weekday: 6, start: "10:00", end: "13:00" }] },
+  dominic: { teacher: "dominic", timezone: "America/Mexico_City", leadHours: 12, horizonDays: 92, blocked: [], rules: [{ weekday: 6, start: "10:00", end: "13:00" }] },
 };
+
+/** Was man auf der Buchungsseite wählen kann: Einzeltermine und Pakete (5 oder 10 Stunden mit Monica). */
+export const PICK_KINDS = ["trial", "lesson", "pack5", "pack10", "native"] as const;
+export type PickKind = (typeof PICK_KINDS)[number];
+export const PACKS = { pack5: { size: 5, price: 110, months: 6 }, pack10: { size: 10, price: 200, months: 12 } } as const;
+export const isPack = (k: PickKind): k is keyof typeof PACKS => k === "pack5" || k === "pack10";

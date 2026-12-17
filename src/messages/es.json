@@ -449,11 +449,11 @@
   },
   "booking": {
     "title": "Reservar una clase",
-    "subtitle": "Elige el tipo de clase, un día y una hora. Monica confirma tu cita y te envía el enlace de Google Meet.",
+    "subtitle": "Elige una clase o un paquete, luego el día y la hora en el calendario. Monica confirma tus citas y te envía el enlace de Google Meet.",
     "step1": "1. ¿Qué quieres reservar?",
     "step2": "2. Elige el día",
     "step3": "3. Elige la hora",
-    "step4": "4. Enviar solicitud",
+    "step4": "3. Enviar solicitud",
     "kinds": {
       "trial": {
         "name": "Clase de prueba con Monica",
@@ -466,6 +466,14 @@
       "native": {
         "name": "Práctica oral con Dominic",
         "desc": "60 minutos de conversación con un hablante nativo, todos los niveles."
+      },
+      "pack5": {
+        "name": "Paquete de 5 con Monica",
+        "desc": "5 clases de 60 min. a 22 USD por clase, válido 6 meses."
+      },
+      "pack10": {
+        "name": "Paquete de 10 con Monica",
+        "desc": "10 clases de 60 min. a 20 USD por clase, válido 12 meses."
       }
     },
     "meta": "{minutes} min · {price} USD",
@@ -494,7 +502,8 @@
       "trial_used": "Ya tuviste una clase de prueba. Puedes reservar una clase normal.",
       "unavailable": "A esa hora no hay nadie disponible.",
       "taken": "Alguien acaba de reservar ese horario. Elige otro, por favor.",
-      "failed": "No funcionó. Inténtalo de nuevo."
+      "failed": "No funcionó. Inténtalo de nuevo.",
+      "invalid": "Por favor revisa tu selección."
     },
     "mine": {
       "title": "Mis citas",
@@ -503,7 +512,7 @@
       "none": "Todavía no tienes citas.",
       "book": "Reservar clase",
       "credits": "Saldo de horas",
-      "creditsText": "{n} horas",
+      "creditsText": "{n, plural, one {# clase} other {# clases}}",
       "creditsHint": "Los paquetes (5 o 10 horas) valen 6 o 12 meses.",
       "meet": "Abrir Google Meet",
       "cancel": "Cancelar",
@@ -564,13 +573,55 @@
         "month": "Ingresos del mes",
         "unpaid": "Sin pagar"
       },
-      "preview": "Vista previa: los datos vienen de este navegador. Con la base de datos conectada verás aquí las reservas reales."
+      "preview": "Vista previa: los datos vienen de este navegador. Con la base de datos conectada verás aquí las reservas reales.",
+      "pack": "paquete de {n}"
+    },
+    "pack": {
+      "meta": "{n} × 60 min. · {price} USD",
+      "step2": "2. Elige hasta {n} citas",
+      "hint": "Toca un día y elige horarios. No tienes que planear todas las clases ahora: las que queden se guardan como saldo en tu área (válido {months} meses).",
+      "picked": "Tus clases: {n} de {size}",
+      "empty": "Todavía no elegiste ningún horario.",
+      "remove": "Quitar",
+      "weekly": "Repetir cada semana a la misma hora",
+      "summary": "{name}: {n} clases planeadas ahora{rest, plural, =0 {} other {, # como saldo para después}}. Precio {price} USD.",
+      "submit": "Solicitar paquete",
+      "doneText": "Monica confirmará tus {n} citas. {rest, plural, =0 {} one {Una clase queda como saldo en tu área.} other {# clases quedan como saldo en tu área.}}"
+    },
+    "cal": {
+      "prev": "Mes anterior",
+      "next": "Mes siguiente",
+      "free": "{n} horarios libres",
+      "legendFree": "citas libres",
+      "legendPicked": "elegidas por ti",
+      "pickDay": "Elige a la izquierda un día con punto verde.",
+      "mexicoTime": "Horas de Ciudad de México",
+      "off": "Tiempo libre",
+      "partOff": "parcialmente libre",
+      "lessons": "{n} citas",
+      "emptyDay": "No hay citas este día.",
+      "remove": "Borrar",
+      "addOff": "Agregar tiempo libre",
+      "addOffText": "Vacaciones, cita médica o una tarde libre: en ese tiempo los alumnos no pueden reservar.",
+      "from": "Desde",
+      "to": "Hasta",
+      "wholeDay": "Todo el día",
+      "startTime": "Desde las",
+      "endTime": "Hasta las",
+      "reason": "Nota (solo para ti)",
+      "reasonPlaceholder": "p. ej. vacaciones",
+      "saveOff": "Guardar tiempo libre",
+      "offSaved": "Tiempo libre guardado. Ese horario ya no se puede reservar.",
+      "offClash": "Tiempo libre guardado. Atención: {n, plural, one {ya hay una cita} other {ya hay # citas}} en ese tiempo. Cancélala(s) en «Citas».",
+      "offRemoved": "Tiempo libre borrado.",
+      "offInvalid": "El final debe ser después del inicio."
     }
   },
   "insights": {
     "tabs": {
       "bookings": "Citas",
-      "insights": "Estadísticas"
+      "insights": "Estadísticas",
+      "calendar": "Calendario"
     },
     "demo": "Vista previa: estos son datos de ejemplo. Cuando la base de datos esté conectada, aquí verás los números reales de Monica.",
     "tiles": {

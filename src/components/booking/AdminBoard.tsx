@@ -63,7 +63,7 @@ export function AdminBoard({
           {fmtDay(b.startsAt, locale)} · {fmtTime(b.startsAt, locale)}
         </p>
         <p className="text-sm">
-          {t(`kinds.${b.kind}.name`)} · {b.minutes} min · {b.price} USD ·{" "}
+          {t(`kinds.${b.kind}.name`)}{b.packSize ? ` (${t("admin.pack", { n: b.packSize })})` : ""} · {b.minutes} min · {b.price} USD ·{" "}
           <span className="font-bold">{b.paidWithCredit ? t("mine.withCredit") : b.paid ? t("mine.paid") : t("mine.unpaid")}</span> · {t(`status.${b.status}`)}
         </p>
         {(b.studentName || b.studentEmail) && (

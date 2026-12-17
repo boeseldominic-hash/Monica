@@ -3,7 +3,12 @@
 (() => {
   const B = window.BOOK;
   if (!B) return;
-  const t = (k, v = {}) => (k.split(".").reduce((o, p) => o?.[p], B.t) ?? k).replace(/\{(\w+)\}/g, (_, x) => v[x]);
+  // ICU-Plural (=0, one, other) wie next-intl, dann einfache Platzhalter
+  const plural = (str, v) => str.replace(/\{(\w+), plural, ((?:[^{}]|\{[^{}]*\})*)\}/g, (_, x, body) => {
+    const opts = {}; body.replace(/(=\d+|\w+) \{([^{}]*)\}/g, (_, k, txt) => (opts[k] = txt));
+    const n = v[x]; return (opts["=" + n] ?? (n === 1 ? opts.one : undefined) ?? opts.other ?? "").replace(/#/g, n);
+  });
+  const t = (k, v = {}) => plural(k.split(".").reduce((o, p) => o?.[p], B.t) ?? k, v).replace(/\{(\w+)\}/g, (_, x) => v[x]);
   const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
   const KEY = "dcm-bookings-v1";
   const load = () => { try { return JSON.parse(localStorage.getItem(KEY) || "[]"); } catch { return []; } };
@@ -47,44 +52,119 @@
     return [...new Set(out)].sort();
   }
 
+  // ── Monatskalender (wie src/components/booking/MonthGrid.tsx) ──
+  const pad2 = (n) => String(n).padStart(2, "0");
+  const todayKey = new Date().toLocaleDateString("en-CA");
+  const weekdays = Array.from({ length: 7 }, (_, i) => new Date(Date.UTC(2024, 0, 1 + i)).toLocaleDateString(loc, { weekday: "short", timeZone: "UTC" }));
+  function monthHtml(month, o) {
+    const { y, m } = month, key = `${y}-${pad2(m + 1)}`;
+    const lead = (new Date(Date.UTC(y, m, 1)).getUTCDay() + 6) % 7, count = new Date(Date.UTC(y, m + 1, 0)).getUTCDate();
+    const cells = [...Array(lead).fill(null), ...Array.from({ length: count }, (_, i) => `${key}-${pad2(i + 1)}`)];
+    while (cells.length % 7) cells.push(null);
+    const cell = (d) => {
+      if (!d) return "<span></span>";
+      const en = o.enabled(d);
+      return `<button type="button" data-cal-day="${d}" ${en ? "" : "disabled"} title="${esc(o.title?.(d) ?? "")}" class="relative min-w-0 rounded-xl border-2 text-sm font-bold ${o.large ? "flex min-h-16 flex-col items-stretch gap-0.5 p-1 text-left sm:min-h-24 sm:p-1.5" : "flex aspect-square flex-col items-center justify-center"} ${o.selected === d ? "border-ink bg-sun" : en ? "border-ink/20 bg-cream hover:border-ink" : "border-transparent text-ink/25"} ${o.cls?.(d) ?? ""}">
+        <span class="${d === todayKey ? "underline decoration-2 underline-offset-4" : ""}">${Number(d.slice(8))}</span>${o.inner?.(d) ?? ""}</button>`;
+    };
+    const weeks = [];
+    for (let i = 0; i < cells.length; i += 7) weeks.push(`<div class="grid grid-cols-7 gap-1">${cells.slice(i, i + 7).map(cell).join("")}</div>`);
+    return `<div class="card min-w-0 bg-paper p-4 sm:p-5" data-calendar><div class="flex items-center justify-between gap-2">
+      <button type="button" data-month-prev ${key <= o.from.slice(0, 7) ? "disabled" : ""} class="btn btn-light !px-3 !py-1 disabled:opacity-30">‹</button>
+      <p class="font-display text-xl font-bold capitalize" data-month="${key}">${new Date(Date.UTC(y, m, 15)).toLocaleDateString(loc, { month: "long", year: "numeric", timeZone: "UTC" })}</p>
+      <button type="button" data-month-next ${key >= o.to.slice(0, 7) ? "disabled" : ""} class="btn btn-light !px-3 !py-1 disabled:opacity-30">›</button></div>
+      <div class="mt-4 grid grid-cols-7 gap-1 text-center text-xs font-bold uppercase text-ink-soft">${weekdays.map((w) => `<span class="truncate">${w}</span>`).join("")}</div>
+      <div class="mt-1 grid gap-1">${weeks.join("")}</div>${o.legend ? `<p class="mt-4 flex flex-wrap gap-x-5 gap-y-1 text-xs text-ink-soft">${o.legend}</p>` : ""}</div>`;
+  }
+  const shiftMonth = (mo, n) => ({ y: mo.y + Math.floor((mo.m + n) / 12), m: (((mo.m + n) % 12) + 12) % 12 });
+  const monthOf = (d) => ({ y: +d.slice(0, 4), m: +d.slice(5, 7) - 1 });
+  const wireMonth = (root, st, draw) => {
+    root.querySelector("[data-month-prev]")?.addEventListener("click", () => { st.month = shiftMonth(st.month, -1); draw(); });
+    root.querySelector("[data-month-next]")?.addEventListener("click", () => { st.month = shiftMonth(st.month, 1); draw(); });
+  };
+  const CRED = "dcm-credits-v1", OFF = "dcm-timeoff-v1";
+  const credits = () => Number(localStorage.getItem(CRED) || 0);
+  const setCredits = (n) => localStorage.setItem(CRED, String(Math.max(0, n)));
+  const loadOff = () => { try { return JSON.parse(localStorage.getItem(OFF) || "[]"); } catch { return []; } };
+  const saveOff = (l) => localStorage.setItem(OFF, JSON.stringify(l));
+  const PACKS = { pack5: { size: 5, price: 110, months: 6 }, pack10: { size: 10, price: 200, months: 12 } };
+  const PICK = ["trial", "lesson", "pack5", "pack10", "native"];
+
   // ── Buchungsseite ──
   const picker = document.querySelector("[data-booking]");
   if (picker) {
-    const st = { kind: new URLSearchParams(location.search).get("art") || "lesson", day: null, slot: null, note: "", done: false };
-    if (!KIND[st.kind]) st.kind = "trial";
-    const COLORS = { trial: "bg-mint-soft", lesson: "bg-sun-soft", native: "bg-sky-soft" };
+    const st = { kind: new URLSearchParams(location.search).get("art") || "trial", day: null, picked: [], note: "", done: false, month: null };
+    if (!PICK.includes(st.kind)) st.kind = "trial";
+    const COLORS = { trial: "bg-mint-soft", lesson: "bg-paper", pack5: "bg-sun-soft", pack10: "bg-sun-soft", native: "bg-sky-soft" };
     const draw = () => {
-      const k = KIND[st.kind];
+      const pack = PACKS[st.kind] || null, base = pack ? "lesson" : st.kind, k = KIND[base], max = pack ? pack.size : 1;
+      const picked = [...st.picked].sort();
       if (st.done) {
-        picker.outerHTML = `<div class="card bg-mint-soft p-8" data-booking-done><p class="font-display text-3xl font-bold">${t("doneTitle")}</p><p class="mt-2 max-w-xl text-ink-soft">${t("doneText")}</p>
+        picker.outerHTML = `<div class="card bg-mint-soft p-8" data-booking-done><p class="font-display text-3xl font-bold">${t("doneTitle")}</p><p class="mt-2 max-w-xl text-ink-soft">${pack ? t("pack.doneText", { n: picked.length, rest: pack.size - picked.length }) : t("doneText")}</p>
           <div class="mt-6 flex flex-wrap gap-3"><a href="${B.links.mine}" class="btn btn-primary">${t("toMine")}</a><a href="${B.links.book}" class="btn btn-light">${t("another")}</a></div></div>`;
         return;
       }
-      const slots = freeSlots(B.avail[k.teacher], load().filter((b) => b.teacher === k.teacher && active(b)), k.minutes);
-      const days = [];
-      for (const s of slots) { const d = dayIn(new Date(s), tz); const g = days.find((x) => x[0] === d); g ? g[1].push(s) : days.push([d, [s]]); }
-      if (!st.day || !days.some((d) => d[0] === st.day)) st.day = days[0]?.[0] ?? null;
-      const times = days.find((d) => d[0] === st.day)?.[1] ?? [];
+      const busy = [...load().filter((b) => b.teacher === k.teacher && active(b)),
+        ...loadOff().filter((o) => o.teacher === k.teacher).map((o) => ({ startsAt: o.startsAt, minutes: (Date.parse(o.endsAt) - Date.parse(o.startsAt)) / 6e4 }))];
+      const slots = freeSlots(B.avail[k.teacher], busy, k.minutes);
+      const byDay = new Map();
+      for (const s of slots) { const d = dayIn(new Date(s), tz); byDay.set(d, [...(byDay.get(d) || []), s]); }
+      if (!st.day && slots[0]) st.day = dayIn(new Date(slots[0]), tz);
+      if (!st.month) st.month = monthOf(st.day || dayIn(new Date(), tz));
+      const times = byDay.get(st.day) || [];
+      const pickedDays = new Map();
+      picked.forEach((s) => { const d = dayIn(new Date(s), tz); pickedDays.set(d, (pickedDays.get(d) || 0) + 1); });
+      const today = dayIn(new Date(), tz), last = slots.length ? dayIn(new Date(slots[slots.length - 1]), tz) : today;
+      const cal = monthHtml(st.month, {
+        from: today, to: last, selected: st.day, enabled: (d) => byDay.has(d), title: (d) => (byDay.has(d) ? t("cal.free", { n: byDay.get(d).length }) : ""),
+        inner: (d) => (pickedDays.get(d) ? `<span class="absolute -right-1 -top-1 grid h-5 min-w-5 place-items-center rounded-full bg-coral px-1 text-[11px] text-white">${pickedDays.get(d)}</span>` : byDay.has(d) ? `<span class="absolute bottom-1 h-1.5 w-1.5 rounded-full bg-mint"></span>` : ""),
+        legend: `<span class="inline-flex items-center gap-1.5"><span class="h-2 w-2 rounded-full bg-mint"></span>${t("cal.legendFree")}</span>${pack ? `<span class="inline-flex items-center gap-1.5"><span class="h-2 w-2 rounded-full bg-coral"></span>${t("cal.legendPicked")}</span>` : ""}`,
+      });
+      const cr = credits();
       picker.innerHTML = `<p class="rounded-2xl border-2 border-dashed border-ink/40 bg-paper p-3 text-sm text-ink-soft">${t("previewNote")}</p>
-        <section><h2 class="font-display text-2xl font-bold">${t("step1")}</h2><div class="mt-4 grid gap-4 md:grid-cols-3">${Object.keys(KIND).map((x) => `
+        <section><h2 class="font-display text-2xl font-bold">${t("step1")}</h2><div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">${PICK.map((x) => `
           <button type="button" data-kind="${x}" class="card p-5 text-left ${COLORS[x]} ${st.kind === x ? "ring-4 ring-coral" : "opacity-80"}"><span class="block font-display text-lg font-bold">${t(`kinds.${x}.name`)}</span>
-          <span class="mt-1 block text-sm text-ink-soft">${t(`kinds.${x}.desc`)}</span><span class="mt-3 inline-block rounded-full border-2 border-ink bg-paper px-3 py-0.5 text-sm font-bold">${t("meta", { minutes: KIND[x].minutes, price: KIND[x].price })}</span></button>`).join("")}</div></section>
-        <section class="min-w-0"><div class="flex flex-wrap items-baseline justify-between gap-2"><h2 class="font-display text-2xl font-bold">${t("step2")}</h2><p class="text-sm text-ink-soft">${t("timezone", { tz: tz.replace(/_/g, " ") })}</p></div>
-          ${days.length ? `<div class="mt-4 flex gap-3 overflow-x-auto pb-2">${days.map(([d, l]) => `<button type="button" data-day="${d}" class="shrink-0 rounded-2xl border-2 border-ink px-4 py-3 text-left ${st.day === d ? "bg-sun" : "bg-paper"}">
-            <span class="block text-xs font-bold uppercase text-ink-soft">${f(l[0], { weekday: "short" }, tz)}</span><span class="block font-display text-xl font-bold">${f(l[0], { day: "numeric", month: "short" }, tz)}</span><span class="block text-xs text-ink-soft">${l.length} ×</span></button>`).join("")}</div>` : `<p class="card mt-4 p-5">${t("noSlots")}</p>`}</section>
-        ${times.length ? `<section><h2 class="font-display text-2xl font-bold">${t("step3")}</h2><p class="mt-1 text-ink-soft">${fDay(times[0])}</p><div class="mt-4 grid grid-cols-3 gap-3 sm:grid-cols-5 md:grid-cols-6">${times.map((s) => `<button type="button" data-slot="${s}" class="rounded-xl border-2 border-ink px-2 py-2 font-semibold ${st.slot === s ? "bg-coral text-white" : "bg-paper"}">${fTime(s)}</button>`).join("")}</div></section>` : ""}
-        ${st.slot ? `<section class="card bg-paper p-6" data-confirm><h2 class="font-display text-2xl font-bold">${t("step4")}</h2>
-          <p class="mt-3 text-lg font-semibold">${t("summary", { kind: t(`kinds.${st.kind}.name`), date: fDay(st.slot), time: fTime(st.slot) })}</p>
-          ${tz !== "America/Mexico_City" ? `<p class="text-sm text-ink-soft">${t("teacherTime", { time: fTime(st.slot, "America/Mexico_City") })}</p>` : ""}
+          <span class="mt-1 block text-sm text-ink-soft">${t(`kinds.${x}.desc`)}</span><span class="mt-3 inline-block rounded-full border-2 border-ink bg-paper px-3 py-0.5 text-sm font-bold">${PACKS[x] ? t("pack.meta", { n: PACKS[x].size, price: PACKS[x].price }) : t("meta", { minutes: KIND[x].minutes, price: KIND[x].price })}</span></button>`).join("")}</div></section>
+        <section class="min-w-0"><div class="flex flex-wrap items-baseline justify-between gap-2"><h2 class="font-display text-2xl font-bold">${pack ? t("pack.step2", { n: pack.size }) : t("step2")}</h2><p class="text-sm text-ink-soft">${t("timezone", { tz: tz.replace(/_/g, " ") })}</p></div>
+          ${pack ? `<p class="mt-1 max-w-2xl text-ink-soft">${t("pack.hint", { months: pack.months })}</p>` : ""}
+          ${slots.length ? `<div class="mt-4 grid gap-6 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)]">${cal}<div class="min-w-0">
+            ${times.length ? `<p class="font-display text-xl font-bold">${fDay(times[0])}</p><div class="mt-3 grid grid-cols-3 gap-2 sm:grid-cols-4" data-times>${times.map((s) => {
+              const on = st.picked.includes(s), full = !on && pack && st.picked.length >= max;
+              return `<button type="button" data-slot="${s}" ${full ? "disabled" : ""} class="rounded-xl border-2 border-ink px-2 py-2 font-semibold ${on ? "bg-coral text-white" : "bg-paper"} disabled:opacity-40">${fTime(s)}</button>`; }).join("")}</div>` : `<p class="text-ink-soft">${t("cal.pickDay")}</p>`}
+            ${pack ? `<div class="card mt-6 bg-sun-soft p-5" data-picked><p class="font-display text-lg font-bold">${t("pack.picked", { n: picked.length, size: pack.size })}</p>
+              ${picked.length ? `<ul class="mt-3 grid gap-1.5 text-sm">${picked.map((s) => `<li class="flex items-center justify-between gap-2 rounded-xl bg-paper px-3 py-1.5"><span>${fDay(s)} · ${fTime(s)}</span><button type="button" data-unpick="${s}" class="px-1 font-bold text-ink-soft">✕</button></li>`).join("")}</ul>` : `<p class="mt-2 text-sm text-ink-soft">${t("pack.empty")}</p>`}
+              ${picked.length && picked.length < pack.size ? `<button type="button" data-weekly class="btn btn-light mt-4 !py-2 text-sm">${t("pack.weekly")}</button>` : ""}</div>` : ""}
+          </div></div>` : `<p class="card mt-4 p-5">${t("noSlots")}</p>`}</section>
+        ${picked.length ? `<section class="card bg-paper p-6" data-confirm><h2 class="font-display text-2xl font-bold">${t("step4")}</h2>
+          ${pack ? `<p class="mt-3 text-lg font-semibold">${t("pack.summary", { name: t(`kinds.${st.kind}.name`), n: picked.length, rest: pack.size - picked.length, price: pack.price })}</p>`
+            : `<p class="mt-3 text-lg font-semibold">${t("summary", { kind: t(`kinds.${base}.name`), date: fDay(picked[0]), time: fTime(picked[0]) })}</p>
+          ${tz !== "America/Mexico_City" ? `<p class="text-sm text-ink-soft">${t("teacherTime", { time: fTime(picked[0], "America/Mexico_City") })}</p>` : ""}`}
           <label class="mt-5 grid gap-1.5 text-sm font-bold">${t("note")}<textarea data-note rows="3" maxlength="500" placeholder="${esc(t("notePlaceholder"))}" class="rounded-2xl border-2 border-ink bg-cream px-4 py-3 font-normal">${esc(st.note)}</textarea></label>
-          <p class="mt-4 text-sm text-ink-soft">${t("pay")}</p><button type="button" data-submit class="btn btn-primary mt-5">${t("submit")}</button></section>` : ""}`;
-      picker.querySelectorAll("[data-kind]").forEach((b) => (b.onclick = () => { st.kind = b.dataset.kind; st.day = st.slot = null; draw(); }));
-      picker.querySelectorAll("[data-day]").forEach((b) => (b.onclick = () => { st.day = b.dataset.day; st.slot = null; draw(); }));
-      picker.querySelectorAll("[data-slot]").forEach((b) => (b.onclick = () => { st.slot = b.dataset.slot; draw(); picker.querySelector("[data-confirm]")?.scrollIntoView({ behavior: "smooth", block: "nearest" }); }));
+          <p class="mt-4 text-sm text-ink-soft">${!pack && base === "lesson" && cr > 0 ? t("credit", { n: cr }) : t("pay")}</p><button type="button" data-submit class="btn btn-primary mt-5">${pack ? t("pack.submit") : t("submit")}</button></section>` : ""}`;
+      wireMonth(picker, st, draw);
+      picker.querySelectorAll("[data-kind]").forEach((b) => (b.onclick = () => { st.kind = b.dataset.kind; st.day = null; st.month = null; st.picked = []; draw(); }));
+      picker.querySelectorAll("[data-cal-day]").forEach((b) => (b.onclick = () => { st.day = b.dataset.calDay; draw(); }));
+      picker.querySelectorAll("[data-slot]").forEach((b) => (b.onclick = () => {
+        const s = b.dataset.slot;
+        if (!pack) st.picked = [s];
+        else st.picked = st.picked.includes(s) ? st.picked.filter((x) => x !== s) : st.picked.length < max ? [...st.picked, s] : st.picked;
+        draw();
+      }));
+      picker.querySelectorAll("[data-unpick]").forEach((b) => (b.onclick = () => { st.picked = st.picked.filter((x) => x !== b.dataset.unpick); draw(); }));
+      const wk = picker.querySelector("[data-weekly]");
+      if (wk) wk.onclick = () => {
+        const set = new Set(slots); let at = Date.parse(picked[picked.length - 1]);
+        for (let i = 0; i < 26 && st.picked.length < max; i++) { at += 7 * 864e5; const iso = new Date(at).toISOString(); if (set.has(iso) && !st.picked.includes(iso)) st.picked.push(iso); }
+        draw();
+      };
       const n = picker.querySelector("[data-note]"); if (n) n.oninput = () => (st.note = n.value);
       const sb = picker.querySelector("[data-submit]");
       if (sb) sb.onclick = () => {
-        save([...load(), { id: "p-" + Date.now(), teacher: k.teacher, kind: st.kind, startsAt: st.slot, minutes: k.minutes, status: "requested", price: k.price, paid: false, paidWithCredit: false, note: st.note || null }]);
+        const useCredit = !pack && base === "lesson" && cr > 0, pid = "pk-" + Date.now();
+        save([...load(), ...picked.map((s, i) => ({ id: `p-${Date.now()}-${i}`, teacher: k.teacher, kind: base, startsAt: s, minutes: k.minutes, status: "requested",
+          price: pack ? pack.price / pack.size : k.price, paid: useCredit, paidWithCredit: useCredit, note: st.note || null, packageId: pack ? pid : null, packSize: pack ? pack.size : null }))]);
+        if (pack) setCredits(cr + pack.size - picked.length);
+        if (useCredit) setCredits(cr - 1);
         st.done = true; draw();
       };
     };
@@ -102,14 +182,19 @@
       const up = all.filter((b) => active(b) && Date.parse(b.startsAt) + b.minutes * 6e4 > now).sort((a, b) => a.startsAt.localeCompare(b.startsAt));
       const past = all.filter((b) => !up.includes(b)).sort((a, b) => b.startsAt.localeCompare(a.startsAt));
       const row = (b, act) => `<li class="card flex flex-col gap-3 p-5 sm:flex-row sm:items-center ${COL[b.status]}" data-booking-row="${b.status}"><div class="flex-1">
-        <p class="font-display text-lg font-bold">${t(`kinds.${b.kind}.name`)}</p><p class="font-semibold">${fDay(b.startsAt)} · ${fTime(b.startsAt)}</p>
+        <p class="font-display text-lg font-bold">${t(`kinds.${b.kind}.name`)}${b.packSize ? " · " + t("admin.pack", { n: b.packSize }) : ""}</p><p class="font-semibold">${fDay(b.startsAt)} · ${fTime(b.startsAt)}</p>
         <p class="mt-1 text-sm text-ink-soft"><span class="font-bold">${t(`status.${b.status}`)}</span> · ${b.price} USD · ${paidLabel(b)}</p></div>
         ${act ? (Date.parse(b.startsAt) - now >= 864e5 ? `<button type="button" data-cancel="${b.id}" class="btn btn-light !py-2 text-sm">${t("mine.cancel")}</button>` : `<span class="max-w-56 text-xs text-ink-soft">${t("mine.tooLate")}</span>`) : ""}</li>`;
+      const cEl = document.querySelector("[data-credits]"); if (cEl) cEl.textContent = t("mine.creditsText", { n: credits() });
       mine.querySelector("[data-mine-msg]").innerHTML = msg ? `<p class="rounded-xl border-2 border-ink bg-paper p-3 font-semibold">${msg}</p>` : "";
       mine.querySelector("[data-mine-up]").innerHTML = up.length ? `<ul class="mt-4 grid gap-3">${up.map((b) => row(b, true)).join("")}</ul>` : `<p class="mt-3 text-ink-soft">${t("mine.none")}</p>`;
       mine.querySelector("[data-mine-past]").innerHTML = past.length ? `<h2 class="font-display text-2xl font-bold">${t("mine.past")}</h2><ul class="mt-4 grid gap-3">${past.map((b) => row(b, false)).join("")}</ul>` : "";
       mine.querySelectorAll("[data-cancel]").forEach((btn) => (btn.onclick = () => {
-        if (btn.dataset.ask) { save(load().map((b) => (b.id === btn.dataset.cancel ? { ...b, status: "cancelled" } : b))); draw(t("mine.cancelled")); }
+        if (btn.dataset.ask) {
+          const hit = load().find((b) => b.id === btn.dataset.cancel);
+          if (hit && (hit.packageId || hit.paidWithCredit)) setCredits(credits() + 1);
+          save(load().map((b) => (b.id === btn.dataset.cancel ? { ...b, status: "cancelled" } : b))); draw(t("mine.cancelled"));
+        }
         else { btn.dataset.ask = "1"; btn.textContent = t("mine.cancelYes"); }
       }));
     };
@@ -130,7 +215,7 @@
         [t("admin.stats.month"), all.filter((b) => counted(b) && b.paid && b.startsAt.startsWith(month)).reduce((s, b) => s + b.price, 0) + " USD"],
         [t("admin.stats.unpaid"), all.filter((b) => counted(b) && !b.paid).reduce((s, b) => s + b.price, 0) + " USD"]];
       const row = (b, acts) => `<li class="card flex flex-col gap-3 bg-paper p-5 lg:flex-row lg:items-center" data-admin-row="${b.status}"><div class="flex-1">
-        <p class="font-display text-lg font-bold">${fDay(b.startsAt)} · ${fTime(b.startsAt)}</p><p class="text-sm">${t(`kinds.${b.kind}.name`)} · ${b.minutes} min · ${b.price} USD · <b>${paidLabel(b)}</b> · ${t(`status.${b.status}`)}</p>
+        <p class="font-display text-lg font-bold">${fDay(b.startsAt)} · ${fTime(b.startsAt)}</p><p class="text-sm">${t(`kinds.${b.kind}.name`)}${b.packSize ? ` (${t("admin.pack", { n: b.packSize })})` : ""} · ${b.minutes} min · ${b.price} USD · <b>${paidLabel(b)}</b> · ${t(`status.${b.status}`)}</p>
         ${b.note ? `<p class="mt-1 rounded-lg bg-cream p-2 text-sm">„${esc(b.note)}“</p>` : ""}</div><div class="flex flex-wrap gap-2">${acts.filter((a) => !(a === "paid" && (b.paid || b.paidWithCredit))).map((a) =>
         `<button type="button" data-id="${b.id}" data-action="${a}" class="btn !py-1.5 text-sm ${a === "confirm" ? "btn-primary" : "btn-light"}">${t("admin." + LABEL[a])}</button>`).join("")}</div></li>`;
       adm.innerHTML = `<div class="grid grid-cols-2 gap-4 md:grid-cols-4">${stats.map(([l, v], i) => `<div class="card p-5 ${["bg-sun-soft", "bg-mint-soft", "bg-sky-soft", "bg-coral-soft"][i]}"><p class="text-xs font-bold uppercase tracking-widest text-ink-soft">${l}</p><p class="mt-1 font-display text-3xl font-bold">${v}</p></div>`).join("")}</div>
@@ -138,8 +223,84 @@
         <section><h2 class="font-display text-2xl font-bold">${t("admin.upcoming")}</h2>${up.length ? `<ul class="mt-4 grid gap-3">${up.map((b) => row(b, ["paid", "cancel", "done", "no_show"])).join("")}</ul>` : `<p class="mt-3 text-ink-soft">${t("admin.noUpcoming")}</p>`}</section>`;
       adm.querySelectorAll("[data-action]").forEach((btn) => (btn.onclick = () => {
         const a = btn.dataset.action, patch = a === "paid" ? { paid: true } : { status: NEXT[a] };
-        save(load().map((b) => (b.id === btn.dataset.id ? { ...b, ...patch } : b))); draw();
+        const hit = load().find((b) => b.id === btn.dataset.id);
+        // Paketstunde bezahlt: ganzes Paket bezahlt
+        save(load().map((b) => (b.id === btn.dataset.id || (a === "paid" && hit?.packageId && b.packageId === hit.packageId) ? { ...b, ...patch } : b))); draw();
       }));
+    };
+    draw();
+  }
+
+  // ── Monicas Kalender mit Auszeiten (wie src/components/booking/AdminCalendar.tsx) ──
+  const acal = document.querySelector("[data-admin-calendar]");
+  if (acal) {
+    const TZ = "America/Mexico_City", today = dayIn(new Date(), TZ);
+    const CHIP = { requested: "bg-sun", confirmed: "bg-mint", done: "bg-sky-soft", no_show: "bg-coral-soft" };
+    const st = { teacher: "monica", day: today, month: monthOf(today), msg: "", form: { from: today, to: today, whole: true, start: "09:00", end: "13:00", note: "" } };
+    const mid = (iso) => new Intl.DateTimeFormat("en-GB", { timeZone: TZ, hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).format(new Date(iso)) === "00:00";
+    const bounds = (d) => [toUtc(d, 0, TZ).getTime(), toUtc(addDays(d, 1), 0, TZ).getTime()];
+    const dShort = (x) => new Date(`${x}T12:00:00Z`).toLocaleDateString(loc, { day: "numeric", month: "short", timeZone: "UTC" });
+    const draw = () => {
+      const mine = load().filter((b) => b.teacher === st.teacher && b.status !== "declined" && b.status !== "cancelled").sort((a, b) => a.startsAt.localeCompare(b.startsAt));
+      const off = loadOff().filter((o) => o.teacher === st.teacher);
+      const byDay = new Map(); mine.forEach((b) => { const d = dayIn(new Date(b.startsAt), TZ); byDay.set(d, [...(byDay.get(d) || []), b]); });
+      const offOn = (d) => { const [a, z] = bounds(d); return off.filter((o) => Date.parse(o.startsAt) < z && Date.parse(o.endsAt) > a); };
+      const whole = (d) => { const [a, z] = bounds(d); return off.some((o) => Date.parse(o.startsAt) <= a && Date.parse(o.endsAt) >= z); };
+      const range = (o) => {
+        const a = dayIn(new Date(o.startsAt), TZ), z = dayIn(new Date(Date.parse(o.endsAt) - 1), TZ);
+        if (mid(o.startsAt) && mid(o.endsAt)) return a === z ? `${dShort(a)} · ${t("cal.wholeDay")}` : `${dShort(a)} – ${dShort(z)}`;
+        return `${dShort(a)} ${fTime(o.startsAt, TZ)} – ${a === z ? "" : dShort(z) + " "}${fTime(o.endsAt, TZ)}`;
+      };
+      const cal = monthHtml(st.month, {
+        large: true, from: addDays(today, -62), to: addDays(today, 200), selected: st.day, enabled: () => true,
+        cls: (d) => (whole(d) ? "!bg-[repeating-linear-gradient(135deg,var(--color-coral-soft)_0_6px,transparent_6px_12px)]" : ""),
+        title: (d) => (byDay.get(d)?.length ? t("cal.lessons", { n: byDay.get(d).length }) : ""),
+        inner: (d) => {
+          const items = byDay.get(d) || [], part = !whole(d) && offOn(d).length > 0;
+          return `<span class="grid min-w-0 gap-0.5">${whole(d) ? `<span class="truncate rounded bg-coral px-1 text-[10px] font-bold text-white">${t("cal.off")}</span>` : ""}${part ? `<span class="truncate rounded bg-coral-soft px-1 text-[10px] font-bold">${t("cal.partOff")}</span>` : ""}
+            ${items.slice(0, 3).map((b) => `<span class="hidden truncate rounded px-1 text-[10px] font-semibold sm:block ${CHIP[b.status] || "bg-cream"}">${fTime(b.startsAt, TZ)}</span>`).join("")}
+            ${items.length ? `<span class="text-[10px] font-bold text-ink-soft ${items.length > 3 ? "" : "sm:hidden"}">${items.length > 3 ? "+" + (items.length - 3) : items.length + " ●"}</span>` : ""}</span>`;
+        },
+        legend: `<span class="inline-flex items-center gap-1.5"><span class="h-2 w-3 rounded bg-sun"></span>${t("status.requested")}</span><span class="inline-flex items-center gap-1.5"><span class="h-2 w-3 rounded bg-mint"></span>${t("status.confirmed")}</span><span class="inline-flex items-center gap-1.5"><span class="h-2 w-3 rounded bg-coral"></span>${t("cal.off")}</span>`,
+      });
+      const dayB = byDay.get(st.day) || [], dayO = offOn(st.day), f = st.form;
+      const inp = "rounded-xl border-2 border-ink bg-cream px-3 py-2 font-normal";
+      acal.innerHTML = `<p class="rounded-2xl border-2 border-dashed border-ink/40 bg-paper p-3 text-sm text-ink-soft">${t("admin.preview")}</p>
+        <div class="flex flex-wrap items-center gap-2">${["monica", "dominic"].map((x) => `<button type="button" data-teacher="${x}" class="btn !py-1.5 text-sm ${st.teacher === x ? "btn-primary" : "btn-light"}">${t(x === "monica" ? "admin.teacherMonica" : "admin.teacherDominic")}</button>`).join("")}<span class="ml-auto text-sm text-ink-soft">${t("cal.mexicoTime")}</span></div>
+        <div class="grid gap-6 xl:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)]">${cal}<div class="grid content-start gap-6">
+          <section class="card bg-paper p-5" data-day-panel><h2 class="font-display text-xl font-bold">${new Date(`${st.day}T12:00:00Z`).toLocaleDateString(loc, { weekday: "long", day: "numeric", month: "long", timeZone: "UTC" })}</h2>
+            ${!dayB.length && !dayO.length ? `<p class="mt-2 text-sm text-ink-soft">${t("cal.emptyDay")}</p>` : ""}
+            <ul class="mt-3 grid gap-2">${dayO.map((o) => `<li class="flex items-center gap-2 rounded-xl bg-coral-soft px-3 py-2 text-sm" data-off-row><span class="flex-1"><span class="font-bold">${t("cal.off")}</span> · ${range(o)}${o.note ? " · " + esc(o.note) : ""}</span><button type="button" data-off-remove="${o.id}" class="text-xs font-bold underline">${t("cal.remove")}</button></li>`).join("")}
+            ${dayB.map((b) => `<li class="rounded-xl px-3 py-2 text-sm ${CHIP[b.status] || "bg-cream"}"><span class="font-bold">${fTime(b.startsAt, TZ)}</span> · ${t(`kinds.${b.kind}.name`)}${b.packSize ? ` (${t("admin.pack", { n: b.packSize })})` : ""} · ${t(`status.${b.status}`)}</li>`).join("")}</ul></section>
+          <section class="card bg-sun-soft p-5" data-off-form><h2 class="font-display text-xl font-bold">${t("cal.addOff")}</h2><p class="mt-1 text-sm text-ink-soft">${t("cal.addOffText")}</p>
+            <div class="mt-4 grid grid-cols-2 gap-3 text-sm font-bold">
+              <label class="grid gap-1">${t("cal.from")}<input type="date" data-off-from value="${f.from}" min="${today}" class="${inp}"></label>
+              <label class="grid gap-1">${t("cal.to")}<input type="date" data-off-to value="${f.to}" min="${f.from}" class="${inp}"></label>
+              <label class="col-span-2 flex items-center gap-2"><input type="checkbox" data-off-whole ${f.whole ? "checked" : ""} class="h-5 w-5 accent-coral">${t("cal.wholeDay")}</label>
+              ${f.whole ? "" : `<label class="grid gap-1">${t("cal.startTime")}<input type="time" data-off-start step="1800" value="${f.start}" class="${inp}"></label><label class="grid gap-1">${t("cal.endTime")}<input type="time" data-off-end step="1800" value="${f.end}" class="${inp}"></label>`}
+              <label class="col-span-2 grid gap-1">${t("cal.reason")}<input type="text" data-off-note maxlength="200" value="${esc(f.note)}" placeholder="${esc(t("cal.reasonPlaceholder"))}" class="${inp}"></label></div>
+            <button type="button" data-off-save class="btn btn-primary mt-4">${t("cal.saveOff")}</button>
+            ${st.msg ? `<p class="mt-3 rounded-xl border-2 border-ink bg-paper p-2 text-sm font-semibold" data-off-msg>${st.msg}</p>` : ""}</section></div></div>`;
+      wireMonth(acal, st, draw);
+      acal.querySelectorAll("[data-teacher]").forEach((b) => (b.onclick = () => { st.teacher = b.dataset.teacher; st.msg = ""; draw(); }));
+      acal.querySelectorAll("[data-cal-day]").forEach((b) => (b.onclick = () => { st.day = b.dataset.calDay; st.form.from = st.form.to = st.day; st.msg = ""; draw(); }));
+      const q = (s) => acal.querySelector(s);
+      q("[data-off-from]").onchange = (e) => { f.from = e.target.value; if (f.to < f.from) f.to = f.from; draw(); };
+      q("[data-off-to]").onchange = (e) => (f.to = e.target.value);
+      q("[data-off-whole]").onchange = (e) => { f.whole = e.target.checked; draw(); };
+      q("[data-off-start]") && (q("[data-off-start]").onchange = (e) => (f.start = e.target.value));
+      q("[data-off-end]") && (q("[data-off-end]").onchange = (e) => (f.end = e.target.value));
+      q("[data-off-note]").oninput = (e) => (f.note = e.target.value);
+      acal.querySelectorAll("[data-off-remove]").forEach((b) => (b.onclick = () => { saveOff(loadOff().filter((o) => o.id !== b.dataset.offRemove)); st.msg = t("cal.offRemoved"); draw(); }));
+      q("[data-off-save]").onclick = () => {
+        const to = f.to < f.from ? f.from : f.to;
+        const a = toUtc(f.from, f.whole ? 0 : mins(f.start), TZ).toISOString();
+        const z = f.whole ? toUtc(addDays(to, 1), 0, TZ).toISOString() : toUtc(to, mins(f.end), TZ).toISOString();
+        if (Date.parse(z) <= Date.parse(a)) { st.msg = t("cal.offInvalid"); return draw(); }
+        saveOff([...loadOff(), { id: "o-" + Date.now(), teacher: st.teacher, startsAt: a, endsAt: z, note: f.note || null }]);
+        const clash = mine.filter((b) => b.status !== "done" && Date.parse(b.startsAt) < Date.parse(z) && Date.parse(b.startsAt) + b.minutes * 6e4 > Date.parse(a)).length;
+        st.msg = clash ? t("cal.offClash", { n: clash }) : t("cal.offSaved"); f.note = ""; draw();
+      };
     };
     draw();
   }

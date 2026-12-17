@@ -2,10 +2,11 @@ import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 
 /** Umschalter zwischen Terminen und Insights in Monicas Übersicht. */
-export async function AdminTabs({ active }: { active: "bookings" | "insights" }) {
+export async function AdminTabs({ active }: { active: "bookings" | "calendar" | "insights" }) {
   const t = await getTranslations("insights");
   const tabs = [
     { key: "bookings", href: "/admin", label: t("tabs.bookings") },
+    { key: "calendar", href: "/admin/kalender", label: t("tabs.calendar") },
     { key: "insights", href: "/admin/insights", label: t("tabs.insights") },
   ] as const;
   return (

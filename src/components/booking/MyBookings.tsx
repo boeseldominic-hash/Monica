@@ -4,20 +4,23 @@ import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { canCancel } from "@/lib/booking/slots";
-import { fmtDay, fmtTime, loadPreview, updatePreview, type UiBooking } from "./store";
+import { fmtDay, fmtTime, loadPreview, loadPreviewCredits, savePreviewCredits, updatePreview, type UiBooking } from "./store";
 
 const STATUS_COLOR: Record<string, string> = {
   requested: "bg-sun-soft", confirmed: "bg-mint-soft", declined: "bg-coral-soft", cancelled: "bg-paper", done: "bg-sky-soft", no_show: "bg-coral-soft",
 };
 
-export function MyBookings({ locale, preview, initial, credits }: { locale: string; preview: boolean; initial: UiBooking[]; credits: number }) {
+export function MyBookings({ locale, preview, initial, credits: serverCredits }: { locale: string; preview: boolean; initial: UiBooking[]; credits: number }) {
   const t = useTranslations("booking");
   const [list, setList] = useState<UiBooking[]>(initial);
   const [ask, setAsk] = useState<string | null>(null);
   const [msg, setMsg] = useState<string | null>(null);
 
+  const [credits, setCredits] = useState(serverCredits);
   useEffect(() => {
-    if (preview) setList(loadPreview());
+    if (!preview) return;
+    setList(loadPreview());
+    setCredits(loadPreviewCredits());
   }, [preview]);
 
   const now = Date.now();
@@ -29,6 +32,10 @@ export function MyBookings({ locale, preview, initial, credits }: { locale: stri
     setAsk(null);
     if (preview) {
       updatePreview(b.id, { status: "cancelled" });
+      if (b.packageId || b.paidWithCredit) {
+        savePreviewCredits(loadPreviewCredits() + 1);
+        setCredits(loadPreviewCredits());
+      }
       setList(loadPreview());
       setMsg(t("mine.cancelled"));
       return;
@@ -37,6 +44,7 @@ export function MyBookings({ locale, preview, initial, credits }: { locale: stri
     const data = (await res.json().catch(() => ({}))) as { ok?: boolean; error?: string };
     if (data.ok) {
       setList((l) => l.map((x) => (x.id === b.id ? { ...x, status: "cancelled" } : x)));
+      if (b.packageId || b.paidWithCredit) setCredits((c) => c + 1);
       setMsg(t("mine.cancelled"));
     } else setMsg(data.error === "too_late" ? t("mine.tooLate") : t("errors.failed"));
   }
@@ -44,7 +52,7 @@ export function MyBookings({ locale, preview, initial, credits }: { locale: stri
   const row = (b: UiBooking, showActions: boolean) => (
     <li key={b.id} className={`card flex flex-col gap-3 p-5 sm:flex-row sm:items-center ${STATUS_COLOR[b.status]}`} data-booking-row={b.status}>
       <div className="flex-1">
-        <p className="font-display text-lg font-bold">{t(`kinds.${b.kind}.name`)}</p>
+        <p className="font-display text-lg font-bold">{t(`kinds.${b.kind}.name`)}{b.packSize ? ` · ${t("admin.pack", { n: b.packSize })}` : ""}</p>
         <p className="font-semibold">
           {fmtDay(b.startsAt, locale)} · {fmtTime(b.startsAt, locale)}
         </p>

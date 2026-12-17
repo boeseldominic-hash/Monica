@@ -449,11 +449,11 @@
   },
   "booking": {
     "title": "Termin buchen",
-    "subtitle": "Wähle die Art der Stunde, einen Tag und eine Uhrzeit. Monica bestätigt deinen Termin und schickt dir den Google-Meet-Link.",
+    "subtitle": "Wähle eine Stunde oder ein Paket, dann Tag und Uhrzeit im Kalender. Monica bestätigt deine Termine und schickt dir den Google-Meet-Link.",
     "step1": "1. Was möchtest du buchen?",
     "step2": "2. Tag wählen",
     "step3": "3. Uhrzeit wählen",
-    "step4": "4. Anfragen",
+    "step4": "3. Anfragen",
     "kinds": {
       "trial": {
         "name": "Probestunde mit Monica",
@@ -466,6 +466,14 @@
       "native": {
         "name": "Sprechpraxis mit Dominic",
         "desc": "60 Minuten Gespräch mit einem Muttersprachler, alle Niveaus."
+      },
+      "pack5": {
+        "name": "5er-Paket mit Monica",
+        "desc": "5 Stunden à 60 Min. für 22 USD pro Stunde, 6 Monate gültig."
+      },
+      "pack10": {
+        "name": "10er-Paket mit Monica",
+        "desc": "10 Stunden à 60 Min. für 20 USD pro Stunde, 12 Monate gültig."
       }
     },
     "meta": "{minutes} Min. · {price} USD",
@@ -494,7 +502,8 @@
       "trial_used": "Du hattest schon eine Probestunde. Buche gern eine normale Stunde.",
       "unavailable": "Zu dieser Zeit ist leider niemand verfügbar.",
       "taken": "Dieser Termin wurde gerade vergeben. Bitte wähle einen anderen.",
-      "failed": "Das hat nicht geklappt. Bitte versuch es noch einmal."
+      "failed": "Das hat nicht geklappt. Bitte versuch es noch einmal.",
+      "invalid": "Bitte prüfe deine Auswahl."
     },
     "mine": {
       "title": "Meine Termine",
@@ -503,7 +512,7 @@
       "none": "Du hast noch keine Termine.",
       "book": "Termin buchen",
       "credits": "Stundenguthaben",
-      "creditsText": "{n} Stunden",
+      "creditsText": "{n, plural, one {# Stunde} other {# Stunden}}",
       "creditsHint": "Pakete (5 oder 10 Stunden) sind 6 bzw. 12 Monate gültig.",
       "meet": "Google Meet öffnen",
       "cancel": "Absagen",
@@ -564,13 +573,55 @@
         "month": "Umsatz im Monat",
         "unpaid": "Noch nicht bezahlt"
       },
-      "preview": "Vorschau: Die Daten kommen aus diesem Browser. Mit verbundener Datenbank siehst du hier echte Buchungen."
+      "preview": "Vorschau: Die Daten kommen aus diesem Browser. Mit verbundener Datenbank siehst du hier echte Buchungen.",
+      "pack": "{n}er-Paket"
+    },
+    "pack": {
+      "meta": "{n} × 60 Min. · {price} USD",
+      "step2": "2. Bis zu {n} Termine wählen",
+      "hint": "Tippe auf einen Tag und wähle Uhrzeiten. Du musst nicht alle Stunden jetzt planen: Was übrig bleibt, landet als Guthaben in deinem Bereich ({months} Monate gültig).",
+      "picked": "Deine Stunden: {n} von {size}",
+      "empty": "Noch keine Uhrzeit gewählt.",
+      "remove": "Entfernen",
+      "weekly": "Jede Woche zur gleichen Zeit wiederholen",
+      "summary": "{name}: {n} Stunden jetzt eingeplant{rest, plural, =0 {} other {, # als Guthaben für später}}. Preis {price} USD.",
+      "submit": "Paket anfragen",
+      "doneText": "Monica bestätigt deine {n} Termine. {rest, plural, =0 {} one {Eine Stunde liegt als Guthaben in deinem Bereich.} other {# Stunden liegen als Guthaben in deinem Bereich.}}"
+    },
+    "cal": {
+      "prev": "Vorheriger Monat",
+      "next": "Nächster Monat",
+      "free": "{n} freie Uhrzeiten",
+      "legendFree": "freie Termine",
+      "legendPicked": "von dir gewählt",
+      "pickDay": "Wähle links einen Tag mit grünem Punkt.",
+      "mexicoTime": "Zeiten in Mexiko-Stadt",
+      "off": "Auszeit",
+      "partOff": "teils frei",
+      "lessons": "{n} Termine",
+      "emptyDay": "Keine Termine an diesem Tag.",
+      "remove": "Löschen",
+      "addOff": "Auszeit eintragen",
+      "addOffText": "Urlaub, Arzttermin oder ein freier Nachmittag: In dieser Zeit können Schüler nichts buchen.",
+      "from": "Von",
+      "to": "Bis",
+      "wholeDay": "Ganzer Tag",
+      "startTime": "Ab",
+      "endTime": "Bis",
+      "reason": "Notiz (nur für dich)",
+      "reasonPlaceholder": "z. B. Urlaub",
+      "saveOff": "Auszeit speichern",
+      "offSaved": "Auszeit gespeichert. Diese Zeit ist jetzt nicht mehr buchbar.",
+      "offClash": "Auszeit gespeichert. Achtung: {n, plural, one {Ein Termin liegt} other {# Termine liegen}} schon in dieser Zeit. Bitte sag {n, plural, one {ihn} other {sie}} unter „Termine“ ab.",
+      "offRemoved": "Auszeit gelöscht.",
+      "offInvalid": "Das Ende muss nach dem Anfang liegen."
     }
   },
   "insights": {
     "tabs": {
       "bookings": "Termine",
-      "insights": "Insights"
+      "insights": "Insights",
+      "calendar": "Kalender"
     },
     "demo": "Vorschau: Das sind Beispieldaten. Sobald die Datenbank verbunden ist, stehen hier Monicas echte Zahlen.",
     "tiles": {

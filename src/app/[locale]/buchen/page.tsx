@@ -3,7 +3,7 @@ import { AreaShell } from "@/components/AreaShell";
 import { BookingPicker } from "@/components/booking/BookingPicker";
 import { checkAccess } from "@/lib/auth";
 import { loadStudentData } from "@/lib/booking/server";
-import { KIND, type BookingKind } from "@/lib/booking/slots";
+import { PICK_KINDS, type PickKind } from "@/lib/booking/slots";
 
 export const dynamic = "force-dynamic";
 
@@ -19,7 +19,7 @@ export default async function BookingPage({
   setRequestLocale(locale);
   const t = await getTranslations("booking");
   const { access, viewer } = await checkAccess("account");
-  const kind: BookingKind = art && art in KIND ? (art as BookingKind) : "trial";
+  const kind: PickKind = PICK_KINDS.includes(art as PickKind) ? (art as PickKind) : "trial";
   const credits = viewer ? (await loadStudentData(viewer.id)).credits : 0;
   return (
     // Die Buchungsseite ist für alle sichtbar; angemeldet wird erst beim Absenden.

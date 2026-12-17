@@ -15,7 +15,7 @@ LEVELS = ["a1", "a2", "b1", "b2", "c1", "c2"]
 MODULE_PAGES = {"lernen/module/medizin": "med", "lernen/module/technik": "tech", "lernen/module/recht": "jur"}
 MODULE_PAGES.update({f"lernen/module/goethe/{l}": f"g-{l}" for l in LEVELS})
 LEARN = ["lernen", "lernen/archiv", "lernen/module", "lernen/module/goethe"] + list(MODULE_PAGES) + [f"lernen/ueben/{l}" for l in LEVELS]
-BOOK = ["buchen", "schueler", "admin"]
+BOOK = ["buchen", "schueler", "admin", "admin/kalender"]
 PAGES = ["", "grammatik", "datenschutz", "agb"] + [f"grammatik/{s}" for s in SLUGS] + LEARN + BOOK + ["admin/insights", "lernen/statistik"]
 ALL_MESSAGES = {l: json.loads((pathlib.Path(__file__).parent.parent / f"src/messages/{l}.json").read_text()) for l in LOCALES}
 MESSAGES = {l: m["learn"] for l, m in ALL_MESSAGES.items()}
@@ -24,9 +24,9 @@ GRAMMAR_JS = (pathlib.Path(__file__).parent / "preview-grammar.js").read_text()
 BOOK_JS = (pathlib.Path(__file__).parent / "preview-booking.js").read_text()
 STATS_JS = (pathlib.Path(__file__).parent / "preview-stats.js").read_text()
 # Startwerte der Wochenzeiten (wie DEMO_AVAILABILITY in src/lib/booking/slots.ts)
-AVAIL = {"monica": {"timezone": "America/Mexico_City", "leadHours": 12, "horizonDays": 28, "blocked": [],
+AVAIL = {"monica": {"timezone": "America/Mexico_City", "leadHours": 12, "horizonDays": 92, "blocked": [],
                     "rules": [{"weekday": d, "start": a, "end": b} for d in (1, 2, 3, 4) for a, b in (("09:00", "13:00"), ("16:00", "19:00"))] + [{"weekday": 5, "start": "09:00", "end": "13:00"}]},
-         "dominic": {"timezone": "America/Mexico_City", "leadHours": 12, "horizonDays": 28, "blocked": [], "rules": [{"weekday": 6, "start": "10:00", "end": "13:00"}]}}
+         "dominic": {"timezone": "America/Mexico_City", "leadHours": 12, "horizonDays": 92, "blocked": [], "rules": [{"weekday": 6, "start": "10:00", "end": "13:00"}]}}
 
 def fname(loc, page):
     if loc == "es" and page == "":
