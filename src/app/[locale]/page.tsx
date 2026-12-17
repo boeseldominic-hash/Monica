@@ -7,7 +7,7 @@ import { PixelSchnauzer } from "@/components/PixelSchnauzer";
 import { Reveal } from "@/components/Reveal";
 import { ExerciseDemo } from "@/components/ExerciseDemo";
 import { MonicaPhoto } from "@/components/MonicaPhoto";
-import { WordMarquee } from "@/components/WordMarquee";
+import { FlipWords } from "@/components/FlipWords";
 import { ModuleCards } from "@/components/ModuleCards";
 import { CalendarPlan, LaptopLearner, Rocket, VideoCall } from "@/components/Illustrations";
 import { pricing } from "@/config/pricing";
@@ -95,7 +95,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           </div>
         </section>
 
-        <WordMarquee />
+        <FlipWords locale={locale} />
 
         {/* ÜBER MONICA */}
         <section id="about" className="scroll-mt-20">
