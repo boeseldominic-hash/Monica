@@ -1,10 +1,14 @@
-import { useTranslations } from "next-intl";
+import { getTranslations } from "next-intl/server";
+import { getViewer } from "@/lib/auth";
+import { isSupabaseConfigured } from "@/lib/supabase/config";
 import { Link } from "@/i18n/navigation";
 import { Logo } from "./Logo";
 import { PixelSchnauzer } from "./PixelSchnauzer";
 
-export function Footer() {
-  const t = useTranslations("footer");
+export async function Footer() {
+  const t = await getTranslations("footer");
+  // Link zu Monicas Übersicht: in der Vorschau immer, sonst nur für Admin
+  const showAdmin = !isSupabaseConfigured || (await getViewer())?.role === "admin";
   return (
     <footer className="relative mt-10 border-t-2 border-ink bg-ink text-cream">
       <div className="absolute -top-[76px] right-8 sm:right-16">
@@ -20,6 +24,9 @@ export function Footer() {
           <li><Link href="/grammatik" className="hover:text-sun">{t("grammar")}</Link></li>
           <li><Link href="/datenschutz" className="hover:text-sun">{t("privacy")}</Link></li>
           <li><Link href="/agb" className="hover:text-sun">{t("terms")}</Link></li>
+          {showAdmin && (
+            <li><Link href="/admin/insights" className="text-sun hover:underline" data-admin-link>{t("admin")}</Link></li>
+          )}
         </ul>
       </div>
       <p className="border-t border-cream/15 px-5 py-4 text-center text-xs text-cream/50">
