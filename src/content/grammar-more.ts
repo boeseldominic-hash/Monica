@@ -442,12 +442,12 @@ export const MORE_TOPICS: GrammarTopic[] = [
     slug: "weiterfuehrende-relativsaetze",
     level: "C1",
     category: "satz",
-    title: tx("Relativas con was, wo(r)- y wer", "Relativsätze mit was, wo(r)- und wer", "Relative clauses with was, wo(r)- and wer"),
+    title: tx("Relativas con was, wer y worüber/womit", "Relativsätze mit was, wer und worüber/womit", "Relative clauses with was, wer and worüber/womit"),
     summary: tx("alles, was …; worüber …; Wer …, der …", "alles, was …; worüber …; Wer …, der …", "alles, was …; worüber …; Wer …, der …"),
     what: tx(
-      "No todas las relativas usan der/die/das. Tras pronombres indefinidos (alles, nichts, etwas), superlativos neutros o toda una oración se usa was. Con preposición, wo(r)- + preposición. wer/was introducen relativas generales sin antecedente.",
-      "Nicht jeder Relativsatz beginnt mit der/die/das. Nach alles, nichts, etwas, nach neutralen Superlativen oder nach einem ganzen Satz steht was. Mit Präposition nimmt man wo(r)- + Präposition. wer/was leiten allgemeine Relativsätze ohne Bezugswort ein.",
-      "Not every relative clause uses der/die/das. After alles, nichts, etwas, neuter superlatives or a whole clause you use was. With a preposition use wo(r)- + preposition. wer/was introduce general relative clauses without an antecedent.",
+      "Normalmente una relativa empieza con der/die/das. Hay tres excepciones. 1) Después de alles, nichts, etwas, das Beste o de una frase completa se usa was (lo que). 2) Si el verbo lleva preposición, se forma una palabra con wo + preposición: womit (con lo que), wofür (para lo que). Si la preposición empieza con vocal, se mete una r para poder pronunciarlo: worüber, worauf. 3) wer (quien) y was (lo que) sin palabra antes hablan de cualquier persona o cosa.",
+      "Normalerweise beginnt ein Relativsatz mit der/die/das. Es gibt drei Ausnahmen. 1) Nach alles, nichts, etwas, das Beste oder einem ganzen Satz steht was. 2) Hat das Verb eine Präposition, bildet man ein Wort aus wo + Präposition: womit, wofür. Beginnt die Präposition mit einem Vokal, kommt ein r dazwischen, damit man es aussprechen kann: worüber, worauf. 3) wer und was ohne Wort davor meinen irgendeine Person oder Sache.",
+      "A relative clause normally starts with der/die/das. There are three exceptions. 1) After alles, nichts, etwas, das Beste or a whole sentence, use was (what/which). 2) If the verb has a preposition, join wo + preposition into one word: womit (with which), wofür (for which). If the preposition starts with a vowel, add an r so it's easy to say: worüber, worauf. 3) wer (whoever) and was (whatever) with no word before them mean any person or thing.",
     ),
     steps: [
       tx("Tras alles/nichts/etwas/das Beste: Das ist alles, was ich [v:weiß].", "Nach alles/nichts/etwas/das Beste: Das ist alles, was ich [v:weiß].", "After alles/nichts/etwas/das Beste: Das ist alles, was ich [v:weiß]."),
