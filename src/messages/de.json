@@ -887,7 +887,13 @@
       "lesson": "Einzelstunde (60 Min.)",
       "pack5": "5er-Paket",
       "pack10": "10er-Paket",
-      "native": "Sprechpraxis mit Dominic"
+      "native": "Sprechpraxis mit Dominic",
+      "portal": "Plattform pro Monat",
+      "portalYear": "Plattform pro Jahr",
+      "med": "Modul Medizin (Monat)",
+      "tech": "Modul Technik/Ingenieure (Monat)",
+      "jur": "Modul Recht (Monat)",
+      "goethe": "Modul Goethe-Prüfung (Monat)"
     },
     "discounts": "Rabatte",
     "none": "Noch keine Rabatte.",
@@ -912,6 +918,11 @@
     "previewNote": "Vorschau: Änderungen bleiben nur in diesem Browser. Auf der Startseite und bei der Buchung siehst du sie sofort.",
     "error": "Das hat nicht geklappt. Bitte prüfe die Angaben.",
     "youPreview": "Vorschau-Schüler (du)",
-    "higherWins": "Gelten mehrere Rabatte, zählt der höchste."
+    "higherWins": "Gelten mehrere Rabatte, zählt der höchste.",
+    "groups": {
+      "lessons": "Stunden",
+      "platform": "Lernplattform und Zusatzmodule"
+    },
+    "platformNote": "Module kosten immer zusätzlich zum Plattform-Abo. Rabatte auf Abos gelten, sobald die Zahlung über die Website läuft."
   }
 }

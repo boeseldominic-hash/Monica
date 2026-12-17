@@ -3,6 +3,8 @@
 import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import {
+  LESSON_PRODUCTS,
+  PLATFORM_PRODUCTS,
   PRODUCTS,
   PREVIEW_STUDENT,
   fmtPrice,
@@ -102,14 +104,20 @@ export function PricingBoard({ initial, students, preview, locale }: { initial: 
 
       <section className="card bg-paper p-6">
         <h2 className="font-display text-xl font-bold">{t("basePrices")}</h2>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {PRODUCTS.map((p) => (
-            <label key={p} className="grid gap-1 text-sm font-bold">
-              {t(`products.${p}`)}
-              <input type="number" min={0} step={0.5} inputMode="decimal" data-price={p} value={draft[p]} onChange={(e) => setDraft({ ...draft, [p]: e.target.value })} className={input} />
-            </label>
-          ))}
-        </div>
+        {GROUPS.map(([g, list]) => (
+          <div key={g} className="mt-5">
+            <h3 className="text-sm font-bold uppercase tracking-widest text-ink-soft">{t(`groups.${g}`)}</h3>
+            {g === "platform" && <p className="mt-1 text-sm text-ink-soft">{t("platformNote")}</p>}
+            <div className="mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {list.map((p) => (
+                <label key={p} className="grid gap-1 text-sm font-bold">
+                  {t(`products.${p}`)}
+                  <input type="number" min={0} step={0.5} inputMode="decimal" data-price={p} value={draft[p]} onChange={(e) => setDraft({ ...draft, [p]: e.target.value })} className={input} />
+                </label>
+              ))}
+            </div>
+          </div>
+        ))}
         <div className="mt-5 flex items-center gap-3">
           <button type="button" data-price-save onClick={savePrices} className="btn btn-primary">{t("save")}</button>
           {saved && <span className="text-sm font-bold text-mint" data-price-saved>✓ {t("saved")}</span>}
@@ -118,24 +126,26 @@ export function PricingBoard({ initial, students, preview, locale }: { initial: 
 
       <section className="card bg-paper p-6">
         <h2 className="font-display text-xl font-bold">{t("now")}</h2>
-        <div className="mt-4 grid gap-2 sm:grid-cols-2 lg:grid-cols-5">
-          {PRODUCTS.map((p) => {
-            const x = priceFor(state, p, null);
-            return (
-              <div key={p} className="rounded-xl border border-ink/10 bg-cream p-3" data-now={p}>
-                <p className="text-xs font-bold text-ink-soft">{t(`products.${p}`)}</p>
-                <p className="mt-1 font-display text-2xl font-bold">
-                  {fmtPrice(x.final)} <span className="text-sm">USD</span>
-                </p>
-                {x.percent > 0 && (
-                  <p className="text-xs font-bold text-coral">
-                    <s className="text-ink-soft">{fmtPrice(x.base)} USD</s> · −{x.percent} %
+        {GROUPS.map(([g, list]) => (
+          <div key={g} className="mt-4 grid gap-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6">
+            {list.map((p) => {
+              const x = priceFor(state, p, null);
+              return (
+                <div key={p} className="rounded-xl border border-ink/10 bg-cream p-3" data-now={p}>
+                  <p className="text-xs font-bold text-ink-soft">{t(`products.${p}`)}</p>
+                  <p className="mt-1 font-display text-2xl font-bold">
+                    {fmtPrice(x.final)} <span className="text-sm">USD</span>
                   </p>
-                )}
-              </div>
-            );
-          })}
-        </div>
+                  {x.percent > 0 && (
+                    <p className="text-xs font-bold text-coral">
+                      <s className="text-ink-soft">{fmtPrice(x.base)} USD</s> · −{x.percent} %
+                    </p>
+                  )}
+                </div>
+              );
+            })}
+          </div>
+        ))}
       </section>
 
       <section className="card bg-paper p-6">
@@ -165,14 +175,16 @@ export function PricingBoard({ initial, students, preview, locale }: { initial: 
         </div>
         <fieldset className="mt-4">
           <legend className="text-sm font-bold">{t("appliesTo")}</legend>
-          <div className="mt-2 flex flex-wrap gap-x-5 gap-y-2">
-            {PRODUCTS.map((p) => (
-              <label key={p} className="inline-flex items-center gap-1.5 text-sm">
-                <input type="checkbox" data-disc-product={p} checked={form.products.includes(p)} onChange={() => toggle(p)} className="h-5 w-5 accent-coral" />
-                {t(`products.${p}`)}
-              </label>
-            ))}
-          </div>
+          {GROUPS.map(([g, list]) => (
+            <div key={g} className="mt-2 flex flex-wrap gap-x-5 gap-y-2">
+              {list.map((p) => (
+                <label key={p} className="inline-flex items-center gap-1.5 text-sm">
+                  <input type="checkbox" data-disc-product={p} checked={form.products.includes(p)} onChange={() => toggle(p)} className="h-5 w-5 accent-coral" />
+                  {t(`products.${p}`)}
+                </label>
+              ))}
+            </div>
+          ))}
         </fieldset>
         <button type="button" data-disc-add onClick={addDiscount} className="btn btn-primary mt-5">{t("add")}</button>
       </section>
@@ -208,5 +220,7 @@ export function PricingBoard({ initial, students, preview, locale }: { initial: 
     </div>
   );
 }
+
+const GROUPS = [["lessons", LESSON_PRODUCTS], ["platform", PLATFORM_PRODUCTS]] as const;
 
 const toDraft = (s: PricingState) => Object.fromEntries(PRODUCTS.map((p) => [p, String(s.prices[p])])) as Record<Product, string>;

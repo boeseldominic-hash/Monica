@@ -2,8 +2,8 @@
 // Stellt window.DCMPrice bereit, setzt Preise auf der Startseite und baut Monicas Preis-Seite nach (window.PRICING).
 (() => {
   const KEY = "dcm-pricing-v1", ME = "preview-student";
-  const PRODUCTS = ["trial", "lesson", "pack5", "pack10", "native"];
-  const DEF = { trial: 10, lesson: 25, pack5: 110, pack10: 200, native: 35 };
+  const PRODUCTS = ["trial", "lesson", "pack5", "pack10", "native", "portal", "portalYear", "med", "tech", "jur", "goethe"];
+  const DEF = { trial: 10, lesson: 25, pack5: 110, pack10: 200, native: 35, portal: 10, portalYear: 90, med: 5, tech: 5, jur: 5, goethe: 10 };
   const load = () => { try { const r = JSON.parse(localStorage.getItem(KEY) || "null"); return { prices: { ...DEF, ...(r?.prices || {}) }, discounts: r?.discounts || [] }; } catch { return { prices: { ...DEF }, discounts: [] }; } };
   const save = (s) => localStorage.setItem(KEY, JSON.stringify(s));
   const today = () => new Date().toISOString().slice(0, 10);
@@ -19,15 +19,17 @@
   window.DCMPrice = { load, priceFor: (p, sid = ME) => priceFor(load(), p, sid), fmt, r2, ME };
   const fill = (tpl, v) => String(tpl || "").replace(/\{(\w+)\}/g, (_, k) => v[k] ?? "");
 
-  // Startseite: Preiskarten (nur Rabatte für alle)
+  // Startseite und Modulseiten: Preiskarten (nur Rabatte für alle); verschachtelte Karten (Jahrespreis) zählen extra
+  const S0 = load();
   document.querySelectorAll("[data-price-card]").forEach((card) => {
-    const x = priceFor(load(), card.dataset.priceCard, null);
-    const set = (sel, txt) => { const el = card.querySelector(sel); if (el) el.textContent = txt; };
-    set("[data-pc-final]", fmt(x.final));
-    set("[data-pc-was]", fill(card.dataset.tplWas, { price: fmt(x.base) }));
-    set("[data-pc-off]", fill(card.dataset.tplOff, { percent: x.percent }));
-    card.querySelector("[data-pc-disc]")?.classList.toggle("hidden", !x.percent);
-    if (card.dataset.size) set("[data-pc-note]", fill(card.dataset.tplPer, { price: fmt(r2(x.final / Number(card.dataset.size))) }));
+    const x = priceFor(S0, card.dataset.priceCard, null), d = card.dataset;
+    const own = (sel) => [...card.querySelectorAll(sel)].filter((e) => e.closest("[data-price-card]") === card);
+    own("[data-pc-final]").forEach((e) => (e.textContent = d.tplFinal ? fill(d.tplFinal, { price: fmt(x.final) }) : fmt(x.final)));
+    own("[data-pc-was]").forEach((e) => (e.textContent = fill(d.tplWas, { price: fmt(x.base) })));
+    own("[data-pc-off]").forEach((e) => (e.textContent = fill(d.tplOff, { percent: x.percent })));
+    own("[data-pc-disc]").forEach((e) => e.classList.toggle("hidden", !x.percent));
+    if (d.size) own("[data-pc-note]").forEach((e) => (e.textContent = fill(d.tplPer, { price: fmt(r2(x.final / Number(d.size))) })));
+    if (d.plus) own("[data-pc-total]").forEach((e) => (e.textContent = fill(d.tplTotal, { total: fmt(r2(x.final + priceFor(S0, d.plus, null).final)) })));
   });
 
   // Monicas Preis-Seite

@@ -1,6 +1,8 @@
 import { getTranslations } from "next-intl/server";
 import { Reveal } from "./Reveal";
-import { pricing } from "@/config/pricing";
+import { MODULE_PRODUCTS, fmtPrice, priceFor, round2 } from "@/lib/pricing";
+import { loadPricing } from "@/lib/pricing-server";
+import { Discounted, fill } from "./PriceTags";
 import { Link } from "@/i18n/navigation";
 
 type Item = { title: string; text: string };
@@ -9,6 +11,11 @@ const MODULE_COLORS = ["tile-salmon", "tile-peri", "tile-teal", "tile-sun"];
 /** Die vier Zusatzmodule (Medizin, Technik, Recht, Goethe) mit Preis. Startseite und Lernplattform. */
 export async function ModuleCards({ items, note, hrefs, openLabel }: { items: Item[]; note?: string; hrefs?: string[]; openLabel?: string }) {
   const t = await getTranslations("modules");
+  const tp = await getTranslations("pricing");
+  const pr = await loadPricing(null);
+  const portal = priceFor(pr, "portal");
+  const tags = { was: tp.raw("was") as string, off: tp.raw("off") as string, per: "" };
+  const tplPrice = t.raw("price") as string, tplTotal = t.raw("total") as string;
   return (
     <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
       {items.map((m, i) => (
@@ -19,8 +26,17 @@ export async function ModuleCards({ items, note, hrefs, openLabel }: { items: It
             </span>
             <h3 className="mt-4 font-display text-xl font-semibold">{m.title}</h3>
             <p className="mt-2 flex-1 opacity-90">{m.text}</p>
-            <p className="mt-5 font-display text-lg font-bold">{t("price", { price: i === 3 ? pricing.goetheMonthly : pricing.moduleMonthly })}</p>
-            <p className="text-sm opacity-80">{t("total", { total: pricing.portalMonthly + (i === 3 ? pricing.goetheMonthly : pricing.moduleMonthly) })}</p>
+            {(() => {
+              const prod = MODULE_PRODUCTS[i] ?? "med";
+              const x = priceFor(pr, prod);
+              return (
+                <div className="mt-5" data-price-card={prod} data-tpl-final={tplPrice} data-tpl-was={tags.was} data-tpl-off={tags.off} data-plus="portal" data-tpl-total={tplTotal}>
+                  <p className="font-display text-lg font-bold" data-pc-final>{fill(tplPrice, { price: fmtPrice(x.final) })}</p>
+                  <Discounted p={x} tags={tags} light />
+                  <p className="text-sm opacity-80" data-pc-total>{fill(tplTotal, { total: fmtPrice(round2(portal.final + x.final)) })}</p>
+                </div>
+              );
+            })()}
             {note && <p className="mt-4 inline-block self-start rounded-full bg-white/30 px-3 py-1 text-xs font-bold">{note}</p>}
             {hrefs?.[i] && (
               <Link href={hrefs[i]} className="btn btn-primary mt-5 self-start">

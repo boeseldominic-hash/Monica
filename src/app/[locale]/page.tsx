@@ -14,6 +14,7 @@ import { CalendarPlan, LaptopLearner, Rocket, VideoCall } from "@/components/Ill
 import { pricing } from "@/config/pricing";
 import { fmtPrice, priceFor, type Product } from "@/lib/pricing";
 import { loadPricing } from "@/lib/pricing-server";
+import { Discounted, fill, type Priced, type Tags } from "@/components/PriceTags";
 import { bookHref } from "@/config/site";
 
 type Item = { title: string; text: string };
@@ -287,15 +288,21 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                     <div>
                       <h3 className="font-display text-2xl font-semibold">{t("pricing.portal")}</h3>
                       <p className="mt-1 text-white/70">
-                        {t("pricing.yearly", { price: pricing.portalYearly })} · {t("pricing.included")}
+                        <span data-price-card="portalYear" data-tpl-final={t.raw("pricing.yearly") as string}>
+                          <span data-pc-final>{t("pricing.yearly", { price: fmtPrice(P("portalYear").final) })}</span>
+                        </span>{" "}
+                        · {t("pricing.included")}
                       </p>
                     </div>
                     <PixelSchnauzer size={104} pose="sit" prop="cap" />
                   </div>
-                  <p className="font-display text-5xl font-bold text-sun">
-                    {pricing.portalMonthly}
-                    <span className="text-lg font-bold text-white/70"> USD{t("pricing.perMonth")}</span>
-                  </p>
+                  <div data-price-card="portal" data-tpl-was={tags.was} data-tpl-off={tags.off}>
+                    <p className="font-display text-5xl font-bold text-sun">
+                      <span data-pc-final>{fmtPrice(P("portal").final)}</span>
+                      <span className="text-lg font-bold text-white/70"> USD{t("pricing.perMonth")}</span>
+                    </p>
+                    <Discounted p={P("portal")} tags={tags} light />
+                  </div>
                 </div>
               </Reveal>
             </div>
@@ -345,20 +352,6 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       </main>
       <Footer />
     </>
-  );
-}
-
-type Tags = { was: string; off: string; per: string };
-type Priced = ReturnType<typeof priceFor>;
-const fill = (tpl: string, v: Record<string, string | number>) => tpl.replace(/\{(\w+)\}/g, (_, k) => String(v[k] ?? ""));
-
-/** Alter Preis durchgestrichen + Rabatt-Plakette; immer im HTML (versteckt), damit die Vorschau sie einblenden kann. */
-function Discounted({ p, tags, light = false }: { p: Priced; tags: Tags; light?: boolean }) {
-  return (
-    <p className={`mt-1 flex items-center gap-2 text-sm font-bold ${p.percent > 0 ? "" : "hidden"}`} data-pc-disc>
-      <s className={light ? "text-white/80" : "opacity-70"} data-pc-was>{fill(tags.was, { price: fmtPrice(p.base) })}</s>
-      <span className="rounded-full bg-sun px-2 py-0.5 text-xs text-ink" data-pc-off>{fill(tags.off, { percent: p.percent })}</span>
-    </p>
   );
 }
 

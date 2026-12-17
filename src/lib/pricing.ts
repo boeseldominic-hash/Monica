@@ -4,8 +4,14 @@
  */
 import { pricing } from "@/config/pricing";
 
-export const PRODUCTS = ["trial", "lesson", "pack5", "pack10", "native"] as const;
+/** Stunden (einmalig) */
+export const LESSON_PRODUCTS = ["trial", "lesson", "pack5", "pack10", "native"] as const;
+/** Abos pro Monat (portalYear pro Jahr); Module nur zusätzlich zum Plattform-Abo */
+export const PLATFORM_PRODUCTS = ["portal", "portalYear", "med", "tech", "jur", "goethe"] as const;
+export const PRODUCTS = [...LESSON_PRODUCTS, ...PLATFORM_PRODUCTS] as const;
 export type Product = (typeof PRODUCTS)[number];
+/** Reihenfolge wie in ModuleCards / modules.items: Medizin, Technik, Recht, Goethe */
+export const MODULE_PRODUCTS = ["med", "tech", "jur", "goethe"] as const;
 
 export const DEFAULT_PRICES: Record<Product, number> = {
   trial: pricing.trial,
@@ -13,6 +19,12 @@ export const DEFAULT_PRICES: Record<Product, number> = {
   pack5: pricing.pack5,
   pack10: pricing.pack10,
   native: pricing.native,
+  portal: pricing.portalMonthly,
+  portalYear: pricing.portalYearly,
+  med: pricing.moduleMonthly,
+  tech: pricing.moduleMonthly,
+  jur: pricing.moduleMonthly,
+  goethe: pricing.goetheMonthly,
 };
 
 /** Rabatt in Prozent: für alle (studentId null) oder für einen Schüler, auf ausgewählte Angebote, optional befristet. */

@@ -887,7 +887,13 @@
       "lesson": "Single lesson (60 min)",
       "pack5": "5-lesson pack",
       "pack10": "10-lesson pack",
-      "native": "Speaking practice with Dominic"
+      "native": "Speaking practice with Dominic",
+      "portal": "Platform per month",
+      "portalYear": "Platform per year",
+      "med": "Medicine module (month)",
+      "tech": "Engineering module (month)",
+      "jur": "Law module (month)",
+      "goethe": "Goethe exam module (month)"
     },
     "discounts": "Discounts",
     "none": "No discounts yet.",
@@ -912,6 +918,11 @@
     "previewNote": "Preview: changes are only kept in this browser. You see them right away on the home page and when booking.",
     "error": "That didn't work. Please check your input.",
     "youPreview": "preview student (you)",
-    "higherWins": "If several discounts apply, the highest one counts."
+    "higherWins": "If several discounts apply, the highest one counts.",
+    "groups": {
+      "lessons": "Lessons",
+      "platform": "Learning platform and add-on modules"
+    },
+    "platformNote": "Modules are always charged on top of the platform subscription. Discounts on subscriptions apply once payment runs through the website."
   }
 }

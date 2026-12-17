@@ -887,7 +887,13 @@
       "lesson": "Clase individual (60 min)",
       "pack5": "Paquete de 5",
       "pack10": "Paquete de 10",
-      "native": "Práctica oral con Dominic"
+      "native": "Práctica oral con Dominic",
+      "portal": "Plataforma por mes",
+      "portalYear": "Plataforma por año",
+      "med": "Módulo Medicina (mes)",
+      "tech": "Módulo Técnica/Ingeniería (mes)",
+      "jur": "Módulo Derecho (mes)",
+      "goethe": "Módulo examen Goethe (mes)"
     },
     "discounts": "Descuentos",
     "none": "Aún no hay descuentos.",
@@ -912,6 +918,11 @@
     "previewNote": "Vista previa: los cambios solo se guardan en este navegador. Los ves enseguida en la página de inicio y al reservar.",
     "error": "No funcionó. Revisa los datos.",
     "youPreview": "alumno de vista previa (tú)",
-    "higherWins": "Si hay varios descuentos, cuenta el más alto."
+    "higherWins": "Si hay varios descuentos, cuenta el más alto.",
+    "groups": {
+      "lessons": "Clases",
+      "platform": "Plataforma y módulos extra"
+    },
+    "platformNote": "Los módulos siempre se pagan además de la suscripción a la plataforma. Los descuentos en suscripciones valen en cuanto el pago funcione en la web."
   }
 }

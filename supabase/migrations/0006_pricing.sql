@@ -1,8 +1,9 @@
--- Preise und Rabatte (Monica ändert sie unter /admin/preise).
+-- Preise und Rabatte (Monica ändert sie unter /admin/preise): Stunden, Plattform-Abo (Monat/Jahr) und Zusatzmodule.
+-- Für Abos (später Stripe) liefert effective_price den Preis mit Rabatt.
 -- Ohne Eintrag gelten die Standardpreise in public.effective_price.
 
 create table if not exists public.prices (
-  product text primary key check (product in ('trial', 'lesson', 'pack5', 'pack10', 'native')),
+  product text primary key check (product in ('trial', 'lesson', 'pack5', 'pack10', 'native', 'portal', 'portalYear', 'med', 'tech', 'jur', 'goethe')),
   price_usd numeric(8, 2) not null check (price_usd >= 0),
   updated_at timestamptz not null default now()
 );
@@ -11,7 +12,7 @@ create table if not exists public.discounts (
   id uuid primary key default gen_random_uuid(),
   student_id uuid references public.profiles (id) on delete cascade, -- null = für alle
   percent integer not null check (percent between 1 and 100),
-  products text[] not null default array['trial', 'lesson', 'pack5', 'pack10', 'native'],
+  products text[] not null default array['trial', 'lesson', 'pack5', 'pack10', 'native', 'portal', 'portalYear', 'med', 'tech', 'jur', 'goethe'],
   valid_until date, -- null = unbefristet, sonst gilt der Rabatt bis einschließlich
   note text,
   created_at timestamptz not null default now()
@@ -35,7 +36,8 @@ language sql stable security definer set search_path = public as $$
   select round(
     coalesce(
       (select price_usd from public.prices where product = p_product),
-      case p_product when 'trial' then 10 when 'lesson' then 25 when 'pack5' then 110 when 'pack10' then 200 else 35 end
+      case p_product when 'trial' then 10 when 'lesson' then 25 when 'pack5' then 110 when 'pack10' then 200 when 'native' then 35
+        when 'portal' then 10 when 'portalYear' then 90 when 'goethe' then 10 when 'med' then 5 when 'tech' then 5 when 'jur' then 5 end
     ) * (1 - coalesce((
       select max(percent) from public.discounts
       where p_product = any (products)
