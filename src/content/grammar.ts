@@ -6,6 +6,7 @@
  */
 import { LESSONS } from "./grammar-lessons";
 import { EXTRA_TOPICS } from "./grammar-extra";
+import { MORE_TOPICS } from "./grammar-more";
 
 export type L = { es: string; de: string; en: string };
 export type Level = "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
@@ -761,7 +762,7 @@ const BASE_TOPICS: GrammarTopic[] = [
 const LEVEL_ORDER: Level[] = ["A1", "A2", "B1", "B2", "C1", "C2"];
 
 /** Alle Themen, nach Niveau sortiert, mit Millys Lektion (falls vorhanden). */
-export const grammarTopics: GrammarTopic[] = [...BASE_TOPICS, ...EXTRA_TOPICS]
+export const grammarTopics: GrammarTopic[] = [...BASE_TOPICS, ...EXTRA_TOPICS, ...MORE_TOPICS]
   .map((t) => ({ ...LESSONS[t.slug], ...t }))
   .sort((a, b) => LEVEL_ORDER.indexOf(a.level) - LEVEL_ORDER.indexOf(b.level));
 

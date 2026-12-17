@@ -10,7 +10,7 @@ base, out = sys.argv[1].rstrip("/"), pathlib.Path(sys.argv[2])
 out.mkdir(parents=True, exist_ok=True)
 LOCALES = ["es", "de", "en"]
 content = pathlib.Path(__file__).parent.parent / "src/content"
-SLUGS = [s for f in ("grammar.ts", "grammar-extra.ts") for s in re.findall(r'^    slug: "([^"]+)"', (content / f).read_text(), flags=re.M)]
+SLUGS = [s for f in ("grammar.ts", "grammar-extra.ts", "grammar-more.ts") for s in re.findall(r'^    slug: "([^"]+)"', (content / f).read_text(), flags=re.M)]
 LEVELS = ["a1", "a2", "b1", "b2", "c1", "c2"]
 MODULE_PAGES = {"lernen/module/medizin": "med", "lernen/module/technik": "tech", "lernen/module/recht": "jur"}
 MODULE_PAGES.update({f"lernen/module/goethe/{l}": f"g-{l}" for l in LEVELS})
