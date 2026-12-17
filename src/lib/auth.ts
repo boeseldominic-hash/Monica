@@ -50,11 +50,11 @@ export async function getViewer(): Promise<Viewer | null> {
 export type Access = "ok" | "preview" | "login" | "forbidden" | "subscribe" | "grammar";
 
 /** Wie lange eine bezahlte Stunde das Grammatikportal freischaltet (ab dem Termin). */
-export const GRAMMAR_DAYS_AFTER_LESSON = 90;
+export const GRAMMAR_DAYS_AFTER_LESSON = 30;
 
 /**
  * Grammatikportal: mit Plattform-Abo oder als Unterrichtsschüler, d. h. eine bezahlte Stunde
- * (auch per Guthaben) liegt höchstens 90 Tage zurück oder steht noch an, oder ein bezahltes Paket ist gültig.
+ * (auch per Guthaben) liegt höchstens 30 Tage zurück oder steht noch an, oder ein bezahltes Paket ist gültig.
  */
 async function hasLessonAccess(viewer: Viewer): Promise<boolean> {
   const supabase = await createClient();
