@@ -35,7 +35,7 @@ def fname(loc, page):
 
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
          '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400..700'
-         '&family=Figtree:wght@400..800&family=Pixelify+Sans:wght@400..700&display=swap">')
+         '&family=Figtree:wght@400..800&family=Pixelify+Sans:wght@400..700&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Dancing+Script:wght@700&display=swap">')
 SEARCH = ('<meta name="claude:search" content="Preview of a playful three-language website for a German teacher '
           'who teaches Spanish speakers. Visitors read about her, the A1 to C2 course structure, grammar pages with '
           'colour-coded examples and prices, with an animated pixel-art schnauzer mascot. Language school site.">')
