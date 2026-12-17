@@ -20,6 +20,7 @@
 
   --font-display: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
   --font-sans: var(--font-figtree), ui-sans-serif, system-ui, sans-serif;
+  --font-script: var(--font-dancing), cursive;
   --font-pixel: var(--font-figtree), ui-sans-serif, system-ui, sans-serif;
 
   --shadow-pop: 0 1px 2px rgb(28 27 58 / 0.04), 0 14px 34px -18px rgb(28 27 58 / 0.28);
