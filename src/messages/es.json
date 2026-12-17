@@ -392,7 +392,9 @@
       "order": "Ordena las palabras.",
       "match": "Une cada palabra alemana con su traducción.",
       "reading": "Lee el texto y elige la respuesta correcta.",
-      "listening": "Escucha el texto y responde a la pregunta."
+      "listening": "Escucha el texto y responde a la pregunta.",
+      "dictation": "Escucha la frase y escríbela.",
+      "error": "Toca la palabra incorrecta."
     },
     "check": "Comprobar",
     "next": "Siguiente",
@@ -451,7 +453,13 @@
       "MED": "Medicina",
       "TECH": "Técnica",
       "JUR": "Derecho"
-    }
+    },
+    "almost": "¡Casi!",
+    "almostNote": "Se escribe así:",
+    "dictPlay": "Escuchar frase",
+    "dictSlow": "Lento",
+    "dictNoVoice": "Tu navegador no puede leer en voz alta. Aquí está la frase para copiarla:",
+    "errorFix": "Error"
   },
   "learnNav": {
     "practice": "Ejercicios",
@@ -792,7 +800,9 @@
       "order": "Orden",
       "match": "Relacionar",
       "reading": "Lectura",
-      "listening": "Audición"
+      "listening": "Audición",
+      "dictation": "Dictado",
+      "error": "Encontrar el error"
     },
     "tip": {
       "title": "El consejo de Milly",
@@ -802,7 +812,9 @@
       "order": "El orden de las palabras necesita práctica. Recuerda: el verbo va en la posición 2 en la oración principal y al final en la subordinada.",
       "match": "Al relacionar falta vocabulario. Apunta las palabras nuevas con su artículo y repásalas.",
       "reading": "Las lecturas todavía cuestan. Lee primero la pregunta y luego busca la parte del texto.",
-      "listening": "La audición aún es difícil. Escucha primero despacio, luego normal, y fíjate en las palabras clave."
+      "listening": "La audición aún es difícil. Escucha primero despacio, luego normal, y fíjate en las palabras clave.",
+      "dictation": "En el dictado aún se pierden palabras. Escucha primero despacio y escribe los sustantivos con mayúscula.",
+      "error": "Encontrar errores aún cuesta. Revisa cada verbo (terminación, posición) y cada artículo (caso)."
     }
   },
   "profile": {

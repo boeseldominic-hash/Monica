@@ -28,8 +28,10 @@ export const isLevel = (t: string): t is Level => (LEVELS as string[]).includes(
  * - match:  deutsche Wörter (options) den Übersetzungen (right) zuordnen;
  *           Antwort = deutsche Wörter in der Reihenfolge von right, mit " / " getrennt
  * - reading: Frage zu einem kurzen Text (passage), a/b/c/d wie bei choice
+ * - dictation: Diktat; der Browser liest answer vor, der Satz wird getippt (sentence leer)
+ * - error:  Fehler finden; im Satz steht genau ein falsches Wort (answer), hint = richtige Form
  */
-export type ExerciseKind = "choice" | "gap" | "order" | "match" | "reading";
+export type ExerciseKind = "choice" | "gap" | "order" | "match" | "reading" | "dictation" | "error";
 export type ExerciseContent = {
   kind: ExerciseKind;
   topic: string;
@@ -67,8 +69,47 @@ function norm(s: string) {
     .toLowerCase();
 }
 
-/** Prüft eine Antwort. Groß-/Kleinschreibung und Satzzeichen zählen nicht, Umlaute schon. */
-export function isCorrect(ex: Pick<ExerciseContent, "answer" | "alternatives">, given: string) {
+/** Umlaute und ß wie auf einer Tastatur ohne Umlaute geschrieben. */
+function plain(s: string) {
+  return norm(s).replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/ß/g, "ss");
+}
+
+/** Abstand zweier Wörter/Sätze (Einfügen, Löschen, Ersetzen je 1). */
+function distance(a: string, b: string) {
+  if (Math.abs(a.length - b.length) > 3) return 99;
+  let prev = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i];
+    for (let j = 1; j <= b.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    prev = cur;
+  }
+  return prev[b.length];
+}
+
+/** Getippte Übungen (Lücke, Diktat) verzeihen kleine Tippfehler und fehlende Umlaute. */
+export const TYPED_KINDS: ExerciseKind[] = ["gap", "dictation"];
+
+/**
+ * Bewertet eine Antwort: "exact" = genau richtig, "close" = fast richtig (zählt als richtig,
+ * z. B. ae statt ä oder ein Tippfehler), "wrong" = falsch. Groß-/Kleinschreibung und Satzzeichen zählen nicht.
+ */
+export function grade(ex: Pick<ExerciseContent, "answer" | "alternatives"> & { kind?: ExerciseKind }, given: string): "exact" | "close" | "wrong" {
   const g = norm(given);
-  return [ex.answer, ...ex.alternatives].some((a) => norm(a) === g);
+  const all = [ex.answer, ...ex.alternatives];
+  if (all.some((a) => norm(a) === g)) return "exact";
+  if (!ex.kind || !TYPED_KINDS.includes(ex.kind) || !g) return "wrong";
+  if (all.some((a) => plain(a) === plain(given))) return "close";
+  // Tippfehler: 1 Fehler bei Wörtern ab 5 Buchstaben, beim Diktat 1 Fehler je 20 Zeichen
+  return all.some((a) => {
+    const n = norm(a);
+    const allowed = ex.kind === "dictation" ? Math.max(1, Math.floor(n.length / 20)) : n.length >= 5 ? 1 : 0;
+    return allowed > 0 && distance(plain(a), plain(given)) <= allowed;
+  })
+    ? "close"
+    : "wrong";
+}
+
+/** Prüft eine Antwort (fast richtig zählt als richtig). */
+export function isCorrect(ex: Pick<ExerciseContent, "answer" | "alternatives"> & { kind?: ExerciseKind }, given: string) {
+  return grade(ex, given) !== "wrong";
 }

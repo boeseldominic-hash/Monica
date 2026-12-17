@@ -50,7 +50,11 @@ export function ArchiveList({ items }: { items: ArchiveItem[] | null }) {
                   ? a.ex.answer
                   : a.ex.kind === "match"
                     ? a.ex.explanation
-                    : a.ex.kind === "reading"
+                    : a.ex.kind === "dictation"
+                      ? a.ex.answer
+                      : a.ex.kind === "error"
+                        ? `${a.ex.sentence} → ${a.ex.answer} → ${a.ex.hint}`
+                        : a.ex.kind === "reading"
                       ? `${a.ex.passage?.title ?? ""}: ${a.ex.sentence} → ${a.ex.answer}`
                       : a.ex.sentence.replace("___", `[${a.ex.answer}]`)}
               </p>

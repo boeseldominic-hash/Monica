@@ -392,7 +392,9 @@
       "order": "Bring die Wörter in die richtige Reihenfolge.",
       "match": "Ordne jedem deutschen Wort die Übersetzung zu.",
       "reading": "Lies den Text und wähle die richtige Antwort.",
-      "listening": "Hör den Text und beantworte die Frage."
+      "listening": "Hör den Text und beantworte die Frage.",
+      "dictation": "Hör den Satz und schreib ihn auf.",
+      "error": "Tippe das falsche Wort an."
     },
     "check": "Prüfen",
     "next": "Weiter",
@@ -451,7 +453,13 @@
       "MED": "Medizin",
       "TECH": "Technik",
       "JUR": "Recht"
-    }
+    },
+    "almost": "Fast richtig!",
+    "almostNote": "Richtig geschrieben:",
+    "dictPlay": "Satz anhören",
+    "dictSlow": "Langsam",
+    "dictNoVoice": "Dein Browser kann keinen Text vorlesen. Hier ist der Satz zum Abschreiben:",
+    "errorFix": "Fehler"
   },
   "learnNav": {
     "practice": "Üben",
@@ -792,7 +800,9 @@
       "order": "Satzbau",
       "match": "Zuordnen",
       "reading": "Lesen",
-      "listening": "Hören"
+      "listening": "Hören",
+      "dictation": "Diktat",
+      "error": "Fehler finden"
     },
     "tip": {
       "title": "Millys Tipp",
@@ -802,7 +812,9 @@
       "order": "Der Satzbau braucht noch Übung. Denk an die Verbposition: im Hauptsatz an Stelle 2, im Nebensatz am Ende.",
       "match": "Beim Zuordnen hapert es noch am Wortschatz. Schreib dir neue Wörter mit Artikel auf und wiederhole sie.",
       "reading": "Lesetexte sind noch knifflig. Lies zuerst die Frage, dann such die Stelle im Text.",
-      "listening": "Hören ist noch schwer. Hör den Text zuerst langsam, dann normal, und achte auf Schlüsselwörter."
+      "listening": "Hören ist noch schwer. Hör den Text zuerst langsam, dann normal, und achte auf Schlüsselwörter.",
+      "dictation": "Beim Diktat gehen noch Wörter verloren. Hör den Satz zuerst langsam und schreib Nomen groß.",
+      "error": "Fehler finden ist noch schwer. Prüf jedes Verb (Endung, Position) und jeden Artikel (Fall)."
     }
   },
   "profile": {

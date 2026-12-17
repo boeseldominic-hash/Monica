@@ -2,7 +2,9 @@
 
 Eine Zeile = eine Übung, Felder durch " | " getrennt:
   art | thema | satz mit ___ | hinweis | optionen;… | lösung | alternativen;… | erklärung es | erklärung de | erklärung en | übersetzung es | übersetzung en
-art: c (Auswahl), g (Lücke), o (Reihenfolge; satz leer, optionen = Wortgruppen in gemischter Reihenfolge).
+art: c (Auswahl), g (Lücke), o (Reihenfolge; satz leer, optionen = Wortgruppen in gemischter Reihenfolge),
+     d (Diktat; satz leer, lösung = vorgelesener Satz), f (Fehler finden; satz mit genau einem Wort in [eckigen Klammern],
+     lösung = richtige Form; im JSON wird answer = falsches Wort, hint = richtige Form).
 Zeilen mit # sind Kommentare. Das Skript prüft jede Übung und bricht bei Fehlern ab.
 
 Außerdem:
@@ -15,7 +17,7 @@ Außerdem:
 import hashlib, json, random, pathlib, re, sys, unicodedata
 
 ROOT = pathlib.Path(__file__).parent.parent
-KINDS = {"c": "choice", "g": "gap", "o": "order"}
+KINDS = {"c": "choice", "g": "gap", "o": "order", "d": "dictation", "f": "error"}
 LEVELS = ["a1", "a2", "b1", "b2", "c1", "c2"]
 # Zusatzmodule: Medizin, Technik, Recht und Goethe-Training pro Niveau (Dateien med*.txt, g-b1*.txt …)
 MODULES = ["med", "tech", "jur"] + [f"g-{l}" for l in LEVELS]
@@ -59,6 +61,16 @@ for level in TRACKS:
                 if sent: errors.append(f"{where}: order mit Satz"); continue
                 if sorted(norm(" ".join(opts)).split()) != sorted(norm(ans).split()): errors.append(f"{where}: Wörter passen nicht zur Lösung"); continue
                 if norm(" ".join(opts)) == norm(ans): errors.append(f"{where}: schon sortiert"); continue
+            if kind == "dictation" and (sent or opts or len(ans.split()) < 3): errors.append(f"{where}: Diktat braucht leeren Satz und ganze Lösung"); continue
+            if kind == "error":
+                m = re.findall(r"\[([^\]]+)\]", sent)
+                if len(m) != 1 or opts: errors.append(f"{where}: Fehler-Satz braucht genau ein [Wort]"); continue
+                wrong = m[0]
+                sent = sent.replace(f"[{wrong}]", wrong)
+                words = [re.sub(r'[.,!?;:„“"]', "", w) for w in sent.split(" ")]
+                if words.count(wrong) != 1 or " " in wrong: errors.append(f"{where}: falsches Wort nicht eindeutig"); continue
+                if wrong == ans: errors.append(f"{where}: Fehler = Lösung"); continue
+                hint, ans = ans, wrong
             if not all([topic, ans, ees, ede, een]): errors.append(f"{where}: leeres Pflichtfeld"); continue
             fp = hashlib.sha256(f"{level.upper()}|{kind}|{norm(sent)}|{norm(ans)}".encode()).hexdigest()
             if fp in seen: errors.append(f"{where}: doppelt"); continue

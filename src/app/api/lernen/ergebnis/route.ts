@@ -22,7 +22,7 @@ export async function POST(req: Request) {
     if (!item) return [];
     const need = moduleOf(item.level);
     if (need !== "portal" && !viewer.modules.includes(need)) return [];
-    const correct = isCorrect({ answer: item.answer, alternatives: item.alternatives ?? [] }, r.answer);
+    const correct = isCorrect({ kind: item.kind, answer: item.answer, alternatives: item.alternatives ?? [] }, r.answer);
     return [{ user_id: viewer.id, exercise_id: item.id, level: item.level, answer: r.answer.slice(0, 300), correct, points: correct ? pointsFor(item.level) : 0 }];
   });
   if (attempts.length === 0) return NextResponse.json({ stored: false });

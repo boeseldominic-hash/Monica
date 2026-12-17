@@ -120,7 +120,7 @@ export function ProgressStats({ entries, totals }: { entries: StatEntry[] | null
           <p className="mt-1">{s.weakest ? t(`tip.${s.weakest}`) : t("tip.good")}</p>
           <div className="mt-4 flex flex-wrap gap-3">
             <Link href="/lernen" className="btn btn-primary">{t("start")}</Link>
-            {s.weakest && s.weakest !== "listening" && s.weakest !== "reading" && s.weakest !== "match" && (
+            {s.weakest && s.weakest !== "listening" && s.weakest !== "reading" && s.weakest !== "match" && s.weakest !== "dictation" && (
               <Link href="/grammatik" className="btn btn-light">{t("grammar")}</Link>
             )}
           </div>

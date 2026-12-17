@@ -8,7 +8,13 @@
   const load = () => { try { return { points: 0, answered: 0, correct: 0, seen: [], archive: [], ...JSON.parse(localStorage.getItem(KEY) || "{}") }; } catch { return { points: 0, answered: 0, correct: 0, seen: [], archive: [] }; } };
   const save = (p) => localStorage.setItem(KEY, JSON.stringify(p));
   const norm = (s) => s.normalize("NFC").replace(/[.,!?;:¿¡"„“”']/g, "").replace(/\s+/g, " ").trim().toLowerCase();
-  const ok = (ex, g) => [ex.answer, ...ex.alternatives].some((a) => norm(a) === norm(g));
+  // wie grade() in src/lib/exercises/types.ts: exact / close (ae statt ä, kleiner Tippfehler) / wrong
+  const plain = (s) => norm(s).replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/ß/g, "ss");
+  const dist = (a, b) => { if (Math.abs(a.length - b.length) > 3) return 99; let prev = [...Array(b.length + 1).keys()];
+    for (let i = 1; i <= a.length; i++) { const cur = [i]; for (let j = 1; j <= b.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); prev = cur; } return prev[b.length]; };
+  const grade = (ex, g) => { const all = [ex.answer, ...ex.alternatives]; if (all.some((a) => norm(a) === norm(g))) return "exact";
+    if (!["gap", "dictation"].includes(ex.kind) || !norm(g)) return "wrong"; if (all.some((a) => plain(a) === plain(g))) return "close";
+    return all.some((a) => { const n = norm(a); const al = ex.kind === "dictation" ? Math.max(1, Math.floor(n.length / 20)) : n.length >= 5 ? 1 : 0; return al > 0 && dist(plain(a), plain(g)) <= al; }) ? "close" : "wrong"; };
   const LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"];
   const pts = (l) => (LEVELS.includes(l) ? 10 + LEVELS.indexOf(l) * 2 : l.startsWith("G-") ? 12 + LEVELS.indexOf(l.slice(2)) * 2 : 16);
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
@@ -50,7 +56,7 @@
         <div class="flex flex-wrap items-center gap-2 text-xs font-bold"><span class="rounded-full border border-ink/10 bg-sun-soft px-2.5 py-0.5">${a.ex.level}</span>
         <span class="rounded-full border border-ink/10 bg-sky-soft px-2.5 py-0.5">${esc(a.ex.topic)}</span>
         <span class="ml-auto rounded-full px-2.5 py-0.5 ${a.correct ? "bg-mint text-ink" : "bg-coral text-white"}">${a.correct ? "✓ +" + a.points : "✗"}</span></div>
-        <p class="mt-3 font-display text-xl font-bold">${esc(a.ex.kind === "order" ? a.ex.answer : a.ex.kind === "match" ? a.ex.explanation : a.ex.kind === "reading" ? (a.ex.passage?.title || "") + ": " + a.ex.sentence + " → " + a.ex.answer : a.ex.sentence.replace("___", "[" + a.ex.answer + "]"))}</p>
+        <p class="mt-3 font-display text-xl font-bold">${esc(a.ex.kind === "order" ? a.ex.answer : a.ex.kind === "match" ? a.ex.explanation : a.ex.kind === "dictation" ? a.ex.answer : a.ex.kind === "error" ? a.ex.sentence + " → " + a.ex.answer + " → " + a.ex.hint : a.ex.kind === "reading" ? (a.ex.passage?.title || "") + ": " + a.ex.sentence + " → " + a.ex.answer : a.ex.sentence.replace("___", "[" + a.ex.answer + "]"))}</p>
         ${a.correct || a.ex.kind === "match" ? "" : `<p class="mt-1 text-sm">${t("yourAnswer")}: <span class="font-semibold line-through decoration-coral decoration-2">${esc(a.given)}</span></p>`}
         ${a.ex.kind === "match" ? "" : `<p class="mt-2 text-sm text-ink-soft">${esc(a.ex.explanation)}</p>`}${a.ex.translation ? `<p class="mt-1 text-sm text-ink-soft italic">${esc(a.ex.translation)}</p>` : ""}</li>`)));
     };
@@ -144,19 +150,27 @@
     } else if (ex.kind === "match") {
       body += `<div class="mt-5"><p class="text-sm text-ink-soft">${t("matchHelp")}</p><div data-match class="mt-4 grid grid-cols-2 gap-3 sm:gap-6"></div>
         ${done ? "" : `<div class="mt-5 flex gap-3"><button data-check class="btn btn-primary" disabled>${t("check")}</button><button data-clear class="btn btn-light">${t("clear")}</button></div>`}</div>`;
+    } else if (ex.kind === "dictation") {
+      const can = "speechSynthesis" in window;
+      body += `<div data-dictation class="mt-5 rounded-2xl border border-ink/10 bg-sky-soft p-5">${can ? `<div class="flex flex-wrap items-center gap-3"><span aria-hidden="true" class="grid h-11 w-11 place-items-center rounded-full border border-ink/10 bg-paper text-xl">🎧</span><button type="button" data-play class="btn btn-primary">▶ ${t("dictPlay")}</button><button type="button" data-slow class="btn btn-light">${t("dictSlow")}</button></div>` : `<p class="text-sm text-ink-soft">${t("dictNoVoice")} <strong>${esc(ex.answer)}</strong></p>`}${done ? `<p class="mt-4 font-display text-xl font-bold">${esc(ex.answer)}</p>` : ""}</div>`;
+    } else if (ex.kind === "error") {
+      body += `<div data-error-words class="mt-5 flex flex-wrap gap-2">${ex.sentence.split(" ").map((w, k) => { const word = w.replace(/[.,!?;:„“"]/g, ""); const st = !done ? "bg-paper hover:bg-sun-soft" : word === ex.answer ? "bg-mint-soft" : word === r.given ? "bg-coral-soft" : "bg-paper opacity-70";
+        return `<button data-word="${esc(word)}" ${done ? "disabled" : ""} class="rounded-xl border border-ink/10 px-3 py-2 font-display text-xl font-bold sm:text-2xl ${st}">${esc(w)}</button>`; }).join("")}</div>`;
     } else if (ex.kind !== "order") {
       body += `<p class="mt-5 font-display text-2xl font-bold leading-relaxed sm:text-3xl">${esc(before)}<span data-blank class="mx-1 inline-block min-w-20 border-b-4 border-dashed border-coral px-1 text-center text-coral">${done ? esc(ex.answer) : ex.kind === "choice" ? "?" : "&nbsp;"}</span>${esc(after)}${ex.hint ? `<span class="ml-2 text-base font-semibold text-ink-soft">(${esc(ex.hint)})</span>` : ""}</p>`;
     }
     if (ex.kind === "choice") {
       body += `<div class="mt-6 grid gap-3 sm:grid-cols-2">${ex.options.map((o, k) => `<button data-o="${k}" ${done ? "disabled" : ""} class="btn btn-light justify-start !rounded-2xl text-left text-lg ${done ? (o === ex.answer ? "bg-mint-soft" : o === r.given ? "bg-coral-soft" : "opacity-60") : ""}">${esc(o)}</button>`).join("")}</div>`;
-    } else if (ex.kind === "gap") {
+    } else if (ex.kind === "gap" || ex.kind === "dictation") {
       body += `<form data-f class="mt-6 flex flex-col gap-3 sm:flex-row"><input ${done ? `disabled value="${esc(r.given)}"` : ""} placeholder="${t("typeHere")}" autocapitalize="off" autocomplete="off" spellcheck="false" class="flex-1 rounded-2xl border border-ink/10 bg-cream px-4 py-3 text-lg outline-none focus:bg-paper focus:ring-4 focus:ring-sun">${done ? "" : `<button class="btn btn-primary">${t("check")}</button>`}</form>`;
     } else if (ex.kind === "order") {
       body += `<div class="mt-5"><p class="text-sm text-ink-soft">${t("tapWords")}</p><div data-picked class="mt-3 flex min-h-16 flex-wrap gap-2 rounded-2xl border-2 border-dashed border-ink/50 bg-cream p-3"></div><div data-pool class="mt-3 flex flex-wrap gap-2"></div>
         ${done ? `<p class="mt-4 text-ink-soft">${t("yourAnswer")}: <span class="font-semibold text-ink">${esc(r.given)}</span></p>` : `<div class="mt-5 flex gap-3"><button data-check class="btn btn-primary" disabled>${t("check")}</button><button data-clear class="btn btn-light">${t("clear")}</button></div>`}</div>`;
     }
-    const fb = done ? `<div role="status" class="card mt-5 p-5 ${r.correct ? "bg-mint-soft" : "bg-coral-soft"}"><p class="font-display text-xl font-bold">${r.correct ? t("correct") : t("wrong")}</p>
-      ${r.correct || ex.kind === "match" ? "" : `<p class="mt-1">${t("solution")}: <strong>${esc(ex.answer)}</strong></p>`}<p class="mt-2 text-ink-soft">${esc(ex.explanation)}</p>
+    const fb = done ? `<div role="status" class="card mt-5 p-5 ${r.correct ? "bg-mint-soft" : "bg-coral-soft"}"><p class="font-display text-xl font-bold">${r.close ? t("almost") : r.correct ? t("correct") : t("wrong")}</p>
+      ${r.close ? `<p class="mt-1">${t("almostNote")} <strong>${esc(ex.answer)}</strong></p>` : ""}
+      ${ex.kind === "error" ? `<p class="mt-1">${t("errorFix")}: <span class="font-semibold line-through decoration-coral decoration-2">${esc(ex.answer)}</span> → <strong>${esc(ex.hint)}</strong></p>` : ""}
+      ${r.correct || ex.kind === "match" || ex.kind === "error" ? "" : `<p class="mt-1">${t("solution")}: <strong>${esc(ex.answer)}</strong></p>`}<p class="mt-2 text-ink-soft">${esc(ex.explanation)}</p>
       ${ex.translation ? `<p class="mt-2 text-sm text-ink-soft"><span class="font-bold">${t("translation")}:</span> ${esc(ex.translation)}</p>` : ""}
       <div class="mt-4"><button data-next class="btn btn-primary">${i + 1 < items.length ? t("next") : t("finish")}</button></div></div>` : "";
     root.innerHTML = `${note}<div class="grid gap-8 md:grid-cols-[1fr_180px] md:items-start"><div>
@@ -174,7 +188,13 @@
       ui(false);
       pl.onclick = () => speak(0.95); sl.onclick = () => speak(0.75); st.onclick = () => { synth.cancel(); ui(false); };
     }
-    const answer = (g) => { if ("speechSynthesis" in window) window.speechSynthesis.cancel(); results.push({ ex, given: g, correct: ok(ex, g) }); view(); };
+    const answer = (g) => { if ("speechSynthesis" in window) window.speechSynthesis.cancel(); const gr = grade(ex, g); results.push({ ex, given: g, correct: gr !== "wrong", close: gr === "close" }); view(); };
+    root.querySelectorAll("[data-word]").forEach((b) => (b.onclick = () => answer(b.dataset.word)));
+    const db = root.querySelector("[data-dictation]");
+    if (db && "speechSynthesis" in window && db.querySelector("[data-play]")) {
+      const say = (rate) => { const synth = window.speechSynthesis; synth.cancel(); const u = new SpeechSynthesisUtterance(ex.answer); u.lang = "de-DE"; u.rate = rate; const v = synth.getVoices().find((x) => x.lang.toLowerCase().startsWith("de")); if (v) u.voice = v; synth.speak(u); };
+      db.querySelector("[data-play]").onclick = () => say(0.9); db.querySelector("[data-slow]").onclick = () => say(0.65);
+    }
     root.querySelectorAll("[data-o]").forEach((b) => (b.onclick = () => answer(ex.options[+b.dataset.o])));
     const f = root.querySelector("[data-f]");
     if (f && !done) { const inp = f.querySelector("input"); inp.focus(); f.onsubmit = (e) => { e.preventDefault(); if (inp.value.trim()) answer(inp.value.trim()); }; }

@@ -9459,6 +9459,5429 @@
   ]
  },
  {
+  "id": "b2-4605b6d5a9fc",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Konjunktiv II Vergangenheit",
+  "sentence": "Wenn ich das gewusst ___, wäre ich gekommen.",
+  "answer": "hätte",
+  "explanation": {
+   "es": "Pasado irreal: hätte + participio.",
+   "de": "Irreale Vergangenheit: hätte + Partizip.",
+   "en": "Past unreal: hätte + participle."
+  },
+  "translation": {
+   "es": "Si lo hubiera sabido, habría venido.",
+   "en": "If I had known, I would have come."
+  },
+  "hint": "haben"
+ },
+ {
+  "id": "b2-76bf3d4049ca",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Konjunktiv II Vergangenheit",
+  "sentence": "Wenn wir früher losgefahren ___, hätten wir den Zug erreicht.",
+  "answer": "wären",
+  "explanation": {
+   "es": "losfahren con sein: wären.",
+   "de": "losfahren mit sein: wären.",
+   "en": "losfahren takes sein: wären."
+  },
+  "translation": {
+   "es": "Si hubiéramos salido antes, habríamos alcanzado el tren.",
+   "en": "If we had left earlier, we would have caught the train."
+  },
+  "hint": "sein"
+ },
+ {
+  "id": "b2-91db076cec0c",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Konjunktiv II Vergangenheit",
+  "sentence": "Du ___ mich anrufen sollen.",
+  "answer": "hättest",
+  "explanation": {
+   "es": "Reproche: hättest … sollen.",
+   "de": "Vorwurf: hättest … sollen.",
+   "en": "Reproach: hättest … sollen."
+  },
+  "translation": {
+   "es": "Deberías haberme llamado.",
+   "en": "You should have called me."
+  },
+  "hint": "haben"
+ },
+ {
+  "id": "b2-1c2956bf33b1",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Konjunktiv II Vergangenheit",
+  "sentence": "Ohne deinen Rat ___ ich den Job nicht bekommen.",
+  "answer": "hätte",
+  "explanation": {
+   "es": "Irreal pasado: hätte.",
+   "de": "Irreal: hätte.",
+   "en": "Unreal: hätte."
+  },
+  "translation": {
+   "es": "Sin tu consejo no habría conseguido el trabajo.",
+   "en": "Without your advice I wouldn't have got the job."
+  },
+  "hint": "haben"
+ },
+ {
+  "id": "b2-93100d12da23",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Konjunktiv II Vergangenheit",
+  "sentence": "Ich wäre fast ___. (hinfallen)",
+  "answer": "hingefallen",
+  "explanation": {
+   "es": "Participio: hingefallen.",
+   "de": "Partizip: hingefallen.",
+   "en": "Participle: hingefallen."
+  },
+  "translation": {
+   "es": "Casi me caigo.",
+   "en": "I almost fell over."
+  },
+  "hint": "hinfallen"
+ },
+ {
+  "id": "b2-60c577fbd286",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Konjunktiv II Vergangenheit",
+  "sentence": "Wenn sie mehr gelernt hätte, ___ sie bestanden.",
+  "answer": "hätte",
+  "explanation": {
+   "es": "bestehen con haben: hätte.",
+   "de": "bestehen mit haben: hätte.",
+   "en": "bestehen takes haben: hätte."
+  },
+  "translation": {
+   "es": "Si hubiera estudiado más, habría aprobado.",
+   "en": "If she had studied more, she would have passed."
+  },
+  "hint": "haben"
+ },
+ {
+  "id": "b2-b0ae3828c895",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Konjunktiv II Vergangenheit",
+  "sentence": "Ich hätte das nie ___. (denken)",
+  "answer": "gedacht",
+  "explanation": {
+   "es": "Participio: gedacht.",
+   "de": "Partizip: gedacht.",
+   "en": "Participle: gedacht."
+  },
+  "translation": {
+   "es": "Nunca lo habría pensado.",
+   "en": "I would never have thought that."
+  },
+  "hint": "denken"
+ },
+ {
+  "id": "b2-5bb227c0e8f2",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Passiv mit Modalverben",
+  "sentence": "Der Vertrag muss bis Freitag unterschrieben ___.",
+  "answer": "werden",
+  "explanation": {
+   "es": "Modal + participio + werden.",
+   "de": "Modalverb + Partizip + werden.",
+   "en": "Modal + participle + werden."
+  },
+  "translation": {
+   "es": "El contrato debe firmarse antes del viernes.",
+   "en": "The contract must be signed by Friday."
+  },
+  "hint": "werden"
+ },
+ {
+  "id": "b2-2983d3ce8771",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Passiv mit Modalverben",
+  "sentence": "Das Problem konnte nicht gelöst ___.",
+  "answer": "werden",
+  "explanation": {
+   "es": "Modal en pasado + werden.",
+   "de": "Modal Präteritum + werden.",
+   "en": "Past modal + werden."
+  },
+  "translation": {
+   "es": "El problema no pudo resolverse.",
+   "en": "The problem couldn't be solved."
+  },
+  "hint": "werden"
+ },
+ {
+  "id": "b2-19d65c549c1c",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Passiv mit Modalverben",
+  "sentence": "Hier darf nicht ___ werden.",
+  "answer": "geraucht",
+  "explanation": {
+   "es": "Participio: geraucht.",
+   "de": "Partizip: geraucht.",
+   "en": "Participle: geraucht."
+  },
+  "translation": {
+   "es": "Aquí no se permite fumar.",
+   "en": "Smoking is not allowed here."
+  },
+  "hint": "rauchen"
+ },
+ {
+  "id": "b2-b44397419bc6",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Passiv mit Modalverben",
+  "sentence": "Die Wohnung ___ renoviert werden. (es necesario, presente)",
+  "answer": "muss",
+  "explanation": {
+   "es": "Necesidad: muss.",
+   "de": "Notwendigkeit: muss.",
+   "en": "Necessity: muss."
+  },
+  "translation": {
+   "es": "El departamento tiene que renovarse.",
+   "en": "The flat needs to be renovated."
+  },
+  "hint": "müssen"
+ },
+ {
+  "id": "b2-75affd5fd5b3",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Passiv mit Modalverben",
+  "sentence": "Die Daten sollten regelmäßig gesichert ___.",
+  "answer": "werden",
+  "explanation": {
+   "es": "Modal + participio + werden.",
+   "de": "Modalverb + Partizip + werden.",
+   "en": "Modal + participle + werden."
+  },
+  "translation": {
+   "es": "Los datos deberían respaldarse con regularidad.",
+   "en": "The data should be backed up regularly."
+  },
+  "hint": "werden"
+ },
+ {
+  "id": "b2-11aa15ad33a2",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Passiv",
+  "sentence": "Das Gesetz ist letztes Jahr beschlossen ___.",
+  "answer": "worden",
+  "explanation": {
+   "es": "Perfecto pasivo: worden.",
+   "de": "Passiv Perfekt: worden.",
+   "en": "Passive perfect: worden."
+  },
+  "translation": {
+   "es": "La ley se aprobó el año pasado.",
+   "en": "The law was passed last year."
+  },
+  "hint": "werden"
+ },
+ {
+  "id": "b2-f0bc9db60d37",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Passiv",
+  "sentence": "Die Straße war gesperrt ___. (Plusquamperfekt Passiv)",
+  "answer": "worden",
+  "explanation": {
+   "es": "Pluscuamperfecto pasivo: war … worden.",
+   "de": "Plusquamperfekt Passiv: war … worden.",
+   "en": "Past perfect passive: war … worden."
+  },
+  "translation": {
+   "es": "La calle había sido cerrada.",
+   "en": "The road had been closed."
+  },
+  "hint": "werden"
+ },
+ {
+  "id": "b2-3dae3a2c8da9",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Zustandspassiv",
+  "sentence": "Das Geschäft ___ sonntags geschlossen.",
+  "answer": "ist",
+  "explanation": {
+   "es": "Estado: sein + participio.",
+   "de": "Zustand: sein + Partizip.",
+   "en": "State: sein + participle."
+  },
+  "translation": {
+   "es": "La tienda está cerrada los domingos.",
+   "en": "The shop is closed on Sundays."
+  },
+  "hint": "sein"
+ },
+ {
+  "id": "b2-d211057bed80",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Zustandspassiv",
+  "sentence": "Der Tisch ist schon ___.",
+  "answer": "gedeckt",
+  "explanation": {
+   "es": "Estado: gedeckt.",
+   "de": "Zustand: gedeckt.",
+   "en": "State: gedeckt."
+  },
+  "translation": {
+   "es": "La mesa ya está puesta.",
+   "en": "The table is already laid."
+  },
+  "hint": "decken"
+ },
+ {
+  "id": "b2-851e6105667c",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Zustandspassiv",
+  "sentence": "Die Fenster ___ geöffnet. (Zustand, Plural)",
+  "answer": "sind",
+  "explanation": {
+   "es": "Estado plural: sind.",
+   "de": "Zustand Plural: sind.",
+   "en": "State plural: sind."
+  },
+  "translation": {
+   "es": "Las ventanas están abiertas.",
+   "en": "The windows are open."
+  },
+  "hint": "sein"
+ },
+ {
+  "id": "b2-3a595d66b246",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Partizip als Adjektiv",
+  "sentence": "Das ___ Kind schlief sofort ein. (müde sein, weinen)",
+  "answer": "weinende",
+  "explanation": {
+   "es": "Partizip I: weinend + -e.",
+   "de": "Partizip I: weinende.",
+   "en": "Partizip I: weinende."
+  },
+  "translation": {
+   "es": "El niño que lloraba se durmió enseguida.",
+   "en": "The crying child fell asleep immediately."
+  },
+  "hint": "weinen"
+ },
+ {
+  "id": "b2-2ce59058e56f",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Partizip als Adjektiv",
+  "sentence": "Die ___ Preise ärgern viele Menschen.",
+  "answer": "steigenden",
+  "explanation": {
+   "es": "Partizip I + -en.",
+   "de": "Partizip I + -en.",
+   "en": "Partizip I + -en."
+  },
+  "translation": {
+   "es": "Los precios en aumento molestan a mucha gente.",
+   "en": "Rising prices annoy many people."
+  },
+  "hint": "steigen"
+ },
+ {
+  "id": "b2-9eacaf9e3d1e",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Partizip als Adjektiv",
+  "sentence": "Das ___ Auto wurde gefunden.",
+  "answer": "gestohlene",
+  "explanation": {
+   "es": "Partizip II: gestohlen + -e.",
+   "de": "Partizip II: gestohlene.",
+   "en": "Partizip II: gestohlene."
+  },
+  "translation": {
+   "es": "Encontraron el coche robado.",
+   "en": "The stolen car was found."
+  },
+  "hint": "stehlen"
+ },
+ {
+  "id": "b2-aea85524241d",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Partizip als Adjektiv",
+  "sentence": "Wir haben eine ___ Wohnung gemietet.",
+  "answer": "möblierte",
+  "explanation": {
+   "es": "Partizip II: möbliert + -e.",
+   "de": "Partizip II: möblierte.",
+   "en": "Partizip II: möblierte."
+  },
+  "translation": {
+   "es": "Rentamos un departamento amueblado.",
+   "en": "We rented a furnished flat."
+  },
+  "hint": "möblieren"
+ },
+ {
+  "id": "b2-49ec7e4a861d",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Partizip als Adjektiv",
+  "sentence": "Er sprang aus dem ___ Zug.",
+  "answer": "fahrenden",
+  "explanation": {
+   "es": "Partizip I dativo: -en.",
+   "de": "Partizip I Dativ: -en.",
+   "en": "Partizip I dative: -en."
+  },
+  "translation": {
+   "es": "Saltó del tren en marcha.",
+   "en": "He jumped from the moving train."
+  },
+  "hint": "fahren"
+ },
+ {
+  "id": "b2-aa9fb63da39e",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Partizip als Adjektiv",
+  "sentence": "Die ___ Briefe liegen auf dem Tisch.",
+  "answer": "geschriebenen",
+  "explanation": {
+   "es": "Partizip II + -en.",
+   "de": "Partizip II + -en.",
+   "en": "Partizip II + -en."
+  },
+  "translation": {
+   "es": "Las cartas escritas están en la mesa.",
+   "en": "The written letters are on the table."
+  },
+  "hint": "schreiben"
+ },
+ {
+  "id": "b2-844cfd493767",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Zweiteilige Konnektoren",
+  "sentence": "Sie spricht ___ Englisch als auch Französisch.",
+  "answer": "sowohl",
+  "explanation": {
+   "es": "sowohl … als auch.",
+   "de": "sowohl … als auch.",
+   "en": "both … and: sowohl … als auch."
+  },
+  "translation": {
+   "es": "Habla tanto inglés como francés.",
+   "en": "She speaks both English and French."
+  },
+  "hint": "Konnektor"
+ },
+ {
+  "id": "b2-7d2ff072ef29",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Zweiteilige Konnektoren",
+  "sentence": "Das Hotel war zwar teuer, ___ sehr schön.",
+  "answer": "aber",
+  "explanation": {
+   "es": "zwar … aber.",
+   "de": "zwar … aber.",
+   "en": "zwar … aber."
+  },
+  "translation": {
+   "es": "El hotel era caro, pero muy bonito.",
+   "en": "The hotel was expensive, but very nice."
+  },
+  "hint": "Konnektor"
+ },
+ {
+  "id": "b2-73b8bcfd2991",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Zweiteilige Konnektoren",
+  "sentence": "Je länger ich warte, ___ nervöser werde ich.",
+  "answer": "desto",
+  "explanation": {
+   "es": "je … desto/umso.",
+   "de": "je … desto/umso.",
+   "en": "je … desto/umso."
+  },
+  "translation": {
+   "es": "Cuanto más espero, más nervioso me pongo.",
+   "en": "The longer I wait, the more nervous I get."
+  },
+  "hint": "Konnektor",
+  "alternatives": [
+   "umso"
+  ]
+ },
+ {
+  "id": "b2-512e37283a64",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Zweiteilige Konnektoren",
+  "sentence": "Er ist nicht nur Arzt, ___ auch Musiker.",
+  "answer": "sondern",
+  "explanation": {
+   "es": "nicht nur … sondern auch.",
+   "de": "nicht nur … sondern auch.",
+   "en": "not only … but also."
+  },
+  "translation": {
+   "es": "No solo es médico, sino también músico.",
+   "en": "He's not only a doctor but also a musician."
+  },
+  "hint": "Konnektor"
+ },
+ {
+  "id": "b2-87e3f7b49820",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Zweiteilige Konnektoren",
+  "sentence": "Entweder du kommst mit, ___ ich gehe allein.",
+  "answer": "oder",
+  "explanation": {
+   "es": "entweder … oder.",
+   "de": "entweder … oder.",
+   "en": "either … or."
+  },
+  "translation": {
+   "es": "O vienes conmigo o voy solo.",
+   "en": "Either you come with me or I'll go alone."
+  },
+  "hint": "Konnektor"
+ },
+ {
+  "id": "b2-408c2a4518d9",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Zweiteilige Konnektoren",
+  "sentence": "Ich habe ___ Zeit noch Lust.",
+  "answer": "weder",
+  "explanation": {
+   "es": "weder … noch.",
+   "de": "weder … noch.",
+   "en": "neither … nor."
+  },
+  "translation": {
+   "es": "No tengo ni tiempo ni ganas.",
+   "en": "I have neither time nor inclination."
+  },
+  "hint": "Konnektor"
+ },
+ {
+  "id": "b2-56d1d616ecb9",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Konsekutivsätze",
+  "sentence": "Es war so kalt, ___ der See gefror.",
+  "answer": "dass",
+  "explanation": {
+   "es": "so …, dass.",
+   "de": "so …, dass.",
+   "en": "so …, that."
+  },
+  "translation": {
+   "es": "Hacía tanto frío que el lago se congeló.",
+   "en": "It was so cold that the lake froze."
+  },
+  "hint": "Konnektor"
+ },
+ {
+  "id": "b2-6bddd4c5c426",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Konsekutivsätze",
+  "sentence": "Er ist zu müde, ___ weiterzuarbeiten.",
+  "answer": "um",
+  "explanation": {
+   "es": "zu … um … zu.",
+   "de": "zu … um … zu.",
+   "en": "too … to: zu … um … zu."
+  },
+  "translation": {
+   "es": "Está demasiado cansado para seguir trabajando.",
+   "en": "He's too tired to keep working."
+  },
+  "hint": "Konnektor"
+ },
+ {
+  "id": "b2-b3275770b8c1",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Konsekutivsätze",
+  "sentence": "Sie hatte Fieber, ___ dass sie zu Hause blieb.",
+  "answer": "sodass",
+  "explanation": {
+   "es": "Consecuencia: sodass.",
+   "de": "Folge: sodass.",
+   "en": "Consequence: sodass."
+  },
+  "translation": {
+   "es": "Tenía fiebre, así que se quedó en casa.",
+   "en": "She had a fever, so she stayed at home."
+  },
+  "hint": "Konnektor",
+  "alternatives": [
+   "so"
+  ]
+ },
+ {
+  "id": "b2-9e6f0bd3fdf7",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Konzessive Sätze",
+  "sentence": "___ er krank war, ging er zur Arbeit.",
+  "answer": "Obwohl",
+  "explanation": {
+   "es": "Concesivo: obwohl.",
+   "de": "Konzessiv: obwohl.",
+   "en": "Concessive: obwohl."
+  },
+  "translation": {
+   "es": "Aunque estaba enfermo, fue a trabajar.",
+   "en": "Although he was ill, he went to work."
+  },
+  "hint": "Konnektor",
+  "alternatives": [
+   "obwohl",
+   "Obgleich",
+   "obgleich"
+  ]
+ },
+ {
+  "id": "b2-aea294be3431",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Konzessive Sätze",
+  "sentence": "Er war krank. ___ ging er zur Arbeit.",
+  "answer": "Trotzdem",
+  "explanation": {
+   "es": "Adverbio concesivo: trotzdem.",
+   "de": "Konzessives Adverb: trotzdem.",
+   "en": "Concessive adverb: trotzdem."
+  },
+  "translation": {
+   "es": "Estaba enfermo. Aun así fue a trabajar.",
+   "en": "He was ill. Nevertheless he went to work."
+  },
+  "hint": "Konnektor",
+  "alternatives": [
+   "trotzdem",
+   "Dennoch",
+   "dennoch"
+  ]
+ },
+ {
+  "id": "b2-068708bf176b",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Konzessive Sätze",
+  "sentence": "___ seiner Krankheit ging er zur Arbeit.",
+  "answer": "Trotz",
+  "explanation": {
+   "es": "Preposición: trotz + genitivo.",
+   "de": "Präposition: trotz + Genitiv.",
+   "en": "Preposition: trotz + genitive."
+  },
+  "translation": {
+   "es": "A pesar de su enfermedad fue a trabajar.",
+   "en": "Despite his illness he went to work."
+  },
+  "hint": "Präposition",
+  "alternatives": [
+   "trotz"
+  ]
+ },
+ {
+  "id": "b2-bbdf269c45a9",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Konzessive Sätze",
+  "sentence": "Wie teuer es auch ___, ich kaufe es.",
+  "answer": "ist",
+  "explanation": {
+   "es": "wie … auch + verbo al final.",
+   "de": "wie … auch + Verb am Ende.",
+   "en": "however … : verb at the end."
+  },
+  "translation": {
+   "es": "Por caro que sea, lo compro.",
+   "en": "However expensive it is, I'll buy it."
+  },
+  "hint": "sein"
+ },
+ {
+  "id": "b2-b18f4ad44fb6",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Futur II",
+  "sentence": "Bis morgen ___ ich die Arbeit beendet haben.",
+  "answer": "werde",
+  "explanation": {
+   "es": "Futur II: werde + participio + haben.",
+   "de": "Futur II: werde + Partizip + haben.",
+   "en": "Future perfect: werde + participle + haben."
+  },
+  "translation": {
+   "es": "Para mañana habré terminado el trabajo.",
+   "en": "By tomorrow I will have finished the work."
+  },
+  "hint": "werden"
+ },
+ {
+  "id": "b2-79e3e56af7e9",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Futur II",
+  "sentence": "Er wird den Bus verpasst ___. (Vermutung)",
+  "answer": "haben",
+  "explanation": {
+   "es": "Suposición pasada: wird … haben.",
+   "de": "Vermutung: wird … haben.",
+   "en": "Assumption: wird … haben."
+  },
+  "translation": {
+   "es": "Habrá perdido el autobús.",
+   "en": "He will have missed the bus."
+  },
+  "hint": "haben"
+ },
+ {
+  "id": "b2-6121678c4c08",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Futur II",
+  "sentence": "Sie wird schon nach Hause gegangen ___.",
+  "answer": "sein",
+  "explanation": {
+   "es": "gehen con sein.",
+   "de": "gehen mit sein.",
+   "en": "gehen takes sein."
+  },
+  "translation": {
+   "es": "Ya se habrá ido a casa.",
+   "en": "She'll have gone home already."
+  },
+  "hint": "sein"
+ },
+ {
+  "id": "b2-641cbd862b5c",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Modalverben Perfekt",
+  "sentence": "Ich habe gestern lange arbeiten ___.",
+  "answer": "müssen",
+  "explanation": {
+   "es": "Doble infinitivo: arbeiten müssen.",
+   "de": "Doppelter Infinitiv: müssen.",
+   "en": "Double infinitive: müssen."
+  },
+  "translation": {
+   "es": "Ayer tuve que trabajar mucho.",
+   "en": "I had to work late yesterday."
+  },
+  "hint": "müssen"
+ },
+ {
+  "id": "b2-106051ed189d",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Modalverben Perfekt",
+  "sentence": "Er hat nicht kommen ___.",
+  "answer": "können",
+  "explanation": {
+   "es": "Doble infinitivo: können.",
+   "de": "Doppelter Infinitiv: können.",
+   "en": "Double infinitive: können."
+  },
+  "translation": {
+   "es": "No pudo venir.",
+   "en": "He couldn't come."
+  },
+  "hint": "können"
+ },
+ {
+  "id": "b2-ef50938b3c2d",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Modalverben Perfekt",
+  "sentence": "Sie ___ das nicht machen wollen.",
+  "answer": "hat",
+  "explanation": {
+   "es": "Perfecto con haben.",
+   "de": "Perfekt mit haben.",
+   "en": "Perfect with haben."
+  },
+  "translation": {
+   "es": "No quiso hacerlo.",
+   "en": "She didn't want to do it."
+  },
+  "hint": "haben"
+ },
+ {
+  "id": "b2-387a89f6bc7c",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Genitiv-Präpositionen",
+  "sentence": "___ des Streiks fielen viele Flüge aus.",
+  "answer": "Aufgrund",
+  "explanation": {
+   "es": "Causa: aufgrund + genitivo.",
+   "de": "Grund: aufgrund + Genitiv.",
+   "en": "Reason: aufgrund + genitive."
+  },
+  "translation": {
+   "es": "Debido a la huelga se cancelaron muchos vuelos.",
+   "en": "Due to the strike many flights were cancelled."
+  },
+  "hint": "Präposition",
+  "alternatives": [
+   "aufgrund",
+   "Wegen",
+   "wegen"
+  ]
+ },
+ {
+  "id": "b2-916cf6b0d4dd",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Genitiv-Präpositionen",
+  "sentence": "___ der Stadt gibt es einen See.",
+  "answer": "Außerhalb",
+  "explanation": {
+   "es": "Fuera de: außerhalb.",
+   "de": "außerhalb + Genitiv.",
+   "en": "Outside: außerhalb."
+  },
+  "translation": {
+   "es": "Fuera de la ciudad hay un lago.",
+   "en": "There's a lake outside the town."
+  },
+  "hint": "Präposition",
+  "alternatives": [
+   "außerhalb"
+  ]
+ },
+ {
+  "id": "b2-8896a131cbe0",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Genitiv-Präpositionen",
+  "sentence": "___ einer Woche muss die Antwort kommen.",
+  "answer": "Innerhalb",
+  "explanation": {
+   "es": "Dentro de: innerhalb.",
+   "de": "innerhalb + Genitiv.",
+   "en": "Within: innerhalb."
+  },
+  "translation": {
+   "es": "La respuesta debe llegar en una semana.",
+   "en": "The reply must come within a week."
+  },
+  "hint": "Präposition",
+  "alternatives": [
+   "innerhalb"
+  ]
+ },
+ {
+  "id": "b2-05bfd24a114c",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Genitiv-Präpositionen",
+  "sentence": "___ seines Bruders kam er allein.",
+  "answer": "Statt",
+  "explanation": {
+   "es": "En vez de: statt.",
+   "de": "statt + Genitiv.",
+   "en": "Instead of: statt."
+  },
+  "translation": {
+   "es": "En vez de su hermano vino él solo.",
+   "en": "Instead of his brother he came alone."
+  },
+  "hint": "Präposition",
+  "alternatives": [
+   "statt",
+   "Anstatt",
+   "anstatt"
+  ]
+ },
+ {
+  "id": "b2-df13eab7c315",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Genitiv-Präpositionen",
+  "sentence": "Wir wohnen ___ des Bahnhofs.",
+  "answer": "unweit",
+  "explanation": {
+   "es": "Cerca de: unweit.",
+   "de": "unweit + Genitiv.",
+   "en": "Near: unweit."
+  },
+  "translation": {
+   "es": "Vivimos cerca de la estación.",
+   "en": "We live not far from the station."
+  },
+  "hint": "Präposition",
+  "alternatives": [
+   "nahe"
+  ]
+ },
+ {
+  "id": "b2-30c25b9022ce",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "Wir müssen eine Entscheidung ___.",
+  "answer": "treffen",
+  "explanation": {
+   "es": "eine Entscheidung treffen.",
+   "de": "eine Entscheidung treffen.",
+   "en": "make a decision: treffen."
+  },
+  "translation": {
+   "es": "Tenemos que tomar una decisión.",
+   "en": "We have to make a decision."
+  },
+  "hint": "treffen"
+ },
+ {
+  "id": "b2-4ac410d1a4bc",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "Darf ich Ihnen eine Frage ___?",
+  "answer": "stellen",
+  "explanation": {
+   "es": "eine Frage stellen.",
+   "de": "eine Frage stellen.",
+   "en": "ask a question: stellen."
+  },
+  "translation": {
+   "es": "¿Le puedo hacer una pregunta?",
+   "en": "May I ask you a question?"
+  },
+  "hint": "stellen"
+ },
+ {
+  "id": "b2-01b0904feffa",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "Er hat großen Wert auf Pünktlichkeit ___.",
+  "answer": "gelegt",
+  "explanation": {
+   "es": "Wert legen auf.",
+   "de": "Wert legen auf.",
+   "en": "Wert legen auf: value."
+  },
+  "translation": {
+   "es": "Dio mucha importancia a la puntualidad.",
+   "en": "He placed great value on punctuality."
+  },
+  "hint": "legen"
+ },
+ {
+  "id": "b2-b135866b4099",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "Bitte nehmen Sie ___.",
+  "answer": "Platz",
+  "explanation": {
+   "es": "Platz nehmen = sentarse.",
+   "de": "Platz nehmen.",
+   "en": "take a seat."
+  },
+  "translation": {
+   "es": "Tome asiento, por favor.",
+   "en": "Please take a seat."
+  },
+  "hint": "Platz"
+ },
+ {
+  "id": "b2-e31a850fc717",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "Sie hat mir einen guten Rat ___.",
+  "answer": "gegeben",
+  "explanation": {
+   "es": "einen Rat geben.",
+   "de": "einen Rat geben.",
+   "en": "give advice."
+  },
+  "translation": {
+   "es": "Me dio un buen consejo.",
+   "en": "She gave me good advice."
+  },
+  "hint": "geben"
+ },
+ {
+  "id": "b2-5770073ee47e",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "Das Thema kam in der Sitzung zur ___.",
+  "answer": "Sprache",
+  "explanation": {
+   "es": "zur Sprache kommen.",
+   "de": "zur Sprache kommen.",
+   "en": "be raised: zur Sprache kommen."
+  },
+  "translation": {
+   "es": "El tema se mencionó en la reunión.",
+   "en": "The topic was raised in the meeting."
+  },
+  "hint": "Sprache"
+ },
+ {
+  "id": "b2-465abdba1e9b",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Relativsätze",
+  "sentence": "Das ist das Beste, ___ ich je gegessen habe.",
+  "answer": "was",
+  "explanation": {
+   "es": "Tras superlativo: was.",
+   "de": "Nach Superlativ: was.",
+   "en": "After superlative: was."
+  },
+  "translation": {
+   "es": "Es lo mejor que he comido.",
+   "en": "That's the best thing I've ever eaten."
+  },
+  "hint": "Relativpronomen"
+ },
+ {
+  "id": "b2-a5425e9ba965",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Relativsätze",
+  "sentence": "Die Stadt, ___ ich aufgewachsen bin, ist klein.",
+  "answer": "wo",
+  "explanation": {
+   "es": "Lugar: wo / in der.",
+   "de": "Ort: wo / in der.",
+   "en": "Place: wo / in der."
+  },
+  "translation": {
+   "es": "La ciudad donde crecí es pequeña.",
+   "en": "The town where I grew up is small."
+  },
+  "hint": "Relativwort",
+  "alternatives": [
+   "in der"
+  ]
+ },
+ {
+  "id": "b2-7dd6e3949982",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Relativsätze",
+  "sentence": "Er hat die Stelle bekommen, ___ mich sehr freut.",
+  "answer": "was",
+  "explanation": {
+   "es": "Se refiere a la frase: was.",
+   "de": "Bezug auf Satz: was.",
+   "en": "Refers to clause: was."
+  },
+  "translation": {
+   "es": "Consiguió el puesto, lo que me alegra mucho.",
+   "en": "He got the job, which makes me very happy."
+  },
+  "hint": "Relativpronomen"
+ },
+ {
+  "id": "b2-16333279d143",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Relativsätze",
+  "sentence": "___ viel arbeitet, braucht Pausen.",
+  "answer": "Wer",
+  "explanation": {
+   "es": "Persona general: wer.",
+   "de": "Allgemeine Person: wer.",
+   "en": "Whoever: wer."
+  },
+  "translation": {
+   "es": "Quien trabaja mucho necesita pausas.",
+   "en": "Whoever works a lot needs breaks."
+  },
+  "hint": "Relativpronomen",
+  "alternatives": [
+   "wer"
+  ]
+ },
+ {
+  "id": "b2-c58c5ea4738b",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Relativsätze",
+  "sentence": "Das ist etwas, ___ ich nicht verstehe.",
+  "answer": "was",
+  "explanation": {
+   "es": "Tras etwas: was.",
+   "de": "Nach etwas: was.",
+   "en": "After etwas: was."
+  },
+  "translation": {
+   "es": "Es algo que no entiendo.",
+   "en": "That's something I don't understand."
+  },
+  "hint": "Relativpronomen"
+ },
+ {
+  "id": "b2-3018dc40eb2a",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Relativsätze",
+  "sentence": "Die Kollegen, ___ Hilfe ich brauchte, waren nicht da.",
+  "answer": "deren",
+  "explanation": {
+   "es": "Plural posesivo: deren.",
+   "de": "Plural Genitiv: deren.",
+   "en": "Plural possessive: deren."
+  },
+  "translation": {
+   "es": "Los colegas cuya ayuda necesitaba no estaban.",
+   "en": "The colleagues whose help I needed weren't there."
+  },
+  "hint": "Relativpronomen"
+ },
+ {
+  "id": "b2-fc07a0bc7a15",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Nominalisierung",
+  "sentence": "Weil es stark regnete → wegen des starken ___",
+  "answer": "Regens",
+  "explanation": {
+   "es": "Sustantivo: der Regen → des Regens.",
+   "de": "Nomen: des Regens.",
+   "en": "Noun: des Regens."
+  },
+  "translation": {
+   "es": "Por la fuerte lluvia.",
+   "en": "Because of the heavy rain."
+  },
+  "hint": "regnen"
+ },
+ {
+  "id": "b2-c5eee3eb72bc",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Nominalisierung",
+  "sentence": "Nachdem er angekommen war → nach seiner ___",
+  "answer": "Ankunft",
+  "explanation": {
+   "es": "ankommen → die Ankunft.",
+   "de": "ankommen → die Ankunft.",
+   "en": "ankommen → die Ankunft."
+  },
+  "translation": {
+   "es": "Después de su llegada.",
+   "en": "After his arrival."
+  },
+  "hint": "ankommen"
+ },
+ {
+  "id": "b2-256c91d998d0",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Nominalisierung",
+  "sentence": "Wenn man die Maschine benutzt → bei der ___ der Maschine",
+  "answer": "Benutzung",
+  "explanation": {
+   "es": "benutzen → die Benutzung.",
+   "de": "benutzen → die Benutzung.",
+   "en": "benutzen → die Benutzung."
+  },
+  "translation": {
+   "es": "Al usar la máquina.",
+   "en": "When using the machine."
+  },
+  "hint": "benutzen"
+ },
+ {
+  "id": "b2-37215b1a0d2a",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Nominalisierung",
+  "sentence": "Bevor das Konzert beginnt → vor ___ des Konzerts",
+  "answer": "Beginn",
+  "explanation": {
+   "es": "beginnen → der Beginn.",
+   "de": "beginnen → der Beginn.",
+   "en": "beginnen → der Beginn."
+  },
+  "translation": {
+   "es": "Antes del inicio del concierto.",
+   "en": "Before the start of the concert."
+  },
+  "hint": "beginnen",
+  "alternatives": [
+   "dem Beginn"
+  ]
+ },
+ {
+  "id": "b2-4fb61afdeb64",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Nominalisierung",
+  "sentence": "Während er studierte → während seines ___",
+  "answer": "Studiums",
+  "explanation": {
+   "es": "studieren → das Studium.",
+   "de": "studieren → das Studium.",
+   "en": "studieren → das Studium."
+  },
+  "translation": {
+   "es": "Durante sus estudios.",
+   "en": "During his studies."
+  },
+  "hint": "studieren"
+ },
+ {
+  "id": "b2-eb6908371d81",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Indirekte Rede",
+  "sentence": "Er sagt, er ___ keine Zeit.",
+  "answer": "habe",
+  "explanation": {
+   "es": "Discurso indirecto: habe.",
+   "de": "Indirekte Rede: habe.",
+   "en": "Reported speech: habe."
+  },
+  "translation": {
+   "es": "Dice que no tiene tiempo.",
+   "en": "He says he has no time."
+  },
+  "hint": "haben"
+ },
+ {
+  "id": "b2-da3d8a54d0c7",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Indirekte Rede",
+  "sentence": "Sie meint, das ___ ein guter Plan.",
+  "answer": "sei",
+  "explanation": {
+   "es": "Discurso indirecto: sei.",
+   "de": "Indirekte Rede: sei.",
+   "en": "Reported speech: sei."
+  },
+  "translation": {
+   "es": "Opina que es un buen plan.",
+   "en": "She thinks it's a good plan."
+  },
+  "hint": "sein"
+ },
+ {
+  "id": "b2-ce5d1dabd3c1",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Indirekte Rede",
+  "sentence": "Der Chef sagt, wir ___ pünktlich sein.",
+  "answer": "sollen",
+  "explanation": {
+   "es": "Orden indirecta: sollen.",
+   "de": "Aufforderung: sollen.",
+   "en": "Indirect command: sollen."
+  },
+  "translation": {
+   "es": "El jefe dice que debemos ser puntuales.",
+   "en": "The boss says we should be on time."
+  },
+  "hint": "sollen",
+  "alternatives": [
+   "sollten"
+  ]
+ },
+ {
+  "id": "b2-be88f3c3f920",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Verben mit Präpositionen",
+  "sentence": "Wir haben uns ___ einen Kompromiss geeinigt.",
+  "answer": "auf",
+  "explanation": {
+   "es": "sich einigen auf.",
+   "de": "sich einigen auf.",
+   "en": "agree on: sich einigen auf."
+  },
+  "translation": {
+   "es": "Llegamos a un acuerdo.",
+   "en": "We agreed on a compromise."
+  },
+  "hint": "Präposition"
+ },
+ {
+  "id": "b2-f060a07547c9",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Verben mit Präpositionen",
+  "sentence": "Sie hat sich ___ ihren Fehler entschuldigt.",
+  "answer": "für",
+  "explanation": {
+   "es": "sich entschuldigen für.",
+   "de": "sich entschuldigen für.",
+   "en": "apologise for."
+  },
+  "translation": {
+   "es": "Se disculpó por su error.",
+   "en": "She apologised for her mistake."
+  },
+  "hint": "Präposition"
+ },
+ {
+  "id": "b2-bff280b5d0f3",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Verben mit Präpositionen",
+  "sentence": "Viele Menschen leiden ___ dem Lärm.",
+  "answer": "unter",
+  "explanation": {
+   "es": "leiden unter.",
+   "de": "leiden unter.",
+   "en": "suffer from: leiden unter."
+  },
+  "translation": {
+   "es": "Mucha gente sufre por el ruido.",
+   "en": "Many people suffer from the noise."
+  },
+  "hint": "Präposition"
+ },
+ {
+  "id": "b2-280ca15dc7a4",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Verben mit Präpositionen",
+  "sentence": "Er hat sich ___ den Wettbewerb angemeldet.",
+  "answer": "für",
+  "explanation": {
+   "es": "sich anmelden für.",
+   "de": "sich anmelden für.",
+   "en": "register for."
+  },
+  "translation": {
+   "es": "Se inscribió al concurso.",
+   "en": "He registered for the competition."
+  },
+  "hint": "Präposition"
+ },
+ {
+  "id": "b2-8fa0d0f2807e",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Verben mit Präpositionen",
+  "sentence": "Das Team besteht ___ fünf Personen.",
+  "answer": "aus",
+  "explanation": {
+   "es": "bestehen aus.",
+   "de": "bestehen aus.",
+   "en": "consist of."
+  },
+  "translation": {
+   "es": "El equipo consta de cinco personas.",
+   "en": "The team consists of five people."
+  },
+  "hint": "Präposition"
+ },
+ {
+  "id": "b2-7f6fe695c0e3",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Verben mit Präpositionen",
+  "sentence": "Ich verlasse mich ___ dich.",
+  "answer": "auf",
+  "explanation": {
+   "es": "sich verlassen auf.",
+   "de": "sich verlassen auf.",
+   "en": "rely on."
+  },
+  "translation": {
+   "es": "Confío en ti.",
+   "en": "I'm relying on you."
+  },
+  "hint": "Präposition"
+ },
+ {
+  "id": "b2-2502bd54f360",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Adjektive mit Präpositionen",
+  "sentence": "Sie ist sehr stolz ___ ihre Arbeit.",
+  "answer": "auf",
+  "explanation": {
+   "es": "stolz auf.",
+   "de": "stolz auf.",
+   "en": "proud of."
+  },
+  "translation": {
+   "es": "Está muy orgullosa de su trabajo.",
+   "en": "She's very proud of her work."
+  },
+  "hint": "Präposition"
+ },
+ {
+  "id": "b2-b3ec903bd138",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Adjektive mit Präpositionen",
+  "sentence": "Ich bin nicht einverstanden ___ diesem Vorschlag.",
+  "answer": "mit",
+  "explanation": {
+   "es": "einverstanden mit.",
+   "de": "einverstanden mit.",
+   "en": "agree with."
+  },
+  "translation": {
+   "es": "No estoy de acuerdo con esta propuesta.",
+   "en": "I don't agree with this proposal."
+  },
+  "hint": "Präposition"
+ },
+ {
+  "id": "b2-ad83362f8485",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Adjektive mit Präpositionen",
+  "sentence": "Er ist abhängig ___ seinen Eltern.",
+  "answer": "von",
+  "explanation": {
+   "es": "abhängig von.",
+   "de": "abhängig von.",
+   "en": "dependent on."
+  },
+  "translation": {
+   "es": "Depende de sus padres.",
+   "en": "He's dependent on his parents."
+  },
+  "hint": "Präposition"
+ },
+ {
+  "id": "b2-fc36cf754c63",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Adjektive mit Präpositionen",
+  "sentence": "Wir sind gespannt ___ das Ergebnis.",
+  "answer": "auf",
+  "explanation": {
+   "es": "gespannt auf.",
+   "de": "gespannt auf.",
+   "en": "curious about."
+  },
+  "translation": {
+   "es": "Tenemos curiosidad por el resultado.",
+   "en": "We're curious about the result."
+  },
+  "hint": "Präposition"
+ },
+ {
+  "id": "b2-a868f1fe5238",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Adjektive mit Präpositionen",
+  "sentence": "Sie ist verantwortlich ___ das Budget.",
+  "answer": "für",
+  "explanation": {
+   "es": "verantwortlich für.",
+   "de": "verantwortlich für.",
+   "en": "responsible for."
+  },
+  "translation": {
+   "es": "Es responsable del presupuesto.",
+   "en": "She's responsible for the budget."
+  },
+  "hint": "Präposition"
+ },
+ {
+  "id": "b2-93f6427adfdc",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Infinitiv mit zu",
+  "sentence": "Statt ___ helfen, sah er nur zu.",
+  "answer": "zu",
+  "explanation": {
+   "es": "statt … zu.",
+   "de": "statt … zu.",
+   "en": "instead of: statt … zu."
+  },
+  "translation": {
+   "es": "En vez de ayudar, solo miró.",
+   "en": "Instead of helping, he just watched."
+  },
+  "hint": "zu"
+ },
+ {
+  "id": "b2-3daec8277b6d",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Infinitiv mit zu",
+  "sentence": "Er ging, ohne sich ___.",
+  "answer": "zu verabschieden",
+  "explanation": {
+   "es": "ohne … zu.",
+   "de": "ohne … zu.",
+   "en": "without: ohne … zu."
+  },
+  "translation": {
+   "es": "Se fue sin despedirse.",
+   "en": "He left without saying goodbye."
+  },
+  "hint": "verabschieden"
+ },
+ {
+  "id": "b2-ad04b35d305d",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Infinitiv mit zu",
+  "sentence": "Sie behauptet, das Geld gefunden zu ___.",
+  "answer": "haben",
+  "explanation": {
+   "es": "Infinitivo pasado: gefunden zu haben.",
+   "de": "Infinitiv Perfekt: gefunden zu haben.",
+   "en": "Past infinitive: gefunden zu haben."
+  },
+  "translation": {
+   "es": "Afirma haber encontrado el dinero.",
+   "en": "She claims to have found the money."
+  },
+  "hint": "haben"
+ },
+ {
+  "id": "b2-bdc6e8a3bf4f",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Infinitiv mit zu",
+  "sentence": "Ich freue mich, dich kennengelernt zu ___.",
+  "answer": "haben",
+  "explanation": {
+   "es": "Infinitivo pasado.",
+   "de": "Infinitiv Perfekt.",
+   "en": "Past infinitive."
+  },
+  "translation": {
+   "es": "Me alegra haberte conocido.",
+   "en": "I'm glad to have met you."
+  },
+  "hint": "haben"
+ },
+ {
+  "id": "b2-6b4af704548b",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Adjektivendungen",
+  "sentence": "Trotz des ___ Wetters gingen wir wandern.",
+  "answer": "schlechten",
+  "explanation": {
+   "es": "Genitivo: -en.",
+   "de": "Genitiv: -en.",
+   "en": "Genitive: -en."
+  },
+  "translation": {
+   "es": "A pesar del mal tiempo fuimos de excursión.",
+   "en": "Despite the bad weather we went hiking."
+  },
+  "hint": "schlecht"
+ },
+ {
+  "id": "b2-066d7d63d4f2",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Adjektivendungen",
+  "sentence": "Mit ___ Grüßen (sin artículo)",
+  "answer": "freundlichen",
+  "explanation": {
+   "es": "Dativo plural sin artículo: -en.",
+   "de": "Dativ Plural: -en.",
+   "en": "Dative plural: -en."
+  },
+  "translation": {
+   "es": "Saludos cordiales.",
+   "en": "Kind regards."
+  },
+  "hint": "freundlich"
+ },
+ {
+  "id": "b2-f1db2f42b8e3",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Adjektivendungen",
+  "sentence": "Das ist der Wunsch vieler ___ Menschen.",
+  "answer": "junger",
+  "explanation": {
+   "es": "Genitivo plural sin artículo: -er.",
+   "de": "Genitiv Plural ohne Artikel: -er.",
+   "en": "Genitive plural no article: -er."
+  },
+  "translation": {
+   "es": "Es el deseo de muchos jóvenes.",
+   "en": "That's the wish of many young people."
+  },
+  "hint": "jung"
+ },
+ {
+  "id": "b2-1672ec9ad720",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Adjektivendungen",
+  "sentence": "Sie trinkt am liebsten ___ Tee.",
+  "answer": "grünen",
+  "explanation": {
+   "es": "Acusativo masc. sin artículo: -en.",
+   "de": "Akkusativ mask. ohne Artikel: -en.",
+   "en": "Accusative masc. no article: -en."
+  },
+  "translation": {
+   "es": "Lo que más le gusta es el té verde.",
+   "en": "She likes green tea best."
+  },
+  "hint": "grün"
+ },
+ {
+  "id": "b2-4191ebce8aa7",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Wortschatz",
+  "sentence": "Die Firma hat 50 neue Mitarbeiter ___. (contratar)",
+  "answer": "eingestellt",
+  "explanation": {
+   "es": "einstellen = contratar.",
+   "de": "einstellen = anstellen.",
+   "en": "einstellen = hire."
+  },
+  "translation": {
+   "es": "La empresa contrató 50 empleados nuevos.",
+   "en": "The company hired 50 new employees."
+  },
+  "hint": "einstellen"
+ },
+ {
+  "id": "b2-270e5c3985ea",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Wortschatz",
+  "sentence": "Wegen Krankheit musste das Treffen ___ werden. (cancelar)",
+  "answer": "abgesagt",
+  "explanation": {
+   "es": "absagen → abgesagt.",
+   "de": "absagen → abgesagt.",
+   "en": "cancel: abgesagt."
+  },
+  "translation": {
+   "es": "Por enfermedad hubo que cancelar la reunión.",
+   "en": "The meeting had to be cancelled due to illness."
+  },
+  "hint": "absagen"
+ },
+ {
+  "id": "b2-f7ab08216022",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Wortschatz",
+  "sentence": "Er hat die Stelle ___ und ist nach Kanada gezogen. (renunciar)",
+  "answer": "gekündigt",
+  "explanation": {
+   "es": "kündigen = renunciar.",
+   "de": "kündigen.",
+   "en": "quit: kündigen."
+  },
+  "translation": {
+   "es": "Renunció al puesto y se mudó a Canadá.",
+   "en": "He quit the job and moved to Canada."
+  },
+  "hint": "kündigen"
+ },
+ {
+  "id": "b2-36aea6b048fc",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Wortschatz",
+  "sentence": "Die Preise sind im letzten Jahr deutlich ___. (subir)",
+  "answer": "gestiegen",
+  "explanation": {
+   "es": "steigen → gestiegen (sein).",
+   "de": "steigen → gestiegen.",
+   "en": "rise: gestiegen."
+  },
+  "translation": {
+   "es": "Los precios subieron claramente el año pasado.",
+   "en": "Prices rose significantly last year."
+  },
+  "hint": "steigen"
+ },
+ {
+  "id": "b2-d2be25afb060",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Wortschatz",
+  "sentence": "Kannst du mir das Buch ___? (prestar)",
+  "answer": "leihen",
+  "explanation": {
+   "es": "leihen = prestar.",
+   "de": "leihen.",
+   "en": "lend: leihen."
+  },
+  "translation": {
+   "es": "¿Me prestas el libro?",
+   "en": "Can you lend me the book?"
+  },
+  "hint": "leihen"
+ },
+ {
+  "id": "b2-88558ba64654",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Wortschatz",
+  "sentence": "Wir müssen die Kosten ___. (reducir)",
+  "answer": "senken",
+  "explanation": {
+   "es": "senken = reducir.",
+   "de": "senken = reduzieren.",
+   "en": "reduce: senken."
+  },
+  "translation": {
+   "es": "Tenemos que reducir los costos.",
+   "en": "We have to reduce costs."
+  },
+  "hint": "senken",
+  "alternatives": [
+   "reduzieren"
+  ]
+ },
+ {
+  "id": "b2-0d2f40cb5ae5",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Wortschatz",
+  "sentence": "Die Konferenz ___ nächste Woche statt. (tener lugar)",
+  "answer": "findet",
+  "explanation": {
+   "es": "stattfinden: findet … statt.",
+   "de": "stattfinden: findet … statt.",
+   "en": "take place: findet … statt."
+  },
+  "translation": {
+   "es": "La conferencia es la próxima semana.",
+   "en": "The conference takes place next week."
+  },
+  "hint": "stattfinden"
+ },
+ {
+  "id": "b2-248142aa9cbe",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Wortschatz",
+  "sentence": "Ich habe mich für das Stipendium ___. (postularse)",
+  "answer": "beworben",
+  "explanation": {
+   "es": "sich bewerben → beworben.",
+   "de": "sich bewerben → beworben.",
+   "en": "apply: beworben."
+  },
+  "translation": {
+   "es": "Me postulé a la beca.",
+   "en": "I applied for the scholarship."
+  },
+  "hint": "bewerben"
+ },
+ {
+  "id": "b2-edc80d072cf2",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Wortschatz",
+  "sentence": "Er ___ seine Meinung nie. (cambiar)",
+  "answer": "ändert",
+  "explanation": {
+   "es": "ändern: er ändert.",
+   "de": "ändern: er ändert.",
+   "en": "change: er ändert."
+  },
+  "translation": {
+   "es": "Nunca cambia de opinión.",
+   "en": "He never changes his mind."
+  },
+  "hint": "ändern"
+ },
+ {
+  "id": "b2-d5399f5bfcc7",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Wortschatz",
+  "sentence": "Die Ergebnisse wurden gestern ___. (publicar)",
+  "answer": "veröffentlicht",
+  "explanation": {
+   "es": "Participio: veröffentlicht.",
+   "de": "Partizip: veröffentlicht.",
+   "en": "Participle: veröffentlicht."
+  },
+  "translation": {
+   "es": "Los resultados se publicaron ayer.",
+   "en": "The results were published yesterday."
+  },
+  "hint": "veröffentlichen"
+ },
+ {
+  "id": "b2-c12367c05407",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Wortschatz",
+  "sentence": "Wir sollten Energie ___. (ahorrar)",
+  "answer": "sparen",
+  "explanation": {
+   "es": "sparen = ahorrar.",
+   "de": "sparen.",
+   "en": "save: sparen."
+  },
+  "translation": {
+   "es": "Deberíamos ahorrar energía.",
+   "en": "We should save energy."
+  },
+  "hint": "sparen"
+ },
+ {
+  "id": "b2-12d661dccf6c",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Wortschatz",
+  "sentence": "Sie hat ihr Ziel endlich ___. (alcanzar)",
+  "answer": "erreicht",
+  "explanation": {
+   "es": "erreichen → erreicht.",
+   "de": "erreichen → erreicht.",
+   "en": "reach: erreicht."
+  },
+  "translation": {
+   "es": "Por fin alcanzó su meta.",
+   "en": "She finally reached her goal."
+  },
+  "hint": "erreichen"
+ },
+ {
+  "id": "b2-65bd6d1c626e",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Wortschatz",
+  "sentence": "Er ___ sich um eine Lösung. (esforzarse)",
+  "answer": "bemüht",
+  "explanation": {
+   "es": "sich bemühen: er bemüht sich.",
+   "de": "sich bemühen.",
+   "en": "make an effort: bemüht."
+  },
+  "translation": {
+   "es": "Se esfuerza por encontrar una solución.",
+   "en": "He's making an effort to find a solution."
+  },
+  "hint": "bemühen"
+ },
+ {
+  "id": "b2-13078d470b9d",
+  "level": "B2",
+  "kind": "gap",
+  "topic": "Wortschatz",
+  "sentence": "Das Medikament hat starke Nebenwirkungen ___. (causar)",
+  "answer": "verursacht",
+  "explanation": {
+   "es": "verursachen → verursacht.",
+   "de": "verursachen → verursacht.",
+   "en": "cause: verursacht."
+  },
+  "translation": {
+   "es": "El medicamento causó fuertes efectos secundarios.",
+   "en": "The medication caused strong side effects."
+  },
+  "hint": "verursachen"
+ },
+ {
+  "id": "b2-30f88e12d067",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Wenn ich das gewusst hätte, wäre ich früher gekommen.",
+  "explanation": {
+   "es": "hätte, wäre: Konjunktiv II con diéresis.",
+   "de": "hätte, wäre mit Umlaut.",
+   "en": "hätte, wäre with umlaut."
+  },
+  "translation": {
+   "es": "Si lo hubiera sabido, habría venido antes.",
+   "en": "If I had known, I would have come earlier."
+  }
+ },
+ {
+  "id": "b2-09d869b01ac2",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Der Vertrag muss bis Ende der Woche unterschrieben werden.",
+  "explanation": {
+   "es": "unterschrieben con ie.",
+   "de": "unterschrieben mit ie.",
+   "en": "unterschrieben with ie."
+  },
+  "translation": {
+   "es": "El contrato debe firmarse antes del fin de semana.",
+   "en": "The contract must be signed by the end of the week."
+  }
+ },
+ {
+  "id": "b2-3263a9ca206b",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Sie spricht sowohl Spanisch als auch Portugiesisch.",
+  "explanation": {
+   "es": "Portugiesisch con ie.",
+   "de": "Portugiesisch mit ie.",
+   "en": "Portugiesisch with ie."
+  },
+  "translation": {
+   "es": "Habla tanto español como portugués.",
+   "en": "She speaks both Spanish and Portuguese."
+  }
+ },
+ {
+  "id": "b2-859952905945",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Aufgrund der hohen Nachfrage sind die Tickets ausverkauft.",
+  "explanation": {
+   "es": "Nachfrage con mayúscula.",
+   "de": "Nachfrage groß.",
+   "en": "Nachfrage capitalised."
+  },
+  "translation": {
+   "es": "Por la alta demanda, los boletos están agotados.",
+   "en": "Due to high demand, the tickets are sold out."
+  }
+ },
+ {
+  "id": "b2-e061c71705a9",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Je länger ich darüber nachdenke, desto unsicherer werde ich.",
+  "explanation": {
+   "es": "unsicherer: comparativo.",
+   "de": "unsicherer: Komparativ.",
+   "en": "unsicherer: comparative."
+  },
+  "translation": {
+   "es": "Cuanto más lo pienso, más inseguro me siento.",
+   "en": "The longer I think about it, the more unsure I become."
+  }
+ },
+ {
+  "id": "b2-65ad0be4d49e",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die steigenden Mieten sind ein großes Problem.",
+  "explanation": {
+   "es": "steigenden: participio I.",
+   "de": "steigenden: Partizip I.",
+   "en": "steigenden: present participle."
+  },
+  "translation": {
+   "es": "El aumento de las rentas es un gran problema.",
+   "en": "Rising rents are a big problem."
+  }
+ },
+ {
+  "id": "b2-f78c8afb6874",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Obwohl er sich beeilt hatte, kam er zu spät.",
+  "explanation": {
+   "es": "beeilt con ee.",
+   "de": "beeilt mit ee.",
+   "en": "beeilt with ee."
+  },
+  "translation": {
+   "es": "Aunque se había apurado, llegó tarde.",
+   "en": "Although he had hurried, he arrived late."
+  }
+ },
+ {
+  "id": "b2-b2a93b5f5d47",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Das Gebäude wird zurzeit renoviert.",
+  "explanation": {
+   "es": "zurzeit: una palabra.",
+   "de": "zurzeit: ein Wort.",
+   "en": "zurzeit: one word."
+  },
+  "translation": {
+   "es": "El edificio se está renovando.",
+   "en": "The building is currently being renovated."
+  }
+ },
+ {
+  "id": "b2-c8861f4a9f49",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Er behauptet, er habe nichts davon gewusst.",
+  "explanation": {
+   "es": "habe: discurso indirecto.",
+   "de": "habe: indirekte Rede.",
+   "en": "habe: reported speech."
+  },
+  "translation": {
+   "es": "Afirma que no sabía nada.",
+   "en": "He claims he knew nothing about it."
+  }
+ },
+ {
+  "id": "b2-5fd2b46062ce",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Wir haben uns auf einen Kompromiss geeinigt.",
+  "explanation": {
+   "es": "Kompromiss con ss.",
+   "de": "Kompromiss mit ss.",
+   "en": "Kompromiss with ss."
+  },
+  "translation": {
+   "es": "Llegamos a un compromiso.",
+   "en": "We agreed on a compromise."
+  }
+ },
+ {
+  "id": "b2-84451ad627d4",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Bis nächsten Monat werde ich die Arbeit abgeschlossen haben.",
+  "explanation": {
+   "es": "abgeschlossen con ss.",
+   "de": "abgeschlossen mit ss.",
+   "en": "abgeschlossen with ss."
+  },
+  "translation": {
+   "es": "Para el próximo mes habré terminado el trabajo.",
+   "en": "By next month I will have finished the work."
+  }
+ },
+ {
+  "id": "b2-f595e703b0f6",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Sie hat großen Wert auf eine gesunde Ernährung gelegt.",
+  "explanation": {
+   "es": "Ernährung con ä y h.",
+   "de": "Ernährung mit ä und h.",
+   "en": "Ernährung with ä and h."
+  },
+  "translation": {
+   "es": "Dio mucha importancia a una alimentación sana.",
+   "en": "She placed great importance on a healthy diet."
+  }
+ },
+ {
+  "id": "b2-b3e807943093",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Das Geschäft ist an Feiertagen geschlossen.",
+  "explanation": {
+   "es": "Feiertagen con ei.",
+   "de": "Feiertagen mit ei.",
+   "en": "Feiertagen with ei."
+  },
+  "translation": {
+   "es": "La tienda cierra en días festivos.",
+   "en": "The shop is closed on public holidays."
+  }
+ },
+ {
+  "id": "b2-b062f2ae08bb",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Er hat zwar viel Geld, aber er ist nicht glücklich.",
+  "explanation": {
+   "es": "zwar … aber.",
+   "de": "zwar … aber.",
+   "en": "zwar … aber."
+  },
+  "translation": {
+   "es": "Tiene mucho dinero, pero no es feliz.",
+   "en": "He has a lot of money, but he isn't happy."
+  }
+ },
+ {
+  "id": "b2-289b9f20d548",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Ergebnisse der Studie wurden gestern veröffentlicht.",
+  "explanation": {
+   "es": "veröffentlicht con ö.",
+   "de": "veröffentlicht mit ö.",
+   "en": "veröffentlicht with ö."
+  },
+  "translation": {
+   "es": "Los resultados del estudio se publicaron ayer.",
+   "en": "The study's results were published yesterday."
+  }
+ },
+ {
+  "id": "b2-c49e198e3093",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Ich hätte nie gedacht, dass er so schnell aufgibt.",
+  "explanation": {
+   "es": "aufgibt: una palabra.",
+   "de": "aufgibt.",
+   "en": "aufgibt."
+  },
+  "translation": {
+   "es": "Nunca habría pensado que se rindiera tan rápido.",
+   "en": "I'd never have thought he'd give up so quickly."
+  }
+ },
+ {
+  "id": "b2-92854daa77e3",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Innerhalb einer Woche erhalten Sie eine Antwort.",
+  "explanation": {
+   "es": "erhalten con h.",
+   "de": "erhalten mit h.",
+   "en": "erhalten with h."
+  },
+  "translation": {
+   "es": "Recibirá una respuesta en una semana.",
+   "en": "You will receive an answer within a week."
+  }
+ },
+ {
+  "id": "b2-ecec0eb7539f",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Er war so erschöpft, dass er sofort eingeschlafen ist.",
+  "explanation": {
+   "es": "erschöpft con ö.",
+   "de": "erschöpft mit ö.",
+   "en": "erschöpft with ö."
+  },
+  "translation": {
+   "es": "Estaba tan agotado que se durmió de inmediato.",
+   "en": "He was so exhausted that he fell asleep immediately."
+  }
+ },
+ {
+  "id": "b2-623c20f5aea3",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Konferenz findet nächste Woche in Frankfurt statt.",
+  "explanation": {
+   "es": "findet … statt.",
+   "de": "findet … statt.",
+   "en": "findet … statt."
+  },
+  "translation": {
+   "es": "La conferencia es la próxima semana en Fráncfort.",
+   "en": "The conference takes place in Frankfurt next week."
+  }
+ },
+ {
+  "id": "b2-d411c6777c59",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Ich bin mit deinem Vorschlag völlig einverstanden.",
+  "explanation": {
+   "es": "völlig con ö.",
+   "de": "völlig mit ö.",
+   "en": "völlig with ö."
+  },
+  "translation": {
+   "es": "Estoy totalmente de acuerdo con tu propuesta.",
+   "en": "I completely agree with your proposal."
+  }
+ },
+ {
+  "id": "b2-0e175a616ae3",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Er ging, ohne sich zu verabschieden.",
+  "explanation": {
+   "es": "verabschieden con v.",
+   "de": "verabschieden mit v.",
+   "en": "verabschieden with v."
+  },
+  "translation": {
+   "es": "Se fue sin despedirse.",
+   "en": "He left without saying goodbye."
+  }
+ },
+ {
+  "id": "b2-c31aea1d18d6",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Firma hat letztes Jahr zwanzig neue Mitarbeiter eingestellt.",
+  "explanation": {
+   "es": "Mitarbeiter: una palabra.",
+   "de": "Mitarbeiter: ein Wort.",
+   "en": "Mitarbeiter: one word."
+  },
+  "translation": {
+   "es": "La empresa contrató veinte empleados nuevos el año pasado.",
+   "en": "The company hired twenty new staff last year."
+  }
+ },
+ {
+  "id": "b2-64c34ebac718",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Das ist das Spannendste, was ich je gelesen habe.",
+  "explanation": {
+   "es": "Spannendste: sustantivado con mayúscula.",
+   "de": "das Spannendste groß.",
+   "en": "das Spannendste capitalised."
+  },
+  "translation": {
+   "es": "Es lo más emocionante que he leído.",
+   "en": "That's the most exciting thing I've ever read."
+  }
+ },
+ {
+  "id": "b2-a7b88f12f7df",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Wer viel reist, lernt viele Kulturen kennen.",
+  "explanation": {
+   "es": "Kulturen con mayúscula.",
+   "de": "Kulturen groß.",
+   "en": "Kulturen capitalised."
+  },
+  "translation": {
+   "es": "Quien viaja mucho conoce muchas culturas.",
+   "en": "Whoever travels a lot gets to know many cultures."
+  }
+ },
+ {
+  "id": "b2-fdf4c803873d",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Trotz intensiver Verhandlungen gab es keine Einigung.",
+  "explanation": {
+   "es": "Verhandlungen con V.",
+   "de": "Verhandlungen mit V.",
+   "en": "Verhandlungen with V."
+  },
+  "translation": {
+   "es": "A pesar de intensas negociaciones no hubo acuerdo.",
+   "en": "Despite intensive negotiations there was no agreement."
+  }
+ },
+ {
+  "id": "b2-15cab9e1c4fc",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Sie ist für die Organisation der Veranstaltung verantwortlich.",
+  "explanation": {
+   "es": "verantwortlich con v.",
+   "de": "verantwortlich mit v.",
+   "en": "verantwortlich with v."
+  },
+  "translation": {
+   "es": "Es responsable de organizar el evento.",
+   "en": "She's responsible for organising the event."
+  }
+ },
+ {
+  "id": "b2-f2c7558fdfae",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Wir sind gespannt, wie sich die Situation entwickelt.",
+  "explanation": {
+   "es": "entwickelt con ck.",
+   "de": "entwickelt mit ck.",
+   "en": "entwickelt with ck."
+  },
+  "translation": {
+   "es": "Tenemos curiosidad por ver cómo evoluciona la situación.",
+   "en": "We're curious to see how the situation develops."
+  }
+ },
+ {
+  "id": "b2-4e57d5a16035",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Das gestohlene Fahrrad wurde im Park gefunden.",
+  "explanation": {
+   "es": "gestohlene con h.",
+   "de": "gestohlene mit h.",
+   "en": "gestohlene with h."
+  },
+  "translation": {
+   "es": "La bici robada apareció en el parque.",
+   "en": "The stolen bike was found in the park."
+  }
+ },
+ {
+  "id": "b2-193abaf57fc3",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Hättest du mir Bescheid gesagt, hätte ich dich abgeholt.",
+  "explanation": {
+   "es": "Bescheid con mayúscula.",
+   "de": "Bescheid groß.",
+   "en": "Bescheid capitalised."
+  },
+  "translation": {
+   "es": "Si me hubieras avisado, te habría recogido.",
+   "en": "If you'd let me know, I'd have picked you up."
+  }
+ },
+ {
+  "id": "b2-e0ddf761e6da",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Viele Menschen leiden unter dem Lärm der Autobahn.",
+  "explanation": {
+   "es": "Autobahn con h.",
+   "de": "Autobahn mit h.",
+   "en": "Autobahn with h."
+  },
+  "translation": {
+   "es": "Mucha gente sufre por el ruido de la autopista.",
+   "en": "Many people suffer from the motorway noise."
+  }
+ },
+ {
+  "id": "b2-7e00676dc1c4",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Er dürfte inzwischen in Berlin angekommen sein.",
+  "explanation": {
+   "es": "inzwischen con z.",
+   "de": "inzwischen mit z.",
+   "en": "inzwischen with z."
+  },
+  "translation": {
+   "es": "Ya debe de haber llegado a Berlín.",
+   "en": "He's probably arrived in Berlin by now."
+  }
+ },
+ {
+  "id": "b2-ca007ff5bbc8",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Entscheidung ist uns nicht leichtgefallen.",
+  "explanation": {
+   "es": "leichtgefallen: una palabra.",
+   "de": "leichtgefallen: ein Wort.",
+   "en": "leichtgefallen: one word."
+  },
+  "translation": {
+   "es": "No nos resultó fácil la decisión.",
+   "en": "The decision wasn't easy for us."
+  }
+ },
+ {
+  "id": "b2-61e4a72b2b22",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Statt sich zu beschweren, sollte er lieber helfen.",
+  "explanation": {
+   "es": "beschweren con w.",
+   "de": "beschweren mit w.",
+   "en": "beschweren with w."
+  },
+  "translation": {
+   "es": "En lugar de quejarse, debería ayudar.",
+   "en": "Instead of complaining he should help."
+  }
+ },
+ {
+  "id": "b2-2908251e6feb",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Teilnehmer müssen sich bis Freitag anmelden.",
+  "explanation": {
+   "es": "Teilnehmer con h.",
+   "de": "Teilnehmer mit h.",
+   "en": "Teilnehmer with h."
+  },
+  "translation": {
+   "es": "Los participantes deben inscribirse hasta el viernes.",
+   "en": "Participants must register by Friday."
+  }
+ },
+ {
+  "id": "b2-ed886d3f5385",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Mit freundlichen Grüßen, Ihre Monica",
+  "explanation": {
+   "es": "Grüßen con ü y ß.",
+   "de": "Grüßen mit ü und ß.",
+   "en": "Grüßen with ü and ß."
+  },
+  "translation": {
+   "es": "Saludos cordiales, su Monica",
+   "en": "Kind regards, your Monica"
+  }
+ },
+ {
+  "id": "b2-ded35a24aa26",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Nach langer Diskussion haben wir eine Lösung gefunden.",
+  "explanation": {
+   "es": "Diskussion con ss.",
+   "de": "Diskussion mit ss.",
+   "en": "Diskussion with ss."
+  },
+  "translation": {
+   "es": "Tras una larga discusión encontramos una solución.",
+   "en": "After a long discussion we found a solution."
+  }
+ },
+ {
+  "id": "b2-627c9f588327",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Umweltverschmutzung ist ein weltweites Problem.",
+  "explanation": {
+   "es": "Umweltverschmutzung: una palabra.",
+   "de": "Umweltverschmutzung.",
+   "en": "Umweltverschmutzung."
+  },
+  "translation": {
+   "es": "La contaminación es un problema mundial.",
+   "en": "Pollution is a global problem."
+  }
+ },
+ {
+  "id": "b2-a4bcf94737b7",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Ich habe den Eindruck, dass sich nichts geändert hat.",
+  "explanation": {
+   "es": "geändert con ä.",
+   "de": "geändert mit ä.",
+   "en": "geändert with ä."
+  },
+  "translation": {
+   "es": "Tengo la impresión de que nada ha cambiado.",
+   "en": "I have the impression that nothing has changed."
+  }
+ },
+ {
+  "id": "b2-bd0f1ae54c57",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Es wird behauptet, dass die Preise weiter steigen.",
+  "explanation": {
+   "es": "behauptet con h.",
+   "de": "behauptet mit h.",
+   "en": "behauptet with h."
+  },
+  "translation": {
+   "es": "Se afirma que los precios seguirán subiendo.",
+   "en": "It is claimed that prices will continue to rise."
+  }
+ },
+ {
+  "id": "b2-e39e18926774",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Sie hat das Studium erfolgreich abgeschlossen.",
+  "explanation": {
+   "es": "erfolgreich con ei.",
+   "de": "erfolgreich mit ei.",
+   "en": "erfolgreich with ei."
+  },
+  "translation": {
+   "es": "Terminó la carrera con éxito.",
+   "en": "She successfully completed her degree."
+  }
+ },
+ {
+  "id": "b2-e4475a3be619",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Der Zug hatte wegen eines technischen Defekts Verspätung.",
+  "explanation": {
+   "es": "Defekts: genitivo.",
+   "de": "Defekts: Genitiv.",
+   "en": "Defekts: genitive."
+  },
+  "translation": {
+   "es": "El tren tuvo retraso por un fallo técnico.",
+   "en": "The train was delayed due to a technical fault."
+  }
+ },
+ {
+  "id": "b2-160662b65d28",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Ich kann mich auf meine Kollegen immer verlassen.",
+  "explanation": {
+   "es": "verlassen con ss.",
+   "de": "verlassen mit ss.",
+   "en": "verlassen with ss."
+  },
+  "translation": {
+   "es": "Siempre puedo confiar en mis colegas.",
+   "en": "I can always rely on my colleagues."
+  }
+ },
+ {
+  "id": "b2-1f6f97ce19e7",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Er hat die Prüfung nicht bestanden, weil er krank war.",
+  "explanation": {
+   "es": "bestanden.",
+   "de": "bestanden.",
+   "en": "bestanden."
+  },
+  "translation": {
+   "es": "No aprobó el examen porque estaba enfermo.",
+   "en": "He didn't pass the exam because he was ill."
+  }
+ },
+ {
+  "id": "b2-5d751c8151b6",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Fenster sind schon geputzt.",
+  "explanation": {
+   "es": "Zustandspassiv: sind geputzt.",
+   "de": "Zustandspassiv.",
+   "en": "State passive."
+  },
+  "translation": {
+   "es": "Las ventanas ya están limpias.",
+   "en": "The windows are already cleaned."
+  }
+ },
+ {
+  "id": "b2-37e489824b7c",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Wir müssen die Kosten deutlich senken.",
+  "explanation": {
+   "es": "deutlich con eu.",
+   "de": "deutlich mit eu.",
+   "en": "deutlich with eu."
+  },
+  "translation": {
+   "es": "Tenemos que reducir los costos claramente.",
+   "en": "We have to cut costs significantly."
+  }
+ },
+ {
+  "id": "b2-017766ba61d3",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Sie tat so, als hätte sie mich nicht gesehen.",
+  "explanation": {
+   "es": "als + Konjunktiv II.",
+   "de": "als + Konjunktiv II.",
+   "en": "als + Konjunktiv II."
+  },
+  "translation": {
+   "es": "Hizo como si no me hubiera visto.",
+   "en": "She acted as if she hadn't seen me."
+  }
+ },
+ {
+  "id": "b2-ba8981308573",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Der Arzt hat ihm geraten, mit dem Rauchen aufzuhören.",
+  "explanation": {
+   "es": "Rauchen sustantivado.",
+   "de": "das Rauchen groß.",
+   "en": "das Rauchen capitalised."
+  },
+  "translation": {
+   "es": "El médico le aconsejó dejar de fumar.",
+   "en": "The doctor advised him to stop smoking."
+  }
+ },
+ {
+  "id": "b2-10a81ed491e9",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Unweit des Hotels befindet sich ein schöner Strand.",
+  "explanation": {
+   "es": "befindet con e.",
+   "de": "befindet mit e.",
+   "en": "befindet with e."
+  },
+  "translation": {
+   "es": "Cerca del hotel hay una bonita playa.",
+   "en": "Not far from the hotel there's a beautiful beach."
+  }
+ },
+ {
+  "id": "b2-6ea64fa65a11",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Das Projekt konnte rechtzeitig abgeschlossen werden.",
+  "explanation": {
+   "es": "rechtzeitig con tz.",
+   "de": "rechtzeitig mit tz.",
+   "en": "rechtzeitig with tz."
+  },
+  "translation": {
+   "es": "El proyecto pudo terminarse a tiempo.",
+   "en": "The project could be completed on time."
+  }
+ },
+ {
+  "id": "b2-86bac84dd24f",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Ich frage mich, ob sich die Mühe gelohnt hat.",
+  "explanation": {
+   "es": "Mühe con ü y h.",
+   "de": "Mühe mit ü und h.",
+   "en": "Mühe with ü and h."
+  },
+  "translation": {
+   "es": "Me pregunto si valió la pena el esfuerzo.",
+   "en": "I wonder whether the effort was worth it."
+  }
+ },
+ {
+  "id": "b2-318e5b2e27f1",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Er ist nicht nur intelligent, sondern auch sehr hilfsbereit.",
+  "explanation": {
+   "es": "intelligent con ll.",
+   "de": "intelligent mit ll.",
+   "en": "intelligent with ll."
+  },
+  "translation": {
+   "es": "No solo es inteligente, sino también muy servicial.",
+   "en": "He's not only intelligent but also very helpful."
+  }
+ },
+ {
+  "id": "b2-d30d71985b67",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Bevölkerung der Stadt wächst ständig.",
+  "explanation": {
+   "es": "Bevölkerung con ö.",
+   "de": "Bevölkerung mit ö.",
+   "en": "Bevölkerung with ö."
+  },
+  "translation": {
+   "es": "La población de la ciudad crece constantemente.",
+   "en": "The city's population is constantly growing."
+  }
+ },
+ {
+  "id": "b2-92ad664ef499",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Wie schwierig es auch ist, wir geben nicht auf.",
+  "explanation": {
+   "es": "wie … auch.",
+   "de": "wie … auch.",
+   "en": "however …"
+  },
+  "translation": {
+   "es": "Por difícil que sea, no nos rendimos.",
+   "en": "However difficult it is, we won't give up."
+  }
+ },
+ {
+  "id": "b2-496573a221c3",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Das Medikament darf nur nach Rücksprache mit dem Arzt eingenommen werden.",
+  "explanation": {
+   "es": "Rücksprache con ü y ck.",
+   "de": "Rücksprache mit ü und ck.",
+   "en": "Rücksprache with ü and ck."
+  },
+  "translation": {
+   "es": "El medicamento solo se toma tras consultar al médico.",
+   "en": "The medication may only be taken after consulting the doctor."
+  }
+ },
+ {
+  "id": "b2-2b4ea347a5c6",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Er hat das Angebot abgelehnt, was mich überrascht hat.",
+  "explanation": {
+   "es": "abgelehnt con h.",
+   "de": "abgelehnt mit h.",
+   "en": "abgelehnt with h."
+  },
+  "translation": {
+   "es": "Rechazó la oferta, lo que me sorprendió.",
+   "en": "He turned down the offer, which surprised me."
+  }
+ },
+ {
+  "id": "b2-2d2ec1ff61bb",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "In den letzten Jahren hat sich vieles verändert.",
+  "explanation": {
+   "es": "vieles con minúscula.",
+   "de": "vieles klein.",
+   "en": "vieles lower case."
+  },
+  "translation": {
+   "es": "En los últimos años muchas cosas han cambiado.",
+   "en": "A lot has changed in recent years."
+  }
+ },
+ {
+  "id": "b2-ae3a8a4b3fcc",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Bewerbungsfrist endet am dreißigsten Juni.",
+  "explanation": {
+   "es": "dreißigsten con ß.",
+   "de": "dreißigsten mit ß.",
+   "en": "dreißigsten with ß."
+  },
+  "translation": {
+   "es": "El plazo de solicitud termina el treinta de junio.",
+   "en": "The application deadline ends on the thirtieth of June."
+  }
+ },
+ {
+  "id": "b2-51556c2a3232",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Sie hat mir einen wertvollen Rat gegeben.",
+  "explanation": {
+   "es": "wertvollen con v.",
+   "de": "wertvollen mit v.",
+   "en": "wertvollen with v."
+  },
+  "translation": {
+   "es": "Me dio un consejo valioso.",
+   "en": "She gave me valuable advice."
+  }
+ },
+ {
+  "id": "b2-6803e6492b05",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Der Unfall hätte leicht vermieden werden können.",
+  "explanation": {
+   "es": "vermieden con ie.",
+   "de": "vermieden mit ie.",
+   "en": "vermieden with ie."
+  },
+  "translation": {
+   "es": "El accidente se habría podido evitar fácilmente.",
+   "en": "The accident could easily have been avoided."
+  }
+ },
+ {
+  "id": "b2-32829656008f",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Er fühlt sich in seiner neuen Umgebung sehr wohl.",
+  "explanation": {
+   "es": "Umgebung con mayúscula.",
+   "de": "Umgebung groß.",
+   "en": "Umgebung capitalised."
+  },
+  "translation": {
+   "es": "Se siente muy a gusto en su nuevo entorno.",
+   "en": "He feels very comfortable in his new surroundings."
+  }
+ },
+ {
+  "id": "b2-f52211bb7187",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die meisten Teilnehmer waren mit dem Kurs zufrieden.",
+  "explanation": {
+   "es": "meisten con minúscula.",
+   "de": "die meisten klein.",
+   "en": "die meisten lower case."
+  },
+  "translation": {
+   "es": "La mayoría de los participantes estaba satisfecha con el curso.",
+   "en": "Most participants were satisfied with the course."
+  }
+ },
+ {
+  "id": "b2-8c46478ac501",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Er beherrscht drei Fremdsprachen fließend.",
+  "explanation": {
+   "es": "fließend con ß.",
+   "de": "fließend mit ß.",
+   "en": "fließend with ß."
+  },
+  "translation": {
+   "es": "Domina tres idiomas extranjeros con fluidez.",
+   "en": "He speaks three foreign languages fluently."
+  }
+ },
+ {
+  "id": "b2-4cffcc9f4ed6",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Ich habe mich über die schnelle Antwort sehr gefreut.",
+  "explanation": {
+   "es": "schnelle con ll.",
+   "de": "schnelle mit ll.",
+   "en": "schnelle with ll."
+  },
+  "translation": {
+   "es": "Me alegró mucho la rápida respuesta.",
+   "en": "I was very pleased about the quick reply."
+  }
+ },
+ {
+  "id": "b2-70008c713b5b",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Bürger wurden über die Pläne nicht informiert.",
+  "explanation": {
+   "es": "Bürger con ü.",
+   "de": "Bürger mit ü.",
+   "en": "Bürger with ü."
+  },
+  "translation": {
+   "es": "No se informó a los ciudadanos sobre los planes.",
+   "en": "The citizens weren't informed about the plans."
+  }
+ },
+ {
+  "id": "b2-5c0fb97f0e83",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Er ist auf die Hilfe seiner Familie angewiesen.",
+  "explanation": {
+   "es": "angewiesen con ie.",
+   "de": "angewiesen mit ie.",
+   "en": "angewiesen with ie."
+  },
+  "translation": {
+   "es": "Depende de la ayuda de su familia.",
+   "en": "He depends on his family's help."
+  }
+ },
+ {
+  "id": "b2-430b9fd63422",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Bei schlechtem Wetter fällt das Konzert aus.",
+  "explanation": {
+   "es": "schlechtem: dativo sin artículo.",
+   "de": "schlechtem: Dativ.",
+   "en": "schlechtem: dative."
+  },
+  "translation": {
+   "es": "Con mal tiempo se cancela el concierto.",
+   "en": "In bad weather the concert is cancelled."
+  }
+ },
+ {
+  "id": "b2-89a381b2f999",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Es ist fraglich, ob das Projekt finanziert wird.",
+  "explanation": {
+   "es": "finanziert con z.",
+   "de": "finanziert mit z.",
+   "en": "finanziert with z."
+  },
+  "translation": {
+   "es": "Es dudoso que el proyecto se financie.",
+   "en": "It's questionable whether the project will be funded."
+  }
+ },
+ {
+  "id": "b2-19ecf0af0cac",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Er hätte sich die Mühe sparen können.",
+  "explanation": {
+   "es": "sparen können: doble infinitivo.",
+   "de": "Doppelter Infinitiv.",
+   "en": "Double infinitive."
+  },
+  "translation": {
+   "es": "Se habría podido ahorrar el esfuerzo.",
+   "en": "He could have saved himself the trouble."
+  }
+ },
+ {
+  "id": "b2-9c74350482a3",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Stelle wurde bereits besetzt.",
+  "explanation": {
+   "es": "bereits con ei.",
+   "de": "bereits mit ei.",
+   "en": "bereits with ei."
+  },
+  "translation": {
+   "es": "El puesto ya fue ocupado.",
+   "en": "The position has already been filled."
+  }
+ },
+ {
+  "id": "b2-7f8fe9e9ec30",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Das Ergebnis entspricht nicht unseren Erwartungen.",
+  "explanation": {
+   "es": "entspricht con pr.",
+   "de": "entspricht.",
+   "en": "entspricht."
+  },
+  "translation": {
+   "es": "El resultado no corresponde a nuestras expectativas.",
+   "en": "The result doesn't meet our expectations."
+  }
+ },
+ {
+  "id": "b2-743649d79c85",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Sie kümmert sich um die Organisation des Festes.",
+  "explanation": {
+   "es": "Festes: genitivo.",
+   "de": "Festes: Genitiv.",
+   "en": "Festes: genitive."
+  },
+  "translation": {
+   "es": "Se encarga de organizar la fiesta.",
+   "en": "She takes care of organising the party."
+  }
+ },
+ {
+  "id": "b2-0bee67737c05",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Wir haben vergeblich auf eine Antwort gewartet.",
+  "explanation": {
+   "es": "vergeblich con v.",
+   "de": "vergeblich mit v.",
+   "en": "vergeblich with v."
+  },
+  "translation": {
+   "es": "Esperamos en vano una respuesta.",
+   "en": "We waited in vain for an answer."
+  }
+ },
+ {
+  "id": "b2-15039ff9b525",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Eine gute Vorbereitung ist die Voraussetzung für den Erfolg.",
+  "explanation": {
+   "es": "Voraussetzung con ss.",
+   "de": "Voraussetzung mit ss.",
+   "en": "Voraussetzung with ss."
+  },
+  "translation": {
+   "es": "Una buena preparación es requisito para el éxito.",
+   "en": "Good preparation is the prerequisite for success."
+  }
+ },
+ {
+  "id": "b2-9031c2ef635d",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Der Bericht muss noch einmal überarbeitet werden.",
+  "explanation": {
+   "es": "überarbeitet con ü.",
+   "de": "überarbeitet mit ü.",
+   "en": "überarbeitet with ü."
+  },
+  "translation": {
+   "es": "El informe debe revisarse otra vez.",
+   "en": "The report needs to be revised once more."
+  }
+ },
+ {
+  "id": "b2-80ce5307f6a5",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Sie verbringt ihre Freizeit am liebsten in der Natur.",
+  "explanation": {
+   "es": "Freizeit con ei.",
+   "de": "Freizeit mit ei.",
+   "en": "Freizeit with ei."
+  },
+  "translation": {
+   "es": "Le gusta más pasar su tiempo libre en la naturaleza.",
+   "en": "She likes spending her free time in nature best."
+  }
+ },
+ {
+  "id": "b2-482fd606d48e",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Wegen des Nebels wurden mehrere Flüge gestrichen.",
+  "explanation": {
+   "es": "Nebels: genitivo.",
+   "de": "Nebels: Genitiv.",
+   "en": "Nebels: genitive."
+  },
+  "translation": {
+   "es": "Por la niebla se cancelaron varios vuelos.",
+   "en": "Several flights were cancelled because of the fog."
+  }
+ },
+ {
+  "id": "b2-e7a6d7e5c969",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Das Kind wurde von einem Hund gebissen.",
+  "explanation": {
+   "es": "gebissen con ss.",
+   "de": "gebissen mit ss.",
+   "en": "gebissen with ss."
+  },
+  "translation": {
+   "es": "Al niño lo mordió un perro.",
+   "en": "The child was bitten by a dog."
+  }
+ },
+ {
+  "id": "b2-5bc1d69af194",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Ich bin davon überzeugt, dass wir es schaffen.",
+  "explanation": {
+   "es": "überzeugt con ü.",
+   "de": "überzeugt mit ü.",
+   "en": "überzeugt with ü."
+  },
+  "translation": {
+   "es": "Estoy convencido de que lo lograremos.",
+   "en": "I'm convinced that we'll manage it."
+  }
+ },
+ {
+  "id": "b2-c9119a079094",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Der Umzug hat länger gedauert als geplant.",
+  "explanation": {
+   "es": "Umzug con z.",
+   "de": "Umzug mit z.",
+   "en": "Umzug with z."
+  },
+  "translation": {
+   "es": "La mudanza duró más de lo planeado.",
+   "en": "The move took longer than planned."
+  }
+ },
+ {
+  "id": "b2-7a8ffe0ae875",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Vorlesung wurde wegen Krankheit abgesagt.",
+  "explanation": {
+   "es": "Vorlesung con V.",
+   "de": "Vorlesung mit V.",
+   "en": "Vorlesung with V."
+  },
+  "translation": {
+   "es": "La clase se canceló por enfermedad.",
+   "en": "The lecture was cancelled due to illness."
+  }
+ },
+ {
+  "id": "b2-58d87afd022e",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Er hat sich bei der Bewerbung große Mühe gegeben.",
+  "explanation": {
+   "es": "Mühe geben.",
+   "de": "Mühe geben.",
+   "en": "Mühe geben."
+  },
+  "translation": {
+   "es": "Se esforzó mucho en la solicitud.",
+   "en": "He made a great effort with the application."
+  }
+ },
+ {
+  "id": "b2-444bf1805dd2",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Zahl der Arbeitslosen ist leicht gesunken.",
+  "explanation": {
+   "es": "Arbeitslosen sustantivado.",
+   "de": "die Arbeitslosen groß.",
+   "en": "die Arbeitslosen capitalised."
+  },
+  "translation": {
+   "es": "El número de desempleados bajó ligeramente.",
+   "en": "The number of unemployed has fallen slightly."
+  }
+ },
+ {
+  "id": "b2-c75513d8d936",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Sie hat die Wohnung sofort nach der Besichtigung gemietet.",
+  "explanation": {
+   "es": "Besichtigung con mayúscula.",
+   "de": "Besichtigung groß.",
+   "en": "Besichtigung capitalised."
+  },
+  "translation": {
+   "es": "Rentó el departamento justo después de verlo.",
+   "en": "She rented the flat right after the viewing."
+  }
+ },
+ {
+  "id": "b2-c13243c17b27",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Er tut so, als ob er die Regeln nicht kennen würde.",
+  "explanation": {
+   "es": "als ob + würde.",
+   "de": "als ob + würde.",
+   "en": "als ob + würde."
+  },
+  "translation": {
+   "es": "Hace como si no conociera las reglas.",
+   "en": "He acts as if he didn't know the rules."
+  }
+ },
+ {
+  "id": "b2-fc4a5853cc7f",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Das Museum ist wegen Bauarbeiten vorübergehend geschlossen.",
+  "explanation": {
+   "es": "vorübergehend con ü.",
+   "de": "vorübergehend mit ü.",
+   "en": "vorübergehend with ü."
+  },
+  "translation": {
+   "es": "El museo está cerrado temporalmente por obras.",
+   "en": "The museum is temporarily closed for building work."
+  }
+ },
+ {
+  "id": "b2-aff3b873f874",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Man sollte sich rechtzeitig um ein Visum kümmern.",
+  "explanation": {
+   "es": "Visum con V.",
+   "de": "Visum mit V.",
+   "en": "Visum with V."
+  },
+  "translation": {
+   "es": "Uno debería encargarse a tiempo de la visa.",
+   "en": "One should take care of a visa in good time."
+  }
+ },
+ {
+  "id": "b2-e499676cb68c",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Mitarbeiter wurden über die Änderungen informiert.",
+  "explanation": {
+   "es": "Änderungen con Ä.",
+   "de": "Änderungen mit Ä.",
+   "en": "Änderungen with Ä."
+  },
+  "translation": {
+   "es": "Se informó a los empleados sobre los cambios.",
+   "en": "The staff were informed about the changes."
+  }
+ },
+ {
+  "id": "b2-a2868eaddc48",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Er wird den Termin wohl vergessen haben.",
+  "explanation": {
+   "es": "wird … haben: suposición.",
+   "de": "Vermutung.",
+   "en": "Assumption."
+  },
+  "translation": {
+   "es": "Seguramente olvidó la cita.",
+   "en": "He'll probably have forgotten the appointment."
+  }
+ },
+ {
+  "id": "b2-ef385b61f8cb",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Diese Methode hat sich in der Praxis bewährt.",
+  "explanation": {
+   "es": "bewährt con ä y h.",
+   "de": "bewährt mit ä und h.",
+   "en": "bewährt with ä and h."
+  },
+  "translation": {
+   "es": "Este método ha dado buenos resultados en la práctica.",
+   "en": "This method has proven itself in practice."
+  }
+ },
+ {
+  "id": "b2-acaaa3045816",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Nachfrage nach Elektroautos nimmt stetig zu.",
+  "explanation": {
+   "es": "Elektroautos: una palabra.",
+   "de": "Elektroautos.",
+   "en": "Elektroautos."
+  },
+  "translation": {
+   "es": "La demanda de coches eléctricos crece constantemente.",
+   "en": "Demand for electric cars is steadily increasing."
+  }
+ },
+ {
+  "id": "b2-c39264250440",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Sie hat den Kurs abgebrochen, weil er ihr zu leicht war.",
+  "explanation": {
+   "es": "abgebrochen con ch.",
+   "de": "abgebrochen mit ch.",
+   "en": "abgebrochen with ch."
+  },
+  "translation": {
+   "es": "Dejó el curso porque le parecía demasiado fácil.",
+   "en": "She dropped the course because it was too easy for her."
+  }
+ },
+ {
+  "id": "b2-353f882f27de",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Wir sollten die Gelegenheit nutzen, solange sie besteht.",
+  "explanation": {
+   "es": "Gelegenheit con mayúscula.",
+   "de": "Gelegenheit groß.",
+   "en": "Gelegenheit capitalised."
+  },
+  "translation": {
+   "es": "Deberíamos aprovechar la oportunidad mientras exista.",
+   "en": "We should take the opportunity while it exists."
+  }
+ },
+ {
+  "id": "b2-e498be1bb0e0",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Der Schaden wurde von der Versicherung übernommen.",
+  "explanation": {
+   "es": "Versicherung con V.",
+   "de": "Versicherung mit V.",
+   "en": "Versicherung with V."
+  },
+  "translation": {
+   "es": "El seguro cubrió el daño.",
+   "en": "The damage was covered by the insurance."
+  }
+ },
+ {
+  "id": "b2-221aa95ccf8e",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Ich habe keine Ahnung, worüber er sich so ärgert.",
+  "explanation": {
+   "es": "worüber: una palabra.",
+   "de": "worüber: ein Wort.",
+   "en": "worüber: one word."
+  },
+  "translation": {
+   "es": "No sé qué le molesta tanto.",
+   "en": "I have no idea what he's so annoyed about."
+  }
+ },
+ {
+  "id": "b2-b805419d4b35",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Das Problem lässt sich leicht lösen.",
+  "explanation": {
+   "es": "lässt con ä y ss.",
+   "de": "lässt mit ä.",
+   "en": "lässt with ä."
+  },
+  "translation": {
+   "es": "El problema se resuelve fácilmente.",
+   "en": "The problem can be solved easily."
+  }
+ },
+ {
+  "id": "b2-bd12d20c417d",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Ohne Fleiß kein Preis.",
+  "explanation": {
+   "es": "Refrán; Fleiß con ß.",
+   "de": "Sprichwort; Fleiß mit ß.",
+   "en": "Proverb; Fleiß with ß."
+  },
+  "translation": {
+   "es": "Sin esfuerzo no hay recompensa.",
+   "en": "No pain, no gain."
+  }
+ },
+ {
+  "id": "b2-eeb609175448",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Der Verkehr in der Innenstadt soll reduziert werden.",
+  "explanation": {
+   "es": "Innenstadt: una palabra.",
+   "de": "Innenstadt.",
+   "en": "Innenstadt."
+  },
+  "translation": {
+   "es": "Se quiere reducir el tráfico en el centro.",
+   "en": "Traffic in the city centre is to be reduced."
+  }
+ },
+ {
+  "id": "b2-e50b9fba2204",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Sie ist eine der erfolgreichsten Sportlerinnen des Landes.",
+  "explanation": {
+   "es": "erfolgreichsten: superlativo.",
+   "de": "Superlativ.",
+   "en": "Superlative."
+  },
+  "translation": {
+   "es": "Es una de las deportistas más exitosas del país.",
+   "en": "She's one of the country's most successful athletes."
+  }
+ },
+ {
+  "id": "b2-2b255714df07",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Er hat sich geweigert, die Rechnung zu bezahlen.",
+  "explanation": {
+   "es": "geweigert con ei.",
+   "de": "geweigert mit ei.",
+   "en": "geweigert with ei."
+  },
+  "translation": {
+   "es": "Se negó a pagar la factura.",
+   "en": "He refused to pay the bill."
+  }
+ },
+ {
+  "id": "b2-35ec8d4bce0b",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Bitte bestätigen Sie den Termin per E-Mail.",
+  "explanation": {
+   "es": "E-Mail con guion.",
+   "de": "E-Mail mit Bindestrich.",
+   "en": "E-Mail with hyphen."
+  },
+  "translation": {
+   "es": "Por favor confirme la cita por correo.",
+   "en": "Please confirm the appointment by email."
+  }
+ },
+ {
+  "id": "b2-376e6b8cbf42",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Das Thema wurde in der Sitzung ausführlich besprochen.",
+  "explanation": {
+   "es": "ausführlich con ü.",
+   "de": "ausführlich mit ü.",
+   "en": "ausführlich with ü."
+  },
+  "translation": {
+   "es": "El tema se trató a fondo en la reunión.",
+   "en": "The topic was discussed in detail in the meeting."
+  }
+ },
+ {
+  "id": "b2-65b519e218e7",
+  "level": "B2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Er ist nicht der Typ, der schnell aufgibt.",
+  "explanation": {
+   "es": "Typ con y.",
+   "de": "Typ mit y.",
+   "en": "Typ with y."
+  },
+  "translation": {
+   "es": "No es de los que se rinden rápido.",
+   "en": "He's not the type to give up quickly."
+  }
+ },
+ {
+  "id": "b2-5c97ab87fbc9",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Konjunktiv II Vergangenheit",
+  "sentence": "Wenn ich das gewusst habe, wäre ich gekommen.",
+  "answer": "habe",
+  "explanation": {
+   "es": "Irreal pasado: hätte.",
+   "de": "Irreale Vergangenheit: hätte.",
+   "en": "Past unreal: hätte."
+  },
+  "translation": {
+   "es": "Si lo hubiera sabido, habría venido.",
+   "en": "If I had known, I would have come."
+  },
+  "hint": "hätte"
+ },
+ {
+  "id": "b2-e8ebac00a1c2",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Konjunktiv II Vergangenheit",
+  "sentence": "Wenn wir früher losgefahren hätten, wären wir pünktlich gewesen.",
+  "answer": "hätten",
+  "explanation": {
+   "es": "losfahren con sein: wären.",
+   "de": "losfahren mit sein: wären.",
+   "en": "losfahren takes sein: wären."
+  },
+  "translation": {
+   "es": "Si hubiéramos salido antes, habríamos llegado a tiempo.",
+   "en": "If we had left earlier, we would have been on time."
+  },
+  "hint": "wären"
+ },
+ {
+  "id": "b2-1a1b9e629031",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Konjunktiv II Vergangenheit",
+  "sentence": "Du hättest mich anrufen gesollt.",
+  "answer": "gesollt",
+  "explanation": {
+   "es": "Doble infinitivo: anrufen sollen.",
+   "de": "Doppelter Infinitiv: sollen.",
+   "en": "Double infinitive: sollen."
+  },
+  "translation": {
+   "es": "Deberías haberme llamado.",
+   "en": "You should have called me."
+  },
+  "hint": "sollen"
+ },
+ {
+  "id": "b2-c91e25daae3f",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Konjunktiv II Vergangenheit",
+  "sentence": "Ohne dich würde ich das nicht geschafft.",
+  "answer": "würde",
+  "explanation": {
+   "es": "Irreal pasado: hätte … geschafft.",
+   "de": "Irreal: hätte … geschafft.",
+   "en": "Unreal past: hätte … geschafft."
+  },
+  "translation": {
+   "es": "Sin ti no lo habría logrado.",
+   "en": "Without you I wouldn't have managed it."
+  },
+  "hint": "hätte"
+ },
+ {
+  "id": "b2-89acd80345ce",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Konjunktiv II Vergangenheit",
+  "sentence": "Ich war fast hingefallen. (casi)",
+  "answer": "war",
+  "explanation": {
+   "es": "Casi: wäre fast.",
+   "de": "Beinahe: wäre fast.",
+   "en": "Almost: wäre fast."
+  },
+  "translation": {
+   "es": "Casi me caigo.",
+   "en": "I almost fell."
+  },
+  "hint": "wäre"
+ },
+ {
+  "id": "b2-558075d27912",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Passiv mit Modalverben",
+  "sentence": "Der Vertrag muss bis Freitag unterschreiben werden.",
+  "answer": "unterschreiben",
+  "explanation": {
+   "es": "Participio: unterschrieben.",
+   "de": "Partizip: unterschrieben.",
+   "en": "Participle: unterschrieben."
+  },
+  "translation": {
+   "es": "El contrato debe firmarse antes del viernes.",
+   "en": "The contract must be signed by Friday."
+  },
+  "hint": "unterschrieben"
+ },
+ {
+  "id": "b2-4106f4ccffce",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Passiv mit Modalverben",
+  "sentence": "Das Problem konnte nicht gelöst worden.",
+  "answer": "worden",
+  "explanation": {
+   "es": "Modal + participio + werden.",
+   "de": "Modalverb + Partizip + werden.",
+   "en": "Modal + participle + werden."
+  },
+  "translation": {
+   "es": "El problema no pudo resolverse.",
+   "en": "The problem couldn't be solved."
+  },
+  "hint": "werden"
+ },
+ {
+  "id": "b2-903d0a878cea",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Passiv mit Modalverben",
+  "sentence": "Hier darf nicht rauchen werden.",
+  "answer": "rauchen",
+  "explanation": {
+   "es": "Participio: geraucht.",
+   "de": "Partizip: geraucht.",
+   "en": "Participle: geraucht."
+  },
+  "translation": {
+   "es": "Aquí no se permite fumar.",
+   "en": "Smoking is not allowed here."
+  },
+  "hint": "geraucht"
+ },
+ {
+  "id": "b2-c1489a180359",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Passiv",
+  "sentence": "Das Gesetz ist letztes Jahr beschlossen geworden.",
+  "answer": "geworden",
+  "explanation": {
+   "es": "Pasivo perfecto: worden.",
+   "de": "Passiv Perfekt: worden.",
+   "en": "Passive perfect: worden."
+  },
+  "translation": {
+   "es": "La ley se aprobó el año pasado.",
+   "en": "The law was passed last year."
+  },
+  "hint": "worden"
+ },
+ {
+  "id": "b2-fbe7f5ec2cff",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Passiv",
+  "sentence": "Die Stadt wurde von ein Erdbeben zerstört.",
+  "answer": "von",
+  "explanation": {
+   "es": "Causa: durch (acusativo).",
+   "de": "Ursache: durch.",
+   "en": "Cause: durch."
+  },
+  "translation": {
+   "es": "La ciudad fue destruida por un terremoto.",
+   "en": "The city was destroyed by an earthquake."
+  },
+  "hint": "durch"
+ },
+ {
+  "id": "b2-63130913e973",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Zustandspassiv",
+  "sentence": "Das Geschäft wird sonntags geschlossen. (estado)",
+  "answer": "wird",
+  "explanation": {
+   "es": "Estado: ist geschlossen.",
+   "de": "Zustand: ist geschlossen.",
+   "en": "State: ist geschlossen."
+  },
+  "translation": {
+   "es": "La tienda está cerrada los domingos.",
+   "en": "The shop is closed on Sundays."
+  },
+  "hint": "ist"
+ },
+ {
+  "id": "b2-abedee24e055",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Zustandspassiv",
+  "sentence": "Die Fenster ist geöffnet.",
+  "answer": "ist",
+  "explanation": {
+   "es": "Plural: sind.",
+   "de": "Plural: sind.",
+   "en": "Plural: sind."
+  },
+  "translation": {
+   "es": "Las ventanas están abiertas.",
+   "en": "The windows are open."
+  },
+  "hint": "sind"
+ },
+ {
+  "id": "b2-415d5f3c75a2",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Partizip als Adjektiv",
+  "sentence": "Die steigende Preise ärgern viele.",
+  "answer": "steigende",
+  "explanation": {
+   "es": "Plural sin artículo… con die: -en.",
+   "de": "Plural mit die: -en.",
+   "en": "Plural with die: -en."
+  },
+  "translation": {
+   "es": "Los precios en aumento molestan a muchos.",
+   "en": "The rising prices annoy many."
+  },
+  "hint": "steigenden"
+ },
+ {
+  "id": "b2-f555daf3bb82",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Partizip als Adjektiv",
+  "sentence": "Das gestohlen Auto wurde gefunden.",
+  "answer": "gestohlen",
+  "explanation": {
+   "es": "Como adjetivo: gestohlene.",
+   "de": "Als Adjektiv: gestohlene.",
+   "en": "As adjective: gestohlene."
+  },
+  "translation": {
+   "es": "Encontraron el coche robado.",
+   "en": "The stolen car was found."
+  },
+  "hint": "gestohlene"
+ },
+ {
+  "id": "b2-2977eccab154",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Partizip als Adjektiv",
+  "sentence": "Er sprang aus dem gefahrenen Zug. (en marcha)",
+  "answer": "gefahrenen",
+  "explanation": {
+   "es": "Simultáneo: Partizip I.",
+   "de": "Gleichzeitig: Partizip I.",
+   "en": "Simultaneous: Partizip I."
+  },
+  "translation": {
+   "es": "Saltó del tren en marcha.",
+   "en": "He jumped from the moving train."
+  },
+  "hint": "fahrenden"
+ },
+ {
+  "id": "b2-5084f9aa0ccf",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Partizip als Adjektiv",
+  "sentence": "Wir mieten eine möblierten Wohnung.",
+  "answer": "möblierten",
+  "explanation": {
+   "es": "Acusativo fem.: -e.",
+   "de": "Akkusativ fem.: -e.",
+   "en": "Accusative fem.: -e."
+  },
+  "translation": {
+   "es": "Rentamos un departamento amueblado.",
+   "en": "We're renting a furnished flat."
+  },
+  "hint": "möblierte"
+ },
+ {
+  "id": "b2-1e38e87df048",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Zweiteilige Konnektoren",
+  "sentence": "Sie spricht sowohl Englisch und auch Französisch.",
+  "answer": "und",
+  "explanation": {
+   "es": "sowohl … als auch.",
+   "de": "sowohl … als auch.",
+   "en": "sowohl … als auch."
+  },
+  "translation": {
+   "es": "Habla tanto inglés como francés.",
+   "en": "She speaks both English and French."
+  },
+  "hint": "als"
+ },
+ {
+  "id": "b2-f606c43afb82",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Zweiteilige Konnektoren",
+  "sentence": "Das Hotel war zwar teuer, sondern sehr schön.",
+  "answer": "sondern",
+  "explanation": {
+   "es": "zwar … aber.",
+   "de": "zwar … aber.",
+   "en": "zwar … aber."
+  },
+  "translation": {
+   "es": "El hotel era caro, pero muy bonito.",
+   "en": "The hotel was expensive but very nice."
+  },
+  "hint": "aber"
+ },
+ {
+  "id": "b2-5404538d313b",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Zweiteilige Konnektoren",
+  "sentence": "Je länger ich warte, je nervöser werde ich.",
+  "answer": "je",
+  "explanation": {
+   "es": "je … desto.",
+   "de": "je … desto.",
+   "en": "je … desto."
+  },
+  "translation": {
+   "es": "Cuanto más espero, más nervioso me pongo.",
+   "en": "The longer I wait, the more nervous I get."
+  },
+  "hint": "desto"
+ },
+ {
+  "id": "b2-cc6b609081d9",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Zweiteilige Konnektoren",
+  "sentence": "Er ist nicht nur Arzt, aber auch Musiker.",
+  "answer": "aber",
+  "explanation": {
+   "es": "nicht nur … sondern auch.",
+   "de": "nicht nur … sondern auch.",
+   "en": "not only … but also."
+  },
+  "translation": {
+   "es": "No solo es médico, sino también músico.",
+   "en": "He's not only a doctor but also a musician."
+  },
+  "hint": "sondern"
+ },
+ {
+  "id": "b2-3f804a7ca4ba",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Zweiteilige Konnektoren",
+  "sentence": "Ich habe weder Zeit oder Lust.",
+  "answer": "oder",
+  "explanation": {
+   "es": "weder … noch.",
+   "de": "weder … noch.",
+   "en": "neither … nor."
+  },
+  "translation": {
+   "es": "No tengo ni tiempo ni ganas.",
+   "en": "I have neither time nor inclination."
+  },
+  "hint": "noch"
+ },
+ {
+  "id": "b2-ef2ea6c3787a",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Konsekutivsätze",
+  "sentence": "Es war so kalt, damit der See gefror.",
+  "answer": "damit",
+  "explanation": {
+   "es": "Consecuencia: so …, dass.",
+   "de": "Folge: so …, dass.",
+   "en": "Result: so …, dass."
+  },
+  "translation": {
+   "es": "Hacía tanto frío que el lago se congeló.",
+   "en": "It was so cold that the lake froze."
+  },
+  "hint": "dass"
+ },
+ {
+  "id": "b2-04ca4baca974",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Konsekutivsätze",
+  "sentence": "Er ist zu müde, für weiterzuarbeiten.",
+  "answer": "für",
+  "explanation": {
+   "es": "zu … um … zu.",
+   "de": "zu … um … zu.",
+   "en": "too … to."
+  },
+  "translation": {
+   "es": "Está demasiado cansado para seguir.",
+   "en": "He's too tired to keep working."
+  },
+  "hint": "um"
+ },
+ {
+  "id": "b2-7e902696af02",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Konzessive Sätze",
+  "sentence": "Trotz er krank war, ging er arbeiten.",
+  "answer": "Trotz",
+  "explanation": {
+   "es": "Con oración: obwohl.",
+   "de": "Mit Nebensatz: obwohl.",
+   "en": "With a clause: obwohl."
+  },
+  "translation": {
+   "es": "Aunque estaba enfermo, fue a trabajar.",
+   "en": "Although he was ill, he went to work."
+  },
+  "hint": "Obwohl"
+ },
+ {
+  "id": "b2-2ad3370ec628",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Konzessive Sätze",
+  "sentence": "Obwohl seiner Krankheit ging er arbeiten.",
+  "answer": "Obwohl",
+  "explanation": {
+   "es": "Con sustantivo: trotz.",
+   "de": "Mit Nomen: trotz.",
+   "en": "With a noun: trotz."
+  },
+  "translation": {
+   "es": "A pesar de su enfermedad fue a trabajar.",
+   "en": "Despite his illness he went to work."
+  },
+  "hint": "Trotz"
+ },
+ {
+  "id": "b2-606777c5c542",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Konzessive Sätze",
+  "sentence": "Er war krank, trotzdem er ging zur Arbeit.",
+  "answer": "er",
+  "explanation": {
+   "es": "Tras trotzdem: verbo primero.",
+   "de": "Nach trotzdem: Verb zuerst.",
+   "en": "After trotzdem: verb first."
+  },
+  "translation": {
+   "es": "Estaba enfermo; aun así fue a trabajar.",
+   "en": "He was ill; nevertheless he went to work."
+  },
+  "hint": "ging er"
+ },
+ {
+  "id": "b2-5920d5171bbc",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Futur II",
+  "sentence": "Bis morgen werde ich die Arbeit beenden haben.",
+  "answer": "beenden",
+  "explanation": {
+   "es": "Futur II: participio + haben.",
+   "de": "Futur II: Partizip + haben.",
+   "en": "Future perfect: participle + haben."
+  },
+  "translation": {
+   "es": "Para mañana habré terminado el trabajo.",
+   "en": "By tomorrow I'll have finished the work."
+  },
+  "hint": "beendet"
+ },
+ {
+  "id": "b2-aed5e5f6007d",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Futur II",
+  "sentence": "Sie wird schon nach Hause gegangen haben.",
+  "answer": "haben",
+  "explanation": {
+   "es": "gehen con sein.",
+   "de": "gehen mit sein.",
+   "en": "gehen takes sein."
+  },
+  "translation": {
+   "es": "Ya se habrá ido a casa.",
+   "en": "She'll have gone home already."
+  },
+  "hint": "sein"
+ },
+ {
+  "id": "b2-a16391c7edaf",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Modalverben Perfekt",
+  "sentence": "Ich habe gestern lange arbeiten gemusst.",
+  "answer": "gemusst",
+  "explanation": {
+   "es": "Doble infinitivo: müssen.",
+   "de": "Doppelter Infinitiv: müssen.",
+   "en": "Double infinitive: müssen."
+  },
+  "translation": {
+   "es": "Ayer tuve que trabajar mucho.",
+   "en": "I had to work late yesterday."
+  },
+  "hint": "müssen"
+ },
+ {
+  "id": "b2-356ec47f2390",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Modalverben Perfekt",
+  "sentence": "Er ist nicht kommen können.",
+  "answer": "ist",
+  "explanation": {
+   "es": "Modal en perfecto: haben.",
+   "de": "Modalverb Perfekt: haben.",
+   "en": "Modal perfect: haben."
+  },
+  "translation": {
+   "es": "No pudo venir.",
+   "en": "He wasn't able to come."
+  },
+  "hint": "hat"
+ },
+ {
+  "id": "b2-272260837d4c",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Genitiv-Präpositionen",
+  "sentence": "Außerhalb die Stadt gibt es einen See.",
+  "answer": "die",
+  "explanation": {
+   "es": "außerhalb + genitivo: der.",
+   "de": "außerhalb + Genitiv: der.",
+   "en": "außerhalb + genitive: der."
+  },
+  "translation": {
+   "es": "Fuera de la ciudad hay un lago.",
+   "en": "There's a lake outside the city."
+  },
+  "hint": "der"
+ },
+ {
+  "id": "b2-3d1e203713b7",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Genitiv-Präpositionen",
+  "sentence": "Innerhalb eine Woche kommt die Antwort.",
+  "answer": "eine",
+  "explanation": {
+   "es": "innerhalb + genitivo: einer.",
+   "de": "innerhalb + Genitiv: einer.",
+   "en": "innerhalb + genitive: einer."
+  },
+  "translation": {
+   "es": "La respuesta llega en una semana.",
+   "en": "The answer comes within a week."
+  },
+  "hint": "einer"
+ },
+ {
+  "id": "b2-4ff600484315",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Genitiv-Präpositionen",
+  "sentence": "Statt sein Bruder kam er.",
+  "answer": "sein",
+  "explanation": {
+   "es": "statt + genitivo: seines Bruders.",
+   "de": "statt + Genitiv: seines Bruders.",
+   "en": "statt + genitive: seines Bruders."
+  },
+  "translation": {
+   "es": "En vez de su hermano vino él.",
+   "en": "He came instead of his brother."
+  },
+  "hint": "seines"
+ },
+ {
+  "id": "b2-938d8e3308fe",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "Wir müssen eine Entscheidung machen.",
+  "answer": "machen",
+  "explanation": {
+   "es": "eine Entscheidung treffen.",
+   "de": "eine Entscheidung treffen.",
+   "en": "make a decision: treffen."
+  },
+  "translation": {
+   "es": "Tenemos que tomar una decisión.",
+   "en": "We have to make a decision."
+  },
+  "hint": "treffen"
+ },
+ {
+  "id": "b2-ee03af0c6a07",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "Darf ich eine Frage machen?",
+  "answer": "machen",
+  "explanation": {
+   "es": "eine Frage stellen.",
+   "de": "eine Frage stellen.",
+   "en": "ask a question: stellen."
+  },
+  "translation": {
+   "es": "¿Puedo hacer una pregunta?",
+   "en": "May I ask a question?"
+  },
+  "hint": "stellen"
+ },
+ {
+  "id": "b2-f2c7507afe88",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "Er hat großen Wert auf Pünktlichkeit gemacht.",
+  "answer": "gemacht",
+  "explanation": {
+   "es": "Wert legen auf.",
+   "de": "Wert legen auf.",
+   "en": "Wert legen auf."
+  },
+  "translation": {
+   "es": "Dio mucha importancia a la puntualidad.",
+   "en": "He placed great value on punctuality."
+  },
+  "hint": "gelegt"
+ },
+ {
+  "id": "b2-181aff958d7c",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "Bitte machen Sie Platz. (sentarse)",
+  "answer": "machen",
+  "explanation": {
+   "es": "Platz nehmen.",
+   "de": "Platz nehmen.",
+   "en": "take a seat: Platz nehmen."
+  },
+  "translation": {
+   "es": "Tome asiento.",
+   "en": "Please take a seat."
+  },
+  "hint": "nehmen"
+ },
+ {
+  "id": "b2-80de0f8ca5d2",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "Sie hat mir einen Rat gesagt.",
+  "answer": "gesagt",
+  "explanation": {
+   "es": "einen Rat geben.",
+   "de": "einen Rat geben.",
+   "en": "give advice: geben."
+  },
+  "translation": {
+   "es": "Me dio un consejo.",
+   "en": "She gave me advice."
+  },
+  "hint": "gegeben"
+ },
+ {
+  "id": "b2-f288920c941b",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Relativsätze",
+  "sentence": "Alles, das er sagt, stimmt.",
+  "answer": "das",
+  "explanation": {
+   "es": "Tras alles: was.",
+   "de": "Nach alles: was.",
+   "en": "After alles: was."
+  },
+  "translation": {
+   "es": "Todo lo que dice es cierto.",
+   "en": "Everything he says is true."
+  },
+  "hint": "was"
+ },
+ {
+  "id": "b2-a5aa1bc85a67",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Relativsätze",
+  "sentence": "Er hat die Stelle bekommen, das mich freut.",
+  "answer": "das",
+  "explanation": {
+   "es": "Referencia a la frase: was.",
+   "de": "Satzbezug: was.",
+   "en": "Clause reference: was."
+  },
+  "translation": {
+   "es": "Consiguió el puesto, lo que me alegra.",
+   "en": "He got the job, which pleases me."
+  },
+  "hint": "was"
+ },
+ {
+  "id": "b2-5ec69b255ea9",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Relativsätze",
+  "sentence": "Der viel arbeitet, braucht Pausen.",
+  "answer": "Der",
+  "explanation": {
+   "es": "Persona general: wer.",
+   "de": "Allgemein: wer.",
+   "en": "Whoever: wer."
+  },
+  "translation": {
+   "es": "Quien trabaja mucho necesita pausas.",
+   "en": "Whoever works a lot needs breaks."
+  },
+  "hint": "Wer"
+ },
+ {
+  "id": "b2-19cc884fc230",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Relativsätze",
+  "sentence": "Das ist etwas, das ich nicht verstehe.",
+  "answer": "das",
+  "explanation": {
+   "es": "Tras etwas: was.",
+   "de": "Nach etwas: was.",
+   "en": "After etwas: was."
+  },
+  "translation": {
+   "es": "Es algo que no entiendo.",
+   "en": "That's something I don't understand."
+  },
+  "hint": "was"
+ },
+ {
+  "id": "b2-35acaf0537b3",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Relativsätze",
+  "sentence": "Die Kollegen, dessen Hilfe ich brauchte, waren weg.",
+  "answer": "dessen",
+  "explanation": {
+   "es": "Plural: deren.",
+   "de": "Plural: deren.",
+   "en": "Plural: deren."
+  },
+  "translation": {
+   "es": "Los colegas cuya ayuda necesitaba se habían ido.",
+   "en": "The colleagues whose help I needed were gone."
+  },
+  "hint": "deren"
+ },
+ {
+  "id": "b2-ada1b21efeaf",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Relativsätze",
+  "sentence": "Die Stadt, wohin ich aufgewachsen bin, ist klein.",
+  "answer": "wohin",
+  "explanation": {
+   "es": "Lugar fijo: wo.",
+   "de": "Ort: wo.",
+   "en": "Place: wo."
+  },
+  "translation": {
+   "es": "La ciudad donde crecí es pequeña.",
+   "en": "The town where I grew up is small."
+  },
+  "hint": "wo"
+ },
+ {
+  "id": "b2-57d052bdc7e9",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Nominalisierung",
+  "sentence": "Wegen des starken Regen blieben wir zu Hause.",
+  "answer": "Regen",
+  "explanation": {
+   "es": "Genitivo: des Regens.",
+   "de": "Genitiv: des Regens.",
+   "en": "Genitive: des Regens."
+  },
+  "translation": {
+   "es": "Por la fuerte lluvia nos quedamos en casa.",
+   "en": "Because of the heavy rain we stayed home."
+  },
+  "hint": "Regens"
+ },
+ {
+  "id": "b2-ec2b3b97195a",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Nominalisierung",
+  "sentence": "Nach seiner Ankommen gingen wir essen.",
+  "answer": "Ankommen",
+  "explanation": {
+   "es": "ankommen → die Ankunft.",
+   "de": "ankommen → die Ankunft.",
+   "en": "ankommen → die Ankunft."
+  },
+  "translation": {
+   "es": "Después de su llegada fuimos a comer.",
+   "en": "After his arrival we went to eat."
+  },
+  "hint": "Ankunft"
+ },
+ {
+  "id": "b2-0d0493b261b1",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Nominalisierung",
+  "sentence": "Bei der Benutzen des Geräts Handschuhe tragen.",
+  "answer": "Benutzen",
+  "explanation": {
+   "es": "benutzen → die Benutzung.",
+   "de": "benutzen → die Benutzung.",
+   "en": "benutzen → die Benutzung."
+  },
+  "translation": {
+   "es": "Al usar el aparato, use guantes.",
+   "en": "Wear gloves when using the device."
+  },
+  "hint": "Benutzung"
+ },
+ {
+  "id": "b2-502910c8f97a",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Indirekte Rede",
+  "sentence": "Er sagt, er hat keine Zeit. (discurso indirecto formal)",
+  "answer": "hat",
+  "explanation": {
+   "es": "Konjunktiv I: habe.",
+   "de": "Konjunktiv I: habe.",
+   "en": "Konjunktiv I: habe."
+  },
+  "translation": {
+   "es": "Dice que no tiene tiempo.",
+   "en": "He says he has no time."
+  },
+  "hint": "habe"
+ },
+ {
+  "id": "b2-e94a88914de3",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Indirekte Rede",
+  "sentence": "Sie meint, das ist ein guter Plan. (formal)",
+  "answer": "ist",
+  "explanation": {
+   "es": "Konjunktiv I: sei.",
+   "de": "Konjunktiv I: sei.",
+   "en": "Konjunktiv I: sei."
+  },
+  "translation": {
+   "es": "Opina que es un buen plan.",
+   "en": "She thinks it's a good plan."
+  },
+  "hint": "sei"
+ },
+ {
+  "id": "b2-09b559dc91ee",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Verben mit Präpositionen",
+  "sentence": "Wir haben uns über einen Kompromiss geeinigt.",
+  "answer": "über",
+  "explanation": {
+   "es": "sich einigen auf.",
+   "de": "sich einigen auf.",
+   "en": "agree on: auf."
+  },
+  "translation": {
+   "es": "Llegamos a un acuerdo.",
+   "en": "We agreed on a compromise."
+  },
+  "hint": "auf"
+ },
+ {
+  "id": "b2-638d4f1605ea",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Verben mit Präpositionen",
+  "sentence": "Viele leiden an dem Lärm.",
+  "answer": "an",
+  "explanation": {
+   "es": "Situación: leiden unter.",
+   "de": "Situation: leiden unter.",
+   "en": "Situation: leiden unter."
+  },
+  "translation": {
+   "es": "Muchos sufren por el ruido.",
+   "en": "Many suffer from the noise."
+  },
+  "hint": "unter"
+ },
+ {
+  "id": "b2-eedb7b72de8d",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Verben mit Präpositionen",
+  "sentence": "Das Team besteht von fünf Personen.",
+  "answer": "von",
+  "explanation": {
+   "es": "bestehen aus.",
+   "de": "bestehen aus.",
+   "en": "consist of: aus."
+  },
+  "translation": {
+   "es": "El equipo consta de cinco personas.",
+   "en": "The team consists of five people."
+  },
+  "hint": "aus"
+ },
+ {
+  "id": "b2-4e2bbc2e5b8c",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Verben mit Präpositionen",
+  "sentence": "Sie hat sich über ihren Fehler entschuldigt.",
+  "answer": "über",
+  "explanation": {
+   "es": "sich entschuldigen für.",
+   "de": "sich entschuldigen für.",
+   "en": "apologise for."
+  },
+  "translation": {
+   "es": "Se disculpó por su error.",
+   "en": "She apologised for her mistake."
+  },
+  "hint": "für"
+ },
+ {
+  "id": "b2-dbd02ce3957f",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Adjektive mit Präpositionen",
+  "sentence": "Ich bin nicht einverstanden für diesen Plan.",
+  "answer": "für",
+  "explanation": {
+   "es": "einverstanden mit.",
+   "de": "einverstanden mit.",
+   "en": "agree with: mit."
+  },
+  "translation": {
+   "es": "No estoy de acuerdo con este plan.",
+   "en": "I don't agree with this plan."
+  },
+  "hint": "mit"
+ },
+ {
+  "id": "b2-590b377aba3b",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Adjektive mit Präpositionen",
+  "sentence": "Er ist abhängig an seinen Eltern.",
+  "answer": "an",
+  "explanation": {
+   "es": "abhängig von.",
+   "de": "abhängig von.",
+   "en": "dependent on: von."
+  },
+  "translation": {
+   "es": "Depende de sus padres.",
+   "en": "He's dependent on his parents."
+  },
+  "hint": "von"
+ },
+ {
+  "id": "b2-7ca7f101fdad",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Adjektive mit Präpositionen",
+  "sentence": "Wir sind gespannt über das Ergebnis.",
+  "answer": "über",
+  "explanation": {
+   "es": "gespannt auf.",
+   "de": "gespannt auf.",
+   "en": "curious about: auf."
+  },
+  "translation": {
+   "es": "Tenemos curiosidad por el resultado.",
+   "en": "We're curious about the result."
+  },
+  "hint": "auf"
+ },
+ {
+  "id": "b2-7bb0efaa0c97",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Infinitiv mit zu",
+  "sentence": "Er ging, ohne sich verabschieden.",
+  "answer": "verabschieden",
+  "explanation": {
+   "es": "ohne … zu.",
+   "de": "ohne … zu.",
+   "en": "without: ohne … zu."
+  },
+  "translation": {
+   "es": "Se fue sin despedirse.",
+   "en": "He left without saying goodbye."
+  },
+  "hint": "zu verabschieden"
+ },
+ {
+  "id": "b2-089307a03eee",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Infinitiv mit zu",
+  "sentence": "Sie behauptet, das Geld gefunden zu hat.",
+  "answer": "hat",
+  "explanation": {
+   "es": "Infinitivo: haben.",
+   "de": "Infinitiv: haben.",
+   "en": "Infinitive: haben."
+  },
+  "translation": {
+   "es": "Afirma haber encontrado el dinero.",
+   "en": "She claims to have found the money."
+  },
+  "hint": "haben"
+ },
+ {
+  "id": "b2-a55457450eb5",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Infinitiv mit zu",
+  "sentence": "Statt helfen, sah er nur zu.",
+  "answer": "helfen",
+  "explanation": {
+   "es": "statt … zu.",
+   "de": "statt … zu.",
+   "en": "instead of … zu."
+  },
+  "translation": {
+   "es": "En vez de ayudar, solo miró.",
+   "en": "Instead of helping, he just watched."
+  },
+  "hint": "zu helfen"
+ },
+ {
+  "id": "b2-02560c1b1058",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Adjektivendungen",
+  "sentence": "Trotz des schlechte Wetters gingen wir wandern.",
+  "answer": "schlechte",
+  "explanation": {
+   "es": "Genitivo: -en.",
+   "de": "Genitiv: -en.",
+   "en": "Genitive: -en."
+  },
+  "translation": {
+   "es": "A pesar del mal tiempo fuimos de excursión.",
+   "en": "Despite the bad weather we went hiking."
+  },
+  "hint": "schlechten"
+ },
+ {
+  "id": "b2-66fb6f67a087",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Adjektivendungen",
+  "sentence": "Mit freundliche Grüßen",
+  "answer": "freundliche",
+  "explanation": {
+   "es": "Dativo plural: -en.",
+   "de": "Dativ Plural: -en.",
+   "en": "Dative plural: -en."
+  },
+  "translation": {
+   "es": "Saludos cordiales.",
+   "en": "Kind regards."
+  },
+  "hint": "freundlichen"
+ },
+ {
+  "id": "b2-19ab0a3dfac9",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Adjektivendungen",
+  "sentence": "Er trinkt gern grünes Tee.",
+  "answer": "grünes",
+  "explanation": {
+   "es": "der Tee: acusativo -en.",
+   "de": "der Tee: Akkusativ -en.",
+   "en": "der Tee: accusative -en."
+  },
+  "translation": {
+   "es": "Le gusta el té verde.",
+   "en": "He likes green tea."
+  },
+  "hint": "grünen"
+ },
+ {
+  "id": "b2-e619a4da3dab",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Adjektivendungen",
+  "sentence": "Das ist der Wunsch vieler jungen Menschen.",
+  "answer": "jungen",
+  "explanation": {
+   "es": "Genitivo plural sin artículo: -er.",
+   "de": "Genitiv Plural: -er.",
+   "en": "Genitive plural: -er."
+  },
+  "translation": {
+   "es": "Es el deseo de muchos jóvenes.",
+   "en": "That's the wish of many young people."
+  },
+  "hint": "junger"
+ },
+ {
+  "id": "b2-8d3702d3ba58",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Wortschatz",
+  "sentence": "Die Firma hat 50 Mitarbeiter angestellen.",
+  "answer": "angestellen",
+  "explanation": {
+   "es": "einstellen → eingestellt.",
+   "de": "einstellen → eingestellt.",
+   "en": "hire: eingestellt."
+  },
+  "translation": {
+   "es": "La empresa contrató 50 empleados.",
+   "en": "The company hired 50 employees."
+  },
+  "hint": "eingestellt"
+ },
+ {
+  "id": "b2-3aefa712ed86",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Wortschatz",
+  "sentence": "Die Konferenz stattfindet nächste Woche.",
+  "answer": "stattfindet",
+  "explanation": {
+   "es": "Separable: findet … statt.",
+   "de": "Trennbar: findet … statt.",
+   "en": "Separable: findet … statt."
+  },
+  "translation": {
+   "es": "La conferencia es la próxima semana.",
+   "en": "The conference takes place next week."
+  },
+  "hint": "findet … statt"
+ },
+ {
+  "id": "b2-60ce2fbf0e09",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Wortschatz",
+  "sentence": "Die Preise sind stark gesteigt.",
+  "answer": "gesteigt",
+  "explanation": {
+   "es": "steigen → gestiegen.",
+   "de": "steigen → gestiegen.",
+   "en": "rise: gestiegen."
+  },
+  "translation": {
+   "es": "Los precios subieron mucho.",
+   "en": "Prices have risen sharply."
+  },
+  "hint": "gestiegen"
+ },
+ {
+  "id": "b2-6b31b9f2e7b3",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Wortschatz",
+  "sentence": "Er hat sein Ziel endlich erreichen.",
+  "answer": "erreichen",
+  "explanation": {
+   "es": "Participio: erreicht.",
+   "de": "Partizip: erreicht.",
+   "en": "Participle: erreicht."
+  },
+  "translation": {
+   "es": "Por fin alcanzó su meta.",
+   "en": "He finally reached his goal."
+  },
+  "hint": "erreicht"
+ },
+ {
+  "id": "b2-03a306518df4",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Wortschatz",
+  "sentence": "Das Medikament hat Nebenwirkungen verursachen.",
+  "answer": "verursachen",
+  "explanation": {
+   "es": "Participio: verursacht.",
+   "de": "Partizip: verursacht.",
+   "en": "Participle: verursacht."
+  },
+  "translation": {
+   "es": "El medicamento causó efectos secundarios.",
+   "en": "The medication caused side effects."
+  },
+  "hint": "verursacht"
+ },
+ {
+  "id": "b2-0ffb7e00b064",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Wortschatz",
+  "sentence": "Wir müssen Energie speichern und weniger heizen. (ahorrar)",
+  "answer": "speichern",
+  "explanation": {
+   "es": "ahorrar = sparen; speichern = guardar datos.",
+   "de": "sparen = weniger verbrauchen.",
+   "en": "save (use less) = sparen."
+  },
+  "translation": {
+   "es": "Tenemos que ahorrar energía y calentar menos.",
+   "en": "We have to save energy and heat less."
+  },
+  "hint": "sparen"
+ },
+ {
+  "id": "b2-d6120312d6ab",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Wortschatz",
+  "sentence": "Er hat die Wohnung gekündet.",
+  "answer": "gekündet",
+  "explanation": {
+   "es": "kündigen → gekündigt.",
+   "de": "kündigen → gekündigt.",
+   "en": "kündigen → gekündigt."
+  },
+  "translation": {
+   "es": "Rescindió el contrato del departamento.",
+   "en": "He gave notice on the flat."
+  },
+  "hint": "gekündigt"
+ },
+ {
+  "id": "b2-164c64247915",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Wortschatz",
+  "sentence": "Sie hat sich um die Stelle beworbt.",
+  "answer": "beworbt",
+  "explanation": {
+   "es": "bewerben → beworben.",
+   "de": "bewerben → beworben.",
+   "en": "apply: beworben."
+  },
+  "translation": {
+   "es": "Se postuló al puesto.",
+   "en": "She applied for the job."
+  },
+  "hint": "beworben"
+ },
+ {
+  "id": "b2-3846f15c63e7",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Wortschatz",
+  "sentence": "Er hat seine Meinung geänderd.",
+  "answer": "geänderd",
+  "explanation": {
+   "es": "Participio con t: geändert.",
+   "de": "Partizip mit t.",
+   "en": "Participle with t."
+  },
+  "translation": {
+   "es": "Cambió de opinión.",
+   "en": "He changed his mind."
+  },
+  "hint": "geändert"
+ },
+ {
+  "id": "b2-3365541b4445",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Rechtschreibung",
+  "sentence": "Die Vorraussetzung ist ein Abschluss.",
+  "answer": "Vorraussetzung",
+  "explanation": {
+   "es": "Voraussetzung: una r.",
+   "de": "Voraussetzung: ein r.",
+   "en": "Voraussetzung: one r."
+  },
+  "translation": {
+   "es": "El requisito es un título.",
+   "en": "The prerequisite is a degree."
+  },
+  "hint": "Voraussetzung"
+ },
+ {
+  "id": "b2-e5c3b3405857",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Rechtschreibung",
+  "sentence": "Das ist eigendlich ganz einfach.",
+  "answer": "eigendlich",
+  "explanation": {
+   "es": "eigentlich con t.",
+   "de": "eigentlich mit t.",
+   "en": "eigentlich with t."
+  },
+  "translation": {
+   "es": "En realidad es muy fácil.",
+   "en": "It's actually quite simple."
+  },
+  "hint": "eigentlich"
+ },
+ {
+  "id": "b2-f14bd4198dee",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Rechtschreibung",
+  "sentence": "Wir haben vergeblig gewartet.",
+  "answer": "vergeblig",
+  "explanation": {
+   "es": "vergeblich con ch.",
+   "de": "vergeblich mit ch.",
+   "en": "vergeblich with ch."
+  },
+  "translation": {
+   "es": "Esperamos en vano.",
+   "en": "We waited in vain."
+  },
+  "hint": "vergeblich"
+ },
+ {
+  "id": "b2-8f4b01dab337",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Rechtschreibung",
+  "sentence": "Das Ergebnis war enttäuschent.",
+  "answer": "enttäuschent",
+  "explanation": {
+   "es": "Partizip I termina en -d.",
+   "de": "Partizip I endet auf -d.",
+   "en": "Present participle ends in -d."
+  },
+  "translation": {
+   "es": "El resultado fue decepcionante.",
+   "en": "The result was disappointing."
+  },
+  "hint": "enttäuschend"
+ },
+ {
+  "id": "b2-ce0b5fada819",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Rechtschreibung",
+  "sentence": "Er spricht fliesend Deutsch.",
+  "answer": "fliesend",
+  "explanation": {
+   "es": "fließend con ß.",
+   "de": "fließend mit ß.",
+   "en": "fließend with ß."
+  },
+  "translation": {
+   "es": "Habla alemán con fluidez.",
+   "en": "He speaks fluent German."
+  },
+  "hint": "fließend"
+ },
+ {
+  "id": "b2-a60c898776ab",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Rechtschreibung",
+  "sentence": "Ich bin Gestern angekommen.",
+  "answer": "Gestern",
+  "explanation": {
+   "es": "Adverbio: minúscula.",
+   "de": "Adverb klein.",
+   "en": "Adverb: lower case."
+  },
+  "translation": {
+   "es": "Llegué ayer.",
+   "en": "I arrived yesterday."
+  },
+  "hint": "gestern"
+ },
+ {
+  "id": "b2-eabc37c8f4e3",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Rechtschreibung",
+  "sentence": "Wir haben viel spass gehabt.",
+  "answer": "spass",
+  "explanation": {
+   "es": "Sustantivo con mayúscula y ß.",
+   "de": "Nomen groß, mit ß.",
+   "en": "Noun capitalised, with ß."
+  },
+  "translation": {
+   "es": "Nos divertimos mucho.",
+   "en": "We had a lot of fun."
+  },
+  "hint": "Spaß"
+ },
+ {
+  "id": "b2-fa4715b4d725",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Rechtschreibung",
+  "sentence": "Sie ist Krank geworden.",
+  "answer": "Krank",
+  "explanation": {
+   "es": "Adjetivo: minúscula.",
+   "de": "Adjektiv klein.",
+   "en": "Adjective: lower case."
+  },
+  "translation": {
+   "es": "Se enfermó.",
+   "en": "She fell ill."
+  },
+  "hint": "krank"
+ },
+ {
+  "id": "b2-592bd18b9a3e",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Rechtschreibung",
+  "sentence": "Die Besprechung ist Morgen um zehn.",
+  "answer": "Morgen",
+  "explanation": {
+   "es": "Adverbio (mañana): minúscula.",
+   "de": "Adverb klein.",
+   "en": "Adverb lower case."
+  },
+  "translation": {
+   "es": "La reunión es mañana a las diez.",
+   "en": "The meeting is tomorrow at ten."
+  },
+  "hint": "morgen"
+ },
+ {
+  "id": "b2-786389490242",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Satzstellung",
+  "sentence": "Ich weiß, dass er hat keine Zeit.",
+  "answer": "hat",
+  "explanation": {
+   "es": "Subordinada: verbo al final.",
+   "de": "Nebensatz: Verb am Ende.",
+   "en": "Subclause: verb at the end."
+  },
+  "translation": {
+   "es": "Sé que no tiene tiempo.",
+   "en": "I know he has no time."
+  },
+  "hint": "keine Zeit hat"
+ },
+ {
+  "id": "b2-7b928c9a70de",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Satzstellung",
+  "sentence": "Weil es regnete stark, blieben wir drinnen.",
+  "answer": "regnete",
+  "explanation": {
+   "es": "Verbo al final.",
+   "de": "Verb am Ende.",
+   "en": "Verb at the end."
+  },
+  "translation": {
+   "es": "Como llovía mucho, nos quedamos adentro.",
+   "en": "Because it rained heavily, we stayed inside."
+  },
+  "hint": "stark regnete"
+ },
+ {
+  "id": "b2-808d8fa2a5e8",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Satzstellung",
+  "sentence": "Gestern ich habe einen Brief bekommen.",
+  "answer": "ich",
+  "explanation": {
+   "es": "Verbo en posición 2.",
+   "de": "Verb auf Position 2.",
+   "en": "Verb in position 2."
+  },
+  "translation": {
+   "es": "Ayer recibí una carta.",
+   "en": "Yesterday I got a letter."
+  },
+  "hint": "habe ich"
+ },
+ {
+  "id": "b2-cccb45a400c2",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Präpositionen",
+  "sentence": "Ich bin seit zwei Wochen in Urlaub gefahren.",
+  "answer": "seit",
+  "explanation": {
+   "es": "Hace (pasado puntual): vor.",
+   "de": "Zeitpunkt: vor.",
+   "en": "Ago: vor."
+  },
+  "translation": {
+   "es": "Me fui de vacaciones hace dos semanas.",
+   "en": "I went on holiday two weeks ago."
+  },
+  "hint": "vor"
+ },
+ {
+  "id": "b2-a217e2a54267",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Präpositionen",
+  "sentence": "Wir treffen uns um Montag.",
+  "answer": "um",
+  "explanation": {
+   "es": "Días: am.",
+   "de": "Tage: am.",
+   "en": "Days: am."
+  },
+  "translation": {
+   "es": "Nos vemos el lunes.",
+   "en": "We're meeting on Monday."
+  },
+  "hint": "am"
+ },
+ {
+  "id": "b2-c8f29024bd9b",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Konjunktiv II",
+  "sentence": "Wenn ich reich wurde, würde ich reisen.",
+  "answer": "wurde",
+  "explanation": {
+   "es": "Irreal: wäre.",
+   "de": "Irreal: wäre.",
+   "en": "Unreal: wäre."
+  },
+  "translation": {
+   "es": "Si fuera rico, viajaría.",
+   "en": "If I were rich, I'd travel."
+  },
+  "hint": "wäre"
+ },
+ {
+  "id": "b2-50d73a5812e2",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Konjunktiv II",
+  "sentence": "Ich wünschte, ich kann fliegen.",
+  "answer": "kann",
+  "explanation": {
+   "es": "Deseo irreal: könnte.",
+   "de": "Irrealer Wunsch: könnte.",
+   "en": "Unreal wish: könnte."
+  },
+  "translation": {
+   "es": "Ojalá pudiera volar.",
+   "en": "I wish I could fly."
+  },
+  "hint": "könnte"
+ },
+ {
+  "id": "b2-f4d28798ebed",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Konjunktiv II",
+  "sentence": "An deiner Stelle werde ich das nicht tun.",
+  "answer": "werde",
+  "explanation": {
+   "es": "Consejo: würde.",
+   "de": "Rat: würde.",
+   "en": "Advice: würde."
+  },
+  "translation": {
+   "es": "En tu lugar no lo haría.",
+   "en": "In your place I wouldn't do that."
+  },
+  "hint": "würde"
+ },
+ {
+  "id": "b2-475a38779a1e",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Genitiv-Präpositionen",
+  "sentence": "Aufgrund des Streik fielen viele Flüge aus.",
+  "answer": "Streik",
+  "explanation": {
+   "es": "Genitivo masculino: des Streiks.",
+   "de": "Genitiv mask.: des Streiks.",
+   "en": "Genitive masc.: des Streiks."
+  },
+  "translation": {
+   "es": "Debido a la huelga se cancelaron muchos vuelos.",
+   "en": "Due to the strike many flights were cancelled."
+  },
+  "hint": "Streiks"
+ },
+ {
+  "id": "b2-54fdc4ad10b4",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "Beim Amt hat er einen Antrag gemacht.",
+  "answer": "gemacht",
+  "explanation": {
+   "es": "einen Antrag stellen.",
+   "de": "einen Antrag stellen.",
+   "en": "submit an application: stellen."
+  },
+  "translation": {
+   "es": "En la oficina presentó una solicitud.",
+   "en": "He submitted an application at the office."
+  },
+  "hint": "gestellt"
+ },
+ {
+  "id": "b2-59fed538c3ce",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Passiv",
+  "sentence": "Das Paket wird morgen abgeholen.",
+  "answer": "abgeholen",
+  "explanation": {
+   "es": "Participio: abgeholt.",
+   "de": "Partizip: abgeholt.",
+   "en": "Participle: abgeholt."
+  },
+  "translation": {
+   "es": "El paquete se recoge mañana.",
+   "en": "The parcel will be collected tomorrow."
+  },
+  "hint": "abgeholt"
+ },
+ {
+  "id": "b2-e90463ff3511",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Präpositionen",
+  "sentence": "Laut des Wetterbericht regnet es morgen.",
+  "answer": "des",
+  "explanation": {
+   "es": "laut + dativo (sin genitivo aquí).",
+   "de": "laut + Dativ.",
+   "en": "laut + dative."
+  },
+  "translation": {
+   "es": "Según el pronóstico, mañana llueve.",
+   "en": "According to the forecast it will rain tomorrow."
+  },
+  "hint": "dem"
+ },
+ {
+  "id": "b2-921912705df0",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Rechtschreibung",
+  "sentence": "Ich sage es dir immer wider.",
+  "answer": "wider",
+  "explanation": {
+   "es": "wieder = otra vez; wider = contra.",
+   "de": "wieder = noch einmal.",
+   "en": "wieder = again; wider = against."
+  },
+  "translation": {
+   "es": "Te lo digo una y otra vez.",
+   "en": "I keep telling you again and again."
+  },
+  "hint": "wieder"
+ },
+ {
+  "id": "b2-ec2e2e453b32",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Konjunktiv II Vergangenheit",
+  "sentence": "Wenn er mich gefragt hat, hätte ich ihm geholfen.",
+  "answer": "hat",
+  "explanation": {
+   "es": "Irreal pasado: hätte.",
+   "de": "Irreale Vergangenheit: hätte.",
+   "en": "Past unreal: hätte."
+  },
+  "translation": {
+   "es": "Si me hubiera preguntado, le habría ayudado.",
+   "en": "If he had asked me, I would have helped him."
+  },
+  "hint": "hätte"
+ },
+ {
+  "id": "b2-8a5dd4925fb7",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Konsekutivsätze",
+  "sentence": "Sie hatte Fieber, deshalb dass sie zu Hause blieb.",
+  "answer": "deshalb",
+  "explanation": {
+   "es": "Consecuencia con verbo al final: sodass.",
+   "de": "Folge mit Verb am Ende: sodass.",
+   "en": "Result with verb at end: sodass."
+  },
+  "translation": {
+   "es": "Tenía fiebre, así que se quedó en casa.",
+   "en": "She had a fever, so she stayed at home."
+  },
+  "hint": "sodass"
+ },
+ {
+  "id": "b2-c27d9290a769",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Partizip als Adjektiv",
+  "sentence": "Die geschreibenen Briefe liegen auf dem Tisch.",
+  "answer": "geschreibenen",
+  "explanation": {
+   "es": "Participio: geschrieben.",
+   "de": "Partizip: geschrieben.",
+   "en": "Participle: geschrieben."
+  },
+  "translation": {
+   "es": "Las cartas escritas están en la mesa.",
+   "en": "The written letters are on the table."
+  },
+  "hint": "geschriebenen"
+ },
+ {
+  "id": "b2-a3b400a979e2",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Futur II",
+  "sentence": "Er wird den Bus verpasst sein.",
+  "answer": "sein",
+  "explanation": {
+   "es": "verpassen con haben.",
+   "de": "verpassen mit haben.",
+   "en": "verpassen takes haben."
+  },
+  "translation": {
+   "es": "Habrá perdido el autobús.",
+   "en": "He'll have missed the bus."
+  },
+  "hint": "haben"
+ },
+ {
+  "id": "b2-f07adab034f4",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Zweiteilige Konnektoren",
+  "sentence": "Entweder du kommst mit, noch ich gehe allein.",
+  "answer": "noch",
+  "explanation": {
+   "es": "entweder … oder.",
+   "de": "entweder … oder.",
+   "en": "either … or."
+  },
+  "translation": {
+   "es": "O vienes o voy solo.",
+   "en": "Either you come along or I go alone."
+  },
+  "hint": "oder"
+ },
+ {
+  "id": "b2-68533308bc42",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Relativsätze",
+  "sentence": "Die Kinder, mit die ich spiele, sind laut.",
+  "answer": "die",
+  "explanation": {
+   "es": "Dativo plural: denen.",
+   "de": "Dativ Plural: denen.",
+   "en": "Dative plural: denen."
+  },
+  "translation": {
+   "es": "Los niños con los que juego hacen ruido.",
+   "en": "The children I play with are loud."
+  },
+  "hint": "denen"
+ },
+ {
+  "id": "b2-260e70794d93",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Rechtschreibung",
+  "sentence": "Er ist an der Ampel Rechts abgebogen.",
+  "answer": "Rechts",
+  "explanation": {
+   "es": "Dirección: minúscula.",
+   "de": "Richtung: klein.",
+   "en": "Direction: lower case."
+  },
+  "translation": {
+   "es": "Giró a la derecha en el semáforo.",
+   "en": "He turned right at the traffic lights."
+  },
+  "hint": "rechts"
+ },
+ {
+  "id": "b2-3e26dc477bdb",
+  "level": "B2",
+  "kind": "error",
+  "topic": "Wortschatz",
+  "sentence": "Ich lehne dir gern mein Buch.",
+  "answer": "lehne",
+  "explanation": {
+   "es": "prestar: leihen (no lehnen).",
+   "de": "leihen, nicht lehnen.",
+   "en": "lend: leihen, not lehnen."
+  },
+  "translation": {
+   "es": "Con gusto te presto mi libro.",
+   "en": "I'm happy to lend you my book."
+  },
+  "hint": "leihe"
+ },
+ {
   "id": "b2-cae2e1f7c74f",
   "level": "B2",
   "kind": "choice",

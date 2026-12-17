@@ -38,7 +38,7 @@
   const ORDER = ["A1", "A2", "B1", "B2", "C1", "C2", "G-A1", "G-A2", "G-B1", "G-B2", "G-C1", "G-C2", "MED", "TECH", "JUR"];
   const levels = [...group((e) => e.level)].map(([level, g]) => ({ level, answered: g.answered, accuracy: g.right / g.answered })).sort((a, b) => ORDER.indexOf(a.level) - ORDER.indexOf(b.level));
   const byKind = group((e) => e.kind);
-  const kinds = ["choice", "gap", "order", "match", "reading", "listening"].filter((k) => byKind.has(k)).map((kind) => ({ kind, answered: byKind.get(kind).answered, accuracy: byKind.get(kind).right / byKind.get(kind).answered }));
+  const kinds = ["choice", "gap", "order", "match", "reading", "listening", "dictation", "error"].filter((k) => byKind.has(k)).map((kind) => ({ kind, answered: byKind.get(kind).answered, accuracy: byKind.get(kind).right / byKind.get(kind).answered }));
   const weakest = kinds.filter((k) => k.answered >= 5 && k.accuracy < 0.8).sort((a, b) => a.accuracy - b.accuracy)[0]?.kind ?? null;
 
   const max = Math.max(1, ...days.map((d) => d.count));
@@ -53,7 +53,7 @@
       <span class="truncate font-bold">${esc(label === "kind" ? t(`kinds.${x.kind}`) : x.level)}</span>
       <span class="h-3 rounded-full bg-cream"><span class="block h-3 rounded-full ${color(x)}" style="width:${x.accuracy * 100}%"></span></span>
       <span class="tabular-nums text-ink-soft">${pct(x.accuracy)} · ${x.answered}</span></li>`).join("");
-  const showGrammar = weakest && !["listening", "reading", "match"].includes(weakest);
+  const showGrammar = weakest && !["listening", "reading", "match", "dictation"].includes(weakest);
 
   root.outerHTML = `<div class="grid gap-8" data-stats-root>
     <div class="grid grid-cols-2 gap-4 md:grid-cols-4">${tiles.map(([l, v, c]) => `<div class="card p-5 ${c}"><p class="text-xs font-bold uppercase tracking-widest text-ink-soft">${esc(l)}</p><p class="mt-1 font-display text-3xl font-bold tabular-nums">${esc(v)}</p></div>`).join("")}</div>

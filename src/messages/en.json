@@ -392,7 +392,9 @@
       "order": "Put the words in the right order.",
       "match": "Match each German word with its translation.",
       "reading": "Read the text and choose the correct answer.",
-      "listening": "Listen to the text and answer the question."
+      "listening": "Listen to the text and answer the question.",
+      "dictation": "Listen to the sentence and write it down.",
+      "error": "Tap the wrong word."
     },
     "check": "Check",
     "next": "Next",
@@ -451,7 +453,13 @@
       "MED": "Medicine",
       "TECH": "Engineering",
       "JUR": "Law"
-    }
+    },
+    "almost": "Almost right!",
+    "almostNote": "Correct spelling:",
+    "dictPlay": "Play sentence",
+    "dictSlow": "Slow",
+    "dictNoVoice": "Your browser can't read text aloud. Here is the sentence to copy:",
+    "errorFix": "Mistake"
   },
   "learnNav": {
     "practice": "Practice",
@@ -792,7 +800,9 @@
       "order": "Word order",
       "match": "Matching",
       "reading": "Reading",
-      "listening": "Listening"
+      "listening": "Listening",
+      "dictation": "Dictation",
+      "error": "Spot the mistake"
     },
     "tip": {
       "title": "Milly's tip",
@@ -802,7 +812,9 @@
       "order": "Word order needs practice. Remember: the verb goes in position 2 in a main clause and at the end in a subordinate clause.",
       "match": "Matching shows gaps in vocabulary. Write new words down with their article and review them.",
       "reading": "Reading texts are still tricky. Read the question first, then look for the right part of the text.",
-      "listening": "Listening is still hard. Play the text slowly first, then at normal speed, and listen for key words."
+      "listening": "Listening is still hard. Play the text slowly first, then at normal speed, and listen for key words.",
+      "dictation": "Words still get lost in dictation. Listen slowly first and capitalise nouns.",
+      "error": "Spotting mistakes is still hard. Check every verb (ending, position) and every article (case)."
     }
   },
   "profile": {

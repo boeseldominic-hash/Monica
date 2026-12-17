@@ -158,10 +158,19 @@ function drawHand(level: Track, seen: Set<string>, size: number): PoolItem[] {
   shuffle(fresh);
   const picked: PoolItem[] = [];
   const topics = new Set<string>();
-  // erst verschiedene Themen, dann auffüllen
+  const kinds = new Set<string>();
+  // erst verschiedene Übungsarten, dann verschiedene Themen, dann auffüllen
   for (const p of fresh) {
     if (picked.length >= size) break;
-    if (!topics.has(p.topic)) {
+    if (!kinds.has(p.kind) && !topics.has(p.topic)) {
+      picked.push(p);
+      kinds.add(p.kind);
+      topics.add(p.topic);
+    }
+  }
+  for (const p of fresh) {
+    if (picked.length >= size) break;
+    if (!picked.includes(p) && !topics.has(p.topic)) {
       picked.push(p);
       topics.add(p.topic);
     }

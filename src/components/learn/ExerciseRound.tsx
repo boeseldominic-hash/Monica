@@ -5,13 +5,13 @@ import { AnimatePresence, motion } from "framer-motion";
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { PixelSchnauzer } from "@/components/PixelSchnauzer";
-import { isCorrect, MATCH_SEP, PERFECT_BONUS, pointsFor, type Exercise } from "@/lib/exercises/types";
+import { grade, MATCH_SEP, PERFECT_BONUS, pointsFor, type Exercise } from "@/lib/exercises/types";
 import { forgetSeen, loadProgress, saveRound, type ArchiveEntry } from "@/lib/exercises/local";
 import type { Track } from "@/lib/exercises/types";
 import { ListenPlayer } from "./ListenPlayer";
 
 type Phase = "loading" | "play" | "done" | "empty" | "error" | "limit";
-type Result = { ex: Exercise; given: string; correct: boolean };
+type Result = { ex: Exercise; given: string; correct: boolean; close?: boolean };
 
 export function ExerciseRound({ level }: { level: Track }) {
   const t = useTranslations("learn");
@@ -142,7 +142,10 @@ export function ExerciseRound({ level }: { level: Track }) {
                 exit={{ opacity: 0, x: -30 }}
                 transition={{ duration: 0.25 }}
               >
-                <ExerciseCard ex={current} locked={answered} onAnswer={(given) => onAnswered({ ex: current, given, correct: isCorrect(current, given) })} />
+                <ExerciseCard ex={current} locked={answered} onAnswer={(given) => {
+                    const g = grade(current, given);
+                    onAnswered({ ex: current, given, correct: g !== "wrong", close: g === "close" });
+                  }} />
               </motion.div>
             </AnimatePresence>
 
@@ -153,8 +156,18 @@ export function ExerciseRound({ level }: { level: Track }) {
                 className={`card mt-5 p-5 ${lastCorrect ? "bg-mint-soft" : "bg-coral-soft"}`}
                 role="status"
               >
-                <p className="font-display text-xl font-bold">{lastCorrect ? t("correct") : t("wrong")}</p>
-                {!lastCorrect && current.kind !== "match" && (
+                <p className="font-display text-xl font-bold">{results[index].close ? t("almost") : lastCorrect ? t("correct") : t("wrong")}</p>
+                {results[index].close && (
+                  <p className="mt-1">
+                    {t("almostNote")} <strong>{current.answer}</strong>
+                  </p>
+                )}
+                {current.kind === "error" && (
+                  <p className="mt-1">
+                    {t("errorFix")}: <span className="font-semibold line-through decoration-coral decoration-2">{current.answer}</span> → <strong>{current.hint}</strong>
+                  </p>
+                )}
+                {!lastCorrect && current.kind !== "match" && current.kind !== "error" && (
                   <p className="mt-1">
                     {t("solution")}: <strong>{current.answer}</strong>
                   </p>
@@ -219,7 +232,7 @@ function ExerciseCard({ ex, locked, onAnswer }: { ex: Exercise; locked: boolean;
   useEffect(() => {
     setGiven("");
     setPicked([]);
-    if (ex.kind === "gap") inputRef.current?.focus();
+    if (ex.kind === "gap" || ex.kind === "dictation") inputRef.current?.focus();
   }, [ex.id, ex.kind]);
 
   const [before, after] = ex.sentence.split("___");
@@ -268,6 +281,32 @@ function ExerciseCard({ ex, locked, onAnswer }: { ex: Exercise; locked: boolean;
 
       {ex.kind === "match" && <MatchBoard ex={ex} locked={locked} onAnswer={onAnswer} />}
 
+      {ex.kind === "dictation" && <SpeakButtons text={ex.answer} reveal={locked} />}
+
+      {ex.kind === "error" && (
+        <div className="mt-5 flex flex-wrap gap-2" data-error-words>
+          {ex.sentence.split(" ").map((w, i) => {
+            const word = w.replace(/[.,!?;:„“"]/g, "");
+            const wrong = word === ex.answer;
+            const state = !locked ? "bg-paper hover:bg-sun-soft" : wrong ? "bg-mint-soft" : word === given ? "bg-coral-soft" : "bg-paper opacity-70";
+            return (
+              <button
+                key={i}
+                disabled={locked}
+                data-word={i}
+                onClick={() => {
+                  setGiven(word);
+                  onAnswer(word);
+                }}
+                className={`rounded-xl border border-ink/10 px-3 py-2 font-display text-xl font-bold sm:text-2xl ${state}`}
+              >
+                {w}
+              </button>
+            );
+          })}
+        </div>
+      )}
+
       {(ex.kind === "choice" || ex.kind === "gap") && (
         <p className="mt-5 font-display text-2xl font-bold leading-relaxed sm:text-3xl">
           {before}
@@ -300,7 +339,7 @@ function ExerciseCard({ ex, locked, onAnswer }: { ex: Exercise; locked: boolean;
         </div>
       )}
 
-      {ex.kind === "gap" && (
+      {(ex.kind === "gap" || ex.kind === "dictation") && (
         <form
           className="mt-6 flex flex-col gap-3 sm:flex-row"
           onSubmit={(e) => {
@@ -382,6 +421,44 @@ function ExerciseCard({ ex, locked, onAnswer }: { ex: Exercise; locked: boolean;
           )}
         </div>
       )}
+    </div>
+  );
+}
+
+/** Diktat: der Browser liest den Satz vor (Web Speech API, keine Kosten); nach der Antwort steht er da. */
+function SpeakButtons({ text, reveal }: { text: string; reveal: boolean }) {
+  const t = useTranslations("learn");
+  const [supported, setSupported] = useState(true);
+  useEffect(() => {
+    setSupported("speechSynthesis" in window);
+    return () => {
+      if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+    };
+  }, [text]);
+  const speak = (rate: number) => {
+    const synth = window.speechSynthesis;
+    synth.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = "de-DE";
+    u.rate = rate;
+    const voice = synth.getVoices().find((v) => v.lang.toLowerCase().startsWith("de"));
+    if (voice) u.voice = voice;
+    synth.speak(u);
+  };
+  return (
+    <div className="mt-5 rounded-2xl border border-ink/10 bg-sky-soft p-5" data-dictation>
+      {supported ? (
+        <div className="flex flex-wrap items-center gap-3">
+          <span aria-hidden className="grid h-11 w-11 place-items-center rounded-full border border-ink/10 bg-paper text-xl">🎧</span>
+          <button type="button" onClick={() => speak(0.9)} className="btn btn-primary" data-play>▶ {t("dictPlay")}</button>
+          <button type="button" onClick={() => speak(0.65)} className="btn btn-light" data-slow>{t("dictSlow")}</button>
+        </div>
+      ) : (
+        <p className="text-sm text-ink-soft">
+          {t("dictNoVoice")} <strong>{text}</strong>
+        </p>
+      )}
+      {reveal && <p className="mt-4 font-display text-xl font-bold">{text}</p>}
     </div>
   );
 }

@@ -4,13 +4,13 @@
  * Entwurf: Monica sollte die Sätze prüfen.
  */
 import type { Level, L } from "./grammar";
-import type { Track } from "@/lib/exercises/types";
+import type { ExerciseKind, Track } from "@/lib/exercises/types";
 
 /** Format jeder Übung im Vorrat (dreisprachige Erklärung, Übersetzung ES/EN). */
 export type PoolItem = {
   id: string;
   level: Track;
-  kind: "choice" | "gap" | "order" | "match" | "reading";
+  kind: ExerciseKind;
   topic: string;
   sentence: string;
   hint?: string;

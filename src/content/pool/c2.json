@@ -12957,6 +12957,5357 @@
   ]
  },
  {
+  "id": "c2-16b8cb4f90b6",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Der Vorschlag hat breite Zustimmung ___.",
+  "answer": "gefunden",
+  "explanation": {
+   "es": "Zustimmung finden.",
+   "de": "Zustimmung finden.",
+   "en": "Zustimmung finden = meet with approval."
+  },
+  "translation": {
+   "es": "La propuesta encontró amplia aprobación.",
+   "en": "The proposal met with broad approval."
+  },
+  "hint": "finden (Perfekt)"
+ },
+ {
+  "id": "c2-ed60407e68d4",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Die neue Regelung tritt am 1. Januar in ___.",
+  "answer": "Kraft",
+  "explanation": {
+   "es": "in Kraft treten.",
+   "de": "in Kraft treten.",
+   "en": "in Kraft treten = come into force."
+  },
+  "translation": {
+   "es": "La nueva norma entra en vigor el 1 de enero.",
+   "en": "The new rule comes into force on 1 January."
+  },
+  "hint": "entrar en vigor"
+ },
+ {
+  "id": "c2-c34d3ce4054d",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Die Regierung hat die Reform in ___ gestellt.",
+  "answer": "Frage",
+  "explanation": {
+   "es": "in Frage stellen.",
+   "de": "in Frage stellen.",
+   "en": "in Frage stellen = call into question."
+  },
+  "translation": {
+   "es": "El gobierno ha puesto en duda la reforma.",
+   "en": "The government has called the reform into question."
+  },
+  "hint": "poner en duda"
+ },
+ {
+  "id": "c2-d1c7d97d3a19",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Wir müssen die Risiken in ___ ziehen.",
+  "answer": "Betracht",
+  "explanation": {
+   "es": "in Betracht ziehen.",
+   "de": "in Betracht ziehen.",
+   "en": "in Betracht ziehen = consider."
+  },
+  "translation": {
+   "es": "Debemos tener en cuenta los riesgos.",
+   "en": "We must take the risks into consideration."
+  },
+  "hint": "considerar"
+ },
+ {
+  "id": "c2-50f0614cf748",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Der Plan kam nie zur ___.",
+  "answer": "Ausführung",
+  "explanation": {
+   "es": "zur Ausführung kommen.",
+   "de": "zur Ausführung kommen.",
+   "en": "zur Ausführung kommen = be carried out."
+  },
+  "translation": {
+   "es": "El plan nunca se llevó a cabo.",
+   "en": "The plan was never carried out."
+  },
+  "hint": "ejecución"
+ },
+ {
+  "id": "c2-cdf2e2bd4544",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Sie hat großen Einfluss auf die Entscheidung ___.",
+  "answer": "genommen",
+  "explanation": {
+   "es": "Einfluss nehmen.",
+   "de": "Einfluss nehmen.",
+   "en": "Einfluss nehmen = exert influence."
+  },
+  "translation": {
+   "es": "Ella influyó mucho en la decisión.",
+   "en": "She had a great influence on the decision."
+  },
+  "hint": "ejercer (Perfekt)"
+ },
+ {
+  "id": "c2-57e8472ce174",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Das Thema wurde in der Sitzung zur ___ gebracht.",
+  "answer": "Sprache",
+  "explanation": {
+   "es": "zur Sprache bringen.",
+   "de": "zur Sprache bringen.",
+   "en": "zur Sprache bringen = raise."
+  },
+  "translation": {
+   "es": "El tema se planteó en la reunión.",
+   "en": "The topic was raised in the meeting."
+  },
+  "hint": "lenguaje"
+ },
+ {
+  "id": "c2-fa8163198f06",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Die Firma hat Konkurs ___.",
+  "answer": "angemeldet",
+  "explanation": {
+   "es": "Konkurs anmelden.",
+   "de": "Konkurs anmelden.",
+   "en": "Konkurs anmelden = file for bankruptcy."
+  },
+  "translation": {
+   "es": "La empresa se ha declarado en quiebra.",
+   "en": "The company has filed for bankruptcy."
+  },
+  "hint": "declarar (Perfekt)"
+ },
+ {
+  "id": "c2-bedba815f159",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Er hat gegen das Urteil Berufung ___.",
+  "answer": "eingelegt",
+  "explanation": {
+   "es": "Berufung einlegen.",
+   "de": "Berufung einlegen.",
+   "en": "Berufung einlegen = appeal."
+  },
+  "translation": {
+   "es": "Ha recurrido la sentencia.",
+   "en": "He has appealed against the verdict."
+  },
+  "hint": "interponer (Perfekt)"
+ },
+ {
+  "id": "c2-906463373c62",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Die Vorwürfe haben ihn stark unter ___ gesetzt.",
+  "answer": "Druck",
+  "explanation": {
+   "es": "unter Druck setzen.",
+   "de": "unter Druck setzen.",
+   "en": "unter Druck setzen = put under pressure."
+  },
+  "translation": {
+   "es": "Las acusaciones lo presionaron mucho.",
+   "en": "The accusations put him under great pressure."
+  },
+  "hint": "presión"
+ },
+ {
+  "id": "c2-e3a1319ee3a5",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Wir sollten diese Frage zur ___ stellen.",
+  "answer": "Diskussion",
+  "explanation": {
+   "es": "zur Diskussion stellen.",
+   "de": "zur Diskussion stellen.",
+   "en": "zur Diskussion stellen = put up for discussion."
+  },
+  "translation": {
+   "es": "Deberíamos someter esta cuestión a debate.",
+   "en": "We should put this question up for discussion."
+  },
+  "hint": "debate"
+ },
+ {
+  "id": "c2-2308b1e7dd6c",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Der Minister musste Stellung zu den Vorwürfen ___.",
+  "answer": "nehmen",
+  "explanation": {
+   "es": "Stellung nehmen.",
+   "de": "Stellung nehmen.",
+   "en": "Stellung nehmen = comment."
+  },
+  "translation": {
+   "es": "El ministro tuvo que pronunciarse sobre las acusaciones.",
+   "en": "The minister had to comment on the accusations."
+  },
+  "hint": "tomar"
+ },
+ {
+  "id": "c2-97b5deb970ad",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Die Verhandlungen sind ins ___ geraten.",
+  "answer": "Stocken",
+  "explanation": {
+   "es": "ins Stocken geraten.",
+   "de": "ins Stocken geraten.",
+   "en": "ins Stocken geraten = stall."
+  },
+  "translation": {
+   "es": "Las negociaciones se han estancado.",
+   "en": "The negotiations have stalled."
+  },
+  "hint": "estancarse (moverse)"
+ },
+ {
+  "id": "c2-1d95abc5ec2e",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Das Gesetz wurde außer ___ gesetzt.",
+  "answer": "Kraft",
+  "explanation": {
+   "es": "außer Kraft setzen.",
+   "de": "außer Kraft setzen.",
+   "en": "außer Kraft setzen = repeal."
+  },
+  "translation": {
+   "es": "La ley fue derogada.",
+   "en": "The law was repealed."
+  },
+  "hint": "anular"
+ },
+ {
+  "id": "c2-28612497d6c7",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Modalpartikeln",
+  "sentence": "Das ist ___ die Höhe! (indignación)",
+  "answer": "doch",
+  "explanation": {
+   "es": "doch expresa indignación.",
+   "de": "doch: Empörung.",
+   "en": "doch: indignation."
+  },
+  "translation": {
+   "es": "¡Esto es el colmo!",
+   "en": "That's the limit!"
+  }
+ },
+ {
+  "id": "c2-97584a1bf1d7",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Modalpartikeln",
+  "sentence": "Komm ___ mal her! (invitación suave)",
+  "answer": "doch",
+  "explanation": {
+   "es": "doch suaviza la invitación.",
+   "de": "doch: freundliche Aufforderung.",
+   "en": "doch: friendly request."
+  },
+  "translation": {
+   "es": "¡Ven aquí un momento!",
+   "en": "Do come over here!"
+  }
+ },
+ {
+  "id": "c2-83ce90956d83",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Modalpartikeln",
+  "sentence": "Was ist denn hier ___ los? (sorpresa fuerte)",
+  "answer": "bloß",
+  "explanation": {
+   "es": "bloß refuerza la pregunta.",
+   "de": "bloß verstärkt die Frage.",
+   "en": "bloß intensifies the question."
+  },
+  "translation": {
+   "es": "¿Pero qué pasa aquí?",
+   "en": "What on earth is going on here?"
+  }
+ },
+ {
+  "id": "c2-66c6237a1e32",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Modalpartikeln",
+  "sentence": "Das kann ___ mal passieren. (es normal)",
+  "answer": "schon",
+  "explanation": {
+   "es": "schon: relativiza.",
+   "de": "schon: beschwichtigend.",
+   "en": "schon: reassuring."
+  },
+  "translation": {
+   "es": "Eso puede pasar.",
+   "en": "That can happen."
+  }
+ },
+ {
+  "id": "c2-4c5545e2c525",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Modalpartikeln",
+  "sentence": "Du hättest ___ anrufen können! (reproche)",
+  "answer": "wenigstens",
+  "explanation": {
+   "es": "wenigstens: al menos.",
+   "de": "wenigstens: Vorwurf.",
+   "en": "wenigstens: reproach."
+  },
+  "translation": {
+   "es": "¡Al menos podrías haber llamado!",
+   "en": "You could at least have called!"
+  }
+ },
+ {
+  "id": "c2-e5467d781791",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Modalpartikeln",
+  "sentence": "Sei ___ vorsichtig! (advertencia)",
+  "answer": "bloß",
+  "explanation": {
+   "es": "bloß en advertencias.",
+   "de": "bloß: Warnung.",
+   "en": "bloß: warning."
+  },
+  "translation": {
+   "es": "¡Ten mucho cuidado!",
+   "en": "Just be careful!"
+  }
+ },
+ {
+  "id": "c2-7fd08fd8dd1b",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Modalpartikeln",
+  "sentence": "Das weißt du ___. (algo conocido)",
+  "answer": "ja",
+  "explanation": {
+   "es": "ja: algo sabido.",
+   "de": "ja: Bekanntes.",
+   "en": "ja: shared knowledge."
+  },
+  "translation": {
+   "es": "Eso ya lo sabes.",
+   "en": "You know that, of course."
+  }
+ },
+ {
+  "id": "c2-4446e08a3942",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Modalpartikeln",
+  "sentence": "Er ist ___ ein Kind, man darf nicht zu viel erwarten. (al fin y al cabo)",
+  "answer": "eben",
+  "explanation": {
+   "es": "eben: así es.",
+   "de": "eben: unabänderlich.",
+   "en": "eben: that's just how it is."
+  },
+  "translation": {
+   "es": "Es solo un niño.",
+   "en": "He's just a child, after all."
+  }
+ },
+ {
+  "id": "c2-3db43ce56aef",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Konditional ohne wenn",
+  "sentence": "___ ich das gewusst, wäre ich gekommen.",
+  "answer": "Hätte",
+  "explanation": {
+   "es": "Condicional sin wenn: verbo al inicio.",
+   "de": "Verb an Position 1.",
+   "en": "Verb first without wenn."
+  },
+  "translation": {
+   "es": "Si lo hubiera sabido, habría venido.",
+   "en": "Had I known that, I would have come."
+  },
+  "hint": "haber"
+ },
+ {
+  "id": "c2-3d934aeca87b",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Konditional ohne wenn",
+  "sentence": "___ du Hilfe brauchen, ruf mich an.",
+  "answer": "Solltest",
+  "explanation": {
+   "es": "Sollte al inicio = falls.",
+   "de": "Solltest = falls.",
+   "en": "Solltest = should you."
+  },
+  "translation": {
+   "es": "Si necesitas ayuda, llámame.",
+   "en": "Should you need help, call me."
+  },
+  "hint": "sollen"
+ },
+ {
+  "id": "c2-15da7f29ae2d",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Konditional ohne wenn",
+  "sentence": "___ er pünktlich gewesen, hätten wir den Zug erreicht.",
+  "answer": "Wäre",
+  "explanation": {
+   "es": "Verbo al inicio.",
+   "de": "Verb an Position 1.",
+   "en": "Verb first."
+  },
+  "translation": {
+   "es": "Si hubiera sido puntual, habríamos alcanzado el tren.",
+   "en": "Had he been on time, we would have caught the train."
+  },
+  "hint": "sein"
+ },
+ {
+  "id": "c2-160033a779f6",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Konditional ohne wenn",
+  "sentence": "___ es morgen regnen, fällt das Fest aus.",
+  "answer": "Sollte",
+  "explanation": {
+   "es": "Sollte = falls.",
+   "de": "Sollte = falls.",
+   "en": "Sollte = should."
+  },
+  "translation": {
+   "es": "Si llueve mañana, se cancela la fiesta.",
+   "en": "Should it rain tomorrow, the party will be cancelled."
+  },
+  "hint": "sollen"
+ },
+ {
+  "id": "c2-a309860d49a2",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Konditional ohne wenn",
+  "sentence": "___ man ihn danach, würde er es abstreiten.",
+  "answer": "Fragte",
+  "explanation": {
+   "es": "Konjunktiv II al inicio.",
+   "de": "Konjunktiv II vorne.",
+   "en": "Konjunktiv II first."
+  },
+  "translation": {
+   "es": "Si se le preguntara, lo negaría.",
+   "en": "If one asked him, he would deny it."
+  },
+  "hint": "fragen (Konj. II)"
+ },
+ {
+  "id": "c2-301783111adb",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Konditional ohne wenn",
+  "sentence": "___ wir früher aufgebrochen, wären wir schon da.",
+  "answer": "Wären",
+  "explanation": {
+   "es": "Verbo al inicio.",
+   "de": "Verb an Position 1.",
+   "en": "Verb first."
+  },
+  "translation": {
+   "es": "Si hubiéramos salido antes, ya estaríamos allí.",
+   "en": "Had we left earlier, we'd be there already."
+  },
+  "hint": "sein"
+ },
+ {
+  "id": "c2-964958e5647b",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Partizipialkonstruktionen",
+  "sentence": "Die vom Ministerium ___ Zahlen sind veraltet.",
+  "answer": "veröffentlichten",
+  "explanation": {
+   "es": "Participio II como adjetivo: -en.",
+   "de": "Partizip II attributiv.",
+   "en": "Participle II attributive."
+  },
+  "translation": {
+   "es": "Las cifras publicadas por el ministerio están desactualizadas.",
+   "en": "The figures published by the ministry are outdated."
+  },
+  "hint": "publicar"
+ },
+ {
+  "id": "c2-0c94b39cfa50",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Partizipialkonstruktionen",
+  "sentence": "Das ständig ___ Interesse überrascht die Forscher.",
+  "answer": "wachsende",
+  "explanation": {
+   "es": "Participio I: wachsend.",
+   "de": "Partizip I: wachsend.",
+   "en": "Participle I: growing."
+  },
+  "translation": {
+   "es": "El interés en constante crecimiento sorprende a los investigadores.",
+   "en": "The constantly growing interest surprises the researchers."
+  },
+  "hint": "crecer"
+ },
+ {
+  "id": "c2-99ee07fd819a",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Partizipialkonstruktionen",
+  "sentence": "Die noch zu ___ Fragen werden morgen besprochen.",
+  "answer": "klärenden",
+  "explanation": {
+   "es": "zu + Partizip I: Notwendigkeit.",
+   "de": "Gerundivum: zu klärend.",
+   "en": "Gerundive: to be clarified."
+  },
+  "translation": {
+   "es": "Las preguntas aún por aclarar se discutirán mañana.",
+   "en": "The questions still to be clarified will be discussed tomorrow."
+  },
+  "hint": "aclarar"
+ },
+ {
+  "id": "c2-f3fb6d90a52a",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Partizipialkonstruktionen",
+  "sentence": "Der seit Jahren ___ Streit wurde beigelegt.",
+  "answer": "andauernde",
+  "explanation": {
+   "es": "Participio I: andauernd.",
+   "de": "Partizip I: andauernd.",
+   "en": "Participle I: ongoing."
+  },
+  "translation": {
+   "es": "La disputa que duraba años se resolvió.",
+   "en": "The dispute that had lasted for years was settled."
+  },
+  "hint": "durar"
+ },
+ {
+  "id": "c2-6401462f5f37",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Partizipialkonstruktionen",
+  "sentence": "Die nicht zu ___ Folgen sind gravierend.",
+  "answer": "unterschätzenden",
+  "explanation": {
+   "es": "Gerundivo con zu.",
+   "de": "Gerundivum.",
+   "en": "Gerundive."
+  },
+  "translation": {
+   "es": "Las consecuencias que no deben subestimarse son graves.",
+   "en": "The consequences, not to be underestimated, are serious."
+  },
+  "hint": "subestimar"
+ },
+ {
+  "id": "c2-cead2a740820",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Partizipialkonstruktionen",
+  "sentence": "Im Dunkeln ___, stieß er gegen den Tisch.",
+  "answer": "tastend",
+  "explanation": {
+   "es": "Participio I adverbial.",
+   "de": "Partizip I adverbial.",
+   "en": "Participle I as adverb."
+  },
+  "translation": {
+   "es": "Tanteando en la oscuridad, chocó con la mesa.",
+   "en": "Groping in the dark, he bumped into the table."
+  },
+  "hint": "tantear"
+ },
+ {
+  "id": "c2-eaaf426d2a5d",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Partizipialkonstruktionen",
+  "sentence": "Kurz nach Mitternacht in Berlin ___, ging er sofort ins Hotel.",
+  "answer": "angekommen",
+  "explanation": {
+   "es": "Participio II como frase.",
+   "de": "Partizipialsatz.",
+   "en": "Participle clause."
+  },
+  "translation": {
+   "es": "Llegado a Berlín poco después de medianoche, fue directamente al hotel.",
+   "en": "Having arrived in Berlin shortly after midnight, he went straight to the hotel."
+  },
+  "hint": "llegar"
+ },
+ {
+  "id": "c2-88fada5b94b6",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Gehobene Präpositionen",
+  "sentence": "___ der Umstände war das Ergebnis gut.",
+  "answer": "Angesichts",
+  "explanation": {
+   "es": "angesichts + Genitiv.",
+   "de": "angesichts + Genitiv.",
+   "en": "angesichts + genitive."
+  },
+  "translation": {
+   "es": "Dadas las circunstancias, el resultado fue bueno.",
+   "en": "Given the circumstances, the result was good."
+  },
+  "hint": "teniendo en cuenta"
+ },
+ {
+  "id": "c2-0f33bcafacce",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Gehobene Präpositionen",
+  "sentence": "___ seines Alters ist er noch sehr fit.",
+  "answer": "Ungeachtet",
+  "explanation": {
+   "es": "ungeachtet + Genitiv.",
+   "de": "ungeachtet + Genitiv.",
+   "en": "ungeachtet + genitive."
+  },
+  "translation": {
+   "es": "A pesar de su edad sigue en forma.",
+   "en": "Regardless of his age he is still very fit."
+  },
+  "hint": "a pesar de"
+ },
+ {
+  "id": "c2-7d04949389b8",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Gehobene Präpositionen",
+  "sentence": "___ des Vertrags ist eine Kündigung ausgeschlossen.",
+  "answer": "Laut",
+  "explanation": {
+   "es": "laut = según.",
+   "de": "laut = gemäß.",
+   "en": "laut = according to."
+  },
+  "translation": {
+   "es": "Según el contrato, se excluye la rescisión.",
+   "en": "According to the contract, termination is excluded."
+  },
+  "hint": "según"
+ },
+ {
+  "id": "c2-1e387ec78fb5",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Gehobene Präpositionen",
+  "sentence": "Dem Gesetz ___ ist das verboten.",
+  "answer": "zufolge",
+  "explanation": {
+   "es": "Dativ + zufolge (pospuesto).",
+   "de": "Dativ + zufolge (nachgestellt).",
+   "en": "Dative + zufolge (postposition)."
+  },
+  "translation": {
+   "es": "Según la ley, eso está prohibido.",
+   "en": "According to the law, that is forbidden."
+  },
+  "hint": "conforme a"
+ },
+ {
+  "id": "c2-56071099017b",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Gehobene Präpositionen",
+  "sentence": "___ der Vorschriften wurde das Gebäude geräumt.",
+  "answer": "Gemäß",
+  "explanation": {
+   "es": "gemäß + Dativ (o Genitiv).",
+   "de": "gemäß + Dativ.",
+   "en": "gemäß + dative."
+  },
+  "translation": {
+   "es": "Conforme a las normas se desalojó el edificio.",
+   "en": "In accordance with the regulations, the building was evacuated."
+  },
+  "hint": "conforme a"
+ },
+ {
+  "id": "c2-3198e4ce9b66",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Gehobene Präpositionen",
+  "sentence": "___ der Mitarbeiter wurde ein Fest organisiert.",
+  "answer": "Zugunsten",
+  "explanation": {
+   "es": "zugunsten + Genitiv.",
+   "de": "zugunsten + Genitiv.",
+   "en": "zugunsten + genitive."
+  },
+  "translation": {
+   "es": "Se organizó una fiesta en beneficio de los empleados.",
+   "en": "A party was organised for the benefit of the staff."
+  },
+  "hint": "en honor a / a favor de"
+ },
+ {
+  "id": "c2-b4352817fddc",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Gehobene Präpositionen",
+  "sentence": "___ mangelnder Beweise wurde er freigesprochen.",
+  "answer": "Mangels",
+  "explanation": {
+   "es": "mangels + Genitiv.",
+   "de": "mangels + Genitiv.",
+   "en": "mangels + genitive."
+  },
+  "translation": {
+   "es": "Fue absuelto por falta de pruebas.",
+   "en": "He was acquitted for lack of evidence."
+  },
+  "hint": "por falta de"
+ },
+ {
+  "id": "c2-b8f00662963a",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Gehobene Präpositionen",
+  "sentence": "___ einer Woche muss der Antrag eingehen.",
+  "answer": "Binnen",
+  "explanation": {
+   "es": "binnen + Dativ/Genitiv.",
+   "de": "binnen = innerhalb.",
+   "en": "binnen = within."
+  },
+  "translation": {
+   "es": "La solicitud debe llegar en una semana.",
+   "en": "The application must arrive within a week."
+  },
+  "hint": "dentro de"
+ },
+ {
+  "id": "c2-0783ae05569f",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Gehobene Präpositionen",
+  "sentence": "___ des Rathauses steht ein Brunnen.",
+  "answer": "Gegenüber",
+  "explanation": {
+   "es": "gegenüber (aquí con Genitiv, coloquial: Dativ).",
+   "de": "gegenüber.",
+   "en": "opposite."
+  },
+  "translation": {
+   "es": "Frente al ayuntamiento hay una fuente.",
+   "en": "Opposite the town hall there is a fountain."
+  },
+  "hint": "enfrente de"
+ },
+ {
+  "id": "c2-cff009919fc2",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Gehobene Präpositionen",
+  "sentence": "___ seiner Bemühungen blieb der Erfolg aus.",
+  "answer": "Trotz",
+  "explanation": {
+   "es": "trotz + Genitiv.",
+   "de": "trotz + Genitiv.",
+   "en": "trotz + genitive."
+  },
+  "translation": {
+   "es": "Pese a sus esfuerzos no hubo éxito.",
+   "en": "Despite his efforts, success failed to materialise."
+  },
+  "hint": "pese a"
+ },
+ {
+  "id": "c2-59d567134099",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Wortbildung",
+  "sentence": "Die Lage ist ___. (que no se puede ver con claridad)",
+  "answer": "unübersichtlich",
+  "explanation": {
+   "es": "un- + -lich.",
+   "de": "un- + -lich.",
+   "en": "un- + -lich."
+  },
+  "translation": {
+   "es": "La situación es confusa.",
+   "en": "The situation is confusing."
+  },
+  "hint": "übersehen"
+ },
+ {
+  "id": "c2-984299a66508",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Wortbildung",
+  "sentence": "Sein Verhalten war ___. (sin respeto)",
+  "answer": "respektlos",
+  "explanation": {
+   "es": "-los = sin.",
+   "de": "-los = ohne.",
+   "en": "-los = without."
+  },
+  "translation": {
+   "es": "Su comportamiento fue irrespetuoso.",
+   "en": "His behaviour was disrespectful."
+  },
+  "hint": "Respekt"
+ },
+ {
+  "id": "c2-68210e8841fa",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Wortbildung",
+  "sentence": "Diese Aufgabe ist kaum ___. (que se puede resolver)",
+  "answer": "lösbar",
+  "explanation": {
+   "es": "-bar = posible.",
+   "de": "-bar = möglich.",
+   "en": "-bar = possible."
+  },
+  "translation": {
+   "es": "Esta tarea apenas tiene solución.",
+   "en": "This task is hardly solvable."
+  },
+  "hint": "lösen"
+ },
+ {
+  "id": "c2-02ca59fabf67",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Wortbildung",
+  "sentence": "Die ___ der Daten dauerte Wochen. (analizar)",
+  "answer": "Auswertung",
+  "explanation": {
+   "es": "-ung forma sustantivos.",
+   "de": "-ung.",
+   "en": "-ung."
+  },
+  "translation": {
+   "es": "La evaluación de los datos duró semanas.",
+   "en": "Evaluating the data took weeks."
+  },
+  "hint": "auswerten"
+ },
+ {
+  "id": "c2-915b4b872378",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Wortbildung",
+  "sentence": "Das war eine ___ Entscheidung. (sin pensar)",
+  "answer": "unüberlegte",
+  "explanation": {
+   "es": "un- + Partizip.",
+   "de": "un- + Partizip.",
+   "en": "un- + participle."
+  },
+  "translation": {
+   "es": "Fue una decisión precipitada.",
+   "en": "That was a rash decision."
+  },
+  "hint": "überlegen"
+ },
+ {
+  "id": "c2-c8d54a40eaa0",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Wortbildung",
+  "sentence": "Er ist für seine ___ bekannt. (ser amable)",
+  "answer": "Freundlichkeit",
+  "explanation": {
+   "es": "-keit forma sustantivos.",
+   "de": "-keit.",
+   "en": "-keit."
+  },
+  "translation": {
+   "es": "Es conocido por su amabilidad.",
+   "en": "He is known for his friendliness."
+  },
+  "hint": "freundlich"
+ },
+ {
+  "id": "c2-073fa09d54bd",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Wortbildung",
+  "sentence": "Diese Haltung ist ___. (típico de un niño, negativo)",
+  "answer": "kindisch",
+  "explanation": {
+   "es": "-isch (negativo) vs. kindlich.",
+   "de": "kindisch (negativ).",
+   "en": "kindisch (pejorative)."
+  },
+  "translation": {
+   "es": "Esa actitud es infantil.",
+   "en": "That attitude is childish."
+  },
+  "hint": "Kind"
+ },
+ {
+  "id": "c2-7757490ccfa6",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Wortbildung",
+  "sentence": "Er hat eine sehr ___ Art. (como un niño, positivo)",
+  "answer": "kindliche",
+  "explanation": {
+   "es": "kindlich (neutral/positivo).",
+   "de": "kindlich (positiv).",
+   "en": "kindlich (positive)."
+  },
+  "translation": {
+   "es": "Tiene un carácter muy infantil (inocente).",
+   "en": "He has a very childlike manner."
+  },
+  "hint": "Kind"
+ },
+ {
+  "id": "c2-5869dedf2639",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Wortbildung",
+  "sentence": "Die ___ des Problems wurde unterschätzt. (ser complejo)",
+  "answer": "Komplexität",
+  "explanation": {
+   "es": "-ität.",
+   "de": "-ität.",
+   "en": "-ität."
+  },
+  "translation": {
+   "es": "Se subestimó la complejidad del problema.",
+   "en": "The complexity of the problem was underestimated."
+  },
+  "hint": "komplex"
+ },
+ {
+  "id": "c2-f41414cad798",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Wortbildung",
+  "sentence": "Der Plan erwies sich als ___. (no realizable)",
+  "answer": "undurchführbar",
+  "explanation": {
+   "es": "un- + -bar.",
+   "de": "un- + -bar.",
+   "en": "un- + -bar."
+  },
+  "translation": {
+   "es": "El plan resultó irrealizable.",
+   "en": "The plan proved unworkable."
+  },
+  "hint": "durchführen"
+ },
+ {
+  "id": "c2-d77d0ca194d7",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Korrelate",
+  "sentence": "Ich bestehe ___, dass du mitkommst.",
+  "answer": "darauf",
+  "explanation": {
+   "es": "Correlato: darauf.",
+   "de": "Korrelat darauf.",
+   "en": "Correlate darauf."
+  },
+  "translation": {
+   "es": "Insisto en que vengas.",
+   "en": "I insist that you come along."
+  },
+  "hint": "bestehen auf"
+ },
+ {
+  "id": "c2-ec7676328a9b",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Korrelate",
+  "sentence": "Es kommt ___ an, wie man es sagt.",
+  "answer": "darauf",
+  "explanation": {
+   "es": "Correlato: darauf.",
+   "de": "Korrelat darauf.",
+   "en": "Correlate darauf."
+  },
+  "translation": {
+   "es": "Depende de cómo se diga.",
+   "en": "It depends on how you say it."
+  },
+  "hint": "ankommen auf"
+ },
+ {
+  "id": "c2-6b2eff20cf4d",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Korrelate",
+  "sentence": "Er hat sich ___ gewöhnt, früh aufzustehen.",
+  "answer": "daran",
+  "explanation": {
+   "es": "Correlato: daran.",
+   "de": "Korrelat daran.",
+   "en": "Correlate daran."
+  },
+  "translation": {
+   "es": "Se ha acostumbrado a madrugar.",
+   "en": "He has got used to getting up early."
+  },
+  "hint": "sich gewöhnen an"
+ },
+ {
+  "id": "c2-68d4878d5220",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Korrelate",
+  "sentence": "Wir haben lange ___ diskutiert, ob es sinnvoll ist.",
+  "answer": "darüber",
+  "explanation": {
+   "es": "Correlato: darüber.",
+   "de": "Korrelat darüber.",
+   "en": "Correlate darüber."
+  },
+  "translation": {
+   "es": "Discutimos mucho sobre si tiene sentido.",
+   "en": "We discussed for a long time whether it makes sense."
+  },
+  "hint": "diskutieren über"
+ },
+ {
+  "id": "c2-ff8f5f1bf6ff",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Korrelate",
+  "sentence": "Sie zweifelt ___, dass er die Wahrheit sagt.",
+  "answer": "daran",
+  "explanation": {
+   "es": "Correlato: daran.",
+   "de": "Korrelat daran.",
+   "en": "Correlate daran."
+  },
+  "translation": {
+   "es": "Duda de que diga la verdad.",
+   "en": "She doubts that he's telling the truth."
+  },
+  "hint": "zweifeln an"
+ },
+ {
+  "id": "c2-3ff7a9cd3f4d",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Korrelate",
+  "sentence": "Das Problem besteht ___, dass niemand zuständig ist.",
+  "answer": "darin",
+  "explanation": {
+   "es": "Correlato: darin.",
+   "de": "Korrelat darin.",
+   "en": "Correlate darin."
+  },
+  "translation": {
+   "es": "El problema consiste en que nadie es responsable.",
+   "en": "The problem is that nobody is responsible."
+  },
+  "hint": "bestehen in"
+ },
+ {
+  "id": "c2-28c34c677f05",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Korrelate",
+  "sentence": "Er hat mich ___ abgehalten, einen Fehler zu machen.",
+  "answer": "davon",
+  "explanation": {
+   "es": "Correlato: davon.",
+   "de": "Korrelat davon.",
+   "en": "Correlate davon."
+  },
+  "translation": {
+   "es": "Me impidió cometer un error.",
+   "en": "He stopped me from making a mistake."
+  },
+  "hint": "abhalten von"
+ },
+ {
+  "id": "c2-784824011583",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Korrelate",
+  "sentence": "Ich freue mich schon ___, dich wiederzusehen.",
+  "answer": "darauf",
+  "explanation": {
+   "es": "Correlato: darauf.",
+   "de": "Korrelat darauf.",
+   "en": "Correlate darauf."
+  },
+  "translation": {
+   "es": "Ya tengo ganas de volver a verte.",
+   "en": "I'm looking forward to seeing you again."
+  },
+  "hint": "sich freuen auf"
+ },
+ {
+  "id": "c2-b7a7cfbdba91",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Korrelate",
+  "sentence": "Es liegt ___, dass die Daten fehlen.",
+  "answer": "daran",
+  "explanation": {
+   "es": "Correlato: daran.",
+   "de": "Korrelat daran.",
+   "en": "Correlate daran."
+  },
+  "translation": {
+   "es": "Se debe a que faltan datos.",
+   "en": "It's because the data is missing."
+  },
+  "hint": "liegen an"
+ },
+ {
+  "id": "c2-42da36ba991f",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Wortschatz",
+  "sentence": "Seine Argumente sind nicht ___. (convincente)",
+  "answer": "stichhaltig",
+  "explanation": {
+   "es": "stichhaltig = sólido.",
+   "de": "stichhaltig.",
+   "en": "sound, valid."
+  },
+  "translation": {
+   "es": "Sus argumentos no son sólidos.",
+   "en": "His arguments don't hold water."
+  },
+  "hint": "überzeugen",
+  "alternatives": [
+   "überzeugend"
+  ]
+ },
+ {
+  "id": "c2-dc20c952d2d8",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Wortschatz",
+  "sentence": "Die Ergebnisse sind ___, das heißt, man kann sie nicht klar deuten. (ambiguo)",
+  "answer": "mehrdeutig",
+  "explanation": {
+   "es": "mehrdeutig = ambiguo.",
+   "de": "mehrdeutig.",
+   "en": "ambiguous."
+  },
+  "translation": {
+   "es": "Los resultados son ambiguos.",
+   "en": "The results are ambiguous."
+  },
+  "alternatives": [
+   "zweideutig"
+  ]
+ },
+ {
+  "id": "c2-c7e426e1e914",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Wortschatz",
+  "sentence": "Er handelte ___ im Interesse der Firma. (exclusivamente)",
+  "answer": "ausschließlich",
+  "explanation": {
+   "es": "ausschließlich = solo.",
+   "de": "ausschließlich.",
+   "en": "exclusively."
+  },
+  "translation": {
+   "es": "Actuó exclusivamente en interés de la empresa.",
+   "en": "He acted solely in the interest of the company."
+  }
+ },
+ {
+  "id": "c2-b533db27dd04",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Wortschatz",
+  "sentence": "Die Lage ist äußerst ___. (delicada)",
+  "answer": "heikel",
+  "explanation": {
+   "es": "heikel = delicado.",
+   "de": "heikel.",
+   "en": "delicate, tricky."
+  },
+  "translation": {
+   "es": "La situación es sumamente delicada.",
+   "en": "The situation is extremely delicate."
+  }
+ },
+ {
+  "id": "c2-d420c7218978",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Wortschatz",
+  "sentence": "Die Debatte wurde zunehmend ___. (polémica, acalorada)",
+  "answer": "hitzig",
+  "explanation": {
+   "es": "hitzig = acalorado.",
+   "de": "hitzig.",
+   "en": "heated."
+  },
+  "translation": {
+   "es": "El debate se volvió cada vez más acalorado.",
+   "en": "The debate became increasingly heated."
+  }
+ },
+ {
+  "id": "c2-5f3ebcfddf95",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Wortschatz",
+  "sentence": "Der Unterschied ist ___. (insignificante)",
+  "answer": "geringfügig",
+  "explanation": {
+   "es": "geringfügig = mínimo.",
+   "de": "geringfügig.",
+   "en": "negligible, minor."
+  },
+  "translation": {
+   "es": "La diferencia es insignificante.",
+   "en": "The difference is minor."
+  }
+ },
+ {
+  "id": "c2-fd4ec4eb312f",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Wortschatz",
+  "sentence": "Sie hat den Plan ___ abgelehnt. (categóricamente)",
+  "answer": "kategorisch",
+  "explanation": {
+   "es": "kategorisch.",
+   "de": "kategorisch.",
+   "en": "categorically."
+  },
+  "translation": {
+   "es": "Rechazó el plan categóricamente.",
+   "en": "She categorically rejected the plan."
+  }
+ },
+ {
+  "id": "c2-17468997bc1c",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Wortschatz",
+  "sentence": "Seine Kritik war ___ berechtigt. (en parte)",
+  "answer": "teilweise",
+  "explanation": {
+   "es": "teilweise = en parte.",
+   "de": "teilweise.",
+   "en": "partly."
+  },
+  "translation": {
+   "es": "Su crítica estaba en parte justificada.",
+   "en": "His criticism was partly justified."
+  }
+ },
+ {
+  "id": "c2-7a896db78d96",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Wortschatz",
+  "sentence": "Die Firma steht vor dem ___. (ruina)",
+  "answer": "Ruin",
+  "explanation": {
+   "es": "vor dem Ruin stehen.",
+   "de": "vor dem Ruin stehen.",
+   "en": "face ruin."
+  },
+  "translation": {
+   "es": "La empresa está al borde de la ruina.",
+   "en": "The company is facing ruin."
+  }
+ },
+ {
+  "id": "c2-c35278c8a5fb",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Wortschatz",
+  "sentence": "Er gilt als ___ Kenner der Materie. (profundo)",
+  "answer": "profunder",
+  "explanation": {
+   "es": "profund = profundo; -er masc. nom.",
+   "de": "profund.",
+   "en": "profound."
+  },
+  "translation": {
+   "es": "Se le considera un profundo conocedor del tema.",
+   "en": "He is considered an expert on the subject."
+  }
+ },
+ {
+  "id": "c2-68985a1ad663",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Wortschatz",
+  "sentence": "Das ist ein ___ Irrtum. (muy extendido)",
+  "answer": "weitverbreiteter",
+  "explanation": {
+   "es": "weitverbreitet.",
+   "de": "weitverbreitet.",
+   "en": "widespread."
+  },
+  "translation": {
+   "es": "Es un error muy extendido.",
+   "en": "That is a widespread misconception."
+  },
+  "alternatives": [
+   "weit verbreiteter"
+  ]
+ },
+ {
+  "id": "c2-63d3a921b5fe",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Wortschatz",
+  "sentence": "Die Maßnahme ist ___ umstritten. (muy)",
+  "answer": "höchst",
+  "explanation": {
+   "es": "höchst = sumamente.",
+   "de": "höchst.",
+   "en": "highly."
+  },
+  "translation": {
+   "es": "La medida es muy controvertida.",
+   "en": "The measure is highly controversial."
+  }
+ },
+ {
+  "id": "c2-0892f199276a",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Wortschatz",
+  "sentence": "Der Autor ___ sich einer bildhaften Sprache. (servirse de)",
+  "answer": "bedient",
+  "explanation": {
+   "es": "sich + Genitiv bedienen.",
+   "de": "sich bedienen + Genitiv.",
+   "en": "make use of (+ genitive)."
+  },
+  "translation": {
+   "es": "El autor se sirve de un lenguaje figurado.",
+   "en": "The author makes use of figurative language."
+  },
+  "hint": "bedienen"
+ },
+ {
+  "id": "c2-dd02135bf2f4",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Wortschatz",
+  "sentence": "Er ist sich der Gefahr nicht ___. (consciente)",
+  "answer": "bewusst",
+  "explanation": {
+   "es": "sich + Gen. bewusst sein.",
+   "de": "sich Gen. bewusst sein.",
+   "en": "be aware of (+ genitive)."
+  },
+  "translation": {
+   "es": "No es consciente del peligro.",
+   "en": "He is not aware of the danger."
+  }
+ },
+ {
+  "id": "c2-3337cd426609",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Wortschatz",
+  "sentence": "Die Angeklagte wurde des Betrugs ___. (acusar, Partizip)",
+  "answer": "beschuldigt",
+  "explanation": {
+   "es": "jdn. + Gen. beschuldigen.",
+   "de": "beschuldigen + Genitiv.",
+   "en": "accuse of (+ genitive)."
+  },
+  "translation": {
+   "es": "La acusada fue acusada de fraude.",
+   "en": "The defendant was accused of fraud."
+  },
+  "hint": "beschuldigen"
+ },
+ {
+  "id": "c2-9833f0b65ed1",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Wortschatz",
+  "sentence": "Das ___ jeder Grundlage. (carecer)",
+  "answer": "entbehrt",
+  "explanation": {
+   "es": "entbehren + Genitiv.",
+   "de": "entbehren + Genitiv.",
+   "en": "lack (+ genitive)."
+  },
+  "translation": {
+   "es": "Eso carece de todo fundamento.",
+   "en": "That is completely unfounded."
+  },
+  "hint": "entbehren"
+ },
+ {
+  "id": "c2-c5df34553dce",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Wortschatz",
+  "sentence": "Wir ___ der Opfer. (recordar, formal)",
+  "answer": "gedenken",
+  "explanation": {
+   "es": "gedenken + Genitiv.",
+   "de": "gedenken + Genitiv.",
+   "en": "commemorate (+ genitive)."
+  },
+  "translation": {
+   "es": "Recordamos a las víctimas.",
+   "en": "We commemorate the victims."
+  },
+  "hint": "gedenken"
+ },
+ {
+  "id": "c2-cff7818ad35e",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Redewendungen",
+  "sentence": "Das ist nicht das Gelbe vom ___. (no es lo ideal)",
+  "answer": "Ei",
+  "explanation": {
+   "es": "das Gelbe vom Ei.",
+   "de": "das Gelbe vom Ei.",
+   "en": "not ideal."
+  },
+  "translation": {
+   "es": "No es lo ideal.",
+   "en": "That's not exactly ideal."
+  }
+ },
+ {
+  "id": "c2-6ef8adab194f",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Redewendungen",
+  "sentence": "Er hat den Nagel auf den ___ getroffen. (dar en el clavo)",
+  "answer": "Kopf",
+  "explanation": {
+   "es": "den Nagel auf den Kopf treffen.",
+   "de": "Redewendung.",
+   "en": "hit the nail on the head."
+  },
+  "translation": {
+   "es": "Dio en el clavo.",
+   "en": "He hit the nail on the head."
+  }
+ },
+ {
+  "id": "c2-54185b0d2a8e",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Redewendungen",
+  "sentence": "Sie hat ihm reinen ___ eingeschenkt. (decir la verdad)",
+  "answer": "Wein",
+  "explanation": {
+   "es": "reinen Wein einschenken.",
+   "de": "Redewendung.",
+   "en": "tell the plain truth."
+  },
+  "translation": {
+   "es": "Le dijo la verdad sin rodeos.",
+   "en": "She told him the plain truth."
+  }
+ },
+ {
+  "id": "c2-31317fd9a522",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Redewendungen",
+  "sentence": "Da liegt der ___ begraben. (ahí está el problema)",
+  "answer": "Hund",
+  "explanation": {
+   "es": "Da liegt der Hund begraben.",
+   "de": "Redewendung.",
+   "en": "that's the crux."
+  },
+  "translation": {
+   "es": "Ahí está el quid.",
+   "en": "That's the crux of the matter."
+  }
+ },
+ {
+  "id": "c2-131f848d489e",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Redewendungen",
+  "sentence": "Er hat sich aus dem ___ gemacht. (escaparse)",
+  "answer": "Staub",
+  "explanation": {
+   "es": "sich aus dem Staub machen.",
+   "de": "Redewendung.",
+   "en": "make off."
+  },
+  "translation": {
+   "es": "Se esfumó.",
+   "en": "He made himself scarce."
+  }
+ },
+ {
+  "id": "c2-a495185c048e",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Redewendungen",
+  "sentence": "Das ist ein Tropfen auf den heißen ___. (insuficiente)",
+  "answer": "Stein",
+  "explanation": {
+   "es": "Tropfen auf den heißen Stein.",
+   "de": "Redewendung.",
+   "en": "a drop in the ocean."
+  },
+  "translation": {
+   "es": "Es una gota en el océano.",
+   "en": "That's a drop in the ocean."
+  }
+ },
+ {
+  "id": "c2-0a7233adc24e",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Redewendungen",
+  "sentence": "Sie haben ihm einen Bären ___. (engañar, Perfekt)",
+  "answer": "aufgebunden",
+  "explanation": {
+   "es": "jdm. einen Bären aufbinden.",
+   "de": "Redewendung.",
+   "en": "pull someone's leg."
+  },
+  "translation": {
+   "es": "Le tomaron el pelo.",
+   "en": "They pulled his leg."
+  },
+  "hint": "aufbinden"
+ },
+ {
+  "id": "c2-3e3370d445fc",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Redewendungen",
+  "sentence": "Er nimmt kein ___ vor den Mund. (hablar claro)",
+  "answer": "Blatt",
+  "explanation": {
+   "es": "kein Blatt vor den Mund nehmen.",
+   "de": "Redewendung.",
+   "en": "not mince words."
+  },
+  "translation": {
+   "es": "No tiene pelos en la lengua.",
+   "en": "He doesn't mince his words."
+  }
+ },
+ {
+  "id": "c2-2e2edf10396b",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Redewendungen",
+  "sentence": "Wir sitzen alle im selben ___. (estar en la misma situación)",
+  "answer": "Boot",
+  "explanation": {
+   "es": "im selben Boot sitzen.",
+   "de": "Redewendung.",
+   "en": "be in the same boat."
+  },
+  "translation": {
+   "es": "Estamos todos en el mismo barco.",
+   "en": "We're all in the same boat."
+  }
+ },
+ {
+  "id": "c2-07c7a4a1e23c",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Redewendungen",
+  "sentence": "Das geht auf keine ___. (es inaceptable)",
+  "answer": "Kuhhaut",
+  "explanation": {
+   "es": "Das geht auf keine Kuhhaut.",
+   "de": "Redewendung.",
+   "en": "that's beyond the pale."
+  },
+  "translation": {
+   "es": "Eso es inaudito.",
+   "en": "That's beyond belief."
+  }
+ },
+ {
+  "id": "c2-0dcee16a5005",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Konjunktiv I",
+  "sentence": "Der Sprecher betonte, man ___ alles getan.",
+  "answer": "habe",
+  "explanation": {
+   "es": "Konjunktiv I: habe.",
+   "de": "Konjunktiv I.",
+   "en": "Konjunktiv I."
+  },
+  "translation": {
+   "es": "El portavoz subrayó que se había hecho todo.",
+   "en": "The spokesperson stressed that everything had been done."
+  },
+  "hint": "haben"
+ },
+ {
+  "id": "c2-8ff3d0a819da",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Konjunktiv I",
+  "sentence": "Sie erklärte, sie ___ nichts davon gewusst.",
+  "answer": "habe",
+  "explanation": {
+   "es": "Konjunktiv I.",
+   "de": "Konjunktiv I.",
+   "en": "Konjunktiv I."
+  },
+  "translation": {
+   "es": "Declaró que no sabía nada de ello.",
+   "en": "She stated that she had known nothing about it."
+  },
+  "hint": "haben"
+ },
+ {
+  "id": "c2-2e7ba66de2b7",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Konjunktiv I",
+  "sentence": "Es heißt, der Minister ___ zurücktreten.",
+  "answer": "wolle",
+  "explanation": {
+   "es": "Konjunktiv I: wolle.",
+   "de": "Konjunktiv I.",
+   "en": "Konjunktiv I."
+  },
+  "translation": {
+   "es": "Se dice que el ministro quiere dimitir.",
+   "en": "It is said that the minister wants to resign."
+  },
+  "hint": "wollen"
+ },
+ {
+  "id": "c2-f70c33d6b2b8",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Konjunktiv I",
+  "sentence": "Man ___ sich vor Augen, was das bedeutet. (imperativo formal)",
+  "answer": "halte",
+  "explanation": {
+   "es": "Konjunktiv I como imperativo.",
+   "de": "Konjunktiv I als Aufforderung.",
+   "en": "Konjunktiv I as exhortation."
+  },
+  "translation": {
+   "es": "Imagínese lo que eso significa.",
+   "en": "Let us consider what that means."
+  },
+  "hint": "halten"
+ },
+ {
+  "id": "c2-c26ee55a538f",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Konjunktiv I",
+  "sentence": "Er sagte, er ___ morgen wieder da.",
+  "answer": "sei",
+  "explanation": {
+   "es": "Konjunktiv I: sei.",
+   "de": "Konjunktiv I.",
+   "en": "Konjunktiv I."
+  },
+  "translation": {
+   "es": "Dijo que mañana volvería.",
+   "en": "He said he would be back tomorrow."
+  },
+  "hint": "sein"
+ },
+ {
+  "id": "c2-547bbc4fc96b",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Subjektive Modalverben",
+  "sentence": "Er ___ gestern in Paris gewesen sein, sagt man. (dicen que)",
+  "answer": "soll",
+  "explanation": {
+   "es": "sollen = según dicen.",
+   "de": "sollen = Hörensagen.",
+   "en": "sollen = reportedly."
+  },
+  "translation": {
+   "es": "Dicen que ayer estuvo en París.",
+   "en": "He is said to have been in Paris yesterday."
+  },
+  "hint": "sollen"
+ },
+ {
+  "id": "c2-4a2c4c3e20c5",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Subjektive Modalverben",
+  "sentence": "Sie ___ die Wahrheit gesagt haben, aber niemand glaubt es. (afirma)",
+  "answer": "will",
+  "explanation": {
+   "es": "wollen = afirma.",
+   "de": "wollen = Behauptung.",
+   "en": "wollen = claims."
+  },
+  "translation": {
+   "es": "Afirma haber dicho la verdad.",
+   "en": "She claims to have told the truth."
+  },
+  "hint": "wollen"
+ },
+ {
+  "id": "c2-4b74d311b34b",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Subjektive Modalverben",
+  "sentence": "Das ___ ein Irrtum sein. (seguramente)",
+  "answer": "muss",
+  "explanation": {
+   "es": "müssen = certeza.",
+   "de": "müssen = sicher.",
+   "en": "müssen = must be."
+  },
+  "translation": {
+   "es": "Eso tiene que ser un error.",
+   "en": "That must be a mistake."
+  },
+  "hint": "müssen"
+ },
+ {
+  "id": "c2-7ce1703baca1",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Subjektive Modalverben",
+  "sentence": "Er ___ etwa vierzig sein. (supongo)",
+  "answer": "dürfte",
+  "explanation": {
+   "es": "dürfte = probablemente.",
+   "de": "dürfte = wahrscheinlich.",
+   "en": "dürfte = probably."
+  },
+  "translation": {
+   "es": "Tendrá unos cuarenta años.",
+   "en": "He's probably about forty."
+  },
+  "hint": "dürfen (Konj. II)"
+ },
+ {
+  "id": "c2-80aaf8791f2a",
+  "level": "C2",
+  "kind": "gap",
+  "topic": "Subjektive Modalverben",
+  "sentence": "Sie ___ unmöglich davon gewusst haben. (imposible)",
+  "answer": "kann",
+  "explanation": {
+   "es": "kann unmöglich.",
+   "de": "kann unmöglich.",
+   "en": "can't possibly."
+  },
+  "translation": {
+   "es": "Es imposible que lo supiera.",
+   "en": "She can't possibly have known about it."
+  },
+  "hint": "können"
+ },
+ {
+  "id": "c2-ba720ba597af",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Angesichts der angespannten Haushaltslage müssen sämtliche Ausgaben überprüft werden.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Ante la tensa situación presupuestaria, deben revisarse todos los gastos.",
+   "en": "Given the tight budget situation, all expenditure must be reviewed."
+  }
+ },
+ {
+  "id": "c2-bb9f83fd1735",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Hätte man rechtzeitig gehandelt, wäre der Schaden begrenzt geblieben.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Si se hubiera actuado a tiempo, el daño habría sido limitado.",
+   "en": "Had action been taken in time, the damage would have been limited."
+  }
+ },
+ {
+  "id": "c2-d1fc62bbb88f",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Der Vorstand soll von den Unregelmäßigkeiten gewusst haben.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Se dice que la junta sabía de las irregularidades.",
+   "en": "The board is said to have known about the irregularities."
+  }
+ },
+ {
+  "id": "c2-9e61fe3107f8",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die von der Kommission vorgelegten Vorschläge stießen auf heftige Kritik.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Las propuestas presentadas por la comisión recibieron duras críticas.",
+   "en": "The proposals presented by the commission met with fierce criticism."
+  }
+ },
+ {
+  "id": "c2-72020e438b99",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Ungeachtet aller Bedenken wurde das Projekt fortgesetzt.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Pese a todas las objeciones, el proyecto continuó.",
+   "en": "Regardless of all concerns, the project was continued."
+  }
+ },
+ {
+  "id": "c2-179cb4089835",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Es bedarf einer grundlegenden Reform des Bildungswesens.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Se necesita una reforma fundamental del sistema educativo.",
+   "en": "A fundamental reform of the education system is needed."
+  }
+ },
+ {
+  "id": "c2-b78e3d483c2d",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Opposition warf der Regierung Versagen auf ganzer Linie vor.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "La oposición acusó al gobierno de un fracaso total.",
+   "en": "The opposition accused the government of failure across the board."
+  }
+ },
+ {
+  "id": "c2-4bc3b8549d5d",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Sollte sich die Lage verschärfen, wird eine Sondersitzung einberufen.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Si la situación empeora, se convocará una sesión extraordinaria.",
+   "en": "Should the situation worsen, a special session will be called."
+  }
+ },
+ {
+  "id": "c2-993df26ab698",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Grenze zwischen Fiktion und Wirklichkeit verschwimmt zusehends.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "La frontera entre ficción y realidad se difumina cada vez más.",
+   "en": "The line between fiction and reality is becoming increasingly blurred."
+  }
+ },
+ {
+  "id": "c2-2973d81d8952",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Er bediente sich einer überaus bildhaften Ausdrucksweise.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Se sirvió de un modo de expresión muy figurado.",
+   "en": "He made use of an extremely figurative mode of expression."
+  }
+ },
+ {
+  "id": "c2-81dac05c7d28",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Studie lässt keine eindeutigen Rückschlüsse zu.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "El estudio no permite conclusiones claras.",
+   "en": "The study does not allow any clear conclusions."
+  }
+ },
+ {
+  "id": "c2-f1a6e84898b3",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Wer sich dieser Verantwortung entzieht, handelt fahrlässig.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Quien elude esta responsabilidad actúa con negligencia.",
+   "en": "Anyone who evades this responsibility is acting negligently."
+  }
+ },
+ {
+  "id": "c2-eaae0df630d2",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Der Autor bezeichnet die Moderne als ein unvollendetes Projekt.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "El autor califica la modernidad de proyecto inacabado.",
+   "en": "The author describes modernity as an unfinished project."
+  }
+ },
+ {
+  "id": "c2-62e4143809bb",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Mangels ausreichender Beweise musste das Verfahren eingestellt werden.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Por falta de pruebas suficientes hubo que archivar el proceso.",
+   "en": "For lack of sufficient evidence, the proceedings had to be dropped."
+  }
+ },
+ {
+  "id": "c2-cc99192d4b98",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Verhandlungen gerieten aufgrund unvereinbarer Positionen ins Stocken.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Las negociaciones se estancaron por posiciones incompatibles.",
+   "en": "The negotiations stalled because of irreconcilable positions."
+  }
+ },
+ {
+  "id": "c2-e086a4eff84c",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Es ist nicht von der Hand zu weisen, dass Fehler gemacht wurden.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "No se puede negar que se cometieron errores.",
+   "en": "It cannot be denied that mistakes were made."
+  }
+ },
+ {
+  "id": "c2-c394043a6042",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Inszenierung besticht durch ihre schlichte Eleganz.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "La puesta en escena cautiva por su sencilla elegancia.",
+   "en": "The production captivates with its simple elegance."
+  }
+ },
+ {
+  "id": "c2-404768f8f99f",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Was auch immer geschehen mag, wir halten an unserem Plan fest.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Pase lo que pase, mantenemos nuestro plan.",
+   "en": "Whatever may happen, we are sticking to our plan."
+  }
+ },
+ {
+  "id": "c2-b6ecf0571776",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Zahl der Pendler hat sich binnen eines Jahrzehnts verdoppelt.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "El número de viajeros diarios se ha duplicado en una década.",
+   "en": "The number of commuters has doubled within a decade."
+  }
+ },
+ {
+  "id": "c2-526842c17899",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Dem Bericht zufolge ist die Arbeitslosigkeit leicht gesunken.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Según el informe, el desempleo ha bajado ligeramente.",
+   "en": "According to the report, unemployment has fallen slightly."
+  }
+ },
+ {
+  "id": "c2-e4908dd96f60",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Philosophin plädiert für einen behutsamen Umgang mit Technologie.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "La filósofa aboga por un uso cuidadoso de la tecnología.",
+   "en": "The philosopher argues for a cautious approach to technology."
+  }
+ },
+ {
+  "id": "c2-cd2500a70c84",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Er ist sich der Tragweite seiner Entscheidung durchaus bewusst.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Es plenamente consciente del alcance de su decisión.",
+   "en": "He is fully aware of the implications of his decision."
+  }
+ },
+ {
+  "id": "c2-0324e37eb2a9",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Das Gericht hat die Klage als unbegründet abgewiesen.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "El tribunal desestimó la demanda por infundada.",
+   "en": "The court dismissed the lawsuit as unfounded."
+  }
+ },
+ {
+  "id": "c2-e0997c93dcdc",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Thesen des Buches sind weder neu noch sonderlich originell.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Las tesis del libro no son ni nuevas ni especialmente originales.",
+   "en": "The book's theses are neither new nor particularly original."
+  }
+ },
+ {
+  "id": "c2-fdb7e91f69f3",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "In Anbetracht der Umstände ist das Ergebnis beachtlich.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Teniendo en cuenta las circunstancias, el resultado es notable.",
+   "en": "In view of the circumstances, the result is remarkable."
+  }
+ },
+ {
+  "id": "c2-026e02c5f0c0",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Der Gesetzentwurf sieht weitreichende Änderungen im Mietrecht vor.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "El proyecto de ley prevé amplios cambios en el derecho de alquiler.",
+   "en": "The bill provides for far-reaching changes in tenancy law."
+  }
+ },
+ {
+  "id": "c2-608f91690703",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Ausstellung widmet sich dem Spätwerk des Malers.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "La exposición se dedica a la obra tardía del pintor.",
+   "en": "The exhibition is devoted to the painter's late work."
+  }
+ },
+ {
+  "id": "c2-2c8a0c4abaeb",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Es steht außer Frage, dass gehandelt werden muss.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Está fuera de duda que hay que actuar.",
+   "en": "It is beyond question that action must be taken."
+  }
+ },
+ {
+  "id": "c2-2677975c13b9",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Forscherin hält die Ergebnisse für nicht übertragbar.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "La investigadora considera que los resultados no son transferibles.",
+   "en": "The researcher considers the results not transferable."
+  }
+ },
+ {
+  "id": "c2-7e6d0e626ff1",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Seinen Ausführungen lag ein grundlegendes Missverständnis zugrunde.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Sus explicaciones se basaban en un malentendido fundamental.",
+   "en": "His remarks were based on a fundamental misunderstanding."
+  }
+ },
+ {
+  "id": "c2-33d02d59a01f",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Krise hat die Schwächen des Systems schonungslos offengelegt.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "La crisis ha dejado al descubierto sin piedad las debilidades del sistema.",
+   "en": "The crisis has ruthlessly exposed the weaknesses of the system."
+  }
+ },
+ {
+  "id": "c2-759cf5d93c9f",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Man möge mir die Offenheit verzeihen.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Que se me perdone la franqueza.",
+   "en": "May my frankness be forgiven."
+  }
+ },
+ {
+  "id": "c2-67147154dc16",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Firma sieht sich mit erheblichen Schadensersatzforderungen konfrontiert.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "La empresa se enfrenta a considerables reclamaciones de indemnización.",
+   "en": "The company is facing considerable claims for damages."
+  }
+ },
+ {
+  "id": "c2-f556427f31ae",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Der Roman spielt im Berlin der Zwanzigerjahre.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "La novela transcurre en el Berlín de los años veinte.",
+   "en": "The novel is set in 1920s Berlin."
+  }
+ },
+ {
+  "id": "c2-5e6f7269e72a",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Maßnahmen zeigen bislang kaum die erhoffte Wirkung.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Las medidas apenas muestran por ahora el efecto esperado.",
+   "en": "So far the measures have hardly shown the hoped-for effect."
+  }
+ },
+ {
+  "id": "c2-93bd68d04b0f",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Sie wies jegliche Verantwortung entschieden von sich.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Rechazó tajantemente cualquier responsabilidad.",
+   "en": "She firmly rejected any responsibility."
+  }
+ },
+ {
+  "id": "c2-01ef70956570",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Debatte wird zunehmend von Polemik überlagert.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "El debate está cada vez más dominado por la polémica.",
+   "en": "The debate is increasingly overshadowed by polemics."
+  }
+ },
+ {
+  "id": "c2-b208fc3f750c",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Zweifellos handelt es sich um einen Wendepunkt in der Geschichte.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Sin duda se trata de un punto de inflexión en la historia.",
+   "en": "Undoubtedly this is a turning point in history."
+  }
+ },
+ {
+  "id": "c2-9f5ba33a5180",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Kosten belaufen sich auf schätzungsweise drei Millionen Euro.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Los costes ascienden a unos tres millones de euros.",
+   "en": "The costs amount to an estimated three million euros."
+  }
+ },
+ {
+  "id": "c2-0321c1c3933e",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Ministerin kündigte an, die Vorwürfe lückenlos aufzuklären.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "La ministra anunció que aclararía las acusaciones por completo.",
+   "en": "The minister announced that the allegations would be fully investigated."
+  }
+ },
+ {
+  "id": "c2-55a890370fe9",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Diese Annahme erweist sich bei näherer Betrachtung als haltlos.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Esta suposición resulta infundada al examinarla de cerca.",
+   "en": "On closer inspection, this assumption proves untenable."
+  }
+ },
+ {
+  "id": "c2-85c9d08c07a9",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Der Fluss trat infolge der heftigen Regenfälle über die Ufer.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "El río se desbordó a causa de las fuertes lluvias.",
+   "en": "The river burst its banks as a result of the heavy rain."
+  }
+ },
+ {
+  "id": "c2-8d31dcea1f23",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Frage nach dem Sinn des Lebens beschäftigt die Menschheit seit jeher.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "La pregunta por el sentido de la vida ocupa a la humanidad desde siempre.",
+   "en": "The question of the meaning of life has always occupied humanity."
+  }
+ },
+ {
+  "id": "c2-db9154aed7c5",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Wenngleich die Zahlen ermutigend sind, ist Vorsicht geboten.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Aunque las cifras son alentadoras, hay que ser prudentes.",
+   "en": "Although the figures are encouraging, caution is advised."
+  }
+ },
+ {
+  "id": "c2-274332345ac6",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Der Verlag hat sich bereit erklärt, die Rechte abzutreten.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "La editorial se ha declarado dispuesta a ceder los derechos.",
+   "en": "The publisher has agreed to transfer the rights."
+  }
+ },
+ {
+  "id": "c2-714ab4ed7592",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Gewerkschaft drohte mit einem unbefristeten Streik.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "El sindicato amenazó con una huelga indefinida.",
+   "en": "The union threatened an indefinite strike."
+  }
+ },
+ {
+  "id": "c2-847bc491f1aa",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Das Phänomen lässt sich nicht ohne Weiteres erklären.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "El fenómeno no se puede explicar sin más.",
+   "en": "The phenomenon cannot easily be explained."
+  }
+ },
+ {
+  "id": "c2-55d20c516ca7",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Rede war gespickt mit Anspielungen auf die Vergangenheit.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "El discurso estaba plagado de alusiones al pasado.",
+   "en": "The speech was peppered with allusions to the past."
+  }
+ },
+ {
+  "id": "c2-722d9c80cafb",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Er gilt als einer der einflussreichsten Denker seiner Generation.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Se le considera uno de los pensadores más influyentes de su generación.",
+   "en": "He is regarded as one of the most influential thinkers of his generation."
+  }
+ },
+ {
+  "id": "c2-b8a34ec26efc",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Entscheidung stieß in weiten Teilen der Bevölkerung auf Unverständnis.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "La decisión fue incomprendida por amplios sectores de la población.",
+   "en": "The decision met with incomprehension among large parts of the population."
+  }
+ },
+ {
+  "id": "c2-c6734f853421",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Je länger man darüber nachdenkt, desto rätselhafter wird es.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Cuanto más se piensa en ello, más enigmático resulta.",
+   "en": "The longer one thinks about it, the more puzzling it becomes."
+  }
+ },
+ {
+  "id": "c2-dcad576b4355",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Firma hat ihren Hauptsitz ins Ausland verlagert.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "La empresa ha trasladado su sede al extranjero.",
+   "en": "The company has moved its headquarters abroad."
+  }
+ },
+ {
+  "id": "c2-a025b5a79827",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Nicht zuletzt deshalb ist das Vertrauen in die Politik gesunken.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "No en último lugar por eso ha caído la confianza en la política.",
+   "en": "Not least for this reason, trust in politics has declined."
+  }
+ },
+ {
+  "id": "c2-e0911db460d0",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Gleichberechtigung ist längst noch nicht verwirklicht.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "La igualdad de derechos aún está lejos de hacerse realidad.",
+   "en": "Equality is still far from being achieved."
+  }
+ },
+ {
+  "id": "c2-415ffa2b56a7",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Der Dirigent verlieh dem Werk eine ungewohnte Leichtigkeit.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "El director dio a la obra una ligereza inusual.",
+   "en": "The conductor gave the work an unusual lightness."
+  }
+ },
+ {
+  "id": "c2-0c0f7de36234",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Grundrechte dürfen keinesfalls angetastet werden.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Los derechos fundamentales no deben tocarse en ningún caso.",
+   "en": "Fundamental rights must under no circumstances be infringed."
+  }
+ },
+ {
+  "id": "c2-a18df52ca817",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Erst im Nachhinein wurde das Ausmaß der Katastrophe deutlich.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Solo a posteriori se vio la magnitud de la catástrofe.",
+   "en": "Only in hindsight did the extent of the disaster become clear."
+  }
+ },
+ {
+  "id": "c2-10130982c93d",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Das Unternehmen setzt verstärkt auf erneuerbare Energien.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "La empresa apuesta cada vez más por las energías renovables.",
+   "en": "The company is increasingly focusing on renewable energy."
+  }
+ },
+ {
+  "id": "c2-b654e0fe6ceb",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Abgeordneten konnten sich auf keinen Kompromiss einigen.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Los diputados no lograron ponerse de acuerdo en un compromiso.",
+   "en": "The MPs could not agree on a compromise."
+  }
+ },
+ {
+  "id": "c2-a0358fe60d17",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Lektüre dieses Essays sei jedem wärmstens empfohlen.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "La lectura de este ensayo se recomienda encarecidamente a todos.",
+   "en": "Reading this essay is warmly recommended to everyone."
+  }
+ },
+ {
+  "id": "c2-0b010f11a58e",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Der Vorfall wirft ein schlechtes Licht auf die Behörde.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "El incidente deja en mal lugar a la autoridad.",
+   "en": "The incident reflects badly on the authority."
+  }
+ },
+ {
+  "id": "c2-723397866a05",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Er hat sich jahrelang für die Rechte von Geflüchteten eingesetzt.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Durante años se ha comprometido con los derechos de los refugiados.",
+   "en": "For years he campaigned for the rights of refugees."
+  }
+ },
+ {
+  "id": "c2-faa76aa11925",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Das Gutachten kommt zu einem vernichtenden Urteil.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "El dictamen llega a una conclusión demoledora.",
+   "en": "The expert report reaches a devastating verdict."
+  }
+ },
+ {
+  "id": "c2-d62bf0e4f090",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Pointe des Textes erschließt sich erst beim zweiten Lesen.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "La gracia del texto solo se capta en la segunda lectura.",
+   "en": "The point of the text only becomes clear on a second reading."
+  }
+ },
+ {
+  "id": "c2-82922d19a0c7",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Selbst wenn er recht hätte, wäre sein Ton unangemessen.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Aunque tuviera razón, su tono sería inapropiado.",
+   "en": "Even if he were right, his tone would be inappropriate."
+  }
+ },
+ {
+  "id": "c2-e61c5ab8a5e4",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Digitalisierung verändert die Arbeitswelt grundlegend.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "La digitalización transforma el mundo laboral de raíz.",
+   "en": "Digitalisation is fundamentally changing the world of work."
+  }
+ },
+ {
+  "id": "c2-c1a9a41a5f19",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Infolgedessen wurden sämtliche Flüge gestrichen.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "En consecuencia se cancelaron todos los vuelos.",
+   "en": "As a result, all flights were cancelled."
+  }
+ },
+ {
+  "id": "c2-d5cfba3010f1",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Künstlerin entzieht sich jeder eindeutigen Zuordnung.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "La artista escapa a cualquier clasificación clara.",
+   "en": "The artist defies any clear categorisation."
+  }
+ },
+ {
+  "id": "c2-2daa15385777",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Er ließ keinen Zweifel daran, dass er kandidieren wird.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "No dejó lugar a dudas de que se presentará.",
+   "en": "He left no doubt that he will stand as a candidate."
+  }
+ },
+ {
+  "id": "c2-19f1422202d3",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Zuständigkeiten sind nach wie vor nicht eindeutig geregelt.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Las competencias siguen sin estar claramente reguladas.",
+   "en": "Responsibilities are still not clearly defined."
+  }
+ },
+ {
+  "id": "c2-703923fbf2cc",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Der Fund gilt als archäologische Sensation.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "El hallazgo se considera una sensación arqueológica.",
+   "en": "The find is regarded as an archaeological sensation."
+  }
+ },
+ {
+  "id": "c2-9879e99d9961",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Es wäre verfehlt, daraus voreilige Schlüsse zu ziehen.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Sería un error sacar conclusiones precipitadas de ello.",
+   "en": "It would be wrong to draw hasty conclusions from this."
+  }
+ },
+ {
+  "id": "c2-0d5c80997020",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Firma räumte ein, die Risiken unterschätzt zu haben.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "La empresa admitió haber subestimado los riesgos.",
+   "en": "The company admitted to having underestimated the risks."
+  }
+ },
+ {
+  "id": "c2-240812d5e2c4",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Gedichte zeugen von einer tiefen Melancholie.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Los poemas dan testimonio de una profunda melancolía.",
+   "en": "The poems bear witness to a deep melancholy."
+  }
+ },
+ {
+  "id": "c2-f11bf0b7e943",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Vor diesem Hintergrund erscheint die Entscheidung nachvollziehbar.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "En este contexto, la decisión parece comprensible.",
+   "en": "Against this background, the decision seems understandable."
+  }
+ },
+ {
+  "id": "c2-a7dfa8422d80",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Proteste griffen rasch auf andere Städte über.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Las protestas se extendieron rápidamente a otras ciudades.",
+   "en": "The protests quickly spread to other cities."
+  }
+ },
+ {
+  "id": "c2-479397d53ca3",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Der Sachverhalt ist komplizierter, als er auf den ersten Blick scheint.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "El asunto es más complicado de lo que parece a primera vista.",
+   "en": "The matter is more complicated than it seems at first glance."
+  }
+ },
+ {
+  "id": "c2-f5a3b66e008e",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Opposition fordert eine lückenlose Aufklärung des Skandals.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "La oposición exige un esclarecimiento completo del escándalo.",
+   "en": "The opposition is demanding a full investigation of the scandal."
+  }
+ },
+ {
+  "id": "c2-434b35bc055f",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Er verfügt über ein bemerkenswertes Gespür für Sprache.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Tiene un notable sentido del lenguaje.",
+   "en": "He has a remarkable feel for language."
+  }
+ },
+ {
+  "id": "c2-a4d49c62788a",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Nur durch gemeinsame Anstrengungen lässt sich der Klimawandel eindämmen.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Solo con esfuerzos conjuntos se puede frenar el cambio climático.",
+   "en": "Only through joint efforts can climate change be curbed."
+  }
+ },
+ {
+  "id": "c2-d93fe7b6b8a7",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Aufführung wurde mit stehenden Ovationen gefeiert.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "La representación fue celebrada con una ovación en pie.",
+   "en": "The performance was celebrated with a standing ovation."
+  }
+ },
+ {
+  "id": "c2-cac75c8571c9",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Der Text weist zahlreiche Widersprüche auf.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "El texto presenta numerosas contradicciones.",
+   "en": "The text contains numerous contradictions."
+  }
+ },
+ {
+  "id": "c2-e0e6fac08697",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Diesem Argument ist entgegenzuhalten, dass die Daten veraltet sind.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "A este argumento hay que objetar que los datos están desactualizados.",
+   "en": "Against this argument, it must be said that the data is outdated."
+  }
+ },
+ {
+  "id": "c2-7b4410b14b95",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Sie trat mit sofortiger Wirkung von ihrem Amt zurück.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Dimitió de su cargo con efecto inmediato.",
+   "en": "She resigned from her post with immediate effect."
+  }
+ },
+ {
+  "id": "c2-81746a476052",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Ausgaben für Rüstung sind drastisch gestiegen.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "El gasto en armamento ha aumentado drásticamente.",
+   "en": "Spending on arms has risen drastically."
+  }
+ },
+ {
+  "id": "c2-549140d08dad",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Er pflegt seine Vorträge mit Anekdoten aufzulockern.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Suele amenizar sus conferencias con anécdotas.",
+   "en": "He tends to liven up his lectures with anecdotes."
+  }
+ },
+ {
+  "id": "c2-f99e6af8a261",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Bevölkerung wurde aufgefordert, Ruhe zu bewahren.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Se pidió a la población que mantuviera la calma.",
+   "en": "The population was asked to remain calm."
+  }
+ },
+ {
+  "id": "c2-0fd7926468de",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Untersuchung förderte erstaunliche Erkenntnisse zutage.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "La investigación sacó a la luz conocimientos sorprendentes.",
+   "en": "The investigation brought astonishing findings to light."
+  }
+ },
+ {
+  "id": "c2-ff34acbb4d58",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Wie dem auch sei, eine Lösung muss her.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Sea como sea, hace falta una solución.",
+   "en": "Be that as it may, a solution is needed."
+  }
+ },
+ {
+  "id": "c2-4a9a610c73ae",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Der Verdacht erhärtete sich im Laufe der Ermittlungen.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "La sospecha se confirmó en el curso de la investigación.",
+   "en": "The suspicion was substantiated in the course of the investigation."
+  }
+ },
+ {
+  "id": "c2-57effa8327d5",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Regierung steht vor einer kaum lösbaren Aufgabe.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "El gobierno se enfrenta a una tarea casi irresoluble.",
+   "en": "The government faces an almost insoluble task."
+  }
+ },
+ {
+  "id": "c2-1ddd2c46831d",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Das Museum beherbergt eine der bedeutendsten Sammlungen Europas.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "El museo alberga una de las colecciones más importantes de Europa.",
+   "en": "The museum houses one of the most important collections in Europe."
+  }
+ },
+ {
+  "id": "c2-6937ba4e7b24",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Der Vertrag wurde unter strengster Geheimhaltung ausgehandelt.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "El tratado se negoció bajo el más estricto secreto.",
+   "en": "The treaty was negotiated in the strictest secrecy."
+  }
+ },
+ {
+  "id": "c2-f14b79362252",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Den Ausschlag gab letztlich das Votum der Jugend.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Al final fue decisivo el voto de los jóvenes.",
+   "en": "In the end, the youth vote tipped the balance."
+  }
+ },
+ {
+  "id": "c2-2bef2e5edb14",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Er hat sich um die Stadt verdient gemacht.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Ha prestado grandes servicios a la ciudad.",
+   "en": "He has rendered great service to the city."
+  }
+ },
+ {
+  "id": "c2-82d9c64cc251",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Rahmenbedingungen haben sich grundlegend gewandelt.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Las condiciones generales han cambiado radicalmente.",
+   "en": "The general conditions have changed fundamentally."
+  }
+ },
+ {
+  "id": "c2-a87b2b1b82ce",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Einwände dieser Art sind keineswegs aus der Luft gegriffen.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Las objeciones de este tipo no son en absoluto infundadas.",
+   "en": "Objections of this kind are by no means plucked out of thin air."
+  }
+ },
+ {
+  "id": "c2-dee20b52c983",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Ergebnisse bedürfen einer sorgfältigen Prüfung.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Los resultados requieren un examen cuidadoso.",
+   "en": "The results require careful examination."
+  }
+ },
+ {
+  "id": "c2-c37d2fd18013",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Er nahm die Auszeichnung stellvertretend für sein Team entgegen.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Recibió el premio en nombre de su equipo.",
+   "en": "He accepted the award on behalf of his team."
+  }
+ },
+ {
+  "id": "c2-fa491fa8fcaf",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Grenzen des Wachstums sind längst erreicht.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "Los límites del crecimiento se alcanzaron hace tiempo.",
+   "en": "The limits to growth have long since been reached."
+  }
+ },
+ {
+  "id": "c2-7de735cc98c7",
+  "level": "C2",
+  "kind": "dictation",
+  "topic": "Diktat",
+  "sentence": "",
+  "answer": "Die Begründung des Urteils umfasst über zweihundert Seiten.",
+  "explanation": {
+   "es": "Escucha con atención: mayúsculas, ß y comas.",
+   "de": "Achte auf Großschreibung, ß und Kommas.",
+   "en": "Watch capitals, ß and commas."
+  },
+  "translation": {
+   "es": "La fundamentación de la sentencia abarca más de doscientas páginas.",
+   "en": "The reasoning behind the verdict runs to over two hundred pages."
+  }
+ },
+ {
+  "id": "c2-dd4725682356",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Die Reform tritt nächstes Jahr in Macht.",
+  "answer": "Macht",
+  "explanation": {
+   "es": "in Kraft treten.",
+   "de": "in Kraft treten.",
+   "en": "in Kraft treten."
+  },
+  "translation": {
+   "es": "La reforma entra en vigor el próximo año.",
+   "en": "The reform comes into force next year."
+  },
+  "hint": "Kraft"
+ },
+ {
+  "id": "c2-f3d042882996",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Wir sollten diese Möglichkeit in Betracht nehmen.",
+  "answer": "nehmen",
+  "explanation": {
+   "es": "in Betracht ziehen.",
+   "de": "in Betracht ziehen.",
+   "en": "in Betracht ziehen."
+  },
+  "translation": {
+   "es": "Deberíamos considerar esta posibilidad.",
+   "en": "We should consider this possibility."
+  },
+  "hint": "ziehen"
+ },
+ {
+  "id": "c2-2feb6b1bb859",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Er hat zu den Vorwürfen keine Stellung gemacht.",
+  "answer": "gemacht",
+  "explanation": {
+   "es": "Stellung nehmen.",
+   "de": "Stellung nehmen.",
+   "en": "Stellung nehmen."
+  },
+  "translation": {
+   "es": "No se pronunció sobre las acusaciones.",
+   "en": "He did not comment on the accusations."
+  },
+  "hint": "genommen"
+ },
+ {
+  "id": "c2-7155bb778fdb",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Die Gespräche sind ins Stocken gegangen.",
+  "answer": "gegangen",
+  "explanation": {
+   "es": "ins Stocken geraten.",
+   "de": "ins Stocken geraten.",
+   "en": "ins Stocken geraten."
+  },
+  "translation": {
+   "es": "Las conversaciones se estancaron.",
+   "en": "The talks have stalled."
+  },
+  "hint": "geraten"
+ },
+ {
+  "id": "c2-2f2cb43a694e",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Das Thema wurde endlich zur Sprache gestellt.",
+  "answer": "gestellt",
+  "explanation": {
+   "es": "zur Sprache bringen.",
+   "de": "zur Sprache bringen.",
+   "en": "zur Sprache bringen."
+  },
+  "translation": {
+   "es": "Por fin se planteó el tema.",
+   "en": "The topic was finally raised."
+  },
+  "hint": "gebracht"
+ },
+ {
+  "id": "c2-f4e9217d838d",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Die Firma hat gegen das Urteil Berufung gemacht.",
+  "answer": "gemacht",
+  "explanation": {
+   "es": "Berufung einlegen.",
+   "de": "Berufung einlegen.",
+   "en": "Berufung einlegen."
+  },
+  "translation": {
+   "es": "La empresa recurrió la sentencia.",
+   "en": "The company appealed the verdict."
+  },
+  "hint": "eingelegt"
+ },
+ {
+  "id": "c2-44b828157703",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Der Plan wurde nie in die Tat gesetzt.",
+  "answer": "gesetzt",
+  "explanation": {
+   "es": "in die Tat umsetzen.",
+   "de": "in die Tat umsetzen.",
+   "en": "in die Tat umsetzen."
+  },
+  "translation": {
+   "es": "El plan nunca se llevó a la práctica.",
+   "en": "The plan was never put into practice."
+  },
+  "hint": "umgesetzt"
+ },
+ {
+  "id": "c2-975fa956d106",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Sie hat auf die Entscheidung großen Einfluss gemacht.",
+  "answer": "gemacht",
+  "explanation": {
+   "es": "Einfluss nehmen.",
+   "de": "Einfluss nehmen.",
+   "en": "Einfluss nehmen."
+  },
+  "translation": {
+   "es": "Influyó mucho en la decisión.",
+   "en": "She exerted great influence on the decision."
+  },
+  "hint": "genommen"
+ },
+ {
+  "id": "c2-2afc1f6e269e",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Wir müssen die Frage zur Diskussion legen.",
+  "answer": "legen",
+  "explanation": {
+   "es": "zur Diskussion stellen.",
+   "de": "zur Diskussion stellen.",
+   "en": "zur Diskussion stellen."
+  },
+  "translation": {
+   "es": "Debemos someter la cuestión a debate.",
+   "en": "We must put the question up for discussion."
+  },
+  "hint": "stellen"
+ },
+ {
+  "id": "c2-b0271270e980",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Das Gesetz wurde außer Kraft gestellt.",
+  "answer": "gestellt",
+  "explanation": {
+   "es": "außer Kraft setzen.",
+   "de": "außer Kraft setzen.",
+   "en": "außer Kraft setzen."
+  },
+  "translation": {
+   "es": "La ley fue derogada.",
+   "en": "The law was repealed."
+  },
+  "hint": "gesetzt"
+ },
+ {
+  "id": "c2-e1f5084a7dab",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Die Ergebnisse haben großes Aufsehen gemacht.",
+  "answer": "gemacht",
+  "explanation": {
+   "es": "Aufsehen erregen.",
+   "de": "Aufsehen erregen.",
+   "en": "Aufsehen erregen."
+  },
+  "translation": {
+   "es": "Los resultados causaron gran revuelo.",
+   "en": "The results caused a great stir."
+  },
+  "hint": "erregt"
+ },
+ {
+  "id": "c2-0fb886fc1710",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Funktionsverbgefüge",
+  "sentence": "Er musste die Konsequenzen nehmen.",
+  "answer": "nehmen",
+  "explanation": {
+   "es": "die Konsequenzen tragen.",
+   "de": "die Konsequenzen tragen.",
+   "en": "bear the consequences."
+  },
+  "translation": {
+   "es": "Tuvo que asumir las consecuencias.",
+   "en": "He had to bear the consequences."
+  },
+  "hint": "tragen"
+ },
+ {
+  "id": "c2-64dd88eb0e26",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Konditional ohne wenn",
+  "sentence": "Hatte ich das gewusst, wäre ich gekommen.",
+  "answer": "Hatte",
+  "explanation": {
+   "es": "Konjunktiv II: hätte.",
+   "de": "Konjunktiv II: hätte.",
+   "en": "Konjunktiv II: hätte."
+  },
+  "translation": {
+   "es": "Si lo hubiera sabido, habría venido.",
+   "en": "Had I known, I would have come."
+  },
+  "hint": "Hätte"
+ },
+ {
+  "id": "c2-a364acca069d",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Konditional ohne wenn",
+  "sentence": "Soll es regnen, bleiben wir drinnen.",
+  "answer": "Soll",
+  "explanation": {
+   "es": "Sollte = falls.",
+   "de": "Sollte = falls.",
+   "en": "Sollte = should."
+  },
+  "translation": {
+   "es": "Si llueve, nos quedamos dentro.",
+   "en": "Should it rain, we'll stay inside."
+  },
+  "hint": "Sollte"
+ },
+ {
+  "id": "c2-ecdbb56d6037",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Konditional ohne wenn",
+  "sentence": "Wäre er gekommen, hatten wir gefeiert.",
+  "answer": "hatten",
+  "explanation": {
+   "es": "Konjunktiv II en ambas partes.",
+   "de": "Konjunktiv II in beiden Teilen.",
+   "en": "Konjunktiv II in both clauses."
+  },
+  "translation": {
+   "es": "Si hubiera venido, lo habríamos celebrado.",
+   "en": "Had he come, we would have celebrated."
+  },
+  "hint": "hätten"
+ },
+ {
+  "id": "c2-08d5d609e337",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Konditional ohne wenn",
+  "sentence": "War sie früher losgefahren, hätte sie den Zug erreicht.",
+  "answer": "War",
+  "explanation": {
+   "es": "Konjunktiv II: wäre.",
+   "de": "Konjunktiv II: wäre.",
+   "en": "Konjunktiv II: wäre."
+  },
+  "translation": {
+   "es": "Si hubiera salido antes, habría alcanzado el tren.",
+   "en": "Had she left earlier, she would have caught the train."
+  },
+  "hint": "Wäre"
+ },
+ {
+  "id": "c2-d8695cc42562",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Konjunktiv I",
+  "sentence": "Der Sprecher sagte, die Lage ist unter Kontrolle.",
+  "answer": "ist",
+  "explanation": {
+   "es": "Discurso indirecto: sei.",
+   "de": "Indirekte Rede: sei.",
+   "en": "Reported speech: sei."
+  },
+  "translation": {
+   "es": "El portavoz dijo que la situación estaba bajo control.",
+   "en": "The spokesperson said the situation was under control."
+  },
+  "hint": "sei"
+ },
+ {
+  "id": "c2-9537a6a39eb0",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Konjunktiv I",
+  "sentence": "Sie betonte, sie hat nichts gewusst.",
+  "answer": "hat",
+  "explanation": {
+   "es": "Konjunktiv I: habe.",
+   "de": "Konjunktiv I: habe.",
+   "en": "Konjunktiv I: habe."
+  },
+  "translation": {
+   "es": "Subrayó que no sabía nada.",
+   "en": "She stressed she had known nothing."
+  },
+  "hint": "habe"
+ },
+ {
+  "id": "c2-3e85bf442217",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Konjunktiv I",
+  "sentence": "Laut Zeugen hat der Fahrer zu schnell gefahren.",
+  "answer": "hat",
+  "explanation": {
+   "es": "fahren: Perfekt con sein → sei.",
+   "de": "fahren mit sein → sei.",
+   "en": "fahren takes sein → sei."
+  },
+  "translation": {
+   "es": "Según testigos, el conductor iba demasiado rápido.",
+   "en": "According to witnesses, the driver had been speeding."
+  },
+  "hint": "sei"
+ },
+ {
+  "id": "c2-22e79fd39cca",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Konjunktiv I",
+  "sentence": "Er erklärte, er wird die Verantwortung übernehmen.",
+  "answer": "wird",
+  "explanation": {
+   "es": "Konjunktiv I: werde.",
+   "de": "Konjunktiv I: werde.",
+   "en": "Konjunktiv I: werde."
+  },
+  "translation": {
+   "es": "Declaró que asumiría la responsabilidad.",
+   "en": "He declared he would take responsibility."
+  },
+  "hint": "werde"
+ },
+ {
+  "id": "c2-ea14fc771211",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Konjunktiv I",
+  "sentence": "Die Ministerin sagte, man muss sparen.",
+  "answer": "muss",
+  "explanation": {
+   "es": "Konjunktiv I: müsse.",
+   "de": "Konjunktiv I: müsse.",
+   "en": "Konjunktiv I: müsse."
+  },
+  "translation": {
+   "es": "La ministra dijo que había que ahorrar.",
+   "en": "The minister said one had to save."
+  },
+  "hint": "müsse"
+ },
+ {
+  "id": "c2-4c49fcdc7b7a",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Konjunktiv I",
+  "sentence": "Der Arzt meinte, sie darf bald nach Hause.",
+  "answer": "darf",
+  "explanation": {
+   "es": "Konjunktiv I: dürfe.",
+   "de": "Konjunktiv I: dürfe.",
+   "en": "Konjunktiv I: dürfe."
+  },
+  "translation": {
+   "es": "El médico dijo que pronto podría irse a casa.",
+   "en": "The doctor said she could go home soon."
+  },
+  "hint": "dürfe"
+ },
+ {
+  "id": "c2-e2a130b26384",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Subjektive Modalverben",
+  "sentence": "Er will gestern in Rom gewesen sein, sagen die Zeitungen.",
+  "answer": "will",
+  "explanation": {
+   "es": "Lo dicen otros: sollen.",
+   "de": "Andere sagen es: sollen.",
+   "en": "Others say so: sollen."
+  },
+  "translation": {
+   "es": "Según los periódicos, ayer estuvo en Roma.",
+   "en": "According to the papers, he was in Rome yesterday."
+  },
+  "hint": "soll"
+ },
+ {
+  "id": "c2-13942abdc65f",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Subjektive Modalverben",
+  "sentence": "Sie soll nichts gesehen haben, behauptet sie selbst.",
+  "answer": "soll",
+  "explanation": {
+   "es": "Ella misma lo afirma: wollen.",
+   "de": "Sie behauptet es selbst: wollen.",
+   "en": "She claims it herself: wollen."
+  },
+  "translation": {
+   "es": "Ella afirma no haber visto nada.",
+   "en": "She claims not to have seen anything."
+  },
+  "hint": "will"
+ },
+ {
+  "id": "c2-770e20d0c5f2",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Subjektive Modalverben",
+  "sentence": "Das darf ein Missverständnis gewesen sein. (casi seguro)",
+  "answer": "darf",
+  "explanation": {
+   "es": "Certeza: muss.",
+   "de": "Gewissheit: muss.",
+   "en": "Certainty: muss."
+  },
+  "translation": {
+   "es": "Tiene que haber sido un malentendido.",
+   "en": "That must have been a misunderstanding."
+  },
+  "hint": "muss"
+ },
+ {
+  "id": "c2-415ce07fcdf0",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Gehobene Präpositionen",
+  "sentence": "Angesichts die Lage blieb man ruhig.",
+  "answer": "die",
+  "explanation": {
+   "es": "angesichts + Genitiv.",
+   "de": "angesichts + Genitiv.",
+   "en": "angesichts + genitive."
+  },
+  "translation": {
+   "es": "Ante la situación se mantuvo la calma.",
+   "en": "Given the situation, people stayed calm."
+  },
+  "hint": "der"
+ },
+ {
+  "id": "c2-2b6c39abd85f",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Gehobene Präpositionen",
+  "sentence": "Dem Bericht laut stieg die Zahl.",
+  "answer": "laut",
+  "explanation": {
+   "es": "Pospuesto: zufolge.",
+   "de": "Nachgestellt: zufolge.",
+   "en": "Postposition: zufolge."
+  },
+  "translation": {
+   "es": "Según el informe, la cifra aumentó.",
+   "en": "According to the report, the number rose."
+  },
+  "hint": "zufolge"
+ },
+ {
+  "id": "c2-9be74b0cd50e",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Gehobene Präpositionen",
+  "sentence": "Ungeachtet den Warnungen fuhr er los.",
+  "answer": "den",
+  "explanation": {
+   "es": "ungeachtet + Genitiv.",
+   "de": "ungeachtet + Genitiv.",
+   "en": "ungeachtet + genitive."
+  },
+  "translation": {
+   "es": "Pese a las advertencias, se fue.",
+   "en": "Regardless of the warnings, he set off."
+  },
+  "hint": "der"
+ },
+ {
+  "id": "c2-e3496762bb77",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Gehobene Präpositionen",
+  "sentence": "Seitens die Behörden gab es keine Antwort.",
+  "answer": "die",
+  "explanation": {
+   "es": "seitens + Genitiv.",
+   "de": "seitens + Genitiv.",
+   "en": "seitens + genitive."
+  },
+  "translation": {
+   "es": "Por parte de las autoridades no hubo respuesta.",
+   "en": "There was no answer from the authorities."
+  },
+  "hint": "der"
+ },
+ {
+  "id": "c2-bbcb05fb5a76",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Gehobene Präpositionen",
+  "sentence": "Hinsichtlich die Kosten herrscht Unklarheit.",
+  "answer": "die",
+  "explanation": {
+   "es": "hinsichtlich + Genitiv.",
+   "de": "hinsichtlich + Genitiv.",
+   "en": "hinsichtlich + genitive."
+  },
+  "translation": {
+   "es": "En cuanto a los costes no hay claridad.",
+   "en": "There is uncertainty regarding the costs."
+  },
+  "hint": "der"
+ },
+ {
+  "id": "c2-ae02dc1957aa",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Gehobene Präpositionen",
+  "sentence": "Inmitten dem Chaos blieb sie gelassen.",
+  "answer": "dem",
+  "explanation": {
+   "es": "inmitten + Genitiv.",
+   "de": "inmitten + Genitiv.",
+   "en": "inmitten + genitive."
+  },
+  "translation": {
+   "es": "En medio del caos se mantuvo serena.",
+   "en": "In the midst of the chaos she stayed calm."
+  },
+  "hint": "des"
+ },
+ {
+  "id": "c2-08432ef14b43",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Gehobene Präpositionen",
+  "sentence": "Kraft seinem Amtes darf er das.",
+  "answer": "seinem",
+  "explanation": {
+   "es": "kraft + Genitiv.",
+   "de": "kraft + Genitiv.",
+   "en": "kraft + genitive."
+  },
+  "translation": {
+   "es": "En virtud de su cargo puede hacerlo.",
+   "en": "By virtue of his office he may do so."
+  },
+  "hint": "seines"
+ },
+ {
+  "id": "c2-d5c8e76beaa5",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Partizipialkonstruktionen",
+  "sentence": "Die vom Minister vorgestellte Pläne sind umstritten.",
+  "answer": "vorgestellte",
+  "explanation": {
+   "es": "Plural con artículo: -en.",
+   "de": "Plural mit Artikel: -en.",
+   "en": "Plural with article: -en."
+  },
+  "translation": {
+   "es": "Los planes presentados por el ministro son polémicos.",
+   "en": "The plans presented by the minister are controversial."
+  },
+  "hint": "vorgestellten"
+ },
+ {
+  "id": "c2-6ad329cef2a4",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Partizipialkonstruktionen",
+  "sentence": "Das schnell wachsendes Unternehmen sucht Personal.",
+  "answer": "wachsendes",
+  "explanation": {
+   "es": "Tras das: -e.",
+   "de": "Nach das: -e.",
+   "en": "After das: -e."
+  },
+  "translation": {
+   "es": "La empresa en rápido crecimiento busca personal.",
+   "en": "The fast-growing company is hiring."
+  },
+  "hint": "wachsende"
+ },
+ {
+  "id": "c2-b1e6b53c163a",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Partizipialkonstruktionen",
+  "sentence": "Die noch zu klärende Fragen werden morgen besprochen.",
+  "answer": "klärende",
+  "explanation": {
+   "es": "Plural con artículo: -en.",
+   "de": "Plural mit Artikel: -en.",
+   "en": "Plural with article: -en."
+  },
+  "translation": {
+   "es": "Las preguntas por aclarar se discutirán mañana.",
+   "en": "The questions still to be clarified will be discussed tomorrow."
+  },
+  "hint": "klärenden"
+ },
+ {
+  "id": "c2-ae81a734b31c",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Partizipialkonstruktionen",
+  "sentence": "Der seit Jahren andauerte Konflikt wurde beigelegt.",
+  "answer": "andauerte",
+  "explanation": {
+   "es": "Acción en curso: Partizip I.",
+   "de": "Andauernd: Partizip I.",
+   "en": "Ongoing: participle I."
+  },
+  "translation": {
+   "es": "El conflicto que duraba años se resolvió.",
+   "en": "The years-long conflict was settled."
+  },
+  "hint": "andauernde"
+ },
+ {
+  "id": "c2-c9ede0f7979f",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Partizipialkonstruktionen",
+  "sentence": "Die gestiegenden Preise belasten viele Familien.",
+  "answer": "gestiegenden",
+  "explanation": {
+   "es": "Partizip II: gestiegen.",
+   "de": "Partizip II: gestiegen.",
+   "en": "Participle II: gestiegen."
+  },
+  "translation": {
+   "es": "Los precios en alza agobian a muchas familias.",
+   "en": "The increased prices burden many families."
+  },
+  "hint": "gestiegenen"
+ },
+ {
+  "id": "c2-e3cef63fc07c",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Partizipialkonstruktionen",
+  "sentence": "Mit zitterte Stimme begann er zu sprechen.",
+  "answer": "zitterte",
+  "explanation": {
+   "es": "Partizip I + Dativ fem.: -er.",
+   "de": "Partizip I, Dativ: -er.",
+   "en": "Participle I, dative: -er."
+  },
+  "translation": {
+   "es": "Con voz temblorosa empezó a hablar.",
+   "en": "With a trembling voice he began to speak."
+  },
+  "hint": "zitternder"
+ },
+ {
+  "id": "c2-9fb8d2725d0c",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Wortbildung",
+  "sentence": "Seine Aussage war völlig unglaubwürdlich.",
+  "answer": "unglaubwürdlich",
+  "explanation": {
+   "es": "-würdig.",
+   "de": "-würdig.",
+   "en": "-würdig."
+  },
+  "translation": {
+   "es": "Su declaración no era nada creíble.",
+   "en": "His statement was completely implausible."
+  },
+  "hint": "unglaubwürdig"
+ },
+ {
+  "id": "c2-192f026929e8",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Wortbildung",
+  "sentence": "Die Komplexheit des Themas überfordert viele.",
+  "answer": "Komplexheit",
+  "explanation": {
+   "es": "-ität.",
+   "de": "-ität.",
+   "en": "-ität."
+  },
+  "translation": {
+   "es": "La complejidad del tema supera a muchos.",
+   "en": "The complexity of the topic overwhelms many."
+  },
+  "hint": "Komplexität"
+ },
+ {
+  "id": "c2-038278979b67",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Wortbildung",
+  "sentence": "Das Problem ist kaum lösbarlich.",
+  "answer": "lösbarlich",
+  "explanation": {
+   "es": "-bar.",
+   "de": "-bar.",
+   "en": "-bar."
+  },
+  "translation": {
+   "es": "El problema apenas tiene solución.",
+   "en": "The problem is hardly solvable."
+  },
+  "hint": "lösbar"
+ },
+ {
+  "id": "c2-e63987eb6e07",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Wortbildung",
+  "sentence": "Sein Benehmen war kindlich und peinlich.",
+  "answer": "kindlich",
+  "explanation": {
+   "es": "Negativo: kindisch.",
+   "de": "Negativ: kindisch.",
+   "en": "Pejorative: kindisch."
+  },
+  "translation": {
+   "es": "Su comportamiento fue infantil y vergonzoso.",
+   "en": "His behaviour was childish and embarrassing."
+  },
+  "hint": "kindisch"
+ },
+ {
+  "id": "c2-8ed22bdf8691",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Wortbildung",
+  "sentence": "Die Auswertlung der Daten dauerte Monate.",
+  "answer": "Auswertlung",
+  "explanation": {
+   "es": "-ung.",
+   "de": "-ung.",
+   "en": "-ung."
+  },
+  "translation": {
+   "es": "La evaluación de los datos duró meses.",
+   "en": "Evaluating the data took months."
+  },
+  "hint": "Auswertung"
+ },
+ {
+  "id": "c2-562064608a18",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Wortbildung",
+  "sentence": "Sie ist für ihre Ehrlichheit bekannt.",
+  "answer": "Ehrlichheit",
+  "explanation": {
+   "es": "Tras -lich: -keit.",
+   "de": "Nach -lich: -keit.",
+   "en": "After -lich: -keit."
+  },
+  "translation": {
+   "es": "Es conocida por su honestidad.",
+   "en": "She is known for her honesty."
+  },
+  "hint": "Ehrlichkeit"
+ },
+ {
+  "id": "c2-199a0ac312ed",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Wortbildung",
+  "sentence": "Das war eine völlig unnötliche Bemerkung.",
+  "answer": "unnötliche",
+  "explanation": {
+   "es": "nötig → unnötig.",
+   "de": "nötig → unnötig.",
+   "en": "nötig → unnötig."
+  },
+  "translation": {
+   "es": "Fue un comentario totalmente innecesario.",
+   "en": "That was a completely unnecessary remark."
+  },
+  "hint": "unnötige"
+ },
+ {
+  "id": "c2-fc2b006a51b6",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Wortbildung",
+  "sentence": "Er handelte äußerst verantwortungslosig.",
+  "answer": "verantwortungslosig",
+  "explanation": {
+   "es": "-los.",
+   "de": "-los.",
+   "en": "-los."
+  },
+  "translation": {
+   "es": "Actuó de forma muy irresponsable.",
+   "en": "He acted extremely irresponsibly."
+  },
+  "hint": "verantwortungslos"
+ },
+ {
+  "id": "c2-a20fa1210c67",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Wortbildung",
+  "sentence": "Die Freiheitlichkeit der Presse ist ein Grundrecht.",
+  "answer": "Freiheitlichkeit",
+  "explanation": {
+   "es": "die Pressefreiheit / Freiheit.",
+   "de": "Freiheit.",
+   "en": "Freiheit."
+  },
+  "translation": {
+   "es": "La libertad de prensa es un derecho fundamental.",
+   "en": "Freedom of the press is a fundamental right."
+  },
+  "hint": "Freiheit"
+ },
+ {
+  "id": "c2-8e2337b5a197",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Korrelate",
+  "sentence": "Ich bestehe daran, dass du kommst.",
+  "answer": "daran",
+  "explanation": {
+   "es": "bestehen auf → darauf.",
+   "de": "bestehen auf.",
+   "en": "bestehen auf."
+  },
+  "translation": {
+   "es": "Insisto en que vengas.",
+   "en": "I insist that you come."
+  },
+  "hint": "darauf"
+ },
+ {
+  "id": "c2-5ce23114cef8",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Korrelate",
+  "sentence": "Es kommt daran an, was er sagt.",
+  "answer": "daran",
+  "explanation": {
+   "es": "ankommen auf.",
+   "de": "ankommen auf.",
+   "en": "ankommen auf."
+  },
+  "translation": {
+   "es": "Depende de lo que diga.",
+   "en": "It depends on what he says."
+  },
+  "hint": "darauf"
+ },
+ {
+  "id": "c2-7066fa20763b",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Korrelate",
+  "sentence": "Er hat sich darauf gewöhnt, allein zu leben.",
+  "answer": "darauf",
+  "explanation": {
+   "es": "sich gewöhnen an.",
+   "de": "sich gewöhnen an.",
+   "en": "sich gewöhnen an."
+  },
+  "translation": {
+   "es": "Se ha acostumbrado a vivir solo.",
+   "en": "He has got used to living alone."
+  },
+  "hint": "daran"
+ },
+ {
+  "id": "c2-cc5f0d794ecb",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Korrelate",
+  "sentence": "Das Problem besteht darauf, dass keiner zuständig ist.",
+  "answer": "darauf",
+  "explanation": {
+   "es": "bestehen in = consistir.",
+   "de": "bestehen in.",
+   "en": "bestehen in = consist in."
+  },
+  "translation": {
+   "es": "El problema consiste en que nadie es responsable.",
+   "en": "The problem is that nobody is responsible."
+  },
+  "hint": "darin"
+ },
+ {
+  "id": "c2-2269956e3656",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Korrelate",
+  "sentence": "Sie hat mich daran abgehalten, zu kündigen.",
+  "answer": "daran",
+  "explanation": {
+   "es": "abhalten von.",
+   "de": "abhalten von.",
+   "en": "abhalten von."
+  },
+  "translation": {
+   "es": "Me impidió renunciar.",
+   "en": "She stopped me from quitting."
+  },
+  "hint": "davon"
+ },
+ {
+  "id": "c2-45ed8653274b",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Korrelate",
+  "sentence": "Wir freuen uns darüber, euch bald zu sehen.",
+  "answer": "darüber",
+  "explanation": {
+   "es": "Futuro: sich freuen auf.",
+   "de": "Zukunft: sich freuen auf.",
+   "en": "Future: sich freuen auf."
+  },
+  "translation": {
+   "es": "Tenemos ganas de veros pronto.",
+   "en": "We look forward to seeing you soon."
+  },
+  "hint": "darauf"
+ },
+ {
+  "id": "c2-0662fdd969cc",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Korrelate",
+  "sentence": "Er zweifelt darüber, dass es klappt.",
+  "answer": "darüber",
+  "explanation": {
+   "es": "zweifeln an.",
+   "de": "zweifeln an.",
+   "en": "zweifeln an."
+  },
+  "translation": {
+   "es": "Duda de que funcione.",
+   "en": "He doubts it will work."
+  },
+  "hint": "daran"
+ },
+ {
+  "id": "c2-ed73a2574bdf",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Korrelate",
+  "sentence": "Es liegt darauf, dass Daten fehlen.",
+  "answer": "darauf",
+  "explanation": {
+   "es": "liegen an.",
+   "de": "liegen an.",
+   "en": "liegen an."
+  },
+  "translation": {
+   "es": "Se debe a que faltan datos.",
+   "en": "It's because data is missing."
+  },
+  "hint": "daran"
+ },
+ {
+  "id": "c2-fd6a00270163",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Genitivverben",
+  "sentence": "Die Behauptung entbehrt jede Grundlage.",
+  "answer": "jede",
+  "explanation": {
+   "es": "entbehren + Genitiv.",
+   "de": "entbehren + Genitiv.",
+   "en": "entbehren + genitive."
+  },
+  "translation": {
+   "es": "La afirmación carece de todo fundamento.",
+   "en": "The claim lacks any basis."
+  },
+  "hint": "jeder"
+ },
+ {
+  "id": "c2-0c366cd4a23c",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Genitivverben",
+  "sentence": "Er wurde dem Diebstahls beschuldigt.",
+  "answer": "dem",
+  "explanation": {
+   "es": "beschuldigen + Genitiv.",
+   "de": "beschuldigen + Genitiv.",
+   "en": "beschuldigen + genitive."
+  },
+  "translation": {
+   "es": "Lo acusaron de robo.",
+   "en": "He was accused of theft."
+  },
+  "hint": "des"
+ },
+ {
+  "id": "c2-811277a1d6be",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Genitivverben",
+  "sentence": "Man hat ihn seinem Amtes enthoben.",
+  "answer": "seinem",
+  "explanation": {
+   "es": "entheben + Genitiv.",
+   "de": "entheben + Genitiv.",
+   "en": "relieve of + genitive."
+  },
+  "translation": {
+   "es": "Lo destituyeron de su cargo.",
+   "en": "He was relieved of his office."
+  },
+  "hint": "seines"
+ },
+ {
+  "id": "c2-feb8f6123fad",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Genitivverben",
+  "sentence": "Das bedarf eine genauen Prüfung.",
+  "answer": "eine",
+  "explanation": {
+   "es": "bedürfen + Genitiv.",
+   "de": "bedürfen + Genitiv.",
+   "en": "bedürfen + genitive."
+  },
+  "translation": {
+   "es": "Eso requiere un examen detallado.",
+   "en": "That requires careful examination."
+  },
+  "hint": "einer"
+ },
+ {
+  "id": "c2-a48a21c17359",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Modalpartikeln",
+  "sentence": "Komm ja mal her, ich zeige dir was!",
+  "answer": "ja",
+  "explanation": {
+   "es": "Invitación: doch.",
+   "de": "Aufforderung: doch.",
+   "en": "Request: doch."
+  },
+  "translation": {
+   "es": "¡Ven aquí, que te enseño algo!",
+   "en": "Do come here, I'll show you something!"
+  },
+  "hint": "doch"
+ },
+ {
+  "id": "c2-c65e3a2a1463",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Modalpartikeln",
+  "sentence": "Was ist hier ja los? (sorpresa)",
+  "answer": "ja",
+  "explanation": {
+   "es": "Pregunta: denn.",
+   "de": "Frage: denn.",
+   "en": "Question: denn."
+  },
+  "translation": {
+   "es": "¿Qué pasa aquí?",
+   "en": "What's going on here?"
+  },
+  "hint": "denn"
+ },
+ {
+  "id": "c2-57973d14297f",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Modalpartikeln",
+  "sentence": "Sei denn vorsichtig mit dem Messer!",
+  "answer": "denn",
+  "explanation": {
+   "es": "Advertencia: bloß.",
+   "de": "Warnung: bloß.",
+   "en": "Warning: bloß."
+  },
+  "translation": {
+   "es": "¡Ten cuidado con el cuchillo!",
+   "en": "Do be careful with the knife!"
+  },
+  "hint": "bloß"
+ },
+ {
+  "id": "c2-65aaf3f9e0ab",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Wortschatz",
+  "sentence": "Seine Argumente sind nicht stichfest.",
+  "answer": "stichfest",
+  "explanation": {
+   "es": "stichhaltig (hieb- und stichfest).",
+   "de": "stichhaltig.",
+   "en": "sound: stichhaltig."
+  },
+  "translation": {
+   "es": "Sus argumentos no son sólidos.",
+   "en": "His arguments are not sound."
+  },
+  "hint": "stichhaltig"
+ },
+ {
+  "id": "c2-9221a572ab84",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Wortschatz",
+  "sentence": "Die Debatte wurde zunehmend hitzlig.",
+  "answer": "hitzlig",
+  "explanation": {
+   "es": "hitzig.",
+   "de": "hitzig.",
+   "en": "heated: hitzig."
+  },
+  "translation": {
+   "es": "El debate se volvió acalorado.",
+   "en": "The debate became heated."
+  },
+  "hint": "hitzig"
+ },
+ {
+  "id": "c2-a43c4cc51c7d",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Wortschatz",
+  "sentence": "Der Unterschied ist nur geringfügend.",
+  "answer": "geringfügend",
+  "explanation": {
+   "es": "geringfügig.",
+   "de": "geringfügig.",
+   "en": "minor: geringfügig."
+  },
+  "translation": {
+   "es": "La diferencia es mínima.",
+   "en": "The difference is only minor."
+  },
+  "hint": "geringfügig"
+ },
+ {
+  "id": "c2-a80cd8b47fe2",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Wortschatz",
+  "sentence": "Die Lage ist äußerst heikelig.",
+  "answer": "heikelig",
+  "explanation": {
+   "es": "heikel.",
+   "de": "heikel.",
+   "en": "delicate: heikel."
+  },
+  "translation": {
+   "es": "La situación es muy delicada.",
+   "en": "The situation is extremely delicate."
+  },
+  "hint": "heikel"
+ },
+ {
+  "id": "c2-a0e3a273fd73",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Wortschatz",
+  "sentence": "Die Ergebnisse sind mehrdeutlich.",
+  "answer": "mehrdeutlich",
+  "explanation": {
+   "es": "mehrdeutig.",
+   "de": "mehrdeutig.",
+   "en": "ambiguous: mehrdeutig."
+  },
+  "translation": {
+   "es": "Los resultados son ambiguos.",
+   "en": "The results are ambiguous."
+  },
+  "hint": "mehrdeutig"
+ },
+ {
+  "id": "c2-ac6621d0efa5",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Wortschatz",
+  "sentence": "Sie hat den Antrag kategorial abgelehnt.",
+  "answer": "kategorial",
+  "explanation": {
+   "es": "kategorisch = tajante.",
+   "de": "kategorisch.",
+   "en": "categorically: kategorisch."
+  },
+  "translation": {
+   "es": "Rechazó la solicitud categóricamente.",
+   "en": "She categorically rejected the application."
+  },
+  "hint": "kategorisch"
+ },
+ {
+  "id": "c2-ebdbb0492a90",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Wortschatz",
+  "sentence": "Er hat die Kritik vollständlich zurückgewiesen.",
+  "answer": "vollständlich",
+  "explanation": {
+   "es": "vollständig.",
+   "de": "vollständig.",
+   "en": "completely: vollständig."
+  },
+  "translation": {
+   "es": "Rechazó la crítica por completo.",
+   "en": "He completely rejected the criticism."
+  },
+  "hint": "vollständig"
+ },
+ {
+  "id": "c2-d954f2c4085b",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Wortschatz",
+  "sentence": "Die Maßnahme ist hoch umstritten.",
+  "answer": "hoch",
+  "explanation": {
+   "es": "höchst umstritten.",
+   "de": "höchst umstritten.",
+   "en": "highly: höchst."
+  },
+  "translation": {
+   "es": "La medida es muy controvertida.",
+   "en": "The measure is highly controversial."
+  },
+  "hint": "höchst"
+ },
+ {
+  "id": "c2-31bc9cba1c90",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Wortschatz",
+  "sentence": "Die Firma hat die Vorwürfe zurückgeworfen.",
+  "answer": "zurückgeworfen",
+  "explanation": {
+   "es": "Vorwürfe zurückweisen.",
+   "de": "zurückweisen.",
+   "en": "reject: zurückweisen."
+  },
+  "translation": {
+   "es": "La empresa rechazó las acusaciones.",
+   "en": "The company rejected the accusations."
+  },
+  "hint": "zurückgewiesen"
+ },
+ {
+  "id": "c2-5ffb250cf22c",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Wortschatz",
+  "sentence": "Wir müssen geeignete Maßnahmen machen.",
+  "answer": "machen",
+  "explanation": {
+   "es": "Maßnahmen ergreifen.",
+   "de": "Maßnahmen ergreifen.",
+   "en": "take measures: ergreifen."
+  },
+  "translation": {
+   "es": "Debemos tomar medidas adecuadas.",
+   "en": "We must take suitable measures."
+  },
+  "hint": "ergreifen"
+ },
+ {
+  "id": "c2-68862cfb58e4",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Wortschatz",
+  "sentence": "Der Vorfall löste heftige Diskussionen an.",
+  "answer": "an",
+  "explanation": {
+   "es": "auslösen.",
+   "de": "auslösen.",
+   "en": "trigger: auslösen."
+  },
+  "translation": {
+   "es": "El incidente desató fuertes debates.",
+   "en": "The incident triggered heated discussions."
+  },
+  "hint": "aus"
+ },
+ {
+  "id": "c2-4b9abdfbc607",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Wortschatz",
+  "sentence": "Er hat einen Antrag auf Förderung gemacht.",
+  "answer": "gemacht",
+  "explanation": {
+   "es": "einen Antrag stellen.",
+   "de": "Antrag stellen.",
+   "en": "submit an application: stellen."
+  },
+  "translation": {
+   "es": "Presentó una solicitud de financiación.",
+   "en": "He applied for funding."
+  },
+  "hint": "gestellt"
+ },
+ {
+  "id": "c2-a0a4d520e090",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Wortschatz",
+  "sentence": "Die Idee geht an Kant zurück.",
+  "answer": "an",
+  "explanation": {
+   "es": "zurückgehen auf.",
+   "de": "zurückgehen auf.",
+   "en": "go back to: auf."
+  },
+  "translation": {
+   "es": "La idea se remonta a Kant.",
+   "en": "The idea goes back to Kant."
+  },
+  "hint": "auf"
+ },
+ {
+  "id": "c2-65aa2fd2d7fe",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Redewendungen",
+  "sentence": "Er hat den Nagel auf den Kopfe getroffen.",
+  "answer": "Kopfe",
+  "explanation": {
+   "es": "den Nagel auf den Kopf treffen.",
+   "de": "Redewendung.",
+   "en": "Idiom."
+  },
+  "translation": {
+   "es": "Dio en el clavo.",
+   "en": "He hit the nail on the head."
+  },
+  "hint": "Kopf"
+ },
+ {
+  "id": "c2-34b3b6946f21",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Redewendungen",
+  "sentence": "Sie nimmt kein Wort vor den Mund.",
+  "answer": "Wort",
+  "explanation": {
+   "es": "kein Blatt vor den Mund nehmen.",
+   "de": "Redewendung.",
+   "en": "Idiom."
+  },
+  "translation": {
+   "es": "No tiene pelos en la lengua.",
+   "en": "She doesn't mince words."
+  },
+  "hint": "Blatt"
+ },
+ {
+  "id": "c2-069f36d6cbf2",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Redewendungen",
+  "sentence": "Das ist nur ein Tropfen auf den heißen Topf.",
+  "answer": "Topf",
+  "explanation": {
+   "es": "Tropfen auf den heißen Stein.",
+   "de": "Redewendung.",
+   "en": "Idiom."
+  },
+  "translation": {
+   "es": "Es solo una gota en el océano.",
+   "en": "That's just a drop in the ocean."
+  },
+  "hint": "Stein"
+ },
+ {
+  "id": "c2-2a79a8aab539",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Redewendungen",
+  "sentence": "Da liegt der Katze begraben.",
+  "answer": "Katze",
+  "explanation": {
+   "es": "Da liegt der Hund begraben.",
+   "de": "Redewendung.",
+   "en": "Idiom."
+  },
+  "translation": {
+   "es": "Ahí está el quid.",
+   "en": "That's the crux of the matter."
+  },
+  "hint": "Hund"
+ },
+ {
+  "id": "c2-d768ebda08d5",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Redewendungen",
+  "sentence": "Wir sitzen alle im gleichen Schiffchen.",
+  "answer": "Schiffchen",
+  "explanation": {
+   "es": "im gleichen Boot sitzen.",
+   "de": "Redewendung.",
+   "en": "Idiom."
+  },
+  "translation": {
+   "es": "Estamos todos en el mismo barco.",
+   "en": "We're all in the same boat."
+  },
+  "hint": "Boot"
+ },
+ {
+  "id": "c2-2b8f1d586b9d",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Redewendungen",
+  "sentence": "Er hat sich aus dem Sand gemacht.",
+  "answer": "Sand",
+  "explanation": {
+   "es": "sich aus dem Staub machen.",
+   "de": "Redewendung.",
+   "en": "Idiom."
+  },
+  "translation": {
+   "es": "Se esfumó.",
+   "en": "He made off."
+  },
+  "hint": "Staub"
+ },
+ {
+  "id": "c2-f421d7b442ac",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Redewendungen",
+  "sentence": "Sie hat ihm reinen Saft eingeschenkt.",
+  "answer": "Saft",
+  "explanation": {
+   "es": "reinen Wein einschenken.",
+   "de": "Redewendung.",
+   "en": "Idiom."
+  },
+  "translation": {
+   "es": "Le dijo la verdad sin rodeos.",
+   "en": "She told him the plain truth."
+  },
+  "hint": "Wein"
+ },
+ {
+  "id": "c2-44f062e313ce",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Redewendungen",
+  "sentence": "Das ist nicht das Gelbe vom Apfel.",
+  "answer": "Apfel",
+  "explanation": {
+   "es": "das Gelbe vom Ei.",
+   "de": "Redewendung.",
+   "en": "Idiom."
+  },
+  "translation": {
+   "es": "No es lo ideal.",
+   "en": "That's not ideal."
+  },
+  "hint": "Ei"
+ },
+ {
+  "id": "c2-daea8bc93552",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Satzbau",
+  "sentence": "Je länger wir warten, so teurer wird es.",
+  "answer": "so",
+  "explanation": {
+   "es": "je … desto.",
+   "de": "je … desto.",
+   "en": "the … the: desto."
+  },
+  "translation": {
+   "es": "Cuanto más esperamos, más caro sale.",
+   "en": "The longer we wait, the more expensive it gets."
+  },
+  "hint": "desto"
+ },
+ {
+  "id": "c2-e3e26ec356be",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Satzbau",
+  "sentence": "Weder er oder sie wusste Bescheid.",
+  "answer": "oder",
+  "explanation": {
+   "es": "weder … noch.",
+   "de": "weder … noch.",
+   "en": "neither … nor."
+  },
+  "translation": {
+   "es": "Ni él ni ella lo sabían.",
+   "en": "Neither he nor she knew."
+  },
+  "hint": "noch"
+ },
+ {
+  "id": "c2-b3a3ff74f953",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Satzbau",
+  "sentence": "Nicht nur die Kosten, aber auch die Risiken steigen.",
+  "answer": "aber",
+  "explanation": {
+   "es": "nicht nur … sondern auch.",
+   "de": "nicht nur … sondern auch.",
+   "en": "not only … but also."
+  },
+  "translation": {
+   "es": "No solo suben los costes, sino también los riesgos.",
+   "en": "Not only costs but also risks are rising."
+  },
+  "hint": "sondern"
+ },
+ {
+  "id": "c2-7d20da944289",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Satzbau",
+  "sentence": "Sowohl Lehrer oder Schüler protestierten.",
+  "answer": "oder",
+  "explanation": {
+   "es": "sowohl … als auch.",
+   "de": "sowohl … als auch.",
+   "en": "both … and."
+  },
+  "translation": {
+   "es": "Tanto profesores como alumnos protestaron.",
+   "en": "Both teachers and students protested."
+  },
+  "hint": "als"
+ },
+ {
+  "id": "c2-ec888da4ae7d",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Satzbau",
+  "sentence": "Kaum war er angekommen, als klingelte das Telefon.",
+  "answer": "als",
+  "explanation": {
+   "es": "kaum …, da.",
+   "de": "kaum …, da.",
+   "en": "hardly …, when: da."
+  },
+  "translation": {
+   "es": "Apenas había llegado, sonó el teléfono.",
+   "en": "Hardly had he arrived when the phone rang."
+  },
+  "hint": "da"
+ },
+ {
+  "id": "c2-8113b08b4a46",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Relativsätze",
+  "sentence": "Das Beste, das du tun kannst, ist warten.",
+  "answer": "das",
+  "explanation": {
+   "es": "Tras superlativo neutro: was.",
+   "de": "Nach Superlativ: was.",
+   "en": "After superlative: was."
+  },
+  "translation": {
+   "es": "Lo mejor que puedes hacer es esperar.",
+   "en": "The best thing you can do is wait."
+  },
+  "hint": "was"
+ },
+ {
+  "id": "c2-24a10f087050",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Relativsätze",
+  "sentence": "Die Stadt, wo Partnerstadt Granada ist, liegt im Süden.",
+  "answer": "wo",
+  "explanation": {
+   "es": "Posesivo femenino: deren.",
+   "de": "Possessiv feminin: deren.",
+   "en": "Possessive feminine: deren."
+  },
+  "translation": {
+   "es": "La ciudad cuya ciudad hermana es Granada está en el sur.",
+   "en": "The city whose twin town is Granada is in the south."
+  },
+  "hint": "deren"
+ },
+ {
+  "id": "c2-242791cc27da",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Relativsätze",
+  "sentence": "Der Autor, dessem Buch ich lese, kommt aus Wien.",
+  "answer": "dessem",
+  "explanation": {
+   "es": "dessen.",
+   "de": "dessen.",
+   "en": "dessen."
+  },
+  "translation": {
+   "es": "El autor cuyo libro leo es de Viena.",
+   "en": "The author whose book I'm reading is from Vienna."
+  },
+  "hint": "dessen"
+ },
+ {
+  "id": "c2-cc080c145866",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Relativsätze",
+  "sentence": "Er hat bestanden, das alle überrascht hat.",
+  "answer": "das",
+  "explanation": {
+   "es": "Relativo de oración: was.",
+   "de": "Satzbezug: was.",
+   "en": "Refers to whole clause: was."
+  },
+  "translation": {
+   "es": "Aprobó, lo cual sorprendió a todos.",
+   "en": "He passed, which surprised everyone."
+  },
+  "hint": "was"
+ },
+ {
+  "id": "c2-6999149cf754",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Relativsätze",
+  "sentence": "Die Leute, denen Häuser zerstört wurden, erhalten Hilfe.",
+  "answer": "denen",
+  "explanation": {
+   "es": "Posesivo plural: deren.",
+   "de": "Possessiv Plural: deren.",
+   "en": "Possessive plural: deren."
+  },
+  "translation": {
+   "es": "Las personas cuyas casas fueron destruidas reciben ayuda.",
+   "en": "The people whose houses were destroyed are receiving help."
+  },
+  "hint": "deren"
+ },
+ {
+  "id": "c2-8f79485a0090",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Passiv",
+  "sentence": "Das Problem muss gelöst worden.",
+  "answer": "worden",
+  "explanation": {
+   "es": "Modal + Passiv: gelöst werden.",
+   "de": "Modalverb + Passiv Infinitiv.",
+   "en": "Modal + passive infinitive."
+  },
+  "translation": {
+   "es": "El problema debe resolverse.",
+   "en": "The problem must be solved."
+  },
+  "hint": "werden"
+ },
+ {
+  "id": "c2-71ac7e885c41",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Passiv",
+  "sentence": "Das Haus ist 1900 gebaut geworden.",
+  "answer": "geworden",
+  "explanation": {
+   "es": "Perfekt Passiv: worden.",
+   "de": "Perfekt Passiv: worden.",
+   "en": "Passive perfect: worden."
+  },
+  "translation": {
+   "es": "La casa se construyó en 1900.",
+   "en": "The house was built in 1900."
+  },
+  "hint": "worden"
+ },
+ {
+  "id": "c2-f88f2eb55a9d",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Passiv",
+  "sentence": "Es wurden viel über das Thema diskutiert.",
+  "answer": "wurden",
+  "explanation": {
+   "es": "Passiv impersonal: singular.",
+   "de": "Unpersönliches Passiv: Singular.",
+   "en": "Impersonal passive: singular."
+  },
+  "translation": {
+   "es": "Se discutió mucho sobre el tema.",
+   "en": "There was much discussion of the topic."
+  },
+  "hint": "wurde"
+ },
+ {
+  "id": "c2-2bca5d8ae122",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Rektion",
+  "sentence": "Sie verfügt mit einem großen Wissen.",
+  "answer": "mit",
+  "explanation": {
+   "es": "verfügen über + Akkusativ.",
+   "de": "verfügen über.",
+   "en": "dispose of: über."
+  },
+  "translation": {
+   "es": "Dispone de un gran conocimiento.",
+   "en": "She has great knowledge."
+  },
+  "hint": "über"
+ },
+ {
+  "id": "c2-4d624274066f",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Rektion",
+  "sentence": "Die Studie beruht an Daten von 2020.",
+  "answer": "an",
+  "explanation": {
+   "es": "beruhen auf.",
+   "de": "beruhen auf.",
+   "en": "be based on: auf."
+  },
+  "translation": {
+   "es": "El estudio se basa en datos de 2020.",
+   "en": "The study is based on data from 2020."
+  },
+  "hint": "auf"
+ },
+ {
+  "id": "c2-80a89343086b",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Rektion",
+  "sentence": "Wir warnen für voreiligen Schlüssen.",
+  "answer": "für",
+  "explanation": {
+   "es": "warnen vor.",
+   "de": "warnen vor.",
+   "en": "warn against: vor."
+  },
+  "translation": {
+   "es": "Advertimos contra conclusiones precipitadas.",
+   "en": "We warn against hasty conclusions."
+  },
+  "hint": "vor"
+ },
+ {
+  "id": "c2-53e50721470c",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Rektion",
+  "sentence": "Das zeugt für großem Mut.",
+  "answer": "für",
+  "explanation": {
+   "es": "zeugen von.",
+   "de": "zeugen von.",
+   "en": "testify to: von."
+  },
+  "translation": {
+   "es": "Eso demuestra gran valentía.",
+   "en": "That shows great courage."
+  },
+  "hint": "von"
+ },
+ {
+  "id": "c2-c6231fd61ae5",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Rektion",
+  "sentence": "Er leidet an dem Lärm der Straße.",
+  "answer": "an",
+  "explanation": {
+   "es": "Causa externa: leiden unter.",
+   "de": "leiden unter (äußere Ursache).",
+   "en": "suffer from (external): unter."
+  },
+  "translation": {
+   "es": "Sufre por el ruido de la calle.",
+   "en": "He suffers from the street noise."
+  },
+  "hint": "unter"
+ },
+ {
+  "id": "c2-01b2962b2d0f",
+  "level": "C2",
+  "kind": "error",
+  "topic": "Rektion",
+  "sentence": "Es mangelt uns von Zeit.",
+  "answer": "von",
+  "explanation": {
+   "es": "mangeln an.",
+   "de": "mangeln an.",
+   "en": "lack: an."
+  },
+  "translation": {
+   "es": "Nos falta tiempo.",
+   "en": "We lack time."
+  },
+  "hint": "an"
+ },
+ {
   "id": "c2-ada28fc61782",
   "level": "C2",
   "kind": "choice",
