@@ -35,11 +35,11 @@ export function FlipWords({ locale }: { locale: string }) {
         {WORDS.map((w, i) => (
           <div key={w.word} className="flip-card h-44 sm:h-52" tabIndex={0}>
             <div className="flip-inner" style={{ animationDelay: `${i * 1.2}s` }}>
-              <div className={`flip-face tile ${w.tile} flex flex-col justify-between p-5`}>
+              <div className={`flip-face tile ${w.tile} flex flex-col justify-between p-4 sm:p-5`}>
                 <span className="pill-glass self-start text-sm font-bold">{w.art}</span>
-                <span className="font-display text-[1.55rem] font-semibold leading-none sm:text-[2.05rem]">{w.word}</span>
+                <span className="font-display text-[1.3rem] font-semibold leading-none sm:text-[2.05rem]">{w.word}</span>
               </div>
-              <div className={`flip-face flip-back flex flex-col justify-between p-5 ${w.soft}`}>
+              <div className={`flip-face flip-back flex flex-col justify-between p-4 sm:p-5 ${w.soft}`}>
                 <span>
                   <span className="block font-display text-xl font-semibold">{w.parts.de}</span>
                   {l !== "de" && <span className="text-sm font-bold text-ink-soft">= {w.parts[l]}</span>}
