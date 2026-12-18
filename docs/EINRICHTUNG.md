@@ -32,6 +32,7 @@ Was verschickt wird:
 
 ## 5. Stripe (Zahlungen)
 1. Stripe-Konto anlegen. Monica ist in Mexiko gemeldet: Konto auf **Mexiko** eröffnen, Auszahlung auf ihr Bankkonto. Preise laufen in **USD**.
+   Auszahlung: In den Auszahlungs-Einstellungen Monicas mexikanisches Peso-Konto (z. B. BBVA) mit der 18-stelligen **CLABE** eintragen. Stripe rechnet die USD-Zahlungen in Pesos um und überweist automatisch (Mexiko-Konten können nicht in USD ausgezahlt werden).
 2. Erst im **Testmodus** testen: `STRIPE_SECRET_KEY` (sk_test_…) in Vercel.
 3. *Developers → Webhooks*: Endpoint `https://deutschconmonica.com/api/stripe/webhook`, Ereignisse
    `checkout.session.completed`, `customer.subscription.created`, `customer.subscription.updated`, `customer.subscription.deleted`.
