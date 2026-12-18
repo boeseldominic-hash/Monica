@@ -13,7 +13,6 @@ export async function Testimonials() {
   const fmt = new Intl.NumberFormat(locale);
   const date = (d: string) => new Date(`${d}T12:00:00`).toLocaleDateString(locale, { month: "long", year: "numeric" });
   const stats = [
-    { value: t("topValue", { n: PREPLY_STATS.topPercent }), label: t("topLabel") },
     { value: fmt.format(PREPLY_STATS.lessons), label: t("lessonsLabel") },
     { value: `${new Intl.NumberFormat(locale, { minimumFractionDigits: 1 }).format(PREPLY_STATS.rating)} ★`, label: t("reviewsLabel", { n: PREPLY_STATS.reviews }) },
   ];
@@ -27,7 +26,7 @@ export async function Testimonials() {
             <p className="mt-4 text-lg text-ink-soft">{t("subtitle")}</p>
           </div>
         </Reveal>
-        <div className="mt-10 grid gap-4 sm:grid-cols-3">
+        <div className="mt-10 grid gap-4 sm:grid-cols-2">
           {stats.map((s, i) => (
             <Reveal key={s.label} delay={i * 0.06}>
               <div className="card flex h-full items-center gap-4 p-5">
