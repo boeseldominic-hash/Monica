@@ -1,6 +1,6 @@
 /**
  * Echte Bewertungen von Monicas Schülern auf Preply, wörtlich übernommen
- * (Stand 18.12.2026, Screenshots von Dominic; alle 22 Bewertungen haben 5 Sterne, hier eine Auswahl von 9). Nichts erfinden oder umschreiben.
+ * (Stand 18.12.2026, Screenshots von Dominic; alle 22 Bewertungen haben 5 Sterne, hier eine Auswahl von 9). Nichts erfinden oder umschreiben; nur fehlende Akzente ergänzt (Dominic 2026-12-18).
  * translated = Preply zeigt eine Übersetzung ins Spanische an ("Mostrar original").
  * Neue Einträge einfach unten anfügen.
  */
@@ -10,11 +10,11 @@ export const PREPLY_STATS = { lessons: 3127, reviews: 22, rating: 5, topPercent:
 
 export const TESTIMONIALS: Testimonial[] = [
   { name: "Alejandro", date: "2026-11-24", stars: 5, text: "Excelente profesora de alemán. Sus clases son claras, dinámicas y están muy bien organizadas. Explica los temas de forma sencilla y crea un ambiente de aprendizaje agradable y motivador. Muy recomendable." },
-  { name: "Mafer", date: "2025-01-20", stars: 5, text: "Me encanto su forma de explicar, muy dinamica la clase y feliz de seguir aprendiendo, es muy paciente. Que las clases sean personalizadas, me gusta ya que tienes toda la atencion para un idioma como lo es aleman, te resuelve todas las dudas. La recomiendo 100%." },
+  { name: "Mafer", date: "2025-01-20", stars: 5, text: "Me encantó su forma de explicar, muy dinámica la clase y feliz de seguir aprendiendo, es muy paciente. Que las clases sean personalizadas, me gusta ya que tienes toda la atención para un idioma como lo es alemán, te resuelve todas las dudas. La recomiendo 100%." },
   { name: "Alberto", date: "2023-12-01", stars: 5, text: "Muy buena profesora con vocación y voluntad de mostrar el lenguaje alemán, deja ejercicios y te reta a practicar, usa lenguaje claro y te muestra muchos ejemplos." },
-  { name: "", date: "2024-02-01", stars: 5, text: "Excelente profesora! Explica todo muy claro, muy amable, me siento muy comoda y sin miedo a equivocarme, esta siempre al pendiete de todas las dudas :)" },
+  { name: "", date: "2024-02-01", stars: 5, text: "Excelente profesora! Explica todo muy claro, muy amable, me siento muy cómoda y sin miedo a equivocarme, está siempre al pendiete de todas las dudas :)" },
   { name: "Marisol", date: "2025-02-20", stars: 5, text: "Hace que la clase sea entretenida y explica palabras y frases muy claramente con la pizarra." },
-  { name: "Emanuel", date: "2024-02-14", stars: 5, text: "Monica es una gran maestra, es paciente, se asegura de que entendas el trabajo y los temas. Tambien es una gran maestar para los estudiantes que buscan comenzar a aprender el idioma de Aleman." },
+  { name: "Emanuel", date: "2024-02-14", stars: 5, text: "Monica es una gran maestra, es paciente, se asegura de que entendas el trabajo y los temas. También es una gran maestar para los estudiantes que buscan comenzar a aprender el idioma de Alemán." },
   { name: "Laura Daniela", date: "2024-12-19", stars: 5, text: "Muy amable pero profesional. He aprendido mucho con ella en solo unas pocas clases, la recomiendo encarecidamente 💗.", translated: true },
   { name: "Denisse", date: "2026-04-08", stars: 5, text: "Monica es muy amable, paciente y divertida con los niños." },
   { name: "", date: "2024-03-20", stars: 5, text: "Muy Amable, simpática y divertida no sentirás que el tiempo pasa y aprenderás divirtiéndote. 100% Recomendable :)" },
