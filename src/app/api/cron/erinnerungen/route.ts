@@ -4,7 +4,7 @@ import { sendReminders } from "@/lib/notify";
 export const dynamic = "force-dynamic";
 
 /**
- * Stündlich von Vercel Cron aufgerufen (vercel.json). Vercel schickt "Authorization: Bearer <CRON_SECRET>".
+ * Stündlich von einem externen Cron-Dienst (z. B. cron-job.org) aufgerufen, mit Header "Authorization: Bearer <CRON_SECRET>".
  * Erinnert Schüler und Lehrperson an bestätigte Stunden in den nächsten 24 Stunden.
  */
 export async function GET(req: Request) {

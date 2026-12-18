@@ -1,6 +1,6 @@
 # Deutsch con Monica online bringen
 
-Schritt für Schritt, ungefähr in dieser Reihenfolge. Alle Schlüssel kommen **nur** in Vercel (Settings → Environment Variables), nie in den Chat oder ins Repository.
+Schritt für Schritt, ungefähr in dieser Reihenfolge. Alle Schlüssel kommen **nur** in Railway (Service → Variables), nie in den Chat oder ins Repository.
 
 ## 1. Domain
 - `deutschconmonica.com` kaufen (z. B. bei Vercel Domains, Namecheap oder Cloudflare).
@@ -14,15 +14,16 @@ Schritt für Schritt, ungefähr in dieser Reihenfolge. Alle Schlüssel kommen **
 5. *Authentication → SMTP*: Resend eintragen (siehe 4.), sonst kommen Login-Links nur sehr begrenzt an.
 6. Monica und Dominic einmal anmelden lassen, dann im SQL-Editor: `update public.profiles set role = 'admin' where email in ('…', '…');`
 
-## 3. Vercel (Hosting)
-1. Repository `boeseldominic-hash/Monica` importieren, Branch `main`.
-2. Umgebungsvariablen aus `.env.example` eintragen, `NEXT_PUBLIC_SITE_URL=https://deutschconmonica.com`.
-3. Domain verbinden.
-4. `CRON_SECRET` auf einen langen Zufallswert setzen. Die Erinnerungen laufen **stündlich** (`vercel.json`); das braucht Vercel **Pro**. Mit Hobby nur einmal täglich: dann in `vercel.json` `"0 14 * * *"` eintragen.
+## 3. Railway (Hosting)
+1. Auf railway.com mit GitHub anmelden, Plan **Hobby** (5 USD/Monat inkl. 5 USD Verbrauch). Unter *Workspace → Usage* eine E-Mail-Warnung bei 5 USD und ein Hard Limit bei 10 USD setzen.
+2. *New Project → Deploy from GitHub repo* → `boeseldominic-hash/Monica`, Branch `main`. Railway erkennt Next.js und nutzt `npm run build` / `npm start` (Node laut `engines` ≥ 20.9).
+3. Im Service unter *Variables* die Umgebungsvariablen eintragen (`NEXT_PUBLIC_SITE_URL=https://deutschconmonica.com`). `NEXT_PUBLIC_*` werden beim Build eingebaut: nach Änderungen neu deployen.
+4. *Settings → Networking*: Testadresse generieren (`….up.railway.app`, auch als Redirect URL in Supabase eintragen) und Custom Domains `deutschconmonica.com` und `www.deutschconmonica.com` hinzufügen; die angezeigten CNAME- und TXT-Einträge in Cloudflare setzen (graue Wolke, DNS only).
+5. Erinnerungen: `CRON_SECRET` auf einen langen Zufallswert setzen. Auf cron-job.org einen stündlichen Job für `https://deutschconmonica.com/api/cron/erinnerungen` (GET) anlegen, Header `Authorization: Bearer <CRON_SECRET>`. (`vercel.json` wird nur bei Vercel genutzt.)
 
 ## 4. Resend (E-Mails)
 1. Auf resend.com Konto anlegen, Domain `deutschconmonica.com` hinzufügen, DNS-Einträge setzen.
-2. API-Key als `RESEND_API_KEY` in Vercel, `EMAIL_FROM` z. B. `Deutsch con Monica <hola@deutschconmonica.com>`.
+2. API-Key als `RESEND_API_KEY` in Railway, `EMAIL_FROM` z. B. `Deutsch con Monica <hola@deutschconmonica.com>`.
 3. `MONICA_EMAIL` (Buchungen, Nachrichten) und `DOMINIC_EMAIL` (Sprechpraxis) eintragen.
 
 Was verschickt wird:
@@ -33,7 +34,7 @@ Was verschickt wird:
 ## 5. Stripe (Zahlungen)
 1. Stripe-Konto anlegen. Monica ist in Mexiko gemeldet: Konto auf **Mexiko** eröffnen, Auszahlung auf ihr Bankkonto. Preise laufen in **USD**.
    Auszahlung: In den Auszahlungs-Einstellungen Monicas mexikanisches Peso-Konto (z. B. BBVA) mit der 18-stelligen **CLABE** eintragen. Stripe rechnet die USD-Zahlungen in Pesos um und überweist automatisch (Mexiko-Konten können nicht in USD ausgezahlt werden).
-2. Erst im **Testmodus** testen: `STRIPE_SECRET_KEY` (sk_test_…) in Vercel.
+2. Erst im **Testmodus** testen: `STRIPE_SECRET_KEY` (sk_test_…) in Railway.
 3. *Developers → Webhooks*: Endpoint `https://deutschconmonica.com/api/stripe/webhook`, Ereignisse
    `checkout.session.completed`, `customer.subscription.created`, `customer.subscription.updated`, `customer.subscription.deleted`.
    Den Signing Secret als `STRIPE_WEBHOOK_SECRET` eintragen.
