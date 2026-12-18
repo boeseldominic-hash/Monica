@@ -7,7 +7,7 @@ import { threadKey, type ChatMessage, type ChatTeacher, type InboxEntry } from "
 type Thread = { name: string | null; level: string | null; booked: boolean; messages: ChatMessage[] };
 type Store = Record<string, Thread>;
 
-const KEY = "dcm-chat-v2";
+const KEY = "dcm-chat-v1";
 export const PREVIEW_ME = "you";
 const fromKey = (key: string) => (key.endsWith("~dominic") ? { id: key.slice(0, -8), teacher: "dominic" as const } : { id: key, teacher: "monica" as const });
 
@@ -30,7 +30,16 @@ function seed(): Store {
 function load(): Store {
   try {
     const raw = localStorage.getItem(KEY);
-    if (raw) return JSON.parse(raw) as Store;
+    if (raw) {
+      // Ältere Vorschau-Daten: Beispielgespräche mit Dominic einmalig ergänzen
+      const s = JSON.parse(raw) as Store;
+      if (!localStorage.getItem(KEY + "-dom")) {
+        for (const [k, th] of Object.entries(seed())) if (k.endsWith("~dominic") && !s[k]) s[k] = th;
+        localStorage.setItem(KEY + "-dom", "1");
+        save(s);
+      }
+      return s;
+    }
   } catch {}
   const s = seed();
   localStorage.setItem(KEY, JSON.stringify(s));

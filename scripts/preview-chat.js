@@ -3,7 +3,7 @@
 (() => {
   const C = window.CHAT;
   if (!C) return;
-  const KEY = "dcm-chat-v2", ME = "you";
+  const KEY = "dcm-chat-v1", ME = "you";
   const t = (k, v = {}) => String(C.t[k] ?? k).replace(/\{(\w+)\}/g, (_, x) => v[x]);
   const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
   const seed = () => {
@@ -18,7 +18,18 @@
     }
     return s;
   };
-  const load = () => { try { const r = localStorage.getItem(KEY); if (r) return JSON.parse(r); } catch {} const s = seed(); save(s); return s; };
+  const load = () => {
+    try {
+      const r = localStorage.getItem(KEY);
+      if (r) {
+        // Ältere Vorschau-Daten: Beispielgespräche mit Dominic einmalig ergänzen (wie store.ts)
+        const s = JSON.parse(r);
+        if (!localStorage.getItem(KEY + "-dom")) { for (const [k, th] of Object.entries(seed())) if (k.endsWith("~dominic") && !s[k]) s[k] = th; localStorage.setItem(KEY + "-dom", "1"); save(s); }
+        return s;
+      }
+    } catch {}
+    const s = seed(); save(s); localStorage.setItem(KEY + "-dom", "1"); return s;
+  };
   const save = (s) => localStorage.setItem(KEY, JSON.stringify(s));
   const key = (id, teacher) => (teacher === "dominic" ? id + "~dominic" : id);
   const split = (k) => (k.endsWith("~dominic") ? { id: k.slice(0, -8), teacher: "dominic" } : { id: k, teacher: "monica" });
