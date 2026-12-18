@@ -2,20 +2,24 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { AreaShell } from "@/components/AreaShell";
 import { StudentChat } from "@/components/chat/StudentChat";
 import { checkAccess } from "@/lib/auth";
-import { loadThread } from "@/lib/chat-server";
+import { canWriteDominic, loadThread } from "@/lib/chat-server";
 
 export const dynamic = "force-dynamic";
 
-/** Nachrichten zwischen Schüler und Monica (nur angemeldet). */
-export default async function MessagesPage({ params }: { params: Promise<{ locale: string }> }) {
+/** Nachrichten an Monica, und an Dominic für alle, die bei ihm gebucht haben (nur angemeldet). ?mit=dominic öffnet sein Gespräch. */
+export default async function MessagesPage({ params, searchParams }: { params: Promise<{ locale: string }>; searchParams: Promise<{ mit?: string }> }) {
   const { locale } = await params;
+  const { mit } = await searchParams;
   setRequestLocale(locale);
   const t = await getTranslations("chat");
   const { access, viewer } = await checkAccess("account");
-  const initial = access === "ok" && viewer ? await loadThread(viewer.id) : [];
+  const ok = access === "ok" && viewer;
+  const canDominic = ok ? await canWriteDominic(viewer.id) : false;
+  const teacher = canDominic && mit === "dominic" ? "dominic" : "monica";
+  const initial = ok ? await loadThread(viewer.id, teacher) : [];
   return (
-    <AreaShell title={t("title")} subtitle={t("subtitle")} access={access} allowPreview learnNav>
-      <StudentChat preview={access === "preview"} locale={locale} studentId={viewer?.id ?? null} initial={initial} />
+    <AreaShell title={t("title")} subtitle={canDominic ? t("subtitleBoth") : t("subtitle")} access={access} allowPreview learnNav>
+      <StudentChat preview={access === "preview"} locale={locale} studentId={viewer?.id ?? null} initial={initial} canDominic={canDominic} initialTeacher={teacher} />
     </AreaShell>
   );
 }

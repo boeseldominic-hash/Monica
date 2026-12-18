@@ -97,7 +97,7 @@ export function AdminBoard({
             {!preview && b.studentId && (
               <>
                 {" · "}
-                <Link href={{ pathname: "/admin/nachrichten", query: { s: b.studentId } }} className="font-bold text-ink underline">
+                <Link href={{ pathname: "/admin/nachrichten", query: b.teacher === "dominic" ? { s: b.studentId, t: "dominic" } : { s: b.studentId } }} className="font-bold text-ink underline">
                   {tc("message")}
                 </Link>
               </>

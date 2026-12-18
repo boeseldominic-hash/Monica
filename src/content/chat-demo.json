@@ -15,6 +15,11 @@
   },
   {
     "id": "demo-sofia", "name": "Sofía Ramírez", "level": "B1", "booked": true,
-    "messages": []
+    "messages": [],
+    "dominic": [
+      { "fromAdmin": false, "minutesAgo": 300, "read": true, "body": "Hallo Dominic! Für Samstag: Können wir über Vorstellungsgespräche sprechen? Ich habe nächste Woche eins." },
+      { "fromAdmin": true, "minutesAgo": 240, "read": true, "body": "Hallo Sofía, sehr gerne! Bring einfach deinen Lebenslauf mit, dann üben wir typische Fragen." },
+      { "fromAdmin": false, "minutesAgo": 40, "read": false, "body": "Super, danke! Soll ich mich auf Deutsch vorstellen oder machen wir das zusammen?" }
+    ]
   }
 ]

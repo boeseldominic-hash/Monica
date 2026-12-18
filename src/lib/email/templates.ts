@@ -119,14 +119,15 @@ export function reminder(l: Locale, o: { kind: string; startsAt: string; tz: str
 }
 
 // ── Neue Nachricht im Chat ──
-export function newMessage(l: Locale, o: { from: string; body: string; toAdmin: boolean; studentId?: string }) {
+export function newMessage(l: Locale, o: { from: string; body: string; toAdmin: boolean; studentId?: string; teacher?: "monica" | "dominic" }) {
   const T = {
     es: { s: `Nuevo mensaje de ${o.from}`, t: `${o.from} te escribió`, btn: "Responder" },
     de: { s: `Neue Nachricht von ${o.from}`, t: `${o.from} hat dir geschrieben`, btn: "Antworten" },
     en: { s: `New message from ${o.from}`, t: `${o.from} wrote to you`, btn: "Reply" },
   }[l];
   const preview = o.body.length > 600 ? `${o.body.slice(0, 600)}…` : o.body;
-  const href = siteLink(l, o.toAdmin ? `/admin/nachrichten${o.studentId ? `?s=${o.studentId}` : ""}` : "/nachrichten");
+  const dom = o.teacher === "dominic";
+  const href = siteLink(l, o.toAdmin ? `/admin/nachrichten${o.studentId ? `?s=${o.studentId}${dom ? "&t=dominic" : ""}` : ""}` : `/nachrichten${dom ? "?mit=dominic" : ""}`);
   return { subject: T.s, ...layout(l, T.t, [quote(preview)], { label: T.btn, href }) };
 }
 

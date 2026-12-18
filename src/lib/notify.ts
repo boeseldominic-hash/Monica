@@ -102,18 +102,19 @@ export const notifyStudentCancelled = (bookingId: string) =>
   });
 
 /** Neue Chat-Nachricht. Höchstens eine E-Mail pro Gespräch und Richtung alle 30 Minuten. */
-export const notifyMessage = (studentId: string, fromAdmin: boolean, body: string) =>
+export const notifyMessage = (studentId: string, fromAdmin: boolean, body: string, who: Teacher = "monica") =>
   safe("Nachricht", async () => {
     const d = db();
     if (!d) return;
     const since = new Date(Date.now() - 30 * 60_000).toISOString();
-    const { count } = await d.from("messages").select("id", { count: "exact", head: true }).eq("student_id", studentId).eq("from_admin", fromAdmin).gte("created_at", since);
+    const { count } = await d.from("messages").select("id", { count: "exact", head: true }).eq("student_id", studentId).eq("teacher", who).eq("from_admin", fromAdmin).gte("created_at", since);
     if ((count ?? 0) > 1) return; // die gerade gesendete zählt mit
     const st = await student(studentId);
-    if (fromAdmin) await deliver(st, T.newMessage(st.locale, { from: "Monica", body, toAdmin: false }));
+    if (fromAdmin) await deliver(st, T.newMessage(st.locale, { from: who === "dominic" ? "Dominic" : "Monica", body, toAdmin: false, teacher: who }));
     else {
-      const m = await teacher("monica");
-      await deliver(m, T.newMessage(m.locale, { from: st.name, body, toAdmin: true, studentId }));
+      // Nachrichten an Dominic gehen an DOMINIC_EMAIL, er antwortet über Monicas Panel
+      const m = await teacher(who);
+      await deliver(m, T.newMessage(m.locale, { from: st.name, body, toAdmin: true, studentId, teacher: who }));
     }
   });
 

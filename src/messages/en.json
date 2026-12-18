@@ -930,7 +930,20 @@
     "faqTitle": "Your question isn't here?",
     "faqText": "Send Monica a message directly, in German or Spanish.",
     "portalTitle": "Questions about an exercise or grammar?",
-    "portalText": "Write to Monica. She usually replies within 24 hours."
+    "portalText": "Write to Monica. She usually replies within 24 hours.",
+    "withDominic": "Dominic",
+    "replyTimeDominic": "Speaking practice with native speaker Dominic. Usually replies within 24 hours.",
+    "emptyDominic": "No messages yet. Write to Dominic, for example about the topic you want to talk about in your session.",
+    "suggestionsDominic": [
+      "Which topic can we talk about?",
+      "I want to practise for a job interview",
+      "How does the session work?"
+    ],
+    "subtitleBoth": "Write to Monica or Dominic directly, for example before your lesson or if you have questions.",
+    "dominicTag": "Dominic",
+    "titleAsDominic": "{name} → Dominic",
+    "asDominic": "You reply as Dominic",
+    "writeDominic": "Write to Dominic"
   },
   "pricingAdmin": {
     "title": "Prices and discounts",

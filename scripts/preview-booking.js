@@ -212,6 +212,7 @@
         <p class="font-display text-lg font-bold">${t(`kinds.${b.kind}.name`)}${b.packSize ? " · " + t("admin.pack", { n: b.packSize }) : ""}</p><p class="font-semibold">${fDay(b.startsAt)} · ${fTime(b.startsAt)}</p>
         <p class="mt-1 text-sm text-ink-soft"><span class="font-bold">${t(`status.${b.status}`)}</span> · ${b.price} USD · ${paidLabel(b)}</p></div>
         ${act && b.status === "confirmed" && !b.paid && !b.paidWithCredit && !b.packageId ? `<button type="button" data-pay="${b.id}" class="btn btn-primary !py-2 text-sm">${t("mine.pay")}</button>` : ""}
+        ${act && b.teacher === "dominic" ? `<a href="${B.links.chat}?mit=dominic" class="btn btn-light !py-2 text-sm" data-write-dominic>${B.writeDominic}</a>` : ""}
         ${act ? (Date.parse(b.startsAt) - now >= 864e5 ? `<button type="button" data-cancel="${b.id}" class="btn btn-light !py-2 text-sm">${t("mine.cancel")}</button>` : `<span class="max-w-56 text-xs text-ink-soft">${t("mine.tooLate")}</span>`) : ""}</li>`;
       const cEl = document.querySelector("[data-credits]"); if (cEl) cEl.textContent = t("mine.creditsText", { n: credits() });
       // Offene Pakete (mindestens eine Stunde bestätigt, nicht bezahlt) – Zahlung in der Vorschau nur simuliert

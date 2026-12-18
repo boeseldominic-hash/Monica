@@ -1,26 +1,28 @@
 "use client";
 
 import demo from "@/content/chat-demo.json";
-import type { ChatMessage, InboxEntry } from "@/lib/chat";
+import { threadKey, type ChatMessage, type ChatTeacher, type InboxEntry } from "@/lib/chat";
 
 /** Vorschau ohne Datenbank: Gespräche liegen im Browser (localStorage). */
 type Thread = { name: string | null; level: string | null; booked: boolean; messages: ChatMessage[] };
 type Store = Record<string, Thread>;
 
-const KEY = "dcm-chat-v1";
+const KEY = "dcm-chat-v2";
 export const PREVIEW_ME = "you";
+const fromKey = (key: string) => (key.endsWith("~dominic") ? { id: key.slice(0, -8), teacher: "dominic" as const } : { id: key, teacher: "monica" as const });
 
 function seed(): Store {
   const now = Date.now();
   const s: Store = {};
-  for (const d of demo) {
-    s[d.id] = {
-      name: d.name, level: d.level, booked: d.booked,
-      messages: d.messages.map((m, i) => {
-        const at = new Date(now - m.minutesAgo * 60000).toISOString();
-        return { id: `${d.id}-${i}`, fromAdmin: m.fromAdmin, body: m.body, createdAt: at, readAt: m.read ? at : null };
-      }),
-    };
+  type DemoMsg = { fromAdmin: boolean; body: string; minutesAgo: number; read: boolean };
+  const msgs = (id: string, list: DemoMsg[]) =>
+    list.map((m, i) => {
+      const at = new Date(now - m.minutesAgo * 60000).toISOString();
+      return { id: `${id}-${i}`, fromAdmin: m.fromAdmin, body: m.body, createdAt: at, readAt: m.read ? at : null };
+    });
+  for (const d of demo as (typeof demo[number] & { dominic?: DemoMsg[] })[]) {
+    s[d.id] = { name: d.name, level: d.level, booked: d.booked, messages: msgs(d.id, d.messages) };
+    if (d.dominic) s[threadKey(d.id, "dominic")] = { name: d.name, level: d.level, booked: true, messages: msgs(`${d.id}-d`, d.dominic) };
   }
   return s;
 }
@@ -43,18 +45,20 @@ function myName(fallback: string) {
     return fallback;
   }
 }
-function iBooked() {
+function iBooked(teacher: ChatTeacher = "monica") {
   try {
-    return (JSON.parse(localStorage.getItem("dcm-bookings-v1") || "[]") as unknown[]).length > 0;
+    return (JSON.parse(localStorage.getItem("dcm-bookings-v1") || "[]") as { teacher?: string }[]).some((b) => (b.teacher ?? "monica") === teacher);
   } catch {
     return false;
   }
 }
+/** Vorschau: hat "ich" bei Dominic gebucht? */
+export const previewBookedDominic = () => iBooked("dominic");
 
 /** Gespräch lesen und die Nachrichten der Gegenseite als gelesen markieren. */
-export function previewThread(student: string, asAdmin: boolean): ChatMessage[] {
+export function previewThread(student: string, asAdmin: boolean, teacher: ChatTeacher = "monica"): ChatMessage[] {
   const s = load();
-  const th = s[student];
+  const th = s[threadKey(student, teacher)];
   if (!th) return [];
   const now = new Date().toISOString();
   th.messages = th.messages.map((m) => (m.fromAdmin !== asAdmin && !m.readAt ? { ...m, readAt: now } : m));
@@ -62,12 +66,12 @@ export function previewThread(student: string, asAdmin: boolean): ChatMessage[] 
   return th.messages;
 }
 
-export function previewSend(student: string, asAdmin: boolean, body: string, meFallback: string): ChatMessage {
+export function previewSend(student: string, asAdmin: boolean, body: string, meFallback: string, teacher: ChatTeacher = "monica"): ChatMessage {
   const s = load();
-  const th = (s[student] ??= { name: null, level: null, booked: false, messages: [] });
+  const th = (s[threadKey(student, teacher)] ??= { name: null, level: null, booked: false, messages: [] });
   if (student === PREVIEW_ME) {
     th.name = myName(meFallback);
-    th.booked = iBooked();
+    th.booked = iBooked(teacher);
   }
   const msg: ChatMessage = { id: `p-${Date.now()}`, fromAdmin: asAdmin, body, createdAt: new Date().toISOString(), readAt: null };
   th.messages.push(msg);
@@ -78,10 +82,11 @@ export function previewSend(student: string, asAdmin: boolean, body: string, meF
 export function previewInbox(): InboxEntry[] {
   const s = load();
   return Object.entries(s)
-    .map(([id, th]) => {
+    .map(([key, th]) => {
       const last = th.messages[th.messages.length - 1];
+      const { id, teacher } = fromKey(key);
       return {
-        studentId: id, name: th.name, email: null, level: th.level,
+        studentId: id, teacher, name: th.name, email: null, level: th.level,
         lastBody: last?.body ?? null, lastAt: last?.createdAt ?? null, lastFromAdmin: last?.fromAdmin ?? null,
         unread: th.messages.filter((m) => !m.fromAdmin && !m.readAt).length,
         booked: th.booked,
@@ -92,7 +97,7 @@ export function previewInbox(): InboxEntry[] {
 
 export const previewUnread = (asAdmin: boolean) =>
   Object.entries(load())
-    .filter(([id]) => asAdmin || id === PREVIEW_ME)
+    .filter(([key]) => asAdmin || fromKey(key).id === PREVIEW_ME)
     .reduce((n, [, th]) => n + th.messages.filter((m) => m.fromAdmin !== asAdmin && !m.readAt).length, 0);
 
 /** Zeitangabe wie in Messengern: heute nur Uhrzeit, sonst Datum. */

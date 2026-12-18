@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import { PixelSchnauzer } from "@/components/PixelSchnauzer";
-import { MAX_CHAT, type ChatMessage } from "@/lib/chat";
+import { MAX_CHAT, type ChatMessage, type ChatTeacher } from "@/lib/chat";
 import { chatTime, previewSend, previewThread } from "./store";
 
 const POLL_MS = 12000;
@@ -12,6 +12,7 @@ const POLL_MS = 12000;
 export function ChatThread({
   mode,
   student,
+  teacher = "monica",
   preview,
   locale,
   initial,
@@ -21,6 +22,8 @@ export function ChatThread({
 }: {
   mode: "student" | "admin";
   student: string;
+  /** Gespräch mit Monica oder mit Dominic */
+  teacher?: ChatTeacher;
   preview: boolean;
   locale: string;
   initial: ChatMessage[];
@@ -38,11 +41,13 @@ export function ChatThread({
   const scroller = useRef<HTMLDivElement>(null);
 
   const refresh = useCallback(async () => {
-    if (preview) return setList(previewThread(student, asAdmin));
-    const res = await fetch(`/api/chat${asAdmin ? `?student=${encodeURIComponent(student)}` : ""}`, { cache: "no-store" });
+    if (preview) return setList(previewThread(student, asAdmin, teacher));
+    const q = new URLSearchParams({ teacher });
+    if (asAdmin) q.set("student", student);
+    const res = await fetch(`/api/chat?${q}`, { cache: "no-store" });
     const data = (await res.json().catch(() => ({}))) as { messages?: ChatMessage[] };
     if (data.messages) setList(data.messages);
-  }, [preview, student, asAdmin]);
+  }, [preview, student, asAdmin, teacher]);
 
   // Erst laden, dann regelmäßig nachsehen, solange die Seite sichtbar ist
   useEffect(() => {
@@ -62,8 +67,8 @@ export function ChatThread({
     setBusy(true);
     setError(null);
     if (preview) {
-      previewSend(student, asAdmin, body, tb("previewStudent"));
-      setList(previewThread(student, asAdmin));
+      previewSend(student, asAdmin, body, tb("previewStudent"), teacher);
+      setList(previewThread(student, asAdmin, teacher));
       setText("");
       setBusy(false);
       onSent?.();
@@ -72,7 +77,7 @@ export function ChatThread({
     const res = await fetch("/api/chat", {
       method: "POST",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify({ body, student: asAdmin ? student : undefined }),
+      body: JSON.stringify({ body, teacher, student: asAdmin ? student : undefined }),
     });
     const data = (await res.json().catch(() => ({}))) as { message?: ChatMessage };
     setBusy(false);
@@ -84,15 +89,15 @@ export function ChatThread({
 
   const labels = { today: t("today"), yesterday: t("yesterday") };
   const lastMine = [...list].reverse().find((m) => m.fromAdmin === asAdmin);
-  const suggestions = t.raw("suggestions") as string[];
+  const suggestions = t.raw(teacher === "dominic" ? "suggestionsDominic" : "suggestions") as string[];
 
   return (
     <section className="card flex h-[min(70vh,620px)] flex-col overflow-hidden !p-0" data-chat-thread>
-      <header className="flex items-center gap-3 border-b border-ink/10 bg-sun-soft px-5 py-3">
+      <header className={`flex items-center gap-3 border-b border-ink/10 px-5 py-3 ${teacher === "dominic" ? "bg-sky-soft" : "bg-sun-soft"}`}>
         {!asAdmin && (
           <span className="grid h-11 w-11 shrink-0 place-items-center overflow-hidden rounded-full bg-paper">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/monica.webp" alt="" className="h-full w-full object-cover object-top" />
+            <img src={teacher === "dominic" ? "/dominic.webp" : "/monica.webp"} alt="" className="h-full w-full object-cover object-top" />
           </span>
         )}
         <div className="min-w-0">
@@ -105,7 +110,7 @@ export function ChatThread({
         {list.length === 0 ? (
           <div className="mx-auto flex max-w-sm flex-col items-center gap-4 py-6 text-center">
             <PixelSchnauzer size={110} mood="idle" />
-            <p className="text-sm text-ink-soft">{asAdmin ? t("noMessagesYet") : t("empty")}</p>
+            <p className="text-sm text-ink-soft">{asAdmin ? t("noMessagesYet") : teacher === "dominic" ? t("emptyDominic") : t("empty")}</p>
             {!asAdmin && (
               <div className="flex flex-wrap justify-center gap-2">
                 {suggestions.map((s) => (

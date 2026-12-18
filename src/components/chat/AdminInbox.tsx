@@ -2,11 +2,17 @@
 
 import { useCallback, useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
-import type { ChatMessage, InboxEntry } from "@/lib/chat";
+import type { ChatMessage, ChatTeacher, InboxEntry } from "@/lib/chat";
 import { ChatThread } from "./ChatThread";
+import { threadKey } from "@/lib/chat";
 import { chatTime, previewInbox } from "./store";
 
-/** Monicas Postfach: Gespräche links, gewähltes Gespräch rechts. Schüler mit Buchung kann sie von sich aus anschreiben. */
+const keyOf = (e: { studentId: string; teacher: ChatTeacher }) => threadKey(e.studentId, e.teacher);
+
+/**
+ * Monicas Postfach: Gespräche links, gewähltes Gespräch rechts. Schüler mit Buchung kann sie von sich aus anschreiben.
+ * Gespräche mit Dominic stehen mit eigenem Etikett dabei; wer dort antwortet, schreibt als Dominic.
+ */
 export function AdminInbox({
   preview,
   locale,
@@ -17,6 +23,7 @@ export function AdminInbox({
   preview: boolean;
   locale: string;
   initial: InboxEntry[];
+  /** Schlüssel des Gesprächs: Schüler-ID, bei Dominic "<id>~dominic" */
   selected: string | null;
   initialThread: ChatMessage[];
 }) {
@@ -37,46 +44,54 @@ export function AdminInbox({
     return () => clearInterval(id);
   }, [refresh]);
 
-  const pick = (id: string) => {
-    setSelected(id);
+  const pick = (e: InboxEntry) => {
+    const key = keyOf(e);
+    setSelected(key);
     // Ungelesen-Zähler sofort zurücksetzen; das Gespräch markiert beim Laden als gelesen
-    setInbox((l) => l.map((e) => (e.studentId === id ? { ...e, unread: 0 } : e)));
+    setInbox((l) => l.map((x) => (keyOf(x) === key ? { ...x, unread: 0 } : x)));
     const url = new URL(location.href);
-    url.searchParams.set("s", id);
+    url.searchParams.set("s", e.studentId);
+    if (e.teacher === "dominic") url.searchParams.set("t", "dominic");
+    else url.searchParams.delete("t");
     history.replaceState(null, "", url);
   };
 
   const talks = inbox.filter((e) => e.lastAt);
   const toStart = inbox.filter((e) => !e.lastAt && e.booked);
-  const current = inbox.find((e) => e.studentId === selected);
+  const current = inbox.find((e) => keyOf(e) === selected);
   const labels = { today: t("today"), yesterday: t("yesterday") };
   const nameOf = (e: InboxEntry) => e.name || e.email || "–";
 
-  const entry = (e: InboxEntry) => (
-    <li key={e.studentId}>
+  const entry = (e: InboxEntry) => {
+    const on = keyOf(e) === selected;
+    const dom = e.teacher === "dominic";
+    return (
+    <li key={keyOf(e)}>
       <button
         type="button"
-        onClick={() => pick(e.studentId)}
-        aria-current={e.studentId === selected ? "true" : undefined}
-        className={`flex w-full items-start gap-3 rounded-2xl px-3 py-2.5 text-left ${e.studentId === selected ? "bg-ink text-cream" : "hover:bg-sun-soft"}`}
-        data-inbox-entry
+        onClick={() => pick(e)}
+        aria-current={on ? "true" : undefined}
+        className={`flex w-full items-start gap-3 rounded-2xl px-3 py-2.5 text-left ${on ? "bg-ink text-cream" : "hover:bg-sun-soft"}`}
+        data-inbox-entry={e.teacher}
       >
-        <span className={`grid h-10 w-10 shrink-0 place-items-center rounded-full font-display font-bold ${e.studentId === selected ? "bg-sun text-ink" : "bg-sky-soft"}`}>
+        <span className={`grid h-10 w-10 shrink-0 place-items-center rounded-full font-display font-bold ${on ? "bg-sun text-ink" : dom ? "bg-mint-soft" : "bg-sky-soft"}`}>
           {nameOf(e).slice(0, 1).toUpperCase()}
         </span>
         <span className="min-w-0 flex-1">
           <span className="flex items-center gap-2">
             <span className="truncate font-bold">{nameOf(e)}</span>
+            {dom && <span className={`shrink-0 rounded-full px-2 text-[11px] font-bold ${on ? "bg-cream/20" : "bg-mint-soft"}`} data-dominic-tag>{t("dominicTag")}</span>}
             {e.unread > 0 && <span className="shrink-0 rounded-full bg-coral px-2 text-xs font-bold text-white">{t("unread", { n: e.unread })}</span>}
           </span>
-          <span className={`block truncate text-sm ${e.studentId === selected ? "text-cream/75" : "text-ink-soft"}`}>
-            {e.lastBody ? `${e.lastFromAdmin ? `${t("you")}: ` : ""}${e.lastBody}` : `${e.level ?? t("noLevel")} · ${t("booked")}`}
+          <span className={`block truncate text-sm ${on ? "text-cream/75" : "text-ink-soft"}`}>
+            {e.lastBody ? `${e.lastFromAdmin ? `${dom ? "Dominic" : t("you")}: ` : ""}${e.lastBody}` : `${e.level ?? t("noLevel")} · ${t("booked")}`}
           </span>
-          {e.lastAt && <span className={`block text-[11px] ${e.studentId === selected ? "text-cream/60" : "text-ink-soft"}`}>{chatTime(e.lastAt, locale, labels)}</span>}
+          {e.lastAt && <span className={`block text-[11px] ${on ? "text-cream/60" : "text-ink-soft"}`}>{chatTime(e.lastAt, locale, labels)}</span>}
         </span>
       </button>
     </li>
-  );
+    );
+  };
 
   return (
     <div className="grid gap-4" data-chat="admin">
@@ -102,12 +117,13 @@ export function AdminInbox({
               <ChatThread
                 key={selected}
                 mode="admin"
-                student={selected}
+                student={current.studentId}
+                teacher={current.teacher}
                 preview={preview}
                 locale={locale}
                 initial={selected === initialSelected ? initialThread : []}
-                title={nameOf(current)}
-                subtitle={[current.level ?? t("noLevel"), current.booked ? t("booked") : null, current.email].filter(Boolean).join(" · ")}
+                title={current.teacher === "dominic" ? t("titleAsDominic", { name: nameOf(current) }) : nameOf(current)}
+                subtitle={[current.teacher === "dominic" ? t("asDominic") : null, current.level ?? t("noLevel"), current.booked ? t("booked") : null, current.email].filter(Boolean).join(" · ")}
                 onSent={refresh}
               />
             </>

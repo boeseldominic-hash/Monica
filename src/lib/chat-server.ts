@@ -1,17 +1,18 @@
 import "server-only";
 import { createClient } from "@/lib/supabase/server";
-import { toMessage, type ChatMessage, type InboxEntry } from "./chat";
+import { toMessage, type ChatMessage, type ChatTeacher, type InboxEntry } from "./chat";
 
 /** Gespräch eines Schülers laden (RLS: nur eigenes, Monica alle) und die Nachrichten der Gegenseite als gelesen markieren. */
-export async function loadThread(studentId: string): Promise<ChatMessage[]> {
+export async function loadThread(studentId: string, teacher: ChatTeacher = "monica"): Promise<ChatMessage[]> {
   const supabase = await createClient();
   const { data } = await supabase
     .from("messages")
     .select("id, from_admin, body, created_at, read_at")
     .eq("student_id", studentId)
+    .eq("teacher", teacher)
     .order("created_at", { ascending: true })
     .limit(500);
-  await supabase.rpc("mark_chat_read", { p_student: studentId });
+  await supabase.rpc("mark_chat_read", { p_student: studentId, p_teacher: teacher });
   return (data ?? []).map(toMessage);
 }
 
@@ -21,6 +22,7 @@ export async function loadInbox(): Promise<InboxEntry[]> {
   const { data } = await supabase.rpc("chat_inbox");
   return ((data ?? []) as Record<string, unknown>[]).map((r) => ({
     studentId: r.student_id as string,
+    teacher: r.teacher === "dominic" ? "dominic" : "monica",
     name: (r.full_name as string) ?? null,
     email: (r.email as string) ?? null,
     level: (r.level as string) ?? null,
@@ -30,4 +32,11 @@ export async function loadInbox(): Promise<InboxEntry[]> {
     unread: Number(r.unread ?? 0),
     booked: Boolean(r.has_booking),
   }));
+}
+
+/** Darf der Schüler Dominic schreiben? (hat bei ihm gebucht) */
+export async function canWriteDominic(studentId: string): Promise<boolean> {
+  const supabase = await createClient();
+  const { data } = await supabase.rpc("has_dominic_booking", { p_student: studentId });
+  return Boolean(data);
 }

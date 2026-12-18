@@ -160,7 +160,8 @@ for loc in LOCALES:
         script += "<script>window.PRICING=%s;window.SUBT=window.PRICING.sub;</script><script>%s</script>" % (json.dumps(pdata, ensure_ascii=False).replace("</", "<\\/"), PRICING_JS)
         if page in BOOK:
             data = {"t": ALL_MESSAGES[loc]["booking"], "locale": loc, "page": page, "avail": AVAIL,
-                    "links": {"mine": fname(loc, "schueler"), "book": fname(loc, "buchen")}}
+                    "links": {"mine": fname(loc, "schueler"), "book": fname(loc, "buchen"), "chat": fname(loc, "nachrichten")},
+                    "writeDominic": ALL_MESSAGES[loc]["chat"]["writeDominic"]}
             script += "<script>window.BOOK=%s;</script><script>%s</script>" % (json.dumps(data, ensure_ascii=False).replace("</", "<\\/"), BOOK_JS)
         if page in ("schueler", "admin/empfehlungen"):
             script += "<script>%s</script>" % REF_JS

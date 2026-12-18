@@ -28,6 +28,7 @@ export function MyBookings({
   paid?: boolean;
 }) {
   const t = useTranslations("booking");
+  const tc = useTranslations("chat");
   const [list, setList] = useState<UiBooking[]>(initial);
   const [ask, setAsk] = useState<string | null>(null);
   const [msg, setMsg] = useState<string | null>(paid ? t("mine.paidThanks") : null);
@@ -111,6 +112,9 @@ export function MyBookings({
           )}
           {b.status === "confirmed" && b.meetLink && (
             <a href={b.meetLink} target="_blank" rel="noopener noreferrer" className="btn btn-primary !py-2 text-sm">{t("mine.meet")}</a>
+          )}
+          {b.teacher === "dominic" && (b.status === "requested" || b.status === "confirmed") && (
+            <Link href={{ pathname: "/nachrichten", query: { mit: "dominic" } }} className="btn btn-light !py-2 text-sm" data-write-dominic>{tc("writeDominic")}</Link>
           )}
           {canCancel(b.startsAt, b.status, now) ? (
             ask === b.id ? (

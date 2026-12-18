@@ -930,7 +930,20 @@
     "faqTitle": "¿No encuentras tu pregunta?",
     "faqText": "Escríbele directamente a Monica, en alemán o en español.",
     "portalTitle": "¿Dudas sobre un ejercicio o la gramática?",
-    "portalText": "Escríbele a Monica. Suele responder en menos de 24 horas."
+    "portalText": "Escríbele a Monica. Suele responder en menos de 24 horas.",
+    "withDominic": "Dominic",
+    "replyTimeDominic": "Conversación en alemán con Dominic, hablante nativo. Suele responder en menos de 24 horas.",
+    "emptyDominic": "Todavía no hay mensajes. Escríbele a Dominic, por ejemplo sobre qué tema quieres hablar en tu sesión.",
+    "suggestionsDominic": [
+      "¿De qué tema podemos hablar?",
+      "Quiero practicar para una entrevista",
+      "¿Cómo funciona la sesión?"
+    ],
+    "subtitleBoth": "Escríbele directamente a Monica o a Dominic, por ejemplo antes de tu clase o si tienes dudas.",
+    "dominicTag": "Dominic",
+    "titleAsDominic": "{name} → Dominic",
+    "asDominic": "Respondes como Dominic",
+    "writeDominic": "Escribir a Dominic"
   },
   "pricingAdmin": {
     "title": "Precios y descuentos",

@@ -1,8 +1,14 @@
-/** Gemeinsame Typen für den Chat zwischen Schülern und Monica. */
+/** Gemeinsame Typen für den Chat zwischen Schülern und Monica (bzw. Dominic). */
+export type ChatTeacher = "monica" | "dominic";
+/** Schlüssel eines Gesprächs: Schüler-ID, das Gespräch mit Dominic unter "<id>~dominic" */
+export const threadKey = (student: string, teacher: ChatTeacher = "monica") => (teacher === "dominic" ? `${student}~dominic` : student);
+export const isChatTeacher = (x: unknown): x is ChatTeacher => x === "monica" || x === "dominic";
 export type ChatMessage = { id: string; fromAdmin: boolean; body: string; createdAt: string; readAt: string | null };
 
 export type InboxEntry = {
   studentId: string;
+  /** Gespräch mit Monica oder mit Dominic (Dominic antwortet über Monicas Panel) */
+  teacher: ChatTeacher;
   name: string | null;
   email: string | null;
   level: string | null;

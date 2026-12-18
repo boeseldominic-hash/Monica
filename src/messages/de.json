@@ -930,7 +930,20 @@
     "faqTitle": "Deine Frage ist nicht dabei?",
     "faqText": "Schreib Monica direkt eine Nachricht, auf Deutsch oder Spanisch.",
     "portalTitle": "Fragen zu einer Übung oder Grammatik?",
-    "portalText": "Schreib Monica. Sie antwortet meist innerhalb von 24 Stunden."
+    "portalText": "Schreib Monica. Sie antwortet meist innerhalb von 24 Stunden.",
+    "withDominic": "Dominic",
+    "replyTimeDominic": "Sprechpraxis mit Muttersprachler Dominic. Antwortet meist innerhalb von 24 Stunden.",
+    "emptyDominic": "Noch keine Nachrichten. Schreib Dominic, zum Beispiel, über welches Thema du in deiner Stunde sprechen möchtest.",
+    "suggestionsDominic": [
+      "Über welches Thema können wir sprechen?",
+      "Ich möchte ein Vorstellungsgespräch üben",
+      "Wie läuft die Stunde ab?"
+    ],
+    "subtitleBoth": "Schreib Monica oder Dominic direkt, zum Beispiel vor deiner Stunde oder bei Fragen.",
+    "dominicTag": "Dominic",
+    "titleAsDominic": "{name} → Dominic",
+    "asDominic": "Du antwortest als Dominic",
+    "writeDominic": "Dominic schreiben"
   },
   "pricingAdmin": {
     "title": "Preise und Rabatte",
