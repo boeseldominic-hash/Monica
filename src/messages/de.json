@@ -242,6 +242,10 @@
       {
         "q": "Kann ich das Abo kündigen?",
         "a": "Ja, jederzeit mit einem Klick in deinem Konto."
+      },
+      {
+        "q": "Bekomme ich etwas, wenn ich jemanden empfehle?",
+        "a": "Ja. Nach deiner ersten Zahlung bekommst du einen persönlichen Code. Dein Freund oder deine Freundin bekommt die Probestunde gratis, und nach der ersten Zahlung bekommst du eine Stunde gratis."
       }
     ]
   },
@@ -747,7 +751,21 @@
     "previewStudent": "Schüler (Vorschau)",
     "discount": "Dein Rabatt: −{percent} %",
     "instead": "statt {price} USD",
-    "placementNote": "Einstufungstest: {level}"
+    "placementNote": "Einstufungstest: {level}",
+    "referral": {
+      "label": "Hast du einen Empfehlungscode?",
+      "apply": "Einlösen",
+      "free": "Probestunde gratis durch Empfehlung",
+      "noPay": "Du musst nichts bezahlen: Deine Probestunde ist ein Geschenk.",
+      "result": {
+        "ok": "Code eingelöst! Deine Probestunde ist gratis.",
+        "invalid": "Diesen Code gibt es nicht. Prüfe die Schreibweise.",
+        "self": "Deinen eigenen Code kannst du nicht nutzen.",
+        "already": "Du hast schon einen Empfehlungscode genutzt.",
+        "not_new": "Der Code gilt nur für neue Schüler (ohne Probestunde und ohne frühere Zahlung).",
+        "failed": "Der Code konnte nicht geprüft werden. Versuch es noch einmal."
+      }
+    }
   },
   "insights": {
     "tabs": {
@@ -755,7 +773,8 @@
       "insights": "Insights",
       "calendar": "Kalender",
       "messages": "Nachrichten",
-      "prices": "Preise"
+      "prices": "Preise",
+      "referrals": "Empfehlungen"
     },
     "demo": "Vorschau: Das sind Beispieldaten. Sobald die Datenbank verbunden ist, stehen hier Monicas echte Zahlen.",
     "tiles": {
@@ -1162,5 +1181,52 @@
     "showAll": "Alle Bewertungen lesen ({n})",
     "hideAll": "Bewertungen ausblenden",
     "student": "Schüler:in"
+  },
+  "referral": {
+    "kicker": "Empfehlen und belohnt werden",
+    "title": "Schenk eine Probestunde, bekomm eine Stunde gratis",
+    "text": "Teile deinen Code mit Freunden, die Deutsch lernen wollen. Sie bekommen die Probestunde gratis, und sobald sie zum ersten Mal bezahlen, bekommst du eine Einzelstunde gratis (25 USD).",
+    "copyCode": "Code kopieren",
+    "copyLink": "Link kopieren",
+    "copied": "Kopiert!",
+    "linkLabel": "Dein Empfehlungslink",
+    "invited": "Freunde gekommen",
+    "rewarded": "Stunden verdient",
+    "shareText": "Lern Deutsch mit Monica! Mit meinem Link ist deine Probestunde gratis: {link}",
+    "locked": "Dein Code wird nach deiner ersten bezahlten Stunde oder deinem ersten Abo freigeschaltet.",
+    "lockedCta": "Stunde buchen",
+    "rulesTitle": "So funktioniert es",
+    "rules": [
+      "Dein Freund oder deine Freundin bucht die Probestunde über deinen Link oder gibt deinen Code bei der Buchung ein.",
+      "Die Probestunde ist für neue Schüler gratis.",
+      "Sobald die erste Zahlung eingeht (Stunde, Paket oder Abo), bekommst du 1 Stunde Guthaben, 12 Monate gültig.",
+      "Das Guthaben wird nicht ausgezahlt. Höchstens 10 verdiente Stunden pro Jahr.",
+      "Dich selbst zu empfehlen oder dieselbe Karte zu nutzen zählt nicht. Wird die Zahlung erstattet, verfällt das Guthaben."
+    ],
+    "admin": {
+      "title": "Empfehlungen",
+      "intro": "Hier siehst du, wer über eine Empfehlung gekommen ist. Das Guthaben (1 Stunde) wird automatisch vergeben, sobald die geworbene Person zum ersten Mal bezahlt. Erstattest du diese Zahlung, nimm die Belohnung hier zurück.",
+      "total": "Empfehlungen",
+      "rewardedCount": "Belohnt",
+      "cost": "Wert in Stunden",
+      "empty": "Noch keine Empfehlungen.",
+      "referred": "Neuer Schüler",
+      "referrer": "Empfohlen von",
+      "since": "Seit",
+      "status": "Status",
+      "statuses": {
+        "pending": "Wartet auf erste Zahlung",
+        "rewarded": "Guthaben vergeben",
+        "void": "Ungültig"
+      },
+      "reasons": {
+        "same_card": "gleiche Karte",
+        "limit": "Jahreslimit",
+        "refund": "Erstattung",
+        "manual": "von dir zurückgenommen"
+      },
+      "void": "Ungültig machen",
+      "voidReward": "Guthaben zurücknehmen"
+    }
   }
 }

@@ -242,6 +242,10 @@
       {
         "q": "¿Puedo cancelar la suscripción?",
         "a": "Sí, cuando quieras, con un clic desde tu cuenta."
+      },
+      {
+        "q": "¿Hay algún beneficio si recomiendo a alguien?",
+        "a": "Sí. Después de tu primer pago recibes un código personal. Tu amigo o amiga tiene la clase de prueba gratis, y cuando haga su primer pago tú recibes una clase gratis."
       }
     ]
   },
@@ -747,7 +751,21 @@
     "previewStudent": "Alumno (vista previa)",
     "discount": "Tu descuento: −{percent} %",
     "instead": "en vez de {price} USD",
-    "placementNote": "Test de nivel: {level}"
+    "placementNote": "Test de nivel: {level}",
+    "referral": {
+      "label": "¿Tienes un código de recomendación?",
+      "apply": "Aplicar",
+      "free": "Clase de prueba gratis por recomendación",
+      "noPay": "No tienes que pagar nada: tu clase de prueba es un regalo.",
+      "result": {
+        "ok": "¡Código aplicado! Tu clase de prueba es gratis.",
+        "invalid": "Ese código no existe. Revisa que esté bien escrito.",
+        "self": "No puedes usar tu propio código.",
+        "already": "Ya usaste un código de recomendación.",
+        "not_new": "El código es solo para estudiantes nuevos (sin clase de prueba ni pagos previos).",
+        "failed": "No se pudo comprobar el código. Inténtalo otra vez."
+      }
+    }
   },
   "insights": {
     "tabs": {
@@ -755,7 +773,8 @@
       "insights": "Estadísticas",
       "calendar": "Calendario",
       "messages": "Mensajes",
-      "prices": "Precios"
+      "prices": "Precios",
+      "referrals": "Recomendaciones"
     },
     "demo": "Vista previa: estos son datos de ejemplo. Cuando la base de datos esté conectada, aquí verás los números reales de Monica.",
     "tiles": {
@@ -1162,5 +1181,52 @@
     "showAll": "Leer todas las reseñas ({n})",
     "hideAll": "Ocultar reseñas",
     "student": "Estudiante"
+  },
+  "referral": {
+    "kicker": "Recomienda y gana",
+    "title": "Regala una clase de prueba, recibe una clase gratis",
+    "text": "Comparte tu código con amigos que quieran aprender alemán. Ellos reciben la clase de prueba gratis, y cuando hagan su primer pago, tú recibes una clase individual gratis (25 USD).",
+    "copyCode": "Copiar código",
+    "copyLink": "Copiar enlace",
+    "copied": "¡Copiado!",
+    "linkLabel": "Tu enlace de recomendación",
+    "invited": "Amigos que llegaron",
+    "rewarded": "Clases ganadas",
+    "shareText": "¡Aprende alemán con Monica! Con mi enlace tu clase de prueba es gratis: {link}",
+    "locked": "Tu código se activa después de tu primera clase o suscripción pagada.",
+    "lockedCta": "Reservar una clase",
+    "rulesTitle": "Así funciona",
+    "rules": [
+      "Tu amigo o amiga reserva la clase de prueba con tu enlace o escribe tu código al reservar.",
+      "La clase de prueba es gratis para estudiantes nuevos.",
+      "Cuando hace su primer pago (clase, paquete o suscripción), recibes 1 clase de crédito, válida 12 meses.",
+      "El crédito no se cambia por dinero. Máximo 10 clases ganadas al año.",
+      "No vale recomendarte a ti mismo ni usar la misma tarjeta. Si se reembolsa el pago, el crédito se anula."
+    ],
+    "admin": {
+      "title": "Recomendaciones",
+      "intro": "Aquí ves quién llegó por recomendación. El crédito (1 clase) se da automáticamente cuando la persona recomendada hace su primer pago. Si reembolsas ese pago, anula la recompensa aquí.",
+      "total": "Recomendaciones",
+      "rewardedCount": "Recompensadas",
+      "cost": "Valor en clases",
+      "empty": "Todavía no hay recomendaciones.",
+      "referred": "Nuevo estudiante",
+      "referrer": "Recomendado por",
+      "since": "Desde",
+      "status": "Estado",
+      "statuses": {
+        "pending": "Esperando primer pago",
+        "rewarded": "Crédito dado",
+        "void": "Anulada"
+      },
+      "reasons": {
+        "same_card": "misma tarjeta",
+        "limit": "límite anual",
+        "refund": "reembolso",
+        "manual": "anulada por ti"
+      },
+      "void": "Anular",
+      "voidReward": "Anular crédito"
+    }
   }
 }

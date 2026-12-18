@@ -139,3 +139,13 @@ export function paymentReceived(l: Locale, o: { student: string; what: string; a
   }[l];
   return { subject: T.s, ...layout(l, T.t, [`${b(o.student)}`, `${esc(o.what)} · ${b(`${o.amount} USD`)}`], { label: T.btn, href: siteLink(l, "/admin/insights") }) };
 }
+
+// ── Empfehlung belohnt (an den Werber) ──
+export function referralReward(l: Locale, o: { friend: string }) {
+  const T = {
+    es: { s: "¡Gracias por tu recomendación! Tienes una clase gratis", t: "¡Tienes una clase gratis!", l1: `${o.friend} tomó su primera clase pagada gracias a tu recomendación.`, l2: "Te regalamos 1 clase con Monica (25 USD). Se usa sola en tu próxima reserva y vale 12 meses.", btn: "Reservar clase" },
+    de: { s: "Danke für deine Empfehlung! Du hast eine Gratis-Stunde", t: "Du hast eine Gratis-Stunde!", l1: `${o.friend} hat dank deiner Empfehlung zum ersten Mal bezahlt.`, l2: "Du bekommst 1 Stunde mit Monica geschenkt (25 USD). Sie wird bei deiner nächsten Buchung automatisch verwendet und gilt 12 Monate.", btn: "Stunde buchen" },
+    en: { s: "Thanks for your referral! You have a free lesson", t: "You have a free lesson!", l1: `${o.friend} made their first payment thanks to your referral.`, l2: "You get 1 free lesson with Monica (25 USD). It's used automatically on your next booking and is valid for 12 months.", btn: "Book a lesson" },
+  }[l];
+  return { subject: T.s, ...layout(l, T.t, [esc(T.l1), esc(T.l2)], { label: T.btn, href: siteLink(l, "/buchen?art=lesson") }) };
+}

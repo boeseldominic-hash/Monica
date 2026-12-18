@@ -2,6 +2,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { AreaShell } from "@/components/AreaShell";
 import { MyBookings } from "@/components/booking/MyBookings";
 import { ProfileForm } from "@/components/booking/ProfileForm";
+import { ReferralCard } from "@/components/booking/ReferralCard";
 import { createClient } from "@/lib/supabase/server";
 import { checkAccess } from "@/lib/auth";
 import { loadStudentData } from "@/lib/booking/server";
@@ -23,10 +24,28 @@ export default async function StudentPage({ params, searchParams }: { params: Pr
     const { data: p } = await supabase.from("profiles").select("level, preferred_locale").eq("id", viewer.id).single();
     profile = { ...profile, level: p?.level ?? null, locale: p?.preferred_locale ?? locale };
   }
+  // Empfehlungscode (erst nach der ersten Zahlung) und wie viele schon gekommen sind
+  let refCode: string | null = null;
+  const refStats = { invited: 0, rewarded: 0 };
+  if (viewer) {
+    const supabase = await createClient();
+    const [{ data: c }, { data: refs }] = await Promise.all([
+      supabase.rpc("my_referral_code"),
+      supabase.from("referrals").select("status").eq("referrer_id", viewer.id),
+    ]);
+    refCode = (c as string | null) ?? null;
+    refStats.invited = refs?.length ?? 0;
+    refStats.rewarded = refs?.filter((r) => r.status === "rewarded").length ?? 0;
+  } else if (access === "preview") {
+    // Vorschau: Beispielcode, damit man die Karte sieht
+    refCode = "ANA25";
+    Object.assign(refStats, { invited: 2, rewarded: 1 });
+  }
   return (
     <AreaShell title={tb("mine.title")} subtitle={viewer ? t("hello", { name: viewer.fullName ?? viewer.email ?? "" }) : undefined} access={access} allowPreview>
       <div className="grid gap-10">
         <MyBookings locale={locale} preview={access === "preview"} initial={data.bookings} credits={data.credits} canPay={isStripeConfigured || access === "preview"} paid={bezahlt === "1"} />
+        {(viewer || access === "preview") && <ReferralCard locale={locale} preview={access === "preview"} code={refCode} stats={refStats} />}
         <ProfileForm preview={access === "preview"} initial={profile} />
       </div>
     </AreaShell>

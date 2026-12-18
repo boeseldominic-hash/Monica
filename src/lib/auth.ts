@@ -64,7 +64,8 @@ async function hasLessonAccess(viewer: Viewer): Promise<boolean> {
       .from("bookings")
       .select("id", { count: "exact", head: true })
       .eq("student_id", viewer.id)
-      .or("paid.eq.true,paid_with_credit.eq.true")
+      // bezahlt oder per Guthaben; die gratis Probestunde (Empfehlung) schaltet nichts frei
+      .or("paid_with_credit.eq.true,and(paid.eq.true,price_usd.gt.0)")
       .in("status", ["requested", "confirmed", "done"])
       .gte("starts_at", since),
     supabase

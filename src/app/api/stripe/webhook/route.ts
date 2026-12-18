@@ -2,7 +2,7 @@ import { NextResponse, after } from "next/server";
 import type Stripe from "stripe";
 import { getStripe } from "@/lib/stripe";
 import { createAdminClient } from "@/lib/supabase/admin";
-import { notifyPayment } from "@/lib/notify";
+import { notifyPayment, notifyReferralReward } from "@/lib/notify";
 
 export const dynamic = "force-dynamic";
 
@@ -26,6 +26,8 @@ export async function POST(req: Request) {
     const s = event.data.object;
     const m = s.metadata ?? {};
     const amount = (s.amount_total ?? 0) / 100;
+    // Karten-Fingerabdruck merken (Empfehlungsprogramm: kein Werben mit der eigenen Karte). Vor dem Markieren als bezahlt.
+    if (m.student_id) await rememberCard(stripe, db, m.student_id, s);
     if (s.mode === "payment" && s.payment_status === "paid") {
       if (m.package_id) {
         const { data: p } = await db.from("packages").update({ paid: true }).eq("id", m.package_id).select("student_id, size, valid_until").single();
@@ -43,6 +45,8 @@ export async function POST(req: Request) {
       await syncSubscription(db, sub);
       if (m.student_id) after(() => notifyPayment(m.student_id, `Abo: ${m.products ?? ""}`, amount));
     }
+    // Belohnung für den Werber (die Datenbank schreibt sie beim Bezahlen gut) → E-Mail
+    if (m.student_id) after(() => notifyReferralReward(m.student_id));
   }
 
   if (event.type === "customer.subscription.created" || event.type === "customer.subscription.updated" || event.type === "customer.subscription.deleted") {
@@ -52,6 +56,24 @@ export async function POST(req: Request) {
 }
 
 type Db = NonNullable<ReturnType<typeof createAdminClient>>;
+
+/** Fingerabdruck der bezahlenden Karte speichern (Stripe gibt pro Karte immer denselben). Fehler sind egal. */
+async function rememberCard(stripe: Stripe, db: Db, student: string, s: Stripe.Checkout.Session) {
+  try {
+    let pm: Stripe.PaymentMethod | string | null | undefined = null;
+    if (s.payment_intent) {
+      const pi = await stripe.paymentIntents.retrieve(typeof s.payment_intent === "string" ? s.payment_intent : s.payment_intent.id, { expand: ["payment_method"] });
+      pm = pi.payment_method;
+    } else if (s.subscription) {
+      const sub = await stripe.subscriptions.retrieve(typeof s.subscription === "string" ? s.subscription : s.subscription.id, { expand: ["default_payment_method"] });
+      pm = sub.default_payment_method;
+    }
+    const fp = pm && typeof pm !== "string" ? pm.card?.fingerprint : null;
+    if (fp) await db.from("card_fingerprints").upsert({ user_id: student, fingerprint: fp }, { ignoreDuplicates: true });
+  } catch (e) {
+    console.error("[Stripe] Kartenprüfung", e);
+  }
+}
 
 /** Abo in die Datenbank übernehmen und Zugang (Plattform, Module) bis zum Ende der bezahlten Zeit setzen. */
 async function syncSubscription(db: Db, sub: Stripe.Subscription) {

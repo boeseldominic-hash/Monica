@@ -11,7 +11,12 @@ export async function GET(request: NextRequest) {
   if (code) {
     const supabase = await createClient();
     const { error } = await supabase.auth.exchangeCodeForSession(code);
-    if (!error) return NextResponse.redirect(`${origin}${safeNext}`);
+    if (!error) {
+      // Gemerkten Empfehlungscode einlösen (die Datenbank prüft, ob das Konto neu ist).
+      const ref = request.cookies.get("dcm_ref")?.value;
+      if (ref) await supabase.rpc("claim_referral", { p_code: ref }).then(() => {}, () => {});
+      return NextResponse.redirect(`${origin}${safeNext}`);
+    }
   }
   return NextResponse.redirect(`${origin}/es/login?error=1`);
 }

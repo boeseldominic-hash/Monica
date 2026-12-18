@@ -157,3 +157,19 @@ export async function sendReminders(): Promise<number> {
   }
   return n;
 }
+
+/**
+ * Nach einer Zahlung: Hat diese Person gerade eine Empfehlungs-Belohnung ausgelöst (Datenbank-Trigger),
+ * bekommt der Werber eine E-Mail. Nur Belohnungen der letzten 10 Minuten, damit nichts doppelt kommt.
+ */
+export const notifyReferralReward = (referredId: string) =>
+  safe("Empfehlung", async () => {
+    const d = db();
+    if (!d) return;
+    const since = new Date(Date.now() - 10 * 60_000).toISOString();
+    const { data } = await d.from("referrals").select("referrer_id, rewarded_at").eq("referred_id", referredId).eq("status", "rewarded").gte("rewarded_at", since).maybeSingle();
+    if (!data) return;
+    const friend = await student(referredId);
+    const ref = await student(data.referrer_id as string);
+    await deliver(ref, T.referralReward(ref.locale, { friend: friend.name.split(" ")[0] }));
+  });

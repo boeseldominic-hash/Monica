@@ -102,12 +102,16 @@
   // ── Buchungsseite ──
   const picker = document.querySelector("[data-booking]");
   if (picker) {
-    const st = { kind: new URLSearchParams(location.search).get("art") || "trial", day: null, picked: [], note: "", done: false, month: null };
+    const st = { kind: new URLSearchParams(location.search).get("art") || "trial", day: null, picked: [], note: "", done: false, month: null,
+      // Empfehlungscode: aus ?ref oder schon eingelöst (Vorschau: jeder gültig aussehende Code gilt)
+      ref: localStorage.getItem("dcm-ref-preview") || (new URLSearchParams(location.search).get("ref") || "").toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 12),
+      refRes: localStorage.getItem("dcm-ref-preview") ? "ok" : null };
     try { const pl = JSON.parse(localStorage.getItem("dcm-placement-v1") || "null"); if (st.kind === "trial" && pl?.level) st.note = t("placementNote", { level: pl.level }); } catch {}
     if (!PICK.includes(st.kind)) st.kind = "trial";
     const COLORS = { trial: "bg-mint-soft", lesson: "bg-paper", pack5: "bg-sun-soft", pack10: "bg-sun-soft", native: "bg-sky-soft" };
     const draw = () => {
       const pack = PACKS[st.kind] || null, base = pack ? "lesson" : st.kind, k = KIND[base], max = pack ? pack.size : 1;
+      const freeTrial = base === "trial" && st.refRes === "ok";
       const picked = [...st.picked].sort();
       if (st.done) {
         picker.outerHTML = `<div class="card bg-mint-soft p-8" data-booking-done><p class="font-display text-3xl font-bold">${t("doneTitle")}</p><p class="mt-2 max-w-xl text-ink-soft">${pack ? t("pack.doneText", { n: picked.length, rest: pack.size - picked.length }) : t("doneText")}</p>
@@ -150,8 +154,13 @@
             : `<p class="mt-3 text-lg font-semibold">${t("summary", { kind: t(`kinds.${base}.name`), date: fDay(picked[0]), time: fTime(picked[0]) })}</p>
           ${tz !== "America/Mexico_City" ? `<p class="text-sm text-ink-soft">${t("teacherTime", { time: fTime(picked[0], "America/Mexico_City") })}</p>` : ""}`}
           ${DP(st.kind).percent ? `<p class="mt-2 text-sm font-bold text-coral" data-confirm-discount>${t("discount", { percent: DP(st.kind).percent })} · ${fp(DP(st.kind).final)} USD <s class="text-ink-soft">${t("instead", { price: fp(DP(st.kind).base) })}</s></p>` : ""}
+          ${freeTrial ? `<p class="mt-2 text-sm font-bold" data-confirm-free>🎁 ${t("referral.free")} <s class="font-normal text-ink-soft">${t("instead", { price: fp(DP(st.kind).final) })}</s></p>` : ""}
+          ${base === "trial" ? `<div class="mt-5" data-referral><label for="ref-code" class="text-sm font-bold">${t("referral.label")}</label><div class="mt-1.5 flex flex-wrap gap-2">
+            <input id="ref-code" data-ref-input value="${esc(st.ref)}" ${freeTrial ? "disabled" : ""} placeholder="LAURA25" class="w-40 rounded-2xl border border-ink/10 bg-cream px-4 py-2 font-mono uppercase disabled:opacity-70">
+            ${freeTrial ? "" : `<button type="button" data-ref-apply class="btn btn-light !py-2 text-sm">${t("referral.apply")}</button>`}</div>
+            ${st.refRes ? `<p class="mt-1.5 text-sm ${st.refRes === "ok" ? "font-bold" : "text-coral"}" data-ref-result="${st.refRes}">${t("referral.result." + st.refRes)}</p>` : ""}</div>` : ""}
           <label class="mt-5 grid gap-1.5 text-sm font-bold">${t("note")}<textarea data-note rows="3" maxlength="500" placeholder="${esc(t("notePlaceholder"))}" class="rounded-2xl border border-ink/10 bg-cream px-4 py-3 font-normal">${esc(st.note)}</textarea></label>
-          <p class="mt-4 text-sm text-ink-soft">${!pack && base === "lesson" && cr > 0 ? t("credit", { n: cr }) : t("pay")}</p><button type="button" data-submit class="btn btn-primary mt-5">${pack ? t("pack.submit") : t("submit")}</button></section>` : ""}`;
+          <p class="mt-4 text-sm text-ink-soft">${freeTrial ? t("referral.noPay") : !pack && base === "lesson" && cr > 0 ? t("credit", { n: cr }) : t("pay")}</p><button type="button" data-submit class="btn btn-primary mt-5">${pack ? t("pack.submit") : t("submit")}</button></section>` : ""}`;
       wireMonth(picker, st, draw);
       picker.querySelectorAll("[data-kind]").forEach((b) => (b.onclick = () => { st.kind = b.dataset.kind; st.day = null; st.month = null; st.picked = []; draw(); }));
       picker.querySelectorAll("[data-cal-day]").forEach((b) => (b.onclick = () => { st.day = b.dataset.calDay; draw(); }));
@@ -169,11 +178,18 @@
         draw();
       };
       const n = picker.querySelector("[data-note]"); if (n) n.oninput = () => (st.note = n.value);
+      const ri = picker.querySelector("[data-ref-input]");
+      if (ri) ri.oninput = () => { ri.value = ri.value.toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 12); st.ref = ri.value; };
+      const ra = picker.querySelector("[data-ref-apply]");
+      if (ra) ra.onclick = () => {
+        if (/^[A-Z0-9]{4,12}$/.test(st.ref)) { localStorage.setItem("dcm-ref-preview", st.ref); st.refRes = "ok"; } else st.refRes = "invalid";
+        draw();
+      };
       const sb = picker.querySelector("[data-submit]");
       if (sb) sb.onclick = () => {
         const useCredit = !pack && base === "lesson" && cr > 0, pid = "pk-" + Date.now();
         save([...load(), ...picked.map((s, i) => ({ id: `p-${Date.now()}-${i}`, teacher: k.teacher, kind: base, startsAt: s, minutes: k.minutes, status: "requested",
-          price: pack ? Math.round((DP(st.kind).final / pack.size) * 100) / 100 : DP(st.kind).final, paid: useCredit, paidWithCredit: useCredit, note: st.note || null, packageId: pack ? pid : null, packSize: pack ? pack.size : null, studentName: studentName() }))]);
+          price: freeTrial ? 0 : pack ? Math.round((DP(st.kind).final / pack.size) * 100) / 100 : DP(st.kind).final, paid: useCredit || freeTrial, paidWithCredit: useCredit, note: st.note || null, packageId: pack ? pid : null, packSize: pack ? pack.size : null, studentName: studentName() }))]);
         if (pack) setCredits(cr + pack.size - picked.length);
         if (useCredit) setCredits(cr - 1);
         st.done = true; draw();

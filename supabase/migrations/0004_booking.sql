@@ -3,6 +3,13 @@
 
 create extension if not exists btree_gist;
 
+-- Zeitraum einer Buchung. Als IMMUTABLE markiert, damit er in der Ausschluss-Regel unten erlaubt ist
+-- (timestamptz + Minuten hängt nicht von der Zeitzone ab; make_interval direkt im Index lehnt Postgres ab).
+create or replace function public.booking_range(p_start timestamptz, p_minutes integer)
+returns tstzrange language sql immutable parallel safe as $$
+  select tstzrange(p_start, p_start + p_minutes * interval '1 minute')
+$$;
+
 create type public.teacher as enum ('monica', 'dominic');
 create type public.booking_kind as enum ('trial', 'lesson', 'native');
 create type public.booking_status as enum ('requested', 'confirmed', 'declined', 'cancelled', 'done', 'no_show');
@@ -79,7 +86,7 @@ create table public.bookings (
   -- Keine zwei aktiven Buchungen, die sich bei derselben Lehrperson überschneiden
   exclude using gist (
     teacher with =,
-    tstzrange(starts_at, starts_at + make_interval(mins => minutes)) with &&
+    public.booking_range(starts_at, minutes) with &&
   ) where (status in ('requested', 'confirmed'))
 );
 create index bookings_student_idx on public.bookings (student_id, starts_at desc);

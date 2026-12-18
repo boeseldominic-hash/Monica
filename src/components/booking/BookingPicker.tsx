@@ -20,6 +20,7 @@ export function BookingPicker({
   credits: serverCredits,
   pricing: serverPricing = DEFAULT_PRICING,
   studentId = null,
+  referred = false,
 }: {
   locale: string;
   initialKind: PickKind;
@@ -29,6 +30,8 @@ export function BookingPicker({
   /** Preise und Rabatte (für alle und für diesen Schüler) */
   pricing?: PricingState;
   studentId?: string | null;
+  /** Über eine Empfehlung gekommen: Probestunde gratis */
+  referred?: boolean;
 }) {
   const t = useTranslations("booking");
   const [kind, setKind] = useState<PickKind>(initialKind);
@@ -49,6 +52,24 @@ export function BookingPicker({
     } catch {}
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [base]);
+  // Empfehlungscode (aus dem Link gemerkt oder eingetippt)
+  const [refCode, setRefCode] = useState("");
+  const [refResult, setRefResult] = useState<string | null>(referred ? "ok" : null);
+  useEffect(() => {
+    const m = document.cookie.match(/(?:^|; )dcm_ref=([A-Z0-9]{4,12})/);
+    if (m) setRefCode((c) => c || m[1]);
+    if (preview && localStorage.getItem("dcm-ref-preview")) setRefResult("ok");
+  }, [preview]);
+  const freeTrial = base === "trial" && refResult === "ok";
+  async function applyRef() {
+    const code = refCode.trim().toUpperCase();
+    if (!/^[A-Z0-9]{4,12}$/.test(code)) return setRefResult("invalid");
+    const res = await fetch("/api/empfehlung", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ code }) }).catch(() => null);
+    const d = res ? ((await res.json().catch(() => ({}))) as { result?: string; preview?: boolean }) : { result: "failed" };
+    // Vorschau ohne Datenbank: jeder gültig aussehende Code gilt
+    if (preview || d.preview) localStorage.setItem("dcm-ref-preview", code);
+    setRefResult(d.result === "already" ? "ok" : d.result ?? "failed");
+  }
   const [state, setState] = useState<"idle" | "sending" | "done">("idle");
   const [error, setError] = useState<string | null>(null);
   const [reload, setReload] = useState(0);
@@ -137,7 +158,7 @@ export function BookingPicker({
     setError(null);
     const req = pack
       ? fetch("/api/buchung/paket", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ size: pack.size, starts: pickedSorted, note, tz }) })
-      : fetch("/api/buchung", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ art: base, startsAt: picked[0], note, tz }) });
+      : fetch("/api/buchung", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ art: base, startsAt: picked[0], note, tz, ref: base === "trial" ? refCode.trim() || undefined : undefined }) });
     const res = await req.catch(() => null);
     const data = res ? ((await res.json().catch(() => ({}))) as { error?: string; preview?: boolean }) : { preview };
     if (data.error) {
@@ -153,7 +174,7 @@ export function BookingPicker({
         ...loadPreview(),
         ...pickedSorted.map((s, i) => ({
           id: `p-${Date.now()}-${i}`, teacher: info.teacher, kind: base, startsAt: s, minutes: info.minutes, status: "requested" as const,
-          price: pack ? round2(cur.final / pack.size) : cur.final, paid: useCredit, paidWithCredit: useCredit, note: note || null,
+          price: freeTrial ? 0 : pack ? round2(cur.final / pack.size) : cur.final, paid: useCredit || freeTrial, paidWithCredit: useCredit, note: note || null,
           packageId: pack ? pid : null, packSize: pack?.size ?? null, studentName: previewStudentName(t("previewStudent")),
         })),
       ]);
@@ -338,7 +359,11 @@ export function BookingPicker({
               {teacherTz !== tz && <p className="text-sm text-ink-soft">{t("teacherTime", { time: fmtTime(picked[0], locale, teacherTz) })}</p>}
             </>
           )}
-          {cur.percent > 0 && (
+          {freeTrial ? (
+            <p className="mt-2 text-sm font-bold text-ink" data-confirm-free>
+              🎁 {t("referral.free")} <s className="font-normal text-ink-soft">{t("instead", { price: fmtPrice(cur.final) })}</s>
+            </p>
+          ) : cur.percent > 0 && (
             <p className="mt-2 text-sm font-bold text-coral" data-confirm-discount>
               {t("discount", { percent: cur.percent })} · {fmtPrice(cur.final)} USD <s className="text-ink-soft">{t("instead", { price: fmtPrice(cur.base) })}</s>
             </p>
@@ -356,7 +381,35 @@ export function BookingPicker({
                   className="rounded-2xl border border-ink/10 bg-cream px-4 py-3 font-normal outline-none focus:bg-paper focus:ring-4 focus:ring-sun"
                 />
               </label>
-              <p className="mt-4 text-sm text-ink-soft">{!pack && base === "lesson" && credits > 0 ? t("credit", { n: credits }) : t("pay")}</p>
+              {base === "trial" && !(referred && refResult === "ok") && (
+                <div className="mt-5" data-referral>
+                  <label htmlFor="ref-code" className="text-sm font-bold">{t("referral.label")}</label>
+                  <div className="mt-1.5 flex flex-wrap gap-2">
+                    <input
+                      id="ref-code"
+                      value={refCode}
+                      onChange={(e) => {
+                        setRefCode(e.target.value.toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 12));
+                        if (refResult !== "ok") setRefResult(null);
+                      }}
+                      disabled={refResult === "ok"}
+                      placeholder="LAURA25"
+                      className="w-40 rounded-2xl border border-ink/10 bg-cream px-4 py-2 font-mono uppercase outline-none focus:bg-paper focus:ring-4 focus:ring-sun disabled:opacity-70"
+                    />
+                    {refResult !== "ok" && (
+                      <button type="button" data-ref-apply onClick={applyRef} disabled={!refCode} className="btn btn-light !py-2 text-sm">
+                        {t("referral.apply")}
+                      </button>
+                    )}
+                  </div>
+                  {refResult && (
+                    <p className={`mt-1.5 text-sm ${refResult === "ok" ? "font-bold text-ink" : "text-coral"}`} data-ref-result={refResult}>
+                      {t(`referral.result.${refResult}` as "referral.result.ok")}
+                    </p>
+                  )}
+                </div>
+              )}
+              <p className="mt-4 text-sm text-ink-soft">{freeTrial ? t("referral.noPay") : !pack && base === "lesson" && credits > 0 ? t("credit", { n: credits }) : t("pay")}</p>
               {error && <p className="mt-4 rounded-xl border border-ink/10 bg-coral-soft p-3 font-semibold" role="alert">{t(`errors.${error}` as "errors.failed")}</p>}
               <button type="button" data-submit onClick={submit} disabled={state === "sending"} className="btn btn-primary mt-5">
                 {state === "sending" ? t("sending") : pack ? t("pack.submit") : t("submit")}

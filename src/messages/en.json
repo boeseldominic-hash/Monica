@@ -242,6 +242,10 @@
       {
         "q": "Can I cancel my subscription?",
         "a": "Yes, any time, with one click in your account."
+      },
+      {
+        "q": "Do I get anything for referring someone?",
+        "a": "Yes. After your first payment you get a personal code. Your friend gets the trial lesson for free, and after their first payment you get a free lesson."
       }
     ]
   },
@@ -747,7 +751,21 @@
     "previewStudent": "Student (preview)",
     "discount": "Your discount: −{percent}%",
     "instead": "instead of {price} USD",
-    "placementNote": "Placement test: {level}"
+    "placementNote": "Placement test: {level}",
+    "referral": {
+      "label": "Do you have a referral code?",
+      "apply": "Apply",
+      "free": "Free trial lesson through a referral",
+      "noPay": "You don't have to pay anything: your trial lesson is a gift.",
+      "result": {
+        "ok": "Code applied! Your trial lesson is free.",
+        "invalid": "That code doesn't exist. Check the spelling.",
+        "self": "You can't use your own code.",
+        "already": "You have already used a referral code.",
+        "not_new": "The code is only for new students (no trial lesson or earlier payment).",
+        "failed": "The code couldn't be checked. Please try again."
+      }
+    }
   },
   "insights": {
     "tabs": {
@@ -755,7 +773,8 @@
       "insights": "Insights",
       "calendar": "Calendar",
       "messages": "Messages",
-      "prices": "Prices"
+      "prices": "Prices",
+      "referrals": "Referrals"
     },
     "demo": "Preview: this is sample data. Once the database is connected, Monica's real numbers appear here.",
     "tiles": {
@@ -1162,5 +1181,52 @@
     "showAll": "Read all reviews ({n})",
     "hideAll": "Hide reviews",
     "student": "Student"
+  },
+  "referral": {
+    "kicker": "Refer and earn",
+    "title": "Give a trial lesson, get a free lesson",
+    "text": "Share your code with friends who want to learn German. They get the trial lesson for free, and once they make their first payment, you get a free one-to-one lesson (25 USD).",
+    "copyCode": "Copy code",
+    "copyLink": "Copy link",
+    "copied": "Copied!",
+    "linkLabel": "Your referral link",
+    "invited": "Friends who joined",
+    "rewarded": "Lessons earned",
+    "shareText": "Learn German with Monica! With my link your trial lesson is free: {link}",
+    "locked": "Your code unlocks after your first paid lesson or subscription.",
+    "lockedCta": "Book a lesson",
+    "rulesTitle": "How it works",
+    "rules": [
+      "Your friend books the trial lesson through your link or enters your code when booking.",
+      "The trial lesson is free for new students.",
+      "Once they make their first payment (lesson, package or subscription), you get 1 lesson credit, valid for 12 months.",
+      "The credit can't be paid out as cash. At most 10 lessons earned per year.",
+      "Referring yourself or using the same card doesn't count. If the payment is refunded, the credit is cancelled."
+    ],
+    "admin": {
+      "title": "Referrals",
+      "intro": "Here you see who came through a referral. The credit (1 lesson) is given automatically when the referred person makes their first payment. If you refund that payment, cancel the reward here.",
+      "total": "Referrals",
+      "rewardedCount": "Rewarded",
+      "cost": "Value in lessons",
+      "empty": "No referrals yet.",
+      "referred": "New student",
+      "referrer": "Referred by",
+      "since": "Since",
+      "status": "Status",
+      "statuses": {
+        "pending": "Waiting for first payment",
+        "rewarded": "Credit given",
+        "void": "Cancelled"
+      },
+      "reasons": {
+        "same_card": "same card",
+        "limit": "yearly limit",
+        "refund": "refund",
+        "manual": "cancelled by you"
+      },
+      "void": "Cancel",
+      "voidReward": "Cancel credit"
+    }
   }
 }
