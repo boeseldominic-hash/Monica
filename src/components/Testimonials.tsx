@@ -15,7 +15,7 @@ export async function Testimonials() {
   const stats = [
     { value: t("topValue", { n: PREPLY_STATS.topPercent }), label: t("topLabel") },
     { value: fmt.format(PREPLY_STATS.lessons), label: t("lessonsLabel") },
-    { value: String(PREPLY_STATS.reviews), label: t("reviewsLabel") },
+    { value: `${new Intl.NumberFormat(locale, { minimumFractionDigits: 1 }).format(PREPLY_STATS.rating)} ★`, label: t("reviewsLabel", { n: PREPLY_STATS.reviews }) },
   ];
   return (
     <section id="reviews" className="scroll-mt-20" data-reviews>
