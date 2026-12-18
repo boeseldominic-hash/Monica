@@ -619,7 +619,15 @@
       "paidThanks": "¡Gracias! Recibimos tu pago. El recibo llega por correo.",
       "payPreview": "Vista previa: pago solo simulado, no se cobró nada.",
       "payError": "No se pudo iniciar el pago. Inténtalo más tarde, por favor.",
-      "payHint": "Puedes pagar en cuanto Monica confirme la cita."
+      "payHint": "Puedes pagar en cuanto Monica confirme la cita.",
+      "proposal": "{teacher} propone una nueva hora:",
+      "proposalAccept": "Aceptar",
+      "proposalDecline": "Rechazar",
+      "proposalAccepted": "¡Listo! La cita está confirmada en la nueva hora.",
+      "proposalDeclined": "Rechazaste la propuesta. La cita se queda a la hora original.",
+      "proposalTaken": "Lo siento, esa hora ya no está libre.",
+      "answerAccept": "Acepto la nueva hora: {when}. ¡Gracias!",
+      "answerDecline": "Lo siento, la nueva hora ({when}) no me funciona. Mantengo la hora original."
     },
     "status": {
       "requested": "Solicitada",
@@ -684,7 +692,32 @@
         "Estado",
         "Precio USD",
         "Pago"
-      ]
+      ],
+      "move": "Cambiar hora",
+      "propose": "Proponer otra hora",
+      "changeTitle": {
+        "cancel": "Cancelar esta cita",
+        "move": "Cambiar la hora de la cita",
+        "propose": "Proponer una nueva hora"
+      },
+      "newTime": "Nueva fecha y hora (tu hora local)",
+      "noteLabel": "Mensaje personal (opcional)",
+      "autoHint": "El alumno recibe automáticamente un mensaje en el chat y un correo con la fecha y la hora en su idioma. Si propones una hora, puede aceptarla o rechazarla.",
+      "send": {
+        "cancel": "Cancelar y avisar",
+        "move": "Cambiar y avisar",
+        "propose": "Enviar propuesta"
+      },
+      "abort": "Volver",
+      "proposalOpen": "Propuesta pendiente: {when}",
+      "sentNote": "Listo. El alumno recibió un mensaje en el chat y por correo.",
+      "errTaken": "A esa hora ya hay otra cita o propuesta.",
+      "errTime": "Elige una hora nueva en el futuro.",
+      "changeMsg": {
+        "cancel": "Lo siento, tengo que cancelar nuestra cita ({kind}) del {from}.",
+        "move": "Cambié nuestra cita ({kind}) del {from} al {to}.",
+        "propose": "¿Podemos cambiar nuestra cita ({kind}) del {from} al {to}? Acepta o rechaza la nueva hora en «Mis citas»."
+      }
     },
     "pack": {
       "meta": "{n} × 60 min. · {price} USD",

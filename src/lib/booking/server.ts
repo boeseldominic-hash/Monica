@@ -20,11 +20,13 @@ export type Booking = {
   packageId?: string | null;
   packSize?: number | null;
   meetLink?: string | null;
+  /** Von Monica/Dominic vorgeschlagene neue Zeit, bis der Schüler antwortet */
+  proposedStartsAt?: string | null;
 };
 
 type Row = {
   id: string; student_id: string; teacher: Teacher; kind: BookingKind; starts_at: string; minutes: number;
-  status: BookingStatus; price_usd: number | string; paid: boolean; paid_with_credit: boolean; note: string | null; package_id?: string | null;
+  status: BookingStatus; price_usd: number | string; paid: boolean; paid_with_credit: boolean; note: string | null; package_id?: string | null; proposed_starts_at?: string | null;
   packages?: { size: number } | null;
   profiles?: { full_name: string | null; email: string | null; level?: string | null } | null;
 };
@@ -32,7 +34,7 @@ type Row = {
 export const toBooking = (r: Row, meet?: Record<string, string | null>): Booking => ({
   id: r.id, studentId: r.student_id, teacher: r.teacher, kind: r.kind, startsAt: r.starts_at, minutes: r.minutes,
   status: r.status, price: Number(r.price_usd), paid: r.paid, paidWithCredit: r.paid_with_credit, note: r.note,
-  packageId: r.package_id ?? null, packSize: r.packages?.size ?? null,
+  packageId: r.package_id ?? null, packSize: r.packages?.size ?? null, proposedStartsAt: r.proposed_starts_at ?? null,
   studentName: r.profiles?.full_name ?? null, studentEmail: r.profiles?.email ?? null, studentLevel: r.profiles?.level ?? null,
   // Den Meet-Link sehen Schüler erst nach der Bestätigung.
   meetLink: r.status === "confirmed" ? meet?.[r.teacher] ?? null : null,

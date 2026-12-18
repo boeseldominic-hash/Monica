@@ -619,7 +619,15 @@
       "paidThanks": "Danke! Deine Zahlung ist eingegangen. Die Quittung kommt per E-Mail.",
       "payPreview": "Vorschau: Zahlung nur simuliert, es wurde nichts abgebucht.",
       "payError": "Die Zahlung konnte nicht gestartet werden. Bitte versuche es später noch einmal.",
-      "payHint": "Bezahlen kannst du, sobald Monica den Termin bestätigt hat."
+      "payHint": "Bezahlen kannst du, sobald Monica den Termin bestätigt hat.",
+      "proposal": "{teacher} schlägt eine neue Zeit vor:",
+      "proposalAccept": "Annehmen",
+      "proposalDecline": "Ablehnen",
+      "proposalAccepted": "Erledigt! Der Termin ist zur neuen Zeit bestätigt.",
+      "proposalDeclined": "Du hast den Vorschlag abgelehnt. Der Termin bleibt zur ursprünglichen Zeit.",
+      "proposalTaken": "Diese Zeit ist leider nicht mehr frei.",
+      "answerAccept": "Ich nehme die neue Zeit an: {when}. Danke!",
+      "answerDecline": "Die neue Zeit ({when}) passt mir leider nicht. Ich bleibe bei der ursprünglichen Zeit."
     },
     "status": {
       "requested": "Angefragt",
@@ -684,7 +692,32 @@
         "Status",
         "Preis USD",
         "Bezahlt"
-      ]
+      ],
+      "move": "Verschieben",
+      "propose": "Neue Zeit vorschlagen",
+      "changeTitle": {
+        "cancel": "Diesen Termin absagen",
+        "move": "Termin verschieben",
+        "propose": "Neue Zeit vorschlagen"
+      },
+      "newTime": "Neues Datum und Uhrzeit (deine Ortszeit)",
+      "noteLabel": "Persönliche Nachricht (optional)",
+      "autoHint": "Der Schüler bekommt automatisch eine Nachricht im Chat und eine E-Mail mit Datum und Uhrzeit in seiner Sprache. Bei einem Vorschlag kann er annehmen oder ablehnen.",
+      "send": {
+        "cancel": "Absagen und Bescheid geben",
+        "move": "Verschieben und Bescheid geben",
+        "propose": "Vorschlag senden"
+      },
+      "abort": "Zurück",
+      "proposalOpen": "Vorschlag offen: {when}",
+      "sentNote": "Erledigt. Der Schüler hat eine Nachricht im Chat und per E-Mail bekommen.",
+      "errTaken": "Zu dieser Zeit ist schon ein anderer Termin oder ein Vorschlag eingetragen.",
+      "errTime": "Bitte eine neue Zeit in der Zukunft wählen.",
+      "changeMsg": {
+        "cancel": "Leider muss ich unseren Termin ({kind}) am {from} absagen.",
+        "move": "Ich habe unseren Termin ({kind}) von {from} auf {to} verschoben.",
+        "propose": "Können wir unseren Termin ({kind}) von {from} auf {to} verlegen? Nimm die neue Zeit unter „Meine Termine“ an oder lehne sie ab."
+      }
     },
     "pack": {
       "meta": "{n} × 60 Min. · {price} USD",

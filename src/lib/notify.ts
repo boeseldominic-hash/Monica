@@ -118,6 +118,44 @@ export const notifyMessage = (studentId: string, fromAdmin: boolean, body: strin
     }
   });
 
+/**
+ * Monica/Dominic hat abgesagt, verschoben oder eine neue Zeit vorgeschlagen: kurze Nachricht im Chat
+ * (in der Sprache des Schülers) plus E-Mail. Gibt den Chat-Text zurück.
+ */
+export async function announceChange(o: {
+  bookingId: string; type: T.ChangeKind; from: string; to?: string | null; note: string | null; senderId: string; credit: boolean;
+}): Promise<string | null> {
+  const d = db();
+  if (!d) return null;
+  const { data: b } = await d.from("bookings").select("student_id, teacher, kind").eq("id", o.bookingId).maybeSingle();
+  if (!b) return null;
+  const st = await student(b.student_id as string);
+  const base = { type: o.type, kind: b.kind as string, from: o.from, to: o.to ?? null, tz: st.tz, credit: o.credit };
+  const text = T.changeText(st.locale, base);
+  const body = (o.note ? `${text}\n\n${o.note}` : text).slice(0, 2000);
+  await d.from("messages").insert({ student_id: b.student_id, from_admin: true, sender_id: o.senderId, body, teacher: b.teacher });
+  await safe("Änderung", () => deliver(st, T.bookingChange(st.locale, { ...base, teacher: TEACHER_NAME[b.teacher as Teacher], note: o.note })));
+  return body;
+}
+
+/** Text für den Chat, wenn der Schüler einen Vorschlag beantwortet (in seiner Sprache). */
+export async function proposalAnswerBody(studentId: string, accept: boolean, to: string) {
+  const st = await student(studentId);
+  return T.proposalAnswerText(st.locale, { accept, to, tz: st.tz });
+}
+
+/** Schüler hat den Vorschlag angenommen oder abgelehnt → Monica bzw. Dominic. */
+export const notifyProposalAnswer = (bookingId: string, accept: boolean, to: string) =>
+  safe("Vorschlag", async () => {
+    const d = db();
+    if (!d) return;
+    const { data: b } = await d.from("bookings").select("student_id, teacher, kind").eq("id", bookingId).maybeSingle();
+    if (!b) return;
+    const tch = await teacher(b.teacher as Teacher);
+    const st = await student(b.student_id as string);
+    await deliver(tch, T.proposalAnswered(tch.locale, { student: st.name, accept, kind: b.kind as string, to, tz: tch.tz }));
+  });
+
 /** Zahlung eingegangen → Monica. */
 export const notifyPayment = (studentId: string, what: string, amount: number) =>
   safe("Zahlung", async () => {

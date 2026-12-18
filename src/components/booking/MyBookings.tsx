@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { canCancel } from "@/lib/booking/slots";
+import { PREVIEW_ME, previewSend } from "@/components/chat/store";
 import { fmtDay, fmtTime, loadPreview, loadPreviewCredits, savePreview, savePreviewCredits, updatePreview, type UiBooking } from "./store";
 
 const STATUS_COLOR: Record<string, string> = {
@@ -92,6 +93,26 @@ export function MyBookings({
     } else setMsg(data.error === "too_late" ? t("mine.tooLate") : t("errors.failed"));
   }
 
+  // Monica/Dominic schlägt eine neue Zeit vor: annehmen (Stunde wandert, ist bestätigt) oder ablehnen (alte Zeit bleibt)
+  async function answer(b: UiBooking, accept: boolean) {
+    const to = b.proposedStartsAt!;
+    const patch: Partial<UiBooking> = accept ? { startsAt: to, proposedStartsAt: null, status: "confirmed" } : { proposedStartsAt: null };
+    if (preview) {
+      updatePreview(b.id, patch);
+      const when = `${fmtDay(to, locale)}, ${fmtTime(to, locale)}`;
+      previewSend(PREVIEW_ME, false, t(accept ? "mine.answerAccept" : "mine.answerDecline", { when }), "", b.teacher);
+    } else {
+      const res = await fetch("/api/buchung/vorschlag", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ id: b.id, accept }) });
+      const data = (await res.json().catch(() => ({}))) as { ok?: boolean; error?: string };
+      if (!data.ok) {
+        if (data.error === "no_proposal") setList((l) => l.map((x) => (x.id === b.id ? { ...x, proposedStartsAt: null } : x)));
+        return setMsg(data.error === "taken" ? t("mine.proposalTaken") : t("errors.failed"));
+      }
+    }
+    setList((l) => l.map((x) => (x.id === b.id ? { ...x, ...patch } : x)));
+    setMsg(t(accept ? "mine.proposalAccepted" : "mine.proposalDeclined"));
+  }
+
   const row = (b: UiBooking, showActions: boolean) => (
     <li key={b.id} className={`card flex flex-col gap-3 p-5 sm:flex-row sm:items-center ${STATUS_COLOR[b.status]}`} data-booking-row={b.status}>
       <div className="flex-1">
@@ -102,6 +123,16 @@ export function MyBookings({
         <p className="mt-1 text-sm text-ink-soft">
           <span className="font-bold">{t(`status.${b.status}`)}</span> · {b.price} USD · {b.paidWithCredit ? t("mine.withCredit") : b.paid ? t("mine.paid") : t("mine.unpaid")}
         </p>
+        {showActions && b.proposedStartsAt && (
+          <div className="mt-3 rounded-2xl border-2 border-ink bg-paper p-3" data-proposal>
+            <p className="text-sm font-bold">{t("mine.proposal", { teacher: b.teacher === "dominic" ? "Dominic" : "Monica" })}</p>
+            <p className="font-display text-lg font-bold text-coral">{fmtDay(b.proposedStartsAt, locale)} · {fmtTime(b.proposedStartsAt, locale)}</p>
+            <div className="mt-2 flex flex-wrap gap-2">
+              <button type="button" className="btn btn-primary !py-1.5 text-sm" data-proposal-accept onClick={() => answer(b, true)}>{t("mine.proposalAccept")}</button>
+              <button type="button" className="btn btn-light !py-1.5 text-sm" data-proposal-decline onClick={() => answer(b, false)}>{t("mine.proposalDecline")}</button>
+            </div>
+          </div>
+        )}
       </div>
       {showActions && (
         <div className="flex flex-wrap gap-2">

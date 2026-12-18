@@ -4,11 +4,22 @@ import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import type { Availability, Rule, Teacher } from "@/lib/booking/slots";
-import { downloadCsv, fmtDay, fmtTime, loadPreview, loadPreviewAvail, savePreviewAvail, updatePreview, type UiBooking } from "./store";
+import { PREVIEW_ME, previewSend } from "@/components/chat/store";
+import { downloadCsv, fmtDay, fmtTime, loadPreview, loadPreviewAvail, loadPreviewCredits, savePreviewAvail, savePreviewCredits, updatePreview, type UiBooking } from "./store";
 
 type Student = { id: string; full_name: string | null; email: string | null };
-type Action = "confirm" | "decline" | "cancel" | "done" | "no_show" | "paid";
-const NEXT_STATUS: Record<Exclude<Action, "paid">, UiBooking["status"]> = { confirm: "confirmed", decline: "declined", cancel: "cancelled", done: "done", no_show: "no_show" };
+type Action = "confirm" | "decline" | "cancel" | "done" | "no_show" | "paid" | "move" | "propose";
+type Change = "cancel" | "move" | "propose";
+const NEXT_STATUS: Record<"confirm" | "decline" | "done" | "no_show", UiBooking["status"]> = { confirm: "confirmed", decline: "declined", done: "done", no_show: "no_show" };
+const isChange = (a: Action): a is Change => a === "cancel" || a === "move" || a === "propose";
+const LABEL: Record<Action, string> = { confirm: "confirm", decline: "decline", cancel: "cancel", done: "done", no_show: "noShow", paid: "markPaid", move: "move", propose: "propose" };
+
+/** "YYYY-MM-DDTHH:mm" in der Zeitzone des Browsers (für datetime-local) */
+const localInput = (iso: string) => {
+  const d = new Date(iso);
+  const p = (n: number) => String(n).padStart(2, "0");
+  return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}T${p(d.getHours())}:${p(d.getMinutes())}`;
+};
 
 export function AdminBoard({
   locale,
@@ -32,7 +43,48 @@ export function AdminBoard({
     if (preview) setList(loadPreview());
   }, [preview]);
 
+  // Absagen / Verschieben / Vorschlagen: kleines Formular unter der Buchung
+  const [open, setOpen] = useState<{ id: string; type: Change } | null>(null);
+  const [newTime, setNewTime] = useState("");
+  const [note, setNote] = useState("");
+  const [err, setErr] = useState<string | null>(null);
+  const [flash, setFlash] = useState<string | null>(null);
+  const [busy, setBusy] = useState(false);
+
+  function startChange(b: UiBooking, type: Change) {
+    setOpen({ id: b.id, type });
+    setNewTime(localInput(b.proposedStartsAt ?? b.startsAt));
+    setNote("");
+    setErr(null);
+    setFlash(null);
+  }
+
+  async function sendChange(b: UiBooking, type: Change) {
+    const at = type === "cancel" ? null : new Date(newTime);
+    if (at && (Number.isNaN(at.getTime()) || at.getTime() < Date.now())) return setErr(t("admin.errTime"));
+    const iso = at?.toISOString() ?? null;
+    const patch: Partial<UiBooking> =
+      type === "cancel" ? { status: "cancelled", proposedStartsAt: null } : type === "move" ? { startsAt: iso!, proposedStartsAt: null } : { proposedStartsAt: iso };
+    if (preview) {
+      updatePreview(b.id, patch);
+      if (type === "cancel" && (b.packageId || b.paidWithCredit)) savePreviewCredits(loadPreviewCredits() + 1);
+      const when = (x: string) => `${fmtDay(x, locale)}, ${fmtTime(x, locale)}`;
+      const text = t(`admin.changeMsg.${type}`, { kind: t(`kinds.${b.kind}.name`), from: when(b.startsAt), to: iso ? when(iso) : "" });
+      previewSend(PREVIEW_ME, true, note.trim() ? `${text}\n\n${note.trim()}` : text, "", b.teacher);
+    } else {
+      setBusy(true);
+      const res = await fetch("/api/admin/buchung", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ id: b.id, action: type, startsAt: iso, note }) });
+      setBusy(false);
+      const data = (await res.json().catch(() => ({}))) as { ok?: boolean; error?: string };
+      if (!data.ok) return setErr(data.error === "taken" ? t("admin.errTaken") : data.error === "time" || data.error === "same" ? t("admin.errTime") : t("admin.saveError"));
+    }
+    setList((l) => l.map((x) => (x.id === b.id ? { ...x, ...patch } : x)));
+    setOpen(null);
+    setFlash(t("admin.sentNote"));
+  }
+
   async function act(b: UiBooking, action: Action) {
+    if (isChange(action)) return startChange(b, action);
     const patch: Partial<UiBooking> = action === "paid" ? { paid: true } : { status: NEXT_STATUS[action] };
     if (preview) updatePreview(b.id, patch);
     else {
@@ -80,7 +132,7 @@ export function AdminBoard({
   ];
 
   const row = (b: UiBooking, actions: Action[]) => (
-    <li key={b.id} className="card flex flex-col gap-3 bg-paper p-5 lg:flex-row lg:items-center" data-admin-row={b.status}>
+    <li key={b.id} className="card flex flex-col gap-3 bg-paper p-5 lg:flex-row lg:flex-wrap lg:items-center" data-admin-row={b.status}>
       <div className="flex-1">
         <p className="font-display text-lg font-bold">
           {fmtDay(b.startsAt, locale)} · {fmtTime(b.startsAt, locale)}
@@ -105,16 +157,40 @@ export function AdminBoard({
           </p>
         )}
         {b.note && <p className="mt-1 rounded-lg bg-cream p-2 text-sm">„{b.note}“</p>}
+        {b.proposedStartsAt && (b.status === "requested" || b.status === "confirmed") && (
+          <p className="mt-1 text-sm font-bold text-coral" data-proposal-open>{t("admin.proposalOpen", { when: `${fmtDay(b.proposedStartsAt, locale)} · ${fmtTime(b.proposedStartsAt, locale)}` })}</p>
+        )}
       </div>
       <div className="flex flex-wrap gap-2">
         {actions.map((a) =>
           a === "paid" && (b.paid || b.paidWithCredit) ? null : (
             <button key={a} type="button" data-action={a} onClick={() => act(b, a)} className={`btn !py-1.5 text-sm ${a === "confirm" ? "btn-primary" : "btn-light"}`}>
-              {t(`admin.${a === "paid" ? "markPaid" : a === "no_show" ? "noShow" : a}`)}
+              {t(`admin.${LABEL[a]}`)}
             </button>
           ),
         )}
       </div>
+      {open?.id === b.id && (
+        <div className="grid gap-3 rounded-2xl border-2 border-ink/10 bg-cream p-4 lg:basis-full" data-change={open.type}>
+          <p className="font-display text-lg font-bold">{t(`admin.changeTitle.${open.type}`)}</p>
+          {open.type !== "cancel" && (
+            <label className="grid max-w-xs gap-1 text-sm font-bold">
+              {t("admin.newTime")}
+              <input type="datetime-local" step={1800} value={newTime} onChange={(e) => setNewTime(e.target.value)} className="rounded-xl border border-ink/10 bg-paper px-3 py-2 font-normal" data-new-time />
+            </label>
+          )}
+          <label className="grid gap-1 text-sm font-bold">
+            {t("admin.noteLabel")}
+            <textarea value={note} onChange={(e) => setNote(e.target.value)} rows={2} maxLength={1500} className="rounded-xl border border-ink/10 bg-paper px-3 py-2 font-normal" data-change-note />
+          </label>
+          <p className="text-sm text-ink-soft">{t("admin.autoHint")}</p>
+          {err && <p className="font-semibold text-coral" role="alert">{err}</p>}
+          <div className="flex flex-wrap gap-2">
+            <button type="button" disabled={busy} onClick={() => sendChange(b, open.type)} className="btn btn-primary !py-1.5 text-sm" data-change-send>{t(`admin.send.${open.type}`)}</button>
+            <button type="button" onClick={() => setOpen(null)} className="btn btn-light !py-1.5 text-sm">{t("admin.abort")}</button>
+          </div>
+        </div>
+      )}
     </li>
   );
 
@@ -125,6 +201,7 @@ export function AdminBoard({
         <p className="text-sm text-ink-soft">{t("admin.exportText")}</p>
         <button type="button" data-export onClick={exportCsv} className="btn btn-light !py-2 text-sm">{t("admin.export")}</button>
       </div>
+      {flash && <p className="rounded-xl border border-ink/10 bg-mint-soft p-3 font-semibold" role="status" data-admin-flash>{flash}</p>}
       <div className="grid gap-10" data-admin-list>
       <div className="grid grid-cols-2 gap-4 md:grid-cols-4" data-stats>
         {stats.map((s, i) => (
@@ -137,11 +214,11 @@ export function AdminBoard({
 
       <section>
         <h2 className="font-display text-2xl font-bold">{t("admin.requests")}</h2>
-        {requests.length ? <ul className="mt-4 grid gap-3">{requests.map((b) => row(b, ["confirm", "decline"]))}</ul> : <p className="mt-3 text-ink-soft">{t("admin.noRequests")}</p>}
+        {requests.length ? <ul className="mt-4 grid gap-3">{requests.map((b) => row(b, ["confirm", "decline", "propose"]))}</ul> : <p className="mt-3 text-ink-soft">{t("admin.noRequests")}</p>}
       </section>
       <section>
         <h2 className="font-display text-2xl font-bold">{t("admin.upcoming")}</h2>
-        {upcoming.length ? <ul className="mt-4 grid gap-3">{upcoming.map((b) => row(b, ["paid", "cancel", "done", "no_show"]))}</ul> : <p className="mt-3 text-ink-soft">{t("admin.noUpcoming")}</p>}
+        {upcoming.length ? <ul className="mt-4 grid gap-3">{upcoming.map((b) => row(b, ["paid", "move", "propose", "cancel", "done", "no_show"]))}</ul> : <p className="mt-3 text-ink-soft">{t("admin.noUpcoming")}</p>}
       </section>
       {past.length > 0 && (
         <section>

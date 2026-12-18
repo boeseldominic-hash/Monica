@@ -18,7 +18,15 @@
     }
     return s;
   };
-  const load = () => {
+  // Nachrichten aus der Termin-Vorschau (Absage, Verschiebung, Vorschlag, Antwort) liegen in einer Warteschlange
+  const merge = (s) => {
+    let q = []; try { q = JSON.parse(localStorage.getItem(KEY + "-queue") || "[]"); } catch {}
+    if (!q.length) return s;
+    for (const { key: k, name, msg } of q) (s[k] ??= { name: name || null, level: null, booked: true, messages: [] }).messages.push(msg);
+    localStorage.removeItem(KEY + "-queue"); save(s); return s;
+  };
+  const load = () => merge(load0());
+  const load0 = () => {
     try {
       const r = localStorage.getItem(KEY);
       if (r) {

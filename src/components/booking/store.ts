@@ -22,6 +22,8 @@ export type UiBooking = {
   studentName?: string | null;
   studentEmail?: string | null;
   studentLevel?: string | null;
+  /** Von Monica/Dominic vorgeschlagene neue Zeit, bis der Schüler antwortet */
+  proposedStartsAt?: string | null;
 };
 
 const KEY = "dcm-bookings-v1";

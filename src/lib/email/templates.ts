@@ -78,9 +78,9 @@ export function bookingStatus(l: Locale, o: { status: "confirmed" | "declined" |
       meet: "Google-Meet-Link", pay: "Du kannst die Stunde jetzt online bezahlen.", btnPay: "Jetzt bezahlen", btn: "Meine Termine", rebook: "Andere Zeit wählen",
     },
     en: {
-      confirmed: [`Your lesson is confirmed!`, `${o.teacher} confirmed your lesson.`],
+      confirmed: [`Your session is confirmed!`, `${o.teacher} confirmed your session.`],
       declined: [`Your request couldn't be confirmed`, `Sorry, ${o.teacher} isn't available at that time. Please choose another time.`],
-      cancelled: [`Your lesson was cancelled`, `${o.teacher} had to cancel this lesson. If you used pack credit, it has been returned.`],
+      cancelled: [`Your session was cancelled`, `${o.teacher} had to cancel this lesson. If you used pack credit, it has been returned.`],
       meet: "Google Meet link", pay: "You can pay for the lesson online now.", btnPay: "Pay now", btn: "My lessons", rebook: "Choose another time",
     },
   }[l];
@@ -110,7 +110,7 @@ export function reminder(l: Locale, o: { kind: string; startsAt: string; tz: str
   const T = {
     es: { s: "Recordatorio: tu clase es mañana", t: o.toTeacher ? `Mañana: clase con ${o.withName}` : `¡Mañana tienes clase con ${o.withName}!`, meet: "Enlace de Google Meet", tip: "Ten a mano papel y bolígrafo. ¡Hasta mañana!", btn: o.toTeacher ? "Ver citas" : "Mis citas" },
     de: { s: "Erinnerung: deine Stunde ist morgen", t: o.toTeacher ? `Morgen: Stunde mit ${o.withName}` : `Morgen hast du Unterricht mit ${o.withName}!`, meet: "Google-Meet-Link", tip: "Halte Stift und Papier bereit. Bis morgen!", btn: o.toTeacher ? "Termine ansehen" : "Meine Termine" },
-    en: { s: "Reminder: your lesson is tomorrow", t: o.toTeacher ? `Tomorrow: lesson with ${o.withName}` : `You have a lesson with ${o.withName} tomorrow!`, meet: "Google Meet link", tip: "Have pen and paper ready. See you tomorrow!", btn: o.toTeacher ? "View bookings" : "My lessons" },
+    en: { s: "Reminder: your session is tomorrow", t: o.toTeacher ? `Tomorrow: lesson with ${o.withName}` : `You have a lesson with ${o.withName} tomorrow!`, meet: "Google Meet link", tip: "Have pen and paper ready. See you tomorrow!", btn: o.toTeacher ? "View bookings" : "My lessons" },
   }[l];
   const lines = [`${b(kindName(l, o.kind))}<br>${esc(when(l, o.startsAt, o.tz))}`];
   if (o.meetLink) lines.push(`${T.meet}: <a href="${esc(o.meetLink)}">${esc(o.meetLink)}</a>`);
@@ -149,4 +149,66 @@ export function referralReward(l: Locale, o: { friend: string }) {
     en: { s: "Thanks for your referral! You have a free lesson", t: "You have a free lesson!", l1: `${o.friend} made their first payment thanks to your referral.`, l2: "You get 1 free lesson with Monica (25 USD). It's used automatically on your next booking and is valid for 12 months.", btn: "Book a lesson" },
   }[l];
   return { subject: T.s, ...layout(l, T.t, [esc(T.l1), esc(T.l2)], { label: T.btn, href: siteLink(l, "/buchen?art=lesson") }) };
+}
+
+// ── Monica/Dominic sagt ab, verschiebt oder schlägt eine neue Zeit vor (an den Schüler) ──
+export type ChangeKind = "cancelled" | "moved" | "proposed";
+
+/** Kurzer Text in der Ich-Form der Lehrperson; steht im Chat und in der E-Mail. */
+export function changeText(l: Locale, o: { type: ChangeKind; kind: string; from: string; to?: string | null; tz: string; credit: boolean }) {
+  const a = when(l, o.from, o.tz);
+  const z = o.to ? when(l, o.to, o.tz) : "";
+  const k = kindName(l, o.kind);
+  const T = {
+    es: {
+      cancelled: `Lo siento, tengo que cancelar nuestra cita (${k}) del ${a}.${o.credit ? " El saldo de tu paquete ya está de vuelta." : ""}`,
+      moved: `Cambié nuestra cita (${k}) del ${a} al ${z}.`,
+      proposed: `¿Podemos cambiar nuestra cita (${k}) del ${a} al ${z}? Acepta o rechaza la nueva hora en «Mis citas».`,
+    },
+    de: {
+      cancelled: `Leider muss ich unseren Termin (${k}) am ${a} absagen.${o.credit ? " Dein Paket-Guthaben ist wieder da." : ""}`,
+      moved: `Ich habe unseren Termin (${k}) von ${a} auf ${z} verschoben.`,
+      proposed: `Können wir unseren Termin (${k}) von ${a} auf ${z} verlegen? Nimm die neue Zeit unter „Meine Termine“ an oder lehne sie ab.`,
+    },
+    en: {
+      cancelled: `Sorry, I have to cancel our session (${k}) on ${a}.${o.credit ? " Your pack credit has been returned." : ""}`,
+      moved: `I moved our session (${k}) from ${a} to ${z}.`,
+      proposed: `Could we move our session (${k}) from ${a} to ${z}? Accept or decline the new time in "My lessons".`,
+    },
+  }[l];
+  return T[o.type];
+}
+
+export function bookingChange(l: Locale, o: { type: ChangeKind; kind: string; from: string; to?: string | null; tz: string; credit: boolean; teacher: string; note: string | null }) {
+  const T = {
+    es: { cancelled: `${o.teacher} canceló tu cita`, moved: `${o.teacher} cambió la hora de tu cita`, proposed: `${o.teacher} propone una nueva hora`, n: `Mensaje de ${o.teacher}`, btn: "Mis citas", rebook: "Elegir otra hora", answer: "Aceptar o rechazar" },
+    de: { cancelled: `${o.teacher} hat deinen Termin abgesagt`, moved: `${o.teacher} hat deinen Termin verschoben`, proposed: `${o.teacher} schlägt eine neue Zeit vor`, n: `Nachricht von ${o.teacher}`, btn: "Meine Termine", rebook: "Andere Zeit wählen", answer: "Annehmen oder ablehnen" },
+    en: { cancelled: `${o.teacher} cancelled your session`, moved: `${o.teacher} moved your session`, proposed: `${o.teacher} suggests a new time`, n: `Message from ${o.teacher}`, btn: "My lessons", rebook: "Choose another time", answer: "Accept or decline" },
+  }[l];
+  const lines = [esc(changeText(l, o)), ...(o.note ? [`${T.n}:<br>${quote(o.note)}`] : [])];
+  const button =
+    o.type === "cancelled" ? { label: T.rebook, href: siteLink(l, `/buchen?art=${o.kind}`) }
+    : { label: o.type === "proposed" ? T.answer : T.btn, href: siteLink(l, "/schueler") };
+  return { subject: T[o.type], ...layout(l, T[o.type], lines, button) };
+}
+
+/** Text des Schülers, wenn er einen Vorschlag annimmt oder ablehnt (steht im Chat). */
+export function proposalAnswerText(l: Locale, o: { accept: boolean; to: string; tz: string }) {
+  const z = when(l, o.to, o.tz);
+  return {
+    es: o.accept ? `Acepto la nueva hora: ${z}. ¡Gracias!` : `Lo siento, la nueva hora (${z}) no me funciona. Mantengo la hora original.`,
+    de: o.accept ? `Ich nehme die neue Zeit an: ${z}. Danke!` : `Die neue Zeit (${z}) passt mir leider nicht. Ich bleibe bei der ursprünglichen Zeit.`,
+    en: o.accept ? `I accept the new time: ${z}. Thanks!` : `Sorry, the new time (${z}) doesn't work for me. I'll keep the original time.`,
+  }[l];
+}
+
+// ── An Monica/Dominic: Schüler hat den Vorschlag beantwortet ──
+export function proposalAnswered(l: Locale, o: { student: string; accept: boolean; kind: string; to: string; tz: string }) {
+  const T = {
+    es: { s: o.accept ? `${o.student} aceptó la nueva hora` : `${o.student} rechazó la nueva hora`, keep: "La cita se queda a la hora original.", btn: "Ver citas" },
+    de: { s: o.accept ? `${o.student} hat die neue Zeit angenommen` : `${o.student} hat die neue Zeit abgelehnt`, keep: "Der Termin bleibt zur ursprünglichen Zeit.", btn: "Termine ansehen" },
+    en: { s: o.accept ? `${o.student} accepted the new time` : `${o.student} declined the new time`, keep: "The session stays at the original time.", btn: "View bookings" },
+  }[l];
+  const lines = [`${b(kindName(l, o.kind))}<br>${esc(when(l, o.to, o.tz))}`, ...(o.accept ? [] : [esc(T.keep)])];
+  return { subject: T.s, ...layout(l, T.s, lines, { label: T.btn, href: siteLink(l, "/admin") }) };
 }

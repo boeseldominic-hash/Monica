@@ -24,6 +24,15 @@
   const fDay = (iso, z = tz) => f(iso, { weekday: "long", day: "numeric", month: "long" }, z);
   const fTime = (iso, z = tz) => f(iso, { hour: "2-digit", minute: "2-digit" }, z);
   const active = (b) => b.status === "requested" || b.status === "confirmed";
+  // Automatische Chat-Nachricht (Absage, Verschiebung, Vorschlag, Antwort): Warteschlange, die preview-chat.js einliest
+  const chatPush = (teacher, fromAdmin, body) => {
+    let q = []; try { q = JSON.parse(localStorage.getItem("dcm-chat-v1-queue") || "[]"); } catch {}
+    let name = null; try { name = JSON.parse(localStorage.getItem("dcm-profile-v1") || "{}").name || null; } catch {}
+    q.push({ key: teacher === "dominic" ? "you~dominic" : "you", name, msg: { id: `p-${Date.now()}`, fromAdmin, body, createdAt: new Date().toISOString(), readAt: null } });
+    localStorage.setItem("dcm-chat-v1-queue", JSON.stringify(q));
+  };
+  const whenTxt = (iso) => `${fDay(iso)}, ${fTime(iso)}`;
+  const localInput = (iso) => { const d = new Date(iso), p = (n) => String(n).padStart(2, "0"); return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}T${p(d.getHours())}:${p(d.getMinutes())}`; };
 
   // ── Freie Termine (wie src/lib/booking/slots.ts) ──
   const off = (d, zone) => {
@@ -214,7 +223,8 @@
       const past = all.filter((b) => !up.includes(b)).sort((a, b) => b.startsAt.localeCompare(a.startsAt));
       const row = (b, act) => `<li class="card flex flex-col gap-3 p-5 sm:flex-row sm:items-center ${COL[b.status]}" data-booking-row="${b.status}"><div class="flex-1">
         <p class="font-display text-lg font-bold">${t(`kinds.${b.kind}.name`)}${b.packSize ? " · " + t("admin.pack", { n: b.packSize }) : ""}</p><p class="font-semibold">${fDay(b.startsAt)} · ${fTime(b.startsAt)}</p>
-        <p class="mt-1 text-sm text-ink-soft"><span class="font-bold">${t(`status.${b.status}`)}</span> · ${b.price} USD · ${paidLabel(b)}</p></div>
+        <p class="mt-1 text-sm text-ink-soft"><span class="font-bold">${t(`status.${b.status}`)}</span> · ${b.price} USD · ${paidLabel(b)}</p>
+        ${act && b.proposedStartsAt ? `<div class="mt-3 rounded-2xl border-2 border-ink bg-paper p-3" data-proposal><p class="text-sm font-bold">${t("mine.proposal", { teacher: b.teacher === "dominic" ? "Dominic" : "Monica" })}</p><p class="font-display text-lg font-bold text-coral">${fDay(b.proposedStartsAt)} · ${fTime(b.proposedStartsAt)}</p><div class="mt-2 flex flex-wrap gap-2"><button type="button" class="btn btn-primary !py-1.5 text-sm" data-proposal-accept="${b.id}">${t("mine.proposalAccept")}</button><button type="button" class="btn btn-light !py-1.5 text-sm" data-proposal-decline="${b.id}">${t("mine.proposalDecline")}</button></div></div>` : ""}</div>
         ${act && b.status === "confirmed" && !b.paid && !b.paidWithCredit && !b.packageId ? `<button type="button" data-pay="${b.id}" class="btn btn-primary !py-2 text-sm">${t("mine.pay")}</button>` : ""}
         ${act && b.teacher === "dominic" ? `<a href="${B.links.chat}?mit=dominic" class="btn btn-light !py-2 text-sm" data-write-dominic>${B.writeDominic}</a>` : ""}
         ${act ? (Date.parse(b.startsAt) - now >= 864e5 ? `<button type="button" data-cancel="${b.id}" class="btn btn-light !py-2 text-sm">${t("mine.cancel")}</button>` : `<span class="max-w-56 text-xs text-ink-soft">${t("mine.tooLate")}</span>`) : ""}</li>`;
@@ -229,6 +239,15 @@
       mine.querySelector("[data-mine-past]").innerHTML = past.length ? `<h2 class="font-display text-2xl font-bold">${t("mine.past")}</h2><ul class="mt-4 grid gap-3">${past.map((b) => row(b, false)).join("")}</ul>` : "";
       mine.querySelectorAll("[data-pay]").forEach((btn) => (btn.onclick = () => { save(load().map((b) => (b.id === btn.dataset.pay ? { ...b, paid: true } : b))); draw(t("mine.payPreview")); }));
       mine.querySelectorAll("[data-pay-pack]").forEach((btn) => (btn.onclick = () => { save(load().map((b) => (b.packageId === btn.dataset.payPack ? { ...b, paid: true } : b))); draw(t("mine.payPreview")); }));
+      const answer = (id, accept) => {
+        const b = load().find((x) => x.id === id); if (!b || !b.proposedStartsAt) return;
+        const to = b.proposedStartsAt;
+        save(load().map((x) => (x.id === id ? (accept ? { ...x, startsAt: to, proposedStartsAt: null, status: "confirmed" } : { ...x, proposedStartsAt: null }) : x)));
+        chatPush(b.teacher, false, t(accept ? "mine.answerAccept" : "mine.answerDecline", { when: whenTxt(to) }));
+        draw(t(accept ? "mine.proposalAccepted" : "mine.proposalDeclined"));
+      };
+      mine.querySelectorAll("[data-proposal-accept]").forEach((btn) => (btn.onclick = () => answer(btn.dataset.proposalAccept, true)));
+      mine.querySelectorAll("[data-proposal-decline]").forEach((btn) => (btn.onclick = () => answer(btn.dataset.proposalDecline, false)));
       mine.querySelectorAll("[data-cancel]").forEach((btn) => (btn.onclick = () => {
         if (btn.dataset.ask) {
           const hit = load().find((b) => b.id === btn.dataset.cancel);
@@ -244,8 +263,10 @@
   // ── Monicas Übersicht ──
   const adm = document.querySelector("[data-admin-list]");
   if (adm) {
-    const NEXT = { confirm: "confirmed", decline: "declined", cancel: "cancelled", done: "done", no_show: "no_show" };
-    const LABEL = { confirm: "confirm", decline: "decline", cancel: "cancel", done: "done", no_show: "noShow", paid: "markPaid" };
+    const NEXT = { confirm: "confirmed", decline: "declined", done: "done", no_show: "no_show" };
+    const LABEL = { confirm: "confirm", decline: "decline", cancel: "cancel", done: "done", no_show: "noShow", paid: "markPaid", move: "move", propose: "propose" };
+    const CHANGE = ["cancel", "move", "propose"];
+    const st = { open: null, err: null, flash: null };
     const draw = () => {
       const now = Date.now(), all = load();
       const req = all.filter((b) => b.status === "requested" && Date.parse(b.startsAt) > now).sort((a, b) => a.startsAt.localeCompare(b.startsAt));
@@ -254,19 +275,45 @@
       const stats = [[t("admin.stats.open"), req.length], [t("admin.stats.week"), up.filter((b) => Date.parse(b.startsAt) < now + 7 * 864e5).length],
         [t("admin.stats.month"), all.filter((b) => counted(b) && b.paid && b.startsAt.startsWith(month)).reduce((s, b) => s + b.price, 0) + " USD"],
         [t("admin.stats.unpaid"), all.filter((b) => counted(b) && !b.paid).reduce((s, b) => s + b.price, 0) + " USD"]];
-      const row = (b, acts) => `<li class="card flex flex-col gap-3 bg-paper p-5 lg:flex-row lg:items-center" data-admin-row="${b.status}"><div class="flex-1">
+      const panel = (b) => {
+        const o = st.open; if (!o || o.id !== b.id) return "";
+        return `<div class="grid gap-3 rounded-2xl border-2 border-ink/10 bg-cream p-4 lg:basis-full" data-change="${o.type}"><p class="font-display text-lg font-bold">${t("admin.changeTitle." + o.type)}</p>
+          ${o.type !== "cancel" ? `<label class="grid max-w-xs gap-1 text-sm font-bold">${t("admin.newTime")}<input type="datetime-local" step="1800" value="${localInput(b.proposedStartsAt || b.startsAt)}" class="rounded-xl border border-ink/10 bg-paper px-3 py-2 font-normal" data-new-time></label>` : ""}
+          <label class="grid gap-1 text-sm font-bold">${t("admin.noteLabel")}<textarea rows="2" maxlength="1500" class="rounded-xl border border-ink/10 bg-paper px-3 py-2 font-normal" data-change-note></textarea></label>
+          <p class="text-sm text-ink-soft">${t("admin.autoHint")}</p>${st.err ? `<p class="font-semibold text-coral" role="alert">${st.err}</p>` : ""}
+          <div class="flex flex-wrap gap-2"><button type="button" class="btn btn-primary !py-1.5 text-sm" data-change-send>${t("admin.send." + o.type)}</button><button type="button" class="btn btn-light !py-1.5 text-sm" data-change-abort>${t("admin.abort")}</button></div></div>`;
+      };
+      const row = (b, acts) => `<li class="card flex flex-col gap-3 bg-paper p-5 lg:flex-row lg:flex-wrap lg:items-center" data-admin-row="${b.status}"><div class="flex-1">
         <p class="font-display text-lg font-bold">${fDay(b.startsAt)} · ${fTime(b.startsAt)}${b.studentName ? `<span class="text-coral"> · ${esc(b.studentName)}</span>` : ""}</p><p class="text-sm">${t(`kinds.${b.kind}.name`)}${b.packSize ? ` (${t("admin.pack", { n: b.packSize })})` : ""} · ${b.minutes} min · ${b.price} USD · <b>${paidLabel(b)}</b> · ${t(`status.${b.status}`)}</p>
-        ${b.note ? `<p class="mt-1 rounded-lg bg-cream p-2 text-sm">„${esc(b.note)}“</p>` : ""}</div><div class="flex flex-wrap gap-2">${acts.filter((a) => !(a === "paid" && (b.paid || b.paidWithCredit))).map((a) =>
-        `<button type="button" data-id="${b.id}" data-action="${a}" class="btn !py-1.5 text-sm ${a === "confirm" ? "btn-primary" : "btn-light"}">${t("admin." + LABEL[a])}</button>`).join("")}</div></li>`;
-      adm.innerHTML = `<div class="grid grid-cols-2 gap-4 md:grid-cols-4">${stats.map(([l, v], i) => `<div class="card p-5 ${["bg-sun-soft", "bg-mint-soft", "bg-sky-soft", "bg-coral-soft"][i]}"><p class="text-xs font-bold uppercase tracking-widest text-ink-soft">${l}</p><p class="mt-1 font-display text-3xl font-bold">${v}</p></div>`).join("")}</div>
-        <section><h2 class="font-display text-2xl font-bold">${t("admin.requests")}</h2>${req.length ? `<ul class="mt-4 grid gap-3">${req.map((b) => row(b, ["confirm", "decline"])).join("")}</ul>` : `<p class="mt-3 text-ink-soft">${t("admin.noRequests")}</p>`}</section>
-        <section><h2 class="font-display text-2xl font-bold">${t("admin.upcoming")}</h2>${up.length ? `<ul class="mt-4 grid gap-3">${up.map((b) => row(b, ["paid", "cancel", "done", "no_show"])).join("")}</ul>` : `<p class="mt-3 text-ink-soft">${t("admin.noUpcoming")}</p>`}</section>`;
+        ${b.note ? `<p class="mt-1 rounded-lg bg-cream p-2 text-sm">„${esc(b.note)}“</p>` : ""}
+        ${b.proposedStartsAt && active(b) ? `<p class="mt-1 text-sm font-bold text-coral" data-proposal-open>${t("admin.proposalOpen", { when: `${fDay(b.proposedStartsAt)} · ${fTime(b.proposedStartsAt)}` })}</p>` : ""}</div><div class="flex flex-wrap gap-2">${acts.filter((a) => !(a === "paid" && (b.paid || b.paidWithCredit))).map((a) =>
+        `<button type="button" data-id="${b.id}" data-action="${a}" class="btn !py-1.5 text-sm ${a === "confirm" ? "btn-primary" : "btn-light"}">${t("admin." + LABEL[a])}</button>`).join("")}</div>${panel(b)}</li>`;
+      adm.innerHTML = `${st.flash ? `<p class="rounded-xl border border-ink/10 bg-mint-soft p-3 font-semibold" role="status" data-admin-flash>${st.flash}</p>` : ""}<div class="grid grid-cols-2 gap-4 md:grid-cols-4">${stats.map(([l, v], i) => `<div class="card p-5 ${["bg-sun-soft", "bg-mint-soft", "bg-sky-soft", "bg-coral-soft"][i]}"><p class="text-xs font-bold uppercase tracking-widest text-ink-soft">${l}</p><p class="mt-1 font-display text-3xl font-bold">${v}</p></div>`).join("")}</div>
+        <section><h2 class="font-display text-2xl font-bold">${t("admin.requests")}</h2>${req.length ? `<ul class="mt-4 grid gap-3">${req.map((b) => row(b, ["confirm", "decline", "propose"])).join("")}</ul>` : `<p class="mt-3 text-ink-soft">${t("admin.noRequests")}</p>`}</section>
+        <section><h2 class="font-display text-2xl font-bold">${t("admin.upcoming")}</h2>${up.length ? `<ul class="mt-4 grid gap-3">${up.map((b) => row(b, ["paid", "move", "propose", "cancel", "done", "no_show"])).join("")}</ul>` : `<p class="mt-3 text-ink-soft">${t("admin.noUpcoming")}</p>`}</section>`;
       adm.querySelectorAll("[data-action]").forEach((btn) => (btn.onclick = () => {
-        const a = btn.dataset.action, patch = a === "paid" ? { paid: true } : { status: NEXT[a] };
+        const a = btn.dataset.action;
+        if (CHANGE.includes(a)) { st.open = { id: btn.dataset.id, type: a }; st.err = null; st.flash = null; return draw(); }
+        const patch = a === "paid" ? { paid: true } : { status: NEXT[a] };
         const hit = load().find((b) => b.id === btn.dataset.id);
         // Paketstunde bezahlt: ganzes Paket bezahlt
         save(load().map((b) => (b.id === btn.dataset.id || (a === "paid" && hit?.packageId && b.packageId === hit.packageId) ? { ...b, ...patch } : b))); draw();
       }));
+      const abort = adm.querySelector("[data-change-abort]"); if (abort) abort.onclick = () => { st.open = null; draw(); };
+      const send = adm.querySelector("[data-change-send]");
+      if (send) send.onclick = () => {
+        const o = st.open, b = load().find((x) => x.id === o.id); if (!b) return;
+        const tv = adm.querySelector("[data-new-time]")?.value, note = adm.querySelector("[data-change-note]").value.trim();
+        const at = o.type === "cancel" ? null : new Date(tv);
+        if (at && (isNaN(at.getTime()) || at.getTime() < Date.now() || at.toISOString() === new Date(b.startsAt).toISOString())) { st.err = t("admin.errTime"); return draw(); }
+        const iso = at ? at.toISOString() : null;
+        const patch = o.type === "cancel" ? { status: "cancelled", proposedStartsAt: null } : o.type === "move" ? { startsAt: iso, proposedStartsAt: null } : { proposedStartsAt: iso };
+        if (o.type === "cancel" && (b.packageId || b.paidWithCredit)) setCredits(credits() + 1);
+        save(load().map((x) => (x.id === b.id ? { ...x, ...patch } : x)));
+        const text = t("admin.changeMsg." + o.type, { kind: t(`kinds.${b.kind}.name`), from: whenTxt(b.startsAt), to: iso ? whenTxt(iso) : "" });
+        chatPush(b.teacher, true, note ? `${text}\n\n${note}` : text);
+        st.open = null; st.err = null; st.flash = t("admin.sentNote"); draw();
+      };
     };
     draw();
   }

@@ -619,7 +619,15 @@
       "paidThanks": "Thank you! Your payment has arrived. The receipt comes by email.",
       "payPreview": "Preview: payment only simulated, nothing was charged.",
       "payError": "The payment couldn't be started. Please try again later.",
-      "payHint": "You can pay as soon as Monica has confirmed the lesson."
+      "payHint": "You can pay as soon as Monica has confirmed the lesson.",
+      "proposal": "{teacher} suggests a new time:",
+      "proposalAccept": "Accept",
+      "proposalDecline": "Decline",
+      "proposalAccepted": "Done! The session is confirmed at the new time.",
+      "proposalDeclined": "You declined the suggestion. The session stays at the original time.",
+      "proposalTaken": "Sorry, that time is no longer free.",
+      "answerAccept": "I accept the new time: {when}. Thanks!",
+      "answerDecline": "Sorry, the new time ({when}) doesn't work for me. I'll keep the original time."
     },
     "status": {
       "requested": "Requested",
@@ -684,13 +692,38 @@
         "Status",
         "Price USD",
         "Paid"
-      ]
+      ],
+      "move": "Move",
+      "propose": "Suggest new time",
+      "changeTitle": {
+        "cancel": "Cancel this session",
+        "move": "Move the session",
+        "propose": "Suggest a new time"
+      },
+      "newTime": "New date and time (your local time)",
+      "noteLabel": "Personal message (optional)",
+      "autoHint": "The student automatically gets a chat message and an email with the date and time in their language. If you suggest a time, they can accept or decline it.",
+      "send": {
+        "cancel": "Cancel and notify",
+        "move": "Move and notify",
+        "propose": "Send suggestion"
+      },
+      "abort": "Back",
+      "proposalOpen": "Pending suggestion: {when}",
+      "sentNote": "Done. The student got a chat message and an email.",
+      "errTaken": "Another session or suggestion is already at that time.",
+      "errTime": "Please choose a new time in the future.",
+      "changeMsg": {
+        "cancel": "Sorry, I have to cancel our session ({kind}) on {from}.",
+        "move": "I moved our session ({kind}) from {from} to {to}.",
+        "propose": "Could we move our session ({kind}) from {from} to {to}? Accept or decline the new time in \"My lessons\"."
+      }
     },
     "pack": {
       "meta": "{n} × 60 min. · {price} USD",
       "step2": "2. Choose up to {n} dates",
       "hint": "Tap a day and choose times. You don't have to plan every lesson now: the rest is saved as credit in your area (valid for {months} months).",
-      "picked": "Your lessons: {n} of {size}",
+      "picked": "Your sessions: {n} of {size}",
       "empty": "No time chosen yet.",
       "remove": "Remove",
       "weekly": "Repeat every week at the same time",
@@ -904,7 +937,7 @@
   },
   "chat": {
     "title": "Messages",
-    "subtitle": "Write to Monica directly, for example before your first booking or with questions about your lessons.",
+    "subtitle": "Write to Monica directly, for example before your first booking or with questions about your sessions.",
     "with": "Monica",
     "replyTime": "Usually replies within 24 hours, in German or Spanish.",
     "placeholder": "Write your message …",
@@ -951,7 +984,7 @@
       "I want to practise for a job interview",
       "How does the session work?"
     ],
-    "subtitleBoth": "Write to Monica or Dominic directly, for example before your lesson or if you have questions.",
+    "subtitleBoth": "Write to Monica or Dominic directly, for example before your session or if you have questions.",
     "dominicTag": "Dominic",
     "titleAsDominic": "{name} → Dominic",
     "asDominic": "You reply as Dominic",
@@ -959,7 +992,7 @@
   },
   "pricingAdmin": {
     "title": "Prices and discounts",
-    "intro": "Change the prices of your lessons here and give discounts, to everyone or only to specific students. New prices apply to new bookings; existing bookings keep their price.",
+    "intro": "Change the prices of your sessions here and give discounts, to everyone or only to specific students. New prices apply to new bookings; existing bookings keep their price.",
     "basePrices": "Base prices (USD)",
     "save": "Save prices",
     "saved": "Saved",
