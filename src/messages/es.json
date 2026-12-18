@@ -1158,6 +1158,8 @@
     "subtitle": "Opiniones reales de sus estudiantes.",
     "lessonsLabel": "clases impartidas",
     "reviewsLabel": "en {n} reseñas, todas con 5 estrellas",
-    "stars": "{n} de 5 estrellas"
+    "stars": "{n} de 5 estrellas",
+    "showAll": "Leer todas las reseñas ({n})",
+    "hideAll": "Ocultar reseñas"
   }
 }

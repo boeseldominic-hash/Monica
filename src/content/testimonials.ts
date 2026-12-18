@@ -1,6 +1,6 @@
 /**
  * Echte Bewertungen von Monicas Schülern auf Preply, wörtlich übernommen
- * (Stand 18.12.2026, Screenshots von Dominic; alle 22 Bewertungen haben 5 Sterne, hier eine Auswahl von 7; anonyme weggelassen, Preply wird auf der Seite nicht genannt (Dominic 2026-12-18)). Nichts erfinden oder umschreiben; Akzente und Tippfehler korrigiert (Dominic 2026-12-18).
+ * (Stand 18.12.2026, Screenshots von Dominic; alle 22 Bewertungen haben 5 Sterne, alle 15 mit Namen, anonyme weggelassen, Preply wird auf der Seite nicht genannt (Dominic 2026-12-18)). Nichts erfinden oder umschreiben; Akzente und Tippfehler korrigiert (Dominic 2026-12-18).
  * translated = Preply zeigt eine Übersetzung ins Spanische an ("Mostrar original").
  * Neue Einträge einfach unten anfügen.
  */
@@ -16,4 +16,12 @@ export const TESTIMONIALS: Testimonial[] = [
   { name: "Emanuel", date: "2024-02-14", stars: 5, text: "Monica es una gran maestra, es paciente, se asegura de que entiendas el trabajo y los temas. También es una gran maestra para los estudiantes que buscan comenzar a aprender el idioma alemán." },
   { name: "Laura Daniela", date: "2024-12-19", stars: 5, text: "Muy amable pero profesional. He aprendido mucho con ella en solo unas pocas clases, la recomiendo encarecidamente 💗.", translated: true },
   { name: "Denisse", date: "2026-04-08", stars: 5, text: "Monica es muy amable, paciente y divertida con los niños." },
+  { name: "Andrea", date: "2026-03-25", stars: 5, text: "Tiene muchísima paciencia para explicarte todas las veces que sean necesarias." },
+  { name: "Julia", date: "2026-02-18", stars: 5, text: "Monica es increíble, definitivamente paciente.", translated: true },
+  { name: "Jorge Iskander", date: "2025-10-20", stars: 5, text: "Muy buena actitud, paciente y concisa." },
+  { name: "Veronica", date: "2025-07-22", stars: 5, text: "Está preparada con los diferentes temas, en mi caso para mejor." },
+  { name: "Esmeralda", date: "2026-07-10", stars: 5, text: "Monica es muy paciente, atenta y solidaria.", translated: true },
+  { name: "Carmen", date: "2025-11-10", stars: 5, text: "¡Muy paciente y amable!", translated: true },
+  { name: "Mateo", date: "2023-04-11", stars: 5, text: "Clase dinámica y súper divertida :))" },
+  { name: "Andrea", date: "2025-02-11", stars: 5, text: "Súper bien." },
 ];

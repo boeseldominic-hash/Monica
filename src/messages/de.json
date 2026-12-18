@@ -1158,6 +1158,8 @@
     "subtitle": "Echte Stimmen ihrer Schüler.",
     "lessonsLabel": "gegebene Stunden",
     "reviewsLabel": "aus {n} Bewertungen, alle mit 5 Sternen",
-    "stars": "{n} von 5 Sternen"
+    "stars": "{n} von 5 Sternen",
+    "showAll": "Alle Bewertungen lesen ({n})",
+    "hideAll": "Bewertungen ausblenden"
   }
 }

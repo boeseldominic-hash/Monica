@@ -39,10 +39,14 @@ export async function Testimonials() {
             </Reveal>
           ))}
         </div>
-        <div className="mt-6 columns-1 gap-5 md:columns-2 lg:columns-3">
-          {TESTIMONIALS.map((r, i) => (
-            <Reveal key={i} delay={(i % 3) * 0.06} className="mb-5 break-inside-avoid">
-              <figure className={`rounded-[1.6rem] p-6 ${COLORS[i % COLORS.length]}`} data-review>
+        <details className="reviews-more group mt-8" data-reviews-more>
+          <summary className="btn btn-primary cursor-pointer list-none [&::-webkit-details-marker]:hidden" data-reviews-toggle>
+            <span className="group-open:hidden">{t("showAll", { n: TESTIMONIALS.length })}</span>
+            <span className="hidden group-open:inline">{t("hideAll")}</span>
+          </summary>
+          <div className="mt-8 columns-1 gap-5 md:columns-2 lg:columns-3">
+            {TESTIMONIALS.map((r, i) => (
+              <figure key={i} style={{ ["--i" as string]: i }} className={`review-pop mb-5 break-inside-avoid rounded-[1.6rem] p-6 ${COLORS[i % COLORS.length]}`} data-review>
                 <p className="text-lg tracking-wider text-ink" aria-label={t("stars", { n: r.stars })}>{"★".repeat(r.stars)}</p>
                 <blockquote className="mt-3 text-lg leading-relaxed" lang="es">«{r.text}»</blockquote>
                 <figcaption className="mt-4 flex items-center gap-3">
@@ -53,9 +57,9 @@ export async function Testimonials() {
                   </span>
                 </figcaption>
               </figure>
-            </Reveal>
-          ))}
-        </div>
+            ))}
+          </div>
+        </details>
       </div>
     </section>
   );

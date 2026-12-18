@@ -237,3 +237,7 @@ h1.font-display, h2.font-display { font-weight: 600; }
 /* Seitwärts scrollende Leisten ohne sichtbaren Scrollbalken (Handy-Navigation der Lernplattform) */
 .no-scrollbar { scrollbar-width: none; -webkit-overflow-scrolling: touch; }
 .no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* Bewertungen: erscheinen erst nach Klick auf "Alle Bewertungen lesen" und ploppen nacheinander auf */
+.reviews-more[open] .review-pop { animation: review-pop 0.45s cubic-bezier(.3,1.4,.5,1) both; animation-delay: calc(var(--i, 0) * 70ms); }
+@keyframes review-pop { from { opacity: 0; transform: translateY(14px) scale(0.92); } to { opacity: 1; transform: none; } }

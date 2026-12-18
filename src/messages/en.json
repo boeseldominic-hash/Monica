@@ -1158,6 +1158,8 @@
     "subtitle": "Real words from her students.",
     "lessonsLabel": "lessons taught",
     "reviewsLabel": "from {n} reviews, all 5 stars",
-    "stars": "{n} out of 5 stars"
+    "stars": "{n} out of 5 stars",
+    "showAll": "Read all reviews ({n})",
+    "hideAll": "Hide reviews"
   }
 }
