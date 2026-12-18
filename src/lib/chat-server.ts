@@ -34,9 +34,12 @@ export async function loadInbox(): Promise<InboxEntry[]> {
   }));
 }
 
-/** Darf der Schüler Dominic schreiben? (hat bei ihm gebucht) */
+/** Reiter "Dominic" zeigen? (hat bei ihm gebucht oder ihm schon geschrieben) */
 export async function canWriteDominic(studentId: string): Promise<boolean> {
   const supabase = await createClient();
-  const { data } = await supabase.rpc("has_dominic_booking", { p_student: studentId });
-  return Boolean(data);
+  const [{ data }, { count }] = await Promise.all([
+    supabase.rpc("has_dominic_booking", { p_student: studentId }),
+    supabase.from("messages").select("id", { count: "exact", head: true }).eq("student_id", studentId).eq("teacher", "dominic"),
+  ]);
+  return Boolean(data) || Boolean(count);
 }

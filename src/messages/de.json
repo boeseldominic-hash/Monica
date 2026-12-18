@@ -765,6 +765,14 @@
         "not_new": "Der Code gilt nur für neue Schüler (ohne Probestunde und ohne frühere Zahlung).",
         "failed": "Der Code konnte nicht geprüft werden. Versuch es noch einmal."
       }
+    },
+    "ask": {
+      "title": "Noch Fragen vor der Buchung?",
+      "text": "Schreib Monica eine Nachricht. Sie hilft dir, die passende Stunde zu finden.",
+      "cta": "Monica schreiben",
+      "titleDominic": "Fragen an Dominic?",
+      "textDominic": "Schreib Dominic, zum Beispiel, über welches Thema du in deiner Stunde sprechen möchtest.",
+      "ctaDominic": "Dominic schreiben"
     }
   },
   "insights": {

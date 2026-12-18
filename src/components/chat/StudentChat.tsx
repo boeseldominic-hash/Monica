@@ -26,9 +26,11 @@ export function StudentChat({
   const [canDominic, setCanDominic] = useState(serverDominic);
   const [teacher, setTeacher] = useState<ChatTeacher>(serverDominic ? initialTeacher : "monica");
   useEffect(() => {
-    if (!preview || !previewBookedDominic()) return;
+    if (!preview) return;
+    const want = new URLSearchParams(location.search).get("mit") === "dominic";
+    if (!want && !previewBookedDominic()) return;
     setCanDominic(true);
-    if (new URLSearchParams(location.search).get("mit") === "dominic") setTeacher("dominic");
+    if (want) setTeacher("dominic");
   }, [preview]);
 
   const pick = (x: ChatTeacher) => {

@@ -115,7 +115,7 @@
       const picked = [...st.picked].sort();
       if (st.done) {
         picker.outerHTML = `<div class="card bg-mint-soft p-8" data-booking-done><p class="font-display text-3xl font-bold">${t("doneTitle")}</p><p class="mt-2 max-w-xl text-ink-soft">${pack ? t("pack.doneText", { n: picked.length, rest: pack.size - picked.length }) : t("doneText")}</p>
-          <div class="mt-6 flex flex-wrap gap-3"><a href="${B.links.mine}" class="btn btn-primary">${t("toMine")}</a><a href="${B.links.book}" class="btn btn-light">${t("another")}</a></div></div>`;
+          <div class="mt-6 flex flex-wrap gap-3"><a href="${B.links.mine}" class="btn btn-primary">${t("toMine")}</a>${base === "native" ? `<a href="${B.links.chat}?mit=dominic" class="btn btn-light" data-write-dominic>${t("ask.ctaDominic")}</a>` : ""}<a href="${B.links.book}" class="btn btn-light">${t("another")}</a></div></div>`;
         return;
       }
       const busy = [...load().filter((b) => b.teacher === k.teacher && active(b)),
@@ -135,7 +135,11 @@
         legend: `<span class="inline-flex items-center gap-1.5"><span class="h-2 w-2 rounded-full bg-mint"></span>${t("cal.legendFree")}</span>${pack ? `<span class="inline-flex items-center gap-1.5"><span class="h-2 w-2 rounded-full bg-coral"></span>${t("cal.legendPicked")}</span>` : ""}`,
       });
       const cr = credits();
+      const dom = base === "native";
       picker.innerHTML = `<p class="rounded-2xl border-2 border-dashed border-ink/40 bg-paper p-3 text-sm text-ink-soft">${t("previewNote")}</p>
+        <div class="card flex flex-col items-start gap-4 p-5 sm:flex-row sm:items-center ${dom ? "bg-mint-soft" : "bg-sky-soft"}" data-ask-monica="${dom ? "dominic" : "monica"}"><span class="grid h-14 w-14 shrink-0 place-items-center overflow-hidden rounded-full bg-paper"><img src="${dom ? "dominic" : "monica"}.webp" alt="" class="h-full w-full object-cover object-top"></span>
+          <div class="flex-1"><p class="font-display text-lg font-bold">${t(dom ? "ask.titleDominic" : "ask.title")}</p><p class="text-sm text-ink-soft">${t(dom ? "ask.textDominic" : "ask.text")}</p></div>
+          <a href="${B.links.chat}${dom ? "?mit=dominic" : ""}" class="btn btn-primary !py-2.5 text-sm">${t(dom ? "ask.ctaDominic" : "ask.cta")}</a></div>
         <section><h2 class="font-display text-2xl font-bold">${t("step1")}</h2><div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">${PICK.map((x) => `
           <button type="button" data-kind="${x}" class="card p-5 text-left ${COLORS[x]} ${st.kind === x ? "ring-2 ring-ink" : "opacity-80"}"><span class="block font-display text-lg font-bold">${t(`kinds.${x}.name`)}</span>
           <span class="mt-1 block text-sm text-ink-soft">${t(`kinds.${x}.desc`, { per: PACKS[x] ? fp(Math.round((DP(x).final / PACKS[x].size) * 100) / 100) : "" })}</span><span class="mt-3 inline-block rounded-full border border-ink/10 bg-paper px-3 py-0.5 text-sm font-bold">${PACKS[x] ? t("pack.meta", { n: PACKS[x].size, price: fp(DP(x).final) }) : t("meta", { minutes: KIND[x].minutes, price: fp(DP(x).final) })}</span>${discLine(x)}</button>`).join("")}</div></section>

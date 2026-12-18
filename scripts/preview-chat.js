@@ -99,8 +99,9 @@
   const root = document.querySelector("[data-chat]");
   if (root && C.page === "nachrichten") {
     // Gespräch mit Dominic, sobald man bei ihm gebucht hat (wie StudentChat.tsx)
-    const canDom = jget("dcm-bookings-v1", "[]").some((b) => b.teacher === "dominic");
-    let teacher = canDom && new URLSearchParams(location.search).get("mit") === "dominic" ? "dominic" : "monica";
+    const want = new URLSearchParams(location.search).get("mit") === "dominic";
+    const canDom = want || jget("dcm-bookings-v1", "[]").some((b) => b.teacher === "dominic") || (load()[ME + "~dominic"]?.messages || []).length > 0;
+    let teacher = want ? "dominic" : "monica";
     const draw = () => {
       root.innerHTML = `<p class="rounded-xl bg-sky-soft px-4 py-2 text-sm">${esc(t("previewNote")).replace(/„[^“]*“|«[^»]*»|“[^”]*”/, (m) => `<a class="font-bold underline" href="${C.links.admin}">${m}</a>`)}</p>
         ${canDom ? `<div class="mt-4 flex flex-wrap gap-2" role="tablist" data-chat-teachers>${["monica", "dominic"].map((x) => `<button type="button" role="tab" aria-selected="${teacher === x}" data-chat-teacher="${x}" class="btn !py-2 text-sm ${teacher === x ? "btn-primary" : "btn-light"}">${esc(x === "monica" ? t("with") : t("withDominic"))}</button>`).join("")}</div>` : ""}<div class="mt-4" data-t></div>`;

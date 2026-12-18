@@ -1,4 +1,4 @@
--- Chat auch mit Dominic: Wer bei Dominic gebucht hat, kann ihm schreiben.
+-- Chat auch mit Dominic: Schüler können ihm schreiben (vor der Buchung über die Buchungsseite, danach über "Mensajes").
 -- Je Schüler gibt es jetzt bis zu zwei Gespräche (teacher = 'monica' oder 'dominic').
 -- Dominic antwortet über Monicas Panel (Admin-Konto); seine Nachrichten haben from_admin = true und teacher = 'dominic'.
 
@@ -15,10 +15,7 @@ grant execute on function public.has_dominic_booking(uuid) to authenticated;
 
 drop policy if exists "Als Schüler schreiben" on public.messages;
 create policy "Als Schüler schreiben" on public.messages for insert
-  with check (
-    student_id = auth.uid() and from_admin = false and sender_id = auth.uid()
-    and (teacher = 'monica' or public.has_dominic_booking(auth.uid()))
-  );
+  with check (student_id = auth.uid() and from_admin = false and sender_id = auth.uid());
 
 drop policy if exists "Als Monica schreiben" on public.messages;
 create policy "Als Monica schreiben" on public.messages for insert

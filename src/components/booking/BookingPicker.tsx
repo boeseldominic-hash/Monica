@@ -184,6 +184,24 @@ export function BookingPicker({
     setState("done");
   }
 
+  // Fragen vor der Buchung: an Dominic bei seiner Sprechpraxis, sonst an Monica
+  const dom = base === "native";
+  const askCard = (
+    <div className={`card flex flex-col items-start gap-4 p-5 sm:flex-row sm:items-center ${dom ? "bg-mint-soft" : "bg-sky-soft"}`} data-ask-monica={dom ? "dominic" : "monica"}>
+      <span className="grid h-14 w-14 shrink-0 place-items-center overflow-hidden rounded-full bg-paper">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={dom ? "/dominic.webp" : "/monica.webp"} alt="" className="h-full w-full object-cover object-top" />
+      </span>
+      <div className="flex-1">
+        <p className="font-display text-lg font-bold">{t(dom ? "ask.titleDominic" : "ask.title")}</p>
+        <p className="text-sm text-ink-soft">{t(dom ? "ask.textDominic" : "ask.text")}</p>
+      </div>
+      <Link href={dom ? { pathname: "/nachrichten", query: { mit: "dominic" } } : "/nachrichten"} className="btn btn-primary !py-2.5 text-sm">
+        {t(dom ? "ask.ctaDominic" : "ask.cta")}
+      </Link>
+    </div>
+  );
+
   if (state === "done") {
     return (
       <div className="card bg-mint-soft p-8" data-booking-done>
@@ -191,6 +209,11 @@ export function BookingPicker({
         <p className="mt-2 max-w-xl text-ink-soft">{pack ? t("pack.doneText", { n: picked.length, rest: pack.size - picked.length }) : t("doneText")}</p>
         <div className="mt-6 flex flex-wrap gap-3">
           <Link href="/schueler" className="btn btn-primary">{t("toMine")}</Link>
+          {dom && (
+            <Link href={{ pathname: "/nachrichten", query: { mit: "dominic" } }} className="btn btn-light" data-write-dominic>
+              {t("ask.ctaDominic")}
+            </Link>
+          )}
           <button
             type="button"
             className="btn btn-light"
@@ -216,6 +239,7 @@ export function BookingPicker({
   return (
     <div className="grid min-w-0 gap-8 [&>*]:min-w-0" data-booking>
       {preview && <p className="rounded-2xl border-2 border-dashed border-ink/40 bg-paper p-3 text-sm text-ink-soft">{t("previewNote")}</p>}
+      {askCard}
 
       <section>
         <h2 className="font-display text-2xl font-bold">{t("step1")}</h2>

@@ -14,7 +14,8 @@ export default async function MessagesPage({ params, searchParams }: { params: P
   const t = await getTranslations("chat");
   const { access, viewer } = await checkAccess("account");
   const ok = access === "ok" && viewer;
-  const canDominic = ok ? await canWriteDominic(viewer.id) : false;
+  // ?mit=dominic (z. B. von der Buchungsseite) öffnet das Gespräch mit Dominic auch vor der ersten Buchung
+  const canDominic = ok ? mit === "dominic" || (await canWriteDominic(viewer.id)) : false;
   const teacher = canDominic && mit === "dominic" ? "dominic" : "monica";
   const initial = ok ? await loadThread(viewer.id, teacher) : [];
   return (

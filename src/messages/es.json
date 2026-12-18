@@ -765,6 +765,14 @@
         "not_new": "El código es solo para estudiantes nuevos (sin clase de prueba ni pagos previos).",
         "failed": "No se pudo comprobar el código. Inténtalo otra vez."
       }
+    },
+    "ask": {
+      "title": "¿Tienes preguntas antes de reservar?",
+      "text": "Escríbele a Monica. Ella te ayuda a encontrar la clase adecuada.",
+      "cta": "Escribir a Monica",
+      "titleDominic": "¿Preguntas para Dominic?",
+      "textDominic": "Escríbele a Dominic, por ejemplo sobre qué tema quieres hablar en tu sesión.",
+      "ctaDominic": "Escribir a Dominic"
     }
   },
   "insights": {
