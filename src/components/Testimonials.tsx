@@ -5,7 +5,7 @@ import { Reveal } from "@/components/Reveal";
 const COLORS = ["bg-mint-soft", "bg-sun-soft", "bg-sky-soft", "bg-coral-soft"];
 const DOTS = ["bg-mint", "bg-sun", "bg-sky", "bg-coral"];
 
-/** Echte Preply-Bewertungen (wörtlich, Spanisch) mit Kennzahlen. Ohne Einträge unsichtbar. */
+/** Echte Bewertungen von Schülern (wörtlich, Spanisch) mit Kennzahlen. Ohne Einträge unsichtbar. */
 export async function Testimonials() {
   if (!TESTIMONIALS.length) return null;
   const t = await getTranslations("reviews");
@@ -47,17 +47,16 @@ export async function Testimonials() {
                 <p className="text-lg tracking-wider text-ink" aria-label={t("stars", { n: r.stars })}>{"★".repeat(r.stars)}</p>
                 <blockquote className="mt-3 text-lg leading-relaxed" lang="es">«{r.text}»</blockquote>
                 <figcaption className="mt-4 flex items-center gap-3">
-                  <span className="grid h-10 w-10 place-items-center rounded-full bg-paper font-display font-bold" aria-hidden>{(r.name || "?").charAt(0)}</span>
+                  <span className="grid h-10 w-10 place-items-center rounded-full bg-paper font-display font-bold" aria-hidden>{r.name.charAt(0)}</span>
                   <span>
-                    <span className="block font-display font-semibold">{r.name || t("anonymous")}</span>
-                    <span className="block text-sm text-ink-soft">{date(r.date)} · Preply{r.translated ? ` · ${t("translated")}` : ""}</span>
+                    <span className="block font-display font-semibold">{r.name}</span>
+                    <span className="block text-sm text-ink-soft">{date(r.date)}</span>
                   </span>
                 </figcaption>
               </figure>
             </Reveal>
           ))}
         </div>
-        <p className="mt-2 text-sm text-ink-soft">{t("note")}</p>
       </div>
     </section>
   );

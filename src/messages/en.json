@@ -1155,14 +1155,11 @@
   "reviews": {
     "kicker": "Real reviews",
     "title": "What her students say",
-    "subtitle": "Reviews from Monica's students on Preply, unchanged in the original Spanish.",
+    "subtitle": "Real words from her students.",
     "topValue": "Top {n}%",
-    "topLabel": "of German tutors on Preply",
+    "topLabel": "of German tutors on her platform",
     "lessonsLabel": "lessons taught",
     "reviewsLabel": "from {n} reviews, all 5 stars",
-    "stars": "{n} out of 5 stars",
-    "anonymous": "Anonymous",
-    "translated": "translated by Preply",
-    "note": "Source: Monica's Preply profile, December 2026."
+    "stars": "{n} out of 5 stars"
   }
 }

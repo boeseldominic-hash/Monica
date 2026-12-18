@@ -160,9 +160,6 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           </div>
         </section>
 
-        {/* BEWERTUNGEN (echte Preply-Bewertungen) */}
-        <Testimonials />
-
         {/* NIVEAUS */}
         <section id="levels" className="scroll-mt-20 bg-paper dotted-bg">
           <div className="mx-auto max-w-6xl px-5 py-24">
@@ -371,6 +368,8 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             </div>
           </Reveal>
         </section>
+        {/* BEWERTUNGEN (echte Bewertungen von Schülern) */}
+        <Testimonials />
       </main>
       <Footer />
     </>

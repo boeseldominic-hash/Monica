@@ -1155,14 +1155,11 @@
   "reviews": {
     "kicker": "Reseñas reales",
     "title": "Lo que dicen sus estudiantes",
-    "subtitle": "Reseñas de estudiantes de Monica en Preply, sin cambios.",
+    "subtitle": "Opiniones reales de sus estudiantes.",
     "topValue": "Top {n} %",
-    "topLabel": "de profesores de alemán en Preply",
+    "topLabel": "de los profesores de alemán en su plataforma",
     "lessonsLabel": "clases impartidas",
     "reviewsLabel": "en {n} reseñas, todas con 5 estrellas",
-    "stars": "{n} de 5 estrellas",
-    "anonymous": "Anónimo",
-    "translated": "traducida por Preply",
-    "note": "Fuente: perfil de Monica en Preply, diciembre de 2026."
+    "stars": "{n} de 5 estrellas"
   }
 }
