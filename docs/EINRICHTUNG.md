@@ -7,12 +7,12 @@ Schritt für Schritt, ungefähr in dieser Reihenfolge. Alle Schlüssel kommen **
 
 ## 2. Supabase (Datenbank und Login)
 1. Auf supabase.com ein Projekt anlegen (Region: z. B. `us-east-1`, nah an Mexiko).
-2. Im SQL-Editor die Dateien aus `supabase/migrations/` **der Reihe nach** ausführen (`0001` bis `0007`).
+2. Im SQL-Editor den Inhalt von `supabase/setup-all.sql` einfügen und einmal ausführen (enthält alle Migrationen `0001` bis `0010`). Spätere Migrationen einzeln ausführen.
 3. Unter *Project Settings → API* kopieren:
    - `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY`
 4. *Authentication → URL Configuration*: Site URL `https://deutschconmonica.com`, Redirect URL `https://deutschconmonica.com/**`.
 5. *Authentication → SMTP*: Resend eintragen (siehe 4.), sonst kommen Login-Links nur sehr begrenzt an.
-6. Monica einmal anmelden lassen, dann im SQL-Editor: `update profiles set role = 'admin' where email = '…';`
+6. Monica und Dominic einmal anmelden lassen, dann im SQL-Editor: `update public.profiles set role = 'admin' where email in ('…', '…');`
 
 ## 3. Vercel (Hosting)
 1. Repository `boeseldominic-hash/Monica` importieren, Branch `main`.
