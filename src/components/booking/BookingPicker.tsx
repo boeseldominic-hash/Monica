@@ -206,7 +206,7 @@ export function BookingPicker({
     return (
       <div className="card bg-mint-soft p-8" data-booking-done>
         <p className="font-display text-3xl font-bold">{t("doneTitle")}</p>
-        <p className="mt-2 max-w-xl text-ink-soft">{pack ? t("pack.doneText", { n: picked.length, rest: pack.size - picked.length }) : t("doneText")}</p>
+        <p className="mt-2 max-w-xl text-ink-soft">{pack ? t("pack.doneText", { n: picked.length, rest: pack.size - picked.length }) : t(dom ? "doneTextDominic" : "doneText")}</p>
         <div className="mt-6 flex flex-wrap gap-3">
           <Link href="/schueler" className="btn btn-primary">{t("toMine")}</Link>
           {dom && (
@@ -395,13 +395,13 @@ export function BookingPicker({
           {loggedIn || preview ? (
             <>
               <label className="mt-5 grid gap-1.5 text-sm font-bold">
-                {t("note")}
+                {t(dom ? "noteDominic" : "note")}
                 <textarea
                   value={note}
                   onChange={(e) => setNote(e.target.value)}
                   maxLength={500}
                   rows={3}
-                  placeholder={t("notePlaceholder")}
+                  placeholder={t(dom ? "notePlaceholderDominic" : "notePlaceholder")}
                   className="rounded-2xl border border-ink/10 bg-cream px-4 py-3 font-normal outline-none focus:bg-paper focus:ring-4 focus:ring-sun"
                 />
               </label>
@@ -433,7 +433,7 @@ export function BookingPicker({
                   )}
                 </div>
               )}
-              <p className="mt-4 text-sm text-ink-soft">{freeTrial ? t("referral.noPay") : !pack && base === "lesson" && credits > 0 ? t("credit", { n: credits }) : t("pay")}</p>
+              <p className="mt-4 text-sm text-ink-soft">{freeTrial ? t("referral.noPay") : !pack && base === "lesson" && credits > 0 ? t("credit", { n: credits }) : t(dom ? "payDominic" : "pay")}</p>
               {error && <p className="mt-4 rounded-xl border border-ink/10 bg-coral-soft p-3 font-semibold" role="alert">{t(`errors.${error}` as "errors.failed")}</p>}
               <button type="button" data-submit onClick={submit} disabled={state === "sending"} className="btn btn-primary mt-5">
                 {state === "sending" ? t("sending") : pack ? t("pack.submit") : t("submit")}

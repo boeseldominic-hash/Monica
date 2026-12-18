@@ -773,7 +773,11 @@
       "titleDominic": "Fragen an Dominic?",
       "textDominic": "Schreib Dominic, zum Beispiel, über welches Thema du in deiner Stunde sprechen möchtest.",
       "ctaDominic": "Dominic schreiben"
-    }
+    },
+    "noteDominic": "Nachricht an Dominic (optional)",
+    "notePlaceholderDominic": "Zum Beispiel: Ich möchte über meinen Beruf sprechen oder ein Vorstellungsgespräch üben.",
+    "payDominic": "Bezahlt wird auf der Seite. Solange die Online-Zahlung noch nicht aktiv ist, bestätigt Dominic deinen Termin und schickt dir die Zahlungsdaten per E-Mail.",
+    "doneTextDominic": "Du siehst den Termin jetzt in deinem Bereich. Sobald Dominic ihn bestätigt, findest du dort auch den Google-Meet-Link."
   },
   "insights": {
     "tabs": {

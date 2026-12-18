@@ -114,7 +114,7 @@
       const freeTrial = base === "trial" && st.refRes === "ok";
       const picked = [...st.picked].sort();
       if (st.done) {
-        picker.outerHTML = `<div class="card bg-mint-soft p-8" data-booking-done><p class="font-display text-3xl font-bold">${t("doneTitle")}</p><p class="mt-2 max-w-xl text-ink-soft">${pack ? t("pack.doneText", { n: picked.length, rest: pack.size - picked.length }) : t("doneText")}</p>
+        picker.outerHTML = `<div class="card bg-mint-soft p-8" data-booking-done><p class="font-display text-3xl font-bold">${t("doneTitle")}</p><p class="mt-2 max-w-xl text-ink-soft">${pack ? t("pack.doneText", { n: picked.length, rest: pack.size - picked.length }) : t(base === "native" ? "doneTextDominic" : "doneText")}</p>
           <div class="mt-6 flex flex-wrap gap-3"><a href="${B.links.mine}" class="btn btn-primary">${t("toMine")}</a>${base === "native" ? `<a href="${B.links.chat}?mit=dominic" class="btn btn-light" data-write-dominic>${t("ask.ctaDominic")}</a>` : ""}<a href="${B.links.book}" class="btn btn-light">${t("another")}</a></div></div>`;
         return;
       }
@@ -163,8 +163,8 @@
             <input id="ref-code" data-ref-input value="${esc(st.ref)}" ${freeTrial ? "disabled" : ""} placeholder="LAURA25" class="w-40 rounded-2xl border border-ink/10 bg-cream px-4 py-2 font-mono uppercase disabled:opacity-70">
             ${freeTrial ? "" : `<button type="button" data-ref-apply class="btn btn-light !py-2 text-sm">${t("referral.apply")}</button>`}</div>
             ${st.refRes ? `<p class="mt-1.5 text-sm ${st.refRes === "ok" ? "font-bold" : "text-coral"}" data-ref-result="${st.refRes}">${t("referral.result." + st.refRes)}</p>` : ""}</div>` : ""}
-          <label class="mt-5 grid gap-1.5 text-sm font-bold">${t("note")}<textarea data-note rows="3" maxlength="500" placeholder="${esc(t("notePlaceholder"))}" class="rounded-2xl border border-ink/10 bg-cream px-4 py-3 font-normal">${esc(st.note)}</textarea></label>
-          <p class="mt-4 text-sm text-ink-soft">${freeTrial ? t("referral.noPay") : !pack && base === "lesson" && cr > 0 ? t("credit", { n: cr }) : t("pay")}</p><button type="button" data-submit class="btn btn-primary mt-5">${pack ? t("pack.submit") : t("submit")}</button></section>` : ""}`;
+          <label class="mt-5 grid gap-1.5 text-sm font-bold">${t(dom ? "noteDominic" : "note")}<textarea data-note rows="3" maxlength="500" placeholder="${esc(t(dom ? "notePlaceholderDominic" : "notePlaceholder"))}" class="rounded-2xl border border-ink/10 bg-cream px-4 py-3 font-normal">${esc(st.note)}</textarea></label>
+          <p class="mt-4 text-sm text-ink-soft">${freeTrial ? t("referral.noPay") : !pack && base === "lesson" && cr > 0 ? t("credit", { n: cr }) : t(dom ? "payDominic" : "pay")}</p><button type="button" data-submit class="btn btn-primary mt-5">${pack ? t("pack.submit") : t("submit")}</button></section>` : ""}`;
       wireMonth(picker, st, draw);
       picker.querySelectorAll("[data-kind]").forEach((b) => (b.onclick = () => { st.kind = b.dataset.kind; st.day = null; st.month = null; st.picked = []; draw(); }));
       picker.querySelectorAll("[data-cal-day]").forEach((b) => (b.onclick = () => { st.day = b.dataset.calDay; draw(); }));

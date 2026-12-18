@@ -773,7 +773,11 @@
       "titleDominic": "Questions for Dominic?",
       "textDominic": "Write to Dominic, for example about the topic you want to talk about in your session.",
       "ctaDominic": "Write to Dominic"
-    }
+    },
+    "noteDominic": "Message for Dominic (optional)",
+    "notePlaceholderDominic": "For example: I want to talk about my job or practise for an interview.",
+    "payDominic": "Payment happens on the site. Until online payment is active, Dominic confirms your booking and emails you the payment details.",
+    "doneTextDominic": "You can now see the booking in your area. Once Dominic confirms it, you will also find the Google Meet link there."
   },
   "insights": {
     "tabs": {

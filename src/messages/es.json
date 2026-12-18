@@ -773,7 +773,11 @@
       "titleDominic": "¿Preguntas para Dominic?",
       "textDominic": "Escríbele a Dominic, por ejemplo sobre qué tema quieres hablar en tu sesión.",
       "ctaDominic": "Escribir a Dominic"
-    }
+    },
+    "noteDominic": "Mensaje para Dominic (opcional)",
+    "notePlaceholderDominic": "Por ejemplo: Quiero hablar sobre mi trabajo o practicar para una entrevista.",
+    "payDominic": "El pago se hace en la página. Mientras el pago en línea no esté activo, Dominic confirma tu cita y te envía los datos de pago por correo.",
+    "doneTextDominic": "Ya puedes ver la cita en tu área. Cuando Dominic la confirme, también verás allí el enlace de Google Meet."
   },
   "insights": {
     "tabs": {
