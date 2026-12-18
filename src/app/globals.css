@@ -201,7 +201,7 @@ h1.font-display, h2.font-display { font-weight: 600; }
 .flip-face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; border-radius: 1.6rem; }
 .flip-back { transform: rotateY(180deg); }
 .flip-word { position: absolute; inset: 0; opacity: 0; animation: flip-word 27s infinite; }
-.flip-card:hover .flip-inner, .flip-card:focus .flip-inner, .flip-card:hover .flip-word, .flip-card:focus .flip-word { animation-play-state: paused; }
+.flip-card:hover .flip-inner, .flip-card:focus-visible .flip-inner, .flip-card:hover .flip-word, .flip-card:focus-visible .flip-word { animation-play-state: paused; }
 @keyframes flip-word { 0%, 33.3% { opacity: 1; } 33.4%, 100% { opacity: 0; } }
 @keyframes flip-cycle {
   0%, 38% { transform: rotateY(0deg); }
