@@ -1151,5 +1151,18 @@
     "teaserText": "Finde es in wenigen Minuten heraus, kostenlos und ohne Anmeldung.",
     "teaserCta": "Zum Einstufungstest",
     "bookingNote": "Einstufungstest: {level}"
+  },
+  "reviews": {
+    "kicker": "Echte Bewertungen",
+    "title": "Das sagen ihre Schüler",
+    "subtitle": "Bewertungen von Monicas Schülern auf Preply, unverändert im spanischen Original.",
+    "topValue": "Top {n} %",
+    "topLabel": "der Deutschlehrer auf Preply",
+    "lessonsLabel": "gegebene Stunden",
+    "reviewsLabel": "Bewertungen von Schülern",
+    "stars": "{n} von 5 Sternen",
+    "anonymous": "Anonym",
+    "translated": "von Preply übersetzt",
+    "note": "Quelle: Monicas Profil auf Preply, Dezember 2026."
   }
 }

@@ -16,6 +16,7 @@ import { fmtPrice, priceFor, type Product } from "@/lib/pricing";
 import { loadPricing } from "@/lib/pricing-server";
 import { Discounted, fill, type Priced, type Tags } from "@/components/PriceTags";
 import { bookHref } from "@/config/site";
+import { Testimonials } from "@/components/Testimonials";
 
 type Item = { title: string; text: string };
 type Level = { code: string; name: string; text: string };
@@ -158,6 +159,9 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             </div>
           </div>
         </section>
+
+        {/* BEWERTUNGEN (echte Preply-Bewertungen) */}
+        <Testimonials />
 
         {/* NIVEAUS */}
         <section id="levels" className="scroll-mt-20 bg-paper dotted-bg">

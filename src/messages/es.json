@@ -1151,5 +1151,18 @@
     "teaserText": "Descúbrelo en pocos minutos, gratis y sin registro.",
     "teaserCta": "Hacer el test de nivel",
     "bookingNote": "Test de nivel: {level}"
+  },
+  "reviews": {
+    "kicker": "Reseñas reales",
+    "title": "Lo que dicen sus estudiantes",
+    "subtitle": "Reseñas de estudiantes de Monica en Preply, sin cambios.",
+    "topValue": "Top {n} %",
+    "topLabel": "de profesores de alemán en Preply",
+    "lessonsLabel": "clases impartidas",
+    "reviewsLabel": "reseñas de estudiantes",
+    "stars": "{n} de 5 estrellas",
+    "anonymous": "Anónimo",
+    "translated": "traducida por Preply",
+    "note": "Fuente: perfil de Monica en Preply, diciembre de 2026."
   }
 }
