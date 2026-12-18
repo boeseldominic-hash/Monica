@@ -50,9 +50,9 @@ export async function Testimonials() {
                 <p className="text-lg tracking-wider text-ink" aria-label={t("stars", { n: r.stars })}>{"★".repeat(r.stars)}</p>
                 <blockquote className="mt-3 text-lg leading-relaxed" lang="es">«{r.text}»</blockquote>
                 <figcaption className="mt-4 flex items-center gap-3">
-                  <span className="grid h-10 w-10 place-items-center rounded-full bg-paper font-display font-bold" aria-hidden>{r.name.charAt(0)}</span>
+                  <span className="grid h-10 w-10 place-items-center rounded-full bg-paper font-display font-bold" aria-hidden>{r.name ? r.name.charAt(0) : "★"}</span>
                   <span>
-                    <span className="block font-display font-semibold">{r.name}</span>
+                    <span className="block font-display font-semibold">{r.name || t("student")}</span>
                     <span className="block text-sm text-ink-soft">{date(r.date)}</span>
                   </span>
                 </figcaption>

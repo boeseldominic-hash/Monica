@@ -1,6 +1,6 @@
 /**
  * Echte Bewertungen von Monicas Schülern auf Preply, wörtlich übernommen
- * (Stand 18.12.2026, Screenshots von Dominic; alle 22 Bewertungen haben 5 Sterne, alle 15 mit Namen, anonyme weggelassen, Preply wird auf der Seite nicht genannt (Dominic 2026-12-18)). Nichts erfinden oder umschreiben; Akzente und Tippfehler korrigiert (Dominic 2026-12-18).
+ * (Stand 18.12.2026, Screenshots von Dominic; alle 22 Bewertungen haben 5 Sterne, alle 22; anonyme als "Estudiante" (keine erfundenen Namen), Preply wird auf der Seite nicht genannt (Dominic 2026-12-18)). Nichts erfinden oder umschreiben; Akzente und Tippfehler korrigiert (Dominic 2026-12-18).
  * translated = Preply zeigt eine Übersetzung ins Spanische an ("Mostrar original").
  * Neue Einträge einfach unten anfügen.
  */
@@ -24,4 +24,11 @@ export const TESTIMONIALS: Testimonial[] = [
   { name: "Carmen", date: "2025-11-10", stars: 5, text: "¡Muy paciente y amable!", translated: true },
   { name: "Mateo", date: "2023-04-11", stars: 5, text: "Clase dinámica y súper divertida :))" },
   { name: "Andrea", date: "2025-02-11", stars: 5, text: "Súper bien." },
+  { name: "", date: "2024-02-01", stars: 5, text: "¡Excelente profesora! Explica todo muy claro, muy amable, me siento muy cómoda y sin miedo a equivocarme, está siempre al pendiente de todas las dudas :)" },
+  { name: "", date: "2024-03-20", stars: 5, text: "Muy amable, simpática y divertida, no sentirás que el tiempo pasa y aprenderás divirtiéndote. 100 % recomendable :)" },
+  { name: "", date: "2024-01-07", stars: 5, text: "Tranquilo, muy paciente y muy amable con mi abuelo.", translated: true },
+  { name: "", date: "2023-08-21", stars: 5, text: "¡Está padre la clase!", translated: true },
+  { name: "", date: "2023-07-19", stars: 5, text: "Realmente buen maestro." },
+  { name: "", date: "2023-03-15", stars: 5, text: "Perfecta y divertida." },
+  { name: "", date: "2023-03-10", stars: 5, text: "¡Excelente!", translated: true },
 ];
