@@ -1,4 +1,4 @@
--- Alle Migrationen 0001 bis 0011 in einer Datei, für den Supabase SQL-Editor (einmal ausführen auf leerer Datenbank).
+-- Alle Migrationen 0001 bis 0012 in einer Datei, für den Supabase SQL-Editor (einmal ausführen auf leerer Datenbank).
 -- Erzeugt aus supabase/migrations/*.sql. Neue Migrationen danach einzeln ausführen.
 
 -- ════════ 0001_profiles_and_roles.sql ════════
@@ -916,3 +916,23 @@ $$;
 
 revoke all on function public.answer_proposal(uuid, boolean) from public, anon;
 grant execute on function public.answer_proposal(uuid, boolean) to authenticated;
+
+-- ════════ 0012_grants.sql ════════
+-- Neue Supabase-Projekte geben den API-Rollen keine Tabellenrechte mehr automatisch.
+-- Ohne diese Rechte scheitert jede Abfrage mit "permission denied" (42501), z. B. das Laden
+-- des eigenen Profils, und Admins sehen deshalb nicht ihr Panel.
+-- Wer welche Zeile sehen oder ändern darf, regelt weiterhin RLS (auf allen Tabellen aktiv).
+
+grant usage on schema public to anon, authenticated, service_role;
+
+grant select, insert, update, delete on all tables in schema public to anon, authenticated;
+grant all on all tables in schema public to service_role;
+grant usage, select on all sequences in schema public to anon, authenticated, service_role;
+
+-- Auch für Tabellen, die spätere Migrationen anlegen.
+alter default privileges in schema public
+  grant select, insert, update, delete on tables to anon, authenticated;
+alter default privileges in schema public
+  grant all on tables to service_role;
+alter default privileges in schema public
+  grant usage, select on sequences to anon, authenticated, service_role;
