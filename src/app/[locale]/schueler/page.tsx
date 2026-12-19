@@ -42,7 +42,7 @@ export default async function StudentPage({ params, searchParams }: { params: Pr
     Object.assign(refStats, { invited: 2, rewarded: 1 });
   }
   return (
-    <AreaShell title={tb("mine.title")} subtitle={viewer ? t("hello", { name: viewer.fullName ?? viewer.email ?? "" }) : undefined} access={access} allowPreview>
+    <AreaShell title={tb("mine.title")} subtitle={viewer ? t("hello", { name: viewer.fullName ?? viewer.email ?? "" }) : undefined} access={access} allowPreview learnNav>
       <div className="grid gap-10">
         <MyBookings locale={locale} preview={access === "preview"} initial={data.bookings} credits={data.credits} canPay={isStripeConfigured || access === "preview"} paid={bezahlt === "1"} />
         {(viewer || access === "preview") && <ReferralCard locale={locale} preview={access === "preview"} code={refCode} stats={refStats} />}
