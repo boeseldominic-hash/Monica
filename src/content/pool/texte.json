@@ -1855,6 +1855,21 @@
   "title": "Ein Arztbrief",
   "text": "Sehr geehrte Frau Kollegin, wir berichten über Herrn Marco Ruiz, 45 Jahre, der vom 3. bis 7. März stationär bei uns behandelt wurde. Die Aufnahme erfolgte wegen Fieber, Husten und Atemnot. Im Röntgenbild zeigte sich eine Lungenentzündung im rechten Unterlappen. Wir behandelten den Patienten mit einem Antibiotikum über die Vene. Darunter besserte sich sein Zustand rasch, das Fieber sank nach zwei Tagen. Bei Entlassung war Herr Ruiz fieberfrei und in gutem Allgemeinzustand. Wir empfehlen, die Behandlung mit Tabletten für weitere fünf Tage fortzusetzen und in zwei Wochen ein Kontroll-Röntgenbild anzufertigen. Für Rückfragen stehen wir gern zur Verfügung."
  },
+ "t-med-4ca4b50403": {
+  "level": "MED",
+  "title": "Die Übergabe am Morgen",
+  "text": "Um sechs Uhr beginnt auf der Station 4B die Übergabe. Pfleger Jonas berichtet der Frühschicht über die Nacht. Herr Brandt in Zimmer 12 hatte starke Schmerzen nach seiner Knieoperation und bekam um drei Uhr ein zusätzliches Schmerzmittel. Danach konnte er schlafen. Frau Yilmaz in Zimmer 14 hatte nachts Fieber von 38,9 Grad. Der diensthabende Arzt hat Blut abgenommen und eine Infusion angeordnet. Die Laborwerte sollen bis zur Visite vorliegen. Bei Herrn Kraus in Zimmer 15 ist der Blutzucker morgens zu niedrig gewesen, deshalb soll die Insulindosis heute überprüft werden. Zum Schluss erinnert Jonas daran, dass Frau Meier heute entlassen wird und der Arztbrief noch fehlt."
+ },
+ "t-med-9656485a17": {
+  "level": "MED",
+  "title": "Aufklärung vor der Operation",
+  "text": "Frau Dr. Schulz spricht mit Herrn Petrović über seine Operation an der Gallenblase. Sie erklärt, dass der Eingriff minimalinvasiv durchgeführt wird, also mit kleinen Schnitten und einer Kamera. Die Operation dauert ungefähr eine Stunde und findet unter Vollnarkose statt. Am Abend vorher darf er ab 22 Uhr nichts mehr essen. Wasser darf er bis zwei Stunden vor der Operation trinken. Mögliche Risiken sind Blutungen, Infektionen und sehr selten Verletzungen benachbarter Organe. Normalerweise kann der Patient nach zwei bis drei Tagen nach Hause gehen. Sport soll er etwa vier Wochen lang vermeiden. Am Ende bittet die Ärztin ihn, die Einwilligungserklärung zu lesen und zu unterschreiben, wenn er keine Fragen mehr hat."
+ },
+ "t-med-852cfea935": {
+  "level": "MED",
+  "title": "Ein Anruf in der Hausarztpraxis",
+  "text": "Montagmorgen in der Praxis Dr. Becker: Die Medizinische Fachangestellte Frau Roth nimmt einen Anruf an. Herr Albers erzählt, dass er seit drei Tagen Husten und leichtes Fieber hat. Seit heute Nacht hat er außerdem Schmerzen beim Atmen. Frau Roth fragt, ob er Vorerkrankungen hat. Herr Albers hat Asthma und raucht. Weil Schmerzen beim Atmen ein Warnzeichen sein können, gibt sie ihm noch am selben Vormittag einen Termin um elf Uhr. Sie bittet ihn, seine Versichertenkarte und die Liste seiner Medikamente mitzubringen. Falls er plötzlich starke Atemnot bekommt, soll er nicht warten, sondern sofort den Notruf 112 wählen."
+ },
  "h-med-f5db281595": {
   "level": "MED",
   "title": "Übergabe im Stationszimmer",
@@ -1880,6 +1895,21 @@
   "level": "TECH",
   "title": "Die Anerkennung als Ingenieur",
   "text": "Ingenieurinnen und Ingenieure aus Lateinamerika werden in Deutschland gesucht, besonders in den Bereichen Elektrotechnik, Maschinenbau und Bauingenieurwesen. Für viele Stellen braucht man keine formale Anerkennung des Abschlusses, weil der Beruf in Deutschland nicht reglementiert ist. Wer aber die Berufsbezeichnung Ingenieur führen möchte, braucht in den meisten Bundesländern eine Bestätigung der Ingenieurkammer. Für ein Visum aus einem Land außerhalb der EU muss der Abschluss außerdem mit einem deutschen Abschluss vergleichbar sein. Arbeitgeber legen großen Wert auf Deutschkenntnisse, weil Normen, Besprechungen und Dokumentationen oft nur auf Deutsch sind. Viele erwarten mindestens B2, im Kontakt mit Kunden oft C1."
+ },
+ "t-tech-8c240e1468": {
+  "level": "TECH",
+  "title": "Störung an Linie 3",
+  "text": "Am Dienstag um 14 Uhr meldet die Steuerung von Linie 3 den Fehlercode E42. Die Anlage stoppt automatisch. Instandhalter Marco prüft zuerst die Sicherheitseinrichtungen, weil der Code oft bei einer offenen Schutztür erscheint. Alle Türen sind jedoch geschlossen. Dann misst er die Spannung am Sensor der Transporteinheit und stellt fest, dass sie zu niedrig ist. Die Ursache ist ein beschädigtes Kabel, das an einer scharfen Kante gescheuert hat. Marco tauscht das Kabel aus und verlegt es neu, damit es nicht wieder beschädigt wird. Nach einem Testlauf läuft die Linie um 15.30 Uhr wieder. Im Wartungsprotokoll notiert er, dass alle ähnlichen Kabel bei der nächsten Wartung kontrolliert werden sollen."
+ },
+ "t-tech-4fc5cee835": {
+  "level": "TECH",
+  "title": "Ein neues Lager für die Pumpe",
+  "text": "Ein Kunde reklamiert, dass eine Pumpe nach nur sechs Monaten laute Geräusche macht. Das Entwicklungsteam untersucht das zurückgeschickte Gerät. Das Kugellager an der Antriebswelle ist stark verschlissen. Die Analyse zeigt, dass die Pumpe beim Kunden fast ohne Pause läuft, während sie für einen Betrieb von acht Stunden pro Tag ausgelegt wurde. Außerdem ist die Umgebung sehr staubig. Ingenieurin Frau Hahn schlägt vor, ein abgedichtetes Lager mit höherer Belastbarkeit einzusetzen. Die Kosten pro Pumpe steigen dadurch um etwa zwölf Euro. Bevor die Änderung in die Serie geht, wird ein Prototyp 1000 Stunden auf dem Prüfstand getestet. Der Kunde bekommt bis dahin eine Ersatzpumpe."
+ },
+ "t-tech-677e56dd34": {
+  "level": "TECH",
+  "title": "Baubesprechung am Donnerstag",
+  "text": "In der wöchentlichen Baubesprechung berichtet Bauleiterin Frau König über den Stand. Die Bodenplatte ist fertig, aber die Lieferung der Stahlträger verzögert sich um eine Woche, weil der Lieferant Probleme mit einer Maschine hat. Dadurch können die Montagearbeiten im ersten Stock erst später beginnen. Der Statiker Herr Weber hat in der Zeichnung für die Decke einen Fehler gefunden: Die Bewehrung war zu schwach berechnet. Eine korrigierte Version kommt bis Montag. Frau König schlägt vor, in der Wartezeit die Leitungen im Erdgeschoss zu verlegen, damit kein Zeitverlust entsteht. Alle sind einverstanden. Das Protokoll der Besprechung wird bis Freitag an alle Beteiligten verschickt."
  },
  "h-tech-657f25c797": {
   "level": "TECH",
@@ -1907,6 +1937,21 @@
   "title": "Vor dem Amtsgericht",
   "text": "Im Saal 12 des Amtsgerichts wird ein Verkehrsunfall verhandelt. Die Klägerin, Frau Busch, verlangt 4.000 Euro Schadensersatz für ihr beschädigtes Auto. Sie sagt, der Beklagte sei bei Rot über die Ampel gefahren. Der Beklagte behauptet dagegen, die Ampel sei noch gelb gewesen. Ein Zeuge, der an der Haltestelle stand, sagt aus, dass er das Rotlicht deutlich gesehen habe. Die Richterin fragt nach weiteren Beweisen und lässt das Video einer Verkehrskamera abspielen. Danach schlägt sie beiden Parteien einen Vergleich vor: Der Beklagte zahlt 3.200 Euro, und beide teilen sich die Gerichtskosten. Die Parteien haben zwei Wochen Zeit, den Vorschlag anzunehmen."
  },
+ "t-jur-98c0b23e61": {
+  "level": "JUR",
+  "title": "Die Kündigung in der Probezeit",
+  "text": "Ana arbeitet seit vier Monaten als Grafikerin in einer Agentur in Köln. Am Freitag bekommt sie überraschend eine schriftliche Kündigung. Sie ist noch in der Probezeit, die sechs Monate dauert. Ihr Arbeitsvertrag sieht für diese Zeit eine Kündigungsfrist von zwei Wochen vor. Einen Grund muss der Arbeitgeber in der Probezeit nicht nennen, und das Kündigungsschutzgesetz gilt noch nicht. Ana fragt sich, ob sie noch ihren Resturlaub nehmen kann. Ihre Anwältin erklärt ihr, dass sie Anspruch auf anteiligen Urlaub hat. Kann sie ihn bis zum Ende der Frist nicht nehmen, muss er ausbezahlt werden. Außerdem hat sie Anspruch auf ein Arbeitszeugnis."
+ },
+ "t-jur-f223cae551": {
+  "level": "JUR",
+  "title": "Schimmel in der Mietwohnung",
+  "text": "Familie Herrera wohnt seit zwei Jahren in einer Mietwohnung in Leipzig. Im Winter entdeckt sie Schimmel im Schlafzimmer an der Außenwand. Sie informiert den Vermieter sofort schriftlich und schickt Fotos. Der Vermieter meint, die Familie lüfte zu wenig. Ein Gutachter stellt jedoch fest, dass die Ursache eine undichte Stelle im Mauerwerk ist. Damit liegt ein Mangel der Wohnung vor, für den der Vermieter verantwortlich ist. Bis zur Reparatur darf die Familie die Miete angemessen mindern, in diesem Fall um 15 Prozent. Wichtig ist, dass sie den Mangel gemeldet hat: Wer einen Mangel nicht anzeigt, kann sein Recht auf Minderung verlieren."
+ },
+ "t-jur-0ce77d88a6": {
+  "level": "JUR",
+  "title": "Online gekauft und widerrufen",
+  "text": "Herr Gómez bestellt im Internet einen Fernseher für 600 Euro. Nach dem Auspacken stellt er fest, dass das Gerät für sein Wohnzimmer zu groß ist. Da er Verbraucher ist und den Kauf online abgeschlossen hat, steht ihm ein Widerrufsrecht von 14 Tagen zu. Die Frist beginnt mit dem Tag, an dem er die Ware erhalten hat. Einen Grund muss er nicht angeben, er muss den Widerruf aber eindeutig erklären, zum Beispiel per E-Mail. Das bloße Zurückschicken ohne Erklärung genügt nicht. Der Händler muss den Kaufpreis innerhalb von 14 Tagen erstatten. Die Kosten für die Rücksendung trägt Herr Gómez nur, wenn der Händler ihn vorher darüber informiert hat."
+ },
  "h-jur-ebde423285": {
   "level": "JUR",
   "title": "Erstberatung in der Kanzlei",
@@ -1922,6 +1967,16 @@
   "level": "G-A1",
   "title": "Im Kaufhaus",
   "text": "Willkommen im Kaufhaus Sonne! Im Erdgeschoss finden Sie Taschen und Schuhe. Im ersten Stock gibt es Kleidung für Damen und Herren. Kinderkleidung und Spielzeug finden Sie im zweiten Stock. Unser Café ist im dritten Stock. Heute ist alles für Kinder 20 Prozent billiger. Wir haben von Montag bis Samstag von 9 bis 20 Uhr geöffnet."
+ },
+ "t-g-a1-ab86c564bc": {
+  "level": "G-A1",
+  "title": "Eine Nachricht von Lena",
+  "text": "Hallo Tom, ich bin jetzt in Hamburg. Das Hotel ist schön und direkt am Bahnhof. Morgen habe ich um zehn Uhr einen Termin bei einer Firma. Am Nachmittag möchte ich ins Museum gehen. Kommst du mit? Am Samstag fahre ich mit dem Zug zurück. Viele Grüße, Lena"
+ },
+ "t-g-a1-fea630f957": {
+  "level": "G-A1",
+  "title": "Im Supermarkt",
+  "text": "Achtung, liebe Kundinnen und Kunden! Heute im Angebot: ein Kilo Äpfel für nur 1,99 Euro und frisches Brot für 1,50 Euro. Die Kasse drei ist jetzt geöffnet. Bitte beachten Sie: Am Sonntag ist unser Supermarkt geschlossen. Von Montag bis Samstag sind wir von 7 bis 21 Uhr für Sie da."
  },
  "h-g-a1-96a8690bd1": {
   "level": "G-A1",
@@ -1945,6 +2000,16 @@
   "title": "E-Mail von Jonas",
   "text": "Liebe Carmen, wie geht es dir? Ich bin jetzt seit drei Wochen in Hamburg und habe endlich eine Wohnung gefunden. Sie ist klein, aber hell, und ich kann mit dem Fahrrad zur Arbeit fahren. Die Arbeit gefällt mir gut, meine Kollegen sind sehr nett. Nur das Wetter ist oft schlecht, es regnet fast jeden Tag. Im Mai habe ich eine Woche Urlaub. Hast du Lust, mich zu besuchen? Dann zeige ich dir den Hafen und wir können eine Schifffahrt machen. Schreib mir bald! Viele Grüße, Jonas"
  },
+ "t-g-a2-afb374c2c2": {
+  "level": "G-A2",
+  "title": "Neu im Sprachkurs",
+  "text": "Liebe Kursteilnehmerinnen und Kursteilnehmer, ab nächster Woche findet unser Deutschkurs nicht mehr in Raum 12, sondern in Raum 25 im zweiten Stock statt. Der Kurs beginnt wie immer um 18 Uhr, endet aber eine Viertelstunde später, um 20.15 Uhr. Am 12. Mai fällt der Unterricht aus, weil die Lehrerin auf einer Fortbildung ist. Die Prüfung ist am 30. Juni. Bitte melden Sie sich bis zum 1. Juni im Büro an. Die Gebühr für die Prüfung beträgt 150 Euro."
+ },
+ "t-g-a2-0b7b5a8833": {
+  "level": "G-A2",
+  "title": "Eine Wohnung gesucht",
+  "text": "Hallo, ich heiße Carlos und suche ab September eine Zweizimmerwohnung in Freiburg. Ich arbeite als Ingenieur und habe ein festes Gehalt. Die Wohnung sollte nicht mehr als 800 Euro warm kosten und in der Nähe einer Straßenbahnhaltestelle liegen, weil ich kein Auto habe. Ein Balkon wäre schön, ist aber nicht so wichtig. Ich rauche nicht und habe keine Haustiere. Wenn Sie eine passende Wohnung haben, rufen Sie mich bitte abends an."
+ },
  "h-g-a2-7b497e1236": {
   "level": "G-A2",
   "title": "Im Reisebüro",
@@ -1966,6 +2031,16 @@
   "level": "G-B1",
   "title": "Leserbriefe: Handyverbot an Schulen?",
   "text": "Mehrere Schulen in unserer Stadt wollen Handys in der Pause verbieten. Wir haben unsere Leserinnen und Leser nach ihrer Meinung gefragt. Petra K., Mutter von zwei Kindern, findet das richtig: „Die Kinder sollen in der Pause miteinander reden und sich bewegen, nicht auf den Bildschirm schauen.“ Der Schüler Ben, 15, ist dagegen: „Wir lernen doch auch, verantwortungsvoll mit dem Handy umzugehen. Ein Verbot hilft da nicht.“ Lehrer Herr Aydın sieht beide Seiten. Er schlägt vor, dass jede Klasse eigene Regeln entwickelt, damit die Schülerinnen und Schüler mitentscheiden können."
+ },
+ "t-g-b1-9d90466c33": {
+  "level": "G-B1",
+  "title": "Ehrenamt im Sportverein",
+  "text": "Seit drei Jahren trainiert Miriam jeden Mittwoch ehrenamtlich die Fußballmannschaft der Neun- bis Zwölfjährigen in ihrem Dorf. Geld bekommt sie dafür nicht, nur eine kleine Aufwandsentschädigung für die Fahrtkosten. Trotzdem möchte sie die Arbeit nicht missen. Sie sagt, dass sie durch die Kinder gelernt hat, geduldiger zu sein und vor einer Gruppe zu sprechen. Das hilft ihr auch in ihrem Beruf als Krankenpflegerin. Schwierig findet sie nur, dass der Verein kaum neue Helfer findet. Viele Eltern haben wenig Zeit, weil beide arbeiten. Miriam wünscht sich, dass Arbeitgeber ehrenamtliches Engagement stärker unterstützen, zum Beispiel mit flexiblen Arbeitszeiten."
+ },
+ "t-g-b1-176c01a7a2": {
+  "level": "G-B1",
+  "title": "Beschwerde über eine Reise",
+  "text": "Sehr geehrte Damen und Herren, vom 3. bis 10. August war ich mit meiner Familie in Ihrem Hotel am Gardasee. Leider war ich mit dem Aufenthalt sehr unzufrieden. Im Katalog stand, dass alle Zimmer Seeblick haben, doch unser Zimmer lag zur Straße und war nachts sehr laut. Außerdem war der Pool die ganze Woche wegen Reparaturen geschlossen, ohne dass man uns vorher informiert hatte. Das Personal an der Rezeption war zwar freundlich, konnte uns aber kein anderes Zimmer anbieten. Ich bitte Sie daher, mir einen Teil des Reisepreises zu erstatten. Ich erwarte Ihre Antwort bis Ende des Monats. Mit freundlichen Grüßen, Daniela Ruiz"
  },
  "h-g-b1-73cd86adb6": {
   "level": "G-B1",
@@ -1989,6 +2064,16 @@
   "title": "Mehrsprachig aufwachsen",
   "text": "Immer mehr Kinder in Deutschland wachsen mit zwei oder mehr Sprachen auf. Lange Zeit glaubte man, dass Mehrsprachigkeit Kinder überfordere und sie in keiner Sprache richtig sicher würden. Diese Annahme gilt heute als widerlegt. Sprachwissenschaftler betonen, dass Kinder problemlos mehrere Sprachen gleichzeitig lernen können, wenn sie ausreichend Kontakt mit jeder Sprache haben. Dass sie anfangs Wörter mischen, ist völlig normal und kein Zeichen von Verwirrung. Wichtig sei vor allem, dass Eltern in der Sprache mit ihren Kindern sprechen, die sie selbst am besten beherrschen. Gleichzeitig sollten Kita und Schule die Familiensprachen wertschätzen, statt sie als Problem zu betrachten."
  },
+ "t-g-b2-2e779e4ab9": {
+  "level": "G-B2",
+  "title": "Vier-Tage-Woche: Modell der Zukunft?",
+  "text": "Immer mehr Unternehmen in Deutschland testen die Vier-Tage-Woche bei vollem Lohn. Befürworter argumentieren, dass ausgeruhte Mitarbeiter produktiver seien und seltener krank würden. Ein Pilotprojekt mit rund 40 Firmen ergab, dass die meisten Betriebe ihre Leistung halten konnten, während die Zufriedenheit der Beschäftigten deutlich stieg. Kritiker geben jedoch zu bedenken, dass das Modell nicht für alle Branchen geeignet sei. In der Pflege oder im Einzelhandel lasse sich die Arbeit kaum verdichten, ohne dass zusätzliches Personal eingestellt werde, und genau dieses fehle angesichts des Fachkräftemangels. Zudem bestehe die Gefahr, dass der Druck an den verbleibenden Tagen zunehme. Experten empfehlen deshalb, flexible Lösungen zu entwickeln, die zu den jeweiligen Betrieben passen."
+ },
+ "t-g-b2-f3bfc03ae2": {
+  "level": "G-B2",
+  "title": "Stadt ohne Autos?",
+  "text": "Die Stadt Gent in Belgien hat vor einigen Jahren den Autoverkehr in der Innenstadt drastisch eingeschränkt. Das Zentrum wurde in Sektoren aufgeteilt, zwischen denen man mit dem Auto nicht mehr direkt fahren kann, sondern über einen Ring ausweichen muss. Anfangs gab es heftige Proteste, vor allem von Geschäftsleuten, die Umsatzeinbußen befürchteten. Inzwischen fällt die Bilanz überwiegend positiv aus: Der Radverkehr hat stark zugenommen, die Luftqualität hat sich verbessert und die Zahl der Unfälle ist gesunken. Viele Händler berichten sogar von mehr Kundschaft, da die Straßen zum Bummeln einladen. Andere Städte prüfen nun, ob sich das Modell übertragen lässt, wobei Fachleute betonen, dass ein gut ausgebauter Nahverkehr unabdingbar sei."
+ },
  "h-g-b2-0f9751d358": {
   "level": "G-B2",
   "title": "Radiointerview: Arbeiten im Coworking-Space",
@@ -2011,6 +2096,16 @@
   "title": "Einsamkeit als gesellschaftliches Problem",
   "text": "Einsamkeit wurde lange als private Angelegenheit betrachtet. Mittlerweile sehen Fachleute darin jedoch ein ernstzunehmendes Gesundheitsrisiko: Chronische Einsamkeit erhöht Untersuchungen zufolge das Risiko für Herz-Kreislauf-Erkrankungen und Depressionen erheblich. Betroffen sind keineswegs nur ältere Menschen. Auch junge Erwachsene, etwa Studierende, die für ihr Studium in eine fremde Stadt ziehen, berichten auffallend häufig von Einsamkeitsgefühlen. Einige Länder haben darauf reagiert und eigene Strategien gegen Einsamkeit verabschiedet. Diese setzen unter anderem auf Begegnungsorte im Stadtviertel und auf die Schulung von Hausärzten, die Betroffene erkennen und an passende Angebote vermitteln sollen. Ob solche Maßnahmen langfristig wirken, ist allerdings noch kaum erforscht."
  },
+ "t-g-c1-1e6e64dfd9": {
+  "level": "G-C1",
+  "title": "Die Macht der Algorithmen",
+  "text": "Ob Nachrichten, Musik oder Partnersuche: Algorithmen entscheiden zunehmend darüber, welche Inhalte wir zu sehen bekommen. Ihr erklärtes Ziel ist es, Nutzern genau das zu zeigen, was sie interessiert. Kritiker bemängeln jedoch, dass auf diese Weise sogenannte Filterblasen entstünden, in denen man fast nur noch Meinungen begegne, die die eigene bestätigen. Neuere Studien relativieren diesen Befund allerdings: Die meisten Menschen informieren sich über mehrere Kanäle und kommen durchaus mit abweichenden Positionen in Berührung. Problematischer sei vielmehr, dass Plattformen Inhalte bevorzugen, die starke Emotionen auslösen, da diese länger Aufmerksamkeit binden. Dadurch gewinnen polarisierende Beiträge an Reichweite. Fachleute fordern deshalb mehr Transparenz darüber, nach welchen Kriterien Inhalte gewichtet werden."
+ },
+ "t-g-c1-ae9217f123": {
+  "level": "G-C1",
+  "title": "Fachkräfte aus dem Ausland",
+  "text": "Deutschland ist in den kommenden Jahrzehnten in erheblichem Maße auf Zuwanderung angewiesen, um den Fachkräftebedarf zu decken. Das neue Einwanderungsrecht soll es erleichtern, qualifizierte Arbeitskräfte aus Nicht-EU-Staaten zu gewinnen. Dennoch bleiben Hürden bestehen. Die Anerkennung ausländischer Berufsabschlüsse dauert oft monatelang und ist von Bundesland zu Bundesland unterschiedlich geregelt. Hinzu kommen Sprachanforderungen, die gerade in Gesundheitsberufen hoch sind. Viele Zugewanderte berichten zudem, dass sie sich trotz guter Qualifikation bei der Wohnungssuche oder im Alltag benachteiligt fühlen. Arbeitsmarktexperten betonen daher, dass es nicht genüge, Fachkräfte anzuwerben; man müsse sie auch langfristig halten. Dazu gehörten eine echte Willkommenskultur, schnellere Verfahren und Angebote für die Familien."
+ },
  "h-g-c1-b7dc171478": {
   "level": "G-C1",
   "title": "Podcast: Warum wir prokrastinieren",
@@ -2027,6 +2122,16 @@
   "level": "G-C2",
   "title": "Die Vermessung des Glücks",
   "text": "Seit einigen Jahren versuchen Staaten, den Wohlstand ihrer Bevölkerung nicht mehr allein am Bruttoinlandsprodukt zu messen. Stattdessen sollen Indikatoren wie Lebenszufriedenheit, Gesundheit oder soziale Beziehungen ein umfassenderes Bild zeichnen. Was auf den ersten Blick einleuchtend klingt, wirft bei näherer Betrachtung grundlegende Fragen auf. Zufriedenheit ist ein subjektives Konstrukt, das von kulturellen Gepflogenheiten maßgeblich geprägt wird: In manchen Gesellschaften gilt es als unschicklich, sich als rundum glücklich zu bezeichnen, in anderen beinahe als Pflicht. Internationale Ranglisten, in denen regelmäßig nordeuropäische Länder obenauf liegen, sind daher mit Vorsicht zu genießen. Hinzu kommt die Gefahr, dass Regierungen sich die Deutungshoheit über das gute Leben anmaßen. Befürworter halten dem entgegen, dass auch das Bruttoinlandsprodukt keineswegs neutral sei, sondern lediglich eine bestimmte, ökonomisch verengte Vorstellung von Fortschritt abbilde. Ein Paradigmenwechsel sei daher überfällig, auch wenn die Methoden noch verfeinert werden müssten."
+ },
+ "t-g-c2-6e5d480572": {
+  "level": "G-C2",
+  "title": "Vom Wert des Müßiggangs",
+  "text": "In einer Gesellschaft, die Produktivität zur obersten Tugend erhoben hat, gilt Nichtstun gemeinhin als verdächtig. Wer nicht ständig beschäftigt wirkt, setzt sich dem Vorwurf der Faulheit aus. Dabei verweisen Philosophen seit der Antike darauf, dass gerade die zweckfreie Muße die Voraussetzung für Reflexion und Kreativität sei. Auch die Hirnforschung untermauert diese These mittlerweile: In Phasen scheinbarer Untätigkeit ist das sogenannte Ruhezustandsnetzwerk aktiv, das Erinnerungen ordnet und neue Verknüpfungen herstellt. Dass ausgerechnet die Ratgeberindustrie den Müßiggang nun als Mittel zur Leistungssteigerung vermarktet, entbehrt nicht einer gewissen Ironie. Denn sobald die Muße einem Zweck unterworfen wird, büßt sie genau das ein, was sie ausmacht: ihre Freiheit von jeglichem Nutzenkalkül."
+ },
+ "t-g-c2-fdf6ae3cb9": {
+  "level": "G-C2",
+  "title": "Sprache im Wandel",
+  "text": "Kaum ein Thema erhitzt die Gemüter so zuverlässig wie die Frage, ob die deutsche Sprache verfalle. Anglizismen, verkürzte Chatnachrichten und eine vermeintlich nachlassende Rechtschreibkompetenz werden als Belege für einen unaufhaltsamen Niedergang angeführt. Sprachwissenschaftler halten diese Diagnose mitnichten für neu: Schon im 17. Jahrhundert beklagten Sprachgesellschaften die Überfremdung durch das Französische, und doch hat das Deutsche diese Phase nicht nur überstanden, sondern sich bereichert. Sprache, so das Argument, sei kein statisches Gebilde, sondern passe sich unweigerlich den kommunikativen Bedürfnissen ihrer Sprecher an. Das bedeute freilich nicht, dass jede Veränderung zu begrüßen sei. Wohl aber lohne es sich, zwischen tatsächlichem Verlust an Ausdrucksvermögen und bloßer stilistischer Verschiebung zu unterscheiden."
  },
  "h-g-c2-09d1084923": {
   "level": "G-C2",

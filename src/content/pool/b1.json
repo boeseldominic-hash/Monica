@@ -16,9 +16,9 @@
    "en": "As a child I lived in Puebla."
   },
   "options": [
+   "gewohnt",
    "wohnte",
-   "wohnt",
-   "gewohnt"
+   "wohnt"
   ]
  },
  {
@@ -60,9 +60,9 @@
    "en": "The man walked slowly to the door."
   },
   "options": [
-   "ging",
    "gang",
-   "gehte"
+   "gehte",
+   "ging"
   ]
  },
  {
@@ -83,8 +83,8 @@
   },
   "options": [
    "schrieb",
-   "schreibte",
-   "schrob"
+   "schrob",
+   "schreibte"
   ]
  },
  {
@@ -104,9 +104,9 @@
    "en": "Suddenly the phone rang."
   },
   "options": [
-   "klingelte",
+   "klingelt",
    "klang",
-   "klingelt"
+   "klingelte"
   ]
  },
  {
@@ -126,8 +126,8 @@
    "en": "We lay on the beach all day."
   },
   "options": [
-   "lagen",
    "liegten",
+   "lagen",
    "lägen"
   ]
  },
@@ -148,8 +148,8 @@
    "en": "He didn't tell me what had happened."
   },
   "options": [
-   "sagte",
    "sag",
+   "sagte",
    "sagt"
   ]
  },
@@ -170,8 +170,8 @@
    "en": "The children were playing in the garden."
   },
   "options": [
-   "spielten",
    "spielen",
+   "spielten",
    "spielt"
   ]
  },
@@ -192,9 +192,9 @@
    "en": "We arrived in Berlin at seven."
   },
   "options": [
+   "kämen",
    "kamen",
-   "kommten",
-   "kämen"
+   "kommten"
   ]
  },
  {
@@ -308,9 +308,9 @@
    "en": "When I arrived, the train had already left."
   },
   "options": [
-   "war",
+   "ist",
    "hatte",
-   "ist"
+   "war"
   ]
  },
  {
@@ -330,9 +330,9 @@
    "en": "After we had eaten, we went for a walk."
   },
   "options": [
+   "haben",
    "hatten",
-   "waren",
-   "haben"
+   "waren"
   ]
  },
  {
@@ -352,9 +352,9 @@
    "en": "She was tired because she had slept badly."
   },
   "options": [
-   "geschlafen",
+   "schlafen",
    "schlief",
-   "schlafen"
+   "geschlafen"
   ]
  },
  {
@@ -441,9 +441,9 @@
    "en": "Could you help me, please?"
   },
   "options": [
-   "Könnten",
+   "Kannten",
    "Konnten",
-   "Kannten"
+   "Könnten"
   ]
  },
  {
@@ -464,8 +464,8 @@
   },
   "options": [
    "hätte",
-   "habe",
-   "hatte"
+   "hatte",
+   "habe"
   ]
  },
  {
@@ -485,9 +485,9 @@
    "en": "You should sleep more. You look tired."
   },
   "options": [
-   "solltest",
+   "solltet",
    "sollst",
-   "solltet"
+   "solltest"
   ]
  },
  {
@@ -507,8 +507,8 @@
    "en": "If I were you, I'd take the job."
   },
   "options": [
-   "würde",
    "wurde",
+   "würde",
    "werde"
   ]
  },
@@ -530,8 +530,8 @@
   },
   "options": [
    "könnte",
-   "kann",
-   "konnte"
+   "konnte",
+   "kann"
   ]
  },
  {
@@ -551,9 +551,9 @@
    "en": "If it weren't so cold, we would go swimming."
   },
   "options": [
-   "wäre",
    "ist",
-   "war"
+   "war",
+   "wäre"
   ]
  },
  {
@@ -642,8 +642,8 @@
    "en": "That's the man who lives next door."
   },
   "options": [
-   "der",
    "den",
+   "der",
    "dem"
   ]
  },
@@ -665,8 +665,8 @@
   },
   "options": [
    "die",
-   "der",
-   "den"
+   "den",
+   "der"
   ]
  },
  {
@@ -687,8 +687,8 @@
   },
   "options": [
    "das",
-   "dass",
-   "dem"
+   "dem",
+   "dass"
   ]
  },
  {
@@ -708,8 +708,8 @@
    "en": "The friend I lent the money to has gone."
   },
   "options": [
-   "dem",
    "den",
+   "dem",
    "der"
   ]
  },
@@ -752,9 +752,9 @@
    "en": "The people who work here are nice."
   },
   "options": [
+   "der",
    "die",
-   "denen",
-   "der"
+   "denen"
   ]
  },
  {
@@ -775,8 +775,8 @@
   },
   "options": [
    "denen",
-   "den",
-   "die"
+   "die",
+   "den"
   ]
  },
  {
@@ -837,9 +837,9 @@
    "en": "I don't feel like cooking today."
   },
   "options": [
-   "zu kochen",
+   "kochen zu",
    "kochen",
-   "kochen zu"
+   "zu kochen"
   ]
  },
  {
@@ -860,8 +860,8 @@
   },
   "options": [
    "zu machen",
-   "machen",
-   "zumachen"
+   "zumachen",
+   "machen"
   ]
  },
  {
@@ -881,8 +881,8 @@
    "en": "Don't forget to water the flowers!"
   },
   "options": [
-   "zu gießen",
    "gießen",
+   "zu gießen",
    "gegossen"
   ]
  },
@@ -903,9 +903,9 @@
    "en": "I'm trying to get up earlier."
   },
   "options": [
-   "aufzustehen",
    "zu aufstehen",
-   "aufstehen"
+   "aufstehen",
+   "aufzustehen"
   ]
  },
  {
@@ -947,8 +947,8 @@
    "en": "I'm learning German in order to study in Vienna."
   },
   "options": [
-   "um",
    "damit",
+   "um",
    "für"
   ]
  },
@@ -1034,9 +1034,9 @@
    "en": "Although it's cold, he isn't wearing a jacket."
   },
   "options": [
-   "Obwohl",
    "Weil",
-   "Trotzdem"
+   "Trotzdem",
+   "Obwohl"
   ]
  },
  {
@@ -1057,8 +1057,8 @@
   },
   "options": [
    "Als",
-   "Wenn",
-   "Wann"
+   "Wann",
+   "Wenn"
   ]
  },
  {
@@ -1101,8 +1101,8 @@
   },
   "options": [
    "ob",
-   "wenn",
-   "dass"
+   "dass",
+   "wenn"
   ]
  },
  {
@@ -1122,8 +1122,8 @@
    "en": "While I cook, you set the table."
   },
   "options": [
-   "Während",
    "Nachdem",
+   "Während",
    "Bevor"
   ]
  },
@@ -1166,9 +1166,9 @@
    "en": "The food was expensive, but delicious."
   },
   "options": [
+   "oder",
    "aber",
-   "sondern",
-   "oder"
+   "sondern"
   ]
  },
  {
@@ -1228,8 +1228,8 @@
    "en": "A lot of corn is eaten in Mexico."
   },
   "options": [
-   "wird",
    "ist",
+   "wird",
    "hat"
   ]
  },
@@ -1250,8 +1250,8 @@
    "en": "The letters will be sent tomorrow."
   },
   "options": [
-   "werden",
    "wird",
+   "werden",
    "worden"
   ]
  },
@@ -1272,8 +1272,8 @@
    "en": "The car was repaired yesterday."
   },
   "options": [
-   "repariert",
    "reparieren",
+   "repariert",
    "reparierte"
   ]
  },
@@ -1359,9 +1359,9 @@
    "en": "I like black coffee."
   },
   "options": [
-   "schwarzen",
    "schwarzer",
-   "schwarzes"
+   "schwarzes",
+   "schwarzen"
   ]
  },
  {
@@ -1381,9 +1381,9 @@
    "en": "Kind regards, Monica"
   },
   "options": [
-   "freundlichen",
+   "freundlicher",
    "freundliche",
-   "freundlicher"
+   "freundlichen"
   ]
  },
  {
@@ -1425,9 +1425,9 @@
    "en": "I wish you a happy new year!"
   },
   "options": [
-   "gutes",
    "guten",
-   "guter"
+   "guter",
+   "gutes"
   ]
  },
  {
@@ -1532,8 +1532,8 @@
   },
   "options": [
    "für",
-   "an",
-   "über"
+   "über",
+   "an"
   ]
  },
  {
@@ -1553,8 +1553,8 @@
    "en": "She's afraid of the dentist."
   },
   "options": [
-   "vor",
    "von",
+   "vor",
    "für"
   ]
  },
@@ -1593,8 +1593,8 @@
   },
   "options": [
    "anmelden",
-   "anrufen",
-   "ankommen"
+   "ankommen",
+   "anrufen"
   ]
  },
  {
@@ -1614,9 +1614,9 @@
    "en": "The doctor prescribed me some medicine."
   },
   "options": [
-   "Medikament",
    "Rezept",
-   "Krankheit"
+   "Krankheit",
+   "Medikament"
   ]
  },
  {
@@ -1636,9 +1636,9 @@
    "en": "Can you explain the word to me?"
   },
   "options": [
+   "sprechen",
    "erklären",
-   "erzählen",
-   "sprechen"
+   "erzählen"
   ]
  },
  {
@@ -1658,9 +1658,9 @@
    "en": "I'm glad you came."
   },
   "options": [
+   "freudig",
    "froh",
-   "fröhlich",
-   "freudig"
+   "fröhlich"
   ]
  },
  {
@@ -1681,8 +1681,8 @@
   },
   "options": [
    "Miete",
-   "Mitte",
-   "Meinung"
+   "Meinung",
+   "Mitte"
   ]
  },
  {
@@ -1724,9 +1724,9 @@
    "en": "I passed the exam!"
   },
   "options": [
+   "verstanden",
    "bestanden",
-   "gestanden",
-   "verstanden"
+   "gestanden"
   ]
  },
  {
@@ -1747,8 +1747,8 @@
   },
   "options": [
    "abholen",
-   "holen ab",
-   "aufholen"
+   "aufholen",
+   "holen ab"
   ]
  },
  {
@@ -1768,9 +1768,9 @@
    "en": "I apologised for my mistake."
   },
   "options": [
+   "um",
    "für",
-   "über",
-   "um"
+   "über"
   ]
  },
  {
@@ -1816,9 +1816,9 @@
    "en": "I asked the policeman the way."
   },
   "options": [
+   "Polizists",
    "Polizisten",
-   "Polizist",
-   "Polizists"
+   "Polizist"
   ]
  },
  {
@@ -1838,9 +1838,9 @@
    "en": "Do you know the new colleague?"
   },
   "options": [
-   "Kollegen",
    "Kollege",
-   "Kolleges"
+   "Kolleges",
+   "Kollegen"
   ]
  },
  {
@@ -1860,9 +1860,9 @@
    "en": "We help the boy."
   },
   "options": [
-   "Jungen",
+   "Junges",
    "Junge",
-   "Junges"
+   "Jungen"
   ]
  },
  {
@@ -1883,8 +1883,8 @@
   },
   "options": [
    "Nachbarn",
-   "Nachbar",
-   "Nachbars"
+   "Nachbars",
+   "Nachbar"
   ]
  },
  {
@@ -1904,9 +1904,9 @@
    "en": "The doctor examines the patient."
   },
   "options": [
-   "Patienten",
+   "Patients",
    "Patient",
-   "Patients"
+   "Patienten"
   ]
  },
  {
@@ -1926,9 +1926,9 @@
    "en": "I met a student from Peru."
   },
   "options": [
-   "Studenten",
+   "Students",
    "Student",
-   "Students"
+   "Studenten"
   ]
  },
  {
@@ -1948,9 +1948,9 @@
    "en": "We talk to the president."
   },
   "options": [
-   "Präsidenten",
    "Präsident",
-   "Präsidents"
+   "Präsidents",
+   "Präsidenten"
   ]
  },
  {
@@ -1970,9 +1970,9 @@
    "en": "Did you see the bear? It's so cute!"
   },
   "options": [
-   "Bären",
+   "Bärs",
    "Bär",
-   "Bärs"
+   "Bären"
   ]
  },
  {
@@ -2014,9 +2014,9 @@
    "en": "The customer's name is Max."
   },
   "options": [
+   "Kundes",
    "Kunden",
-   "Kunde",
-   "Kundes"
+   "Kunde"
   ]
  },
  {
@@ -2058,8 +2058,8 @@
    "en": "I will never forget you."
   },
   "options": [
-   "werde",
    "wird",
+   "werde",
    "würde"
   ]
  },
@@ -2080,9 +2080,9 @@
    "en": "He's probably ill."
   },
   "options": [
-   "sein",
+   "gewesen",
    "ist",
-   "gewesen"
+   "sein"
   ]
  },
  {
@@ -2102,9 +2102,9 @@
    "en": "We will get married next year."
   },
   "options": [
+   "würden",
    "werden",
-   "wird",
-   "würden"
+   "wird"
   ]
  },
  {
@@ -2124,9 +2124,9 @@
    "en": "You'll see, everything will be fine."
   },
   "options": [
-   "wirst",
+   "würdest",
    "wird",
-   "würdest"
+   "wirst"
   ]
  },
  {
@@ -2146,9 +2146,9 @@
    "en": "In ten years many cars will be electric."
   },
   "options": [
-   "fahren",
+   "fährt",
    "gefahren",
-   "fährt"
+   "fahren"
   ]
  },
  {
@@ -2168,9 +2168,9 @@
    "en": "She'll certainly pass the exam."
   },
   "options": [
-   "bestehen",
    "bestanden",
-   "besteht"
+   "besteht",
+   "bestehen"
   ]
  },
  {
@@ -2190,8 +2190,8 @@
    "en": "You won't believe it!"
   },
   "options": [
-   "werdet",
    "werden",
+   "werdet",
    "wird"
   ]
  },
@@ -2212,9 +2212,9 @@
    "en": "The crying child is finally asleep."
   },
   "options": [
-   "weinende",
+   "weinend",
    "geweinte",
-   "weinend"
+   "weinende"
   ]
  },
  {
@@ -2234,9 +2234,9 @@
    "en": "I only buy freshly baked bread."
   },
   "options": [
+   "frisch backen",
    "frisch gebackenes",
-   "frisch backendes",
-   "frisch backen"
+   "frisch backendes"
   ]
  },
  {
@@ -2256,9 +2256,9 @@
    "en": "The open window lets in cold air."
   },
   "options": [
+   "geöffnet",
    "geöffnete",
-   "öffnende",
-   "geöffnet"
+   "öffnende"
   ]
  },
  {
@@ -2278,8 +2278,8 @@
    "en": "She has a laughing face."
   },
   "options": [
-   "lachendes",
    "gelachtes",
+   "lachendes",
    "lachend"
   ]
  },
@@ -2322,9 +2322,9 @@
    "en": "Rising prices annoy many people."
   },
   "options": [
-   "steigenden",
+   "steigend",
    "gestiegenen",
-   "steigend"
+   "steigenden"
   ]
  },
  {
@@ -2344,9 +2344,9 @@
    "en": "It's a well-written book."
   },
   "options": [
-   "geschriebenes",
    "schreibendes",
-   "geschrieben"
+   "geschrieben",
+   "geschriebenes"
   ]
  },
  {
@@ -2366,9 +2366,9 @@
    "en": "He spoke in a trembling voice."
   },
   "options": [
-   "zitternder",
+   "zitternd",
    "gezitterter",
-   "zitternd"
+   "zitternder"
   ]
  },
  {
@@ -3534,8 +3534,8 @@
   },
   "options": [
    "annulliert",
-   "angemeldet",
-   "angeboten"
+   "angeboten",
+   "angemeldet"
   ]
  },
  {
@@ -3556,8 +3556,8 @@
   },
   "options": [
    "Buchungsbestätigung",
-   "Bauanleitung",
-   "Bewerbung"
+   "Bewerbung",
+   "Bauanleitung"
   ]
  },
  {
@@ -3577,9 +3577,9 @@
    "en": "At the airport you go through security."
   },
   "options": [
-   "Sicherheitskontrolle",
+   "Sicherung",
    "Sicherheitsnadel",
-   "Sicherung"
+   "Sicherheitskontrolle"
   ]
  },
  {
@@ -3599,9 +3599,9 @@
    "en": "My suitcase didn't arrive. The luggage got lost."
   },
   "options": [
+   "Gericht",
    "Gepäck",
-   "Gerät",
-   "Gericht"
+   "Gerät"
   ]
  },
  {
@@ -3621,8 +3621,8 @@
    "en": "We're staying in a cheap youth hostel."
   },
   "options": [
-   "Jugendherberge",
    "Jugendzeit",
+   "Jugendherberge",
    "Jugendsprache"
   ]
  },
@@ -3643,9 +3643,9 @@
    "en": "You need a visa to travel to Russia."
   },
   "options": [
-   "Visum",
+   "Ventil",
    "Video",
-   "Ventil"
+   "Visum"
   ]
  },
  {
@@ -3665,8 +3665,8 @@
    "en": "The journey from Berlin to Munich takes four hours."
   },
   "options": [
-   "Fahrt",
    "Fahrkarte",
+   "Fahrt",
    "Fähre"
   ]
  },
@@ -3687,9 +3687,9 @@
    "en": "We booked a package holiday."
   },
   "options": [
-   "Pauschalreise",
+   "Pause",
    "Pauschale",
-   "Pause"
+   "Pauschalreise"
   ]
  },
  {
@@ -3709,9 +3709,9 @@
    "en": "The train is delayed."
   },
   "options": [
+   "Verbot",
    "Verspätung",
-   "Verbindung",
-   "Verbot"
+   "Verbindung"
   ]
  },
  {
@@ -3731,9 +3731,9 @@
    "en": "I missed my connection."
   },
   "options": [
-   "Anschluss",
+   "Abschied",
    "Ausgang",
-   "Abschied"
+   "Anschluss"
   ]
  },
  {
@@ -3753,9 +3753,9 @@
    "en": "The washing machine is broken. I want to make a complaint."
   },
   "options": [
+   "renovieren",
    "reklamieren",
-   "reparieren lassen von",
-   "renovieren"
+   "reparieren lassen von"
   ]
  },
  {
@@ -3776,8 +3776,8 @@
   },
   "options": [
    "Garantie",
-   "Gardine",
-   "Garage"
+   "Garage",
+   "Gardine"
   ]
  },
  {
@@ -3797,9 +3797,9 @@
    "en": "I'd like my money back."
   },
   "options": [
+   "zurückgeben",
    "zurück",
-   "zurücke",
-   "zurückgeben"
+   "zurücke"
   ]
  },
  {
@@ -3819,8 +3819,8 @@
    "en": "Can you deliver the goods to my home?"
   },
   "options": [
-   "liefern",
    "leihen",
+   "liefern",
    "lieben"
   ]
  },
@@ -3841,9 +3841,9 @@
    "en": "The parcel is damaged. I won't accept it."
   },
   "options": [
+   "ab",
    "an",
-   "auf",
-   "ab"
+   "auf"
   ]
  },
  {
@@ -3863,8 +3863,8 @@
    "en": "I ordered online, but the delivery hasn't arrived."
   },
   "options": [
-   "Lieferung",
    "Leistung",
+   "Lieferung",
    "Leitung"
   ]
  },
@@ -3885,9 +3885,9 @@
    "en": "The TV manual is in German and English."
   },
   "options": [
+   "Gewohnheit",
    "Gebrauchsanweisung",
-   "Gebühr",
-   "Gewohnheit"
+   "Gebühr"
   ]
  },
  {
@@ -3908,8 +3908,8 @@
   },
   "options": [
    "Schlussverkauf",
-   "Schlussstrich",
-   "Schluss"
+   "Schluss",
+   "Schlussstrich"
   ]
  },
  {
@@ -3929,9 +3929,9 @@
    "en": "I transfer 200 euros to my sister's account."
   },
   "options": [
-   "überweise",
+   "übersetze",
    "überrasche",
-   "übersetze"
+   "überweise"
   ]
  },
  {
@@ -3951,9 +3951,9 @@
    "en": "We're taking out a bank loan for the flat."
   },
   "options": [
+   "Krimi",
    "Kredit",
-   "Kreis",
-   "Krimi"
+   "Kreis"
   ]
  },
  {
@@ -3995,9 +3995,9 @@
    "en": "My debit card has expired."
   },
   "options": [
+   "Speisekarte",
    "EC-Karte",
-   "Eintrittskarte",
-   "Speisekarte"
+   "Eintrittskarte"
   ]
  },
  {
@@ -4040,8 +4040,8 @@
   },
   "options": [
    "sparsam",
-   "spannend",
-   "sportlich"
+   "sportlich",
+   "spannend"
   ]
  },
  {
@@ -4061,9 +4061,9 @@
    "en": "The rent is debited automatically each month."
   },
   "options": [
+   "abgesagt",
    "abgebucht",
-   "abgeholt",
-   "abgesagt"
+   "abgeholt"
   ]
  },
  {
@@ -4083,9 +4083,9 @@
    "en": "Please enter your PIN."
   },
   "options": [
-   "Geheimzahl",
+   "Postleitzahl",
    "Hausnummer",
-   "Postleitzahl"
+   "Geheimzahl"
   ]
  },
  {
@@ -4105,9 +4105,9 @@
    "en": "The program must be updated."
   },
   "options": [
-   "aktualisiert",
    "aktiviert",
-   "akzeptiert"
+   "akzeptiert",
+   "aktualisiert"
   ]
  },
  {
@@ -4128,8 +4128,8 @@
   },
   "options": [
    "gelöscht",
-   "gelöst",
-   "gelöhnt"
+   "gelöhnt",
+   "gelöst"
   ]
  },
  {
@@ -4172,8 +4172,8 @@
   },
   "options": [
    "aus",
-   "ab",
-   "um"
+   "um",
+   "ab"
   ]
  },
  {
@@ -4193,9 +4193,9 @@
    "en": "You can edit photos with this app."
   },
   "options": [
-   "bearbeiten",
+   "beraten",
    "bewerben",
-   "beraten"
+   "bearbeiten"
   ]
  },
  {
@@ -4215,9 +4215,9 @@
    "en": "The storage is full."
   },
   "options": [
+   "Spieler",
    "Speicher",
-   "Spiegel",
-   "Spieler"
+   "Spiegel"
   ]
  },
  {
@@ -4237,8 +4237,8 @@
    "en": "You have to charge the device first."
   },
   "options": [
-   "aufladen",
    "auflegen",
+   "aufladen",
    "aufräumen"
   ]
  },
@@ -4281,8 +4281,8 @@
    "en": "We have a lot of common interests."
   },
   "options": [
-   "gemeinsame",
    "gemeine",
+   "gemeinsame",
    "gemeinte"
   ]
  },
@@ -4303,9 +4303,9 @@
    "en": "They split up after five years."
   },
   "options": [
-   "getrennt",
+   "getroffen auf",
    "getrunken",
-   "getroffen auf"
+   "getrennt"
   ]
  },
  {
@@ -4325,8 +4325,8 @@
    "en": "I trust him. He's very reliable."
   },
   "options": [
-   "zuverlässig",
    "zufällig",
+   "zuverlässig",
    "zufrieden"
   ]
  },
@@ -4347,9 +4347,9 @@
    "en": "Our friendship is very important to me."
   },
   "options": [
-   "wichtig",
+   "fertig",
    "richtig",
-   "fertig"
+   "wichtig"
   ]
  },
  {
@@ -4369,9 +4369,9 @@
    "en": "We had an argument, but everything is fine now."
   },
   "options": [
+   "Strauß",
    "Streit",
-   "Strand",
-   "Strauß"
+   "Strand"
   ]
  },
  {
@@ -4391,9 +4391,9 @@
    "en": "He's an acquaintance of mine."
   },
   "options": [
-   "Bekannter",
    "Bekenntnis",
-   "Bekanntschaft"
+   "Bekanntschaft",
+   "Bekannter"
   ]
  },
  {
@@ -4413,9 +4413,9 @@
    "en": "My mother-in-law is my husband's mother."
   },
   "options": [
-   "Mannes",
    "Bruders",
-   "Vaters"
+   "Vaters",
+   "Mannes"
   ]
  },
  {
@@ -4435,9 +4435,9 @@
    "en": "She's very empathetic and always listens."
   },
   "options": [
-   "einfühlsam",
    "eifersüchtig",
-   "eingebildet"
+   "eingebildet",
+   "einfühlsam"
   ]
  },
  {
@@ -4958,9 +4958,9 @@
    "en": "We have to make a decision."
   },
   "options": [
+   "geben",
    "treffen",
-   "machen",
-   "geben"
+   "machen"
   ]
  },
  {
@@ -4980,8 +4980,8 @@
    "en": "May I ask you a question?"
   },
   "options": [
-   "stellen",
    "machen",
+   "stellen",
    "fragen"
   ]
  },
@@ -5024,9 +5024,9 @@
    "en": "She got in touch with the company."
   },
   "options": [
-   "aufgenommen",
+   "abgenommen",
    "angenommen",
-   "abgenommen"
+   "aufgenommen"
   ]
  },
  {
@@ -5047,8 +5047,8 @@
   },
   "options": [
    "nehmen",
-   "geben",
-   "machen"
+   "machen",
+   "geben"
   ]
  },
  {
@@ -5068,9 +5068,9 @@
    "en": "Can you do me a favour?"
   },
   "options": [
-   "tun",
    "machen",
-   "geben"
+   "geben",
+   "tun"
   ]
  },
  {
@@ -5090,8 +5090,8 @@
    "en": "I'd like to make a suggestion."
   },
   "options": [
-   "machen",
    "stellen",
+   "machen",
    "nehmen"
   ]
  },
@@ -5112,9 +5112,9 @@
    "en": "He successfully completed the exam."
   },
   "options": [
-   "abgeschlossen",
+   "abgegeben",
    "abgenommen",
-   "abgegeben"
+   "abgeschlossen"
   ]
  },
  {
@@ -5134,9 +5134,9 @@
    "en": "Please take a seat."
   },
   "options": [
+   "setzen",
    "nehmen",
-   "machen",
-   "setzen"
+   "machen"
   ]
  },
  {
@@ -5178,9 +5178,9 @@
    "en": "The company accepted the offer."
   },
   "options": [
-   "angenommen",
    "aufgenommen",
-   "abgenommen"
+   "abgenommen",
+   "angenommen"
   ]
  },
  {
@@ -5222,9 +5222,9 @@
    "en": "We attach great importance to quality."
   },
   "options": [
+   "gesetzt",
    "gelegt",
-   "gestellt",
-   "gesetzt"
+   "gestellt"
   ]
  },
  {
@@ -5244,9 +5244,9 @@
    "en": "She reached her goal."
   },
   "options": [
-   "erreicht",
    "gereicht",
-   "erzielt gemacht"
+   "erzielt gemacht",
+   "erreicht"
   ]
  },
  {
@@ -5288,8 +5288,8 @@
    "en": "I'm against this proposal."
   },
   "options": [
-   "gegen",
    "für",
+   "gegen",
    "über"
   ]
  },
@@ -5310,9 +5310,9 @@
    "en": "I see it the same way. I agree with you."
   },
   "options": [
-   "zu",
    "bei",
-   "an"
+   "an",
+   "zu"
   ]
  },
  {
@@ -5332,9 +5332,9 @@
    "en": "I have to disagree. That's not true."
   },
   "options": [
-   "widersprechen",
    "wiederholen",
-   "widerstehen"
+   "widerstehen",
+   "widersprechen"
   ]
  },
  {
@@ -5355,8 +5355,8 @@
   },
   "options": [
    "sagen",
-   "sprechen",
-   "reden"
+   "reden",
+   "sprechen"
   ]
  },
  {
@@ -5376,9 +5376,9 @@
    "en": "What do you think of it?"
   },
   "options": [
-   "hältst",
+   "holst",
    "hast",
-   "holst"
+   "hältst"
   ]
  },
  {
@@ -5807,9 +5807,9 @@
    "en": "There's a diversion because of the roadworks."
   },
   "options": [
-   "Umleitung",
    "Umgebung",
-   "Umfrage"
+   "Umfrage",
+   "Umleitung"
   ]
  },
  {
@@ -5829,8 +5829,8 @@
    "en": "According to a survey 60 percent of Germans are satisfied."
   },
   "options": [
-   "Umfrage",
    "Umleitung",
+   "Umfrage",
    "Unterkunft"
   ]
  },
@@ -5851,9 +5851,9 @@
    "en": "We're looking for cheap accommodation for the night."
   },
   "options": [
-   "Unterkunft",
    "Unterschrift",
-   "Unterhaltung"
+   "Unterhaltung",
+   "Unterkunft"
   ]
  },
  {
@@ -5873,9 +5873,9 @@
    "en": "I need your signature here."
   },
   "options": [
-   "Unterschrift",
+   "Unterstützung",
    "Unterkunft",
-   "Unterstützung"
+   "Unterschrift"
   ]
  },
  {
@@ -5895,9 +5895,9 @@
    "en": "Thanks for your support!"
   },
   "options": [
-   "Unterstützung",
+   "Unterkunft",
    "Unterschrift",
-   "Unterkunft"
+   "Unterstützung"
   ]
  },
  {
@@ -5917,9 +5917,9 @@
    "en": "The match was very exciting."
   },
   "options": [
-   "spannend",
+   "anstrengend",
    "gespannt",
-   "anstrengend"
+   "spannend"
   ]
  },
  {
@@ -5939,9 +5939,9 @@
    "en": "The hike was exhausting."
   },
   "options": [
+   "angenehm",
    "anstrengend",
-   "spannend",
-   "angenehm"
+   "spannend"
   ]
  },
  {
@@ -5961,9 +5961,9 @@
    "en": "The lake water is a pleasant temperature."
   },
   "options": [
-   "angenehme",
    "anstrengende",
-   "ängstliche"
+   "ängstliche",
+   "angenehme"
   ]
  },
  {
@@ -6006,8 +6006,8 @@
   },
   "options": [
    "berührt",
-   "berühmt",
-   "beruhigt"
+   "beruhigt",
+   "berühmt"
   ]
  },
  {
@@ -6049,9 +6049,9 @@
    "en": "I'm getting advice from an expert."
   },
   "options": [
-   "beraten",
+   "berichten",
    "bereiten",
-   "berichten"
+   "beraten"
   ]
  },
  {
@@ -6071,9 +6071,9 @@
    "en": "The newspaper reports on the election."
   },
   "options": [
-   "berichtet",
    "beraten",
-   "berichtigt"
+   "berichtigt",
+   "berichtet"
   ]
  },
  {
@@ -6093,8 +6093,8 @@
    "en": "He hasn't visited his family for years."
   },
   "options": [
-   "besucht",
    "versucht",
+   "besucht",
    "gesucht nach"
   ]
  },
@@ -6115,9 +6115,9 @@
    "en": "Although I was tired, I kept working."
   },
   "options": [
-   "Obwohl",
    "Weil",
-   "Damit"
+   "Damit",
+   "Obwohl"
   ]
  },
  {
@@ -6137,8 +6137,8 @@
    "en": "I was tired. Still, I kept working."
   },
   "options": [
-   "Trotzdem",
    "Obwohl",
+   "Trotzdem",
    "Weil"
   ]
  },
@@ -6159,9 +6159,9 @@
    "en": "I was tired, so I went to bed early."
   },
   "options": [
-   "deshalb",
    "obwohl",
-   "trotzdem nicht"
+   "trotzdem nicht",
+   "deshalb"
   ]
  },
  {
@@ -6181,8 +6181,8 @@
    "en": "He studies a lot so that he gets good grades."
   },
   "options": [
-   "damit",
    "um",
+   "damit",
    "obwohl"
   ]
  },
@@ -6203,9 +6203,9 @@
    "en": "I'll call you as soon as I've arrived."
   },
   "options": [
+   "bevor",
    "sobald",
-   "solange",
-   "bevor"
+   "solange"
   ]
  },
  {
@@ -6247,9 +6247,9 @@
    "en": "I don't know whether I'm coming."
   },
   "options": [
+   "wenn",
    "ob",
-   "dass",
-   "wenn"
+   "dass"
   ]
  },
  {
@@ -6269,9 +6269,9 @@
    "en": "She works while her husband looks after the children."
   },
   "options": [
-   "während",
    "bevor",
-   "nachdem"
+   "nachdem",
+   "während"
   ]
  },
  {
@@ -6292,8 +6292,8 @@
   },
   "options": [
    "hatte",
-   "habe gehabt zu",
-   "hat"
+   "hat",
+   "habe gehabt zu"
   ]
  },
  {
@@ -6313,9 +6313,9 @@
    "en": "As a child I was often at my grandma's."
   },
   "options": [
-   "war",
    "bin",
-   "wäre"
+   "wäre",
+   "war"
   ]
  },
  {
@@ -6335,9 +6335,9 @@
    "en": "Yesterday I met my old teacher."
   },
   "options": [
-   "habe",
    "bin",
-   "hatte"
+   "hatte",
+   "habe"
   ]
  },
  {
@@ -6357,9 +6357,9 @@
    "en": "Last year we travelled to Spain."
   },
   "options": [
+   "waren",
    "sind",
-   "haben",
-   "waren"
+   "haben"
   ]
  },
  {
@@ -6379,8 +6379,8 @@
    "en": "Once upon a time there was a princess."
   },
   "options": [
-   "war",
    "ist",
+   "war",
    "wurde"
   ]
  },
@@ -6401,9 +6401,9 @@
    "en": "He couldn't help me yesterday."
   },
   "options": [
-   "konnte",
+   "könnte",
    "kann",
-   "könnte"
+   "konnte"
   ]
  },
  {
@@ -6446,8 +6446,8 @@
   },
   "options": [
    "klopfte",
-   "klopft",
-   "hat geklopft gehabt"
+   "hat geklopft gehabt",
+   "klopft"
   ]
  },
  {
@@ -6468,8 +6468,8 @@
   },
   "options": [
    "warst",
-   "bist",
-   "wärst"
+   "wärst",
+   "bist"
   ]
  },
  {
@@ -6489,9 +6489,9 @@
    "en": "My parents got married in 1985."
   },
   "options": [
+   "hatten",
    "haben",
-   "sind",
-   "hatten"
+   "sind"
   ]
  },
  {
@@ -6511,9 +6511,9 @@
    "en": "You don't have to come if you have no time."
   },
   "options": [
+   "sollst",
    "musst",
-   "darfst",
-   "sollst"
+   "darfst"
   ]
  },
  {
@@ -6533,9 +6533,9 @@
    "en": "You must not smoke here."
   },
   "options": [
+   "soll",
    "darf",
-   "muss",
-   "soll"
+   "muss"
   ]
  },
  {
@@ -6578,8 +6578,8 @@
   },
   "options": [
    "will",
-   "soll",
-   "darf"
+   "darf",
+   "soll"
   ]
  },
  {
@@ -6599,9 +6599,9 @@
    "en": "Can I help you?"
   },
   "options": [
-   "Kann",
    "Will",
-   "Muss"
+   "Muss",
+   "Kann"
   ]
  },
  {
@@ -6643,9 +6643,9 @@
    "en": "May I open the window?"
   },
   "options": [
-   "Darf",
    "Will",
-   "Muss"
+   "Muss",
+   "Darf"
   ]
  },
  {
@@ -6665,9 +6665,9 @@
    "en": "I don't like fish."
   },
   "options": [
-   "mag",
    "möchte",
-   "will"
+   "will",
+   "mag"
   ]
  },
  {
@@ -6907,8 +6907,8 @@
    "en": "I'll keep my fingers crossed for you!"
   },
   "options": [
-   "Daumen",
    "Finger",
+   "Daumen",
    "Hände"
   ]
  },
@@ -6930,8 +6930,8 @@
   },
   "options": [
    "Ding",
-   "Sache",
-   "Zeug"
+   "Zeug",
+   "Sache"
   ]
  },
  {
@@ -6951,9 +6951,9 @@
    "en": "It's all Greek to me."
   },
   "options": [
-   "Bahnhof",
+   "Haltestelle",
    "Flughafen",
-   "Haltestelle"
+   "Bahnhof"
   ]
  },
  {
@@ -6973,8 +6973,8 @@
    "en": "He was lucky."
   },
   "options": [
-   "gehabt",
    "gemacht",
+   "gehabt",
    "gegessen"
   ]
  },
@@ -6995,9 +6995,9 @@
    "en": "I couldn't care less."
   },
   "options": [
-   "Wurst",
+   "Käse",
    "Brot",
-   "Käse"
+   "Wurst"
   ]
  },
  {
@@ -7017,9 +7017,9 @@
    "en": "She doesn't notice anything."
   },
   "options": [
+   "Haaren",
    "Augen",
-   "Ohren",
-   "Haaren"
+   "Ohren"
   ]
  },
  {
@@ -7061,9 +7061,9 @@
    "en": "I'm fed up."
   },
   "options": [
-   "Nase",
+   "Tasche",
    "Hand",
-   "Tasche"
+   "Nase"
   ]
  },
  {
@@ -7219,9 +7219,9 @@
    "en": "I'm working from home today."
   },
   "options": [
-   "Homeoffice",
    "Hausbüro",
-   "Heimarbeit von"
+   "Heimarbeit von",
+   "Homeoffice"
   ]
  },
  {
@@ -7241,9 +7241,9 @@
    "en": "Can we move the appointment to Thursday?"
   },
   "options": [
-   "verschieben",
    "verschreiben",
-   "verschwinden"
+   "verschwinden",
+   "verschieben"
   ]
  },
  {
@@ -7264,8 +7264,8 @@
   },
   "options": [
    "Frist",
-   "Frisur",
-   "Frühe"
+   "Frühe",
+   "Frisur"
   ]
  },
  {
@@ -7286,8 +7286,8 @@
   },
   "options": [
    "vertreten",
-   "vertrauen",
-   "vertragen"
+   "vertragen",
+   "vertrauen"
   ]
  },
  {
@@ -7329,8 +7329,8 @@
    "en": "The meeting was cancelled."
   },
   "options": [
-   "abgesagt",
    "abgesägt",
+   "abgesagt",
    "abgesehen"
   ]
  },
@@ -7351,9 +7351,9 @@
    "en": "I'm doing overtime today."
   },
   "options": [
+   "Überraschungen",
    "Überstunden",
-   "Übersetzungen",
-   "Überraschungen"
+   "Übersetzungen"
   ]
  },
  {
@@ -7373,8 +7373,8 @@
    "en": "The managing director has a meeting with all heads of department."
   },
   "options": [
-   "Geschäftsführerin",
    "Geschäftsreise",
+   "Geschäftsführerin",
    "Geschäftsstelle"
   ]
  },
@@ -7395,9 +7395,9 @@
    "en": "Next week I'm on a business trip to Madrid."
   },
   "options": [
-   "Geschäftsreise",
+   "Gesellschaft",
    "Geschäftsführung",
-   "Gesellschaft"
+   "Geschäftsreise"
   ]
  },
  {
@@ -7439,9 +7439,9 @@
    "en": "The government proposed a new law."
   },
   "options": [
+   "Region",
    "Regierung",
-   "Regel",
-   "Region"
+   "Regel"
   ]
  },
  {
@@ -7461,9 +7461,9 @@
    "en": "In Germany you can vote from 18."
   },
   "options": [
-   "wählen",
    "wählen gehen zu",
-   "wohnen"
+   "wohnen",
+   "wählen"
   ]
  },
  {
@@ -7483,9 +7483,9 @@
    "en": "Many people demonstrate against the war."
   },
   "options": [
+   "diskutieren über",
    "demonstrieren",
-   "dekorieren",
-   "diskutieren über"
+   "dekorieren"
   ]
  },
  {
@@ -7505,9 +7505,9 @@
    "en": "The Federal Republic has 16 states."
   },
   "options": [
-   "Bundesrepublik",
    "Bundesbahn",
-   "Bundesliga"
+   "Bundesliga",
+   "Bundesrepublik"
   ]
  },
  {
@@ -7527,8 +7527,8 @@
    "en": "The mayor was elected for four years."
   },
   "options": [
-   "gewählt",
    "gewählt worden zu",
+   "gewählt",
    "gewohnt"
   ]
  },
@@ -7549,9 +7549,9 @@
    "en": "Everyone has the right to free speech."
   },
   "options": [
-   "Recht",
+   "Rechnung",
    "Gericht",
-   "Rechnung"
+   "Recht"
   ]
  },
  {
@@ -7571,8 +7571,8 @@
    "en": "The capital of Germany is Berlin."
   },
   "options": [
-   "Hauptstadt",
    "Hauptbahnhof",
+   "Hauptstadt",
    "Hauptsache"
   ]
  },
@@ -7593,9 +7593,9 @@
    "en": "In a democracy the majority decides."
   },
   "options": [
-   "Mehrheit",
+   "Mehrwert",
    "Meinung",
-   "Mehrwert"
+   "Mehrheit"
   ]
  },
  {
@@ -8001,9 +8001,9 @@
    "en": "The road was closed because of the accident."
   },
   "options": [
-   "Wegen",
+   "Statt",
    "Trotz",
-   "Statt"
+   "Wegen"
   ]
  },
  {
@@ -8045,9 +8045,9 @@
    "en": "He slept during the film."
   },
   "options": [
+   "Statt",
    "Während",
-   "Wegen",
-   "Statt"
+   "Wegen"
   ]
  },
  {
@@ -8067,9 +8067,9 @@
    "en": "He learned German within a year."
   },
   "options": [
+   "Trotz",
    "Innerhalb",
-   "Außerhalb",
-   "Trotz"
+   "Außerhalb"
   ]
  },
  {
@@ -8090,8 +8090,8 @@
   },
   "options": [
    "Außerhalb",
-   "Innerhalb",
-   "Während"
+   "Während",
+   "Innerhalb"
   ]
  },
  {
@@ -8112,8 +8112,8 @@
   },
   "options": [
    "Statt",
-   "Trotz",
-   "Wegen"
+   "Wegen",
+   "Trotz"
   ]
  },
  {
@@ -8133,8 +8133,8 @@
    "en": "I still have to register for the course."
   },
   "options": [
-   "anmelden",
    "anmachen",
+   "anmelden",
    "ansehen"
   ]
  },
@@ -8155,9 +8155,9 @@
    "en": "Can you pick me up from the station?"
   },
   "options": [
-   "abholen",
+   "abnehmen",
    "abgeben",
-   "abnehmen"
+   "abholen"
   ]
  },
  {
@@ -8177,9 +8177,9 @@
    "en": "I put on three kilos over the holidays."
   },
   "options": [
-   "zugenommen",
+   "zugehört",
    "zugemacht",
-   "zugehört"
+   "zugenommen"
   ]
  },
  {
@@ -8200,8 +8200,8 @@
   },
   "options": [
    "abnehmen",
-   "abholen",
-   "abgeben"
+   "abgeben",
+   "abholen"
   ]
  },
  {
@@ -8243,9 +8243,9 @@
    "en": "Can you explain how it works?"
   },
   "options": [
-   "erklären",
    "erzählen",
-   "ergänzen"
+   "ergänzen",
+   "erklären"
   ]
  },
  {
@@ -8266,8 +8266,8 @@
   },
   "options": [
    "erzählt",
-   "erklärt",
-   "erhält"
+   "erhält",
+   "erklärt"
   ]
  },
  {
@@ -8287,8 +8287,8 @@
    "en": "I've received your parcel. Thanks!"
   },
   "options": [
-   "erhalten",
    "erzählt",
+   "erhalten",
    "erklärt"
   ]
  },
@@ -8309,9 +8309,9 @@
    "en": "He promised to help me."
   },
   "options": [
-   "helfen",
    "hoffen",
-   "holen"
+   "holen",
+   "helfen"
   ]
  },
  {
@@ -8331,8 +8331,8 @@
    "en": "I hope you get well soon."
   },
   "options": [
-   "hoffe",
    "helfe",
+   "hoffe",
    "hole"
   ]
  },
@@ -8353,8 +8353,8 @@
    "en": "We must decide which hotel to take."
   },
   "options": [
-   "entscheiden",
    "entschuldigen",
+   "entscheiden",
    "entdecken"
   ]
  },
@@ -8375,9 +8375,9 @@
    "en": "Columbus discovered America in 1492."
   },
   "options": [
-   "entdeckt",
+   "entwickelt",
    "entschieden",
-   "entwickelt"
+   "entdeckt"
   ]
  },
  {
@@ -8397,9 +8397,9 @@
    "en": "The company developed a new product."
   },
   "options": [
+   "entlassen",
    "entwickelt",
-   "entdeckt",
-   "entlassen"
+   "entdeckt"
   ]
  },
  {
@@ -8441,9 +8441,9 @@
    "en": "Customs checks our suitcases."
   },
   "options": [
+   "korrigiert",
    "kontrolliert",
-   "konzentriert",
-   "korrigiert"
+   "konzentriert"
   ]
  },
  {
@@ -8507,9 +8507,9 @@
    "en": "Are you interested in the course?"
   },
   "options": [
-   "an",
    "für",
-   "auf"
+   "auf",
+   "an"
   ]
  },
  {
@@ -8551,9 +8551,9 @@
    "en": "Many thanks for your help!"
   },
   "options": [
-   "für",
    "über",
-   "an"
+   "an",
+   "für"
   ]
  },
  {
@@ -8573,9 +8573,9 @@
    "en": "I have a question about the contract."
   },
   "options": [
-   "zu",
    "über von",
-   "an"
+   "an",
+   "zu"
   ]
  },
  {
@@ -8596,8 +8596,8 @@
   },
   "options": [
    "über",
-   "auf",
-   "von"
+   "von",
+   "auf"
   ]
  },
  {
@@ -8617,8 +8617,8 @@
    "en": "He has experience in this field."
   },
   "options": [
-   "in",
    "an",
+   "in",
    "mit über"
   ]
  },
@@ -8661,8 +8661,8 @@
    "en": "I have no understanding for his behaviour."
   },
   "options": [
-   "für",
    "an",
+   "für",
    "über"
   ]
  },
@@ -8683,8 +8683,8 @@
    "en": "Participation in the course is free."
   },
   "options": [
-   "an",
    "bei",
+   "an",
    "zu"
   ]
  },
@@ -8918,9 +8918,9 @@
    "en": "The opposite of allow is forbid."
   },
   "options": [
+   "verbessern",
    "verbieten",
-   "verbinden",
-   "verbessern"
+   "verbinden"
   ]
  },
  {
@@ -8940,9 +8940,9 @@
    "en": "The opposite of win is lose."
   },
   "options": [
-   "verlieren",
    "verdienen",
-   "vermieten"
+   "vermieten",
+   "verlieren"
   ]
  },
  {
@@ -8962,9 +8962,9 @@
    "en": "The opposite of arrive is depart."
   },
   "options": [
-   "abfahren",
    "anfangen",
-   "aufhören"
+   "aufhören",
+   "abfahren"
   ]
  },
  {
@@ -8984,8 +8984,8 @@
    "en": "The opposite of success is failure."
   },
   "options": [
-   "Misserfolg",
    "Missverständnis",
+   "Misserfolg",
    "Mitleid"
   ]
  },
@@ -9006,8 +9006,8 @@
    "en": "Another word for begin is anfangen."
   },
   "options": [
-   "anfangen",
    "aufhören",
+   "anfangen",
    "ankommen"
   ]
  },
@@ -9028,9 +9028,9 @@
    "en": "Another word for very good is excellent."
   },
   "options": [
-   "ausgezeichnet",
+   "ausgezogen",
    "ausgeschaltet",
-   "ausgezogen"
+   "ausgezeichnet"
   ]
  },
  {
@@ -9094,9 +9094,9 @@
    "en": "Another word for fast is rasch."
   },
   "options": [
+   "ruhig",
    "rasch",
-   "rau",
-   "ruhig"
+   "rau"
   ]
  },
  {
@@ -9138,9 +9138,9 @@
    "en": "How long have you had the symptoms?"
   },
   "options": [
-   "Beschwerden",
    "Beschwerde machen",
-   "Beschäftigung"
+   "Beschäftigung",
+   "Beschwerden"
   ]
  },
  {
@@ -9160,9 +9160,9 @@
    "en": "Could you put me through to Ms Kim?"
   },
   "options": [
+   "verbieten",
    "verbinden",
-   "verbessern",
-   "verbieten"
+   "verbessern"
   ]
  },
  {
@@ -9205,8 +9205,8 @@
   },
   "options": [
    "Kaltmiete",
-   "Kaltfront",
-   "Kaltwasser"
+   "Kaltwasser",
+   "Kaltfront"
   ]
  },
  {
@@ -9226,8 +9226,8 @@
    "en": "I'd like to pay money into my account."
   },
   "options": [
-   "einzahlen",
    "einziehen",
+   "einzahlen",
    "einschalten"
   ]
  },
@@ -9292,9 +9292,9 @@
    "en": "Sorry, I didn't understand the task."
   },
   "options": [
-   "verstanden",
+   "verständlich",
    "verstehen",
-   "verständlich"
+   "verstanden"
   ]
  },
  {
@@ -9336,9 +9336,9 @@
    "en": "I need the report by Friday at the latest."
   },
   "options": [
-   "spätestens Freitag",
+   "später Freitag",
    "spät Freitag",
-   "später Freitag"
+   "spätestens Freitag"
   ]
  },
  {
@@ -9380,9 +9380,9 @@
    "en": "If we had left earlier we would have caught the train."
   },
   "options": [
-   "wären",
    "hätten",
-   "würden"
+   "würden",
+   "wären"
   ]
  },
  {
@@ -9402,8 +9402,8 @@
    "en": "I would have called you if I'd had time."
   },
   "options": [
-   "angerufen",
    "anrufen",
+   "angerufen",
    "angerufen haben"
   ]
  },
@@ -9425,8 +9425,8 @@
   },
   "options": [
    "sollen",
-   "gesollt",
-   "sollst"
+   "sollst",
+   "gesollt"
   ]
  },
  {
@@ -9446,9 +9446,9 @@
    "en": "I almost missed the bus."
   },
   "options": [
-   "hätte",
    "wäre",
-   "würde"
+   "würde",
+   "hätte"
   ]
  },
  {
@@ -9468,9 +9468,9 @@
    "en": "Without your help I wouldn't have made it."
   },
   "options": [
+   "würde",
    "hätte",
-   "wäre",
-   "würde"
+   "wäre"
   ]
  },
  {
@@ -9512,9 +9512,9 @@
    "en": "He acted as if he had heard nothing."
   },
   "options": [
+   "würde",
    "hätte",
-   "wäre",
-   "würde"
+   "wäre"
   ]
  },
  {
@@ -9534,9 +9534,9 @@
    "en": "That's the friend I can rely on."
   },
   "options": [
-   "den",
    "dem",
-   "der"
+   "der",
+   "den"
   ]
  },
  {
@@ -9557,8 +9557,8 @@
   },
   "options": [
    "der",
-   "die",
-   "dem"
+   "dem",
+   "die"
   ]
  },
  {
@@ -9578,9 +9578,9 @@
    "en": "The topic we're talking about is important."
   },
   "options": [
-   "das",
    "dem",
-   "den"
+   "den",
+   "das"
   ]
  },
  {
@@ -9600,9 +9600,9 @@
    "en": "The people I'm cooking for are my friends."
   },
   "options": [
+   "deren",
    "die",
-   "denen",
-   "deren"
+   "denen"
   ]
  },
  {
@@ -9622,9 +9622,9 @@
    "en": "The chair you're sitting on is broken."
   },
   "options": [
-   "dem",
    "den",
-   "der"
+   "der",
+   "dem"
   ]
  },
  {
@@ -9644,9 +9644,9 @@
    "en": "The company he works for is international."
   },
   "options": [
-   "der",
    "die",
-   "dem"
+   "dem",
+   "der"
   ]
  },
  {
@@ -9666,9 +9666,9 @@
    "en": "The house I grew up in has been sold."
   },
   "options": [
-   "dem",
+   "den",
    "das",
-   "den"
+   "dem"
   ]
  },
  {
@@ -9710,8 +9710,8 @@
    "en": "I have good news: I got the job!"
   },
   "options": [
-   "Nachricht",
    "Nachbarschaft",
+   "Nachricht",
    "Nachfrage"
   ]
  },
@@ -9732,9 +9732,9 @@
    "en": "Many families with children live in our neighbourhood."
   },
   "options": [
-   "Nachbarschaft",
+   "Nachspeise",
    "Nachricht",
-   "Nachspeise"
+   "Nachbarschaft"
   ]
  },
  {
@@ -9755,8 +9755,8 @@
   },
   "options": [
    "Nachfrage",
-   "Nachricht",
-   "Nachtruhe"
+   "Nachtruhe",
+   "Nachricht"
   ]
  },
  {
@@ -9776,9 +9776,9 @@
    "en": "He has the opportunity to study abroad."
   },
   "options": [
-   "Möglichkeit",
    "Mehrheit",
-   "Meinung"
+   "Meinung",
+   "Möglichkeit"
   ]
  },
  {
@@ -9799,8 +9799,8 @@
   },
   "options": [
    "Gefühl",
-   "Gefahr",
-   "Gericht"
+   "Gericht",
+   "Gefahr"
   ]
  },
  {
@@ -9821,8 +9821,8 @@
   },
   "options": [
    "Vorbereitung",
-   "Vorstellung",
-   "Vorspeise"
+   "Vorspeise",
+   "Vorstellung"
   ]
  },
  {
@@ -9842,9 +9842,9 @@
    "en": "We need a lot of money to renovate the house."
   },
   "options": [
-   "Renovierung",
+   "Regierung",
    "Reservierung",
-   "Regierung"
+   "Renovierung"
   ]
  },
  {
@@ -9864,9 +9864,9 @@
    "en": "I have a reservation for Friday evening."
   },
   "options": [
+   "Reparatur",
    "Reservierung",
-   "Renovierung",
-   "Reparatur"
+   "Renovierung"
   ]
  },
  {
@@ -10200,8 +10200,8 @@
   },
   "options": [
    "erwachsen",
-   "erwartet",
-   "erwähnt"
+   "erwähnt",
+   "erwartet"
   ]
  },
  {
@@ -10221,9 +10221,9 @@
    "en": "I only saw him briefly."
   },
   "options": [
+   "gesetzt",
    "gesehen",
-   "gesucht",
-   "gesetzt"
+   "gesucht"
   ]
  },
  {
@@ -10243,9 +10243,9 @@
    "en": "The concert is sold out."
   },
   "options": [
+   "ausgefallen",
    "ausverkauft",
-   "ausgegangen",
-   "ausgefallen"
+   "ausgegangen"
   ]
  },
  {
@@ -10287,9 +10287,9 @@
    "en": "We got lost in the forest."
   },
   "options": [
-   "verlaufen",
+   "verfahren zu",
    "verlaufen haben",
-   "verfahren zu"
+   "verlaufen"
   ]
  },
  {
@@ -10309,9 +10309,9 @@
    "en": "We got lost driving and arrived late."
   },
   "options": [
-   "verfahren",
    "verlaufen",
-   "verfallen"
+   "verfallen",
+   "verfahren"
   ]
  },
  {
@@ -10331,9 +10331,9 @@
    "en": "I misspoke."
   },
   "options": [
+   "verhört",
    "versprochen",
-   "verschrieben",
-   "verhört"
+   "verschrieben"
   ]
  },
  {
@@ -10353,9 +10353,9 @@
    "en": "He promised me he'd come."
   },
   "options": [
-   "versprochen",
+   "versprach",
    "versprechen",
-   "versprach"
+   "versprochen"
   ]
  },
  {
@@ -10653,8 +10653,8 @@
    "en": "That seems strange to me."
   },
   "options": [
-   "vor",
    "an",
+   "vor",
    "auf"
   ]
  },
@@ -10697,8 +10697,8 @@
    "en": "I'm shattered."
   },
   "options": [
-   "kaputt",
    "gebrochen",
+   "kaputt",
    "zerstört"
   ]
  },
@@ -10719,8 +10719,8 @@
    "en": "Break a leg!"
   },
   "options": [
-   "Beinbruch",
    "Armbruch",
+   "Beinbruch",
    "Kopfbruch"
   ]
  },
@@ -10742,8 +10742,8 @@
   },
   "options": [
    "einfach",
-   "schwierig",
-   "lustig"
+   "lustig",
+   "schwierig"
   ]
  },
  {
@@ -10763,9 +10763,9 @@
    "en": "She got out of bed on the wrong side."
   },
   "options": [
-   "aufgestanden",
    "angekommen",
-   "ausgestiegen"
+   "ausgestiegen",
+   "aufgestanden"
   ]
  },
  {
@@ -10808,8 +10808,8 @@
   },
   "options": [
    "mit",
-   "über",
-   "von"
+   "von",
+   "über"
   ]
  },
  {
@@ -10830,8 +10830,8 @@
   },
   "options": [
    "mit",
-   "an",
-   "zu"
+   "zu",
+   "an"
   ]
  },
  {
@@ -10873,9 +10873,9 @@
    "en": "He's in love with his colleague."
   },
   "options": [
-   "in",
+   "auf",
    "an",
-   "auf"
+   "in"
   ]
  },
  {
@@ -10895,9 +10895,9 @@
    "en": "I'm curious about the film."
   },
   "options": [
+   "für",
    "auf",
-   "über",
-   "für"
+   "über"
   ]
  },
  {
@@ -10917,8 +10917,8 @@
    "en": "Are you angry with me?"
   },
   "options": [
-   "auf",
    "mit",
+   "auf",
    "über"
   ]
  },
@@ -10974,8 +10974,8 @@
   },
   "options": [
    "lasse",
-   "lässt",
-   "lassen"
+   "lassen",
+   "lässt"
   ]
  },
  {
@@ -10996,8 +10996,8 @@
   },
   "options": [
    "lässt",
-   "lasst",
-   "lasse"
+   "lasse",
+   "lasst"
   ]
  },
  {
@@ -11017,9 +11017,9 @@
    "en": "Leave me alone!"
   },
   "options": [
+   "Lasse",
    "Lass",
-   "Lässt",
-   "Lasse"
+   "Lässt"
   ]
  },
  {
@@ -11039,9 +11039,9 @@
    "en": "I left my umbrella on the bus."
   },
   "options": [
-   "liegen lassen",
+   "liegen lässt",
    "gelegen lassen",
-   "liegen lässt"
+   "liegen lassen"
   ],
   "alternatives": [
    "liegen gelassen"
@@ -11082,9 +11082,9 @@
    "en": "Can you tell me where the station is?"
   },
   "options": [
-   "ist",
+   "bist",
    "sein",
-   "bist"
+   "ist"
   ]
  },
  {
@@ -11104,9 +11104,9 @@
    "en": "I don't know whether he has time."
   },
   "options": [
-   "ob",
    "wenn",
-   "dass"
+   "dass",
+   "ob"
   ]
  },
  {
@@ -11126,9 +11126,9 @@
    "en": "Do you know how much it costs?"
   },
   "options": [
-   "kostet",
+   "kostet es",
    "kosten",
-   "kostet es"
+   "kostet"
   ]
  },
  {
@@ -11148,8 +11148,8 @@
    "en": "I wonder why she didn't come."
   },
   "options": [
-   "gekommen",
    "kommt",
+   "gekommen",
    "kam"
   ]
  },
@@ -11218,9 +11218,9 @@
    "en": "free → freedom"
   },
   "options": [
-   "Freiheit",
    "Freikeit",
-   "Freiung"
+   "Freiung",
+   "Freiheit"
   ]
  },
  {
@@ -11241,8 +11241,8 @@
   },
   "options": [
    "Möglichkeit",
-   "Möglichheit",
-   "Möglichung"
+   "Möglichung",
+   "Möglichheit"
   ]
  },
  {
@@ -11262,9 +11262,9 @@
    "en": "to live → flat"
   },
   "options": [
-   "Wohnung",
+   "Wohnkeit",
    "Wohnheit",
-   "Wohnkeit"
+   "Wohnung"
   ]
  },
  {
@@ -11284,9 +11284,9 @@
    "en": "A man who teaches is a teacher."
   },
   "options": [
+   "Lehre",
    "Lehrer",
-   "Lehrung",
-   "Lehre"
+   "Lehrung"
   ]
  },
  {
@@ -11306,9 +11306,9 @@
    "en": "The opposite of \"friendly\" is \"unfriendly\"."
   },
   "options": [
-   "unfreundlich",
    "nichtfreundlich",
-   "missfreundlich"
+   "missfreundlich",
+   "unfreundlich"
   ]
  },
  {
@@ -11328,9 +11328,9 @@
    "en": "A table for writing is a desk."
   },
   "options": [
+   "Schreibertisch",
    "Schreibtisch",
-   "Tischschreib",
-   "Schreibertisch"
+   "Tischschreib"
   ]
  },
  {
@@ -11384,9 +11384,9 @@
    "en": "I have a job interview with a company tomorrow."
   },
   "options": [
-   "Vorstellungsgespräch",
+   "Gesprächsvorstellung",
    "Vorstellung",
-   "Gesprächsvorstellung"
+   "Vorstellungsgespräch"
   ]
  },
  {
@@ -11406,9 +11406,9 @@
    "en": "An application includes a cover letter and a CV."
   },
   "options": [
+   "Lauf",
    "Lebenslauf",
-   "Lebensweg",
-   "Lauf"
+   "Lebensweg"
   ]
  },
  {
@@ -11428,9 +11428,9 @@
    "en": "I work part-time, only 20 hours a week."
   },
   "options": [
-   "Teilzeit",
+   "Halbzeit",
    "Vollzeit",
-   "Halbzeit"
+   "Teilzeit"
   ]
  },
  {
@@ -11450,9 +11450,9 @@
    "en": "My colleagues are very nice. We often eat together."
   },
   "options": [
-   "Kollegen",
+   "Kollegens",
    "Kollege",
-   "Kollegens"
+   "Kollegen"
   ]
  },
  {
@@ -11472,9 +11472,9 @@
    "en": "He's been unemployed for a year and is looking for work."
   },
   "options": [
-   "arbeitslos",
    "arbeitsfrei",
-   "arbeitslosig"
+   "arbeitslosig",
+   "arbeitslos"
   ]
  },
  {
@@ -11494,9 +11494,9 @@
    "en": "I'm applying for the sales assistant job."
   },
   "options": [
+   "werbe",
    "bewerbe",
-   "bewirbe",
-   "werbe"
+   "bewirbe"
   ]
  },
  {
@@ -11555,8 +11555,8 @@
    "en": "Can you download the file?"
   },
   "options": [
-   "herunterladen",
    "runterlad",
+   "herunterladen",
    "heruntergeladen"
   ]
  },
@@ -11577,8 +11577,8 @@
    "en": "I've forgotten my password. How can I log in?"
   },
   "options": [
-   "Passwort",
    "Passport",
+   "Passwort",
    "Wortpass"
   ]
  },
@@ -11660,8 +11660,8 @@
    "en": "We should use less energy."
   },
   "options": [
-   "verbrauchen",
    "gebrauchen",
+   "verbrauchen",
    "brauchen nicht"
   ]
  },
@@ -11682,9 +11682,9 @@
    "en": "I cycle, it's good for the environment."
   },
   "options": [
-   "Umwelt",
+   "Welt um",
    "Umgebung",
-   "Welt um"
+   "Umwelt"
   ]
  },
  {
@@ -11744,8 +11744,8 @@
   },
   "options": [
    "dass",
-   "das",
-   "ob"
+   "ob",
+   "das"
   ]
  },
  {
@@ -11765,8 +11765,8 @@
    "en": "I see that differently."
   },
   "options": [
-   "Meinung",
    "Meinen",
+   "Meinung",
    "Mein"
   ]
  },
@@ -11788,8 +11788,8 @@
   },
   "options": [
    "leid",
-   "leicht",
-   "lieb"
+   "lieb",
+   "leicht"
   ]
  },
  {
@@ -11809,9 +11809,9 @@
    "en": "I was very happy about your message."
   },
   "options": [
-   "über",
+   "an",
    "auf",
-   "an"
+   "über"
   ]
  },
  {
@@ -11832,8 +11832,8 @@
   },
   "options": [
    "über",
-   "auf",
-   "an"
+   "an",
+   "auf"
   ]
  },
  {
@@ -11853,8 +11853,8 @@
    "en": "I don't mind. Do what you want."
   },
   "options": [
-   "egal",
    "eben",
+   "egal",
    "eigen"
   ]
  },
@@ -11899,8 +11899,8 @@
    "en": "Dear Sir or Madam,"
   },
   "options": [
-   "geehrte",
    "geehrten",
+   "geehrte",
    "geehrter"
   ]
  },
@@ -11921,9 +11921,9 @@
    "en": "Dear Mr Müller,"
   },
   "options": [
-   "Herr",
+   "Herren",
    "Herrn",
-   "Herren"
+   "Herr"
   ]
  },
  {
@@ -11943,9 +11943,9 @@
    "en": "I look forward to your reply."
   },
   "options": [
+   "freut",
    "freue",
-   "freuen",
-   "freut"
+   "freuen"
   ]
  },
  {
@@ -11965,9 +11965,9 @@
    "en": "Love, Ana"
   },
   "options": [
-   "Liebe",
    "Lieber",
-   "Lieben"
+   "Lieben",
+   "Liebe"
   ]
  },
  {
@@ -11987,9 +11987,9 @@
    "en": "Please find my CV attached."
   },
   "options": [
-   "Anhang",
+   "Hang",
    "Anfang",
-   "Hang"
+   "Anhang"
   ]
  },
  {
@@ -12026,9 +12026,9 @@
    "en": "I have to submit the application by the end of the month."
   },
   "options": [
-   "einreichen",
    "einrichten",
-   "einreisen"
+   "einreisen",
+   "einreichen"
   ]
  },
  {
@@ -12048,9 +12048,9 @@
    "en": "We've furnished the new flat nicely."
   },
   "options": [
+   "eingereist",
    "eingerichtet",
-   "eingereicht",
-   "eingereist"
+   "eingereicht"
   ]
  },
  {
@@ -12070,9 +12070,9 @@
    "en": "She needs a visa for entry into Germany."
   },
   "options": [
+   "Einladung",
    "Einreise",
-   "Einrichtung",
-   "Einladung"
+   "Einrichtung"
   ]
  },
  {
@@ -12092,9 +12092,9 @@
    "en": "The museum is an important cultural institution."
   },
   "options": [
-   "Einrichtung",
+   "Eintragung",
    "Einreise",
-   "Eintragung"
+   "Einrichtung"
   ]
  },
  {
@@ -12114,8 +12114,8 @@
    "en": "He has a bad conscience because he lied."
   },
   "options": [
-   "Gewissen",
    "Gewicht",
+   "Gewissen",
    "Gewitter"
   ]
  },
@@ -12136,8 +12136,8 @@
    "en": "There's a thunderstorm. Stay inside!"
   },
   "options": [
-   "Gewitter",
    "Gewissen",
+   "Gewitter",
    "Gewinn"
   ]
  },
@@ -12159,8 +12159,8 @@
   },
   "options": [
    "Gewinn",
-   "Gewitter",
-   "Gewicht"
+   "Gewicht",
+   "Gewitter"
   ]
  },
  {
@@ -12180,9 +12180,9 @@
    "en": "Watch your weight!"
   },
   "options": [
-   "Gewicht",
    "Gewissen",
-   "Gericht"
+   "Gericht",
+   "Gewicht"
   ]
  },
  {
@@ -12202,9 +12202,9 @@
    "en": "We should compare the costs with the benefits."
   },
   "options": [
-   "vergleichen",
+   "vergeben",
    "verbinden",
-   "vergeben"
+   "vergleichen"
   ]
  },
  {
@@ -12224,8 +12224,8 @@
    "en": "I can forgive you."
   },
   "options": [
-   "verzeihen",
    "verzichten",
+   "verzeihen",
    "verzweifeln"
   ]
  },
@@ -12247,8 +12247,8 @@
   },
   "options": [
    "verzichte",
-   "verzeihe",
-   "verzweifle"
+   "verzweifle",
+   "verzeihe"
   ]
  },
  {
@@ -12268,9 +12268,9 @@
    "en": "The flat is close to the station."
   },
   "options": [
-   "nah",
    "nahe bei zu",
-   "nächst"
+   "nächst",
+   "nah"
   ]
  },
  {
@@ -12290,9 +12290,9 @@
    "en": "Can you help me? I don't understand the task."
   },
   "options": [
-   "helfen",
    "hoffen",
-   "halten"
+   "halten",
+   "helfen"
   ]
  },
  {
@@ -12312,9 +12312,9 @@
    "en": "We arrange to meet at the café round the corner."
   },
   "options": [
+   "verändern",
    "verabreden",
-   "verabschieden",
-   "verändern"
+   "verabschieden"
   ]
  },
  {
@@ -12335,8 +12335,8 @@
   },
   "options": [
    "verabschiedet",
-   "verabredet",
-   "verändert"
+   "verändert",
+   "verabredet"
   ]
  },
  {
@@ -12378,8 +12378,8 @@
    "en": "I'm sure we'll manage."
   },
   "options": [
-   "sicher",
    "sichere",
+   "sicher",
    "sicherlich"
   ]
  },
@@ -12401,8 +12401,8 @@
   },
   "options": [
    "sicher",
-   "sauer",
-   "sauber machen"
+   "sauber machen",
+   "sauer"
   ]
  },
  {
@@ -12422,9 +12422,9 @@
    "en": "Thank you for your understanding."
   },
   "options": [
-   "Verständnis",
+   "Verhalten",
    "Vertrauen",
-   "Verhalten"
+   "Verständnis"
   ]
  },
  {
@@ -12466,9 +12466,9 @@
    "en": "No relationship works without trust."
   },
   "options": [
+   "Verkehr",
    "Vertrauen",
-   "Verhalten",
-   "Verkehr"
+   "Verhalten"
   ]
  },
  {
@@ -12488,8 +12488,8 @@
    "en": "Traffic in the city is very heavy in the morning."
   },
   "options": [
-   "Verkehr",
    "Vertrag",
+   "Verkehr",
    "Verlag"
   ]
  },
@@ -12510,9 +12510,9 @@
    "en": "I signed the contract."
   },
   "options": [
-   "Vertrag",
+   "Vortrag",
    "Verkehr",
-   "Vortrag"
+   "Vertrag"
   ]
  },
  {
@@ -12554,9 +12554,9 @@
    "en": "The book is published by a big publisher."
   },
   "options": [
-   "Verlag",
+   "Vertrag",
    "Verkehr",
-   "Vertrag"
+   "Verlag"
   ]
  },
  {
@@ -12577,8 +12577,8 @@
   },
   "options": [
    "erholsames",
-   "erholtes",
-   "erholendes"
+   "erholendes",
+   "erholtes"
   ]
  },
  {
@@ -12598,9 +12598,9 @@
    "en": "After the holiday I feel well rested."
   },
   "options": [
-   "erholt",
+   "erholend",
    "erholsam",
-   "erholend"
+   "erholt"
   ]
  },
  {
@@ -12620,9 +12620,9 @@
    "en": "I'm amazed how fast time flies."
   },
   "options": [
-   "erstaunt",
    "erschöpft",
-   "erlaubt"
+   "erlaubt",
+   "erstaunt"
   ]
  },
  {
@@ -12665,8 +12665,8 @@
   },
   "options": [
    "erfüllt",
-   "erschöpft",
-   "erzählt"
+   "erzählt",
+   "erschöpft"
   ]
  },
  {
@@ -12686,9 +12686,9 @@
    "en": "The doctor recommended exercise."
   },
   "options": [
-   "empfohlen",
+   "empfunden",
    "empfangen",
-   "empfunden"
+   "empfohlen"
   ]
  },
  {
@@ -12708,8 +12708,8 @@
    "en": "We were received very warmly."
   },
   "options": [
-   "empfangen",
    "empfohlen",
+   "empfangen",
    "empfunden"
   ]
  },
@@ -12730,9 +12730,9 @@
    "en": "I find that very rude."
   },
   "options": [
-   "empfinde",
    "empfange",
-   "empfehle"
+   "empfehle",
+   "empfinde"
   ]
  },
  {
@@ -18484,8 +18484,8 @@
   },
   "options": [
    "wird",
-   "ist",
-   "hat"
+   "hat",
+   "ist"
   ]
  },
  {
@@ -18527,9 +18527,9 @@
    "en": "The window has been opened."
   },
   "options": [
-   "worden",
    "geworden",
-   "wurde"
+   "wurde",
+   "worden"
   ]
  },
  {
@@ -18549,8 +18549,8 @@
    "en": "The book was written by a young author."
   },
   "options": [
-   "von",
    "durch",
+   "von",
    "mit"
   ]
  },
@@ -18571,8 +18571,8 @@
    "en": "The city was destroyed by an earthquake."
   },
   "options": [
-   "durch",
    "von",
+   "durch",
    "mit"
   ]
  },
@@ -18593,8 +18593,8 @@
    "en": "The shops are closed on Sundays."
   },
   "options": [
-   "sind",
    "werden",
+   "sind",
    "wurden"
   ]
  },
@@ -18637,8 +18637,8 @@
    "en": "The form must be filled in."
   },
   "options": [
-   "werden",
    "worden",
+   "werden",
    "wird"
   ]
  },
@@ -18660,8 +18660,8 @@
   },
   "options": [
    "dem",
-   "den",
-   "der"
+   "der",
+   "den"
   ]
  },
  {
@@ -18681,9 +18681,9 @@
    "en": "The friend I gave a book to was pleased."
   },
   "options": [
+   "denen",
    "der",
-   "die",
-   "denen"
+   "die"
   ]
  },
  {
@@ -18703,8 +18703,8 @@
    "en": "The people we met were nice."
   },
   "options": [
-   "die",
    "denen",
+   "die",
    "deren"
   ]
  },
@@ -18725,9 +18725,9 @@
    "en": "The neighbours we're partying with are fun."
   },
   "options": [
-   "denen",
    "die",
-   "deren"
+   "deren",
+   "denen"
   ]
  },
  {
@@ -18769,9 +18769,9 @@
    "en": "The woman whose son is in my class is a doctor."
   },
   "options": [
+   "der",
    "deren",
-   "dessen",
-   "der"
+   "dessen"
   ]
  },
  {
@@ -18791,8 +18791,8 @@
    "en": "That's all I know."
   },
   "options": [
-   "was",
    "das",
+   "was",
    "dass"
   ]
  },
@@ -18835,8 +18835,8 @@
    "en": "There's nothing that interests him."
   },
   "options": [
-   "was",
    "das",
+   "was",
    "wo"
   ]
  },
@@ -18857,9 +18857,9 @@
    "en": "The project I'm working on is exciting."
   },
   "options": [
-   "dem",
+   "den",
    "das",
-   "den"
+   "dem"
   ]
  },
  {
@@ -18879,8 +18879,8 @@
    "en": "The reason I'm calling is important."
   },
   "options": [
-   "warum",
    "was",
+   "warum",
    "wo"
   ]
  },
@@ -18901,9 +18901,9 @@
    "en": "The best thing you can do is wait."
   },
   "options": [
-   "was",
+   "dass",
    "das",
-   "dass"
+   "was"
   ]
  },
  {
@@ -18923,9 +18923,9 @@
    "en": "After I had eaten, I went for a walk."
   },
   "options": [
-   "Nachdem",
+   "Während",
    "Bevor",
-   "Während"
+   "Nachdem"
   ]
  },
  {
@@ -18946,8 +18946,8 @@
   },
   "options": [
    "Bevor",
-   "Nachdem",
-   "Seitdem"
+   "Seitdem",
+   "Nachdem"
   ]
  },
  {
@@ -18990,8 +18990,8 @@
   },
   "options": [
    "Seitdem",
-   "Bevor",
-   "Bis"
+   "Bis",
+   "Bevor"
   ]
  },
  {
@@ -19011,9 +19011,9 @@
    "en": "Wait here until I come back."
   },
   "options": [
-   "bis",
    "seit",
-   "während"
+   "während",
+   "bis"
   ]
  },
  {
@@ -19033,8 +19033,8 @@
    "en": "As soon as I'm home I'll call you."
   },
   "options": [
-   "Sobald",
    "Solange",
+   "Sobald",
    "Seitdem"
   ]
  },
@@ -19055,8 +19055,8 @@
    "en": "As long as you have a fever, stay in bed."
   },
   "options": [
-   "Solange",
    "Sobald",
+   "Solange",
    "Bevor"
   ]
  },
@@ -19077,9 +19077,9 @@
    "en": "When I was a child I lived in the country."
   },
   "options": [
-   "Als",
    "Wenn",
-   "Wann"
+   "Wann",
+   "Als"
   ]
  },
  {
@@ -19099,8 +19099,8 @@
    "en": "Whenever it rains I stay at home."
   },
   "options": [
-   "wenn",
    "als",
+   "wenn",
    "wann"
   ]
  },
@@ -19122,8 +19122,8 @@
   },
   "options": [
    "wann",
-   "wenn",
-   "als"
+   "als",
+   "wenn"
   ]
  },
  {
@@ -19144,8 +19144,8 @@
   },
   "options": [
    "um",
-   "damit",
-   "ohne"
+   "ohne",
+   "damit"
   ]
  },
  {
@@ -19166,8 +19166,8 @@
   },
   "options": [
    "damit",
-   "um",
-   "sodass zu"
+   "sodass zu",
+   "um"
   ]
  },
  {
@@ -19188,8 +19188,8 @@
   },
   "options": [
    "ohne",
-   "um",
-   "statt"
+   "statt",
+   "um"
   ]
  },
  {
@@ -19231,9 +19231,9 @@
    "en": "It rained so hard that we got wet."
   },
   "options": [
-   "dass",
+   "um",
    "damit",
-   "um"
+   "dass"
   ]
  },
  {
@@ -19253,9 +19253,9 @@
    "en": "He overslept, so he was late."
   },
   "options": [
-   "sodass",
    "damit",
-   "obwohl"
+   "obwohl",
+   "sodass"
   ]
  },
  {
@@ -19297,9 +19297,9 @@
    "en": "You can learn German by practising every day."
   },
   "options": [
-   "indem",
+   "obwohl",
    "damit",
-   "obwohl"
+   "indem"
   ]
  },
  {
@@ -19319,9 +19319,9 @@
    "en": "The more I learn, the better I understand."
   },
   "options": [
-   "desto",
    "als",
-   "so dass"
+   "so dass",
+   "desto"
   ]
  },
  {
@@ -19341,8 +19341,8 @@
    "en": "He's both intelligent and hard-working."
   },
   "options": [
-   "als auch",
    "noch",
+   "als auch",
    "oder"
   ]
  },
@@ -19363,8 +19363,8 @@
    "en": "She speaks not only Spanish but also German."
   },
   "options": [
-   "sondern",
    "aber",
+   "sondern",
    "oder"
   ]
  },
@@ -19407,9 +19407,9 @@
    "en": "If I had more money, I would buy a house."
   },
   "options": [
+   "hatte",
    "hätte",
-   "habe",
-   "hatte"
+   "habe"
   ]
  },
  {
@@ -19429,8 +19429,8 @@
    "en": "If I were you, I wouldn't do that."
   },
   "options": [
-   "wäre",
    "bin",
+   "wäre",
    "war"
   ]
  },
@@ -19451,9 +19451,9 @@
    "en": "I'd like more time for my family."
   },
   "options": [
-   "hätte",
    "habe",
-   "habe gehabt"
+   "habe gehabt",
+   "hätte"
   ]
  },
  {
@@ -19473,8 +19473,8 @@
    "en": "If only he would come!"
   },
   "options": [
-   "käme",
    "kommt",
+   "käme",
    "kam"
   ]
  },
@@ -19496,8 +19496,8 @@
   },
   "options": [
    "wäre",
-   "hätte",
-   "würde"
+   "würde",
+   "hätte"
   ]
  },
  {
@@ -19517,9 +19517,9 @@
    "en": "If you had asked me, I would have helped you."
   },
   "options": [
+   "würdest",
    "hättest",
-   "wärst",
-   "würdest"
+   "wärst"
   ]
  },
  {
@@ -19539,9 +19539,9 @@
    "en": "I shouldn't have said that."
   },
   "options": [
+   "sage",
    "sagen",
-   "gesagt",
-   "sage"
+   "gesagt"
   ]
  },
  {
@@ -19583,9 +19583,9 @@
    "en": "If I were you I'd see a doctor."
   },
   "options": [
-   "würde",
    "werde",
-   "wurde"
+   "wurde",
+   "würde"
   ]
  },
  {
@@ -19605,9 +19605,9 @@
    "en": "It would be great if you could come!"
   },
   "options": [
-   "wäre",
+   "war",
    "ist",
-   "war"
+   "wäre"
   ]
  },
  {
@@ -19671,9 +19671,9 @@
    "en": "I wish I could fly."
   },
   "options": [
+   "konnte",
    "könnte",
-   "kann",
-   "konnte"
+   "kann"
   ]
  },
  {
@@ -19693,8 +19693,8 @@
    "en": "Could you tell me the time?"
   },
   "options": [
-   "Könnten",
    "Können",
+   "Könnten",
    "Konnten"
   ]
  },
@@ -19860,9 +19860,9 @@
    "en": "I applied for the job."
   },
   "options": [
-   "um",
+   "auf",
    "für",
-   "auf"
+   "um"
   ]
  },
  {
@@ -19883,8 +19883,8 @@
   },
   "options": [
    "von",
-   "an",
-   "mit"
+   "mit",
+   "an"
   ]
  },
  {
@@ -19904,8 +19904,8 @@
    "en": "We have to get used to the new situation."
   },
   "options": [
-   "an",
    "auf",
+   "an",
    "mit"
   ]
  },
@@ -19927,8 +19927,8 @@
   },
   "options": [
    "für",
-   "über",
-   "wegen von"
+   "wegen von",
+   "über"
   ]
  },
  {
@@ -19948,9 +19948,9 @@
    "en": "She looks after her sick mother."
   },
   "options": [
+   "an",
    "um",
-   "für",
-   "an"
+   "für"
   ]
  },
  {
@@ -19970,9 +19970,9 @@
    "en": "I like remembering my childhood."
   },
   "options": [
+   "über",
    "an",
-   "von",
-   "über"
+   "von"
   ]
  },
  {
@@ -19992,8 +19992,8 @@
    "en": "We discussed the problem for a long time."
   },
   "options": [
-   "über",
    "von",
+   "über",
    "an"
   ]
  },
@@ -20014,9 +20014,9 @@
    "en": "Many people suffer from stress."
   },
   "options": [
-   "unter",
    "an",
-   "von"
+   "von",
+   "unter"
   ]
  },
  {
@@ -20102,9 +20102,9 @@
    "en": "I thought about your question."
   },
   "options": [
-   "über",
+   "von",
    "an",
-   "von"
+   "über"
   ]
  },
  {
@@ -20146,9 +20146,9 @@
    "en": "He insists on an apology."
   },
   "options": [
+   "in",
    "auf",
-   "aus",
-   "in"
+   "aus"
   ]
  },
  {
@@ -20168,9 +20168,9 @@
    "en": "She split up with her boyfriend."
   },
   "options": [
-   "von",
    "mit",
-   "aus"
+   "aus",
+   "von"
   ]
  },
  {
@@ -20190,9 +20190,9 @@
    "en": "I'm counting on your help."
   },
   "options": [
-   "mit",
+   "an",
    "auf",
-   "an"
+   "mit"
   ]
  },
  {
@@ -20212,9 +20212,9 @@
    "en": "The child asks for his mother."
   },
   "options": [
-   "nach",
+   "über",
    "um",
-   "über"
+   "nach"
   ]
  },
  {
@@ -20234,9 +20234,9 @@
    "en": "We deal with modern art."
   },
   "options": [
+   "für",
    "mit",
-   "an",
-   "für"
+   "an"
   ]
  },
  {
@@ -20256,9 +20256,9 @@
    "en": "I don't think much of this idea."
   },
   "options": [
-   "von",
+   "an",
    "über",
-   "an"
+   "von"
   ]
  },
  {
@@ -20278,9 +20278,9 @@
    "en": "He was mistaken for a colleague."
   },
   "options": [
-   "mit",
    "von",
-   "an"
+   "an",
+   "mit"
   ]
  },
  {
@@ -20301,8 +20301,8 @@
   },
   "options": [
    "auf",
-   "über",
-   "von"
+   "von",
+   "über"
   ]
  },
  {
@@ -20322,9 +20322,9 @@
    "en": "He's married to a doctor."
   },
   "options": [
+   "zu",
    "mit",
-   "an",
-   "zu"
+   "an"
   ]
  },
  {
@@ -20345,8 +20345,8 @@
   },
   "options": [
    "an",
-   "für",
-   "über"
+   "über",
+   "für"
   ]
  },
  {
@@ -20366,9 +20366,9 @@
    "en": "I'm tired from the long day."
   },
   "options": [
-   "von",
    "über",
-   "an"
+   "an",
+   "von"
   ]
  },
  {
@@ -20388,9 +20388,9 @@
    "en": "We're glad about the good news."
   },
   "options": [
-   "über",
+   "von",
    "auf",
-   "von"
+   "über"
   ]
  },
  {
@@ -20410,8 +20410,8 @@
    "en": "He's jealous of his brother."
   },
   "options": [
-   "auf",
    "über",
+   "auf",
    "an"
   ]
  },
@@ -20432,9 +20432,9 @@
    "en": "Are you satisfied with your job?"
   },
   "options": [
-   "mit",
    "über",
-   "von"
+   "von",
+   "mit"
   ]
  },
  {
@@ -20454,8 +20454,8 @@
    "en": "I'm not responsible for this problem."
   },
   "options": [
-   "für",
    "über",
+   "für",
    "an"
   ]
  },
@@ -20476,9 +20476,9 @@
    "en": "She's angry with me."
   },
   "options": [
-   "auf",
+   "über",
    "mit",
-   "über"
+   "auf"
   ]
  },
  {
@@ -20498,8 +20498,8 @@
    "en": "The city is known for its churches."
   },
   "options": [
-   "für",
    "über",
+   "für",
    "von"
   ]
  },
@@ -20520,9 +20520,9 @@
    "en": "I can't wait for the result."
   },
   "options": [
-   "auf",
+   "an",
    "über",
-   "an"
+   "auf"
   ]
  },
  {
@@ -20542,9 +20542,9 @@
    "en": "He's dependent on his parents."
   },
   "options": [
-   "von",
+   "auf",
    "an",
-   "auf"
+   "von"
   ]
  },
  {
@@ -20565,8 +20565,8 @@
   },
   "options": [
    "für",
-   "auf",
-   "zu der"
+   "zu der",
+   "auf"
   ]
  },
  {
@@ -20586,9 +20586,9 @@
    "en": "I'm convinced of his innocence."
   },
   "options": [
-   "von",
    "über",
-   "an"
+   "an",
+   "von"
   ]
  },
  {
@@ -20608,9 +20608,9 @@
    "en": "Unemployment in Germany is around five percent."
   },
   "options": [
-   "Arbeitslosigkeit",
    "Arbeitsstelle",
-   "Arbeitszeit"
+   "Arbeitszeit",
+   "Arbeitslosigkeit"
   ]
  },
  {
@@ -20630,8 +20630,8 @@
    "en": "In the country mainly older people live."
   },
   "options": [
-   "ältere",
    "älteste",
+   "ältere",
    "alter"
   ]
  },
@@ -20652,9 +20652,9 @@
    "en": "In the election citizens choose a new parliament."
   },
   "options": [
-   "Wahl",
+   "Wähler",
    "Wahrheit",
-   "Wähler"
+   "Wahl"
   ]
  },
  {
@@ -20674,9 +20674,9 @@
    "en": "Many people volunteer for others."
   },
   "options": [
-   "ehrenamtlich",
    "hauptberuflich",
-   "zufällig"
+   "zufällig",
+   "ehrenamtlich"
   ]
  },
  {
@@ -20697,8 +20697,8 @@
   },
   "options": [
    "Preise",
-   "Preisen",
-   "Prise"
+   "Prise",
+   "Preisen"
   ]
  },
  {
@@ -20718,9 +20718,9 @@
    "en": "There are many immigrants in the city."
   },
   "options": [
-   "Einwanderer",
    "Einwohner von",
-   "Einkäufer"
+   "Einkäufer",
+   "Einwanderer"
   ]
  },
  {
@@ -20740,9 +20740,9 @@
    "en": "Berlin's population is about 3.7 million."
   },
   "options": [
-   "Einwohnerzahl",
    "Einwohner",
-   "Einzahl"
+   "Einzahl",
+   "Einwohnerzahl"
   ]
  },
  {
@@ -20763,8 +20763,8 @@
   },
   "options": [
    "Gleichberechtigung",
-   "Gleichgültigkeit",
-   "Gleichgewicht"
+   "Gleichgewicht",
+   "Gleichgültigkeit"
   ]
  },
  {
@@ -20784,9 +20784,9 @@
    "en": "The government passed a new law."
   },
   "options": [
+   "Gespräch",
    "Gesetz",
-   "Gesicht",
-   "Gespräch"
+   "Gesicht"
   ]
  },
  {
@@ -20806,8 +20806,8 @@
    "en": "He broke the rules."
   },
   "options": [
-   "verstoßen",
    "verstanden",
+   "verstoßen",
    "versprochen"
   ]
  },
@@ -21008,9 +21008,9 @@
    "en": "I forgot to call you."
   },
   "options": [
-   "anzurufen",
    "zu anrufen",
-   "anrufen"
+   "anrufen",
+   "anzurufen"
   ]
  },
  {
@@ -21030,9 +21030,9 @@
    "en": "It isn't easy to find a flat."
   },
   "options": [
-   "zu finden",
+   "zufinden",
    "finden",
-   "zufinden"
+   "zu finden"
   ]
  },
  {
@@ -21052,9 +21052,9 @@
    "en": "He promised to be on time."
   },
   "options": [
+   "zu ist",
    "zu sein",
-   "sein",
-   "zu ist"
+   "sein"
   ]
  },
  {
@@ -21074,9 +21074,9 @@
    "en": "I recommend you drink more water."
   },
   "options": [
-   "zu trinken",
    "trinken",
-   "getrunken"
+   "getrunken",
+   "zu trinken"
   ]
  },
  {
@@ -21096,9 +21096,9 @@
    "en": "Unfortunately I can't come tomorrow."
   },
   "options": [
-   "kommen",
    "zu kommen",
-   "gekommen"
+   "gekommen",
+   "kommen"
   ]
  },
  {
@@ -21118,9 +21118,9 @@
    "en": "We decided to emigrate to Canada."
   },
   "options": [
-   "auszuwandern",
+   "auswandern",
    "zu auswandern",
-   "auswandern"
+   "auszuwandern"
   ]
  },
  {
@@ -21184,9 +21184,9 @@
    "en": "I enjoy meeting new people."
   },
   "options": [
+   "kennenlernen",
    "kennenzulernen",
-   "zu kennenlernen",
-   "kennenlernen"
+   "zu kennenlernen"
   ]
  },
  {
@@ -21206,8 +21206,8 @@
    "en": "He needn't come."
   },
   "options": [
-   "zu kommen",
    "kommen",
+   "zu kommen",
    "gekommen"
   ]
  },
@@ -21228,9 +21228,9 @@
    "en": "I have no time to read the book."
   },
   "options": [
-   "zu lesen",
+   "gelesen",
    "lesen",
-   "gelesen"
+   "zu lesen"
   ]
  },
  {
@@ -21272,9 +21272,9 @@
    "en": "He's having his bike repaired at the shop."
   },
   "options": [
-   "lässt",
    "lasst",
-   "lasse"
+   "lasse",
+   "lässt"
   ]
  },
  {
@@ -21295,8 +21295,8 @@
   },
   "options": [
    "Lass",
-   "Lässt",
-   "Lasse"
+   "Lasse",
+   "Lässt"
   ]
  },
  {
@@ -21339,8 +21339,8 @@
   },
   "options": [
    "hängen lassen",
-   "hängen gelassen zu",
-   "lassen hängen"
+   "lassen hängen",
+   "hängen gelassen zu"
   ]
  },
  {
@@ -21360,8 +21360,8 @@
    "en": "The teacher let the pupils leave early."
   },
   "options": [
-   "ließ",
    "lässt",
+   "ließ",
    "lasst"
   ]
  },
@@ -21404,9 +21404,9 @@
    "en": "Let's go!"
   },
   "options": [
+   "Lässt",
    "Lass",
-   "Lassen",
-   "Lässt"
+   "Lassen"
   ]
  },
  {
@@ -21691,8 +21691,8 @@
   },
   "options": [
    "unbefristeten",
-   "unbekannten",
-   "unbezahlten"
+   "unbezahlten",
+   "unbekannten"
   ]
  },
  {
@@ -21712,9 +21712,9 @@
    "en": "The first six months are probation."
   },
   "options": [
-   "Probezeit",
+   "Mahlzeit",
    "Freizeit",
-   "Mahlzeit"
+   "Probezeit"
   ]
  },
  {
@@ -21757,8 +21757,8 @@
   },
   "options": [
    "entlassen",
-   "entdeckt",
-   "entwickelt"
+   "entwickelt",
+   "entdeckt"
   ]
  },
  {
@@ -21779,8 +21779,8 @@
   },
   "options": [
    "Schichtdienst",
-   "Schreibtisch",
-   "Schulhof"
+   "Schulhof",
+   "Schreibtisch"
   ]
  },
  {
@@ -21800,9 +21800,9 @@
    "en": "She has a lot of sales experience."
   },
   "options": [
-   "Erfahrung",
    "Erfindung",
-   "Erholung"
+   "Erholung",
+   "Erfahrung"
   ]
  },
  {
@@ -21822,8 +21822,8 @@
    "en": "He's doing an internship at a newspaper."
   },
   "options": [
-   "Praktikum",
    "Prädikat",
+   "Praktikum",
    "Programm"
   ]
  },
@@ -21844,9 +21844,9 @@
    "en": "The working atmosphere is very good."
   },
   "options": [
+   "Arbeitsagentur",
    "Arbeitsatmosphäre",
-   "Arbeitslosigkeit",
-   "Arbeitsagentur"
+   "Arbeitslosigkeit"
   ]
  },
  {
@@ -21866,9 +21866,9 @@
    "en": "I want to develop professionally."
   },
   "options": [
+   "beruhigt",
    "beruflich",
-   "berühmt",
-   "beruhigt"
+   "berühmt"
   ]
  },
  {
@@ -21889,8 +21889,8 @@
   },
   "options": [
    "selbstständig",
-   "selbstverständlich",
-   "selbstbewusst"
+   "selbstbewusst",
+   "selbstverständlich"
   ]
  },
  {
@@ -21910,8 +21910,8 @@
    "en": "You get help finding work at the job centre."
   },
   "options": [
-   "Arbeitsagentur",
    "Arbeitskleidung",
+   "Arbeitsagentur",
    "Arbeitszeit"
   ]
  },
@@ -21954,8 +21954,8 @@
    "en": "She shares lots of photos on social networks."
   },
   "options": [
-   "Netzwerken",
    "Nachrichten",
+   "Netzwerken",
    "Nummern"
   ]
  },
@@ -21976,8 +21976,8 @@
    "en": "The newspaper published an article about the accident."
   },
   "options": [
-   "Artikel",
    "Anruf",
+   "Artikel",
    "Ausflug"
   ]
  },
@@ -22064,8 +22064,8 @@
    "en": "I find all the TV adverts annoying."
   },
   "options": [
-   "Werbung",
    "Wetter",
+   "Werbung",
    "Wahrheit"
   ]
  },
@@ -22109,8 +22109,8 @@
   },
   "options": [
    "Datenschutz",
-   "Datenbank",
-   "Datum"
+   "Datum",
+   "Datenbank"
   ]
  },
  {
@@ -22130,9 +22130,9 @@
    "en": "The report was broadcast live on the radio."
   },
   "options": [
-   "gesendet",
    "gesandt worden",
-   "gesondert"
+   "gesondert",
+   "gesendet"
   ]
  },
  {
@@ -22174,9 +22174,9 @@
    "en": "I'm insured with AOK."
   },
   "options": [
-   "versichert",
+   "verheiratet",
    "verletzt",
-   "verheiratet"
+   "versichert"
   ]
  },
  {
@@ -22196,8 +22196,8 @@
    "en": "You can get vaccinated against flu."
   },
   "options": [
-   "impfen",
    "helfen",
+   "impfen",
    "essen"
   ]
  },
@@ -22218,9 +22218,9 @@
    "en": "He's allergic to nuts."
   },
   "options": [
-   "allergisch",
+   "altmodisch",
    "alltäglich",
-   "altmodisch"
+   "allergisch"
   ]
  },
  {
@@ -22263,8 +22263,8 @@
   },
   "options": [
    "verstaucht",
-   "verkauft",
-   "verbraucht"
+   "verbraucht",
+   "verkauft"
   ]
  },
  {
@@ -22284,8 +22284,8 @@
    "en": "To stay healthy you should eat a balanced diet."
   },
   "options": [
-   "ausgewogen",
    "ausgeschaltet",
+   "ausgewogen",
    "ausgezogen"
   ]
  },
@@ -22306,9 +22306,9 @@
    "en": "Smoking is harmful to your health."
   },
   "options": [
+   "nötig",
    "schädlich",
-   "nützlich",
-   "nötig"
+   "nützlich"
   ]
  },
  {
@@ -22328,9 +22328,9 @@
    "en": "In an emergency call 112. The ambulance comes."
   },
   "options": [
-   "Krankenwagen",
+   "Kühlwagen",
    "Kinderwagen",
-   "Kühlwagen"
+   "Krankenwagen"
   ]
  },
  {
@@ -22351,8 +22351,8 @@
   },
   "options": [
    "untersucht",
-   "unterschrieben",
-   "unterrichtet"
+   "unterrichtet",
+   "unterschrieben"
   ]
  },
  {
@@ -22372,9 +22372,9 @@
    "en": "I take these tablets for headaches."
   },
   "options": [
+   "Kopfkissen",
    "Kopfschmerzen",
-   "Kopfhörer",
-   "Kopfkissen"
+   "Kopfhörer"
   ]
  },
  {
@@ -22394,8 +22394,8 @@
    "en": "We saw a great play at the theatre."
   },
   "options": [
-   "Stück",
    "Stuhl",
+   "Stück",
    "Stück Brot"
   ]
  },
@@ -22416,9 +22416,9 @@
    "en": "The exhibition shows paintings by Frida Kahlo."
   },
   "options": [
+   "Aussprache",
    "Ausstellung",
-   "Ausbildung",
-   "Aussprache"
+   "Ausbildung"
   ]
  },
  {
@@ -22438,8 +22438,8 @@
    "en": "We bought the tickets online."
   },
   "options": [
-   "Eintrittskarten",
    "Einkaufszettel",
+   "Eintrittskarten",
    "Eintragungen"
   ]
  },
@@ -22460,9 +22460,9 @@
    "en": "The audience applauded for a long time."
   },
   "options": [
-   "geklatscht",
    "geklettert",
-   "geklingelt"
+   "geklingelt",
+   "geklatscht"
   ]
  },
  {
@@ -22482,9 +22482,9 @@
    "en": "She plays violin in an orchestra."
   },
   "options": [
+   "Ort",
    "Orchester",
-   "Ordner",
-   "Ort"
+   "Ordner"
   ]
  },
  {
@@ -22504,9 +22504,9 @@
    "en": "The novel was translated into many languages."
   },
   "options": [
+   "übertrieben",
    "übersetzt",
-   "übernommen",
-   "übertrieben"
+   "übernommen"
   ]
  },
  {
@@ -22549,8 +22549,8 @@
   },
   "options": [
    "Verein",
-   "Vertrag",
-   "Verkehr"
+   "Verkehr",
+   "Vertrag"
   ]
  },
  {
@@ -22592,9 +22592,9 @@
    "en": "The performance was sold out."
   },
   "options": [
+   "Vorspeise",
    "Vorstellung",
-   "Vorstadt",
-   "Vorspeise"
+   "Vorstadt"
   ]
  },
  {
@@ -22614,8 +22614,8 @@
    "en": "Utility costs are 200 euros a month."
   },
   "options": [
-   "Nebenkosten",
    "Nebenstraßen",
+   "Nebenkosten",
    "Nebensätze"
   ]
  },
@@ -22636,9 +22636,9 @@
    "en": "The landlord wants to raise the rent."
   },
   "options": [
-   "Vermieter",
+   "Vertreter",
    "Verkäufer",
-   "Vertreter"
+   "Vermieter"
   ]
  },
  {
@@ -22659,8 +22659,8 @@
   },
   "options": [
    "Kaution",
-   "Kalender",
-   "Kasse"
+   "Kasse",
+   "Kalender"
   ]
  },
  {
@@ -22702,9 +22702,9 @@
    "en": "Quiet hours start at 10 pm in our building."
   },
   "options": [
-   "Nachtruhe",
    "Nachspeise",
-   "Nachname"
+   "Nachname",
+   "Nachtruhe"
   ]
  },
  {
@@ -22724,9 +22724,9 @@
    "en": "The flat is furnished."
   },
   "options": [
-   "möbliert",
+   "mobil",
    "modern gebaut",
-   "mobil"
+   "möbliert"
   ]
  },
  {
@@ -23421,9 +23421,9 @@
    "en": "I like the colour of the dress."
   },
   "options": [
-   "des",
+   "der",
    "dem",
-   "der"
+   "des"
   ]
  },
  {
@@ -23465,9 +23465,9 @@
    "en": "Despite the bad weather we set off."
   },
   "options": [
-   "des schlechten",
+   "das schlechte",
    "dem schlechten",
-   "das schlechte"
+   "des schlechten"
   ]
  },
  {
@@ -23487,8 +23487,8 @@
    "en": "The train is cancelled because of the strike."
   },
   "options": [
-   "des",
    "dem",
+   "des",
    "den"
   ]
  },
@@ -23509,9 +23509,9 @@
    "en": "During the holidays I work."
   },
   "options": [
-   "der",
+   "die",
    "den",
-   "die"
+   "der"
   ]
  },
  {
@@ -23531,8 +23531,8 @@
    "en": "The end of the film was sad."
   },
   "options": [
-   "des",
    "dem",
+   "des",
    "der"
   ]
  },
@@ -23553,8 +23553,8 @@
    "en": "My parents' flat is big."
   },
   "options": [
-   "meiner",
    "meinen",
+   "meiner",
    "meine"
   ]
  },
@@ -23575,9 +23575,9 @@
    "en": "You must pay within a week."
   },
   "options": [
-   "einer",
+   "einen",
    "eine",
-   "einen"
+   "einer"
   ]
  },
  {
@@ -23597,9 +23597,9 @@
    "en": "Instead of the coffee I'll have tea."
   },
   "options": [
+   "den",
    "des",
-   "dem",
-   "den"
+   "dem"
   ]
  },
  {
@@ -23619,9 +23619,9 @@
    "en": "That's Monica's book."
   },
   "options": [
-   "Buch",
+   "Büchern",
    "Buches",
-   "Büchern"
+   "Buch"
   ]
  },
  {
@@ -23642,8 +23642,8 @@
   },
   "options": [
    "der",
-   "die",
-   "dem"
+   "dem",
+   "die"
   ]
  },
  {
@@ -23879,9 +23879,9 @@
    "en": "explanation"
   },
   "options": [
+   "Erklärkeit",
    "Erklärung",
-   "Erklärheit",
-   "Erklärkeit"
+   "Erklärheit"
   ]
  },
  {
@@ -23901,9 +23901,9 @@
    "en": "illness"
   },
   "options": [
-   "Krankheit",
    "Krankung",
-   "Krankkeit"
+   "Krankkeit",
+   "Krankheit"
   ]
  },
  {
@@ -23923,9 +23923,9 @@
    "en": "honesty"
   },
   "options": [
-   "Ehrlichkeit",
    "Ehrlichheit",
-   "Ehrlichung"
+   "Ehrlichung",
+   "Ehrlichkeit"
   ]
  },
  {
@@ -23945,9 +23945,9 @@
    "en": "friendly"
   },
   "options": [
-   "freundlich",
    "freundig",
-   "freundbar"
+   "freundbar",
+   "freundlich"
   ]
  },
  {
@@ -23967,9 +23967,9 @@
    "en": "edible"
   },
   "options": [
+   "essig",
    "essbar",
-   "esslich",
-   "essig"
+   "esslich"
   ]
  },
  {
@@ -23990,8 +23990,8 @@
   },
   "options": [
    "arbeitslos",
-   "arbeitsfrei",
-   "unarbeit"
+   "unarbeit",
+   "arbeitsfrei"
   ]
  },
  {
@@ -24011,8 +24011,8 @@
    "en": "unhappy"
   },
   "options": [
-   "unglücklich",
    "nichtglücklich",
+   "unglücklich",
    "missglücklich"
   ]
  },
@@ -24033,8 +24033,8 @@
    "en": "sunny"
   },
   "options": [
-   "sonnig",
    "sonnlich",
+   "sonnig",
    "sonnbar"
   ]
  },
@@ -24056,8 +24056,8 @@
   },
   "options": [
    "Leser",
-   "Lesung",
-   "Lesheit"
+   "Lesheit",
+   "Lesung"
   ]
  },
  {
@@ -24078,8 +24078,8 @@
   },
   "options": [
    "Entscheidung",
-   "Entscheidheit",
-   "Entscheid"
+   "Entscheid",
+   "Entscheidheit"
   ]
  },
  {
@@ -24099,9 +24099,9 @@
    "en": "health"
   },
   "options": [
-   "Gesundheit",
+   "Gesundkeit",
    "Gesundung",
-   "Gesundkeit"
+   "Gesundheit"
   ]
  },
  {
@@ -24121,9 +24121,9 @@
    "en": "dangerous"
   },
   "options": [
+   "gefahrbar",
    "gefährlich",
-   "gefahrig",
-   "gefahrbar"
+   "gefahrig"
   ]
  },
  {
@@ -24166,8 +24166,8 @@
   },
   "options": [
    "Pünktlichkeit",
-   "Pünktlichheit",
-   "Pünktung"
+   "Pünktung",
+   "Pünktlichheit"
   ]
  },
  {
@@ -24187,9 +24187,9 @@
    "en": "understandable"
   },
   "options": [
+   "verstandig",
    "verständlich",
-   "verstehbar",
-   "verstandig"
+   "verstehbar"
   ]
  },
  {
@@ -24209,9 +24209,9 @@
    "en": "helpless"
   },
   "options": [
-   "hilflos",
+   "hilfig",
    "hilfreich",
-   "hilfig"
+   "hilflos"
   ]
  },
  {
@@ -24231,9 +24231,9 @@
    "en": "helpful"
   },
   "options": [
-   "hilfreich",
    "hilflos",
-   "hilfbar"
+   "hilfbar",
+   "hilfreich"
   ]
  },
  {
@@ -24253,9 +24253,9 @@
    "en": "athlete"
   },
   "options": [
+   "Sportheit",
    "Sportler",
-   "Sportung",
-   "Sportheit"
+   "Sportung"
   ]
  },
  {
@@ -24275,9 +24275,9 @@
    "en": "Dear Ms Weber,"
   },
   "options": [
-   "geehrte",
    "liebe",
-   "hallo"
+   "hallo",
+   "geehrte"
   ]
  },
  {
@@ -24297,9 +24297,9 @@
    "en": "Thank you for your e-mail of 3 May."
   },
   "options": [
+   "Mailung",
    "E-Mail",
-   "Mail-E",
-   "Mailung"
+   "Mail-E"
   ]
  },
  {
@@ -24320,8 +24320,8 @@
   },
   "options": [
    "weil",
-   "denn",
-   "deshalb"
+   "deshalb",
+   "denn"
   ]
  },
  {
@@ -24341,9 +24341,9 @@
    "en": "I would be very pleased to hear from you."
   },
   "options": [
+   "wurde",
    "würde",
-   "werde",
-   "wurde"
+   "werde"
   ]
  },
  {
@@ -24407,8 +24407,8 @@
    "en": "Please find my certificates attached."
   },
   "options": [
-   "Anhang",
    "Anfang",
+   "Anhang",
    "Angebot"
   ]
  },
@@ -24429,8 +24429,8 @@
    "en": "I would appreciate a brief reply."
   },
   "options": [
-   "Rückmeldung",
    "Rückfahrt",
+   "Rückmeldung",
    "Rückseite"
   ]
  },
@@ -24451,9 +24451,9 @@
    "en": "Unfortunately I can't attend."
   },
   "options": [
+   "nehmen teil",
    "teilnehmen",
-   "teilen",
-   "nehmen teil"
+   "teilen"
   ]
  },
  {
@@ -24517,9 +24517,9 @@
    "en": "I hereby cancel my contract as of 31 March."
   },
   "options": [
-   "kündige",
    "kündigt",
-   "künde"
+   "künde",
+   "kündige"
   ]
  },
  {
@@ -24540,8 +24540,8 @@
   },
   "options": [
    "Meinung",
-   "Meine",
-   "Meinen"
+   "Meinen",
+   "Meine"
   ]
  },
  {
@@ -24561,9 +24561,9 @@
    "en": "I believe we need more cycle paths."
   },
   "options": [
-   "der",
+   "einer",
    "die",
-   "einer"
+   "der"
   ]
  },
  {
@@ -24583,9 +24583,9 @@
    "en": "I completely agree with you."
   },
   "options": [
-   "deiner",
+   "deine",
    "dein",
-   "deine"
+   "deiner"
   ]
  },
  {
@@ -24605,9 +24605,9 @@
    "en": "I see it differently."
   },
   "options": [
-   "anders",
    "andere",
-   "anderen"
+   "anderen",
+   "anders"
   ]
  },
  {
@@ -24627,8 +24627,8 @@
    "en": "On the one hand the car is practical, on the other it's expensive."
   },
   "options": [
-   "andererseits",
    "anderseits nicht",
+   "andererseits",
    "einerseits"
   ]
  },
@@ -24671,8 +24671,8 @@
    "en": "A big disadvantage is the price."
   },
   "options": [
-   "Nachteil",
    "Nachtisch",
+   "Nachteil",
    "Nachbar"
   ]
  },
@@ -24715,9 +24715,9 @@
    "en": "That's true, but you also have to think of the costs."
   },
   "options": [
-   "aber",
+   "denn",
    "sondern",
-   "denn"
+   "aber"
   ]
  },
  {
@@ -24737,8 +24737,8 @@
    "en": "I think it's terrible that many people have no water."
   },
   "options": [
-   "schlimm",
    "schlimmer",
+   "schlimm",
    "schlimmste"
   ]
  },
@@ -24759,9 +24759,9 @@
    "en": "We should use more renewable energy."
   },
   "options": [
+   "erneuernde",
    "erneuerbare",
-   "erneuerte",
-   "erneuernde"
+   "erneuerte"
   ]
  },
  {
@@ -24782,8 +24782,8 @@
   },
   "options": [
    "Klimawandel",
-   "Klimaanlage",
-   "Klimaschutz"
+   "Klimaschutz",
+   "Klimaanlage"
   ]
  },
  {
@@ -24803,9 +24803,9 @@
    "en": "Plastic in the sea is a big problem."
   },
   "options": [
-   "Problem",
+   "Produkt",
    "Programm",
-   "Produkt"
+   "Problem"
   ]
  },
  {
@@ -24825,9 +24825,9 @@
    "en": "The air in big cities is often polluted."
   },
   "options": [
+   "verschlossen",
    "verschmutzt",
-   "verschwunden",
-   "verschlossen"
+   "verschwunden"
   ]
  },
  {
@@ -24891,9 +24891,9 @@
    "en": "Many species are threatened with extinction."
   },
   "options": [
+   "Aussteigen",
    "Aussterben",
-   "Ausschlafen",
-   "Aussteigen"
+   "Ausschlafen"
   ]
  },
  {
@@ -24913,9 +24913,9 @@
    "en": "By bike you save energy and money."
   },
   "options": [
-   "Energie",
    "Erdbeeren",
-   "Erinnerungen"
+   "Erinnerungen",
+   "Energie"
   ]
  },
  {

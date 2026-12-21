@@ -17,8 +17,8 @@
   },
   "options": [
    "Dagegen",
-   "Dafür",
-   "Damit"
+   "Damit",
+   "Dafür"
   ]
  },
  {
@@ -39,8 +39,8 @@
   },
   "options": [
    "unterschätzen",
-   "unterscheiden",
-   "unterstützen"
+   "unterstützen",
+   "unterscheiden"
   ]
  },
  {
@@ -60,9 +60,9 @@
    "en": "According to a survey, 30 percent work from home."
   },
   "options": [
-   "Umfrage",
+   "Anfrage",
    "Frage",
-   "Anfrage"
+   "Umfrage"
   ]
  },
  {
@@ -82,8 +82,8 @@
    "en": "The number of electric cars has increased significantly."
   },
   "options": [
-   "zugenommen",
    "genommen zu",
+   "zugenommen",
    "angenommen"
   ]
  },
@@ -148,8 +148,8 @@
    "en": "The earlier children learn languages, the easier it is."
   },
   "options": [
-   "desto",
    "als",
+   "desto",
    "so dass"
   ]
  },
@@ -170,9 +170,9 @@
    "en": "I hereby inform you that I am ill."
   },
   "options": [
-   "informieren",
+   "sagen",
    "mitteilen",
-   "sagen"
+   "informieren"
   ]
  },
  {
@@ -236,9 +236,9 @@
    "en": "First I'd like to address the current situation."
   },
   "options": [
+   "damit",
    "darauf",
-   "darüber",
-   "damit"
+   "darüber"
   ]
  },
  {
@@ -303,8 +303,8 @@
   },
   "options": [
    "erhebliche",
-   "erhebende",
-   "erhobene"
+   "erhobene",
+   "erhebende"
   ]
  },
  {
@@ -343,8 +343,8 @@
   },
   "options": [
    "ergänzen",
-   "ergänzt",
-   "ergänzung"
+   "ergänzung",
+   "ergänzt"
   ]
  },
  {
@@ -364,8 +364,8 @@
    "en": "May I interrupt you briefly?"
   },
   "options": [
-   "unterbrechen",
    "brechen",
+   "unterbrechen",
    "abbrechen"
   ]
  },
@@ -386,9 +386,9 @@
    "en": "I have to disagree with you there."
   },
   "options": [
-   "widersprechen",
    "versprechen",
-   "besprechen"
+   "besprechen",
+   "widersprechen"
   ]
  },
  {
@@ -409,8 +409,8 @@
   },
   "options": [
    "davon",
-   "darauf",
-   "dafür"
+   "dafür",
+   "darauf"
   ]
  },
  {
@@ -431,8 +431,8 @@
   },
   "options": [
    "bitte",
-   "frage",
-   "sage"
+   "sage",
+   "frage"
   ]
  },
  {
@@ -453,8 +453,8 @@
   },
   "options": [
    "Laut",
-   "Wegen",
-   "Trotz"
+   "Trotz",
+   "Wegen"
   ]
  },
  {
@@ -474,8 +474,8 @@
    "en": "Despite repeated enquiries I received no answer."
   },
   "options": [
-   "Trotz",
    "Wegen",
+   "Trotz",
    "Statt"
   ]
  },
@@ -497,8 +497,8 @@
   },
   "options": [
    "einen Überblick über",
-   "einen Überblick an",
-   "einen Blick über"
+   "einen Blick über",
+   "einen Überblick an"
   ]
  },
  {
@@ -519,8 +519,8 @@
   },
   "options": [
    "Anschließend",
-   "Anschluss",
-   "Abschließend zu"
+   "Abschließend zu",
+   "Anschluss"
   ]
  },
  {
@@ -540,9 +540,9 @@
    "en": "In summary, both models have advantages."
   },
   "options": [
-   "Zusammenfassend",
    "Zusammenfassung",
-   "Zusammen"
+   "Zusammen",
+   "Zusammenfassend"
   ]
  },
  {
@@ -608,6 +608,5680 @@
    "Schluss",
    "komme"
   ]
+ },
+ {
+  "id": "goe-b2-551aaf1eed89",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "Die ___ im Beruf ist noch nicht erreicht.",
+  "answer": "Gleichberechtigung",
+  "explanation": {
+   "es": "die Gleichberechtigung = la igualdad de derechos.",
+   "de": "die Gleichberechtigung: gleiche Rechte für alle, z. B. für Frauen und Männer.",
+   "en": "die Gleichberechtigung = the equality."
+  },
+  "translation": {
+   "es": "La igualdad en el trabajo aún no se ha logrado.",
+   "en": "Equality at work has not yet been achieved."
+  },
+  "options": [
+   "Steuer",
+   "Gleichberechtigung",
+   "Regierung"
+  ]
+ },
+ {
+  "id": "goe-b2-5f3d628a581a",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "„die Gleichberechtigung“ bedeutet: ___",
+  "answer": "gleiche Rechte für alle, z. B. für Frauen und Männer",
+  "explanation": {
+   "es": "die Gleichberechtigung = la igualdad de derechos.",
+   "de": "die Gleichberechtigung: gleiche Rechte für alle, z. B. für Frauen und Männer.",
+   "en": "die Gleichberechtigung = the equality."
+  },
+  "translation": {
+   "es": "„die Gleichberechtigung“ significa: la igualdad de derechos.",
+   "en": "„die Gleichberechtigung“ means: the equality."
+  },
+  "options": [
+   "gleiche Rechte für alle, z. B. für Frauen und Männer",
+   "etwas, das vorhanden sein muss, damit etwas anderes möglich ist",
+   "Energie aus Sonne, Wind oder Wasser"
+  ]
+ },
+ {
+  "id": "goe-b2-69bc4e5e1ea2",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "___ Gleichberechtigung",
+  "answer": "die",
+  "explanation": {
+   "es": "die Gleichberechtigung (la igualdad de derechos): el artículo es «die».",
+   "de": "die Gleichberechtigung.",
+   "en": "die Gleichberechtigung (the equality): the article is “die”."
+  },
+  "translation": {
+   "es": "la igualdad de derechos",
+   "en": "the equality"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "die",
+   "das"
+  ]
+ },
+ {
+  "id": "goe-b2-db23470ec420",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "",
+  "answer": "Die Gleichberechtigung im Beruf ist noch nicht erreicht.",
+  "explanation": {
+   "es": "La igualdad en el trabajo aún no se ha logrado.",
+   "de": "Fachbegriff: die Gleichberechtigung.",
+   "en": "Equality at work has not yet been achieved."
+  },
+  "translation": {
+   "es": "La igualdad en el trabajo aún no se ha logrado.",
+   "en": "Equality at work has not yet been achieved."
+  }
+ },
+ {
+  "id": "goe-b2-6f13d978aea7",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "Die ___ in den Städten nimmt zu.",
+  "answer": "Armut",
+  "explanation": {
+   "es": "die Armut = la pobreza.",
+   "de": "die Armut: wenn Menschen zu wenig Geld zum Leben haben.",
+   "en": "die Armut = the poverty."
+  },
+  "translation": {
+   "es": "La pobreza en las ciudades aumenta.",
+   "en": "Poverty in cities is increasing."
+  },
+  "options": [
+   "Ressource",
+   "Armut",
+   "Regierung"
+  ]
+ },
+ {
+  "id": "goe-b2-79ef1a0df309",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "„die Armut“ bedeutet: ___",
+  "answer": "wenn Menschen zu wenig Geld zum Leben haben",
+  "explanation": {
+   "es": "die Armut = la pobreza.",
+   "de": "die Armut: wenn Menschen zu wenig Geld zum Leben haben.",
+   "en": "die Armut = the poverty."
+  },
+  "translation": {
+   "es": "„die Armut“ significa: la pobreza.",
+   "en": "„die Armut“ means: the poverty."
+  },
+  "options": [
+   "wenn Menschen zu wenig Geld zum Leben haben",
+   "der Schutz persönlicher Informationen",
+   "Geld, das man an den Staat zahlen muss"
+  ]
+ },
+ {
+  "id": "goe-b2-0f42c826bed0",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "___ Armut",
+  "answer": "die",
+  "explanation": {
+   "es": "die Armut (la pobreza): el artículo es «die».",
+   "de": "die Armut.",
+   "en": "die Armut (the poverty): the article is “die”."
+  },
+  "translation": {
+   "es": "la pobreza",
+   "en": "the poverty"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "der",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-b2-0a8a991934ea",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "",
+  "answer": "Die Armut in den Städten nimmt zu.",
+  "explanation": {
+   "es": "La pobreza en las ciudades aumenta.",
+   "de": "Fachbegriff: die Armut.",
+   "en": "Poverty in cities is increasing."
+  },
+  "translation": {
+   "es": "La pobreza en las ciudades aumenta.",
+   "en": "Poverty in cities is increasing."
+  }
+ },
+ {
+  "id": "goe-b2-562126ffb707",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "Der ___ ist ungleich verteilt.",
+  "answer": "Wohlstand",
+  "explanation": {
+   "es": "der Wohlstand = el bienestar económico.",
+   "de": "der Wohlstand: ein Leben mit genug Geld und Komfort.",
+   "en": "der Wohlstand = the prosperity."
+  },
+  "translation": {
+   "es": "El bienestar económico está mal repartido.",
+   "en": "Prosperity is unequally distributed."
+  },
+  "options": [
+   "Streik",
+   "Wohlstand",
+   "Datenschutz"
+  ]
+ },
+ {
+  "id": "goe-b2-2cbdcd6291b6",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "„der Wohlstand“ bedeutet: ___",
+  "answer": "ein Leben mit genug Geld und Komfort",
+  "explanation": {
+   "es": "der Wohlstand = el bienestar económico.",
+   "de": "der Wohlstand: ein Leben mit genug Geld und Komfort.",
+   "en": "der Wohlstand = the prosperity."
+  },
+  "translation": {
+   "es": "„der Wohlstand“ significa: el bienestar económico.",
+   "en": "„der Wohlstand“ means: the prosperity."
+  },
+  "options": [
+   "Computerprogramme, die selbstständig lernen",
+   "etwas, das einen körperlich oder psychisch anstrengt",
+   "ein Leben mit genug Geld und Komfort"
+  ]
+ },
+ {
+  "id": "goe-b2-f951eaf82b8e",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "___ Wohlstand",
+  "answer": "der",
+  "explanation": {
+   "es": "der Wohlstand (el bienestar económico): el artículo es «der».",
+   "de": "der Wohlstand.",
+   "en": "der Wohlstand (the prosperity): the article is “der”."
+  },
+  "translation": {
+   "es": "el bienestar económico",
+   "en": "the prosperity"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "das",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-b2-b825589000e7",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "",
+  "answer": "Der Wohlstand ist ungleich verteilt.",
+  "explanation": {
+   "es": "El bienestar económico está mal repartido.",
+   "de": "Fachbegriff: der Wohlstand.",
+   "en": "Prosperity is unequally distributed."
+  },
+  "translation": {
+   "es": "El bienestar económico está mal repartido.",
+   "en": "Prosperity is unequally distributed."
+  }
+ },
+ {
+  "id": "goe-b2-42b47b36d329",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "Eine ___ kämpft gegen die neue Straße.",
+  "answer": "Bürgerinitiative",
+  "explanation": {
+   "es": "die Bürgerinitiative = la iniciativa ciudadana.",
+   "de": "die Bürgerinitiative: eine Gruppe von Bürgern, die sich für ein Ziel einsetzt.",
+   "en": "die Bürgerinitiative = the citizens' initiative."
+  },
+  "translation": {
+   "es": "Una iniciativa ciudadana lucha contra la nueva carretera.",
+   "en": "A citizens' initiative is fighting the new road."
+  },
+  "options": [
+   "Bürgerinitiative",
+   "Voraussetzung",
+   "künstliche Intelligenz"
+  ]
+ },
+ {
+  "id": "goe-b2-5fc6d251ed37",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "„die Bürgerinitiative“ bedeutet: ___",
+  "answer": "eine Gruppe von Bürgern, die sich für ein Ziel einsetzt",
+  "explanation": {
+   "es": "die Bürgerinitiative = la iniciativa ciudadana.",
+   "de": "die Bürgerinitiative: eine Gruppe von Bürgern, die sich für ein Ziel einsetzt.",
+   "en": "die Bürgerinitiative = the citizens' initiative."
+  },
+  "translation": {
+   "es": "„die Bürgerinitiative“ significa: la iniciativa ciudadana.",
+   "en": "„die Bürgerinitiative“ means: the citizens' initiative."
+  },
+  "options": [
+   "Computerprogramme, die selbstständig lernen",
+   "wenn Arbeitnehmer aus Protest nicht arbeiten",
+   "eine Gruppe von Bürgern, die sich für ein Ziel einsetzt"
+  ]
+ },
+ {
+  "id": "goe-b2-31c4b1f740c1",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "___ Bürgerinitiative",
+  "answer": "die",
+  "explanation": {
+   "es": "die Bürgerinitiative (la iniciativa ciudadana): el artículo es «die».",
+   "de": "die Bürgerinitiative.",
+   "en": "die Bürgerinitiative (the citizens' initiative): the article is “die”."
+  },
+  "translation": {
+   "es": "la iniciativa ciudadana",
+   "en": "the citizens' initiative"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "das",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-b2-4881ba2e6fd0",
+  "level": "G-B2",
+  "kind": "gap",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "die Bürgerinitiative, Plural: die ___",
+  "answer": "Bürgerinitiativen",
+  "explanation": {
+   "es": "Plural de die Bürgerinitiative: die Bürgerinitiativen.",
+   "de": "die Bürgerinitiative → die Bürgerinitiativen.",
+   "en": "Plural of die Bürgerinitiative: die Bürgerinitiativen."
+  },
+  "translation": {
+   "es": "la iniciativa ciudadana (plural)",
+   "en": "the citizens' initiative (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-b2-0ad6068edb33",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "",
+  "answer": "Eine Bürgerinitiative kämpft gegen die neue Straße.",
+  "explanation": {
+   "es": "Una iniciativa ciudadana lucha contra la nueva carretera.",
+   "de": "Fachbegriff: die Bürgerinitiative.",
+   "en": "A citizens' initiative is fighting the new road."
+  },
+  "translation": {
+   "es": "Una iniciativa ciudadana lucha contra la nueva carretera.",
+   "en": "A citizens' initiative is fighting the new road."
+  }
+ },
+ {
+  "id": "goe-b2-27099f0fc6bb",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "Tausende nahmen an der ___ teil.",
+  "answer": "Demonstration",
+  "explanation": {
+   "es": "die Demonstration = la manifestación.",
+   "de": "die Demonstration: viele Menschen gehen auf die Straße, um zu protestieren.",
+   "en": "die Demonstration = the demonstration."
+  },
+  "translation": {
+   "es": "Miles participaron en la manifestación.",
+   "en": "Thousands took part in the demonstration."
+  },
+  "options": [
+   "Demonstration",
+   "Regierung",
+   "Tatsache"
+  ]
+ },
+ {
+  "id": "goe-b2-b7e1cb2e064c",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "„die Demonstration“ bedeutet: ___",
+  "answer": "viele Menschen gehen auf die Straße, um zu protestieren",
+  "explanation": {
+   "es": "die Demonstration = la manifestación.",
+   "de": "die Demonstration: viele Menschen gehen auf die Straße, um zu protestieren.",
+   "en": "die Demonstration = the demonstration."
+  },
+  "translation": {
+   "es": "„die Demonstration“ significa: la manifestación.",
+   "en": "„die Demonstration“ means: the demonstration."
+  },
+  "options": [
+   "viele Menschen gehen auf die Straße, um zu protestieren",
+   "ein Grund, der eine Meinung stützt",
+   "wenn etwas mehr wird"
+  ]
+ },
+ {
+  "id": "goe-b2-8168a4e66c36",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "___ Demonstration",
+  "answer": "die",
+  "explanation": {
+   "es": "die Demonstration (la manifestación): el artículo es «die».",
+   "de": "die Demonstration.",
+   "en": "die Demonstration (the demonstration): the article is “die”."
+  },
+  "translation": {
+   "es": "la manifestación",
+   "en": "the demonstration"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "das",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-b2-6be749805582",
+  "level": "G-B2",
+  "kind": "gap",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "die Demonstration, Plural: die ___",
+  "answer": "Demonstrationen",
+  "explanation": {
+   "es": "Plural de die Demonstration: die Demonstrationen.",
+   "de": "die Demonstration → die Demonstrationen.",
+   "en": "Plural of die Demonstration: die Demonstrationen."
+  },
+  "translation": {
+   "es": "la manifestación (plural)",
+   "en": "the demonstration (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-b2-f9ca104f3f13",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "",
+  "answer": "Tausende nahmen an der Demonstration teil.",
+  "explanation": {
+   "es": "Miles participaron en la manifestación.",
+   "de": "Fachbegriff: die Demonstration.",
+   "en": "Thousands took part in the demonstration."
+  },
+  "translation": {
+   "es": "Miles participaron en la manifestación.",
+   "en": "Thousands took part in the demonstration."
+  }
+ },
+ {
+  "id": "goe-b2-830b1bf26463",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "Die ___ plant neue Steuern.",
+  "answer": "Regierung",
+  "explanation": {
+   "es": "die Regierung = el gobierno.",
+   "de": "die Regierung: die Politiker, die ein Land leiten.",
+   "en": "die Regierung = the government."
+  },
+  "translation": {
+   "es": "El gobierno planea nuevos impuestos.",
+   "en": "The government is planning new taxes."
+  },
+  "options": [
+   "Regierung",
+   "Globalisierung",
+   "Armut"
+  ]
+ },
+ {
+  "id": "goe-b2-c5611196efda",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "„die Regierung“ bedeutet: ___",
+  "answer": "die Politiker, die ein Land leiten",
+  "explanation": {
+   "es": "die Regierung = el gobierno.",
+   "de": "die Regierung: die Politiker, die ein Land leiten.",
+   "en": "die Regierung = the government."
+  },
+  "translation": {
+   "es": "„die Regierung“ significa: el gobierno.",
+   "en": "„die Regierung“ means: the government."
+  },
+  "options": [
+   "viele verschiedene Arten oder Formen",
+   "die Politiker, die ein Land leiten",
+   "wie gut man insgesamt lebt"
+  ]
+ },
+ {
+  "id": "goe-b2-5006074decf1",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "___ Regierung",
+  "answer": "die",
+  "explanation": {
+   "es": "die Regierung (el gobierno): el artículo es «die».",
+   "de": "die Regierung.",
+   "en": "die Regierung (the government): the article is “die”."
+  },
+  "translation": {
+   "es": "el gobierno",
+   "en": "the government"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "das",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-b2-6bf2474fe119",
+  "level": "G-B2",
+  "kind": "gap",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "die Regierung, Plural: die ___",
+  "answer": "Regierungen",
+  "explanation": {
+   "es": "Plural de die Regierung: die Regierungen.",
+   "de": "die Regierung → die Regierungen.",
+   "en": "Plural of die Regierung: die Regierungen."
+  },
+  "translation": {
+   "es": "el gobierno (plural)",
+   "en": "the government (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-b2-443c885ed0fb",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "",
+  "answer": "Die Regierung plant neue Steuern.",
+  "explanation": {
+   "es": "El gobierno planea nuevos impuestos.",
+   "de": "Fachbegriff: die Regierung.",
+   "en": "The government is planning new taxes."
+  },
+  "translation": {
+   "es": "El gobierno planea nuevos impuestos.",
+   "en": "The government is planning new taxes."
+  }
+ },
+ {
+  "id": "goe-b2-d96377336d30",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "Die ___ auf Benzin wird erhöht.",
+  "answer": "Steuer",
+  "explanation": {
+   "es": "die Steuer = el impuesto.",
+   "de": "die Steuer: Geld, das man an den Staat zahlen muss.",
+   "en": "die Steuer = the tax."
+  },
+  "translation": {
+   "es": "El impuesto a la gasolina se va a subir.",
+   "en": "The tax on petrol is being raised."
+  },
+  "options": [
+   "künstliche Intelligenz",
+   "Steuer",
+   "Regierung"
+  ]
+ },
+ {
+  "id": "goe-b2-e904e032bd27",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "„die Steuer“ bedeutet: ___",
+  "answer": "Geld, das man an den Staat zahlen muss",
+  "explanation": {
+   "es": "die Steuer = el impuesto.",
+   "de": "die Steuer: Geld, das man an den Staat zahlen muss.",
+   "en": "die Steuer = the tax."
+  },
+  "translation": {
+   "es": "„die Steuer“ significa: el impuesto.",
+   "en": "„die Steuer“ means: the tax."
+  },
+  "options": [
+   "Geld, das man an den Staat zahlen muss",
+   "die weltweite Verflechtung von Wirtschaft und Kultur",
+   "ein Argument dagegen"
+  ]
+ },
+ {
+  "id": "goe-b2-a472e292e37c",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "___ Steuer",
+  "answer": "die",
+  "explanation": {
+   "es": "die Steuer (el impuesto): el artículo es «die».",
+   "de": "die Steuer.",
+   "en": "die Steuer (the tax): the article is “die”."
+  },
+  "translation": {
+   "es": "el impuesto",
+   "en": "the tax"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "der",
+   "das"
+  ]
+ },
+ {
+  "id": "goe-b2-92606822db04",
+  "level": "G-B2",
+  "kind": "gap",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "die Steuer, Plural: die ___",
+  "answer": "Steuern",
+  "explanation": {
+   "es": "Plural de die Steuer: die Steuern.",
+   "de": "die Steuer → die Steuern.",
+   "en": "Plural of die Steuer: die Steuern."
+  },
+  "translation": {
+   "es": "el impuesto (plural)",
+   "en": "the tax (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-b2-2c3854820dc9",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "",
+  "answer": "Die Steuer auf Benzin wird erhöht.",
+  "explanation": {
+   "es": "El impuesto a la gasolina se va a subir.",
+   "de": "Fachbegriff: die Steuer.",
+   "en": "The tax on petrol is being raised."
+  },
+  "translation": {
+   "es": "El impuesto a la gasolina se va a subir.",
+   "en": "The tax on petrol is being raised."
+  }
+ },
+ {
+  "id": "goe-b2-580a8f5e071f",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "Die ___ hat Vor- und Nachteile.",
+  "answer": "Globalisierung",
+  "explanation": {
+   "es": "die Globalisierung = la globalización.",
+   "de": "die Globalisierung: die weltweite Verflechtung von Wirtschaft und Kultur.",
+   "en": "die Globalisierung = the globalisation."
+  },
+  "translation": {
+   "es": "La globalización tiene ventajas y desventajas.",
+   "en": "Globalisation has pros and cons."
+  },
+  "options": [
+   "Voraussetzung",
+   "Grafik",
+   "Globalisierung"
+  ]
+ },
+ {
+  "id": "goe-b2-c417736459b9",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "„die Globalisierung“ bedeutet: ___",
+  "answer": "die weltweite Verflechtung von Wirtschaft und Kultur",
+  "explanation": {
+   "es": "die Globalisierung = la globalización.",
+   "de": "die Globalisierung: die weltweite Verflechtung von Wirtschaft und Kultur.",
+   "en": "die Globalisierung = the globalisation."
+  },
+  "translation": {
+   "es": "„die Globalisierung“ significa: la globalización.",
+   "en": "„die Globalisierung“ means: the globalisation."
+  },
+  "options": [
+   "eine Aussage, die nicht bewiesen ist",
+   "die weltweite Verflechtung von Wirtschaft und Kultur",
+   "etwas Neues, das jemand entwickelt hat"
+  ]
+ },
+ {
+  "id": "goe-b2-6fd424388718",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "___ Globalisierung",
+  "answer": "die",
+  "explanation": {
+   "es": "die Globalisierung (la globalización): el artículo es «die».",
+   "de": "die Globalisierung.",
+   "en": "die Globalisierung (the globalisation): the article is “die”."
+  },
+  "translation": {
+   "es": "la globalización",
+   "en": "the globalisation"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "die",
+   "das"
+  ]
+ },
+ {
+  "id": "goe-b2-d93d394e2f02",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "",
+  "answer": "Die Globalisierung hat Vor- und Nachteile.",
+  "explanation": {
+   "es": "La globalización tiene ventajas y desventajas.",
+   "de": "Fachbegriff: die Globalisierung.",
+   "en": "Globalisation has pros and cons."
+  },
+  "translation": {
+   "es": "La globalización tiene ventajas y desventajas.",
+   "en": "Globalisation has pros and cons."
+  }
+ },
+ {
+  "id": "goe-b2-f9e62f320207",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "Die Medizin hat große ___ gemacht.",
+  "answer": "Fortschritte",
+  "explanation": {
+   "es": "der Fortschritt = el progreso.",
+   "de": "der Fortschritt: eine Entwicklung zum Besseren.",
+   "en": "der Fortschritt = the progress."
+  },
+  "translation": {
+   "es": "La medicina ha hecho grandes progresos.",
+   "en": "Medicine has made great progress."
+  },
+  "options": [
+   "Zuwächse",
+   "Arbeitsmärkte",
+   "Fortschritte"
+  ]
+ },
+ {
+  "id": "goe-b2-f8312b09f90b",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "„der Fortschritt“ bedeutet: ___",
+  "answer": "eine Entwicklung zum Besseren",
+  "explanation": {
+   "es": "der Fortschritt = el progreso.",
+   "de": "der Fortschritt: eine Entwicklung zum Besseren.",
+   "en": "der Fortschritt = the progress."
+  },
+  "translation": {
+   "es": "„der Fortschritt“ significa: el progreso.",
+   "en": "„der Fortschritt“ means: the progress."
+  },
+  "options": [
+   "eine Entwicklung zum Besseren",
+   "die Meinung, die man zu einem Thema hat",
+   "eine Zeichnung, die Zahlen zeigt"
+  ]
+ },
+ {
+  "id": "goe-b2-945269d421e5",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "___ Fortschritt",
+  "answer": "der",
+  "explanation": {
+   "es": "der Fortschritt (el progreso): el artículo es «der».",
+   "de": "der Fortschritt.",
+   "en": "der Fortschritt (the progress): the article is “der”."
+  },
+  "translation": {
+   "es": "el progreso",
+   "en": "the progress"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "das",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-b2-189ea0d7634a",
+  "level": "G-B2",
+  "kind": "gap",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "der Fortschritt, Plural: die ___",
+  "answer": "Fortschritte",
+  "explanation": {
+   "es": "Plural de der Fortschritt: die Fortschritte.",
+   "de": "der Fortschritt → die Fortschritte.",
+   "en": "Plural of der Fortschritt: die Fortschritte."
+  },
+  "translation": {
+   "es": "el progreso (plural)",
+   "en": "the progress (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-b2-b5357ec40663",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Gesellschaft und Politik",
+  "sentence": "",
+  "answer": "Die Medizin hat große Fortschritte gemacht.",
+  "explanation": {
+   "es": "La medicina ha hecho grandes progresos.",
+   "de": "Fachbegriff: der Fortschritt.",
+   "en": "Medicine has made great progress."
+  },
+  "translation": {
+   "es": "La medicina ha hecho grandes progresos.",
+   "en": "Medicine has made great progress."
+  }
+ },
+ {
+  "id": "goe-b2-03a3bab548e3",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Arbeitswelt",
+  "sentence": "Die Gewerkschaft fordert bessere ___.",
+  "answer": "Arbeitsbedingungen",
+  "explanation": {
+   "es": "die Arbeitsbedingungen = las condiciones laborales.",
+   "de": "die Arbeitsbedingungen: wie die Situation am Arbeitsplatz ist, z. B. Lohn und Zeiten.",
+   "en": "die Arbeitsbedingungen = the working conditions."
+  },
+  "translation": {
+   "es": "El sindicato exige mejores condiciones laborales.",
+   "en": "The union demands better working conditions."
+  },
+  "options": [
+   "Behauptung",
+   "Gewerkschaft",
+   "Arbeitsbedingungen"
+  ]
+ },
+ {
+  "id": "goe-b2-70a1f8003051",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Arbeitswelt",
+  "sentence": "„die Arbeitsbedingungen“ bedeutet: ___",
+  "answer": "wie die Situation am Arbeitsplatz ist, z. B. Lohn und Zeiten",
+  "explanation": {
+   "es": "die Arbeitsbedingungen = las condiciones laborales.",
+   "de": "die Arbeitsbedingungen: wie die Situation am Arbeitsplatz ist, z. B. Lohn und Zeiten.",
+   "en": "die Arbeitsbedingungen = the working conditions."
+  },
+  "translation": {
+   "es": "„die Arbeitsbedingungen“ significa: las condiciones laborales.",
+   "en": "„die Arbeitsbedingungen“ means: the working conditions."
+  },
+  "options": [
+   "etwas, das man nutzen kann, z. B. Wasser oder Rohstoffe",
+   "wie die Situation am Arbeitsplatz ist, z. B. Lohn und Zeiten",
+   "etwas, das wirklich so ist"
+  ]
+ },
+ {
+  "id": "goe-b2-dc3304bd0204",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Arbeitswelt",
+  "sentence": "___ Arbeitsbedingungen",
+  "answer": "die",
+  "explanation": {
+   "es": "die Arbeitsbedingungen (las condiciones laborales): el artículo es «die».",
+   "de": "die Arbeitsbedingungen.",
+   "en": "die Arbeitsbedingungen (the working conditions): the article is “die”."
+  },
+  "translation": {
+   "es": "las condiciones laborales",
+   "en": "the working conditions"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "die",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-b2-c0b30fe072c0",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Arbeitswelt",
+  "sentence": "",
+  "answer": "Die Gewerkschaft fordert bessere Arbeitsbedingungen.",
+  "explanation": {
+   "es": "El sindicato exige mejores condiciones laborales.",
+   "de": "Fachbegriff: die Arbeitsbedingungen.",
+   "en": "The union demands better working conditions."
+  },
+  "translation": {
+   "es": "El sindicato exige mejores condiciones laborales.",
+   "en": "The union demands better working conditions."
+  }
+ },
+ {
+  "id": "goe-b2-496c39d56b89",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Arbeitswelt",
+  "sentence": "Die ___ hat zum Streik aufgerufen.",
+  "answer": "Gewerkschaft",
+  "explanation": {
+   "es": "die Gewerkschaft = el sindicato.",
+   "de": "die Gewerkschaft: eine Organisation, die die Interessen der Arbeitnehmer vertritt.",
+   "en": "die Gewerkschaft = the trade union."
+  },
+  "translation": {
+   "es": "El sindicato convocó a huelga.",
+   "en": "The union has called a strike."
+  },
+  "options": [
+   "Gewerkschaft",
+   "Voraussetzung",
+   "Schlussfolgerung"
+  ]
+ },
+ {
+  "id": "goe-b2-b2ed66afb61f",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Arbeitswelt",
+  "sentence": "„die Gewerkschaft“ bedeutet: ___",
+  "answer": "eine Organisation, die die Interessen der Arbeitnehmer vertritt",
+  "explanation": {
+   "es": "die Gewerkschaft = el sindicato.",
+   "de": "die Gewerkschaft: eine Organisation, die die Interessen der Arbeitnehmer vertritt.",
+   "en": "die Gewerkschaft = the trade union."
+  },
+  "translation": {
+   "es": "„die Gewerkschaft“ significa: el sindicato.",
+   "en": "„die Gewerkschaft“ means: the trade union."
+  },
+  "options": [
+   "die Politiker, die ein Land leiten",
+   "eine Organisation, die die Interessen der Arbeitnehmer vertritt",
+   "wie die Situation am Arbeitsplatz ist, z. B. Lohn und Zeiten"
+  ]
+ },
+ {
+  "id": "goe-b2-329b27dd1c74",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Arbeitswelt",
+  "sentence": "___ Gewerkschaft",
+  "answer": "die",
+  "explanation": {
+   "es": "die Gewerkschaft (el sindicato): el artículo es «die».",
+   "de": "die Gewerkschaft.",
+   "en": "die Gewerkschaft (the trade union): the article is “die”."
+  },
+  "translation": {
+   "es": "el sindicato",
+   "en": "the trade union"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "der",
+   "das"
+  ]
+ },
+ {
+  "id": "goe-b2-eb13da00e037",
+  "level": "G-B2",
+  "kind": "gap",
+  "topic": "Arbeitswelt",
+  "sentence": "die Gewerkschaft, Plural: die ___",
+  "answer": "Gewerkschaften",
+  "explanation": {
+   "es": "Plural de die Gewerkschaft: die Gewerkschaften.",
+   "de": "die Gewerkschaft → die Gewerkschaften.",
+   "en": "Plural of die Gewerkschaft: die Gewerkschaften."
+  },
+  "translation": {
+   "es": "el sindicato (plural)",
+   "en": "the trade union (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-b2-edae8febffad",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Arbeitswelt",
+  "sentence": "",
+  "answer": "Die Gewerkschaft hat zum Streik aufgerufen.",
+  "explanation": {
+   "es": "El sindicato convocó a huelga.",
+   "de": "Fachbegriff: die Gewerkschaft.",
+   "en": "The union has called a strike."
+  },
+  "translation": {
+   "es": "El sindicato convocó a huelga.",
+   "en": "The union has called a strike."
+  }
+ },
+ {
+  "id": "goe-b2-2c1e1accc805",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Arbeitswelt",
+  "sentence": "Wegen des ___ fahren heute keine Züge.",
+  "answer": "Streiks",
+  "explanation": {
+   "es": "der Streik = la huelga.",
+   "de": "der Streik: wenn Arbeitnehmer aus Protest nicht arbeiten.",
+   "en": "der Streik = the strike."
+  },
+  "translation": {
+   "es": "Por la huelga hoy no hay trenes.",
+   "en": "Because of the strike there are no trains today."
+  },
+  "options": [
+   "Streiks",
+   "Zuwächse",
+   "Kompromisse"
+  ]
+ },
+ {
+  "id": "goe-b2-eaace83c0bf0",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Arbeitswelt",
+  "sentence": "„der Streik“ bedeutet: ___",
+  "answer": "wenn Arbeitnehmer aus Protest nicht arbeiten",
+  "explanation": {
+   "es": "der Streik = la huelga.",
+   "de": "der Streik: wenn Arbeitnehmer aus Protest nicht arbeiten.",
+   "en": "der Streik = the strike."
+  },
+  "translation": {
+   "es": "„der Streik“ significa: la huelga.",
+   "en": "„der Streik“ means: the strike."
+  },
+  "options": [
+   "die Aufgabe und das Recht, über etwas zu entscheiden",
+   "wenn Menschen zu wenig Geld zum Leben haben",
+   "wenn Arbeitnehmer aus Protest nicht arbeiten"
+  ]
+ },
+ {
+  "id": "goe-b2-d5a46c4976a5",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Arbeitswelt",
+  "sentence": "___ Streik",
+  "answer": "der",
+  "explanation": {
+   "es": "der Streik (la huelga): el artículo es «der».",
+   "de": "der Streik.",
+   "en": "der Streik (the strike): the article is “der”."
+  },
+  "translation": {
+   "es": "la huelga",
+   "en": "the strike"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "das",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-b2-fa96c905e40d",
+  "level": "G-B2",
+  "kind": "gap",
+  "topic": "Arbeitswelt",
+  "sentence": "der Streik, Plural: die ___",
+  "answer": "Streiks",
+  "explanation": {
+   "es": "Plural de der Streik: die Streiks.",
+   "de": "der Streik → die Streiks.",
+   "en": "Plural of der Streik: die Streiks."
+  },
+  "translation": {
+   "es": "la huelga (plural)",
+   "en": "the strike (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-b2-7e167bf00a1a",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Arbeitswelt",
+  "sentence": "",
+  "answer": "Wegen des Streiks fahren heute keine Züge.",
+  "explanation": {
+   "es": "Por la huelga hoy no hay trenes.",
+   "de": "Fachbegriff: der Streik.",
+   "en": "Because of the strike there are no trains today."
+  },
+  "translation": {
+   "es": "Por la huelga hoy no hay trenes.",
+   "en": "Because of the strike there are no trains today."
+  }
+ },
+ {
+  "id": "goe-b2-ebaa565e1ec3",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Arbeitswelt",
+  "sentence": "Viele Eltern wünschen sich eine bessere ___.",
+  "answer": "Vereinbarkeit von Familie und Beruf",
+  "explanation": {
+   "es": "die Vereinbarkeit von Familie und Beruf = la conciliación de familia y trabajo.",
+   "de": "die Vereinbarkeit von Familie und Beruf: die Möglichkeit, Kinder und Arbeit gut zu verbinden.",
+   "en": "die Vereinbarkeit von Familie und Beruf = the work-life balance for families."
+  },
+  "translation": {
+   "es": "Muchos padres desean una mejor conciliación de familia y trabajo.",
+   "en": "Many parents want a better balance of family and work."
+  },
+  "options": [
+   "Voraussetzung",
+   "Ursache",
+   "Vereinbarkeit von Familie und Beruf"
+  ]
+ },
+ {
+  "id": "goe-b2-d516de5a9548",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Arbeitswelt",
+  "sentence": "„die Vereinbarkeit von Familie und Beruf“ bedeutet: ___",
+  "answer": "die Möglichkeit, Kinder und Arbeit gut zu verbinden",
+  "explanation": {
+   "es": "die Vereinbarkeit von Familie und Beruf = la conciliación de familia y trabajo.",
+   "de": "die Vereinbarkeit von Familie und Beruf: die Möglichkeit, Kinder und Arbeit gut zu verbinden.",
+   "en": "die Vereinbarkeit von Familie und Beruf = the work-life balance for families."
+  },
+  "translation": {
+   "es": "„die Vereinbarkeit von Familie und Beruf“ significa: la conciliación de familia y trabajo.",
+   "en": "„die Vereinbarkeit von Familie und Beruf“ means: the work-life balance for families."
+  },
+  "options": [
+   "die Möglichkeit, Kinder und Arbeit gut zu verbinden",
+   "der Grund, warum etwas passiert",
+   "der Schutz persönlicher Informationen"
+  ]
+ },
+ {
+  "id": "goe-b2-6ddf9f01b671",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Arbeitswelt",
+  "sentence": "___ Vereinbarkeit von Familie und Beruf",
+  "answer": "die",
+  "explanation": {
+   "es": "die Vereinbarkeit von Familie und Beruf (la conciliación de familia y trabajo): el artículo es «die».",
+   "de": "die Vereinbarkeit von Familie und Beruf.",
+   "en": "die Vereinbarkeit von Familie und Beruf (the work-life balance for families): the article is “die”."
+  },
+  "translation": {
+   "es": "la conciliación de familia y trabajo",
+   "en": "the work-life balance for families"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "die",
+   "das"
+  ]
+ },
+ {
+  "id": "goe-b2-65a916676733",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Arbeitswelt",
+  "sentence": "",
+  "answer": "Viele Eltern wünschen sich eine bessere Vereinbarkeit von Familie und Beruf.",
+  "explanation": {
+   "es": "Muchos padres desean una mejor conciliación de familia y trabajo.",
+   "de": "Fachbegriff: die Vereinbarkeit von Familie und Beruf.",
+   "en": "Many parents want a better balance of family and work."
+  },
+  "translation": {
+   "es": "Muchos padres desean una mejor conciliación de familia y trabajo.",
+   "en": "Many parents want a better balance of family and work."
+  }
+ },
+ {
+  "id": "goe-b2-f9f7b27a012d",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Arbeitswelt",
+  "sentence": "Zweimal pro Woche arbeite ich im ___.",
+  "answer": "Homeoffice",
+  "explanation": {
+   "es": "das Homeoffice = el trabajo desde casa.",
+   "de": "das Homeoffice: Arbeit, die man von zu Hause aus erledigt.",
+   "en": "das Homeoffice = the working from home."
+  },
+  "translation": {
+   "es": "Dos veces por semana trabajo desde casa.",
+   "en": "I work from home twice a week."
+  },
+  "options": [
+   "Homeoffice",
+   "Vorbild",
+   "Ehrenamt"
+  ]
+ },
+ {
+  "id": "goe-b2-279c7607765a",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Arbeitswelt",
+  "sentence": "„das Homeoffice“ bedeutet: ___",
+  "answer": "Arbeit, die man von zu Hause aus erledigt",
+  "explanation": {
+   "es": "das Homeoffice = el trabajo desde casa.",
+   "de": "das Homeoffice: Arbeit, die man von zu Hause aus erledigt.",
+   "en": "das Homeoffice = the working from home."
+  },
+  "translation": {
+   "es": "„das Homeoffice“ significa: el trabajo desde casa.",
+   "en": "„das Homeoffice“ means: the working from home."
+  },
+  "options": [
+   "Arbeit, die man von zu Hause aus erledigt",
+   "wenn etwas weniger wird",
+   "eine Zeichnung, die Zahlen zeigt"
+  ]
+ },
+ {
+  "id": "goe-b2-ce1409f74e43",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Arbeitswelt",
+  "sentence": "___ Homeoffice",
+  "answer": "das",
+  "explanation": {
+   "es": "das Homeoffice (el trabajo desde casa): el artículo es «das».",
+   "de": "das Homeoffice.",
+   "en": "das Homeoffice (the working from home): the article is “das”."
+  },
+  "translation": {
+   "es": "el trabajo desde casa",
+   "en": "the working from home"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "das",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-b2-b042d9805b7f",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Arbeitswelt",
+  "sentence": "",
+  "answer": "Zweimal pro Woche arbeite ich im Homeoffice.",
+  "explanation": {
+   "es": "Dos veces por semana trabajo desde casa.",
+   "de": "Fachbegriff: das Homeoffice.",
+   "en": "I work from home twice a week."
+  },
+  "translation": {
+   "es": "Dos veces por semana trabajo desde casa.",
+   "en": "I work from home twice a week."
+  }
+ },
+ {
+  "id": "goe-b2-9ed6183e11df",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Arbeitswelt",
+  "sentence": "In kleinen Firmen gibt es wenige ___.",
+  "answer": "Aufstiegschancen",
+  "explanation": {
+   "es": "die Aufstiegschance = la oportunidad de ascenso.",
+   "de": "die Aufstiegschance: die Möglichkeit, im Beruf eine höhere Position zu bekommen.",
+   "en": "die Aufstiegschance = the promotion prospect."
+  },
+  "translation": {
+   "es": "En empresas pequeñas hay pocas oportunidades de ascenso.",
+   "en": "There are few promotion prospects in small companies."
+  },
+  "options": [
+   "Schlussfolgerungen",
+   "Aufstiegschancen",
+   "Demonstrationen"
+  ]
+ },
+ {
+  "id": "goe-b2-eede2437d59b",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Arbeitswelt",
+  "sentence": "„die Aufstiegschance“ bedeutet: ___",
+  "answer": "die Möglichkeit, im Beruf eine höhere Position zu bekommen",
+  "explanation": {
+   "es": "die Aufstiegschance = la oportunidad de ascenso.",
+   "de": "die Aufstiegschance: die Möglichkeit, im Beruf eine höhere Position zu bekommen.",
+   "en": "die Aufstiegschance = the promotion prospect."
+  },
+  "translation": {
+   "es": "„die Aufstiegschance“ significa: la oportunidad de ascenso.",
+   "en": "„die Aufstiegschance“ means: the promotion prospect."
+  },
+  "options": [
+   "etwas, das einen körperlich oder psychisch anstrengt",
+   "es gibt zu wenige Wohnungen",
+   "die Möglichkeit, im Beruf eine höhere Position zu bekommen"
+  ]
+ },
+ {
+  "id": "goe-b2-16dacdafa8fe",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Arbeitswelt",
+  "sentence": "___ Aufstiegschance",
+  "answer": "die",
+  "explanation": {
+   "es": "die Aufstiegschance (la oportunidad de ascenso): el artículo es «die».",
+   "de": "die Aufstiegschance.",
+   "en": "die Aufstiegschance (the promotion prospect): the article is “die”."
+  },
+  "translation": {
+   "es": "la oportunidad de ascenso",
+   "en": "the promotion prospect"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "der",
+   "das"
+  ]
+ },
+ {
+  "id": "goe-b2-f44162680f5d",
+  "level": "G-B2",
+  "kind": "gap",
+  "topic": "Arbeitswelt",
+  "sentence": "die Aufstiegschance, Plural: die ___",
+  "answer": "Aufstiegschancen",
+  "explanation": {
+   "es": "Plural de die Aufstiegschance: die Aufstiegschancen.",
+   "de": "die Aufstiegschance → die Aufstiegschancen.",
+   "en": "Plural of die Aufstiegschance: die Aufstiegschancen."
+  },
+  "translation": {
+   "es": "la oportunidad de ascenso (plural)",
+   "en": "the promotion prospect (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-b2-f07cc4931723",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Arbeitswelt",
+  "sentence": "",
+  "answer": "In kleinen Firmen gibt es wenige Aufstiegschancen.",
+  "explanation": {
+   "es": "En empresas pequeñas hay pocas oportunidades de ascenso.",
+   "de": "Fachbegriff: die Aufstiegschance.",
+   "en": "There are few promotion prospects in small companies."
+  },
+  "translation": {
+   "es": "En empresas pequeñas hay pocas oportunidades de ascenso.",
+   "en": "There are few promotion prospects in small companies."
+  }
+ },
+ {
+  "id": "goe-b2-61528b7eee5e",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Arbeitswelt",
+  "sentence": "Auf dem ___ werden Pflegekräfte gesucht.",
+  "answer": "Arbeitsmarkt",
+  "explanation": {
+   "es": "der Arbeitsmarkt = el mercado laboral.",
+   "de": "der Arbeitsmarkt: das Angebot an Stellen und Arbeitskräften.",
+   "en": "der Arbeitsmarkt = the labour market."
+  },
+  "translation": {
+   "es": "En el mercado laboral se buscan enfermeros.",
+   "en": "Carers are in demand on the labour market."
+  },
+  "options": [
+   "Zuwachs",
+   "Wohnungsmangel",
+   "Arbeitsmarkt"
+  ]
+ },
+ {
+  "id": "goe-b2-464abaea8c57",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Arbeitswelt",
+  "sentence": "„der Arbeitsmarkt“ bedeutet: ___",
+  "answer": "das Angebot an Stellen und Arbeitskräften",
+  "explanation": {
+   "es": "der Arbeitsmarkt = el mercado laboral.",
+   "de": "der Arbeitsmarkt: das Angebot an Stellen und Arbeitskräften.",
+   "en": "der Arbeitsmarkt = the labour market."
+  },
+  "translation": {
+   "es": "„der Arbeitsmarkt“ significa: el mercado laboral.",
+   "en": "„der Arbeitsmarkt“ means: the labour market."
+  },
+  "options": [
+   "Computerprogramme, die selbstständig lernen",
+   "das Angebot an Stellen und Arbeitskräften",
+   "eine Aussage, die nicht bewiesen ist"
+  ]
+ },
+ {
+  "id": "goe-b2-c3672b4d4adb",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Arbeitswelt",
+  "sentence": "___ Arbeitsmarkt",
+  "answer": "der",
+  "explanation": {
+   "es": "der Arbeitsmarkt (el mercado laboral): el artículo es «der».",
+   "de": "der Arbeitsmarkt.",
+   "en": "der Arbeitsmarkt (the labour market): the article is “der”."
+  },
+  "translation": {
+   "es": "el mercado laboral",
+   "en": "the labour market"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "der",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-b2-e23ddbf371ee",
+  "level": "G-B2",
+  "kind": "gap",
+  "topic": "Arbeitswelt",
+  "sentence": "der Arbeitsmarkt, Plural: die ___",
+  "answer": "Arbeitsmärkte",
+  "explanation": {
+   "es": "Plural de der Arbeitsmarkt: die Arbeitsmärkte.",
+   "de": "der Arbeitsmarkt → die Arbeitsmärkte.",
+   "en": "Plural of der Arbeitsmarkt: die Arbeitsmärkte."
+  },
+  "translation": {
+   "es": "el mercado laboral (plural)",
+   "en": "the labour market (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-b2-b35a84cb796e",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Arbeitswelt",
+  "sentence": "",
+  "answer": "Auf dem Arbeitsmarkt werden Pflegekräfte gesucht.",
+  "explanation": {
+   "es": "En el mercado laboral se buscan enfermeros.",
+   "de": "Fachbegriff: der Arbeitsmarkt.",
+   "en": "Carers are in demand on the labour market."
+  },
+  "translation": {
+   "es": "En el mercado laboral se buscan enfermeros.",
+   "en": "Carers are in demand on the labour market."
+  }
+ },
+ {
+  "id": "goe-b2-616934e8a0d2",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Arbeitswelt",
+  "sentence": "Die ___ im Job ist enorm gestiegen.",
+  "answer": "Belastung",
+  "explanation": {
+   "es": "die Belastung = la carga.",
+   "de": "die Belastung: etwas, das einen körperlich oder psychisch anstrengt.",
+   "en": "die Belastung = the strain."
+  },
+  "translation": {
+   "es": "La carga en el trabajo ha aumentado enormemente.",
+   "en": "The strain at work has risen enormously."
+  },
+  "options": [
+   "Belastung",
+   "Demonstration",
+   "erneuerbare Energie"
+  ]
+ },
+ {
+  "id": "goe-b2-a2731da3fb9e",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Arbeitswelt",
+  "sentence": "„die Belastung“ bedeutet: ___",
+  "answer": "etwas, das einen körperlich oder psychisch anstrengt",
+  "explanation": {
+   "es": "die Belastung = la carga.",
+   "de": "die Belastung: etwas, das einen körperlich oder psychisch anstrengt.",
+   "en": "die Belastung = the strain."
+  },
+  "translation": {
+   "es": "„die Belastung“ significa: la carga.",
+   "en": "„die Belastung“ means: the strain."
+  },
+  "options": [
+   "etwas, das einen körperlich oder psychisch anstrengt",
+   "ein Grund, der eine Meinung stützt",
+   "die Meinung, die man zu einem Thema hat"
+  ]
+ },
+ {
+  "id": "goe-b2-1a2169038a60",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Arbeitswelt",
+  "sentence": "___ Belastung",
+  "answer": "die",
+  "explanation": {
+   "es": "die Belastung (la carga): el artículo es «die».",
+   "de": "die Belastung.",
+   "en": "die Belastung (the strain): the article is “die”."
+  },
+  "translation": {
+   "es": "la carga",
+   "en": "the strain"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "die",
+   "das"
+  ]
+ },
+ {
+  "id": "goe-b2-ff2f7ad395e9",
+  "level": "G-B2",
+  "kind": "gap",
+  "topic": "Arbeitswelt",
+  "sentence": "die Belastung, Plural: die ___",
+  "answer": "Belastungen",
+  "explanation": {
+   "es": "Plural de die Belastung: die Belastungen.",
+   "de": "die Belastung → die Belastungen.",
+   "en": "Plural of die Belastung: die Belastungen."
+  },
+  "translation": {
+   "es": "la carga (plural)",
+   "en": "the strain (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-b2-d1cbe20a5109",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Arbeitswelt",
+  "sentence": "",
+  "answer": "Die Belastung im Job ist enorm gestiegen.",
+  "explanation": {
+   "es": "La carga en el trabajo ha aumentado enormemente.",
+   "de": "Fachbegriff: die Belastung.",
+   "en": "The strain at work has risen enormously."
+  },
+  "translation": {
+   "es": "La carga en el trabajo ha aumentado enormemente.",
+   "en": "The strain at work has risen enormously."
+  }
+ },
+ {
+  "id": "goe-b2-1ad21c0d9527",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Umwelt und Technik",
+  "sentence": "Wasser ist eine wertvolle ___.",
+  "answer": "Ressource",
+  "explanation": {
+   "es": "die Ressource = el recurso.",
+   "de": "die Ressource: etwas, das man nutzen kann, z. B. Wasser oder Rohstoffe.",
+   "en": "die Ressource = the resource."
+  },
+  "translation": {
+   "es": "El agua es un recurso valioso.",
+   "en": "Water is a valuable resource."
+  },
+  "options": [
+   "Vereinbarkeit von Familie und Beruf",
+   "Ressource",
+   "Lebensqualität"
+  ]
+ },
+ {
+  "id": "goe-b2-575364a9265c",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Umwelt und Technik",
+  "sentence": "„die Ressource“ bedeutet: ___",
+  "answer": "etwas, das man nutzen kann, z. B. Wasser oder Rohstoffe",
+  "explanation": {
+   "es": "die Ressource = el recurso.",
+   "de": "die Ressource: etwas, das man nutzen kann, z. B. Wasser oder Rohstoffe.",
+   "en": "die Ressource = the resource."
+  },
+  "translation": {
+   "es": "„die Ressource“ significa: el recurso.",
+   "en": "„die Ressource“ means: the resource."
+  },
+  "options": [
+   "es gibt zu wenige Wohnungen",
+   "etwas, das man nutzen kann, z. B. Wasser oder Rohstoffe",
+   "Arbeit, die man von zu Hause aus erledigt"
+  ]
+ },
+ {
+  "id": "goe-b2-b399e4dd419b",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Umwelt und Technik",
+  "sentence": "___ Ressource",
+  "answer": "die",
+  "explanation": {
+   "es": "die Ressource (el recurso): el artículo es «die».",
+   "de": "die Ressource.",
+   "en": "die Ressource (the resource): the article is “die”."
+  },
+  "translation": {
+   "es": "el recurso",
+   "en": "the resource"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "der",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-b2-b5143f8d8502",
+  "level": "G-B2",
+  "kind": "gap",
+  "topic": "Umwelt und Technik",
+  "sentence": "die Ressource, Plural: die ___",
+  "answer": "Ressourcen",
+  "explanation": {
+   "es": "Plural de die Ressource: die Ressourcen.",
+   "de": "die Ressource → die Ressourcen.",
+   "en": "Plural of die Ressource: die Ressourcen."
+  },
+  "translation": {
+   "es": "el recurso (plural)",
+   "en": "the resource (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-b2-0062320d03ed",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Umwelt und Technik",
+  "sentence": "",
+  "answer": "Wasser ist eine wertvolle Ressource.",
+  "explanation": {
+   "es": "El agua es un recurso valioso.",
+   "de": "Fachbegriff: die Ressource.",
+   "en": "Water is a valuable resource."
+  },
+  "translation": {
+   "es": "El agua es un recurso valioso.",
+   "en": "Water is a valuable resource."
+  }
+ },
+ {
+  "id": "goe-b2-3b45364b7a62",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Umwelt und Technik",
+  "sentence": "Der ___ auf Fleisch fällt vielen schwer.",
+  "answer": "Verzicht",
+  "explanation": {
+   "es": "der Verzicht = la renuncia.",
+   "de": "der Verzicht: wenn man freiwillig etwas nicht mehr hat oder tut.",
+   "en": "der Verzicht = the renunciation."
+  },
+  "translation": {
+   "es": "Renunciar a la carne les cuesta a muchos.",
+   "en": "Giving up meat is hard for many."
+  },
+  "options": [
+   "Zuwachs",
+   "Verzicht",
+   "Kompromiss"
+  ]
+ },
+ {
+  "id": "goe-b2-cfe85c93eacb",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Umwelt und Technik",
+  "sentence": "„der Verzicht“ bedeutet: ___",
+  "answer": "wenn man freiwillig etwas nicht mehr hat oder tut",
+  "explanation": {
+   "es": "der Verzicht = la renuncia.",
+   "de": "der Verzicht: wenn man freiwillig etwas nicht mehr hat oder tut.",
+   "en": "der Verzicht = the renunciation."
+  },
+  "translation": {
+   "es": "„der Verzicht“ significa: la renuncia.",
+   "en": "„der Verzicht“ means: the renunciation."
+  },
+  "options": [
+   "eine Tätigkeit ohne Bezahlung für die Gemeinschaft",
+   "ein Argument dagegen",
+   "wenn man freiwillig etwas nicht mehr hat oder tut"
+  ]
+ },
+ {
+  "id": "goe-b2-15100e514f54",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Umwelt und Technik",
+  "sentence": "___ Verzicht",
+  "answer": "der",
+  "explanation": {
+   "es": "der Verzicht (la renuncia): el artículo es «der».",
+   "de": "der Verzicht.",
+   "en": "der Verzicht (the renunciation): the article is “der”."
+  },
+  "translation": {
+   "es": "la renuncia",
+   "en": "the renunciation"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "die",
+   "das"
+  ]
+ },
+ {
+  "id": "goe-b2-398d92d9ad61",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Umwelt und Technik",
+  "sentence": "",
+  "answer": "Der Verzicht auf Fleisch fällt vielen schwer.",
+  "explanation": {
+   "es": "Renunciar a la carne les cuesta a muchos.",
+   "de": "Fachbegriff: der Verzicht.",
+   "en": "Giving up meat is hard for many."
+  },
+  "translation": {
+   "es": "Renunciar a la carne les cuesta a muchos.",
+   "en": "Giving up meat is hard for many."
+  }
+ },
+ {
+  "id": "goe-b2-f00ac920bdaa",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Umwelt und Technik",
+  "sentence": "Die Stadt setzt ganz auf ___.",
+  "answer": "erneuerbare Energie",
+  "explanation": {
+   "es": "die erneuerbare Energie = la energía renovable.",
+   "de": "die erneuerbare Energie: Energie aus Sonne, Wind oder Wasser.",
+   "en": "die erneuerbare Energie = the renewable energy."
+  },
+  "translation": {
+   "es": "La ciudad apuesta totalmente por la energía renovable.",
+   "en": "The city is relying entirely on renewable energy."
+  },
+  "options": [
+   "Ursache",
+   "erneuerbare Energie",
+   "Armut"
+  ]
+ },
+ {
+  "id": "goe-b2-62b4000a1db1",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Umwelt und Technik",
+  "sentence": "„die erneuerbare Energie“ bedeutet: ___",
+  "answer": "Energie aus Sonne, Wind oder Wasser",
+  "explanation": {
+   "es": "die erneuerbare Energie = la energía renovable.",
+   "de": "die erneuerbare Energie: Energie aus Sonne, Wind oder Wasser.",
+   "en": "die erneuerbare Energie = the renewable energy."
+  },
+  "translation": {
+   "es": "„die erneuerbare Energie“ significa: la energía renovable.",
+   "en": "„die erneuerbare Energie“ means: the renewable energy."
+  },
+  "options": [
+   "Energie aus Sonne, Wind oder Wasser",
+   "eine Tätigkeit ohne Bezahlung für die Gemeinschaft",
+   "die Meinung, die man zu einem Thema hat"
+  ]
+ },
+ {
+  "id": "goe-b2-44759035c8f0",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Umwelt und Technik",
+  "sentence": "___ erneuerbare Energie",
+  "answer": "die",
+  "explanation": {
+   "es": "die erneuerbare Energie (la energía renovable): el artículo es «die».",
+   "de": "die erneuerbare Energie.",
+   "en": "die erneuerbare Energie (the renewable energy): the article is “die”."
+  },
+  "translation": {
+   "es": "la energía renovable",
+   "en": "the renewable energy"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "die",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-b2-6d08a54e39d4",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Umwelt und Technik",
+  "sentence": "",
+  "answer": "Die Stadt setzt ganz auf erneuerbare Energie.",
+  "explanation": {
+   "es": "La ciudad apuesta totalmente por la energía renovable.",
+   "de": "Fachbegriff: die erneuerbare Energie.",
+   "en": "The city is relying entirely on renewable energy."
+  },
+  "translation": {
+   "es": "La ciudad apuesta totalmente por la energía renovable.",
+   "en": "The city is relying entirely on renewable energy."
+  }
+ },
+ {
+  "id": "goe-b2-326f36660eed",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Umwelt und Technik",
+  "sentence": "Beim ___ sind die Regeln in der EU streng.",
+  "answer": "Datenschutz",
+  "explanation": {
+   "es": "der Datenschutz = la protección de datos.",
+   "de": "der Datenschutz: der Schutz persönlicher Informationen.",
+   "en": "der Datenschutz = the data protection."
+  },
+  "translation": {
+   "es": "En protección de datos las reglas en la UE son estrictas.",
+   "en": "The EU has strict data protection rules."
+  },
+  "options": [
+   "Streik",
+   "Datenschutz",
+   "Einwand"
+  ]
+ },
+ {
+  "id": "goe-b2-a00583a47d6f",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Umwelt und Technik",
+  "sentence": "„der Datenschutz“ bedeutet: ___",
+  "answer": "der Schutz persönlicher Informationen",
+  "explanation": {
+   "es": "der Datenschutz = la protección de datos.",
+   "de": "der Datenschutz: der Schutz persönlicher Informationen.",
+   "en": "der Datenschutz = the data protection."
+  },
+  "translation": {
+   "es": "„der Datenschutz“ significa: la protección de datos.",
+   "en": "„der Datenschutz“ means: the data protection."
+  },
+  "options": [
+   "etwas, das wirklich so ist",
+   "der Schutz persönlicher Informationen",
+   "eine Tätigkeit ohne Bezahlung für die Gemeinschaft"
+  ]
+ },
+ {
+  "id": "goe-b2-7a942e7999a6",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Umwelt und Technik",
+  "sentence": "___ Datenschutz",
+  "answer": "der",
+  "explanation": {
+   "es": "der Datenschutz (la protección de datos): el artículo es «der».",
+   "de": "der Datenschutz.",
+   "en": "der Datenschutz (the data protection): the article is “der”."
+  },
+  "translation": {
+   "es": "la protección de datos",
+   "en": "the data protection"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "das",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-b2-0b5c73cfc1f7",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Umwelt und Technik",
+  "sentence": "",
+  "answer": "Beim Datenschutz sind die Regeln in der EU streng.",
+  "explanation": {
+   "es": "En protección de datos las reglas en la UE son estrictas.",
+   "de": "Fachbegriff: der Datenschutz.",
+   "en": "The EU has strict data protection rules."
+  },
+  "translation": {
+   "es": "En protección de datos las reglas en la UE son estrictas.",
+   "en": "The EU has strict data protection rules."
+  }
+ },
+ {
+  "id": "goe-b2-faf725a39cdf",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Umwelt und Technik",
+  "sentence": "Die ___ verändert viele Berufe.",
+  "answer": "künstliche Intelligenz",
+  "explanation": {
+   "es": "die künstliche Intelligenz = la inteligencia artificial.",
+   "de": "die künstliche Intelligenz: Computerprogramme, die selbstständig lernen.",
+   "en": "die künstliche Intelligenz = the artificial intelligence."
+  },
+  "translation": {
+   "es": "La inteligencia artificial cambia muchas profesiones.",
+   "en": "Artificial intelligence is changing many professions."
+  },
+  "options": [
+   "Ressource",
+   "Behauptung",
+   "künstliche Intelligenz"
+  ]
+ },
+ {
+  "id": "goe-b2-7bbe6ea39118",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Umwelt und Technik",
+  "sentence": "„die künstliche Intelligenz“ bedeutet: ___",
+  "answer": "Computerprogramme, die selbstständig lernen",
+  "explanation": {
+   "es": "die künstliche Intelligenz = la inteligencia artificial.",
+   "de": "die künstliche Intelligenz: Computerprogramme, die selbstständig lernen.",
+   "en": "die künstliche Intelligenz = the artificial intelligence."
+  },
+  "translation": {
+   "es": "„die künstliche Intelligenz“ significa: la inteligencia artificial.",
+   "en": "„die künstliche Intelligenz“ means: the artificial intelligence."
+  },
+  "options": [
+   "eine Lösung, bei der beide Seiten etwas nachgeben",
+   "Computerprogramme, die selbstständig lernen",
+   "ein Grund, der eine Meinung stützt"
+  ]
+ },
+ {
+  "id": "goe-b2-994d6aff4647",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Umwelt und Technik",
+  "sentence": "___ künstliche Intelligenz",
+  "answer": "die",
+  "explanation": {
+   "es": "die künstliche Intelligenz (la inteligencia artificial): el artículo es «die».",
+   "de": "die künstliche Intelligenz.",
+   "en": "die künstliche Intelligenz (the artificial intelligence): the article is “die”."
+  },
+  "translation": {
+   "es": "la inteligencia artificial",
+   "en": "the artificial intelligence"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "das",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-b2-01e7726c8758",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Umwelt und Technik",
+  "sentence": "",
+  "answer": "Die künstliche Intelligenz verändert viele Berufe.",
+  "explanation": {
+   "es": "La inteligencia artificial cambia muchas profesiones.",
+   "de": "Fachbegriff: die künstliche Intelligenz.",
+   "en": "Artificial intelligence is changing many professions."
+  },
+  "translation": {
+   "es": "La inteligencia artificial cambia muchas profesiones.",
+   "en": "Artificial intelligence is changing many professions."
+  }
+ },
+ {
+  "id": "goe-b2-df3ec3cb698f",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Umwelt und Technik",
+  "sentence": "Das Telefon war eine wichtige ___.",
+  "answer": "Erfindung",
+  "explanation": {
+   "es": "die Erfindung = el invento.",
+   "de": "die Erfindung: etwas Neues, das jemand entwickelt hat.",
+   "en": "die Erfindung = the invention."
+  },
+  "translation": {
+   "es": "El teléfono fue un invento importante.",
+   "en": "The telephone was an important invention."
+  },
+  "options": [
+   "Erfindung",
+   "Aufstiegschance",
+   "Globalisierung"
+  ]
+ },
+ {
+  "id": "goe-b2-3de449cd2f0c",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Umwelt und Technik",
+  "sentence": "„die Erfindung“ bedeutet: ___",
+  "answer": "etwas Neues, das jemand entwickelt hat",
+  "explanation": {
+   "es": "die Erfindung = el invento.",
+   "de": "die Erfindung: etwas Neues, das jemand entwickelt hat.",
+   "en": "die Erfindung = the invention."
+  },
+  "translation": {
+   "es": "„die Erfindung“ significa: el invento.",
+   "en": "„die Erfindung“ means: the invention."
+  },
+  "options": [
+   "der Schutz persönlicher Informationen",
+   "etwas Neues, das jemand entwickelt hat",
+   "das Angebot an Stellen und Arbeitskräften"
+  ]
+ },
+ {
+  "id": "goe-b2-17d477807fb2",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Umwelt und Technik",
+  "sentence": "___ Erfindung",
+  "answer": "die",
+  "explanation": {
+   "es": "die Erfindung (el invento): el artículo es «die».",
+   "de": "die Erfindung.",
+   "en": "die Erfindung (the invention): the article is “die”."
+  },
+  "translation": {
+   "es": "el invento",
+   "en": "the invention"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "die",
+   "das"
+  ]
+ },
+ {
+  "id": "goe-b2-a358f38cc136",
+  "level": "G-B2",
+  "kind": "gap",
+  "topic": "Umwelt und Technik",
+  "sentence": "die Erfindung, Plural: die ___",
+  "answer": "Erfindungen",
+  "explanation": {
+   "es": "Plural de die Erfindung: die Erfindungen.",
+   "de": "die Erfindung → die Erfindungen.",
+   "en": "Plural of die Erfindung: die Erfindungen."
+  },
+  "translation": {
+   "es": "el invento (plural)",
+   "en": "the invention (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-b2-3389fc1dac27",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Umwelt und Technik",
+  "sentence": "",
+  "answer": "Das Telefon war eine wichtige Erfindung.",
+  "explanation": {
+   "es": "El teléfono fue un invento importante.",
+   "de": "Fachbegriff: die Erfindung.",
+   "en": "The telephone was an important invention."
+  },
+  "translation": {
+   "es": "El teléfono fue un invento importante.",
+   "en": "The telephone was an important invention."
+  }
+ },
+ {
+  "id": "goe-b2-43b83669b7dc",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Umwelt und Technik",
+  "sentence": "Der ___ von Plastik muss sinken.",
+  "answer": "Verbrauch",
+  "explanation": {
+   "es": "der Verbrauch = el consumo.",
+   "de": "der Verbrauch: die Menge, die man benutzt.",
+   "en": "der Verbrauch = the consumption."
+  },
+  "translation": {
+   "es": "El consumo de plástico debe bajar.",
+   "en": "Plastic consumption must fall."
+  },
+  "options": [
+   "Einwand",
+   "Verbrauch",
+   "Verzicht"
+  ]
+ },
+ {
+  "id": "goe-b2-d4ae7daf8199",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Umwelt und Technik",
+  "sentence": "„der Verbrauch“ bedeutet: ___",
+  "answer": "die Menge, die man benutzt",
+  "explanation": {
+   "es": "der Verbrauch = el consumo.",
+   "de": "der Verbrauch: die Menge, die man benutzt.",
+   "en": "der Verbrauch = the consumption."
+  },
+  "translation": {
+   "es": "„der Verbrauch“ significa: el consumo.",
+   "en": "„der Verbrauch“ means: the consumption."
+  },
+  "options": [
+   "wenn Menschen zu wenig Geld zum Leben haben",
+   "die Menge, die man benutzt",
+   "Geld, das man an den Staat zahlen muss"
+  ]
+ },
+ {
+  "id": "goe-b2-f97295f10325",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Umwelt und Technik",
+  "sentence": "___ Verbrauch",
+  "answer": "der",
+  "explanation": {
+   "es": "der Verbrauch (el consumo): el artículo es «der».",
+   "de": "der Verbrauch.",
+   "en": "der Verbrauch (the consumption): the article is “der”."
+  },
+  "translation": {
+   "es": "el consumo",
+   "en": "the consumption"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "die",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-b2-2d7dec765485",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Umwelt und Technik",
+  "sentence": "",
+  "answer": "Der Verbrauch von Plastik muss sinken.",
+  "explanation": {
+   "es": "El consumo de plástico debe bajar.",
+   "de": "Fachbegriff: der Verbrauch.",
+   "en": "Plastic consumption must fall."
+  },
+  "translation": {
+   "es": "El consumo de plástico debe bajar.",
+   "en": "Plastic consumption must fall."
+  }
+ },
+ {
+  "id": "goe-b2-940fc74c38c7",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "Gute Deutschkenntnisse sind ___ für die Stelle.",
+  "answer": "Voraussetzung",
+  "explanation": {
+   "es": "die Voraussetzung = el requisito.",
+   "de": "die Voraussetzung: etwas, das vorhanden sein muss, damit etwas anderes möglich ist.",
+   "en": "die Voraussetzung = the prerequisite."
+  },
+  "translation": {
+   "es": "Buen alemán es requisito para el puesto.",
+   "en": "Good German is a prerequisite for the job."
+  },
+  "options": [
+   "Vielfalt",
+   "Behauptung",
+   "Voraussetzung"
+  ]
+ },
+ {
+  "id": "goe-b2-be0df8dbfcac",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "„die Voraussetzung“ bedeutet: ___",
+  "answer": "etwas, das vorhanden sein muss, damit etwas anderes möglich ist",
+  "explanation": {
+   "es": "die Voraussetzung = el requisito.",
+   "de": "die Voraussetzung: etwas, das vorhanden sein muss, damit etwas anderes möglich ist.",
+   "en": "die Voraussetzung = the prerequisite."
+  },
+  "translation": {
+   "es": "„die Voraussetzung“ significa: el requisito.",
+   "en": "„die Voraussetzung“ means: the prerequisite."
+  },
+  "options": [
+   "Computerprogramme, die selbstständig lernen",
+   "etwas, das vorhanden sein muss, damit etwas anderes möglich ist",
+   "gleiche Rechte für alle, z. B. für Frauen und Männer"
+  ]
+ },
+ {
+  "id": "goe-b2-5be1a08465d4",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "___ Voraussetzung",
+  "answer": "die",
+  "explanation": {
+   "es": "die Voraussetzung (el requisito): el artículo es «die».",
+   "de": "die Voraussetzung.",
+   "en": "die Voraussetzung (the prerequisite): the article is “die”."
+  },
+  "translation": {
+   "es": "el requisito",
+   "en": "the prerequisite"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "das",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-b2-08a0c5712dc8",
+  "level": "G-B2",
+  "kind": "gap",
+  "topic": "Argumentieren",
+  "sentence": "die Voraussetzung, Plural: die ___",
+  "answer": "Voraussetzungen",
+  "explanation": {
+   "es": "Plural de die Voraussetzung: die Voraussetzungen.",
+   "de": "die Voraussetzung → die Voraussetzungen.",
+   "en": "Plural of die Voraussetzung: die Voraussetzungen."
+  },
+  "translation": {
+   "es": "el requisito (plural)",
+   "en": "the prerequisite (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-b2-cb99c6a5f39a",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Argumentieren",
+  "sentence": "",
+  "answer": "Gute Deutschkenntnisse sind Voraussetzung für die Stelle.",
+  "explanation": {
+   "es": "Buen alemán es requisito para el puesto.",
+   "de": "Fachbegriff: die Voraussetzung.",
+   "en": "Good German is a prerequisite for the job."
+  },
+  "translation": {
+   "es": "Buen alemán es requisito para el puesto.",
+   "en": "Good German is a prerequisite for the job."
+  }
+ },
+ {
+  "id": "goe-b2-abda8ad32c5c",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "Parks erhöhen die ___ in der Stadt.",
+  "answer": "Lebensqualität",
+  "explanation": {
+   "es": "die Lebensqualität = la calidad de vida.",
+   "de": "die Lebensqualität: wie gut man insgesamt lebt.",
+   "en": "die Lebensqualität = the quality of life."
+  },
+  "translation": {
+   "es": "Los parques aumentan la calidad de vida en la ciudad.",
+   "en": "Parks increase quality of life in the city."
+  },
+  "options": [
+   "Globalisierung",
+   "künstliche Intelligenz",
+   "Lebensqualität"
+  ]
+ },
+ {
+  "id": "goe-b2-0151456c91e2",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "„die Lebensqualität“ bedeutet: ___",
+  "answer": "wie gut man insgesamt lebt",
+  "explanation": {
+   "es": "die Lebensqualität = la calidad de vida.",
+   "de": "die Lebensqualität: wie gut man insgesamt lebt.",
+   "en": "die Lebensqualität = the quality of life."
+  },
+  "translation": {
+   "es": "„die Lebensqualität“ significa: la calidad de vida.",
+   "en": "„die Lebensqualität“ means: the quality of life."
+  },
+  "options": [
+   "viele verschiedene Arten oder Formen",
+   "etwas, das einen körperlich oder psychisch anstrengt",
+   "wie gut man insgesamt lebt"
+  ]
+ },
+ {
+  "id": "goe-b2-88f9689c1c6f",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "___ Lebensqualität",
+  "answer": "die",
+  "explanation": {
+   "es": "die Lebensqualität (la calidad de vida): el artículo es «die».",
+   "de": "die Lebensqualität.",
+   "en": "die Lebensqualität (the quality of life): the article is “die”."
+  },
+  "translation": {
+   "es": "la calidad de vida",
+   "en": "the quality of life"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "das",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-b2-b8ee475274af",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Argumentieren",
+  "sentence": "",
+  "answer": "Parks erhöhen die Lebensqualität in der Stadt.",
+  "explanation": {
+   "es": "Los parques aumentan la calidad de vida en la ciudad.",
+   "de": "Fachbegriff: die Lebensqualität.",
+   "en": "Parks increase quality of life in the city."
+  },
+  "translation": {
+   "es": "Los parques aumentan la calidad de vida en la ciudad.",
+   "en": "Parks increase quality of life in the city."
+  }
+ },
+ {
+  "id": "goe-b2-77678bfd2a8d",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "Die Firma meldet einen ___ von zehn Prozent.",
+  "answer": "Zuwachs",
+  "explanation": {
+   "es": "der Zuwachs = el aumento.",
+   "de": "der Zuwachs: wenn etwas mehr wird.",
+   "en": "der Zuwachs = the increase."
+  },
+  "translation": {
+   "es": "La empresa reporta un aumento del diez por ciento.",
+   "en": "The company reports a ten percent increase."
+  },
+  "options": [
+   "Zuwachs",
+   "Standpunkt",
+   "Wohlstand"
+  ]
+ },
+ {
+  "id": "goe-b2-c028e392cce7",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "„der Zuwachs“ bedeutet: ___",
+  "answer": "wenn etwas mehr wird",
+  "explanation": {
+   "es": "der Zuwachs = el aumento.",
+   "de": "der Zuwachs: wenn etwas mehr wird.",
+   "en": "der Zuwachs = the increase."
+  },
+  "translation": {
+   "es": "„der Zuwachs“ significa: el aumento.",
+   "en": "„der Zuwachs“ means: the increase."
+  },
+  "options": [
+   "wenn etwas mehr wird",
+   "die Aufgabe und das Recht, über etwas zu entscheiden",
+   "gleiche Rechte für alle, z. B. für Frauen und Männer"
+  ]
+ },
+ {
+  "id": "goe-b2-e18f0b36e363",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "___ Zuwachs",
+  "answer": "der",
+  "explanation": {
+   "es": "der Zuwachs (el aumento): el artículo es «der».",
+   "de": "der Zuwachs.",
+   "en": "der Zuwachs (the increase): the article is “der”."
+  },
+  "translation": {
+   "es": "el aumento",
+   "en": "the increase"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "der",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-b2-60fb4542c091",
+  "level": "G-B2",
+  "kind": "gap",
+  "topic": "Argumentieren",
+  "sentence": "der Zuwachs, Plural: die ___",
+  "answer": "Zuwächse",
+  "explanation": {
+   "es": "Plural de der Zuwachs: die Zuwächse.",
+   "de": "der Zuwachs → die Zuwächse.",
+   "en": "Plural of der Zuwachs: die Zuwächse."
+  },
+  "translation": {
+   "es": "el aumento (plural)",
+   "en": "the increase (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-b2-f83959326814",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Argumentieren",
+  "sentence": "",
+  "answer": "Die Firma meldet einen Zuwachs von zehn Prozent.",
+  "explanation": {
+   "es": "La empresa reporta un aumento del diez por ciento.",
+   "de": "Fachbegriff: der Zuwachs.",
+   "en": "The company reports a ten percent increase."
+  },
+  "translation": {
+   "es": "La empresa reporta un aumento del diez por ciento.",
+   "en": "The company reports a ten percent increase."
+  }
+ },
+ {
+  "id": "goe-b2-73a5bfb2359c",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "Der ___ der Geburten macht Sorgen.",
+  "answer": "Rückgang",
+  "explanation": {
+   "es": "der Rückgang = la disminución.",
+   "de": "der Rückgang: wenn etwas weniger wird.",
+   "en": "der Rückgang = the decline."
+  },
+  "translation": {
+   "es": "La disminución de nacimientos preocupa.",
+   "en": "The decline in births is worrying."
+  },
+  "options": [
+   "Fortschritt",
+   "Rückgang",
+   "Wohnungsmangel"
+  ]
+ },
+ {
+  "id": "goe-b2-d30c2aa47d91",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "„der Rückgang“ bedeutet: ___",
+  "answer": "wenn etwas weniger wird",
+  "explanation": {
+   "es": "der Rückgang = la disminución.",
+   "de": "der Rückgang: wenn etwas weniger wird.",
+   "en": "der Rückgang = the decline."
+  },
+  "translation": {
+   "es": "„der Rückgang“ significa: la disminución.",
+   "en": "„der Rückgang“ means: the decline."
+  },
+  "options": [
+   "wie gut man insgesamt lebt",
+   "wenn etwas weniger wird",
+   "die Politiker, die ein Land leiten"
+  ]
+ },
+ {
+  "id": "goe-b2-3a359ab3128d",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "___ Rückgang",
+  "answer": "der",
+  "explanation": {
+   "es": "der Rückgang (la disminución): el artículo es «der».",
+   "de": "der Rückgang.",
+   "en": "der Rückgang (the decline): the article is “der”."
+  },
+  "translation": {
+   "es": "la disminución",
+   "en": "the decline"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "das",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-b2-e1aa498faf8a",
+  "level": "G-B2",
+  "kind": "gap",
+  "topic": "Argumentieren",
+  "sentence": "der Rückgang, Plural: die ___",
+  "answer": "Rückgänge",
+  "explanation": {
+   "es": "Plural de der Rückgang: die Rückgänge.",
+   "de": "der Rückgang → die Rückgänge.",
+   "en": "Plural of der Rückgang: die Rückgänge."
+  },
+  "translation": {
+   "es": "la disminución (plural)",
+   "en": "the decline (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-b2-e75b7b925718",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Argumentieren",
+  "sentence": "",
+  "answer": "Der Rückgang der Geburten macht Sorgen.",
+  "explanation": {
+   "es": "La disminución de nacimientos preocupa.",
+   "de": "Fachbegriff: der Rückgang.",
+   "en": "The decline in births is worrying."
+  },
+  "translation": {
+   "es": "La disminución de nacimientos preocupa.",
+   "en": "The decline in births is worrying."
+  }
+ },
+ {
+  "id": "goe-b2-340559340e93",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "Die ___ zeigt die Entwicklung der Preise.",
+  "answer": "Grafik",
+  "explanation": {
+   "es": "die Grafik = la gráfica.",
+   "de": "die Grafik: eine Zeichnung, die Zahlen zeigt.",
+   "en": "die Grafik = the chart."
+  },
+  "translation": {
+   "es": "La gráfica muestra la evolución de los precios.",
+   "en": "The chart shows the development of prices."
+  },
+  "options": [
+   "Grafik",
+   "Globalisierung",
+   "Vereinbarkeit von Familie und Beruf"
+  ]
+ },
+ {
+  "id": "goe-b2-09a17fb9c70c",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "„die Grafik“ bedeutet: ___",
+  "answer": "eine Zeichnung, die Zahlen zeigt",
+  "explanation": {
+   "es": "die Grafik = la gráfica.",
+   "de": "die Grafik: eine Zeichnung, die Zahlen zeigt.",
+   "en": "die Grafik = the chart."
+  },
+  "translation": {
+   "es": "„die Grafik“ significa: la gráfica.",
+   "en": "„die Grafik“ means: the chart."
+  },
+  "options": [
+   "eine Lösung, bei der beide Seiten etwas nachgeben",
+   "eine Zeichnung, die Zahlen zeigt",
+   "wenn man freiwillig etwas nicht mehr hat oder tut"
+  ]
+ },
+ {
+  "id": "goe-b2-53865d08cab6",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "___ Grafik",
+  "answer": "die",
+  "explanation": {
+   "es": "die Grafik (la gráfica): el artículo es «die».",
+   "de": "die Grafik.",
+   "en": "die Grafik (the chart): the article is “die”."
+  },
+  "translation": {
+   "es": "la gráfica",
+   "en": "the chart"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "die",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-b2-6ce505f0d3a8",
+  "level": "G-B2",
+  "kind": "gap",
+  "topic": "Argumentieren",
+  "sentence": "die Grafik, Plural: die ___",
+  "answer": "Grafiken",
+  "explanation": {
+   "es": "Plural de die Grafik: die Grafiken.",
+   "de": "die Grafik → die Grafiken.",
+   "en": "Plural of die Grafik: die Grafiken."
+  },
+  "translation": {
+   "es": "la gráfica (plural)",
+   "en": "the chart (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-b2-6e217f11ed88",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Argumentieren",
+  "sentence": "",
+  "answer": "Die Grafik zeigt die Entwicklung der Preise.",
+  "explanation": {
+   "es": "La gráfica muestra la evolución de los precios.",
+   "de": "Fachbegriff: die Grafik.",
+   "en": "The chart shows the development of prices."
+  },
+  "translation": {
+   "es": "La gráfica muestra la evolución de los precios.",
+   "en": "The chart shows the development of prices."
+  }
+ },
+ {
+  "id": "goe-b2-c1fb8ffbbaff",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "Die ___ des Brandes ist noch unklar.",
+  "answer": "Ursache",
+  "explanation": {
+   "es": "die Ursache = la causa.",
+   "de": "die Ursache: der Grund, warum etwas passiert.",
+   "en": "die Ursache = the cause."
+  },
+  "translation": {
+   "es": "La causa del incendio aún no está clara.",
+   "en": "The cause of the fire is still unclear."
+  },
+  "options": [
+   "Arbeitsbedingungen",
+   "Ursache",
+   "Regierung"
+  ]
+ },
+ {
+  "id": "goe-b2-6e80ba546ea5",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "„die Ursache“ bedeutet: ___",
+  "answer": "der Grund, warum etwas passiert",
+  "explanation": {
+   "es": "die Ursache = la causa.",
+   "de": "die Ursache: der Grund, warum etwas passiert.",
+   "en": "die Ursache = the cause."
+  },
+  "translation": {
+   "es": "„die Ursache“ significa: la causa.",
+   "en": "„die Ursache“ means: the cause."
+  },
+  "options": [
+   "etwas, das einen körperlich oder psychisch anstrengt",
+   "wenn Arbeitnehmer aus Protest nicht arbeiten",
+   "der Grund, warum etwas passiert"
+  ]
+ },
+ {
+  "id": "goe-b2-eeccc2f93c8b",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "___ Ursache",
+  "answer": "die",
+  "explanation": {
+   "es": "die Ursache (la causa): el artículo es «die».",
+   "de": "die Ursache.",
+   "en": "die Ursache (the cause): the article is “die”."
+  },
+  "translation": {
+   "es": "la causa",
+   "en": "the cause"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "das",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-b2-fbba08a0dd31",
+  "level": "G-B2",
+  "kind": "gap",
+  "topic": "Argumentieren",
+  "sentence": "die Ursache, Plural: die ___",
+  "answer": "Ursachen",
+  "explanation": {
+   "es": "Plural de die Ursache: die Ursachen.",
+   "de": "die Ursache → die Ursachen.",
+   "en": "Plural of die Ursache: die Ursachen."
+  },
+  "translation": {
+   "es": "la causa (plural)",
+   "en": "the cause (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-b2-b19441103917",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Argumentieren",
+  "sentence": "",
+  "answer": "Die Ursache des Brandes ist noch unklar.",
+  "explanation": {
+   "es": "La causa del incendio aún no está clara.",
+   "de": "Fachbegriff: die Ursache.",
+   "en": "The cause of the fire is still unclear."
+  },
+  "translation": {
+   "es": "La causa del incendio aún no está clara.",
+   "en": "The cause of the fire is still unclear."
+  }
+ },
+ {
+  "id": "goe-b2-8c103740345d",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "Das fällt nicht in meine ___.",
+  "answer": "Zuständigkeit",
+  "explanation": {
+   "es": "die Zuständigkeit = la competencia.",
+   "de": "die Zuständigkeit: die Aufgabe und das Recht, über etwas zu entscheiden.",
+   "en": "die Zuständigkeit = the responsibility."
+  },
+  "translation": {
+   "es": "Eso no es de mi competencia.",
+   "en": "That's not my responsibility."
+  },
+  "options": [
+   "Zuständigkeit",
+   "Ressource",
+   "Voraussetzung"
+  ]
+ },
+ {
+  "id": "goe-b2-579b1d294e95",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "„die Zuständigkeit“ bedeutet: ___",
+  "answer": "die Aufgabe und das Recht, über etwas zu entscheiden",
+  "explanation": {
+   "es": "die Zuständigkeit = la competencia.",
+   "de": "die Zuständigkeit: die Aufgabe und das Recht, über etwas zu entscheiden.",
+   "en": "die Zuständigkeit = the responsibility."
+  },
+  "translation": {
+   "es": "„die Zuständigkeit“ significa: la competencia.",
+   "en": "„die Zuständigkeit“ means: the responsibility."
+  },
+  "options": [
+   "gleiche Rechte für alle, z. B. für Frauen und Männer",
+   "die Aufgabe und das Recht, über etwas zu entscheiden",
+   "eine Entwicklung zum Besseren"
+  ]
+ },
+ {
+  "id": "goe-b2-30ab4231395e",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "___ Zuständigkeit",
+  "answer": "die",
+  "explanation": {
+   "es": "die Zuständigkeit (la competencia): el artículo es «die».",
+   "de": "die Zuständigkeit.",
+   "en": "die Zuständigkeit (the responsibility): the article is “die”."
+  },
+  "translation": {
+   "es": "la competencia",
+   "en": "the responsibility"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "das",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-b2-1dd965bd5381",
+  "level": "G-B2",
+  "kind": "gap",
+  "topic": "Argumentieren",
+  "sentence": "die Zuständigkeit, Plural: die ___",
+  "answer": "Zuständigkeiten",
+  "explanation": {
+   "es": "Plural de die Zuständigkeit: die Zuständigkeiten.",
+   "de": "die Zuständigkeit → die Zuständigkeiten.",
+   "en": "Plural of die Zuständigkeit: die Zuständigkeiten."
+  },
+  "translation": {
+   "es": "la competencia (plural)",
+   "en": "the responsibility (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-b2-01c1018e04d3",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Argumentieren",
+  "sentence": "",
+  "answer": "Das fällt nicht in meine Zuständigkeit.",
+  "explanation": {
+   "es": "Eso no es de mi competencia.",
+   "de": "Fachbegriff: die Zuständigkeit.",
+   "en": "That's not my responsibility."
+  },
+  "translation": {
+   "es": "Eso no es de mi competencia.",
+   "en": "That's not my responsibility."
+  }
+ },
+ {
+  "id": "goe-b2-2e939f9721c0",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "Sie arbeitet im ___ bei der Tafel.",
+  "answer": "Ehrenamt",
+  "explanation": {
+   "es": "das Ehrenamt = el voluntariado.",
+   "de": "das Ehrenamt: eine Tätigkeit ohne Bezahlung für die Gemeinschaft.",
+   "en": "das Ehrenamt = the voluntary work."
+  },
+  "translation": {
+   "es": "Hace voluntariado en un banco de alimentos.",
+   "en": "She volunteers at the food bank."
+  },
+  "options": [
+   "Vorbild",
+   "Homeoffice",
+   "Ehrenamt"
+  ]
+ },
+ {
+  "id": "goe-b2-1f6da0efa232",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "„das Ehrenamt“ bedeutet: ___",
+  "answer": "eine Tätigkeit ohne Bezahlung für die Gemeinschaft",
+  "explanation": {
+   "es": "das Ehrenamt = el voluntariado.",
+   "de": "das Ehrenamt: eine Tätigkeit ohne Bezahlung für die Gemeinschaft.",
+   "en": "das Ehrenamt = the voluntary work."
+  },
+  "translation": {
+   "es": "„das Ehrenamt“ significa: el voluntariado.",
+   "en": "„das Ehrenamt“ means: the voluntary work."
+  },
+  "options": [
+   "wenn Arbeitnehmer aus Protest nicht arbeiten",
+   "eine Tätigkeit ohne Bezahlung für die Gemeinschaft",
+   "was man aus Fakten ableitet"
+  ]
+ },
+ {
+  "id": "goe-b2-d0b8e83c1c3b",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "___ Ehrenamt",
+  "answer": "das",
+  "explanation": {
+   "es": "das Ehrenamt (el voluntariado): el artículo es «das».",
+   "de": "das Ehrenamt.",
+   "en": "das Ehrenamt (the voluntary work): the article is “das”."
+  },
+  "translation": {
+   "es": "el voluntariado",
+   "en": "the voluntary work"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "die",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-b2-c200af8426f9",
+  "level": "G-B2",
+  "kind": "gap",
+  "topic": "Argumentieren",
+  "sentence": "das Ehrenamt, Plural: die ___",
+  "answer": "Ehrenämter",
+  "explanation": {
+   "es": "Plural de das Ehrenamt: die Ehrenämter.",
+   "de": "das Ehrenamt → die Ehrenämter.",
+   "en": "Plural of das Ehrenamt: die Ehrenämter."
+  },
+  "translation": {
+   "es": "el voluntariado (plural)",
+   "en": "the voluntary work (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-b2-7403df59823e",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Argumentieren",
+  "sentence": "",
+  "answer": "Sie arbeitet im Ehrenamt bei der Tafel.",
+  "explanation": {
+   "es": "Hace voluntariado en un banco de alimentos.",
+   "de": "Fachbegriff: das Ehrenamt.",
+   "en": "She volunteers at the food bank."
+  },
+  "translation": {
+   "es": "Hace voluntariado en un banco de alimentos.",
+   "en": "She volunteers at the food bank."
+  }
+ },
+ {
+  "id": "goe-b2-d52ffdcaf5c3",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "In Großstädten herrscht ___.",
+  "answer": "Wohnungsmangel",
+  "explanation": {
+   "es": "der Wohnungsmangel = la escasez de vivienda.",
+   "de": "der Wohnungsmangel: es gibt zu wenige Wohnungen.",
+   "en": "der Wohnungsmangel = the housing shortage."
+  },
+  "translation": {
+   "es": "En las grandes ciudades hay escasez de vivienda.",
+   "en": "There's a housing shortage in big cities."
+  },
+  "options": [
+   "Zuwachs",
+   "Einwand",
+   "Wohnungsmangel"
+  ]
+ },
+ {
+  "id": "goe-b2-109822bb94b3",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "„der Wohnungsmangel“ bedeutet: ___",
+  "answer": "es gibt zu wenige Wohnungen",
+  "explanation": {
+   "es": "der Wohnungsmangel = la escasez de vivienda.",
+   "de": "der Wohnungsmangel: es gibt zu wenige Wohnungen.",
+   "en": "der Wohnungsmangel = the housing shortage."
+  },
+  "translation": {
+   "es": "„der Wohnungsmangel“ significa: la escasez de vivienda.",
+   "en": "„der Wohnungsmangel“ means: the housing shortage."
+  },
+  "options": [
+   "es gibt zu wenige Wohnungen",
+   "Computerprogramme, die selbstständig lernen",
+   "die Menge, die man benutzt"
+  ]
+ },
+ {
+  "id": "goe-b2-c93264d87d3d",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "___ Wohnungsmangel",
+  "answer": "der",
+  "explanation": {
+   "es": "der Wohnungsmangel (la escasez de vivienda): el artículo es «der».",
+   "de": "der Wohnungsmangel.",
+   "en": "der Wohnungsmangel (the housing shortage): the article is “der”."
+  },
+  "translation": {
+   "es": "la escasez de vivienda",
+   "en": "the housing shortage"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "die",
+   "das"
+  ]
+ },
+ {
+  "id": "goe-b2-1fa206fd6b49",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Argumentieren",
+  "sentence": "",
+  "answer": "In Großstädten herrscht Wohnungsmangel.",
+  "explanation": {
+   "es": "En las grandes ciudades hay escasez de vivienda.",
+   "de": "Fachbegriff: der Wohnungsmangel.",
+   "en": "There's a housing shortage in big cities."
+  },
+  "translation": {
+   "es": "En las grandes ciudades hay escasez de vivienda.",
+   "en": "There's a housing shortage in big cities."
+  }
+ },
+ {
+  "id": "goe-b2-64f617ac55c1",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "Die kulturelle ___ macht die Stadt spannend.",
+  "answer": "Vielfalt",
+  "explanation": {
+   "es": "die Vielfalt = la diversidad.",
+   "de": "die Vielfalt: viele verschiedene Arten oder Formen.",
+   "en": "die Vielfalt = the diversity."
+  },
+  "translation": {
+   "es": "La diversidad cultural hace interesante a la ciudad.",
+   "en": "Cultural diversity makes the city exciting."
+  },
+  "options": [
+   "Gewerkschaft",
+   "Schlussfolgerung",
+   "Vielfalt"
+  ]
+ },
+ {
+  "id": "goe-b2-3cd28121d206",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "„die Vielfalt“ bedeutet: ___",
+  "answer": "viele verschiedene Arten oder Formen",
+  "explanation": {
+   "es": "die Vielfalt = la diversidad.",
+   "de": "die Vielfalt: viele verschiedene Arten oder Formen.",
+   "en": "die Vielfalt = the diversity."
+  },
+  "translation": {
+   "es": "„die Vielfalt“ significa: la diversidad.",
+   "en": "„die Vielfalt“ means: the diversity."
+  },
+  "options": [
+   "viele Menschen gehen auf die Straße, um zu protestieren",
+   "viele verschiedene Arten oder Formen",
+   "der Schutz persönlicher Informationen"
+  ]
+ },
+ {
+  "id": "goe-b2-a1498196ddf2",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "___ Vielfalt",
+  "answer": "die",
+  "explanation": {
+   "es": "die Vielfalt (la diversidad): el artículo es «die».",
+   "de": "die Vielfalt.",
+   "en": "die Vielfalt (the diversity): the article is “die”."
+  },
+  "translation": {
+   "es": "la diversidad",
+   "en": "the diversity"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "das",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-b2-00faae23d474",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Argumentieren",
+  "sentence": "",
+  "answer": "Die kulturelle Vielfalt macht die Stadt spannend.",
+  "explanation": {
+   "es": "La diversidad cultural hace interesante a la ciudad.",
+   "de": "Fachbegriff: die Vielfalt.",
+   "en": "Cultural diversity makes the city exciting."
+  },
+  "translation": {
+   "es": "La diversidad cultural hace interesante a la ciudad.",
+   "en": "Cultural diversity makes the city exciting."
+  }
+ },
+ {
+  "id": "goe-b2-b14d9cf0ae68",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "Ihre Großmutter ist ihr großes ___.",
+  "answer": "Vorbild",
+  "explanation": {
+   "es": "das Vorbild = el ejemplo a seguir.",
+   "de": "das Vorbild: eine Person, die man nachahmen möchte.",
+   "en": "das Vorbild = the role model."
+  },
+  "translation": {
+   "es": "Su abuela es su gran ejemplo a seguir.",
+   "en": "Her grandmother is her great role model."
+  },
+  "options": [
+   "Argument",
+   "Vorbild",
+   "Ehrenamt"
+  ]
+ },
+ {
+  "id": "goe-b2-8bc8debad37e",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "„das Vorbild“ bedeutet: ___",
+  "answer": "eine Person, die man nachahmen möchte",
+  "explanation": {
+   "es": "das Vorbild = el ejemplo a seguir.",
+   "de": "das Vorbild: eine Person, die man nachahmen möchte.",
+   "en": "das Vorbild = the role model."
+  },
+  "translation": {
+   "es": "„das Vorbild“ significa: el ejemplo a seguir.",
+   "en": "„das Vorbild“ means: the role model."
+  },
+  "options": [
+   "eine Gruppe von Bürgern, die sich für ein Ziel einsetzt",
+   "eine Person, die man nachahmen möchte",
+   "wenn Menschen zu wenig Geld zum Leben haben"
+  ]
+ },
+ {
+  "id": "goe-b2-5a927b4f86a4",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "___ Vorbild",
+  "answer": "das",
+  "explanation": {
+   "es": "das Vorbild (el ejemplo a seguir): el artículo es «das».",
+   "de": "das Vorbild.",
+   "en": "das Vorbild (the role model): the article is “das”."
+  },
+  "translation": {
+   "es": "el ejemplo a seguir",
+   "en": "the role model"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "die",
+   "das"
+  ]
+ },
+ {
+  "id": "goe-b2-7850bee2154a",
+  "level": "G-B2",
+  "kind": "gap",
+  "topic": "Argumentieren",
+  "sentence": "das Vorbild, Plural: die ___",
+  "answer": "Vorbilder",
+  "explanation": {
+   "es": "Plural de das Vorbild: die Vorbilder.",
+   "de": "das Vorbild → die Vorbilder.",
+   "en": "Plural of das Vorbild: die Vorbilder."
+  },
+  "translation": {
+   "es": "el ejemplo a seguir (plural)",
+   "en": "the role model (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-b2-ea1448d7149e",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Argumentieren",
+  "sentence": "",
+  "answer": "Ihre Großmutter ist ihr großes Vorbild.",
+  "explanation": {
+   "es": "Su abuela es su gran ejemplo a seguir.",
+   "de": "Fachbegriff: das Vorbild.",
+   "en": "Her grandmother is her great role model."
+  },
+  "translation": {
+   "es": "Su abuela es su gran ejemplo a seguir.",
+   "en": "Her grandmother is her great role model."
+  }
+ },
+ {
+  "id": "goe-b2-3f8cb36ae92f",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "Das stärkste ___ ist der Preis.",
+  "answer": "Argument",
+  "explanation": {
+   "es": "das Argument = el argumento.",
+   "de": "das Argument: ein Grund, der eine Meinung stützt.",
+   "en": "das Argument = the argument."
+  },
+  "translation": {
+   "es": "El argumento más fuerte es el precio.",
+   "en": "The strongest argument is the price."
+  },
+  "options": [
+   "Argument",
+   "Ehrenamt",
+   "Homeoffice"
+  ]
+ },
+ {
+  "id": "goe-b2-1a7d5bc0258a",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "„das Argument“ bedeutet: ___",
+  "answer": "ein Grund, der eine Meinung stützt",
+  "explanation": {
+   "es": "das Argument = el argumento.",
+   "de": "das Argument: ein Grund, der eine Meinung stützt.",
+   "en": "das Argument = the argument."
+  },
+  "translation": {
+   "es": "„das Argument“ significa: el argumento.",
+   "en": "„das Argument“ means: the argument."
+  },
+  "options": [
+   "ein Grund, der eine Meinung stützt",
+   "die Meinung, die man zu einem Thema hat",
+   "die Politiker, die ein Land leiten"
+  ]
+ },
+ {
+  "id": "goe-b2-35d36d71f684",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "___ Argument",
+  "answer": "das",
+  "explanation": {
+   "es": "das Argument (el argumento): el artículo es «das».",
+   "de": "das Argument.",
+   "en": "das Argument (the argument): the article is “das”."
+  },
+  "translation": {
+   "es": "el argumento",
+   "en": "the argument"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "der",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-b2-75e54d1407ba",
+  "level": "G-B2",
+  "kind": "gap",
+  "topic": "Argumentieren",
+  "sentence": "das Argument, Plural: die ___",
+  "answer": "Argumente",
+  "explanation": {
+   "es": "Plural de das Argument: die Argumente.",
+   "de": "das Argument → die Argumente.",
+   "en": "Plural of das Argument: die Argumente."
+  },
+  "translation": {
+   "es": "el argumento (plural)",
+   "en": "the argument (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-b2-caeace24752c",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Argumentieren",
+  "sentence": "",
+  "answer": "Das stärkste Argument ist der Preis.",
+  "explanation": {
+   "es": "El argumento más fuerte es el precio.",
+   "de": "Fachbegriff: das Argument.",
+   "en": "The strongest argument is the price."
+  },
+  "translation": {
+   "es": "El argumento más fuerte es el precio.",
+   "en": "The strongest argument is the price."
+  }
+ },
+ {
+  "id": "goe-b2-d47165c80a8b",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "Ich kann Ihren ___ verstehen.",
+  "answer": "Standpunkt",
+  "explanation": {
+   "es": "der Standpunkt = el punto de vista.",
+   "de": "der Standpunkt: die Meinung, die man zu einem Thema hat.",
+   "en": "der Standpunkt = the point of view."
+  },
+  "translation": {
+   "es": "Puedo entender su punto de vista.",
+   "en": "I can understand your point of view."
+  },
+  "options": [
+   "Wohnungsmangel",
+   "Standpunkt",
+   "Einwand"
+  ]
+ },
+ {
+  "id": "goe-b2-c61e2f9dc00f",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "„der Standpunkt“ bedeutet: ___",
+  "answer": "die Meinung, die man zu einem Thema hat",
+  "explanation": {
+   "es": "der Standpunkt = el punto de vista.",
+   "de": "der Standpunkt: die Meinung, die man zu einem Thema hat.",
+   "en": "der Standpunkt = the point of view."
+  },
+  "translation": {
+   "es": "„der Standpunkt“ significa: el punto de vista.",
+   "en": "„der Standpunkt“ means: the point of view."
+  },
+  "options": [
+   "was man aus Fakten ableitet",
+   "eine Organisation, die die Interessen der Arbeitnehmer vertritt",
+   "die Meinung, die man zu einem Thema hat"
+  ]
+ },
+ {
+  "id": "goe-b2-440c8bcf6a1a",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "___ Standpunkt",
+  "answer": "der",
+  "explanation": {
+   "es": "der Standpunkt (el punto de vista): el artículo es «der».",
+   "de": "der Standpunkt.",
+   "en": "der Standpunkt (the point of view): the article is “der”."
+  },
+  "translation": {
+   "es": "el punto de vista",
+   "en": "the point of view"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "der",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-b2-9e043a0723c9",
+  "level": "G-B2",
+  "kind": "gap",
+  "topic": "Argumentieren",
+  "sentence": "der Standpunkt, Plural: die ___",
+  "answer": "Standpunkte",
+  "explanation": {
+   "es": "Plural de der Standpunkt: die Standpunkte.",
+   "de": "der Standpunkt → die Standpunkte.",
+   "en": "Plural of der Standpunkt: die Standpunkte."
+  },
+  "translation": {
+   "es": "el punto de vista (plural)",
+   "en": "the point of view (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-b2-66426e5b9e07",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Argumentieren",
+  "sentence": "",
+  "answer": "Ich kann Ihren Standpunkt verstehen.",
+  "explanation": {
+   "es": "Puedo entender su punto de vista.",
+   "de": "Fachbegriff: der Standpunkt.",
+   "en": "I can understand your point of view."
+  },
+  "translation": {
+   "es": "Puedo entender su punto de vista.",
+   "en": "I can understand your point of view."
+  }
+ },
+ {
+  "id": "goe-b2-0832f56dc21d",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "Aus der Studie ziehe ich folgende ___.",
+  "answer": "Schlussfolgerung",
+  "explanation": {
+   "es": "die Schlussfolgerung = la conclusión.",
+   "de": "die Schlussfolgerung: was man aus Fakten ableitet.",
+   "en": "die Schlussfolgerung = the conclusion."
+  },
+  "translation": {
+   "es": "De este estudio saco la siguiente conclusión.",
+   "en": "I draw the following conclusion from the study."
+  },
+  "options": [
+   "Lebensqualität",
+   "Vereinbarkeit von Familie und Beruf",
+   "Schlussfolgerung"
+  ]
+ },
+ {
+  "id": "goe-b2-5fa0284b2894",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "„die Schlussfolgerung“ bedeutet: ___",
+  "answer": "was man aus Fakten ableitet",
+  "explanation": {
+   "es": "die Schlussfolgerung = la conclusión.",
+   "de": "die Schlussfolgerung: was man aus Fakten ableitet.",
+   "en": "die Schlussfolgerung = the conclusion."
+  },
+  "translation": {
+   "es": "„die Schlussfolgerung“ significa: la conclusión.",
+   "en": "„die Schlussfolgerung“ means: the conclusion."
+  },
+  "options": [
+   "die Politiker, die ein Land leiten",
+   "eine Tätigkeit ohne Bezahlung für die Gemeinschaft",
+   "was man aus Fakten ableitet"
+  ]
+ },
+ {
+  "id": "goe-b2-545986b1709b",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "___ Schlussfolgerung",
+  "answer": "die",
+  "explanation": {
+   "es": "die Schlussfolgerung (la conclusión): el artículo es «die».",
+   "de": "die Schlussfolgerung.",
+   "en": "die Schlussfolgerung (the conclusion): the article is “die”."
+  },
+  "translation": {
+   "es": "la conclusión",
+   "en": "the conclusion"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "das",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-b2-afa5932ba5e1",
+  "level": "G-B2",
+  "kind": "gap",
+  "topic": "Argumentieren",
+  "sentence": "die Schlussfolgerung, Plural: die ___",
+  "answer": "Schlussfolgerungen",
+  "explanation": {
+   "es": "Plural de die Schlussfolgerung: die Schlussfolgerungen.",
+   "de": "die Schlussfolgerung → die Schlussfolgerungen.",
+   "en": "Plural of die Schlussfolgerung: die Schlussfolgerungen."
+  },
+  "translation": {
+   "es": "la conclusión (plural)",
+   "en": "the conclusion (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-b2-57e426d84b6b",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Argumentieren",
+  "sentence": "",
+  "answer": "Aus der Studie ziehe ich folgende Schlussfolgerung.",
+  "explanation": {
+   "es": "De este estudio saco la siguiente conclusión.",
+   "de": "Fachbegriff: die Schlussfolgerung.",
+   "en": "I draw the following conclusion from the study."
+  },
+  "translation": {
+   "es": "De este estudio saco la siguiente conclusión.",
+   "en": "I draw the following conclusion from the study."
+  }
+ },
+ {
+  "id": "goe-b2-d797c2dd09c8",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "Haben Sie einen ___ gegen den Vorschlag?",
+  "answer": "Einwand",
+  "explanation": {
+   "es": "der Einwand = la objeción.",
+   "de": "der Einwand: ein Argument dagegen.",
+   "en": "der Einwand = the objection."
+  },
+  "translation": {
+   "es": "¿Tiene alguna objeción a la propuesta?",
+   "en": "Do you have an objection to the proposal?"
+  },
+  "options": [
+   "Kompromiss",
+   "Datenschutz",
+   "Einwand"
+  ]
+ },
+ {
+  "id": "goe-b2-a486395cf381",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "„der Einwand“ bedeutet: ___",
+  "answer": "ein Argument dagegen",
+  "explanation": {
+   "es": "der Einwand = la objeción.",
+   "de": "der Einwand: ein Argument dagegen.",
+   "en": "der Einwand = the objection."
+  },
+  "translation": {
+   "es": "„der Einwand“ significa: la objeción.",
+   "en": "„der Einwand“ means: the objection."
+  },
+  "options": [
+   "wenn Arbeitnehmer aus Protest nicht arbeiten",
+   "ein Argument dagegen",
+   "wenn man freiwillig etwas nicht mehr hat oder tut"
+  ]
+ },
+ {
+  "id": "goe-b2-810861a6c2de",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "___ Einwand",
+  "answer": "der",
+  "explanation": {
+   "es": "der Einwand (la objeción): el artículo es «der».",
+   "de": "der Einwand.",
+   "en": "der Einwand (the objection): the article is “der”."
+  },
+  "translation": {
+   "es": "la objeción",
+   "en": "the objection"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "das",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-b2-21e75f9513af",
+  "level": "G-B2",
+  "kind": "gap",
+  "topic": "Argumentieren",
+  "sentence": "der Einwand, Plural: die ___",
+  "answer": "Einwände",
+  "explanation": {
+   "es": "Plural de der Einwand: die Einwände.",
+   "de": "der Einwand → die Einwände.",
+   "en": "Plural of der Einwand: die Einwände."
+  },
+  "translation": {
+   "es": "la objeción (plural)",
+   "en": "the objection (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-b2-088eb46b3b47",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Argumentieren",
+  "sentence": "",
+  "answer": "Haben Sie einen Einwand gegen den Vorschlag?",
+  "explanation": {
+   "es": "¿Tiene alguna objeción a la propuesta?",
+   "de": "Fachbegriff: der Einwand.",
+   "en": "Do you have an objection to the proposal?"
+  },
+  "translation": {
+   "es": "¿Tiene alguna objeción a la propuesta?",
+   "en": "Do you have an objection to the proposal?"
+  }
+ },
+ {
+  "id": "goe-b2-7e3475903c46",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "Diese ___ ist nicht belegt.",
+  "answer": "Behauptung",
+  "explanation": {
+   "es": "die Behauptung = la afirmación.",
+   "de": "die Behauptung: eine Aussage, die nicht bewiesen ist.",
+   "en": "die Behauptung = the claim."
+  },
+  "translation": {
+   "es": "Esta afirmación no está comprobada.",
+   "en": "This claim is not supported."
+  },
+  "options": [
+   "erneuerbare Energie",
+   "Behauptung",
+   "Lebensqualität"
+  ]
+ },
+ {
+  "id": "goe-b2-4005fde6b5d9",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "„die Behauptung“ bedeutet: ___",
+  "answer": "eine Aussage, die nicht bewiesen ist",
+  "explanation": {
+   "es": "die Behauptung = la afirmación.",
+   "de": "die Behauptung: eine Aussage, die nicht bewiesen ist.",
+   "en": "die Behauptung = the claim."
+  },
+  "translation": {
+   "es": "„die Behauptung“ significa: la afirmación.",
+   "en": "„die Behauptung“ means: the claim."
+  },
+  "options": [
+   "ein Leben mit genug Geld und Komfort",
+   "etwas, das wirklich so ist",
+   "eine Aussage, die nicht bewiesen ist"
+  ]
+ },
+ {
+  "id": "goe-b2-db52f674fb92",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "___ Behauptung",
+  "answer": "die",
+  "explanation": {
+   "es": "die Behauptung (la afirmación): el artículo es «die».",
+   "de": "die Behauptung.",
+   "en": "die Behauptung (the claim): the article is “die”."
+  },
+  "translation": {
+   "es": "la afirmación",
+   "en": "the claim"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "das",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-b2-5052e3a05aa9",
+  "level": "G-B2",
+  "kind": "gap",
+  "topic": "Argumentieren",
+  "sentence": "die Behauptung, Plural: die ___",
+  "answer": "Behauptungen",
+  "explanation": {
+   "es": "Plural de die Behauptung: die Behauptungen.",
+   "de": "die Behauptung → die Behauptungen.",
+   "en": "Plural of die Behauptung: die Behauptungen."
+  },
+  "translation": {
+   "es": "la afirmación (plural)",
+   "en": "the claim (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-b2-eda775036f14",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Argumentieren",
+  "sentence": "",
+  "answer": "Diese Behauptung ist nicht belegt.",
+  "explanation": {
+   "es": "Esta afirmación no está comprobada.",
+   "de": "Fachbegriff: die Behauptung.",
+   "en": "This claim is not supported."
+  },
+  "translation": {
+   "es": "Esta afirmación no está comprobada.",
+   "en": "This claim is not supported."
+  }
+ },
+ {
+  "id": "goe-b2-59389897db16",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "Es ist eine ___, dass die Mieten steigen.",
+  "answer": "Tatsache",
+  "explanation": {
+   "es": "die Tatsache = el hecho.",
+   "de": "die Tatsache: etwas, das wirklich so ist.",
+   "en": "die Tatsache = the fact."
+  },
+  "translation": {
+   "es": "Es un hecho que las rentas suben.",
+   "en": "It is a fact that rents are rising."
+  },
+  "options": [
+   "Tatsache",
+   "Steuer",
+   "Ursache"
+  ]
+ },
+ {
+  "id": "goe-b2-a726efeb2fa2",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "„die Tatsache“ bedeutet: ___",
+  "answer": "etwas, das wirklich so ist",
+  "explanation": {
+   "es": "die Tatsache = el hecho.",
+   "de": "die Tatsache: etwas, das wirklich so ist.",
+   "en": "die Tatsache = the fact."
+  },
+  "translation": {
+   "es": "„die Tatsache“ significa: el hecho.",
+   "en": "„die Tatsache“ means: the fact."
+  },
+  "options": [
+   "etwas, das wirklich so ist",
+   "das Angebot an Stellen und Arbeitskräften",
+   "etwas, das einen körperlich oder psychisch anstrengt"
+  ]
+ },
+ {
+  "id": "goe-b2-429c34a96683",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "___ Tatsache",
+  "answer": "die",
+  "explanation": {
+   "es": "die Tatsache (el hecho): el artículo es «die».",
+   "de": "die Tatsache.",
+   "en": "die Tatsache (the fact): the article is “die”."
+  },
+  "translation": {
+   "es": "el hecho",
+   "en": "the fact"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "der",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-b2-1de4e559fa73",
+  "level": "G-B2",
+  "kind": "gap",
+  "topic": "Argumentieren",
+  "sentence": "die Tatsache, Plural: die ___",
+  "answer": "Tatsachen",
+  "explanation": {
+   "es": "Plural de die Tatsache: die Tatsachen.",
+   "de": "die Tatsache → die Tatsachen.",
+   "en": "Plural of die Tatsache: die Tatsachen."
+  },
+  "translation": {
+   "es": "el hecho (plural)",
+   "en": "the fact (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-b2-88701fe9d152",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Argumentieren",
+  "sentence": "",
+  "answer": "Es ist eine Tatsache, dass die Mieten steigen.",
+  "explanation": {
+   "es": "Es un hecho que las rentas suben.",
+   "de": "Fachbegriff: die Tatsache.",
+   "en": "It is a fact that rents are rising."
+  },
+  "translation": {
+   "es": "Es un hecho que las rentas suben.",
+   "en": "It is a fact that rents are rising."
+  }
+ },
+ {
+  "id": "goe-b2-a68f4d7403fb",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "Nach langer Diskussion fanden sie einen ___.",
+  "answer": "Kompromiss",
+  "explanation": {
+   "es": "der Kompromiss = el término medio.",
+   "de": "der Kompromiss: eine Lösung, bei der beide Seiten etwas nachgeben.",
+   "en": "der Kompromiss = the compromise."
+  },
+  "translation": {
+   "es": "Tras una larga discusión encontraron un término medio.",
+   "en": "After a long discussion they found a compromise."
+  },
+  "options": [
+   "Streik",
+   "Wohnungsmangel",
+   "Kompromiss"
+  ]
+ },
+ {
+  "id": "goe-b2-9cedf293fecf",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "„der Kompromiss“ bedeutet: ___",
+  "answer": "eine Lösung, bei der beide Seiten etwas nachgeben",
+  "explanation": {
+   "es": "der Kompromiss = el término medio.",
+   "de": "der Kompromiss: eine Lösung, bei der beide Seiten etwas nachgeben.",
+   "en": "der Kompromiss = the compromise."
+  },
+  "translation": {
+   "es": "„der Kompromiss“ significa: el término medio.",
+   "en": "„der Kompromiss“ means: the compromise."
+  },
+  "options": [
+   "ein Argument dagegen",
+   "die Aufgabe und das Recht, über etwas zu entscheiden",
+   "eine Lösung, bei der beide Seiten etwas nachgeben"
+  ]
+ },
+ {
+  "id": "goe-b2-7723932ec683",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Argumentieren",
+  "sentence": "___ Kompromiss",
+  "answer": "der",
+  "explanation": {
+   "es": "der Kompromiss (el término medio): el artículo es «der».",
+   "de": "der Kompromiss.",
+   "en": "der Kompromiss (the compromise): the article is “der”."
+  },
+  "translation": {
+   "es": "el término medio",
+   "en": "the compromise"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "die",
+   "das"
+  ]
+ },
+ {
+  "id": "goe-b2-d9968b9c0428",
+  "level": "G-B2",
+  "kind": "gap",
+  "topic": "Argumentieren",
+  "sentence": "der Kompromiss, Plural: die ___",
+  "answer": "Kompromisse",
+  "explanation": {
+   "es": "Plural de der Kompromiss: die Kompromisse.",
+   "de": "der Kompromiss → die Kompromisse.",
+   "en": "Plural of der Kompromiss: die Kompromisse."
+  },
+  "translation": {
+   "es": "el término medio (plural)",
+   "en": "the compromise (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-b2-51e399a54792",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Argumentieren",
+  "sentence": "",
+  "answer": "Nach langer Diskussion fanden sie einen Kompromiss.",
+  "explanation": {
+   "es": "Tras una larga discusión encontraron un término medio.",
+   "de": "Fachbegriff: der Kompromiss.",
+   "en": "After a long discussion they found a compromise."
+  },
+  "translation": {
+   "es": "Tras una larga discusión encontraron un término medio.",
+   "en": "After a long discussion they found a compromise."
+  }
+ },
+ {
+  "id": "goe-b2-5803b27ecf3b",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "Bis Montag müssen wir eine Entscheidung ___.",
+  "answer": "treffen",
+  "explanation": {
+   "es": "eine Entscheidung treffen = tomar una decisión.",
+   "de": "eine Entscheidung treffen: sich für etwas entscheiden.",
+   "en": "eine Entscheidung treffen = to make a decision."
+  },
+  "translation": {
+   "es": "Para el lunes tenemos que tomar una decisión.",
+   "en": "We must make a decision by Monday."
+  },
+  "options": [
+   "nehmen",
+   "geben",
+   "treffen"
+  ]
+ },
+ {
+  "id": "goe-b2-bab3b36ee669",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "„eine Entscheidung treffen“ bedeutet: ___",
+  "answer": "sich für etwas entscheiden",
+  "explanation": {
+   "es": "eine Entscheidung treffen = tomar una decisión.",
+   "de": "eine Entscheidung treffen: sich für etwas entscheiden.",
+   "en": "eine Entscheidung treffen = to make a decision."
+  },
+  "translation": {
+   "es": "„eine Entscheidung treffen“ significa: tomar una decisión.",
+   "en": "„eine Entscheidung treffen“ means: to make a decision."
+  },
+  "options": [
+   "sich für etwas entscheiden",
+   "bereit sein, genutzt zu werden",
+   "eine mögliche Lösung sein"
+  ]
+ },
+ {
+  "id": "goe-b2-d508ac55219d",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "„tomar una decisión“ heißt auf Deutsch: ___",
+  "answer": "eine Entscheidung treffen",
+  "explanation": {
+   "es": "eine Entscheidung treffen = tomar una decisión.",
+   "de": "eine Entscheidung treffen: sich für etwas entscheiden.",
+   "en": "eine Entscheidung treffen = to make a decision."
+  },
+  "translation": {
+   "es": "«tomar una decisión» en alemán: eine Entscheidung treffen.",
+   "en": "“to make a decision” in German: eine Entscheidung treffen."
+  },
+  "options": [
+   "eine Entscheidung treffen",
+   "umstritten",
+   "Kritik üben"
+  ]
+ },
+ {
+  "id": "goe-b2-c703a26ff57f",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "",
+  "answer": "Bis Montag müssen wir eine Entscheidung treffen.",
+  "explanation": {
+   "es": "Para el lunes tenemos que tomar una decisión.",
+   "de": "Fachbegriff: eine Entscheidung treffen.",
+   "en": "We must make a decision by Monday."
+  },
+  "translation": {
+   "es": "Para el lunes tenemos que tomar una decisión.",
+   "en": "We must make a decision by Monday."
+  }
+ },
+ {
+  "id": "goe-b2-4a478eed1fa7",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "Die Opposition ___ scharfe Kritik an dem Gesetz.",
+  "answer": "übt",
+  "explanation": {
+   "es": "Kritik üben = criticar.",
+   "de": "Kritik üben: etwas kritisieren.",
+   "en": "Kritik üben = to criticise."
+  },
+  "translation": {
+   "es": "La oposición critica duramente la ley.",
+   "en": "The opposition sharply criticises the law."
+  },
+  "options": [
+   "beschäftige",
+   "setzt",
+   "übt"
+  ]
+ },
+ {
+  "id": "goe-b2-cb1005e4d246",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "„Kritik üben“ bedeutet: ___",
+  "answer": "etwas kritisieren",
+  "explanation": {
+   "es": "Kritik üben = criticar.",
+   "de": "Kritik üben: etwas kritisieren.",
+   "en": "Kritik üben = to criticise."
+  },
+  "translation": {
+   "es": "„Kritik üben“ significa: criticar.",
+   "en": "„Kritik üben“ means: to criticise."
+  },
+  "options": [
+   "etwas kritisieren",
+   "offiziell um etwas bitten",
+   "an die Bedürfnisse anderer denken"
+  ]
+ },
+ {
+  "id": "goe-b2-ca16a6f6abd7",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "„criticar“ heißt auf Deutsch: ___",
+  "answer": "Kritik üben",
+  "explanation": {
+   "es": "Kritik üben = criticar.",
+   "de": "Kritik üben: etwas kritisieren.",
+   "en": "Kritik üben = to criticise."
+  },
+  "translation": {
+   "es": "«criticar» en alemán: Kritik üben.",
+   "en": "“to criticise” in German: Kritik üben."
+  },
+  "options": [
+   "sich beschäftigen mit",
+   "Bescheid geben",
+   "Kritik üben"
+  ]
+ },
+ {
+  "id": "goe-b2-48f7aaec4c0f",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "",
+  "answer": "Die Opposition übt scharfe Kritik an dem Gesetz.",
+  "explanation": {
+   "es": "La oposición critica duramente la ley.",
+   "de": "Fachbegriff: Kritik üben.",
+   "en": "The opposition sharply criticises the law."
+  },
+  "translation": {
+   "es": "La oposición critica duramente la ley.",
+   "en": "The opposition sharply criticises the law."
+  }
+ },
+ {
+  "id": "goe-b2-cef410ed5f8c",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "Ein Umzug ___ für uns nicht in Frage.",
+  "answer": "kommt",
+  "explanation": {
+   "es": "in Frage kommen = ser una opción.",
+   "de": "in Frage kommen: eine mögliche Lösung sein.",
+   "en": "in Frage kommen = to be an option."
+  },
+  "translation": {
+   "es": "Mudarnos no es una opción para nosotros.",
+   "en": "Moving is out of the question for us."
+  },
+  "options": [
+   "geben",
+   "nehmen",
+   "kommt"
+  ]
+ },
+ {
+  "id": "goe-b2-9b20e8102e08",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "„in Frage kommen“ bedeutet: ___",
+  "answer": "eine mögliche Lösung sein",
+  "explanation": {
+   "es": "in Frage kommen = ser una opción.",
+   "de": "in Frage kommen: eine mögliche Lösung sein.",
+   "en": "in Frage kommen = to be an option."
+  },
+  "translation": {
+   "es": "„in Frage kommen“ significa: ser una opción.",
+   "en": "„in Frage kommen“ means: to be an option."
+  },
+  "options": [
+   "eine mögliche Lösung sein",
+   "etwas als Grundlage nehmen",
+   "sich für etwas entscheiden"
+  ]
+ },
+ {
+  "id": "goe-b2-2b059d21d289",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "„ser una opción“ heißt auf Deutsch: ___",
+  "answer": "in Frage kommen",
+  "explanation": {
+   "es": "in Frage kommen = ser una opción.",
+   "de": "in Frage kommen: eine mögliche Lösung sein.",
+   "en": "in Frage kommen = to be an option."
+  },
+  "translation": {
+   "es": "«ser una opción» en alemán: in Frage kommen.",
+   "en": "“to be an option” in German: in Frage kommen."
+  },
+  "options": [
+   "eine Entscheidung treffen",
+   "einen Antrag stellen",
+   "in Frage kommen"
+  ]
+ },
+ {
+  "id": "goe-b2-b299f7fe4046",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "",
+  "answer": "Ein Umzug kommt für uns nicht in Frage.",
+  "explanation": {
+   "es": "Mudarnos no es una opción para nosotros.",
+   "de": "Fachbegriff: in Frage kommen.",
+   "en": "Moving is out of the question for us."
+  },
+  "translation": {
+   "es": "Mudarnos no es una opción para nosotros.",
+   "en": "Moving is out of the question for us."
+  }
+ },
+ {
+  "id": "goe-b2-4b53c6d053a4",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "Für Fragen ___ ich Ihnen gern zur Verfügung.",
+  "answer": "stehe",
+  "explanation": {
+   "es": "zur Verfügung stehen = estar a disposición.",
+   "de": "zur Verfügung stehen: bereit sein, genutzt zu werden.",
+   "en": "zur Verfügung stehen = to be available."
+  },
+  "translation": {
+   "es": "Quedo a su disposición para preguntas.",
+   "en": "I'm happy to answer any questions."
+  },
+  "options": [
+   "übt",
+   "stehe",
+   "beziehe"
+  ]
+ },
+ {
+  "id": "goe-b2-67d319f1648a",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "„zur Verfügung stehen“ bedeutet: ___",
+  "answer": "bereit sein, genutzt zu werden",
+  "explanation": {
+   "es": "zur Verfügung stehen = estar a disposición.",
+   "de": "zur Verfügung stehen: bereit sein, genutzt zu werden.",
+   "en": "zur Verfügung stehen = to be available."
+  },
+  "translation": {
+   "es": "„zur Verfügung stehen“ significa: estar a disposición.",
+   "en": "„zur Verfügung stehen“ means: to be available."
+  },
+  "options": [
+   "einen Nachteil akzeptieren",
+   "bereit sein, genutzt zu werden",
+   "etwas als Grundlage nehmen"
+  ]
+ },
+ {
+  "id": "goe-b2-35878fb61309",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "„estar a disposición“ heißt auf Deutsch: ___",
+  "answer": "zur Verfügung stehen",
+  "explanation": {
+   "es": "zur Verfügung stehen = estar a disposición.",
+   "de": "zur Verfügung stehen: bereit sein, genutzt zu werden.",
+   "en": "zur Verfügung stehen = to be available."
+  },
+  "translation": {
+   "es": "«estar a disposición» en alemán: zur Verfügung stehen.",
+   "en": "“to be available” in German: zur Verfügung stehen."
+  },
+  "options": [
+   "zur Verfügung stehen",
+   "sich beziehen auf",
+   "umstritten"
+  ]
+ },
+ {
+  "id": "goe-b2-10754ed9a9f1",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "",
+  "answer": "Für Fragen stehe ich Ihnen gern zur Verfügung.",
+  "explanation": {
+   "es": "Quedo a su disposición para preguntas.",
+   "de": "Fachbegriff: zur Verfügung stehen.",
+   "en": "I'm happy to answer any questions."
+  },
+  "translation": {
+   "es": "Quedo a su disposición para preguntas.",
+   "en": "I'm happy to answer any questions."
+  }
+ },
+ {
+  "id": "goe-b2-49d9fc65b87a",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "Bitte ___ Sie Rücksicht auf die Nachbarn.",
+  "answer": "nehmen",
+  "explanation": {
+   "es": "Rücksicht nehmen = tener consideración.",
+   "de": "Rücksicht nehmen: an die Bedürfnisse anderer denken.",
+   "en": "Rücksicht nehmen = to show consideration."
+  },
+  "translation": {
+   "es": "Por favor tenga consideración con los vecinos.",
+   "en": "Please be considerate of the neighbours."
+  },
+  "options": [
+   "stellen",
+   "nehmen",
+   "geben"
+  ]
+ },
+ {
+  "id": "goe-b2-0b025668a86a",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "„Rücksicht nehmen“ bedeutet: ___",
+  "answer": "an die Bedürfnisse anderer denken",
+  "explanation": {
+   "es": "Rücksicht nehmen = tener consideración.",
+   "de": "Rücksicht nehmen: an die Bedürfnisse anderer denken.",
+   "en": "Rücksicht nehmen = to show consideration."
+  },
+  "translation": {
+   "es": "„Rücksicht nehmen“ significa: tener consideración.",
+   "en": "„Rücksicht nehmen“ means: to show consideration."
+  },
+  "options": [
+   "an die Bedürfnisse anderer denken",
+   "sich für etwas entscheiden",
+   "aktiv für ein Ziel arbeiten"
+  ]
+ },
+ {
+  "id": "goe-b2-70df05065527",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "„tener consideración“ heißt auf Deutsch: ___",
+  "answer": "Rücksicht nehmen",
+  "explanation": {
+   "es": "Rücksicht nehmen = tener consideración.",
+   "de": "Rücksicht nehmen: an die Bedürfnisse anderer denken.",
+   "en": "Rücksicht nehmen = to show consideration."
+  },
+  "translation": {
+   "es": "«tener consideración» en alemán: Rücksicht nehmen.",
+   "en": "“to show consideration” in German: Rücksicht nehmen."
+  },
+  "options": [
+   "Kritik üben",
+   "sich einsetzen für",
+   "Rücksicht nehmen"
+  ]
+ },
+ {
+  "id": "goe-b2-70064a58af57",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "",
+  "answer": "Bitte nehmen Sie Rücksicht auf die Nachbarn.",
+  "explanation": {
+   "es": "Por favor tenga consideración con los vecinos.",
+   "de": "Fachbegriff: Rücksicht nehmen.",
+   "en": "Please be considerate of the neighbours."
+  },
+  "translation": {
+   "es": "Por favor tenga consideración con los vecinos.",
+   "en": "Please be considerate of the neighbours."
+  }
+ },
+ {
+  "id": "goe-b2-1e016d01e828",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "Sie möchte einen Antrag auf Elterngeld ___.",
+  "answer": "stellen",
+  "explanation": {
+   "es": "einen Antrag stellen = presentar una solicitud.",
+   "de": "einen Antrag stellen: offiziell um etwas bitten.",
+   "en": "einen Antrag stellen = to submit an application."
+  },
+  "translation": {
+   "es": "Quiere presentar una solicitud de subsidio parental.",
+   "en": "She wants to apply for parental allowance."
+  },
+  "options": [
+   "umstritten",
+   "stellen",
+   "treffen"
+  ]
+ },
+ {
+  "id": "goe-b2-57d241f7a4b9",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "„einen Antrag stellen“ bedeutet: ___",
+  "answer": "offiziell um etwas bitten",
+  "explanation": {
+   "es": "einen Antrag stellen = presentar una solicitud.",
+   "de": "einen Antrag stellen: offiziell um etwas bitten.",
+   "en": "einen Antrag stellen = to submit an application."
+  },
+  "translation": {
+   "es": "„einen Antrag stellen“ significa: presentar una solicitud.",
+   "en": "„einen Antrag stellen“ means: to submit an application."
+  },
+  "options": [
+   "bereit sein, genutzt zu werden",
+   "offiziell um etwas bitten",
+   "sich intensiv mit einem Thema befassen"
+  ]
+ },
+ {
+  "id": "goe-b2-7c614d44eca7",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "„presentar una solicitud“ heißt auf Deutsch: ___",
+  "answer": "einen Antrag stellen",
+  "explanation": {
+   "es": "einen Antrag stellen = presentar una solicitud.",
+   "de": "einen Antrag stellen: offiziell um etwas bitten.",
+   "en": "einen Antrag stellen = to submit an application."
+  },
+  "translation": {
+   "es": "«presentar una solicitud» en alemán: einen Antrag stellen.",
+   "en": "“to submit an application” in German: einen Antrag stellen."
+  },
+  "options": [
+   "Rücksicht nehmen",
+   "einen Antrag stellen",
+   "sich beschäftigen mit"
+  ]
+ },
+ {
+  "id": "goe-b2-9d444e2fee6e",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "",
+  "answer": "Sie möchte einen Antrag auf Elterngeld stellen.",
+  "explanation": {
+   "es": "Quiere presentar una solicitud de subsidio parental.",
+   "de": "Fachbegriff: einen Antrag stellen.",
+   "en": "She wants to apply for parental allowance."
+  },
+  "translation": {
+   "es": "Quiere presentar una solicitud de subsidio parental.",
+   "en": "She wants to apply for parental allowance."
+  }
+ },
+ {
+  "id": "goe-b2-ce4d8651a228",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "Für die schöne Wohnung ___ wir den langen Weg in Kauf.",
+  "answer": "nehmen",
+  "explanation": {
+   "es": "in Kauf nehmen = aceptar.",
+   "de": "in Kauf nehmen: einen Nachteil akzeptieren.",
+   "en": "in Kauf nehmen = to put up with."
+  },
+  "translation": {
+   "es": "Por el departamento bonito aceptamos el trayecto largo.",
+   "en": "We put up with the long commute for the nice flat."
+  },
+  "options": [
+   "stellen",
+   "geben",
+   "nehmen"
+  ]
+ },
+ {
+  "id": "goe-b2-1f312a1cae02",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "„in Kauf nehmen“ bedeutet: ___",
+  "answer": "einen Nachteil akzeptieren",
+  "explanation": {
+   "es": "in Kauf nehmen = aceptar.",
+   "de": "in Kauf nehmen: einen Nachteil akzeptieren.",
+   "en": "in Kauf nehmen = to put up with."
+  },
+  "translation": {
+   "es": "„in Kauf nehmen“ significa: aceptar.",
+   "en": "„in Kauf nehmen“ means: to put up with."
+  },
+  "options": [
+   "jemanden informieren",
+   "einen Nachteil akzeptieren",
+   "sich für etwas entscheiden"
+  ]
+ },
+ {
+  "id": "goe-b2-5c8e595cc96c",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "„aceptar“ heißt auf Deutsch: ___",
+  "answer": "in Kauf nehmen",
+  "explanation": {
+   "es": "in Kauf nehmen = aceptar.",
+   "de": "in Kauf nehmen: einen Nachteil akzeptieren.",
+   "en": "in Kauf nehmen = to put up with."
+  },
+  "translation": {
+   "es": "«aceptar» en alemán: in Kauf nehmen.",
+   "en": "“to put up with” in German: in Kauf nehmen."
+  },
+  "options": [
+   "umstritten",
+   "in Kauf nehmen",
+   "eine Entscheidung treffen"
+  ]
+ },
+ {
+  "id": "goe-b2-c1f917afbe95",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "",
+  "answer": "Für die schöne Wohnung nehmen wir den langen Weg in Kauf.",
+  "explanation": {
+   "es": "Por el departamento bonito aceptamos el trayecto largo.",
+   "de": "Fachbegriff: in Kauf nehmen.",
+   "en": "We put up with the long commute for the nice flat."
+  },
+  "translation": {
+   "es": "Por el departamento bonito aceptamos el trayecto largo.",
+   "en": "We put up with the long commute for the nice flat."
+  }
+ },
+ {
+  "id": "goe-b2-21f744426f07",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "Bitte ___ Sie mir bis Freitag Bescheid.",
+  "answer": "geben",
+  "explanation": {
+   "es": "Bescheid geben = avisar.",
+   "de": "Bescheid geben: jemanden informieren.",
+   "en": "Bescheid geben = to let know."
+  },
+  "translation": {
+   "es": "Por favor avíseme antes del viernes.",
+   "en": "Please let me know by Friday."
+  },
+  "options": [
+   "geben",
+   "nehmen",
+   "treffen"
+  ]
+ },
+ {
+  "id": "goe-b2-91c917b594cd",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "„Bescheid geben“ bedeutet: ___",
+  "answer": "jemanden informieren",
+  "explanation": {
+   "es": "Bescheid geben = avisar.",
+   "de": "Bescheid geben: jemanden informieren.",
+   "en": "Bescheid geben = to let know."
+  },
+  "translation": {
+   "es": "„Bescheid geben“ significa: avisar.",
+   "en": "„Bescheid geben“ means: to let know."
+  },
+  "options": [
+   "an die Bedürfnisse anderer denken",
+   "jemanden informieren",
+   "viele Menschen sind verschiedener Meinung darüber"
+  ]
+ },
+ {
+  "id": "goe-b2-754ca51918b4",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "„avisar“ heißt auf Deutsch: ___",
+  "answer": "Bescheid geben",
+  "explanation": {
+   "es": "Bescheid geben = avisar.",
+   "de": "Bescheid geben: jemanden informieren.",
+   "en": "Bescheid geben = to let know."
+  },
+  "translation": {
+   "es": "«avisar» en alemán: Bescheid geben.",
+   "en": "“to let know” in German: Bescheid geben."
+  },
+  "options": [
+   "Bescheid geben",
+   "sich einsetzen für",
+   "sich beziehen auf"
+  ]
+ },
+ {
+  "id": "goe-b2-bf4bdc47fd99",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Nomen-Verb-Verbindungen",
+  "sentence": "",
+  "answer": "Bitte geben Sie mir bis Freitag Bescheid.",
+  "explanation": {
+   "es": "Por favor avíseme antes del viernes.",
+   "de": "Fachbegriff: Bescheid geben.",
+   "en": "Please let me know by Friday."
+  },
+  "translation": {
+   "es": "Por favor avíseme antes del viernes.",
+   "en": "Please let me know by Friday."
+  }
+ },
+ {
+  "id": "goe-b2-572fc1bb4674",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Verben mit Präposition",
+  "sentence": "In meiner Arbeit ___ ich mich mit Migration.",
+  "answer": "beschäftige",
+  "explanation": {
+   "es": "sich beschäftigen mit = ocuparse de.",
+   "de": "sich beschäftigen mit: sich intensiv mit einem Thema befassen.",
+   "en": "sich beschäftigen mit = to deal with."
+  },
+  "translation": {
+   "es": "En mi trabajo me ocupo de la migración.",
+   "en": "In my work I deal with migration."
+  },
+  "options": [
+   "beschäftige",
+   "übt",
+   "nehmen"
+  ]
+ },
+ {
+  "id": "goe-b2-c0614fb9a8ef",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Verben mit Präposition",
+  "sentence": "„sich beschäftigen mit“ bedeutet: ___",
+  "answer": "sich intensiv mit einem Thema befassen",
+  "explanation": {
+   "es": "sich beschäftigen mit = ocuparse de.",
+   "de": "sich beschäftigen mit: sich intensiv mit einem Thema befassen.",
+   "en": "sich beschäftigen mit = to deal with."
+  },
+  "translation": {
+   "es": "„sich beschäftigen mit“ significa: ocuparse de.",
+   "en": "„sich beschäftigen mit“ means: to deal with."
+  },
+  "options": [
+   "sich intensiv mit einem Thema befassen",
+   "aktiv für ein Ziel arbeiten",
+   "offiziell um etwas bitten"
+  ]
+ },
+ {
+  "id": "goe-b2-7f406d8148a8",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Verben mit Präposition",
+  "sentence": "„ocuparse de“ heißt auf Deutsch: ___",
+  "answer": "sich beschäftigen mit",
+  "explanation": {
+   "es": "sich beschäftigen mit = ocuparse de.",
+   "de": "sich beschäftigen mit: sich intensiv mit einem Thema befassen.",
+   "en": "sich beschäftigen mit = to deal with."
+  },
+  "translation": {
+   "es": "«ocuparse de» en alemán: sich beschäftigen mit.",
+   "en": "“to deal with” in German: sich beschäftigen mit."
+  },
+  "options": [
+   "Kritik üben",
+   "sich beschäftigen mit",
+   "sich beziehen auf"
+  ]
+ },
+ {
+  "id": "goe-b2-4914355d8d72",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Verben mit Präposition",
+  "sentence": "",
+  "answer": "In meiner Arbeit beschäftige ich mich mit Migration.",
+  "explanation": {
+   "es": "En mi trabajo me ocupo de la migración.",
+   "de": "Fachbegriff: sich beschäftigen mit.",
+   "en": "In my work I deal with migration."
+  },
+  "translation": {
+   "es": "En mi trabajo me ocupo de la migración.",
+   "en": "In my work I deal with migration."
+  }
+ },
+ {
+  "id": "goe-b2-6ebb3823e139",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Verben mit Präposition",
+  "sentence": "Das ___ vom Wetter ab.",
+  "answer": "hängt",
+  "explanation": {
+   "es": "abhängen von = depender de.",
+   "de": "abhängen von: durch etwas bestimmt werden.",
+   "en": "abhängen von = to depend on."
+  },
+  "translation": {
+   "es": "Eso depende del clima.",
+   "en": "That depends on the weather."
+  },
+  "options": [
+   "vorübergehend",
+   "hängt",
+   "offensichtlich"
+  ]
+ },
+ {
+  "id": "goe-b2-a646380864c9",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Verben mit Präposition",
+  "sentence": "„abhängen von“ bedeutet: ___",
+  "answer": "durch etwas bestimmt werden",
+  "explanation": {
+   "es": "abhängen von = depender de.",
+   "de": "abhängen von: durch etwas bestimmt werden.",
+   "en": "abhängen von = to depend on."
+  },
+  "translation": {
+   "es": "„abhängen von“ significa: depender de.",
+   "en": "„abhängen von“ means: to depend on."
+  },
+  "options": [
+   "durch etwas bestimmt werden",
+   "auf eine Gefahr hinweisen",
+   "einen Teil zu etwas geben"
+  ]
+ },
+ {
+  "id": "goe-b2-7470b02b0c44",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Verben mit Präposition",
+  "sentence": "„depender de“ heißt auf Deutsch: ___",
+  "answer": "abhängen von",
+  "explanation": {
+   "es": "abhängen von = depender de.",
+   "de": "abhängen von: durch etwas bestimmt werden.",
+   "en": "abhängen von = to depend on."
+  },
+  "translation": {
+   "es": "«depender de» en alemán: abhängen von.",
+   "en": "“to depend on” in German: abhängen von."
+  },
+  "options": [
+   "abhängen von",
+   "warnen vor",
+   "verantwortungsvoll"
+  ]
+ },
+ {
+  "id": "goe-b2-041386e7e994",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Verben mit Präposition",
+  "sentence": "",
+  "answer": "Das hängt vom Wetter ab.",
+  "explanation": {
+   "es": "Eso depende del clima.",
+   "de": "Fachbegriff: abhängen von.",
+   "en": "That depends on the weather."
+  },
+  "translation": {
+   "es": "Eso depende del clima.",
+   "en": "That depends on the weather."
+  }
+ },
+ {
+  "id": "goe-b2-46f709db853b",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Verben mit Präposition",
+  "sentence": "Sie ___ sich für den Tierschutz ein.",
+  "answer": "setzt",
+  "explanation": {
+   "es": "sich einsetzen für = comprometerse con.",
+   "de": "sich einsetzen für: aktiv für ein Ziel arbeiten.",
+   "en": "sich einsetzen für = to stand up for."
+  },
+  "translation": {
+   "es": "Se compromete con la protección animal.",
+   "en": "She stands up for animal welfare."
+  },
+  "options": [
+   "kommt",
+   "setzt",
+   "beschäftige"
+  ]
+ },
+ {
+  "id": "goe-b2-930be2185be4",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Verben mit Präposition",
+  "sentence": "„sich einsetzen für“ bedeutet: ___",
+  "answer": "aktiv für ein Ziel arbeiten",
+  "explanation": {
+   "es": "sich einsetzen für = comprometerse con.",
+   "de": "sich einsetzen für: aktiv für ein Ziel arbeiten.",
+   "en": "sich einsetzen für = to stand up for."
+  },
+  "translation": {
+   "es": "„sich einsetzen für“ significa: comprometerse con.",
+   "en": "„sich einsetzen für“ means: to stand up for."
+  },
+  "options": [
+   "an die Bedürfnisse anderer denken",
+   "jemanden informieren",
+   "aktiv für ein Ziel arbeiten"
+  ]
+ },
+ {
+  "id": "goe-b2-ea065c817e8e",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Verben mit Präposition",
+  "sentence": "„comprometerse con“ heißt auf Deutsch: ___",
+  "answer": "sich einsetzen für",
+  "explanation": {
+   "es": "sich einsetzen für = comprometerse con.",
+   "de": "sich einsetzen für: aktiv für ein Ziel arbeiten.",
+   "en": "sich einsetzen für = to stand up for."
+  },
+  "translation": {
+   "es": "«comprometerse con» en alemán: sich einsetzen für.",
+   "en": "“to stand up for” in German: sich einsetzen für."
+  },
+  "options": [
+   "umstritten",
+   "sich einsetzen für",
+   "Kritik üben"
+  ]
+ },
+ {
+  "id": "goe-b2-e68fe839ea65",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Verben mit Präposition",
+  "sentence": "",
+  "answer": "Sie setzt sich für den Tierschutz ein.",
+  "explanation": {
+   "es": "Se compromete con la protección animal.",
+   "de": "Fachbegriff: sich einsetzen für.",
+   "en": "She stands up for animal welfare."
+  },
+  "translation": {
+   "es": "Se compromete con la protección animal.",
+   "en": "She stands up for animal welfare."
+  }
+ },
+ {
+  "id": "goe-b2-baf7e6b0abdf",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Verben mit Präposition",
+  "sentence": "Jeder kann zum Umweltschutz ___.",
+  "answer": "beitragen",
+  "explanation": {
+   "es": "beitragen zu = contribuir a.",
+   "de": "beitragen zu: einen Teil zu etwas geben.",
+   "en": "beitragen zu = to contribute to."
+  },
+  "translation": {
+   "es": "Todos pueden contribuir a proteger el medio ambiente.",
+   "en": "Everyone can contribute to environmental protection."
+  },
+  "options": [
+   "hängt",
+   "beitragen",
+   "ausreichend"
+  ]
+ },
+ {
+  "id": "goe-b2-ce1ff9e972d5",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Verben mit Präposition",
+  "sentence": "„beitragen zu“ bedeutet: ___",
+  "answer": "einen Teil zu etwas geben",
+  "explanation": {
+   "es": "beitragen zu = contribuir a.",
+   "de": "beitragen zu: einen Teil zu etwas geben.",
+   "en": "beitragen zu = to contribute to."
+  },
+  "translation": {
+   "es": "„beitragen zu“ significa: contribuir a.",
+   "en": "„beitragen zu“ means: to contribute to."
+  },
+  "options": [
+   "immer mehr",
+   "einen Teil zu etwas geben",
+   "durch etwas bestimmt werden"
+  ]
+ },
+ {
+  "id": "goe-b2-a6314e9098b3",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Verben mit Präposition",
+  "sentence": "„contribuir a“ heißt auf Deutsch: ___",
+  "answer": "beitragen zu",
+  "explanation": {
+   "es": "beitragen zu = contribuir a.",
+   "de": "beitragen zu: einen Teil zu etwas geben.",
+   "en": "beitragen zu = to contribute to."
+  },
+  "translation": {
+   "es": "«contribuir a» en alemán: beitragen zu.",
+   "en": "“to contribute to” in German: beitragen zu."
+  },
+  "options": [
+   "ausreichend",
+   "zunehmend",
+   "beitragen zu"
+  ]
+ },
+ {
+  "id": "goe-b2-2f1ba81fecfb",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Verben mit Präposition",
+  "sentence": "",
+  "answer": "Jeder kann zum Umweltschutz beitragen.",
+  "explanation": {
+   "es": "Todos pueden contribuir a proteger el medio ambiente.",
+   "de": "Fachbegriff: beitragen zu.",
+   "en": "Everyone can contribute to environmental protection."
+  },
+  "translation": {
+   "es": "Todos pueden contribuir a proteger el medio ambiente.",
+   "en": "Everyone can contribute to environmental protection."
+  }
+ },
+ {
+  "id": "goe-b2-189bc493129c",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Verben mit Präposition",
+  "sentence": "Ich ___ mich auf Ihre Anzeige vom 3. Mai.",
+  "answer": "beziehe",
+  "explanation": {
+   "es": "sich beziehen auf = referirse a.",
+   "de": "sich beziehen auf: etwas als Grundlage nehmen.",
+   "en": "sich beziehen auf = to refer to."
+  },
+  "translation": {
+   "es": "Me refiero a su anuncio del 3 de mayo.",
+   "en": "I refer to your advert of 3 May."
+  },
+  "options": [
+   "nehmen",
+   "beziehe",
+   "setzt"
+  ]
+ },
+ {
+  "id": "goe-b2-0698c75439d9",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Verben mit Präposition",
+  "sentence": "„sich beziehen auf“ bedeutet: ___",
+  "answer": "etwas als Grundlage nehmen",
+  "explanation": {
+   "es": "sich beziehen auf = referirse a.",
+   "de": "sich beziehen auf: etwas als Grundlage nehmen.",
+   "en": "sich beziehen auf = to refer to."
+  },
+  "translation": {
+   "es": "„sich beziehen auf“ significa: referirse a.",
+   "en": "„sich beziehen auf“ means: to refer to."
+  },
+  "options": [
+   "sich für etwas entscheiden",
+   "etwas als Grundlage nehmen",
+   "jemanden informieren"
+  ]
+ },
+ {
+  "id": "goe-b2-7f1157110b9f",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Verben mit Präposition",
+  "sentence": "„referirse a“ heißt auf Deutsch: ___",
+  "answer": "sich beziehen auf",
+  "explanation": {
+   "es": "sich beziehen auf = referirse a.",
+   "de": "sich beziehen auf: etwas als Grundlage nehmen.",
+   "en": "sich beziehen auf = to refer to."
+  },
+  "translation": {
+   "es": "«referirse a» en alemán: sich beziehen auf.",
+   "en": "“to refer to” in German: sich beziehen auf."
+  },
+  "options": [
+   "Kritik üben",
+   "in Kauf nehmen",
+   "sich beziehen auf"
+  ]
+ },
+ {
+  "id": "goe-b2-d5052f8826fd",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Verben mit Präposition",
+  "sentence": "",
+  "answer": "Ich beziehe mich auf Ihre Anzeige vom 3. Mai.",
+  "explanation": {
+   "es": "Me refiero a su anuncio del 3 de mayo.",
+   "de": "Fachbegriff: sich beziehen auf.",
+   "en": "I refer to your advert of 3 May."
+  },
+  "translation": {
+   "es": "Me refiero a su anuncio del 3 de mayo.",
+   "en": "I refer to your advert of 3 May."
+  }
+ },
+ {
+  "id": "goe-b2-79fd1b763416",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Verben mit Präposition",
+  "sentence": "Experten ___ vor den Folgen der Hitze.",
+  "answer": "warnen",
+  "explanation": {
+   "es": "warnen vor = advertir de.",
+   "de": "warnen vor: auf eine Gefahr hinweisen.",
+   "en": "warnen vor = to warn about."
+  },
+  "translation": {
+   "es": "Los expertos advierten de las consecuencias del calor.",
+   "en": "Experts warn about the consequences of the heat."
+  },
+  "options": [
+   "vorübergehend",
+   "beitragen",
+   "warnen"
+  ]
+ },
+ {
+  "id": "goe-b2-6f94cf59e0cd",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Verben mit Präposition",
+  "sentence": "„warnen vor“ bedeutet: ___",
+  "answer": "auf eine Gefahr hinweisen",
+  "explanation": {
+   "es": "warnen vor = advertir de.",
+   "de": "warnen vor: auf eine Gefahr hinweisen.",
+   "en": "warnen vor = to warn about."
+  },
+  "translation": {
+   "es": "„warnen vor“ significa: advertir de.",
+   "en": "„warnen vor“ means: to warn about."
+  },
+  "options": [
+   "genug",
+   "auf eine Gefahr hinweisen",
+   "nur für eine kurze Zeit"
+  ]
+ },
+ {
+  "id": "goe-b2-993554c61006",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Verben mit Präposition",
+  "sentence": "„advertir de“ heißt auf Deutsch: ___",
+  "answer": "warnen vor",
+  "explanation": {
+   "es": "warnen vor = advertir de.",
+   "de": "warnen vor: auf eine Gefahr hinweisen.",
+   "en": "warnen vor = to warn about."
+  },
+  "translation": {
+   "es": "«advertir de» en alemán: warnen vor.",
+   "en": "“to warn about” in German: warnen vor."
+  },
+  "options": [
+   "warnen vor",
+   "offensichtlich",
+   "verantwortungsvoll"
+  ]
+ },
+ {
+  "id": "goe-b2-34a8b44c32f6",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Verben mit Präposition",
+  "sentence": "",
+  "answer": "Experten warnen vor den Folgen der Hitze.",
+  "explanation": {
+   "es": "Los expertos advierten de las consecuencias del calor.",
+   "de": "Fachbegriff: warnen vor.",
+   "en": "Experts warn about the consequences of the heat."
+  },
+  "translation": {
+   "es": "Los expertos advierten de las consecuencias del calor.",
+   "en": "Experts warn about the consequences of the heat."
+  }
+ },
+ {
+  "id": "goe-b2-0581cf69dff7",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Adjektive und Adverbien",
+  "sentence": "Das neue Gesetz ist sehr ___.",
+  "answer": "umstritten",
+  "explanation": {
+   "es": "umstritten = polémico.",
+   "de": "umstritten: viele Menschen sind verschiedener Meinung darüber.",
+   "en": "umstritten = controversial."
+  },
+  "translation": {
+   "es": "La nueva ley es muy polémica.",
+   "en": "The new law is very controversial."
+  },
+  "options": [
+   "umstritten",
+   "in Kauf nehmen",
+   "zur Verfügung stehen"
+  ]
+ },
+ {
+  "id": "goe-b2-cb3ee375237b",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Adjektive und Adverbien",
+  "sentence": "„umstritten“ bedeutet: ___",
+  "answer": "viele Menschen sind verschiedener Meinung darüber",
+  "explanation": {
+   "es": "umstritten = polémico.",
+   "de": "umstritten: viele Menschen sind verschiedener Meinung darüber.",
+   "en": "umstritten = controversial."
+  },
+  "translation": {
+   "es": "„umstritten“ significa: polémico.",
+   "en": "„umstritten“ means: controversial."
+  },
+  "options": [
+   "offiziell um etwas bitten",
+   "viele Menschen sind verschiedener Meinung darüber",
+   "etwas als Grundlage nehmen"
+  ]
+ },
+ {
+  "id": "goe-b2-96a1f73b7ab4",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Adjektive und Adverbien",
+  "sentence": "„polémico“ heißt auf Deutsch: ___",
+  "answer": "umstritten",
+  "explanation": {
+   "es": "umstritten = polémico.",
+   "de": "umstritten: viele Menschen sind verschiedener Meinung darüber.",
+   "en": "umstritten = controversial."
+  },
+  "translation": {
+   "es": "«polémico» en alemán: umstritten.",
+   "en": "“controversial” in German: umstritten."
+  },
+  "options": [
+   "in Kauf nehmen",
+   "einen Antrag stellen",
+   "umstritten"
+  ]
+ },
+ {
+  "id": "goe-b2-41c30ea72ed4",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Adjektive und Adverbien",
+  "sentence": "",
+  "answer": "Das neue Gesetz ist sehr umstritten.",
+  "explanation": {
+   "es": "La nueva ley es muy polémica.",
+   "de": "Fachbegriff: umstritten.",
+   "en": "The new law is very controversial."
+  },
+  "translation": {
+   "es": "La nueva ley es muy polémica.",
+   "en": "The new law is very controversial."
+  }
+ },
+ {
+  "id": "goe-b2-ffc8bcbc9dbb",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Adjektive und Adverbien",
+  "sentence": "Der Fehler ist doch ___.",
+  "answer": "offensichtlich",
+  "explanation": {
+   "es": "offensichtlich = evidente.",
+   "de": "offensichtlich: man kann es klar sehen.",
+   "en": "offensichtlich = obvious."
+  },
+  "translation": {
+   "es": "El error es evidente.",
+   "en": "The mistake is obvious."
+  },
+  "options": [
+   "zunehmend",
+   "offensichtlich",
+   "vorübergehend"
+  ]
+ },
+ {
+  "id": "goe-b2-a644e25c299b",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Adjektive und Adverbien",
+  "sentence": "„offensichtlich“ bedeutet: ___",
+  "answer": "man kann es klar sehen",
+  "explanation": {
+   "es": "offensichtlich = evidente.",
+   "de": "offensichtlich: man kann es klar sehen.",
+   "en": "offensichtlich = obvious."
+  },
+  "translation": {
+   "es": "„offensichtlich“ significa: evidente.",
+   "en": "„offensichtlich“ means: obvious."
+  },
+  "options": [
+   "nur für eine kurze Zeit",
+   "immer mehr",
+   "man kann es klar sehen"
+  ]
+ },
+ {
+  "id": "goe-b2-faf3a18879d2",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Adjektive und Adverbien",
+  "sentence": "„evidente“ heißt auf Deutsch: ___",
+  "answer": "offensichtlich",
+  "explanation": {
+   "es": "offensichtlich = evidente.",
+   "de": "offensichtlich: man kann es klar sehen.",
+   "en": "offensichtlich = obvious."
+  },
+  "translation": {
+   "es": "«evidente» en alemán: offensichtlich.",
+   "en": "“obvious” in German: offensichtlich."
+  },
+  "options": [
+   "vorübergehend",
+   "ausreichend",
+   "offensichtlich"
+  ]
+ },
+ {
+  "id": "goe-b2-91a575b8522b",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Adjektive und Adverbien",
+  "sentence": "",
+  "answer": "Der Fehler ist doch offensichtlich.",
+  "explanation": {
+   "es": "El error es evidente.",
+   "de": "Fachbegriff: offensichtlich.",
+   "en": "The mistake is obvious."
+  },
+  "translation": {
+   "es": "El error es evidente.",
+   "en": "The mistake is obvious."
+  }
+ },
+ {
+  "id": "goe-b2-cd6319eb22d4",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Adjektive und Adverbien",
+  "sentence": "Das Geschäft ist ___ geschlossen.",
+  "answer": "vorübergehend",
+  "explanation": {
+   "es": "vorübergehend = temporal.",
+   "de": "vorübergehend: nur für eine kurze Zeit.",
+   "en": "vorübergehend = temporary."
+  },
+  "translation": {
+   "es": "La tienda está cerrada temporalmente.",
+   "en": "The shop is temporarily closed."
+  },
+  "options": [
+   "ausreichend",
+   "vorübergehend",
+   "beitragen"
+  ]
+ },
+ {
+  "id": "goe-b2-ba4aa5e77690",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Adjektive und Adverbien",
+  "sentence": "„vorübergehend“ bedeutet: ___",
+  "answer": "nur für eine kurze Zeit",
+  "explanation": {
+   "es": "vorübergehend = temporal.",
+   "de": "vorübergehend: nur für eine kurze Zeit.",
+   "en": "vorübergehend = temporary."
+  },
+  "translation": {
+   "es": "„vorübergehend“ significa: temporal.",
+   "en": "„vorübergehend“ means: temporary."
+  },
+  "options": [
+   "durch etwas bestimmt werden",
+   "nur für eine kurze Zeit",
+   "man kann es klar sehen"
+  ]
+ },
+ {
+  "id": "goe-b2-0071e63a77aa",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Adjektive und Adverbien",
+  "sentence": "„temporal“ heißt auf Deutsch: ___",
+  "answer": "vorübergehend",
+  "explanation": {
+   "es": "vorübergehend = temporal.",
+   "de": "vorübergehend: nur für eine kurze Zeit.",
+   "en": "vorübergehend = temporary."
+  },
+  "translation": {
+   "es": "«temporal» en alemán: vorübergehend.",
+   "en": "“temporary” in German: vorübergehend."
+  },
+  "options": [
+   "ausreichend",
+   "beitragen zu",
+   "vorübergehend"
+  ]
+ },
+ {
+  "id": "goe-b2-6d29aecce0de",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Adjektive und Adverbien",
+  "sentence": "",
+  "answer": "Das Geschäft ist vorübergehend geschlossen.",
+  "explanation": {
+   "es": "La tienda está cerrada temporalmente.",
+   "de": "Fachbegriff: vorübergehend.",
+   "en": "The shop is temporarily closed."
+  },
+  "translation": {
+   "es": "La tienda está cerrada temporalmente.",
+   "en": "The shop is temporarily closed."
+  }
+ },
+ {
+  "id": "goe-b2-8398b16a8d73",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Adjektive und Adverbien",
+  "sentence": "Die Zeit war nicht ___.",
+  "answer": "ausreichend",
+  "explanation": {
+   "es": "ausreichend = suficiente.",
+   "de": "ausreichend: genug.",
+   "en": "ausreichend = sufficient."
+  },
+  "translation": {
+   "es": "El tiempo no fue suficiente.",
+   "en": "The time was not sufficient."
+  },
+  "options": [
+   "warnen",
+   "ausreichend",
+   "beitragen"
+  ]
+ },
+ {
+  "id": "goe-b2-8f278ccc8158",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Adjektive und Adverbien",
+  "sentence": "„ausreichend“ bedeutet: ___",
+  "answer": "genug",
+  "explanation": {
+   "es": "ausreichend = suficiente.",
+   "de": "ausreichend: genug.",
+   "en": "ausreichend = sufficient."
+  },
+  "translation": {
+   "es": "„ausreichend“ significa: suficiente.",
+   "en": "„ausreichend“ means: sufficient."
+  },
+  "options": [
+   "genug",
+   "man kann es klar sehen",
+   "einen Teil zu etwas geben"
+  ]
+ },
+ {
+  "id": "goe-b2-3d383164ea6a",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Adjektive und Adverbien",
+  "sentence": "„suficiente“ heißt auf Deutsch: ___",
+  "answer": "ausreichend",
+  "explanation": {
+   "es": "ausreichend = suficiente.",
+   "de": "ausreichend: genug.",
+   "en": "ausreichend = sufficient."
+  },
+  "translation": {
+   "es": "«suficiente» en alemán: ausreichend.",
+   "en": "“sufficient” in German: ausreichend."
+  },
+  "options": [
+   "offensichtlich",
+   "ausreichend",
+   "zunehmend"
+  ]
+ },
+ {
+  "id": "goe-b2-1ea010cdce95",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Adjektive und Adverbien",
+  "sentence": "",
+  "answer": "Die Zeit war nicht ausreichend.",
+  "explanation": {
+   "es": "El tiempo no fue suficiente.",
+   "de": "Fachbegriff: ausreichend.",
+   "en": "The time was not sufficient."
+  },
+  "translation": {
+   "es": "El tiempo no fue suficiente.",
+   "en": "The time was not sufficient."
+  }
+ },
+ {
+  "id": "goe-b2-3ba082c90f24",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Adjektive und Adverbien",
+  "sentence": "Junge Menschen sind ___ besorgt.",
+  "answer": "zunehmend",
+  "explanation": {
+   "es": "zunehmend = cada vez más.",
+   "de": "zunehmend: immer mehr.",
+   "en": "zunehmend = increasingly."
+  },
+  "translation": {
+   "es": "Los jóvenes están cada vez más preocupados.",
+   "en": "Young people are increasingly worried."
+  },
+  "options": [
+   "ausreichend",
+   "vorübergehend",
+   "zunehmend"
+  ]
+ },
+ {
+  "id": "goe-b2-3d2fe17314b9",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Adjektive und Adverbien",
+  "sentence": "„zunehmend“ bedeutet: ___",
+  "answer": "immer mehr",
+  "explanation": {
+   "es": "zunehmend = cada vez más.",
+   "de": "zunehmend: immer mehr.",
+   "en": "zunehmend = increasingly."
+  },
+  "translation": {
+   "es": "„zunehmend“ significa: cada vez más.",
+   "en": "„zunehmend“ means: increasingly."
+  },
+  "options": [
+   "auf eine Gefahr hinweisen",
+   "immer mehr",
+   "nur für eine kurze Zeit"
+  ]
+ },
+ {
+  "id": "goe-b2-a3b5194fb604",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Adjektive und Adverbien",
+  "sentence": "„cada vez más“ heißt auf Deutsch: ___",
+  "answer": "zunehmend",
+  "explanation": {
+   "es": "zunehmend = cada vez más.",
+   "de": "zunehmend: immer mehr.",
+   "en": "zunehmend = increasingly."
+  },
+  "translation": {
+   "es": "«cada vez más» en alemán: zunehmend.",
+   "en": "“increasingly” in German: zunehmend."
+  },
+  "options": [
+   "verantwortungsvoll",
+   "zunehmend",
+   "ausreichend"
+  ]
+ },
+ {
+  "id": "goe-b2-07a7ff905a9a",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Adjektive und Adverbien",
+  "sentence": "",
+  "answer": "Junge Menschen sind zunehmend besorgt.",
+  "explanation": {
+   "es": "Los jóvenes están cada vez más preocupados.",
+   "de": "Fachbegriff: zunehmend.",
+   "en": "Young people are increasingly worried."
+  },
+  "translation": {
+   "es": "Los jóvenes están cada vez más preocupados.",
+   "en": "Young people are increasingly worried."
+  }
+ },
+ {
+  "id": "goe-b2-439d83a4993a",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Adjektive und Adverbien",
+  "sentence": "Mit Energie sollte man ___ umgehen.",
+  "answer": "verantwortungsvoll",
+  "explanation": {
+   "es": "verantwortungsvoll = responsable.",
+   "de": "verantwortungsvoll: denkt an die Folgen seines Handelns.",
+   "en": "verantwortungsvoll = responsible."
+  },
+  "translation": {
+   "es": "Hay que usar la energía de manera responsable.",
+   "en": "Energy should be used responsibly."
+  },
+  "options": [
+   "hängt",
+   "verantwortungsvoll",
+   "beitragen"
+  ]
+ },
+ {
+  "id": "goe-b2-7d38624c39a5",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Adjektive und Adverbien",
+  "sentence": "„verantwortungsvoll“ bedeutet: ___",
+  "answer": "denkt an die Folgen seines Handelns",
+  "explanation": {
+   "es": "verantwortungsvoll = responsable.",
+   "de": "verantwortungsvoll: denkt an die Folgen seines Handelns.",
+   "en": "verantwortungsvoll = responsible."
+  },
+  "translation": {
+   "es": "„verantwortungsvoll“ significa: responsable.",
+   "en": "„verantwortungsvoll“ means: responsible."
+  },
+  "options": [
+   "durch etwas bestimmt werden",
+   "immer mehr",
+   "denkt an die Folgen seines Handelns"
+  ]
+ },
+ {
+  "id": "goe-b2-60da25e15775",
+  "level": "G-B2",
+  "kind": "choice",
+  "topic": "Adjektive und Adverbien",
+  "sentence": "„responsable“ heißt auf Deutsch: ___",
+  "answer": "verantwortungsvoll",
+  "explanation": {
+   "es": "verantwortungsvoll = responsable.",
+   "de": "verantwortungsvoll: denkt an die Folgen seines Handelns.",
+   "en": "verantwortungsvoll = responsible."
+  },
+  "translation": {
+   "es": "«responsable» en alemán: verantwortungsvoll.",
+   "en": "“responsible” in German: verantwortungsvoll."
+  },
+  "options": [
+   "ausreichend",
+   "verantwortungsvoll",
+   "beitragen zu"
+  ]
+ },
+ {
+  "id": "goe-b2-d2c110c641a9",
+  "level": "G-B2",
+  "kind": "dictation",
+  "topic": "Adjektive und Adverbien",
+  "sentence": "",
+  "answer": "Mit Energie sollte man verantwortungsvoll umgehen.",
+  "explanation": {
+   "es": "Hay que usar la energía de manera responsable.",
+   "de": "Fachbegriff: verantwortungsvoll.",
+   "en": "Energy should be used responsibly."
+  },
+  "translation": {
+   "es": "Hay que usar la energía de manera responsable.",
+   "en": "Energy should be used responsibly."
+  }
  },
  {
   "id": "goe-b2-r6b5d5f8469b",
@@ -795,6 +6469,198 @@
    "es": "Hablar el idioma que mejor dominan.",
    "de": "Die Sprache, die sie am besten beherrschen.",
    "en": "Speak the language they know best."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b2-r304e4d53c1d",
+  "level": "G-B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ergab das Pilotprojekt?",
+  "options": [
+   "Die Leistung sank stark.",
+   "Die Mitarbeiter wurden häufiger krank.",
+   "Alle Firmen kehrten zur Fünf-Tage-Woche zurück.",
+   "Die meisten Firmen hielten ihre Leistung, die Zufriedenheit stieg."
+  ],
+  "answer": "Die meisten Firmen hielten ihre Leistung, die Zufriedenheit stieg.",
+  "passage": "t-g-b2-2e779e4ab9",
+  "explanation": {
+   "es": "Mantuvieron el rendimiento y la satisfacción subió.",
+   "de": "Leistung gehalten, Zufriedenheit gestiegen.",
+   "en": "Output held, satisfaction rose."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b2-re06782015e7",
+  "level": "G-B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum ist das Modell laut Kritikern nicht überall geeignet?",
+  "options": [
+   "Weil sich die Arbeit in manchen Branchen kaum verdichten lässt.",
+   "Weil es verboten ist.",
+   "Weil die Mitarbeiter es nicht wollen.",
+   "Weil die Löhne zu hoch sind."
+  ],
+  "answer": "Weil sich die Arbeit in manchen Branchen kaum verdichten lässt.",
+  "passage": "t-g-b2-2e779e4ab9",
+  "explanation": {
+   "es": "En algunos sectores el trabajo no se puede comprimir.",
+   "de": "Arbeit lässt sich nicht verdichten.",
+   "en": "Work can't be compressed in some sectors."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b2-rb2d2774ad4c",
+  "level": "G-B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Welche Gefahr nennen die Kritiker zusätzlich?",
+  "options": [
+   "längere Wege zur Arbeit",
+   "mehr Druck an den verbleibenden Tagen",
+   "weniger Urlaub",
+   "höhere Steuern"
+  ],
+  "answer": "mehr Druck an den verbleibenden Tagen",
+  "passage": "t-g-b2-2e779e4ab9",
+  "explanation": {
+   "es": "Más presión en los días restantes.",
+   "de": "Mehr Druck an den übrigen Tagen.",
+   "en": "More pressure on the remaining days."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b2-r762ec5edaeb",
+  "level": "G-B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was empfehlen Experten?",
+  "options": [
+   "nur noch Teilzeit anzubieten",
+   "die Vier-Tage-Woche gesetzlich vorzuschreiben",
+   "das Projekt sofort zu beenden",
+   "flexible, betriebsspezifische Lösungen"
+  ],
+  "answer": "flexible, betriebsspezifische Lösungen",
+  "passage": "t-g-b2-2e779e4ab9",
+  "explanation": {
+   "es": "Soluciones flexibles adaptadas a cada empresa.",
+   "de": "Flexible Lösungen je Betrieb.",
+   "en": "Flexible solutions for each company."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b2-raae7646d17f",
+  "level": "G-B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie funktioniert das Verkehrskonzept in Gent?",
+  "options": [
+   "Das Zentrum ist in Sektoren geteilt, man muss über einen Ring fahren.",
+   "Nur Elektroautos dürfen fahren.",
+   "Autos sind komplett verboten.",
+   "Man zahlt eine hohe Gebühr."
+  ],
+  "answer": "Das Zentrum ist in Sektoren geteilt, man muss über einen Ring fahren.",
+  "passage": "t-g-b2-f3bfc03ae2",
+  "explanation": {
+   "es": "El centro se divide en sectores conectados por un anillo.",
+   "de": "Sektoren und Umfahrung über einen Ring.",
+   "en": "Sectors connected via a ring road."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b2-r7750ede8971",
+  "level": "G-B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wer protestierte anfangs besonders?",
+  "options": [
+   "Schüler",
+   "Touristen",
+   "Geschäftsleute",
+   "Radfahrer"
+  ],
+  "answer": "Geschäftsleute",
+  "passage": "t-g-b2-f3bfc03ae2",
+  "explanation": {
+   "es": "Los comerciantes temían perder ventas.",
+   "de": "Geschäftsleute.",
+   "en": "Business owners."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b2-r33accac6364",
+  "level": "G-B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was hat sich NICHT verändert laut Text?",
+  "options": [
+   "Die Unfälle sind gesunken.",
+   "Die Luftqualität hat sich verbessert.",
+   "Der Radverkehr hat zugenommen.",
+   "Die Stadt hat den Nahverkehr abgeschafft."
+  ],
+  "answer": "Die Stadt hat den Nahverkehr abgeschafft.",
+  "passage": "t-g-b2-f3bfc03ae2",
+  "explanation": {
+   "es": "El texto no dice que se eliminara el transporte público.",
+   "de": "Vom Abschaffen des Nahverkehrs steht nichts im Text.",
+   "en": "Nothing says public transport was abolished."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-b2-r340fec08e2a",
+  "level": "G-B2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist laut Fachleuten unabdingbar?",
+  "options": [
+   "mehr Geschäfte",
+   "ein großer Parkplatz",
+   "ein gut ausgebauter Nahverkehr",
+   "breitere Straßen"
+  ],
+  "answer": "ein gut ausgebauter Nahverkehr",
+  "passage": "t-g-b2-f3bfc03ae2",
+  "explanation": {
+   "es": "Un buen transporte público es indispensable.",
+   "de": "Guter Nahverkehr.",
+   "en": "Good public transport."
   },
   "translation": {
    "es": "",

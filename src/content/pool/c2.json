@@ -16,9 +16,9 @@
    "en": "The results still have to be taken into consideration."
   },
   "options": [
-   "gezogen",
+   "gestellt",
    "genommen",
-   "gestellt"
+   "gezogen"
   ]
  },
  {
@@ -38,8 +38,8 @@
    "en": "The dispute brought the company into disrepute."
   },
   "options": [
-   "gebracht",
    "gesetzt",
+   "gebracht",
    "gestellt"
   ]
  },
@@ -60,8 +60,8 @@
    "en": "The new rule applies from January."
   },
   "options": [
-   "Anwendung",
    "Benutzung",
+   "Anwendung",
    "Verwendung"
   ]
  },
@@ -82,9 +82,9 @@
    "en": "He took responsibility for the mistake."
   },
   "options": [
+   "getragen",
    "übernommen",
-   "genommen",
-   "getragen"
+   "genommen"
   ],
   "alternatives": [
    "getragen"
@@ -108,8 +108,8 @@
   },
   "options": [
    "Stocken",
-   "Halten",
-   "Stehen"
+   "Stehen",
+   "Halten"
   ]
  },
  {
@@ -151,9 +151,9 @@
    "en": "The company has got into difficulties."
   },
   "options": [
-   "geraten",
+   "gefallen",
    "gekommen",
-   "gefallen"
+   "geraten"
   ]
  },
  {
@@ -173,9 +173,9 @@
    "en": "We have to get to the bottom of the problem."
   },
   "options": [
-   "gehen",
    "kommen",
-   "stoßen"
+   "stoßen",
+   "gehen"
   ]
  },
  {
@@ -195,9 +195,9 @@
    "en": "The exhibition was very well received."
   },
   "options": [
-   "fand",
+   "bekam",
    "nahm",
-   "bekam"
+   "fand"
   ]
  },
  {
@@ -240,8 +240,8 @@
   },
   "options": [
    "Kraft",
-   "Geltung",
-   "Wirkung"
+   "Wirkung",
+   "Geltung"
   ]
  },
  {
@@ -261,8 +261,8 @@
    "en": "She held out the prospect of her support."
   },
   "options": [
-   "Aussicht",
    "Sicht",
+   "Aussicht",
    "Absicht"
   ]
  },
@@ -283,9 +283,9 @@
    "en": "The question requires thorough examination."
   },
   "options": [
-   "Prüfung",
    "Prüfen",
-   "Geprüftheit"
+   "Geprüftheit",
+   "Prüfung"
   ]
  },
  {
@@ -327,9 +327,9 @@
    "en": "Well, come along then, if you really want to!"
   },
   "options": [
-   "halt",
    "etwa",
-   "denn"
+   "denn",
+   "halt"
   ],
   "alternatives": [
    "eben",
@@ -354,8 +354,8 @@
   },
   "options": [
    "doch",
-   "ja",
-   "mal"
+   "mal",
+   "ja"
   ]
  },
  {
@@ -401,9 +401,9 @@
    "en": "If only I had more time!"
   },
   "options": [
-   "nur",
    "ja",
-   "eben"
+   "eben",
+   "nur"
   ],
   "alternatives": [
    "bloß",
@@ -427,9 +427,9 @@
    "en": "You can't do that!"
   },
   "options": [
-   "doch",
+   "mal",
    "etwa",
-   "mal"
+   "doch"
   ]
  },
  {
@@ -474,8 +474,8 @@
    "en": "I told you so right away!"
   },
   "options": [
-   "ja",
    "etwa",
+   "ja",
    "denn"
   ],
   "alternatives": [
@@ -521,9 +521,9 @@
    "en": "He's only a child, after all. Don't be so strict!"
   },
   "options": [
-   "doch",
+   "denn",
    "etwa",
-   "denn"
+   "doch"
   ],
   "alternatives": [
    "ja",
@@ -548,8 +548,8 @@
   },
   "options": [
    "doch",
-   "etwa",
-   "denn"
+   "denn",
+   "etwa"
   ]
  },
  {
@@ -569,9 +569,9 @@
    "en": "Is that really true? I can't believe it."
   },
   "options": [
-   "etwa",
    "mal",
-   "halt"
+   "halt",
+   "etwa"
   ],
   "alternatives": [
    "wirklich"
@@ -595,8 +595,8 @@
   },
   "options": [
    "eben",
-   "etwa",
-   "denn"
+   "denn",
+   "etwa"
   ],
   "alternatives": [
    "halt"
@@ -620,8 +620,8 @@
   },
   "options": [
    "Kopf",
-   "Hammer",
-   "Punkt"
+   "Punkt",
+   "Hammer"
   ]
  },
  {
@@ -641,9 +641,9 @@
    "en": "Let's get down to business!"
   },
   "options": [
-   "Fische",
    "Kartoffeln",
-   "Brote"
+   "Brote",
+   "Fische"
   ]
  },
  {
@@ -663,9 +663,9 @@
    "en": "That's not my problem."
   },
   "options": [
-   "Bier",
    "Wein",
-   "Wasser"
+   "Wasser",
+   "Bier"
   ]
  },
  {
@@ -685,9 +685,9 @@
    "en": "She told him the plain truth."
   },
   "options": [
-   "Wein",
    "Saft",
-   "Wasser"
+   "Wasser",
+   "Wein"
   ]
  },
  {
@@ -707,9 +707,9 @@
    "en": "It's all Greek to me."
   },
   "options": [
-   "Bahnhof",
    "Flughafen",
-   "Haltestelle"
+   "Haltestelle",
+   "Bahnhof"
   ]
  },
  {
@@ -730,8 +730,8 @@
   },
   "options": [
    "Salat",
-   "Kuchen",
-   "Käse"
+   "Käse",
+   "Kuchen"
   ]
  },
  {
@@ -751,8 +751,8 @@
    "en": "He puts his foot in it."
   },
   "options": [
-   "Fettnäpfchen",
    "Wasserglas",
+   "Fettnäpfchen",
    "Schlammloch"
   ]
  },
@@ -796,8 +796,8 @@
   },
   "options": [
    "vor",
-   "an",
-   "aus"
+   "aus",
+   "an"
   ]
  },
  {
@@ -818,8 +818,8 @@
   },
   "options": [
    "Hände",
-   "Füße",
-   "Arme"
+   "Arme",
+   "Füße"
   ]
  },
  {
@@ -839,9 +839,9 @@
    "en": "She got lucky."
   },
   "options": [
-   "gehabt",
+   "gegeben",
    "gemacht",
-   "gegeben"
+   "gehabt"
   ]
  },
  {
@@ -884,8 +884,8 @@
   },
   "options": [
    "Stein",
-   "Herd",
-   "Topf"
+   "Topf",
+   "Herd"
   ]
  },
  {
@@ -949,8 +949,8 @@
    "en": "It's all for nothing."
   },
   "options": [
-   "alles",
    "nichts",
+   "alles",
    "nur"
   ]
  },
@@ -993,9 +993,9 @@
    "en": "He has a trump card in his hand."
   },
   "options": [
-   "Trumpf",
+   "König",
    "Joker",
-   "König"
+   "Trumpf"
   ]
  },
  {
@@ -1015,9 +1015,9 @@
    "en": "The project hangs in the balance."
   },
   "options": [
-   "Kippe",
    "Kante",
-   "Klippe"
+   "Klippe",
+   "Kippe"
   ]
  },
  {
@@ -1037,9 +1037,9 @@
    "en": "I'd vouch for him."
   },
   "options": [
+   "Herz",
    "Feuer",
-   "Wasser",
-   "Herz"
+   "Wasser"
   ]
  },
  {
@@ -1059,9 +1059,9 @@
    "en": "She pulled his leg."
   },
   "options": [
-   "Arm",
+   "Fuß",
    "Kopf",
-   "Fuß"
+   "Arm"
   ]
  },
  {
@@ -1081,9 +1081,9 @@
    "en": "That gets on my nerves."
   },
   "options": [
+   "Teller",
    "Keks",
-   "Kuchen",
-   "Teller"
+   "Kuchen"
   ],
   "alternatives": [
    "Geist",
@@ -1107,8 +1107,8 @@
    "en": "That's where the problem lies."
   },
   "options": [
-   "Hase",
    "Hund",
+   "Hase",
    "Fuchs"
   ]
  },
@@ -1129,9 +1129,9 @@
    "en": "cash, dough"
   },
   "options": [
-   "Kohle",
+   "Stein",
    "Holz",
-   "Stein"
+   "Kohle"
   ],
   "alternatives": [
    "Kies",
@@ -1156,8 +1156,8 @@
   },
   "options": [
    "beginnen",
-   "loslegen",
-   "anpacken"
+   "anpacken",
+   "loslegen"
   ]
  },
  {
@@ -1177,9 +1177,9 @@
    "en": "to receive"
   },
   "options": [
-   "erhalten",
    "abstauben",
-   "einsacken"
+   "einsacken",
+   "erhalten"
   ]
  },
  {
@@ -1199,9 +1199,9 @@
    "en": "awesome"
   },
   "options": [
+   "exzellent",
    "geil",
-   "vorzüglich",
-   "exzellent"
+   "vorzüglich"
   ]
  },
  {
@@ -1221,9 +1221,9 @@
    "en": "Dear Sir or Madam,"
   },
   "options": [
-   "Sehr geehrte",
+   "Hallo",
    "Liebe",
-   "Hallo"
+   "Sehr geehrte"
   ]
  },
  {
@@ -1243,8 +1243,8 @@
    "en": "Kind regards"
   },
   "options": [
-   "Grüßen",
    "Grüße",
+   "Grüßen",
    "Gruß"
   ]
  },
@@ -1265,9 +1265,9 @@
    "en": "to pass away"
   },
   "options": [
-   "versterben",
    "abkratzen",
-   "draufgehen"
+   "draufgehen",
+   "versterben"
   ],
   "alternatives": [
    "entschlafen"
@@ -1290,9 +1290,9 @@
    "en": "due to"
   },
   "options": [
-   "aufgrund",
+   "weil",
    "wegen",
-   "weil"
+   "aufgrund"
   ]
  },
  {
@@ -1363,8 +1363,8 @@
   },
   "options": [
    "gleichwohl",
-   "sodass",
-   "indem"
+   "indem",
+   "sodass"
   ],
   "alternatives": [
    "jedoch",
@@ -1389,8 +1389,8 @@
   },
   "options": [
    "mithin",
-   "obgleich",
-   "sofern"
+   "sofern",
+   "obgleich"
   ],
   "alternatives": [
    "folglich",
@@ -1414,8 +1414,8 @@
    "en": "Although he is rich, he lives modestly."
   },
   "options": [
-   "Wenngleich",
    "Sofern",
+   "Wenngleich",
    "Mithin"
   ],
   "alternatives": [
@@ -1440,8 +1440,8 @@
    "en": "She declined, although she liked the offer."
   },
   "options": [
-   "wiewohl",
    "sofern",
+   "wiewohl",
    "mithin"
   ],
   "alternatives": [
@@ -1465,9 +1465,9 @@
    "en": "It was cold, although we went swimming anyway."
   },
   "options": [
-   "wenngleich",
+   "indem",
    "sodass",
-   "indem"
+   "wenngleich"
   ]
  },
  {
@@ -1487,9 +1487,9 @@
    "en": "He spoke so quietly that nobody understood him."
   },
   "options": [
-   "dass",
    "damit",
-   "indem"
+   "indem",
+   "dass"
   ]
  },
  {
@@ -1509,8 +1509,8 @@
    "en": "However much she argued, he stuck to his opinion."
   },
   "options": [
-   "Wie sehr",
    "Sofern",
+   "Wie sehr",
    "Indem"
   ],
   "alternatives": [
@@ -1535,8 +1535,8 @@
   },
   "options": [
    "obschon",
-   "sofern",
-   "mithin"
+   "mithin",
+   "sofern"
   ],
   "alternatives": [
    "obwohl",
@@ -1582,9 +1582,9 @@
    "en": "He works a lot, whereas his colleague hardly does anything."
   },
   "options": [
-   "während",
    "indem",
-   "sodass"
+   "sodass",
+   "während"
   ],
   "alternatives": [
    "wohingegen"
@@ -1607,8 +1607,8 @@
    "en": "The offer is valid while stocks last."
   },
   "options": [
-   "solange",
    "sobald",
+   "solange",
    "sofern"
   ]
  },
@@ -1629,8 +1629,8 @@
    "en": "As soon as the contract is signed, we'll start."
   },
   "options": [
-   "Sobald",
    "Solange",
+   "Sobald",
    "Sofern"
   ]
  },
@@ -1673,8 +1673,8 @@
    "en": "The yoghurt tastes strange, I think it has gone off."
   },
   "options": [
-   "komisch",
    "lustig",
+   "komisch",
    "witzig"
   ]
  },
@@ -1696,8 +1696,8 @@
   },
   "options": [
    "senken",
-   "sinken",
-   "versenken"
+   "versenken",
+   "sinken"
   ]
  },
  {
@@ -1717,9 +1717,9 @@
    "en": "Prices fell in July."
   },
   "options": [
-   "gesunken",
    "gesenkt",
-   "versenkt"
+   "versenkt",
+   "gesunken"
   ]
  },
  {
@@ -1762,8 +1762,8 @@
   },
   "options": [
    "egoistischer",
-   "selbstbewusster",
-   "selbstständiger"
+   "selbstständiger",
+   "selbstbewusster"
   ]
  },
  {
@@ -1783,9 +1783,9 @@
    "en": "She is very independent, she works without a boss."
   },
   "options": [
-   "selbstständig",
+   "selbstlos",
    "selbstbewusst",
-   "selbstlos"
+   "selbstständig"
   ],
   "alternatives": [
    "selbständig"
@@ -1808,8 +1808,8 @@
    "en": "That's a serious problem, we have to solve it immediately."
   },
   "options": [
-   "ernstes",
    "ernsthaftes",
+   "ernstes",
    "erstes"
   ],
   "alternatives": [
@@ -1833,9 +1833,9 @@
    "en": "I don't have time at the moment."
   },
   "options": [
-   "eventuell",
+   "eigentlich",
    "aktuell",
-   "eigentlich"
+   "eventuell"
   ],
   "alternatives": [
    "momentan",
@@ -1859,9 +1859,9 @@
    "en": "We might come later."
   },
   "options": [
-   "eventuell",
    "aktuell",
-   "eventual"
+   "eventual",
+   "eventuell"
   ]
  },
  {
@@ -1881,8 +1881,8 @@
    "en": "It's actually a good plan."
   },
   "options": [
-   "eigentlich",
    "eigen",
+   "eigentlich",
    "eigens"
   ]
  },
@@ -1925,9 +1925,9 @@
    "en": "He informed me incorrectly."
   },
   "options": [
-   "falsch",
    "fälschlich",
-   "gefälscht"
+   "gefälscht",
+   "falsch"
   ]
  },
  {
@@ -1947,9 +1947,9 @@
    "en": "He was so shy he didn't say a word."
   },
   "options": [
-   "schüchtern",
    "scheu",
-   "schockiert"
+   "schockiert",
+   "schüchtern"
   ],
   "alternatives": [
    "scheu"
@@ -1972,9 +1972,9 @@
    "en": "I've known him for ten years."
   },
   "options": [
-   "kenne",
+   "erkenne",
    "weiß",
-   "erkenne"
+   "kenne"
   ]
  },
  {
@@ -2016,9 +2016,9 @@
    "en": "Born in Berlin, she moved to Mexico at 20."
   },
   "options": [
-   "Geboren",
    "Gebärend",
-   "Gebären"
+   "Gebären",
+   "Geboren"
   ]
  },
  {
@@ -2038,9 +2038,9 @@
    "en": "Disappointed by the criticism, he gave up."
   },
   "options": [
+   "Enttäuschen",
    "Enttäuscht",
-   "Enttäuschend",
-   "Enttäuschen"
+   "Enttäuschend"
   ]
  },
  {
@@ -2061,8 +2061,8 @@
   },
   "options": [
    "Singend",
-   "Gesungen",
-   "Singen"
+   "Singen",
+   "Gesungen"
   ]
  },
  {
@@ -2082,9 +2082,9 @@
    "en": "Frankly, that wasn't a good idea."
   },
   "options": [
-   "Ehrlich",
    "Ehrlicher",
-   "Ehre"
+   "Ehre",
+   "Ehrlich"
   ]
  },
  {
@@ -2105,8 +2105,8 @@
   },
   "options": [
    "gesagt",
-   "sagend",
-   "sagen"
+   "sagen",
+   "sagend"
   ]
  },
  {
@@ -2126,9 +2126,9 @@
    "en": "The singer admired by all performed for the last time."
   },
   "options": [
-   "bewunderte",
    "bewundernde",
-   "bewundert"
+   "bewundert",
+   "bewunderte"
   ]
  },
  {
@@ -2148,9 +2148,9 @@
    "en": "The freezing dog barked all night."
   },
   "options": [
-   "frierende",
    "gefrorene",
-   "frieren"
+   "frieren",
+   "frierende"
   ]
  },
  {
@@ -2171,8 +2171,8 @@
   },
   "options": [
    "angekommen",
-   "ankommend",
-   "ankommen"
+   "ankommen",
+   "ankommend"
   ]
  },
  {
@@ -2218,8 +2218,8 @@
    "en": "Dice the onions."
   },
   "options": [
-   "schneide",
    "schneidet",
+   "schneide",
    "schnitte"
   ]
  },
@@ -2240,9 +2240,9 @@
    "en": "Long live the king!"
   },
   "options": [
-   "lebe",
    "lebt",
-   "lebte"
+   "lebte",
+   "lebe"
   ]
  },
  {
@@ -2262,8 +2262,8 @@
    "en": "He acted as if he hadn't heard anything."
   },
   "options": [
-   "hätte",
    "habe",
+   "hätte",
    "hat"
   ]
  },
@@ -2306,9 +2306,9 @@
    "en": "Be that as it may, we'll carry on."
   },
   "options": [
-   "Sei",
+   "Wäre",
    "Ist",
-   "Wäre"
+   "Sei"
   ]
  },
  {
@@ -2350,8 +2350,8 @@
    "en": "Thank God!"
   },
   "options": [
-   "sei",
    "ist",
+   "sei",
    "wäre"
   ]
  },
@@ -2373,8 +2373,8 @@
   },
   "options": [
    "wäre",
-   "sei",
-   "ist"
+   "ist",
+   "sei"
   ]
  },
  {
@@ -2394,9 +2394,9 @@
    "en": "The group posted a record profit."
   },
   "options": [
-   "verbuchte",
+   "versuchte",
    "buchte",
-   "versuchte"
+   "verbuchte"
   ],
   "alternatives": [
    "erzielte"
@@ -2419,8 +2419,8 @@
    "en": "The opposition sharply criticised the law."
   },
   "options": [
-   "Kritik",
    "Kritiken",
+   "Kritik",
    "Kritisieren"
   ]
  },
@@ -2441,9 +2441,9 @@
    "en": "The negotiations were broken off without result."
   },
   "options": [
-   "ergebnislos",
+   "ergeben",
    "ergebnisreich",
-   "ergeben"
+   "ergebnislos"
   ]
  },
  {
@@ -2485,9 +2485,9 @@
    "en": "Inflation has reached a new high."
   },
   "options": [
-   "erreicht",
+   "erlangt",
    "gereicht",
-   "erlangt"
+   "erreicht"
   ]
  },
  {
@@ -2551,9 +2551,9 @@
    "en": "The strike paralysed rail traffic."
   },
   "options": [
+   "setzte",
    "legte",
-   "stellte",
-   "setzte"
+   "stellte"
   ]
  },
  {
@@ -2573,9 +2573,9 @@
    "en": "The number of unemployed rose sharply."
   },
   "options": [
-   "sprunghaft",
    "springend",
-   "gesprungen"
+   "gesprungen",
+   "sprunghaft"
   ]
  },
  {
@@ -2595,9 +2595,9 @@
    "en": "The incident sparked a heated debate."
   },
   "options": [
-   "ausgelöst",
+   "erlöst",
    "gelöst",
-   "erlöst"
+   "ausgelöst"
   ],
   "alternatives": [
    "entfacht"
@@ -2620,8 +2620,8 @@
    "en": "According to well-informed sources, the minister has resigned."
   },
   "options": [
-   "gut unterrichteten",
    "gut unterrichtende",
+   "gut unterrichteten",
    "gut unterrichtet"
   ]
  },
@@ -2643,8 +2643,8 @@
   },
   "options": [
    "gescheitert",
-   "scheiternd",
-   "verscheitert"
+   "verscheitert",
+   "scheiternd"
   ]
  },
  {
@@ -2664,9 +2664,9 @@
    "en": "The renovation of the old town took ten years."
   },
   "options": [
-   "Sanierung",
+   "Saniertheit",
    "Sanieren",
-   "Saniertheit"
+   "Sanierung"
   ]
  },
  {
@@ -2709,8 +2709,8 @@
   },
   "options": [
    "unlösbare",
-   "ungelöste",
-   "lösliche"
+   "lösliche",
+   "ungelöste"
   ]
  },
  {
@@ -2753,8 +2753,8 @@
   },
   "options": [
    "Mehrheit",
-   "Mehrzahl",
-   "Meiste"
+   "Meiste",
+   "Mehrzahl"
   ],
   "alternatives": [
    "Mehrzahl"
@@ -2777,9 +2777,9 @@
    "en": "The situation is confusing."
   },
   "options": [
-   "unübersichtlich",
+   "übersehen",
    "übersichtlich",
-   "übersehen"
+   "unübersichtlich"
   ]
  },
  {
@@ -2799,8 +2799,8 @@
    "en": "He is a convincing speaker."
   },
   "options": [
-   "überzeugender",
    "überzeugter",
+   "überzeugender",
    "überzogener"
   ]
  },
@@ -2821,9 +2821,9 @@
    "en": "Well, you made a great job of that!"
   },
   "options": [
-   "toll",
    "schlecht",
-   "falsch"
+   "falsch",
+   "toll"
   ],
   "alternatives": [
    "super",
@@ -2848,8 +2848,8 @@
   },
   "options": [
    "ganz",
-   "sehr",
-   "so"
+   "so",
+   "sehr"
   ],
   "alternatives": [
    "so"
@@ -2894,9 +2894,9 @@
    "en": "Some friend you are!"
   },
   "options": [
-   "schöner",
+   "schön",
    "schöne",
-   "schön"
+   "schöner"
   ]
  },
  {
@@ -2916,9 +2916,9 @@
    "en": "That's not quite right."
   },
   "options": [
+   "klar",
    "richtig",
-   "falsch",
-   "klar"
+   "falsch"
   ]
  },
  {
@@ -2939,8 +2939,8 @@
   },
   "options": [
    "nachdenken",
-   "denken",
-   "vordenken"
+   "vordenken",
+   "denken"
   ]
  },
  {
@@ -2960,8 +2960,8 @@
    "en": "The patient complains of chronic pain."
   },
   "options": [
-   "chronische",
    "chronologische",
+   "chronische",
    "kronische"
   ]
  },
@@ -2983,8 +2983,8 @@
   },
   "options": [
    "akut",
-   "akkurat",
-   "aktiv"
+   "aktiv",
+   "akkurat"
   ]
  },
  {
@@ -3004,9 +3004,9 @@
    "en": "The tumour is benign."
   },
   "options": [
-   "gutartig",
+   "artig",
    "bösartig",
-   "artig"
+   "gutartig"
   ],
   "alternatives": [
    "benigne"
@@ -3073,9 +3073,9 @@
    "en": "The prognosis is good."
   },
   "options": [
-   "Prognose",
    "Diagnose",
-   "Narkose"
+   "Narkose",
+   "Prognose"
   ]
  },
  {
@@ -3117,9 +3117,9 @@
    "en": "The virus is transmitted by droplets."
   },
   "options": [
-   "Tröpfchen",
    "Tropfen",
-   "Tröpfe"
+   "Tröpfe",
+   "Tröpfchen"
   ]
  },
  {
@@ -3161,9 +3161,9 @@
    "en": "He must come for check-ups regularly."
   },
   "options": [
+   "regelhaft",
    "regelmäßig",
-   "regelrecht",
-   "regelhaft"
+   "regelrecht"
   ]
  },
  {
@@ -3184,8 +3184,8 @@
   },
   "options": [
    "überwiesen",
-   "überweist",
-   "verwiesen nicht"
+   "verwiesen nicht",
+   "überweist"
   ]
  },
  {
@@ -3248,9 +3248,9 @@
    "en": "The company was taken over by a competitor."
   },
   "options": [
+   "vernommen",
    "übernommen",
-   "unternommen",
-   "vernommen"
+   "unternommen"
   ]
  },
  {
@@ -3292,9 +3292,9 @@
    "en": "The company improved its return."
   },
   "options": [
-   "Rendite",
+   "Rendezvous",
    "Rente",
-   "Rendezvous"
+   "Rendite"
   ],
   "alternatives": [
    "Marge"
@@ -3317,9 +3317,9 @@
    "en": "The balance sheet shows a deficit."
   },
   "options": [
-   "weist",
    "zeigt auf",
-   "weißt"
+   "weißt",
+   "weist"
   ]
  },
  {
@@ -3339,9 +3339,9 @@
    "en": "The company applied for short-time working."
   },
   "options": [
-   "angemeldet",
    "angemelden",
-   "gemeldet an"
+   "gemeldet an",
+   "angemeldet"
   ]
  },
  {
@@ -3361,9 +3361,9 @@
    "en": "The euro has lost value against the dollar."
   },
   "options": [
-   "eingebüßt",
    "gebüßt",
-   "eingebucht"
+   "eingebucht",
+   "eingebüßt"
   ],
   "alternatives": [
    "verloren"
@@ -3386,9 +3386,9 @@
    "en": "The stock market reacted with sharp losses."
   },
   "options": [
-   "Kursverlusten",
    "Kursverlust",
-   "Kursen verlieren"
+   "Kursen verlieren",
+   "Kursverlusten"
   ]
  },
  {
@@ -3409,8 +3409,8 @@
   },
   "options": [
    "unverhältnismäßig",
-   "unverhältnis",
-   "verhältnismäßig un"
+   "verhältnismäßig un",
+   "unverhältnis"
   ]
  },
  {
@@ -3430,8 +3430,8 @@
    "en": "The company outsourced its production."
   },
   "options": [
-   "Produktion",
    "Produkt",
+   "Produktion",
    "Produzent"
   ]
  },
@@ -3495,9 +3495,9 @@
    "en": "That's a serious difference."
   },
   "options": [
-   "gravierender",
+   "gravierter",
    "gravitierender",
-   "gravierter"
+   "gravierender"
   ]
  },
  {
@@ -3561,9 +3561,9 @@
    "en": "He shouted for no reason."
   },
   "options": [
+   "grundsätzlich",
    "grundlos",
-   "gründlich",
-   "grundsätzlich"
+   "gründlich"
   ]
  },
  {
@@ -3583,9 +3583,9 @@
    "en": "He's a very thoughtful person."
   },
   "options": [
-   "nachdenklicher",
+   "nachträglicher",
    "nachdrücklicher",
-   "nachträglicher"
+   "nachdenklicher"
   ]
  },
  {
@@ -3671,9 +3671,9 @@
    "en": "That's a delicate question."
   },
   "options": [
-   "delikate",
    "delikatesse",
-   "dekorative"
+   "dekorative",
+   "delikate"
   ],
   "alternatives": [
    "heikle"
@@ -3696,9 +3696,9 @@
    "en": "He's an experienced person."
   },
   "options": [
-   "erfahrener",
+   "erfahrender",
    "erfahrbarer",
-   "erfahrender"
+   "erfahrener"
   ]
  },
  {
@@ -3718,9 +3718,9 @@
    "en": "That's by no means correct."
   },
   "options": [
-   "mitnichten",
    "mitunter",
-   "mittendrin"
+   "mittendrin",
+   "mitnichten"
   ]
  },
  {
@@ -3740,9 +3740,9 @@
    "en": "He's sometimes late."
   },
   "options": [
-   "mitunter",
+   "mittendrin",
    "mitnichten",
-   "mittendrin"
+   "mitunter"
   ]
  },
  {
@@ -3782,9 +3782,9 @@
    "en": "He turned her down."
   },
   "options": [
-   "Korb",
+   "Kasten",
    "Kuss",
-   "Kasten"
+   "Korb"
   ]
  },
  {
@@ -3826,9 +3826,9 @@
    "en": "He made himself scarce."
   },
   "options": [
-   "Staub",
+   "Dreck",
    "Sand",
-   "Dreck"
+   "Staub"
   ]
  },
  {
@@ -3870,8 +3870,8 @@
    "en": "That's the tip of the iceberg."
   },
   "options": [
-   "Eisbergs",
    "Berges",
+   "Eisbergs",
    "Turms"
   ]
  },
@@ -3915,8 +3915,8 @@
   },
   "options": [
    "Bauch",
-   "Kopf",
-   "Bein"
+   "Bein",
+   "Kopf"
   ]
  },
  {
@@ -3958,9 +3958,9 @@
    "en": "We have to bite the bullet."
   },
   "options": [
-   "Apfel",
+   "Kohl",
    "Zitrone",
-   "Kohl"
+   "Apfel"
   ]
  },
  {
@@ -3980,9 +3980,9 @@
    "en": "He wants a finger in every pie."
   },
   "options": [
+   "Partys",
    "Hochzeiten",
-   "Festen",
-   "Partys"
+   "Festen"
   ]
  },
  {
@@ -4003,8 +4003,8 @@
   },
   "options": [
    "Wasser",
-   "Salz",
-   "Brot"
+   "Brot",
+   "Salz"
   ]
  },
  {
@@ -4024,9 +4024,9 @@
    "en": "He went to the dogs."
   },
   "options": [
+   "Hut",
    "Hund",
-   "Hof",
-   "Hut"
+   "Hof"
   ]
  },
  {
@@ -4063,8 +4063,8 @@
    "en": "\"Releasing staff\" means dismissing them."
   },
   "options": [
-   "entlassen",
    "befördert",
+   "entlassen",
    "eingestellt"
   ]
  },
@@ -4086,8 +4086,8 @@
   },
   "options": [
    "Schrumpfung",
-   "Wachstum",
-   "Stillstand"
+   "Stillstand",
+   "Wachstum"
   ],
   "alternatives": [
    "Rückgang"
@@ -4110,9 +4110,9 @@
    "en": "\"He has left us\" means he has died."
   },
   "options": [
-   "gestorben",
+   "gegangen",
    "umgezogen",
-   "gegangen"
+   "gestorben"
   ]
  },
  {
@@ -4132,9 +4132,9 @@
    "en": "\"Price adjustment\" usually means a price increase."
   },
   "options": [
-   "Preiserhöhung",
+   "Preisgleichheit",
    "Preissenkung",
-   "Preisgleichheit"
+   "Preiserhöhung"
   ]
  },
  {
@@ -4154,9 +4154,9 @@
    "en": "\"He always made an effort\" means he was unsuccessful."
   },
   "options": [
-   "erfolglos",
+   "fleißig und gut",
    "sehr gut",
-   "fleißig und gut"
+   "erfolglos"
   ]
  },
  {
@@ -4176,9 +4176,9 @@
    "en": "\"To our fullest satisfaction\" = excellent."
   },
   "options": [
-   "sehr gut",
    "ausreichend",
-   "mangelhaft"
+   "mangelhaft",
+   "sehr gut"
   ]
  },
  {
@@ -4199,8 +4199,8 @@
   },
   "options": [
    "dick",
-   "dünn",
-   "groß"
+   "groß",
+   "dünn"
   ],
   "alternatives": [
    "übergewichtig"
@@ -4269,9 +4269,9 @@
    "en": "I'm not sure that's the right way forward."
   },
   "options": [
-   "zielführend",
    "zielend",
-   "zielgerichtet nicht"
+   "zielgerichtet nicht",
+   "zielführend"
   ]
  },
  {
@@ -4291,9 +4291,9 @@
    "en": "I'd cautiously disagree there."
   },
   "options": [
-   "vorsichtig",
+   "vorsorglich",
    "vorsichtshalber",
-   "vorsorglich"
+   "vorsichtig"
   ]
  },
  {
@@ -4314,8 +4314,8 @@
   },
   "options": [
    "denkbar",
-   "dankbar",
-   "gedacht"
+   "gedacht",
+   "dankbar"
   ],
   "alternatives": [
    "möglich"
@@ -4338,8 +4338,8 @@
    "en": "I'd like to point out that…"
   },
   "options": [
-   "gebe",
    "habe",
+   "gebe",
    "gäbe"
   ]
  },
@@ -4360,9 +4360,9 @@
    "en": "That's an interesting approach, however…"
   },
   "options": [
+   "deshalb",
    "allerdings",
-   "außerdem",
-   "deshalb"
+   "außerdem"
   ]
  },
  {
@@ -4382,9 +4382,9 @@
    "en": "Could you be more specific?"
   },
   "options": [
+   "protestieren",
    "präzisieren",
-   "präsentieren",
-   "protestieren"
+   "präsentieren"
   ],
   "alternatives": [
    "erläutern"
@@ -4407,9 +4407,9 @@
    "en": "I understand your point of view, yet I see it a little differently."
   },
   "options": [
-   "dennoch",
    "denn",
-   "damit"
+   "damit",
+   "dennoch"
   ],
   "alternatives": [
    "trotzdem"
@@ -4433,8 +4433,8 @@
   },
   "options": [
    "vielleicht",
-   "womöglich nicht",
-   "wohlweislich"
+   "wohlweislich",
+   "womöglich nicht"
   ]
  },
  {
@@ -4472,8 +4472,8 @@
   },
   "options": [
    "Arbeitstier",
-   "Arbeitsfisch",
-   "Werktier"
+   "Werktier",
+   "Arbeitsfisch"
   ]
  },
  {
@@ -4519,8 +4519,8 @@
   },
   "options": [
    "Gewohnheitstier",
-   "Gewöhnungstier",
-   "Gewohnheitsmensch nicht"
+   "Gewohnheitsmensch nicht",
+   "Gewöhnungstier"
   ],
   "alternatives": [
    "Gewohnheitsmensch"
@@ -4543,8 +4543,8 @@
    "en": "schadenfreude"
   },
   "options": [
-   "Schadenfreude",
    "Unglücksfreude",
+   "Schadenfreude",
    "Leidfreude"
   ]
  },
@@ -4565,9 +4565,9 @@
    "en": "wanderlust"
   },
   "options": [
+   "Weltschmerz",
    "Fernweh",
-   "Heimweh",
-   "Weltschmerz"
+   "Heimweh"
   ]
  },
  {
@@ -4587,9 +4587,9 @@
    "en": "homesickness"
   },
   "options": [
+   "Hausweh",
    "Heimweh",
-   "Fernweh",
-   "Hausweh"
+   "Fernweh"
   ]
  },
  {
@@ -4609,8 +4609,8 @@
    "en": "second-hand embarrassment"
   },
   "options": [
-   "Fremdscham",
    "Fremdschmerz",
+   "Fremdscham",
    "Anderscham"
   ]
  },
@@ -4653,9 +4653,9 @@
    "en": "between Christmas and New Year"
   },
   "options": [
+   "Neujahrszeit",
    "zwischen den Jahren",
-   "Jahreswende",
-   "Neujahrszeit"
+   "Jahreswende"
   ]
  },
  {
@@ -4701,8 +4701,8 @@
   },
   "options": [
    "Weltschmerz",
-   "Weltangst",
-   "Erdschmerz"
+   "Erdschmerz",
+   "Weltangst"
   ]
  },
  {
@@ -4739,9 +4739,9 @@
    "en": "The hypothesis lacks an empirical basis."
   },
   "options": [
-   "entbehrt",
    "verzichtet",
-   "fehlt"
+   "fehlt",
+   "entbehrt"
   ]
  },
  {
@@ -4761,9 +4761,9 @@
    "en": "An experiment was conducted to clarify the question."
   },
   "options": [
-   "Zur Klärung",
    "Zum Klären",
-   "Bei Klärung"
+   "Bei Klärung",
+   "Zur Klärung"
   ]
  },
  {
@@ -4783,9 +4783,9 @@
    "en": "This is due to the fact that…"
   },
   "options": [
-   "darauf",
    "daran",
-   "davon"
+   "davon",
+   "darauf"
   ]
  },
  {
@@ -4805,9 +4805,9 @@
    "en": "The results coincide with earlier studies."
   },
   "options": [
-   "decken",
    "deckten auf",
-   "entdecken"
+   "entdecken",
+   "decken"
   ]
  },
  {
@@ -4828,8 +4828,8 @@
   },
   "options": [
    "prüfen",
-   "geprüft",
-   "prüfend"
+   "prüfend",
+   "geprüft"
   ]
  },
  {
@@ -4849,9 +4849,9 @@
    "en": "This assumption is hardly tenable."
   },
   "options": [
+   "kaumig",
    "kaum",
-   "kaum nicht",
-   "kaumig"
+   "kaum nicht"
   ]
  },
  {
@@ -4893,9 +4893,9 @@
    "en": "The method is described in more detail below."
   },
   "options": [
+   "Folgen",
    "Folgenden",
-   "Folgende",
-   "Folgen"
+   "Folgende"
   ]
  },
  {
@@ -4915,9 +4915,9 @@
    "en": "If one looks at the data more closely…"
   },
   "options": [
+   "Betrachtung",
    "Betrachtet",
-   "Betrachten",
-   "Betrachtung"
+   "Betrachten"
   ]
  },
  {
@@ -4984,8 +4984,8 @@
    "en": "potatoes"
   },
   "options": [
-   "Kartoffeln",
    "Erdbeeren",
+   "Kartoffeln",
    "Äpfel"
   ]
  },
@@ -5006,8 +5006,8 @@
    "en": "apricot"
   },
   "options": [
-   "Aprikose",
    "Pflaume",
+   "Aprikose",
    "Kirsche"
   ]
  },
@@ -5028,9 +5028,9 @@
    "en": "hello"
   },
   "options": [
+   "Danke",
    "Guten Tag",
-   "Tschüss",
-   "Danke"
+   "Tschüss"
   ]
  },
  {
@@ -5072,9 +5072,9 @@
    "en": "bag"
   },
   "options": [
+   "Tasche",
    "Tüte",
-   "Sack",
-   "Tasche"
+   "Sack"
   ]
  },
  {
@@ -5094,8 +5094,8 @@
    "en": "hi"
   },
   "options": [
-   "Hallo",
    "Morgen",
+   "Hallo",
    "Tschüss"
   ],
   "alternatives": [
@@ -5141,9 +5141,9 @@
    "en": "mobile phone"
   },
   "options": [
+   "Notiz",
    "Handy",
-   "Nadel",
-   "Notiz"
+   "Nadel"
   ]
  },
  {
@@ -5163,9 +5163,9 @@
    "en": "bread roll"
   },
   "options": [
-   "Brötchen",
+   "Kuchen",
    "Brezel",
-   "Kuchen"
+   "Brötchen"
   ]
  },
  {
@@ -5185,9 +5185,9 @@
    "en": "hi or bye"
   },
   "options": [
+   "Entschuldigung",
    "Hallo oder Tschüss",
-   "nur Danke",
-   "Entschuldigung"
+   "nur Danke"
   ]
  },
  {
@@ -5207,9 +5207,9 @@
    "en": "cauliflower"
   },
   "options": [
-   "Blumenkohl",
+   "Rotkohl",
    "Kohlrabi",
-   "Rotkohl"
+   "Blumenkohl"
   ]
  },
  {
@@ -5249,9 +5249,9 @@
    "en": "He holds a high post."
   },
   "options": [
-   "bekleidet",
    "kleidet",
-   "bekleidete sich"
+   "bekleidete sich",
+   "bekleidet"
   ]
  },
  {
@@ -5271,9 +5271,9 @@
    "en": "She took an oath."
   },
   "options": [
+   "tat",
    "leistete",
-   "machte",
-   "tat"
+   "machte"
   ]
  },
  {
@@ -5315,9 +5315,9 @@
    "en": "The company filed for bankruptcy."
   },
   "options": [
-   "meldete",
+   "gab",
    "machte",
-   "gab"
+   "meldete"
   ]
  },
  {
@@ -5337,9 +5337,9 @@
    "en": "He offered her his condolences."
   },
   "options": [
+   "gegeben",
    "ausgesprochen",
-   "gesagt aus",
-   "gegeben"
+   "gesagt aus"
   ],
   "alternatives": [
    "bekundet"
@@ -5362,9 +5362,9 @@
    "en": "She placed her trust in him."
   },
   "options": [
-   "geschenkt",
    "gegeben",
-   "gemacht"
+   "gemacht",
+   "geschenkt"
   ]
  },
  {
@@ -5384,9 +5384,9 @@
    "en": "He paid her no attention."
   },
   "options": [
-   "geschenkt",
+   "getan",
    "gemacht",
-   "getan"
+   "geschenkt"
   ]
  },
  {
@@ -5406,9 +5406,9 @@
    "en": "We have to make an example of someone."
   },
   "options": [
-   "statuieren",
    "stellen",
-   "setzen"
+   "setzen",
+   "statuieren"
   ]
  },
  {
@@ -5428,9 +5428,9 @@
    "en": "He courted her."
   },
   "options": [
-   "gemacht",
    "gegeben",
-   "gehalten"
+   "gehalten",
+   "gemacht"
   ]
  },
  {
@@ -5450,8 +5450,8 @@
    "en": "She bore witness."
   },
   "options": [
-   "abgelegt",
    "gegeben",
+   "abgelegt",
    "gemacht"
   ]
  },
@@ -5472,9 +5472,9 @@
    "en": "The government gave an account of its spending."
   },
   "options": [
-   "legte",
+   "machte",
    "gab",
-   "machte"
+   "legte"
   ]
  },
  {
@@ -5494,8 +5494,8 @@
    "en": "He made a name for himself."
   },
   "options": [
-   "gemacht",
    "gegeben",
+   "gemacht",
    "genommen"
   ]
  },
@@ -5517,8 +5517,8 @@
   },
   "options": [
    "geschrieben",
-   "gemacht",
-   "gegeben"
+   "gegeben",
+   "gemacht"
   ]
  },
  {
@@ -5555,9 +5555,9 @@
    "en": "He's not all there."
   },
   "options": [
-   "dicht",
    "dick",
-   "dünn"
+   "dünn",
+   "dicht"
   ],
   "alternatives": [
    "bei Trost"
@@ -5580,9 +5580,9 @@
    "en": "She's nuts."
   },
   "options": [
-   "Knall",
    "Knopf",
-   "Kanal"
+   "Kanal",
+   "Knall"
   ],
   "alternatives": [
    "Schuss",
@@ -5606,9 +5606,9 @@
    "en": "He has a screw loose."
   },
   "options": [
-   "Vogel",
    "Fisch",
-   "Hund"
+   "Hund",
+   "Vogel"
   ]
  },
  {
@@ -5628,8 +5628,8 @@
    "en": "That's stirring up a hornets' nest."
   },
   "options": [
-   "Wespennest",
    "Bienennest",
+   "Wespennest",
    "Vogelnest"
   ]
  },
@@ -5650,9 +5650,9 @@
    "en": "He's the black sheep of the family."
   },
   "options": [
+   "Pferd",
    "Schaf",
-   "Schwein",
-   "Pferd"
+   "Schwein"
   ]
  },
  {
@@ -5673,8 +5673,8 @@
   },
   "options": [
    "Sieb",
-   "Elefant",
-   "Stein"
+   "Stein",
+   "Elefant"
   ]
  },
  {
@@ -5694,9 +5694,9 @@
    "en": "He has a memory like an elephant."
   },
   "options": [
+   "Fisch",
    "Elefant",
-   "Sieb",
-   "Fisch"
+   "Sieb"
   ]
  },
  {
@@ -5760,9 +5760,9 @@
    "en": "They got it all wrapped up."
   },
   "options": [
-   "Dach und Fach",
+   "Tisch und Bett",
    "Dach und Haus",
-   "Tisch und Bett"
+   "Dach und Fach"
   ]
  },
  {
@@ -5782,9 +5782,9 @@
    "en": "He doesn't lift a finger."
   },
   "options": [
-   "Finger krumm",
+   "Fuß krumm",
    "Arm krumm",
-   "Fuß krumm"
+   "Finger krumm"
   ]
  },
  {
@@ -5804,8 +5804,8 @@
    "en": "It's beyond belief!"
   },
   "options": [
-   "Kuhhaut",
    "Ochsenhaut",
+   "Kuhhaut",
    "Kalbhaut"
   ]
  },
@@ -5826,8 +5826,8 @@
    "en": "He was thunderstruck."
   },
   "options": [
-   "Donner",
    "Blitz",
+   "Donner",
    "Schlag"
   ],
   "alternatives": [
@@ -5893,9 +5893,9 @@
    "en": "We commemorate the victims of the war."
   },
   "options": [
-   "der",
    "den",
-   "die"
+   "die",
+   "der"
   ]
  },
  {
@@ -5915,9 +5915,9 @@
    "en": "This claim lacks any basis."
   },
   "options": [
-   "Grundlage",
+   "Grund",
    "Grundlagen",
-   "Grund"
+   "Grundlage"
   ]
  },
  {
@@ -5937,9 +5937,9 @@
    "en": "He abstained from voting."
   },
   "options": [
+   "dem",
    "der",
-   "die",
-   "dem"
+   "die"
   ]
  },
  {
@@ -5960,8 +5960,8 @@
   },
   "options": [
    "Erklärung",
-   "Erklärungen",
-   "Erklären"
+   "Erklären",
+   "Erklärungen"
   ]
  },
  {
@@ -5982,8 +5982,8 @@
   },
   "options": [
    "des",
-   "den",
-   "dem"
+   "dem",
+   "den"
   ]
  },
  {
@@ -6003,9 +6003,9 @@
    "en": "She was not aware of the danger."
   },
   "options": [
-   "der",
    "die",
-   "den"
+   "den",
+   "der"
   ]
  },
  {
@@ -6025,9 +6025,9 @@
    "en": "The defendant was convicted of murder."
   },
   "options": [
+   "den",
    "des",
-   "dem",
-   "den"
+   "dem"
   ]
  },
  {
@@ -6048,8 +6048,8 @@
   },
   "options": [
    "der",
-   "die",
-   "dem"
+   "dem",
+   "die"
   ]
  },
  {
@@ -6069,9 +6069,9 @@
    "en": "He boasts of his successes."
   },
   "options": [
-   "seiner",
    "seine",
-   "seinen"
+   "seinen",
+   "seiner"
   ]
  },
  {
@@ -6152,9 +6152,9 @@
    "en": "It's no joke."
   },
   "options": [
+   "ganz leer",
    "ziemlich anspruchsvoll",
-   "völlig harmlos",
-   "ganz leer"
+   "völlig harmlos"
   ]
  },
  {
@@ -6196,9 +6196,9 @@
    "en": "fairly likely"
   },
   "options": [
-   "ziemlich wahrscheinlich",
    "ausgeschlossen",
-   "sicher falsch"
+   "sicher falsch",
+   "ziemlich wahrscheinlich"
   ]
  },
  {
@@ -6240,9 +6240,9 @@
    "en": "He is no stranger."
   },
   "options": [
+   "anonym",
    "ziemlich bekannt",
-   "völlig fremd",
-   "anonym"
+   "völlig fremd"
   ]
  },
  {
@@ -6262,9 +6262,9 @@
    "en": "quite often"
   },
   "options": [
+   "nie",
    "ziemlich oft",
-   "fast nie",
-   "nie"
+   "fast nie"
   ]
  },
  {
@@ -6306,9 +6306,9 @@
    "en": "Not bad at all."
   },
   "options": [
-   "beachtlich gut",
+   "unwichtig",
    "ziemlich schlecht",
-   "unwichtig"
+   "beachtlich gut"
   ]
  },
  {
@@ -6346,8 +6346,8 @@
   },
   "options": [
    "Nachdem die Prüfung abgeschlossen ist",
-   "Weil die Prüfung abgeschlossen ist",
-   "Obwohl die Prüfung abgeschlossen ist"
+   "Obwohl die Prüfung abgeschlossen ist",
+   "Weil die Prüfung abgeschlossen ist"
   ]
  },
  {
@@ -6367,9 +6367,9 @@
    "en": "Despite intensive efforts."
   },
   "options": [
-   "Obwohl man sich intensiv bemüht hat",
    "Weil man sich intensiv bemüht hat",
-   "Damit man sich intensiv bemüht"
+   "Damit man sich intensiv bemüht",
+   "Obwohl man sich intensiv bemüht hat"
   ]
  },
  {
@@ -6411,8 +6411,8 @@
    "en": "If the rules are not observed."
   },
   "options": [
-   "Wenn man die Regeln nicht beachtet",
    "Obwohl man die Regeln beachtet",
+   "Wenn man die Regeln nicht beachtet",
    "Nachdem man die Regeln beachtet hat"
   ]
  },
@@ -6433,9 +6433,9 @@
    "en": "Due to a lack of funds."
   },
   "options": [
-   "Weil Mittel fehlen",
+   "Damit Mittel fehlen",
    "Obwohl Mittel fehlen",
-   "Damit Mittel fehlen"
+   "Weil Mittel fehlen"
   ]
  },
  {
@@ -6456,8 +6456,8 @@
   },
   "options": [
    "Indem man regelmäßig übt",
-   "Obwohl man regelmäßig übt",
-   "Bevor man regelmäßig übt"
+   "Bevor man regelmäßig übt",
+   "Obwohl man regelmäßig übt"
   ]
  },
  {
@@ -6478,8 +6478,8 @@
   },
   "options": [
    "Bevor die Sitzung beginnt",
-   "Während die Sitzung beginnt",
-   "Seitdem die Sitzung beginnt"
+   "Seitdem die Sitzung beginnt",
+   "Während die Sitzung beginnt"
   ]
  },
  {
@@ -6499,9 +6499,9 @@
    "en": "During the renovation work."
   },
   "options": [
-   "Solange umgebaut wird",
    "Nachdem umgebaut wurde",
-   "Bevor umgebaut wird"
+   "Bevor umgebaut wird",
+   "Solange umgebaut wird"
   ],
   "alternatives": [
    "Während umgebaut wird"
@@ -6524,8 +6524,8 @@
    "en": "Without prior agreement."
   },
   "options": [
-   "Ohne dass man es vorher abgesprochen hat",
    "Damit man es vorher abspricht",
+   "Ohne dass man es vorher abgesprochen hat",
    "Weil man es vorher abgesprochen hat"
   ]
  },
@@ -6608,8 +6608,8 @@
   },
   "options": [
    "den Weg verlieren",
-   "schnell laufen",
-   "spazieren gehen"
+   "spazieren gehen",
+   "schnell laufen"
   ]
  },
  {
@@ -6629,9 +6629,9 @@
    "en": "make a writing mistake"
   },
   "options": [
-   "falsch schreiben",
    "viel schreiben",
-   "Rezept ausstellen"
+   "Rezept ausstellen",
+   "falsch schreiben"
   ]
  },
  {
@@ -6651,9 +6651,9 @@
    "en": "The doctor prescribes a medicine."
   },
   "options": [
-   "verordnet",
+   "vergisst",
    "verkauft",
-   "vergisst"
+   "verordnet"
   ]
  },
  {
@@ -6695,9 +6695,9 @@
    "en": "achieve through work"
   },
   "options": [
-   "durch Arbeit erreichen",
    "Arbeit verweigern",
-   "zu viel arbeiten"
+   "zu viel arbeiten",
+   "durch Arbeit erreichen"
   ]
  },
  {
@@ -6717,9 +6717,9 @@
    "en": "wither"
   },
   "options": [
-   "aufhören zu blühen",
+   "stark blühen",
    "anfangen zu blühen",
-   "stark blühen"
+   "aufhören zu blühen"
   ]
  },
  {
@@ -6739,9 +6739,9 @@
    "en": "blossom"
   },
   "options": [
-   "anfangen zu blühen",
    "aufhören zu blühen",
-   "nie blühen"
+   "nie blühen",
+   "anfangen zu blühen"
   ]
  },
  {
@@ -6761,9 +6761,9 @@
    "en": "persuade"
   },
   "options": [
-   "ihn überzeugen, etwas zu tun",
    "ihn unterbrechen",
-   "über ihn reden"
+   "über ihn reden",
+   "ihn überzeugen, etwas zu tun"
   ]
  },
  {
@@ -6806,8 +6806,8 @@
   },
   "options": [
    "etwas falsch hören",
-   "jemanden befragen",
-   "gut zuhören"
+   "gut zuhören",
+   "jemanden befragen"
   ]
  },
  {
@@ -6827,8 +6827,8 @@
    "en": "interrogate"
   },
   "options": [
-   "ihn polizeilich befragen",
    "ihn falsch hören",
+   "ihn polizeilich befragen",
    "ihn ignorieren"
   ]
  },
@@ -6893,9 +6893,9 @@
    "en": "She is probably home by now."
   },
   "options": [
-   "Sie ist wahrscheinlich zu Hause.",
+   "Sie ist sicher nicht zu Hause.",
    "Sie darf nach Hause.",
-   "Sie ist sicher nicht zu Hause."
+   "Sie ist wahrscheinlich zu Hause."
   ]
  },
  {
@@ -6915,9 +6915,9 @@
    "en": "That must be a mistake."
   },
   "options": [
-   "Ich bin fast sicher, dass es ein Irrtum ist.",
+   "Vielleicht ist es ein Irrtum.",
    "Es ist Pflicht, sich zu irren.",
-   "Vielleicht ist es ein Irrtum."
+   "Ich bin fast sicher, dass es ein Irrtum ist."
   ]
  },
  {
@@ -6937,9 +6937,9 @@
    "en": "He can't have said that."
   },
   "options": [
-   "Es ist unmöglich, dass er das gesagt hat.",
+   "Er konnte es nicht aussprechen.",
    "Er durfte es nicht sagen.",
-   "Er konnte es nicht aussprechen."
+   "Es ist unmöglich, dass er das gesagt hat."
   ]
  },
  {
@@ -6959,9 +6959,9 @@
    "en": "She may be about forty."
   },
   "options": [
-   "Sie ist vielleicht ungefähr vierzig.",
    "Sie liebt die Zahl vierzig.",
-   "Sie ist genau vierzig."
+   "Sie ist genau vierzig.",
+   "Sie ist vielleicht ungefähr vierzig."
   ]
  },
  {
@@ -6981,8 +6981,8 @@
    "en": "The train should arrive any minute."
   },
   "options": [
-   "Der Zug kommt wahrscheinlich gleich.",
    "Der Zug ist verpflichtet zu kommen.",
+   "Der Zug kommt wahrscheinlich gleich.",
    "Der Zug kommt nicht."
   ]
  },
@@ -7004,8 +7004,8 @@
   },
   "options": [
    "Man sagt, der Täter sei geflohen.",
-   "Der Täter muss fliehen.",
-   "Der Täter will fliehen."
+   "Der Täter will fliehen.",
+   "Der Täter muss fliehen."
   ]
  },
  {
@@ -7091,9 +7091,9 @@
    "en": "However hard he tried, he did not succeed."
   },
   "options": [
-   "So sehr",
+   "Damit",
    "Weil",
-   "Damit"
+   "So sehr"
   ]
  },
  {
@@ -7113,9 +7113,9 @@
    "en": "He came, although he was ill."
   },
   "options": [
-   "wenngleich",
+   "sodass",
    "weil",
-   "sodass"
+   "wenngleich"
   ],
   "alternatives": [
    "obgleich",
@@ -7139,8 +7139,8 @@
    "en": "However you look at it, the result is the same."
   },
   "options": [
-   "Wie",
    "Weil",
+   "Wie",
    "Ob"
   ]
  },
@@ -7161,9 +7161,9 @@
    "en": "However clever he may be, he lacks experience."
   },
   "options": [
+   "wäre",
    "sein",
-   "ist",
-   "wäre"
+   "ist"
   ]
  },
  {
@@ -7230,8 +7230,8 @@
    "en": "Despite the rain, the concert took place."
   },
   "options": [
-   "Ungeachtet",
    "Infolge",
+   "Ungeachtet",
    "Mittels"
   ],
   "alternatives": [
@@ -7320,9 +7320,9 @@
    "en": "The government denied the reports."
   },
   "options": [
-   "dementiert",
+   "veröffentlicht",
    "bestätigt",
-   "veröffentlicht"
+   "dementiert"
   ]
  },
  {
@@ -7342,8 +7342,8 @@
    "en": "The minister admitted mistakes."
   },
   "options": [
-   "räumte",
    "gab",
+   "räumte",
    "sah"
   ],
   "alternatives": [
@@ -7367,9 +7367,9 @@
    "en": "The opposition demands the minister's resignation."
   },
   "options": [
-   "fordert",
    "fördert",
-   "fertigt"
+   "fertigt",
+   "fordert"
   ]
  },
  {
@@ -7389,9 +7389,9 @@
    "en": "Police do not rule out further victims."
   },
   "options": [
-   "schließt",
+   "lässt",
    "nimmt",
-   "lässt"
+   "schließt"
   ]
  },
  {
@@ -7411,9 +7411,9 @@
    "en": "The group recorded a fall in profits."
   },
   "options": [
-   "verzeichnete",
+   "bezeichnete",
    "zeichnete",
-   "bezeichnete"
+   "verzeichnete"
   ]
  },
  {
@@ -7433,8 +7433,8 @@
    "en": "The negotiations have failed."
   },
   "options": [
-   "gescheitert",
    "geschieden",
+   "gescheitert",
    "geschüttelt"
   ]
  },
@@ -7455,9 +7455,9 @@
    "en": "The politician distanced himself from the remarks."
   },
   "options": [
-   "distanzierte",
    "entfernte",
-   "trennte"
+   "trennte",
+   "distanzierte"
   ]
  },
  {
@@ -7477,9 +7477,9 @@
    "en": "The government is launching a new law."
   },
   "options": [
-   "bringt",
    "macht",
-   "setzt"
+   "setzt",
+   "bringt"
   ]
  },
  {
@@ -7521,9 +7521,9 @@
    "en": "Experts warn of a recession."
   },
   "options": [
+   "wählen",
    "warnen",
-   "wahren",
-   "wählen"
+   "wahren"
   ]
  },
  {
@@ -7599,9 +7599,9 @@
    "en": "bittersweet"
   },
   "options": [
-   "Oxymoron",
+   "Euphemismus",
    "Pleonasmus",
-   "Euphemismus"
+   "Oxymoron"
   ]
  },
  {
@@ -7643,9 +7643,9 @@
    "en": "I've told you a thousand times."
   },
   "options": [
-   "Hyperbel",
    "Litotes",
-   "Metapher"
+   "Metapher",
+   "Hyperbel"
   ]
  },
  {
@@ -7665,9 +7665,9 @@
    "en": "The White House reacted."
   },
   "options": [
-   "Metonymie",
+   "Ellipse",
    "Alliteration",
-   "Ellipse"
+   "Metonymie"
   ]
  },
  {
@@ -7687,8 +7687,8 @@
    "en": "alliteration"
   },
   "options": [
-   "Alliteration",
    "Antithese",
+   "Alliteration",
    "Ironie"
   ]
  },
@@ -7732,8 +7732,8 @@
   },
   "options": [
    "Ellipse",
-   "Hyperbel",
-   "Klimax"
+   "Klimax",
+   "Hyperbel"
   ]
  },
  {
@@ -7753,9 +7753,9 @@
    "en": "climax"
   },
   "options": [
-   "Klimax",
    "Antiklimax",
-   "Paradoxon"
+   "Paradoxon",
+   "Klimax"
   ]
  },
  {
@@ -7775,9 +7775,9 @@
    "en": "He insisted he was innocent."
   },
   "options": [
+   "erwähnte",
    "beteuerte",
-   "flüsterte",
-   "erwähnte"
+   "flüsterte"
   ]
  },
  {
@@ -7820,8 +7820,8 @@
   },
   "options": [
    "verkündete",
-   "murmelte",
-   "tuschelte"
+   "tuschelte",
+   "murmelte"
   ]
  },
  {
@@ -7863,9 +7863,9 @@
    "en": "The children whispered behind the teacher's back."
   },
   "options": [
-   "tuschelten",
+   "erklärten",
    "verkündeten",
-   "erklärten"
+   "tuschelten"
   ]
  },
  {
@@ -7886,8 +7886,8 @@
   },
   "options": [
    "betonte",
-   "schwieg",
-   "tuschelte"
+   "tuschelte",
+   "schwieg"
   ],
   "alternatives": [
    "unterstrich"
@@ -7910,9 +7910,9 @@
    "en": "\"Great,\" he scoffed."
   },
   "options": [
-   "spottete",
+   "bat",
    "lobte",
-   "bat"
+   "spottete"
   ]
  },
  {
@@ -7932,8 +7932,8 @@
    "en": "The witness stated he had never seen the man."
   },
   "options": [
-   "gab an",
    "gab auf",
+   "gab an",
    "gab nach"
   ]
  },
@@ -7976,9 +7976,9 @@
    "en": "She asked the way to the station."
   },
   "options": [
+   "bedankte",
    "erkundigte",
-   "beschwerte",
-   "bedankte"
+   "beschwerte"
   ]
  },
  {
@@ -7999,8 +7999,8 @@
   },
   "options": [
    "herrschte er an",
-   "flüsterte er zärtlich",
-   "bat er höflich"
+   "bat er höflich",
+   "flüsterte er zärtlich"
   ]
  },
  {
@@ -8054,9 +8054,9 @@
    "en": "The plan takes account of citizens' needs."
   },
   "options": [
+   "Preis",
    "Rechnung",
-   "Kosten",
-   "Preis"
+   "Kosten"
   ]
  },
  {
@@ -8098,8 +8098,8 @@
    "en": "She kept him company when he was ill."
   },
   "options": [
-   "Gesellschaft",
    "Freundschaft",
+   "Gesellschaft",
    "Bekanntschaft"
   ]
  },
@@ -8120,9 +8120,9 @@
    "en": "We have to make a decision."
   },
   "options": [
-   "Entscheidung",
+   "Lösung",
    "Meinung",
-   "Lösung"
+   "Entscheidung"
   ]
  },
  {
@@ -8143,8 +8143,8 @@
   },
   "options": [
    "Berufung",
-   "Beruf",
-   "Berufsweg"
+   "Berufsweg",
+   "Beruf"
   ]
  },
  {
@@ -8164,8 +8164,8 @@
    "en": "The law comes into force in January."
   },
   "options": [
-   "Kraft",
    "Macht",
+   "Kraft",
    "Gewalt"
   ]
  },
@@ -8186,9 +8186,9 @@
    "en": "The company filed for insolvency."
   },
   "options": [
-   "Insolvenz",
    "Erfolg",
-   "Gewinn"
+   "Gewinn",
+   "Insolvenz"
   ]
  },
  {
@@ -8209,8 +8209,8 @@
   },
   "options": [
    "Tat",
-   "Wirklichkeit",
-   "Praxis"
+   "Praxis",
+   "Wirklichkeit"
   ]
  },
  {
@@ -8231,8 +8231,8 @@
   },
   "options": [
    "Wert",
-   "Gewicht",
-   "Last"
+   "Last",
+   "Gewicht"
   ]
  },
  {
@@ -8252,9 +8252,9 @@
    "en": "Police opened an investigation."
   },
   "options": [
-   "aufgenommen",
    "angenommen",
-   "abgenommen"
+   "abgenommen",
+   "aufgenommen"
   ]
  },
  {
@@ -8274,8 +8274,8 @@
    "en": "We should consider the proposal."
   },
   "options": [
-   "Erwägung",
    "Betracht",
+   "Erwägung",
    "Rechnung"
   ],
   "alternatives": [
@@ -8300,8 +8300,8 @@
   },
   "options": [
    "Rücksicht",
-   "Vorsicht",
-   "Aussicht"
+   "Aussicht",
+   "Vorsicht"
   ]
  },
  {
@@ -8405,9 +8405,9 @@
    "en": "meeting"
   },
   "options": [
-   "Besprechung",
    "Begegnung",
-   "Bestellung"
+   "Bestellung",
+   "Besprechung"
   ],
   "alternatives": [
    "Sitzung"
@@ -8456,9 +8456,9 @@
    "en": "feedback"
   },
   "options": [
-   "Rückmeldung",
+   "Rückgabe",
    "Rückfahrt",
-   "Rückgabe"
+   "Rückmeldung"
   ]
  },
  {
@@ -8478,9 +8478,9 @@
    "en": "mobile phone"
   },
   "options": [
-   "Mobiltelefon",
    "praktisch",
-   "Handschuh"
+   "Handschuh",
+   "Mobiltelefon"
   ]
  },
  {
@@ -8501,8 +8501,8 @@
   },
   "options": [
    "gemeinsames Fußballschauen im Freien",
-   "Leichenschau",
-   "Besichtigung"
+   "Besichtigung",
+   "Leichenschau"
   ]
  },
  {
@@ -8522,9 +8522,9 @@
    "en": "vintage car"
   },
   "options": [
+   "alte Uhr",
    "altes Auto",
-   "alter Mann",
-   "alte Uhr"
+   "alter Mann"
   ]
  },
  {
@@ -8544,9 +8544,9 @@
    "en": "projector"
   },
   "options": [
+   "BMW",
    "Projektor",
-   "Beamter",
-   "BMW"
+   "Beamter"
   ]
  },
  {
@@ -8588,9 +8588,9 @@
    "en": "remote work"
   },
   "options": [
+   "Hausarbeit",
    "Telearbeit",
-   "Heimbüro",
-   "Hausarbeit"
+   "Heimbüro"
   ],
   "alternatives": [
    "mobiles Arbeiten"
@@ -8613,9 +8613,9 @@
    "en": "I downloaded it."
   },
   "options": [
-   "heruntergeladen",
    "runtergelassen",
-   "abgeladen"
+   "abgeladen",
+   "heruntergeladen"
   ]
  },
  {
@@ -8677,8 +8677,8 @@
    "en": "He saw the man with the binoculars."
   },
   "options": [
-   "wer das Fernglas hat",
    "wann es passierte",
+   "wer das Fernglas hat",
    "wo der Mann wohnt"
   ]
  },
@@ -8699,8 +8699,8 @@
    "en": "knock over"
   },
   "options": [
-   "etwas überfahren und umwerfen",
    "anhalten",
+   "etwas überfahren und umwerfen",
    "zurückfahren"
   ]
  },
@@ -8721,9 +8721,9 @@
    "en": "pine"
   },
   "options": [
-   "ein Baum",
+   "ein Fisch",
    "ein Vogel",
-   "ein Fisch"
+   "ein Baum"
   ]
  },
  {
@@ -8744,8 +8744,8 @@
   },
   "options": [
    "ein Gerät zum Steigen",
-   "eine Chefin",
-   "ein Kabel"
+   "ein Kabel",
+   "eine Chefin"
   ]
  },
  {
@@ -8766,8 +8766,8 @@
   },
   "options": [
    "eine Abgabe an den Staat",
-   "ein Schiff",
-   "ein Motor"
+   "ein Motor",
+   "ein Schiff"
   ]
  },
  {
@@ -8787,8 +8787,8 @@
    "en": "salary"
   },
   "options": [
-   "der Lohn",
    "der Inhalt",
+   "der Lohn",
    "die Größe"
   ]
  },
@@ -8809,9 +8809,9 @@
    "en": "rope"
   },
   "options": [
-   "ein dickes Seil",
+   "ein Tanz",
    "ein Tier",
-   "ein Tanz"
+   "ein dickes Seil"
   ]
  },
  {
@@ -8831,9 +8831,9 @@
    "en": "ribbon"
   },
   "options": [
+   "ein Bein",
    "ein Streifen Stoff",
-   "eine Musikgruppe",
-   "ein Bein"
+   "eine Musikgruppe"
   ]
  },
  {
@@ -8870,9 +8870,9 @@
    "en": "She works meticulously."
   },
   "options": [
+   "salopp",
    "akribisch",
-   "lapidar",
-   "salopp"
+   "lapidar"
   ]
  },
  {
@@ -8892,9 +8892,9 @@
    "en": "His answer was terse."
   },
   "options": [
-   "lapidar",
    "opulent",
-   "weitschweifig"
+   "weitschweifig",
+   "lapidar"
   ]
  },
  {
@@ -8936,9 +8936,9 @@
    "en": "a virulent problem"
   },
   "options": [
-   "virulent",
+   "latent",
    "obsolet",
-   "latent"
+   "virulent"
   ],
   "alternatives": [
    "akut"
@@ -8961,9 +8961,9 @@
    "en": "This technology is obsolete."
   },
   "options": [
-   "obsolet",
+   "innovativ",
    "aktuell",
-   "innovativ"
+   "obsolet"
   ]
  },
  {
@@ -8983,8 +8983,8 @@
    "en": "a latent danger"
   },
   "options": [
-   "latent",
    "akut",
+   "latent",
    "offenkundig"
   ]
  },
@@ -9027,9 +9027,9 @@
    "en": "an irascible person"
   },
   "options": [
-   "cholerisch",
+   "stoisch",
    "phlegmatisch",
-   "stoisch"
+   "cholerisch"
   ]
  },
  {
@@ -9049,8 +9049,8 @@
    "en": "stoic"
   },
   "options": [
-   "stoisch",
    "hysterisch",
+   "stoisch",
    "zynisch"
   ]
  },
@@ -9071,8 +9071,8 @@
    "en": "a casual remark"
   },
   "options": [
-   "beiläufig",
    "eindringlich",
+   "beiläufig",
    "feierlich"
   ]
  },
@@ -9093,8 +9093,8 @@
    "en": "self-centred"
   },
   "options": [
-   "egozentrisch",
    "altruistisch",
+   "egozentrisch",
    "empathisch"
   ]
  },
@@ -9115,8 +9115,8 @@
    "en": "irreparable damage"
   },
   "options": [
-   "irreparabel",
    "reversibel",
+   "irreparabel",
    "marginal"
   ]
  },
@@ -9137,9 +9137,9 @@
    "en": "a rambling text"
   },
   "options": [
+   "lapidar",
    "weitschweifig",
-   "prägnant",
-   "lapidar"
+   "prägnant"
   ]
  },
  {
@@ -9159,9 +9159,9 @@
    "en": "a concise expression"
   },
   "options": [
+   "diffus",
    "prägnant",
-   "schwammig",
-   "diffus"
+   "schwammig"
   ]
  },
  {
@@ -9221,9 +9221,9 @@
    "en": "We should carefully weigh up all options."
   },
   "options": [
-   "erwägen",
+   "erwerben",
    "erwischen",
-   "erwerben"
+   "erwägen"
   ]
  },
  {
@@ -9243,8 +9243,8 @@
    "en": "The question was discussed in depth in the seminar."
   },
   "options": [
-   "erörtert",
    "erobert",
+   "erörtert",
    "erhört"
   ]
  },
@@ -9265,9 +9265,9 @@
    "en": "The organisation publicly denounces the abuses."
   },
   "options": [
+   "zeigt",
    "prangert",
-   "klagt",
-   "zeigt"
+   "klagt"
   ]
  },
  {
@@ -9309,9 +9309,9 @@
    "en": "The study refutes previous assumptions."
   },
   "options": [
-   "widerlegt",
+   "widerspricht",
    "wiederholt",
-   "widerspricht"
+   "widerlegt"
   ]
  },
  {
@@ -9331,9 +9331,9 @@
    "en": "He was reluctant to accept the offer."
   },
   "options": [
+   "strebte",
    "sträubte",
-   "streute",
-   "strebte"
+   "streute"
   ]
  },
  {
@@ -9354,8 +9354,8 @@
   },
   "options": [
    "bewegten",
-   "bewogen",
-   "bewarben"
+   "bewarben",
+   "bewogen"
   ]
  },
  {
@@ -9375,9 +9375,9 @@
    "en": "What induced you to quit?"
   },
   "options": [
+   "bewiesen",
    "bewogen",
-   "bewegt",
-   "bewiesen"
+   "bewegt"
   ]
  },
  {
@@ -9397,9 +9397,9 @@
    "en": "The author depicts rural life in his novel."
   },
   "options": [
-   "schildert",
+   "schillert",
    "schildet",
-   "schillert"
+   "schildert"
   ]
  },
  {
@@ -9420,8 +9420,8 @@
   },
   "options": [
    "ankurbeln",
-   "ankreiden",
-   "anprangern"
+   "anprangern",
+   "ankreiden"
   ]
  },
  {
@@ -9441,9 +9441,9 @@
    "en": "They hold his unpunctuality against him."
   },
   "options": [
-   "kreidet",
+   "prangert",
    "kurbelt",
-   "prangert"
+   "kreidet"
   ]
  },
  {
@@ -9464,8 +9464,8 @@
   },
   "options": [
    "geglättet",
-   "geglüht",
-   "gegliedert"
+   "gegliedert",
+   "geglüht"
   ]
  },
  {
@@ -9519,9 +9519,9 @@
    "en": "According to the report, the number has risen."
   },
   "options": [
+   "Trotz",
    "Laut",
-   "Wegen",
-   "Trotz"
+   "Wegen"
   ],
   "alternatives": [
    "Gemäß"
@@ -9545,8 +9545,8 @@
   },
   "options": [
    "zufolge",
-   "laut",
-   "gemäß"
+   "gemäß",
+   "laut"
   ]
  },
  {
@@ -9566,9 +9566,9 @@
    "en": "According to police, two were injured."
   },
   "options": [
-   "Nach",
+   "Bei",
    "Vor",
-   "Bei"
+   "Nach"
   ],
   "alternatives": [
    "Laut"
@@ -9592,8 +9592,8 @@
   },
   "options": [
    "verlautet",
-   "verlautbart",
-   "verlaufen"
+   "verlaufen",
+   "verlautbart"
   ]
  },
  {
@@ -9613,9 +9613,9 @@
    "en": "The author cites a 2019 study."
   },
   "options": [
+   "besinnt",
    "beruft",
-   "beruht",
-   "besinnt"
+   "beruht"
   ]
  },
  {
@@ -9635,9 +9635,9 @@
    "en": "The theory is based on false assumptions."
   },
   "options": [
-   "beruht",
    "beruft",
-   "bezieht"
+   "bezieht",
+   "beruht"
   ]
  },
  {
@@ -9766,9 +9766,9 @@
    "en": "I'm completely exhausted."
   },
   "options": [
-   "völlig erschöpft",
+   "endlich am Ziel",
    "ganz bereit",
-   "endlich am Ziel"
+   "völlig erschöpft"
   ]
  },
  {
@@ -9788,9 +9788,9 @@
    "en": "I couldn't care less."
   },
   "options": [
-   "egal",
+   "peinlich",
    "wichtig",
-   "peinlich"
+   "egal"
   ],
   "alternatives": [
    "gleichgültig"
@@ -9813,9 +9813,9 @@
    "en": "He doesn't feel like it."
   },
   "options": [
-   "keine Lust",
    "kein Tier",
-   "keine Zeit"
+   "keine Zeit",
+   "keine Lust"
   ]
  },
  {
@@ -9835,9 +9835,9 @@
    "en": "cash"
   },
   "options": [
-   "Geld",
    "Essen",
-   "Arbeit"
+   "Arbeit",
+   "Geld"
   ]
  },
  {
@@ -9879,9 +9879,9 @@
    "en": "I've got a crush."
   },
   "options": [
+   "verlaufen",
    "verliebt",
-   "verletzt",
-   "verlaufen"
+   "verletzt"
   ]
  },
  {
@@ -9901,9 +9901,9 @@
    "en": "That's wild."
   },
   "options": [
-   "sehr extrem",
+   "sehr langweilig",
    "ganz normal",
-   "sehr langweilig"
+   "sehr extrem"
   ]
  },
  {
@@ -9924,8 +9924,8 @@
   },
   "options": [
    "schläft",
-   "isst",
-   "arbeitet"
+   "arbeitet",
+   "isst"
   ]
  },
  {
@@ -9945,9 +9945,9 @@
    "en": "I spaced it."
   },
   "options": [
+   "geschafft",
    "vergessen",
-   "verstanden",
-   "geschafft"
+   "verstanden"
   ]
  },
  {
@@ -9967,9 +9967,9 @@
    "en": "That's nonsense."
   },
   "options": [
+   "wichtig",
    "Unsinn",
-   "wahr",
-   "wichtig"
+   "wahr"
   ]
  },
  {
@@ -10048,8 +10048,8 @@
    "en": "recently"
   },
   "options": [
-   "vor kurzem",
    "vor langer Zeit",
+   "vor kurzem",
    "bald"
   ]
  },
@@ -10070,9 +10070,9 @@
    "en": "forthwith"
   },
   "options": [
+   "früher",
    "sehr bald",
-   "niemals",
-   "früher"
+   "niemals"
   ]
  },
  {
@@ -10092,9 +10092,9 @@
    "en": "some day"
   },
   "options": [
-   "eine ferne Zukunft oder Vergangenheit",
    "heute",
-   "gestern"
+   "gestern",
+   "eine ferne Zukunft oder Vergangenheit"
   ]
  },
  {
@@ -10136,9 +10136,9 @@
    "en": "all his life"
   },
   "options": [
-   "das ganze Leben lang",
    "einen Moment",
-   "nie"
+   "nie",
+   "das ganze Leben lang"
   ]
  },
  {
@@ -10158,8 +10158,8 @@
    "en": "at times"
   },
   "options": [
-   "manchmal",
    "immer",
+   "manchmal",
    "nie"
   ],
   "alternatives": [
@@ -10184,8 +10184,8 @@
   },
   "options": [
    "damals",
-   "heute",
-   "künftig"
+   "künftig",
+   "heute"
   ]
  },
  {
@@ -10205,9 +10205,9 @@
    "en": "the following day"
   },
   "options": [
+   "heute",
    "am nächsten Tag",
-   "am Tag davor",
-   "heute"
+   "am Tag davor"
   ]
  },
  {
@@ -10227,8 +10227,8 @@
    "en": "formerly"
   },
   "options": [
-   "früher",
    "später",
+   "früher",
    "jetzt"
   ],
   "alternatives": [
@@ -10294,8 +10294,8 @@
   },
   "options": [
    "dessen",
-   "deren",
-   "derer"
+   "derer",
+   "deren"
   ]
  },
  {
@@ -10316,8 +10316,8 @@
   },
   "options": [
    "deren",
-   "dessen",
-   "derer"
+   "derer",
+   "dessen"
   ]
  },
  {
@@ -10337,9 +10337,9 @@
    "en": "We remember those who lost their lives."
   },
   "options": [
-   "derer",
    "deren",
-   "dessen"
+   "dessen",
+   "derer"
   ]
  },
  {
@@ -10359,9 +10359,9 @@
    "en": "The children whose parents I spoke to were nice."
   },
   "options": [
-   "deren",
+   "denen",
    "dessen",
-   "denen"
+   "deren"
   ]
  },
  {
@@ -10381,8 +10381,8 @@
    "en": "He met his friend and his friend's sister."
   },
   "options": [
-   "dessen",
    "seine",
+   "dessen",
    "deren"
   ]
  },
@@ -10403,9 +10403,9 @@
    "en": "The number of those affected is rising."
   },
   "options": [
-   "derer",
    "deren",
-   "dessen"
+   "dessen",
+   "derer"
   ],
   "alternatives": [
    "jener"
@@ -10531,9 +10531,9 @@
    "en": "purse"
   },
   "options": [
+   "ein Hut",
    "eine Geldbörse",
-   "ein Koffer",
-   "ein Hut"
+   "ein Koffer"
   ]
  },
  {
@@ -10553,9 +10553,9 @@
    "en": "floor"
   },
   "options": [
-   "das Stockwerk",
    "der Keller",
-   "das Dach"
+   "das Dach",
+   "das Stockwerk"
   ]
  },
  {
@@ -10575,9 +10575,9 @@
    "en": "pavement"
   },
   "options": [
-   "der Gehweg",
    "die Straße",
-   "der Tunnel"
+   "der Tunnel",
+   "der Gehweg"
   ],
   "alternatives": [
    "der Bürgersteig"
@@ -10600,8 +10600,8 @@
    "en": "resentment"
   },
   "options": [
-   "ein unterschwelliger Groll",
    "eine Freude",
+   "ein unterschwelliger Groll",
    "eine Erinnerung"
   ]
  },
@@ -10622,9 +10622,9 @@
    "en": "keep one's composure"
   },
   "options": [
+   "Geld sparen",
    "die Fassung bewahren",
-   "den Inhalt behalten",
-   "Geld sparen"
+   "den Inhalt behalten"
   ]
  },
  {
@@ -10644,8 +10644,8 @@
    "en": "faux pas"
   },
   "options": [
-   "ein Verstoß gegen gute Sitten",
    "ein Tanzschritt",
+   "ein Verstoß gegen gute Sitten",
    "ein Pass"
   ]
  },
@@ -10666,8 +10666,8 @@
    "en": "date"
   },
   "options": [
-   "ein Treffen, oft romantisch",
    "ein Restaurant",
+   "ein Treffen, oft romantisch",
    "eine Rechnung"
   ]
  },
@@ -10689,8 +10689,8 @@
   },
   "options": [
    "peinlich",
-   "großartig",
-   "billig"
+   "billig",
+   "großartig"
   ]
  },
  {
@@ -10710,9 +10710,9 @@
    "en": "commitment"
   },
   "options": [
-   "Einsatz für eine Sache",
+   "Kündigung",
    "Verlobung",
-   "Kündigung"
+   "Einsatz für eine Sache"
   ]
  },
  {
@@ -10733,8 +10733,8 @@
   },
   "options": [
    "ein feiner Unterschied",
-   "eine Farbe",
-   "ein Lärm"
+   "ein Lärm",
+   "eine Farbe"
   ]
  },
  {
@@ -10774,9 +10774,9 @@
    "en": "in fact"
   },
   "options": [
+   "vielleicht",
    "tatsächlich",
-   "rechtlich",
-   "vielleicht"
+   "rechtlich"
   ]
  },
  {
@@ -10796,9 +10796,9 @@
    "en": "ad hoc"
   },
   "options": [
+   "rückwirkend",
    "für diesen Zweck, spontan",
-   "für immer",
-   "rückwirkend"
+   "für immer"
   ]
  },
  {
@@ -10818,8 +10818,8 @@
    "en": "status quo"
   },
   "options": [
-   "der gegenwärtige Zustand",
    "die Zukunft",
+   "der gegenwärtige Zustand",
    "ein Ranking"
   ]
  },
@@ -10840,9 +10840,9 @@
    "en": "as a formality"
   },
   "options": [
-   "nur der Form halber",
    "mit Überzeugung",
-   "gratis"
+   "gratis",
+   "nur der Form halber"
   ]
  },
  {
@@ -10862,9 +10862,9 @@
    "en": "in itself"
   },
   "options": [
-   "an sich",
+   "deshalb",
    "pro Person",
-   "deshalb"
+   "an sich"
   ]
  },
  {
@@ -10906,9 +10906,9 @@
    "en": "when in doubt, for the accused"
   },
   "options": [
-   "im Zweifel für den Angeklagten",
+   "immer schuldig",
    "im Zweifel dagegen",
-   "immer schuldig"
+   "im Zweifel für den Angeklagten"
   ]
  },
  {
@@ -10950,8 +10950,8 @@
    "en": "quid pro quo"
   },
   "options": [
-   "eine Gegenleistung",
    "eine Frage",
+   "eine Gegenleistung",
    "ein Streit"
   ]
  },
@@ -10972,9 +10972,9 @@
    "en": "reduce to absurdity"
   },
   "options": [
-   "als widersinnig erweisen",
    "bestätigen",
-   "verschieben"
+   "verschieben",
+   "als widersinnig erweisen"
   ]
  },
  {
@@ -11301,8 +11301,8 @@
   },
   "options": [
    "Fall",
-   "Ruhm",
-   "Glück"
+   "Glück",
+   "Ruhm"
   ]
  },
  {
@@ -11323,8 +11323,8 @@
   },
   "options": [
    "tief",
-   "kalt",
-   "klar"
+   "klar",
+   "kalt"
   ]
  },
  {
@@ -11345,8 +11345,8 @@
   },
   "options": [
    "morgen",
-   "gestern",
-   "nie"
+   "nie",
+   "gestern"
   ]
  },
  {
@@ -11388,8 +11388,8 @@
    "en": "Good things take time."
   },
   "options": [
-   "Weile",
    "Eile",
+   "Weile",
    "Geld"
   ]
  },
@@ -11433,8 +11433,8 @@
   },
   "options": [
    "Stein",
-   "Baum",
-   "Berg"
+   "Berg",
+   "Baum"
   ]
  },
  {
@@ -11455,8 +11455,8 @@
   },
   "options": [
    "Abend",
-   "Morgen",
-   "Mittag"
+   "Mittag",
+   "Morgen"
   ]
  },
  {
@@ -11493,9 +11493,9 @@
    "en": "Be careful when crossing the road."
   },
   "options": [
-   "Überqueren",
    "überqueren",
-   "Überquerung"
+   "Überquerung",
+   "Überqueren"
   ]
  },
  {
@@ -11515,8 +11515,8 @@
    "en": "The long wait was worth it."
   },
   "options": [
-   "Warten",
    "warten",
+   "Warten",
    "Wartung"
   ]
  },
@@ -11537,9 +11537,9 @@
    "en": "You need glasses for reading."
   },
   "options": [
-   "Lesen",
    "lesen",
-   "Lesung"
+   "Lesung",
+   "Lesen"
   ]
  },
  {
@@ -11560,8 +11560,8 @@
   },
   "options": [
    "Grübeln",
-   "Schwitzen",
-   "Laufen"
+   "Laufen",
+   "Schwitzen"
   ]
  },
  {
@@ -11581,9 +11581,9 @@
    "en": "The project has stalled."
   },
   "options": [
-   "Stocken",
    "Stehen",
-   "Gehen"
+   "Gehen",
+   "Stocken"
   ]
  },
  {
@@ -11603,9 +11603,9 @@
    "en": "Things got rolling."
   },
   "options": [
+   "Fallen",
    "Rollen",
-   "Fahren",
-   "Fallen"
+   "Fahren"
   ]
  },
  {
@@ -11650,9 +11650,9 @@
    "en": "She made everyone laugh."
   },
   "options": [
+   "Lächeln",
    "Lachen",
-   "lachen",
-   "Lächeln"
+   "lachen"
   ]
  },
  {
@@ -11707,8 +11707,8 @@
   },
   "options": [
    "wider",
-   "gegen",
-   "trotz"
+   "trotz",
+   "gegen"
   ]
  },
  {
@@ -11753,9 +11753,9 @@
    "en": "He did it for the sake of peace."
   },
   "options": [
-   "um",
+   "wegen",
    "für",
-   "wegen"
+   "um"
   ]
  },
  {
@@ -11775,9 +11775,9 @@
    "en": "He was honoured on account of his merits."
   },
   "options": [
-   "Ob",
+   "An",
    "Ab",
-   "An"
+   "Ob"
   ],
   "alternatives": [
    "Wegen"
@@ -11823,8 +11823,8 @@
   },
   "options": [
    "pro",
-   "per",
-   "für"
+   "für",
+   "per"
   ]
  },
  {
@@ -11844,9 +11844,9 @@
    "en": "We'll meet opposite the bridge."
   },
   "options": [
-   "vis-à-vis",
+   "binnen",
    "inmitten",
-   "binnen"
+   "vis-à-vis"
   ]
  },
  {
@@ -11867,8 +11867,8 @@
   },
   "options": [
    "inmitten",
-   "binnen",
-   "mangels"
+   "mangels",
+   "binnen"
   ]
  },
  {
@@ -11925,9 +11925,9 @@
    "en": "He's seemingly ill; in reality he just doesn't feel like it."
   },
   "options": [
-   "scheinbar",
+   "offenbar",
    "anscheinend",
-   "offenbar"
+   "scheinbar"
   ]
  },
  {
@@ -11972,9 +11972,9 @@
    "en": "The discussion was very objective; everyone learned something."
   },
   "options": [
-   "sachlich",
    "sächlich",
-   "sachig"
+   "sachig",
+   "sachlich"
   ]
  },
  {
@@ -11995,8 +11995,8 @@
   },
   "options": [
    "abgelaufen",
-   "verlaufen",
-   "ausgelaufen"
+   "ausgelaufen",
+   "verlaufen"
   ]
  },
  {
@@ -12017,8 +12017,8 @@
   },
   "options": [
    "ausgelaufen",
-   "abgelaufen",
-   "verlaufen"
+   "verlaufen",
+   "abgelaufen"
   ]
  },
  {
@@ -12038,9 +12038,9 @@
    "en": "We got lost in the woods."
   },
   "options": [
-   "verlaufen",
    "abgelaufen",
-   "ausgelaufen"
+   "ausgelaufen",
+   "verlaufen"
   ]
  },
  {
@@ -12061,8 +12061,8 @@
   },
   "options": [
    "religiöser",
-   "religiöse",
-   "religiöses"
+   "religiöses",
+   "religiöse"
   ]
  },
  {
@@ -12126,9 +12126,9 @@
    "en": "He dropped the vase on purpose to annoy me."
   },
   "options": [
-   "absichtlich",
+   "nachsichtig",
    "versehentlich",
-   "nachsichtig"
+   "absichtlich"
   ]
  },
  {
@@ -12191,8 +12191,8 @@
   },
   "options": [
    "erhoben",
-   "gehoben",
-   "behoben"
+   "behoben",
+   "gehoben"
   ]
  },
  {
@@ -12212,9 +12212,9 @@
    "en": "All documents must be enclosed in full."
   },
   "options": [
-   "vollständig",
    "völlig",
-   "vollendet"
+   "vollendet",
+   "vollständig"
   ]
  },
  {
@@ -12234,8 +12234,8 @@
    "en": "Regarding your letter of 3 May, we inform you…"
   },
   "options": [
-   "Bezüglich",
    "Bezogen",
+   "Bezüglich",
    "Beziehend"
   ]
  },
@@ -12257,8 +12257,8 @@
   },
   "options": [
    "rechtskräftig",
-   "rechtlich",
-   "rechtzeitig"
+   "rechtzeitig",
+   "rechtlich"
   ]
  },
  {
@@ -12278,9 +12278,9 @@
    "en": "An objection may be lodged against this decision."
   },
   "options": [
+   "Widerruf",
    "Widerspruch",
-   "Widerstand",
-   "Widerruf"
+   "Widerstand"
   ]
  },
  {
@@ -12339,9 +12339,9 @@
    "en": "The apple doesn't fall far from the tree."
   },
   "options": [
+   "Ast",
    "Stamm",
-   "Baum",
-   "Ast"
+   "Baum"
   ]
  },
  {
@@ -12361,9 +12361,9 @@
    "en": "The early bird catches the worm."
   },
   "options": [
-   "Mund",
    "Hand",
-   "Bauch"
+   "Bauch",
+   "Mund"
   ]
  },
  {
@@ -12383,9 +12383,9 @@
    "en": "What little Hans doesn't learn, Hans will never learn."
   },
   "options": [
-   "nimmermehr",
    "niemals",
-   "nie mal"
+   "nie mal",
+   "nimmermehr"
   ]
  },
  {
@@ -12405,9 +12405,9 @@
    "en": "Lies have short legs."
   },
   "options": [
-   "Beine",
+   "Haare",
    "Arme",
-   "Haare"
+   "Beine"
   ]
  },
  {
@@ -12427,8 +12427,8 @@
    "en": "All beginnings are hard."
   },
   "options": [
-   "schwer",
    "leicht",
+   "schwer",
    "schön"
   ]
  },
@@ -12449,9 +12449,9 @@
    "en": "Practice makes perfect."
   },
   "options": [
-   "Meister",
+   "Sieger",
    "Lehrer",
-   "Sieger"
+   "Meister"
   ]
  },
  {
@@ -12488,8 +12488,8 @@
    "en": "In Austria they say \"Paradeiser\" instead of tomato."
   },
   "options": [
-   "Tomate",
    "Kartoffel",
+   "Tomate",
    "Paprika"
   ]
  },
@@ -12532,8 +12532,8 @@
    "en": "Austrian \"Jänner\" means January."
   },
   "options": [
-   "Januar",
    "Juni",
+   "Januar",
    "Juli"
   ]
  },
@@ -12554,9 +12554,9 @@
    "en": "In southern Germany people often greet with \"Grüß Gott\"."
   },
   "options": [
-   "Gott",
+   "Tag",
    "dich",
-   "Tag"
+   "Gott"
   ]
  },
  {
@@ -12576,9 +12576,9 @@
    "en": "A bread roll is often called \"Semmel\" in Bavaria."
   },
   "options": [
-   "Semmel",
    "Schrippe",
-   "Weck"
+   "Weck",
+   "Semmel"
   ]
  },
  {
@@ -12598,9 +12598,9 @@
    "en": "Once upon a time there was a king."
   },
   "options": [
+   "wäre",
    "war",
-   "ist",
-   "wäre"
+   "ist"
   ]
  },
  {
@@ -12620,9 +12620,9 @@
    "en": "…and they lived happily ever after."
   },
   "options": [
-   "leben",
    "lebten",
-   "lebe"
+   "lebe",
+   "leben"
   ]
  },
  {
@@ -12642,9 +12642,9 @@
    "en": "Hardly had he entered the house when the phone rang."
   },
   "options": [
-   "hatte",
+   "habe",
    "war",
-   "habe"
+   "hatte"
   ]
  },
  {
@@ -12686,9 +12686,9 @@
    "en": "He strode through the hall with measured steps."
   },
   "options": [
-   "gemessenen Schrittes",
+   "mit gemessenem Schritte",
    "gemessene Schritte",
-   "mit gemessenem Schritte"
+   "gemessenen Schrittes"
   ]
  },
  {
@@ -12709,8 +12709,8 @@
   },
   "options": [
    "Schweren",
-   "Schwerer",
-   "Schweres"
+   "Schweres",
+   "Schwerer"
   ]
  },
  {
@@ -12752,8 +12752,8 @@
    "en": "Take 200 g of flour and two eggs."
   },
   "options": [
-   "nehme",
    "nimmt",
+   "nehme",
    "nähme"
   ]
  },
@@ -12775,8 +12775,8 @@
   },
   "options": [
    "hätte",
-   "habe",
-   "hat"
+   "hat",
+   "habe"
   ]
  },
  {
@@ -12796,9 +12796,9 @@
    "en": "She looks as if she hadn't slept."
   },
   "options": [
-   "hätte",
+   "habe gehabt",
    "wäre",
-   "habe gehabt"
+   "hätte"
   ]
  },
  {
@@ -12818,9 +12818,9 @@
    "en": "Be that as it may, we'll carry on."
   },
   "options": [
+   "Wäre",
    "Sei",
-   "Ist",
-   "Wäre"
+   "Ist"
   ]
  },
  {
@@ -12863,9 +12863,9 @@
    "en": "I'm knackered."
   },
   "options": [
-   "platt",
    "flach",
-   "eben"
+   "eben",
+   "platt"
   ]
  },
  {
@@ -12885,9 +12885,9 @@
    "en": "pass away"
   },
   "options": [
-   "entschlafen",
+   "ausschlafen",
    "einschlafen",
-   "ausschlafen"
+   "entschlafen"
   ]
  },
  {
@@ -12908,8 +12908,8 @@
   },
   "options": [
    "geil",
-   "heiß",
-   "scharf an"
+   "scharf an",
+   "heiß"
   ]
  },
  {
@@ -18346,9 +18346,9 @@
    "en": "The sailors went out to the open sea."
   },
   "options": [
-   "See",
    "Seen",
-   "Seeleute"
+   "Seeleute",
+   "See"
   ]
  },
  {
@@ -18369,8 +18369,8 @@
   },
   "options": [
    "Leiter",
-   "Leiterin",
-   "Leitung"
+   "Leitung",
+   "Leiterin"
   ]
  },
  {
@@ -18390,8 +18390,8 @@
    "en": "The head of department is on holiday."
   },
   "options": [
-   "Leiter",
    "Leitung",
+   "Leiter",
    "Leiterin ist"
   ]
  },
@@ -18412,9 +18412,9 @@
    "en": "The book has three volumes."
   },
   "options": [
-   "Bände",
+   "Banden",
    "Bänder",
-   "Banden"
+   "Bände"
   ]
  },
  {
@@ -18434,9 +18434,9 @@
    "en": "She plays in a band."
   },
   "options": [
-   "Band",
    "Bande",
-   "Bänder"
+   "Bänder",
+   "Band"
   ]
  },
  {
@@ -18478,9 +18478,9 @@
    "en": "His salary isn't very high."
   },
   "options": [
-   "Gehalt",
+   "Gewalt",
    "Gestalt",
-   "Gewalt"
+   "Gehalt"
   ]
  },
  {
@@ -18500,9 +18500,9 @@
    "en": "The vitamin C content is high."
   },
   "options": [
-   "Gehalt",
    "Inhalt sein",
-   "Gestalt"
+   "Gestalt",
+   "Gehalt"
   ]
  },
  {
@@ -18523,8 +18523,8 @@
   },
   "options": [
    "Erbe",
-   "Erbin",
-   "Erbschaft"
+   "Erbschaft",
+   "Erbin"
   ]
  },
  {
@@ -18544,9 +18544,9 @@
    "en": "Cultural heritage must be protected."
   },
   "options": [
-   "Erbe",
+   "Erbschaft",
    "Erben",
-   "Erbschaft"
+   "Erbe"
   ]
  },
  {
@@ -18567,8 +18567,8 @@
   },
   "options": [
    "Tor",
-   "Tür",
-   "Tore"
+   "Tore",
+   "Tür"
   ]
  },
  {
@@ -18588,9 +18588,9 @@
    "en": "He's a fool; he believes everything."
   },
   "options": [
-   "Tor",
    "Torero",
-   "Tür"
+   "Tür",
+   "Tor"
   ]
  },
  {
@@ -18610,9 +18610,9 @@
    "en": "There are many pine trees in the forest."
   },
   "options": [
-   "Kiefern",
    "Kiefer",
-   "Kifer"
+   "Kifer",
+   "Kiefern"
   ]
  },
  {
@@ -18654,9 +18654,9 @@
    "en": "The company's headquarters are in Berlin."
   },
   "options": [
-   "Sitz",
+   "Setz",
    "Satz",
-   "Setz"
+   "Sitz"
   ]
  },
  {
@@ -18718,9 +18718,9 @@
    "en": "The driver knocked down the sign."
   },
   "options": [
+   "umgefährt",
    "umgefahren",
-   "umfahren",
-   "umgefährt"
+   "umfahren"
   ]
  },
  {
@@ -18740,9 +18740,9 @@
    "en": "We drove around the traffic jam."
   },
   "options": [
-   "umfahren",
+   "umzufahren",
    "umgefahren",
-   "umzufahren"
+   "umfahren"
   ]
  },
  {
@@ -18762,9 +18762,9 @@
    "en": "I saw through his intentions at once."
   },
   "options": [
+   "schaut durch",
    "durchschaut",
-   "durchgeschaut",
-   "schaut durch"
+   "durchgeschaut"
   ]
  },
  {
@@ -18784,9 +18784,9 @@
    "en": "I had a quick look through the photos."
   },
   "options": [
+   "geschaut durch",
    "durchgeschaut",
-   "durchschaut",
-   "geschaut durch"
+   "durchschaut"
   ]
  },
  {
@@ -18828,9 +18828,9 @@
    "en": "She's good with children."
   },
   "options": [
-   "umgehen",
+   "umgeht",
    "umgangen",
-   "umgeht"
+   "umgehen"
   ]
  },
  {
@@ -18851,8 +18851,8 @@
   },
   "options": [
    "unterhalten",
-   "untergehalten",
-   "unterhielten"
+   "unterhielten",
+   "untergehalten"
   ]
  },
  {
@@ -18872,8 +18872,8 @@
    "en": "The waiter held the plate underneath."
   },
   "options": [
-   "untergehalten",
    "unterhalten",
+   "untergehalten",
    "unterhielt"
   ]
  },
@@ -18894,9 +18894,9 @@
    "en": "He crossed the river by ferry."
   },
   "options": [
-   "übergesetzt",
+   "übersetzte",
    "übersetzt",
-   "übersetzte"
+   "übergesetzt"
   ]
  },
  {
@@ -18916,8 +18916,8 @@
    "en": "The text was translated into English."
   },
   "options": [
-   "übersetzt",
    "übergesetzt",
+   "übersetzt",
    "übersetzen"
   ]
  },
@@ -18979,9 +18979,9 @@
    "en": "I have a cold."
   },
   "options": [
+   "verstopft",
    "erkältet",
-   "konstipiert",
-   "verstopft"
+   "konstipiert"
   ]
  },
  {
@@ -19023,8 +19023,8 @@
    "en": "I borrow books from the library."
   },
   "options": [
-   "Bibliothek",
    "Buchhandlung",
+   "Bibliothek",
    "Librerie"
   ]
  },
@@ -19067,8 +19067,8 @@
    "en": "The food is very tasty."
   },
   "options": [
-   "lecker",
    "delikat nicht",
+   "lecker",
    "gustös"
   ],
   "alternatives": [
@@ -19093,8 +19093,8 @@
   },
   "options": [
    "schwanger",
-   "embarassiert",
-   "verlegen"
+   "verlegen",
+   "embarassiert"
   ]
  },
  {
@@ -19114,9 +19114,9 @@
    "en": "When he tripped, he was very embarrassed."
   },
   "options": [
+   "embarazado",
    "verlegen",
-   "schwanger",
-   "embarazado"
+   "schwanger"
   ],
   "alternatives": [
    "peinlich berührt"
@@ -19183,8 +19183,8 @@
    "en": "He has a good character."
   },
   "options": [
-   "Charakter",
    "Karakter",
+   "Charakter",
    "Karácter"
   ]
  },
@@ -19205,9 +19205,9 @@
    "en": "I'm glad."
   },
   "options": [
+   "contento",
    "froh",
-   "fröhlich nicht",
-   "contento"
+   "fröhlich nicht"
   ]
  },
  {
@@ -19249,9 +19249,9 @@
    "en": "The climate here is very mild."
   },
   "options": [
+   "Klimat",
    "Klima",
-   "Clima",
-   "Klimat"
+   "Clima"
   ]
  },
  {
@@ -19271,9 +19271,9 @@
    "en": "He's an officer in the army."
   },
   "options": [
+   "Offizin",
    "Offizier",
-   "Offiziell",
-   "Offizin"
+   "Offiziell"
   ]
  },
  {
@@ -19293,8 +19293,8 @@
    "en": "The announcement is official."
   },
   "options": [
-   "offiziell",
    "Offizier",
+   "offiziell",
    "offiziös nicht"
   ]
  },
@@ -19315,9 +19315,9 @@
    "en": "It's my birthday tomorrow."
   },
   "options": [
+   "erfülle",
    "habe",
-   "bin",
-   "erfülle"
+   "bin"
   ]
  },
  {
@@ -19398,8 +19398,8 @@
    "en": "He's messed up again."
   },
   "options": [
-   "Klo",
    "Bad",
+   "Klo",
    "Wasser"
   ]
  },
@@ -19420,9 +19420,9 @@
    "en": "She took him down a peg."
   },
   "options": [
-   "Dämpfer",
    "Dampf",
-   "Dämmer"
+   "Dämmer",
+   "Dämpfer"
   ]
  },
  {
@@ -19443,8 +19443,8 @@
   },
   "options": [
    "Schnee",
-   "Regen",
-   "Brot"
+   "Brot",
+   "Regen"
   ]
  },
  {
@@ -19465,8 +19465,8 @@
   },
   "options": [
    "Salat",
-   "Kohl",
-   "Käse"
+   "Käse",
+   "Kohl"
   ]
  },
  {
@@ -19486,9 +19486,9 @@
    "en": "That's a hot potato."
   },
   "options": [
-   "heißes Eisen",
+   "heißer Stahl",
    "kaltes Eisen",
-   "heißer Stahl"
+   "heißes Eisen"
   ]
  },
  {
@@ -19508,9 +19508,9 @@
    "en": "He made a fool of himself."
   },
   "options": [
-   "Affen",
+   "Hund",
    "Esel",
-   "Hund"
+   "Affen"
   ]
  },
  {
@@ -19530,9 +19530,9 @@
    "en": "That's a bit much!"
   },
   "options": [
-   "Hund",
+   "Bär",
    "Fisch",
-   "Bär"
+   "Hund"
   ]
  },
  {
@@ -19552,9 +19552,9 @@
    "en": "She let the cat out of the bag."
   },
   "options": [
+   "Ratte",
    "Katze",
-   "Maus",
-   "Ratte"
+   "Maus"
   ]
  },
  {
@@ -19575,8 +19575,8 @@
   },
   "options": [
    "Stecken",
-   "Stock",
-   "Stab"
+   "Stab",
+   "Stock"
   ]
  },
  {
@@ -19618,9 +19618,9 @@
    "en": "That's the last straw!"
   },
   "options": [
+   "Hahn",
    "Boden",
-   "Deckel",
-   "Hahn"
+   "Deckel"
   ]
  },
  {
@@ -19662,8 +19662,8 @@
    "en": "They ripped him off."
   },
   "options": [
-   "Tisch",
    "Stuhl",
+   "Tisch",
    "Teppich"
   ]
  },
@@ -19685,8 +19685,8 @@
   },
   "options": [
    "Hebel",
-   "Stuhl",
-   "Tisch"
+   "Tisch",
+   "Stuhl"
   ]
  },
  {
@@ -19728,9 +19728,9 @@
    "en": "She's a tough cookie."
   },
   "options": [
-   "Zähnen",
+   "Ohren",
    "Händen",
-   "Ohren"
+   "Zähnen"
   ]
  },
  {
@@ -19750,9 +19750,9 @@
    "en": "He knows all the tricks."
   },
   "options": [
+   "gebadet",
    "gewaschen",
-   "gewässert",
-   "gebadet"
+   "gewässert"
   ]
  },
  {
@@ -19772,9 +19772,9 @@
    "en": "That's not his own idea."
   },
   "options": [
-   "Mist",
+   "Beet",
    "Feld",
-   "Beet"
+   "Mist"
   ]
  },
  {
@@ -19794,8 +19794,8 @@
    "en": "There's no getting around it."
   },
   "options": [
-   "Faden",
    "Käse",
+   "Faden",
    "Schwanz"
   ]
  },
@@ -19816,9 +19816,9 @@
    "en": "After the party he had a hangover."
   },
   "options": [
-   "Kater",
    "Hund",
-   "Bären"
+   "Bären",
+   "Kater"
   ]
  },
  {
@@ -19838,9 +19838,9 @@
    "en": "It's a bottomless pit."
   },
   "options": [
+   "Wein",
    "Boden",
-   "Deckel",
-   "Wein"
+   "Deckel"
   ]
  },
  {
@@ -19882,8 +19882,8 @@
    "en": "He shot himself in the foot."
   },
   "options": [
-   "Fleisch",
    "Finger",
+   "Fleisch",
    "Bein"
   ]
  },
@@ -19905,8 +19905,8 @@
   },
   "options": [
    "Schulter",
-   "Hand",
-   "Schulterblatt"
+   "Schulterblatt",
+   "Hand"
   ]
  },
  {
@@ -19926,8 +19926,8 @@
    "en": "This place is buzzing."
   },
   "options": [
-   "Bär",
    "Hund",
+   "Bär",
    "Hase"
   ]
  },
@@ -19948,8 +19948,8 @@
    "en": "He's had it up to here."
   },
   "options": [
-   "Kanal",
    "Hals",
+   "Kanal",
    "Bauch"
   ]
  },
@@ -19992,8 +19992,8 @@
    "en": "They got into a row."
   },
   "options": [
-   "Wolle",
    "Haare",
+   "Wolle",
    "Federn"
   ],
   "alternatives": [
@@ -20018,8 +20018,8 @@
   },
   "options": [
    "Hase",
-   "Hund",
-   "Fuchs"
+   "Fuchs",
+   "Hund"
   ]
  },
  {
@@ -20039,8 +20039,8 @@
    "en": "We stood waiting for ages."
   },
   "options": [
-   "Beine",
    "Füße",
+   "Beine",
    "Knie"
   ]
  },
@@ -20062,8 +20062,8 @@
   },
   "options": [
    "Ohren",
-   "Augen",
-   "Zähnen"
+   "Zähnen",
+   "Augen"
   ]
  },
  {
@@ -20083,8 +20083,8 @@
    "en": "She didn't want to come out with it."
   },
   "options": [
-   "Sprache",
    "Rede",
+   "Sprache",
    "Zunge"
   ]
  },
@@ -20191,9 +20191,9 @@
    "en": "He who laughs last laughs best."
   },
   "options": [
+   "längsten",
    "besten",
-   "meisten",
-   "längsten"
+   "meisten"
   ]
  },
  {
@@ -20213,8 +20213,8 @@
    "en": "Too many cooks spoil the broth."
   },
   "options": [
-   "Brei",
    "Kuchen",
+   "Brei",
    "Topf"
   ]
  },
@@ -20235,9 +20235,9 @@
    "en": "Speech is silver, silence is golden."
   },
   "options": [
+   "Bronze",
    "Gold",
-   "Platin",
-   "Bronze"
+   "Platin"
   ]
  },
  {
@@ -20257,9 +20257,9 @@
    "en": "Where there's a will, there's a way."
   },
   "options": [
+   "Wald",
    "Weg",
-   "Wunsch",
-   "Wald"
+   "Wunsch"
   ]
  },
  {
@@ -20323,9 +20323,9 @@
    "en": "No pain, no gain."
   },
   "options": [
-   "Preis",
+   "Brot",
    "Reis",
-   "Brot"
+   "Preis"
   ]
  },
  {
@@ -20345,9 +20345,9 @@
    "en": "The early bird catches the worm."
   },
   "options": [
-   "Wurm",
+   "Käfer",
    "Fisch",
-   "Käfer"
+   "Wurm"
   ]
  },
  {
@@ -20367,9 +20367,9 @@
    "en": "Barking dogs seldom bite."
   },
   "options": [
-   "beißen",
    "laufen",
-   "schlafen"
+   "schlafen",
+   "beißen"
   ]
  },
  {
@@ -20389,9 +20389,9 @@
    "en": "People in glass houses shouldn't throw stones."
   },
   "options": [
-   "Steinen",
+   "Tellern",
    "Gläsern",
-   "Tellern"
+   "Steinen"
   ]
  },
  {
@@ -20411,9 +20411,9 @@
    "en": "Nobody is born an expert."
   },
   "options": [
-   "Himmel",
+   "Dach",
    "Baum",
-   "Dach"
+   "Himmel"
   ]
  },
  {
@@ -20433,9 +20433,9 @@
    "en": "Birds of a feather flock together."
   },
   "options": [
-   "gern",
+   "nie",
    "oft",
-   "nie"
+   "gern"
   ]
  },
  {
@@ -20455,8 +20455,8 @@
    "en": "Necessity is the mother of invention."
   },
   "options": [
-   "erfinderisch",
    "erfindlich",
+   "erfinderisch",
    "findig nicht"
   ]
  },
@@ -20477,9 +20477,9 @@
    "en": "When in Rome, do as the Romans do."
   },
   "options": [
-   "Sitten",
+   "Leute",
    "Sachen",
-   "Leute"
+   "Sitten"
   ]
  },
  {
@@ -20499,9 +20499,9 @@
    "en": "The devil takes the hindmost."
   },
   "options": [
-   "Hunde",
+   "Mücken",
    "Katzen",
-   "Mücken"
+   "Hunde"
   ]
  },
  {
@@ -20577,9 +20577,9 @@
    "en": "By virtue of his office he is entitled to do so."
   },
   "options": [
-   "Kraft",
    "Laut",
-   "Dank"
+   "Dank",
+   "Kraft"
   ]
  },
  {
@@ -20600,8 +20600,8 @@
   },
   "options": [
    "Seitens",
-   "Seits",
-   "Beiseite"
+   "Beiseite",
+   "Seits"
   ]
  },
  {
@@ -20621,9 +20621,9 @@
    "en": "An expert report was drawn up to clarify the question."
   },
   "options": [
-   "Zwecks",
    "Zweck",
-   "Zwecke"
+   "Zwecke",
+   "Zwecks"
   ]
  },
  {
@@ -20643,9 +20643,9 @@
    "en": "He was hired by dint of his experience."
   },
   "options": [
+   "Vermocht",
    "Vermöge",
-   "Vermögen",
-   "Vermocht"
+   "Vermögen"
   ]
  },
  {
@@ -20665,8 +20665,8 @@
    "en": "Without prejudice to other provisions, this contract applies."
   },
   "options": [
-   "Unbeschadet",
    "Unbeschädigt",
+   "Unbeschadet",
    "Ungeachtet nicht"
   ]
  },
@@ -20687,9 +20687,9 @@
    "en": "He was acquitted for lack of evidence."
   },
   "options": [
+   "Mängel",
    "Mangels",
-   "Mangel",
-   "Mängel"
+   "Mangel"
   ]
  },
  {
@@ -20709,9 +20709,9 @@
    "en": "Voting is by ballot paper."
   },
   "options": [
-   "mittels",
    "mitten",
-   "mitsamt"
+   "mitsamt",
+   "mittels"
   ]
  },
  {
@@ -20731,9 +20731,9 @@
    "en": "He came together with his family."
   },
   "options": [
-   "mitsamt",
    "mittels",
-   "mitten"
+   "mitten",
+   "mitsamt"
   ]
  },
  {
@@ -20754,8 +20754,8 @@
   },
   "options": [
    "Unweit",
-   "Unweits",
-   "Ungefähr"
+   "Ungefähr",
+   "Unweits"
   ]
  },
  {
@@ -20775,9 +20775,9 @@
    "en": "The office is closed on account of the holidays."
   },
   "options": [
-   "Anlässlich",
+   "Anlässe",
    "Anlass",
-   "Anlässe"
+   "Anlässlich"
   ]
  },
  {
@@ -20797,9 +20797,9 @@
    "en": "The election took place with high turnout."
   },
   "options": [
+   "mit",
    "unter",
-   "bei",
-   "mit"
+   "bei"
   ]
  },
  {
@@ -20819,9 +20819,9 @@
    "en": "In view of what he said, I'm disappointed."
   },
   "options": [
-   "Angesichts",
    "Anstatt",
-   "Ausschließlich"
+   "Ausschließlich",
+   "Angesichts"
   ]
  },
  {
@@ -20841,8 +20841,8 @@
    "en": "The price is plus VAT."
   },
   "options": [
-   "zuzüglich",
    "zuzügig",
+   "zuzüglich",
    "inklusiv nicht"
   ]
  },
@@ -20863,9 +20863,9 @@
    "en": "Everyone came except his sister."
   },
   "options": [
-   "ausgenommen",
    "angenommen",
-   "ausnahmsweise"
+   "ausnahmsweise",
+   "ausgenommen"
   ]
  },
  {
@@ -20930,8 +20930,8 @@
    "en": "He can hardly walk, let alone run a marathon."
   },
   "options": [
-   "geschweige",
    "geschweigen",
+   "geschweige",
    "schweige"
   ]
  },
@@ -20952,9 +20952,9 @@
    "en": "Although he is rich, he is not happy."
   },
   "options": [
-   "Wenngleich",
+   "Gleichwohl",
    "Wenn auch nicht",
-   "Gleichwohl"
+   "Wenngleich"
   ]
  },
  {
@@ -20974,8 +20974,8 @@
    "en": "He was tired; nonetheless, he kept working."
   },
   "options": [
-   "gleichwohl",
    "wenngleich",
+   "gleichwohl",
    "zumal"
   ]
  },
@@ -20996,9 +20996,9 @@
    "en": "That's correct insofar as it concerns the costs."
   },
   "options": [
-   "insofern",
+   "soweit nicht",
    "sofern",
-   "soweit nicht"
+   "insofern"
   ],
   "alternatives": [
    "insoweit"
@@ -21021,8 +21021,8 @@
    "en": "He kept silent although he knew the answer."
   },
   "options": [
-   "obschon",
    "obzwar nicht",
+   "obschon",
    "obwohlen"
   ],
   "alternatives": [
@@ -21046,9 +21046,9 @@
    "en": "It was raining, which is why we stayed at home."
   },
   "options": [
+   "wieso",
    "weshalb",
-   "weswegen nicht",
-   "wieso"
+   "weswegen nicht"
   ],
   "alternatives": [
    "weswegen"
@@ -21071,8 +21071,8 @@
    "en": "We're satisfied with regard to the result."
   },
   "options": [
-   "Hinsichtlich",
    "Hinsicht",
+   "Hinsichtlich",
    "Rücksichtlich"
   ]
  },
@@ -21093,9 +21093,9 @@
    "en": "She is intelligent and likewise hard-working."
   },
   "options": [
-   "desgleichen",
+   "gleichfalls nicht",
    "dergleichen",
-   "gleichfalls nicht"
+   "desgleichen"
   ]
  },
  {
@@ -21115,9 +21115,9 @@
    "en": "He has apologised; thus the matter is settled."
   },
   "options": [
-   "somit",
+   "sonach nicht",
    "sowie",
-   "sonach nicht"
+   "somit"
   ],
   "alternatives": [
    "damit"
@@ -21161,9 +21161,9 @@
    "en": "The reform long planned by the government is meeting with criticism."
   },
   "options": [
-   "von der Regierung lange geplante",
+   "von der Regierung lange planende",
    "lange von der geplanten Regierung",
-   "von der Regierung lange planende"
+   "von der Regierung lange geplante"
   ]
  },
  {
@@ -21183,8 +21183,8 @@
    "en": "The children suffering from hunger were cared for."
   },
   "options": [
-   "unter Hunger leidenden",
    "unter Hunger gelittenen",
+   "unter Hunger leidenden",
    "leidenden unter Hunger"
   ]
  },
@@ -21205,8 +21205,8 @@
    "en": "The report, which has yet to be checked, contains errors."
   },
   "options": [
-   "noch zu prüfende",
    "noch geprüfte",
+   "noch zu prüfende",
    "noch prüfende"
   ]
  },
@@ -21227,9 +21227,9 @@
    "en": "The building that has stood empty for years is being demolished."
   },
   "options": [
+   "leer seit Jahren stehende",
    "seit Jahren leer stehende",
-   "seit Jahren leer gestandene",
-   "leer seit Jahren stehende"
+   "seit Jahren leer gestandene"
   ]
  },
  {
@@ -21249,9 +21249,9 @@
    "en": "The goods damaged in transit were sent back."
   },
   "options": [
+   "beschädigte beim Transport",
    "beim Transport beschädigte",
-   "beim Transport beschädigende",
-   "beschädigte beim Transport"
+   "beim Transport beschädigende"
   ]
  },
  {
@@ -21403,8 +21403,8 @@
    "en": "She always sticks to her line; she's very consistent."
   },
   "options": [
-   "konsequent",
    "konsistent",
+   "konsequent",
    "konkret"
   ]
  },
@@ -21425,9 +21425,9 @@
    "en": "The problem is very complex."
   },
   "options": [
-   "komplex",
    "kompakt",
-   "komplett"
+   "komplett",
+   "komplex"
   ]
  },
  {
@@ -21447,9 +21447,9 @@
    "en": "The measure had a counterproductive effect."
   },
   "options": [
+   "kontroversen",
    "kontraproduktiven",
-   "konstruktiven",
-   "kontroversen"
+   "konstruktiven"
   ]
  },
  {
@@ -21469,8 +21469,8 @@
    "en": "The topic is debated very controversially."
   },
   "options": [
-   "kontrovers",
    "konvers",
+   "kontrovers",
    "konform"
   ]
  },
@@ -21491,8 +21491,8 @@
    "en": "The situation is precarious."
   },
   "options": [
-   "prekär",
    "präzise",
+   "prekär",
    "prägnant"
   ]
  },
@@ -21535,9 +21535,9 @@
    "en": "That's a hypothetical question."
   },
   "options": [
-   "hypothetische",
    "hypothekarische",
-   "hysterische"
+   "hysterische",
+   "hypothetische"
   ]
  },
  {
@@ -21579,8 +21579,8 @@
    "en": "She's very eloquent and speaks well."
   },
   "options": [
-   "eloquent",
    "elegant",
+   "eloquent",
    "evident"
   ],
   "alternatives": [
@@ -21605,8 +21605,8 @@
   },
   "options": [
    "synonym",
-   "anonym",
-   "homonym"
+   "homonym",
+   "anonym"
   ]
  },
  {
@@ -21626,9 +21626,9 @@
    "en": "He lives in a multicultural household."
   },
   "options": [
-   "multikulturellen",
+   "multimedialen",
    "multinationalen",
-   "multimedialen"
+   "multikulturellen"
   ]
  },
  {
@@ -21673,8 +21673,8 @@
    "en": "His origins are obscure."
   },
   "options": [
-   "obskur",
    "obsolet",
+   "obskur",
    "objektiv"
   ],
   "alternatives": [
@@ -21698,9 +21698,9 @@
    "en": "That's a subjective opinion."
   },
   "options": [
+   "sublime",
    "subjektive",
-   "subtile",
-   "sublime"
+   "subtile"
   ]
  },
  {
@@ -21720,9 +21720,9 @@
    "en": "The difference is very subtle."
   },
   "options": [
+   "stabil",
    "subtil",
-   "subjektiv",
-   "stabil"
+   "subjektiv"
   ]
  },
  {
@@ -21742,9 +21742,9 @@
    "en": "We have to proceed systematically."
   },
   "options": [
-   "systematisch",
+   "symptomatisch",
    "sympathisch",
-   "symptomatisch"
+   "systematisch"
   ]
  },
  {
@@ -21786,8 +21786,8 @@
    "en": "The company wants to optimise its processes."
   },
   "options": [
-   "optimieren",
    "optimistisch",
+   "optimieren",
    "opportun"
   ]
  },
@@ -21870,9 +21870,9 @@
    "en": "The contract is void because it is contrary to public policy."
   },
   "options": [
-   "gegen die",
+   "auf die",
    "an die",
-   "auf die"
+   "gegen die"
   ]
  },
  {
@@ -21892,9 +21892,9 @@
    "en": "The defendant was sentenced in absentia."
   },
   "options": [
-   "in Abwesenheit",
+   "mit Abwesenheit",
    "abwesend in",
-   "mit Abwesenheit"
+   "in Abwesenheit"
   ]
  },
  {
@@ -21914,8 +21914,8 @@
    "en": "The action was dismissed as unfounded."
   },
   "options": [
-   "unbegründet",
    "ungegründet",
+   "unbegründet",
    "unbegrenzt"
   ]
  },
@@ -21937,8 +21937,8 @@
   },
   "options": [
    "rechtskräftig",
-   "rechtzeitig",
-   "rechtmäßig"
+   "rechtmäßig",
+   "rechtzeitig"
   ]
  },
  {
@@ -21958,9 +21958,9 @@
    "en": "The dismissal was unlawful."
   },
   "options": [
+   "rechtskräftig",
    "rechtswidrig",
-   "rechtsfähig",
-   "rechtskräftig"
+   "rechtsfähig"
   ]
  },
  {
@@ -21980,9 +21980,9 @@
    "en": "He was charged with perjury."
   },
   "options": [
-   "Meineids",
+   "Mein Eid",
    "Meineid",
-   "Mein Eid"
+   "Meineids"
   ]
  },
  {
@@ -22002,8 +22002,8 @@
    "en": "The heirs renounced the inheritance."
   },
   "options": [
-   "ausgeschlagen",
    "geschlagen aus",
+   "ausgeschlagen",
    "abgeschlagen"
   ]
  },
@@ -22025,8 +22025,8 @@
   },
   "options": [
    "Unterzeichnung",
-   "Unterschrift geben",
-   "Unterzeichnen"
+   "Unterzeichnen",
+   "Unterschrift geben"
   ]
  },
  {
@@ -22046,8 +22046,8 @@
    "en": "The deadline has passed."
   },
   "options": [
-   "verstrichen",
    "gestrichen",
+   "verstrichen",
    "bestrichen"
   ]
  },
@@ -22068,9 +22068,9 @@
    "en": "An action may be brought against the decision within one month."
   },
   "options": [
-   "Klage",
+   "Klagen",
    "Kläger",
-   "Klagen"
+   "Klage"
   ]
  },
  {
@@ -22133,9 +22133,9 @@
    "en": "This statement is a contradiction in terms."
   },
   "options": [
-   "Widerspruch",
    "Widerstand",
-   "Wiederspruch"
+   "Wiederspruch",
+   "Widerspruch"
   ]
  },
  {
@@ -22177,9 +22177,9 @@
    "en": "He lives by the principle: live and let live."
   },
   "options": [
-   "Grundsatz",
    "Grundriss",
-   "Grundstück"
+   "Grundstück",
+   "Grundsatz"
   ]
  },
  {
@@ -22199,9 +22199,9 @@
    "en": "Human dignity is inviolable."
   },
   "options": [
-   "Würde",
    "Würze",
-   "Wurde"
+   "Wurde",
+   "Würde"
   ]
  },
  {
@@ -22221,9 +22221,9 @@
    "en": "That's an existential question."
   },
   "options": [
-   "existenzielle",
    "existierende",
-   "existente"
+   "existente",
+   "existenzielle"
   ]
  },
  {
@@ -22243,8 +22243,8 @@
    "en": "He questions all certainties."
   },
   "options": [
-   "Gewissheiten",
    "Gewissen",
+   "Gewissheiten",
    "Gewissenheit"
   ]
  },
@@ -22265,9 +22265,9 @@
    "en": "She has a guilty conscience."
   },
   "options": [
-   "Gewissen",
    "Gewissheit",
-   "Wissen"
+   "Wissen",
+   "Gewissen"
   ]
  },
  {
@@ -22287,9 +22287,9 @@
    "en": "The exception proves the rule."
   },
   "options": [
-   "Regel",
+   "Rolle",
    "Reihe",
-   "Rolle"
+   "Regel"
   ]
  },
  {
@@ -22309,9 +22309,9 @@
    "en": "The end does not justify the means."
   },
   "options": [
-   "Mittel",
    "Mitte",
-   "Mitteilung"
+   "Mitteilung",
+   "Mittel"
   ]
  },
  {
@@ -22395,9 +22395,9 @@
    "en": "reside"
   },
   "options": [
-   "residieren",
    "resignieren",
-   "reservieren"
+   "reservieren",
+   "residieren"
   ]
  },
  {
@@ -22418,8 +22418,8 @@
   },
   "options": [
    "Geld",
-   "Glück",
-   "Gold"
+   "Gold",
+   "Glück"
   ]
  },
  {
@@ -22439,8 +22439,8 @@
    "en": "swiftly"
   },
   "options": [
-   "zügig",
    "zögerlich",
+   "zügig",
    "zugig"
   ]
  },
@@ -22461,9 +22461,9 @@
    "en": "That's too steep for me."
   },
   "options": [
-   "happig",
+   "haptisch",
    "hippig",
-   "haptisch"
+   "happig"
   ],
   "alternatives": [
    "heftig"
@@ -22486,9 +22486,9 @@
    "en": "receive"
   },
   "options": [
+   "halten",
    "erhalten",
-   "erhalten sich",
-   "halten"
+   "erhalten sich"
   ]
  },
  {
@@ -22509,8 +22509,8 @@
   },
   "options": [
    "ätzend",
-   "ätzig",
-   "atzend"
+   "atzend",
+   "ätzig"
   ]
  },
  {
@@ -22530,9 +22530,9 @@
    "en": "Madam"
   },
   "options": [
-   "Gnädige Frau",
    "Liebe Frau",
-   "Weib"
+   "Weib",
+   "Gnädige Frau"
   ]
  },
  {
@@ -22552,9 +22552,9 @@
    "en": "the cops"
   },
   "options": [
-   "Bullen",
    "Ochsen",
-   "Kühe"
+   "Kühe",
+   "Bullen"
   ]
  },
  {
@@ -22574,8 +22574,8 @@
    "en": "express"
   },
   "options": [
-   "äußern",
    "äußerln",
+   "äußern",
    "außern"
   ]
  },
@@ -22596,8 +22596,8 @@
    "en": "Get lost!"
   },
   "options": [
-   "ab",
    "an",
+   "ab",
    "auf"
   ]
  },
@@ -22619,8 +22619,8 @@
   },
   "options": [
    "möglicherweise",
-   "mögen",
-   "mögenweise"
+   "mögenweise",
+   "mögen"
   ],
   "alternatives": [
    "eventuell"
@@ -22644,8 +22644,8 @@
   },
   "options": [
    "fix und fertig",
-   "fix und alle",
-   "fertig und fix"
+   "fertig und fix",
+   "fix und alle"
   ],
   "alternatives": [
    "fix und alle"
@@ -22690,8 +22690,8 @@
   },
   "options": [
    "toll",
-   "schön dumm",
-   "traurig"
+   "traurig",
+   "schön dumm"
   ],
   "alternatives": [
    "super",
@@ -22716,8 +22716,8 @@
   },
   "options": [
    "Held",
-   "Feigling",
-   "Dieb"
+   "Dieb",
+   "Feigling"
   ]
  },
  {
@@ -22737,9 +22737,9 @@
    "en": "\"Well, that went brilliantly.\""
   },
   "options": [
+   "nie",
    "prima",
-   "schlecht",
-   "nie"
+   "schlecht"
   ],
   "alternatives": [
    "super",
@@ -22763,9 +22763,9 @@
    "en": "\"How nice of you!\""
   },
   "options": [
-   "nett",
    "gemein",
-   "frech"
+   "frech",
+   "nett"
   ]
  },
  {
@@ -22824,9 +22824,9 @@
    "en": "He acts inconsiderately."
   },
   "options": [
-   "rücksichtslos",
+   "ohne Rücksicht nehmend",
    "rücksichtsvoll",
-   "ohne Rücksicht nehmend"
+   "rücksichtslos"
   ]
  },
  {
@@ -22893,9 +22893,9 @@
    "en": "Data security is important."
   },
   "options": [
-   "Sicherheit",
    "Sicherung",
-   "Sicherkeit"
+   "Sicherkeit",
+   "Sicherheit"
   ],
   "alternatives": [
    "Sicherung"
@@ -22918,9 +22918,9 @@
    "en": "He's a writer."
   },
   "options": [
-   "Schriftsteller",
    "Schreiberer",
-   "Schriftsetzer"
+   "Schriftsetzer",
+   "Schriftsteller"
   ],
   "alternatives": [
    "Autor"
@@ -22943,9 +22943,9 @@
    "en": "She works as an interpreter."
   },
   "options": [
+   "Dolmetschin",
    "Dolmetscherin",
-   "Übersetzerin",
-   "Dolmetschin"
+   "Übersetzerin"
   ]
  },
  {
@@ -22965,9 +22965,9 @@
    "en": "That was a forgivable mistake."
   },
   "options": [
-   "verzeihlicher",
+   "verziehener",
    "verzeihbarer",
-   "verziehener"
+   "verzeihlicher"
   ]
  },
  {
@@ -22987,8 +22987,8 @@
    "en": "He's unemployed."
   },
   "options": [
-   "erwerbslos",
    "arbeitsfrei",
+   "erwerbslos",
    "werblos"
   ],
   "alternatives": [
@@ -23012,9 +23012,9 @@
    "en": "The forest's biodiversity is threatened."
   },
   "options": [
-   "Artenvielfalt",
    "Artenreichtum nicht",
-   "Vielartigkeit"
+   "Vielartigkeit",
+   "Artenvielfalt"
   ],
   "alternatives": [
    "Biodiversität"
@@ -23059,9 +23059,9 @@
    "en": "The device is energy-saving."
   },
   "options": [
+   "sparenergie",
    "energiesparend",
-   "energiesparsam nicht",
-   "sparenergie"
+   "energiesparsam nicht"
   ]
  },
  {
@@ -23081,8 +23081,8 @@
    "en": "He's very forgetful."
   },
   "options": [
-   "vergesslich",
    "vergessbar",
+   "vergesslich",
    "vergessen"
   ]
  },
@@ -23103,9 +23103,9 @@
    "en": "The team is invincible."
   },
   "options": [
-   "unbesiegbar",
    "unbesiegt",
-   "besieglos"
+   "besieglos",
+   "unbesiegbar"
   ]
  },
  {
@@ -23125,8 +23125,8 @@
    "en": "The team has been unbeaten for ten games."
   },
   "options": [
-   "unbesiegt",
    "unbesiegbar",
+   "unbesiegt",
    "besiegt"
   ]
  },
@@ -23167,9 +23167,9 @@
    "en": "Supposing he were right: what then?"
   },
   "options": [
-   "hätte",
    "habe",
-   "hat"
+   "hat",
+   "hätte"
   ],
   "alternatives": [
    "habe"
@@ -23192,9 +23192,9 @@
    "en": "May he rest in peace."
   },
   "options": [
-   "ruhen",
    "ruht",
-   "ruhte"
+   "ruhte",
+   "ruhen"
   ]
  },
  {
@@ -23214,9 +23214,9 @@
    "en": "It should be pointed out that…"
   },
   "options": [
-   "hingewiesen",
+   "hingewiesen sei",
    "hinweisen",
-   "hingewiesen sei"
+   "hingewiesen"
   ]
  },
  {
@@ -23236,9 +23236,9 @@
    "en": "Bear in mind that…"
   },
   "options": [
-   "bedenke",
    "bedenkt",
-   "bedächte nicht"
+   "bedächte nicht",
+   "bedenke"
   ]
  },
  {
@@ -23258,9 +23258,9 @@
    "en": "He spoke as if he knew everything."
   },
   "options": [
+   "wisse",
    "wüsste",
-   "weiß",
-   "wisse"
+   "weiß"
   ]
  },
  {
@@ -23280,9 +23280,9 @@
    "en": "If only I had stayed at home!"
   },
   "options": [
-   "geblieben",
+   "blieb",
    "bleiben",
-   "blieb"
+   "geblieben"
   ]
  },
  {
@@ -23302,9 +23302,9 @@
    "en": "Be that as it may, we'll start."
   },
   "options": [
+   "wäre",
    "sei",
-   "ist",
-   "wäre"
+   "ist"
   ]
  },
  {
@@ -23341,9 +23341,9 @@
    "en": "The plan failed utterly."
   },
   "options": [
-   "restlos",
    "rastlos",
-   "ruhelos"
+   "ruhelos",
+   "restlos"
   ],
   "alternatives": [
    "völlig"
@@ -23366,8 +23366,8 @@
    "en": "She works tirelessly."
   },
   "options": [
-   "rastlos",
    "restlos",
+   "rastlos",
    "rasant"
   ],
   "alternatives": [
@@ -23460,9 +23460,9 @@
    "en": "The motion was adopted unanimously."
   },
   "options": [
-   "einstimmig",
+   "einseitig",
    "eintönig",
-   "einseitig"
+   "einstimmig"
   ]
  },
  {
@@ -23483,8 +23483,8 @@
   },
   "options": [
    "eindeutig",
-   "eindringlich",
-   "einträglich"
+   "einträglich",
+   "eindringlich"
   ]
  },
  {
@@ -23505,8 +23505,8 @@
   },
   "options": [
    "eindringlich",
-   "eindeutig",
-   "einträglich"
+   "einträglich",
+   "eindeutig"
   ]
  },
  {
@@ -23526,9 +23526,9 @@
    "en": "The business is very lucrative."
   },
   "options": [
+   "erträglich",
    "einträglich",
-   "verträglich",
-   "erträglich"
+   "verträglich"
   ],
   "alternatives": [
    "lukrativ"
@@ -23551,8 +23551,8 @@
    "en": "The heat is barely bearable."
   },
   "options": [
-   "erträglich",
    "einträglich",
+   "erträglich",
    "verträglich"
   ]
  },
@@ -23573,8 +23573,8 @@
    "en": "The medication is well tolerated."
   },
   "options": [
-   "verträglich",
    "erträglich",
+   "verträglich",
    "vertraglich"
   ]
  },
@@ -23617,9 +23617,9 @@
    "en": "The information is confidential."
   },
   "options": [
-   "vertraulich",
    "vertraglich",
-   "vertraut"
+   "vertraut",
+   "vertraulich"
   ]
  },
  {
@@ -23664,9 +23664,9 @@
    "en": "He's a captivating speaker."
   },
   "options": [
-   "fesselnder",
    "gefesselter",
-   "fesselnd"
+   "fesselnd",
+   "fesselnder"
   ]
  },
  {
@@ -23708,9 +23708,9 @@
    "en": "He's far-sighted."
   },
   "options": [
+   "kurzsichtig",
    "weitsichtig",
-   "weitschweifig",
-   "kurzsichtig"
+   "weitschweifig"
   ],
   "alternatives": [
    "vorausschauend"
@@ -23733,9 +23733,9 @@
    "en": "The grounds are very extensive."
   },
   "options": [
+   "weitsichtig",
    "weitläufig",
-   "weitschweifig",
-   "weitsichtig"
+   "weitschweifig"
   ]
  },
  {
@@ -23775,9 +23775,9 @@
    "en": "The plan was carried out."
   },
   "options": [
-   "Durchführung",
    "Durchsicht",
-   "Durchreise"
+   "Durchreise",
+   "Durchführung"
   ]
  },
  {
@@ -23819,8 +23819,8 @@
    "en": "His words gave rise to speculation."
   },
   "options": [
-   "Anlass",
    "Anstoß",
+   "Anlass",
    "Ablass"
   ]
  },
@@ -23841,9 +23841,9 @@
    "en": "The behaviour caused offence."
   },
   "options": [
+   "Ansturm",
    "Anstoß",
-   "Anlass",
-   "Ansturm"
+   "Anlass"
   ]
  },
  {
@@ -23863,8 +23863,8 @@
    "en": "The case will be inspected."
   },
   "options": [
-   "Augenschein",
    "Augenblick",
+   "Augenschein",
    "Augenmaß"
   ]
  },
@@ -23885,9 +23885,9 @@
    "en": "He had great influence on the decision."
   },
   "options": [
+   "Einlass",
    "Einfluss",
-   "Einfall",
-   "Einlass"
+   "Einfall"
   ]
  },
  {
@@ -23907,9 +23907,9 @@
    "en": "We refrained from taking up the offer."
   },
   "options": [
+   "Umstand",
    "Abstand",
-   "Anstand",
-   "Umstand"
+   "Anstand"
   ]
  },
  {
@@ -23929,8 +23929,8 @@
    "en": "He denied the act."
   },
   "options": [
-   "Abrede",
    "Anrede",
+   "Abrede",
    "Ausrede"
   ]
  },
@@ -23951,9 +23951,9 @@
    "en": "The government made provisions."
   },
   "options": [
-   "Vorkehrungen",
    "Vorkehrung machen",
-   "Vorgänge"
+   "Vorgänge",
+   "Vorkehrungen"
   ]
  },
  {
@@ -23973,9 +23973,9 @@
    "en": "The project got going."
   },
   "options": [
-   "Rollen",
    "Laufen",
-   "Gehen"
+   "Gehen",
+   "Rollen"
   ]
  },
  {
@@ -23995,8 +23995,8 @@
    "en": "He rendered great services to the city."
   },
   "options": [
-   "Verdienste",
    "Verdienst",
+   "Verdienste",
    "Dienste"
   ]
  },
@@ -24080,9 +24080,9 @@
    "en": "The scandal made big waves."
   },
   "options": [
-   "Wellen",
+   "Wolken",
    "Wogen",
-   "Wolken"
+   "Wellen"
   ]
  },
  {
@@ -24102,9 +24102,9 @@
    "en": "The government is under fire."
   },
   "options": [
-   "Beschuss",
+   "Verschluss",
    "Beschluss",
-   "Verschluss"
+   "Beschuss"
   ]
  },
  {
@@ -24124,9 +24124,9 @@
    "en": "The party suffered a landslide defeat."
   },
   "options": [
-   "Erdrutsch",
+   "Erdreich",
    "Erdbeben",
-   "Erdreich"
+   "Erdrutsch"
   ]
  },
  {
@@ -24146,9 +24146,9 @@
    "en": "The negotiations reached a dead end."
   },
   "options": [
-   "Sackgasse",
+   "Gasse",
    "Seitengasse",
-   "Gasse"
+   "Sackgasse"
   ]
  },
  {
@@ -24168,9 +24168,9 @@
    "en": "The company got into difficulties."
   },
   "options": [
+   "Schlummern",
    "Schlingern",
-   "Schlendern",
-   "Schlummern"
+   "Schlendern"
   ],
   "alternatives": [
    "Trudeln"
@@ -24193,8 +24193,8 @@
    "en": "The minister was forced onto the defensive."
   },
   "options": [
-   "in die Defensive",
    "in die Offensive",
+   "in die Defensive",
    "ins Defensive"
   ]
  },
@@ -24215,9 +24215,9 @@
    "en": "The economy is slowly recovering."
   },
   "options": [
-   "erholt",
+   "erhält",
    "holt",
-   "erhält"
+   "erholt"
   ]
  },
  {
@@ -24237,9 +24237,9 @@
    "en": "The police received a tip-off from the public."
   },
   "options": [
+   "Bevölkern",
    "Bevölkerung",
-   "Bevölkerungen",
-   "Bevölkern"
+   "Bevölkerungen"
   ]
  },
  {
@@ -24260,8 +24260,8 @@
   },
   "options": [
    "Aufklärung",
-   "Aufklarung",
-   "Erklärung"
+   "Erklärung",
+   "Aufklarung"
   ]
  },
  {
@@ -24328,9 +24328,9 @@
    "en": "He was aware of his mistake."
   },
   "options": [
+   "seinen",
    "seines",
-   "seinem",
-   "seinen"
+   "seinem"
   ]
  },
  {
@@ -24351,8 +24351,8 @@
   },
   "options": [
    "des",
-   "dem",
-   "den"
+   "den",
+   "dem"
   ]
  },
  {
@@ -24394,8 +24394,8 @@
    "en": "We commemorate the victims."
   },
   "options": [
-   "der",
    "den",
+   "der",
    "die"
   ]
  },
@@ -24416,9 +24416,9 @@
    "en": "She enjoys the best of health."
   },
   "options": [
-   "Gesundheit",
+   "Gesundheitlich",
    "Gesundheiten",
-   "Gesundheitlich"
+   "Gesundheit"
   ]
  },
  {
@@ -24439,8 +24439,8 @@
   },
   "options": [
    "der",
-   "die",
-   "dem"
+   "dem",
+   "die"
   ]
  },
  {
@@ -24460,9 +24460,9 @@
    "en": "One day a stranger came to the village."
   },
   "options": [
-   "Eines",
    "Einen",
-   "Einem"
+   "Einem",
+   "Eines"
   ]
  },
  {
@@ -24482,8 +24482,8 @@
    "en": "He went on his way."
   },
   "options": [
-   "seines",
    "seinen",
+   "seines",
    "seinem"
   ]
  },
@@ -24505,8 +24505,8 @@
   },
   "options": [
    "anderer",
-   "andere",
-   "anderen"
+   "anderen",
+   "andere"
   ]
  },
  {
@@ -24527,8 +24527,8 @@
   },
   "options": [
    "keiner",
-   "keine",
-   "keinen"
+   "keinen",
+   "keine"
   ]
  },
  {
@@ -24548,9 +24548,9 @@
    "en": "It's not without a certain comedy."
   },
   "options": [
-   "einer gewissen",
+   "eine gewisse",
    "einer gewisse",
-   "eine gewisse"
+   "einer gewissen"
   ]
  },
  {
@@ -24587,9 +24587,9 @@
    "en": "That's the limit!"
   },
   "options": [
-   "doch",
    "denn",
-   "etwa"
+   "etwa",
+   "doch"
   ],
   "alternatives": [
    "ja"
@@ -24613,8 +24613,8 @@
   },
   "options": [
    "doch",
-   "denn",
-   "etwa"
+   "etwa",
+   "denn"
   ],
   "alternatives": [
    "mal"
@@ -24638,8 +24638,8 @@
   },
   "options": [
    "denn",
-   "doch",
-   "ja"
+   "ja",
+   "doch"
   ],
   "alternatives": [
    "eigentlich"
@@ -24662,8 +24662,8 @@
    "en": "You're right, of course."
   },
   "options": [
-   "ja",
    "denn",
+   "ja",
    "etwa"
   ],
   "alternatives": [
@@ -24687,9 +24687,9 @@
    "en": "Anyone can do that."
   },
   "options": [
-   "ja",
    "denn",
-   "etwa"
+   "etwa",
+   "ja"
   ],
   "alternatives": [
    "doch"
@@ -24712,8 +24712,8 @@
    "en": "Well, just try it then!"
   },
   "options": [
-   "halt",
    "etwa",
+   "halt",
    "denn"
   ],
   "alternatives": [
@@ -24738,8 +24738,8 @@
    "en": "He's just a child."
   },
   "options": [
-   "nun mal",
    "etwa",
+   "nun mal",
    "denn"
   ],
   "alternatives": [
@@ -24764,9 +24764,9 @@
    "en": "Have you heard already?"
   },
   "options": [
-   "schon",
+   "etwa",
    "denn",
-   "etwa"
+   "schon"
   ]
  },
  {
@@ -24786,8 +24786,8 @@
    "en": "It'll work out."
   },
   "options": [
-   "schon",
    "etwa",
+   "schon",
    "denn"
   ]
  },
@@ -24808,9 +24808,9 @@
    "en": "Stop it, will you!"
   },
   "options": [
+   "etwa",
    "endlich",
-   "eben",
-   "etwa"
+   "eben"
   ],
   "alternatives": [
    "doch"
@@ -24853,9 +24853,9 @@
    "en": "The sun sank behind the mountains."
   },
   "options": [
+   "versinkte",
    "versank",
-   "versunk",
-   "versinkte"
+   "versunk"
   ]
  },
  {
@@ -24876,8 +24876,8 @@
   },
   "options": [
    "flüchtiges",
-   "flüchtendes",
-   "geflüchtetes"
+   "geflüchtetes",
+   "flüchtendes"
   ]
  },
  {
@@ -24897,9 +24897,9 @@
    "en": "He stood at the window, lost in thought."
   },
   "options": [
+   "stehe",
    "stand",
-   "stund",
-   "stehe"
+   "stund"
   ]
  },
  {
@@ -24919,9 +24919,9 @@
    "en": "Her heart pounded with excitement."
   },
   "options": [
-   "pochte",
+   "pochtete",
    "puckte",
-   "pochtete"
+   "pochte"
   ]
  },
  {
@@ -24942,8 +24942,8 @@
   },
   "options": [
    "rauschte",
-   "raschte",
-   "rauschelte"
+   "rauschelte",
+   "raschte"
   ]
  },
  {
@@ -24963,8 +24963,8 @@
    "en": "An eerie silence lay over the valley."
   },
   "options": [
-   "gespenstische",
    "gespenstige",
+   "gespenstische",
    "gespenstert"
   ]
  },
@@ -24985,8 +24985,8 @@
    "en": "She cast him a meaningful look."
   },
   "options": [
-   "warf",
    "wirft",
+   "warf",
    "werfte"
   ]
  },
@@ -25007,9 +25007,9 @@
    "en": "Night fell."
   },
   "options": [
+   "brachte",
    "brach",
-   "brech",
-   "brachte"
+   "brech"
   ]
  },
  {
@@ -25029,8 +25029,8 @@
    "en": "No sooner had she said it than she regretted it."
   },
   "options": [
-   "bereute",
    "reute",
+   "bereute",
    "bereuen"
   ]
  },
@@ -25052,8 +25052,8 @@
   },
   "options": [
    "Wie sehr",
-   "Wie viel",
-   "So wie"
+   "So wie",
+   "Wie viel"
   ]
  },
  {
@@ -25139,9 +25139,9 @@
    "en": "He was pleased about the present."
   },
   "options": [
-   "über",
+   "von",
    "an",
-   "von"
+   "über"
   ]
  },
  {
@@ -25162,8 +25162,8 @@
   },
   "options": [
    "ist",
-   "sei",
-   "wäre"
+   "wäre",
+   "sei"
   ]
  },
  {
@@ -25184,8 +25184,8 @@
   },
   "options": [
    "habe",
-   "hatte nicht",
-   "bin"
+   "bin",
+   "hatte nicht"
   ]
  },
  {
@@ -25205,8 +25205,8 @@
    "en": "The child didn't like the book."
   },
   "options": [
-   "gefiel",
    "gefällt es",
+   "gefiel",
    "gefallen"
   ]
  },

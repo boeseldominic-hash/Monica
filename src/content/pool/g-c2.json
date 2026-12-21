@@ -17,8 +17,8 @@
   },
   "options": [
    "stichhaltig",
-   "stichig",
-   "stichfest"
+   "stichfest",
+   "stichig"
   ]
  },
  {
@@ -38,9 +38,9 @@
    "en": "The report glosses over the situation."
   },
   "options": [
-   "beschönigt",
+   "beschwichtigt sich",
    "beschimpft",
-   "beschwichtigt sich"
+   "beschönigt"
   ]
  },
  {
@@ -60,9 +60,9 @@
    "en": "The pandemic marked a turning point in the working world."
   },
   "options": [
+   "Zusage",
    "Zäsur",
-   "Zensur",
-   "Zusage"
+   "Zensur"
   ]
  },
  {
@@ -83,8 +83,8 @@
   },
   "options": [
    "Kauf",
-   "Kaufe",
-   "Käufe"
+   "Käufe",
+   "Kaufe"
   ]
  },
  {
@@ -105,8 +105,8 @@
   },
   "options": [
    "Trugschluss",
-   "Rückschluss",
-   "Beschluss"
+   "Beschluss",
+   "Rückschluss"
   ]
  },
  {
@@ -126,9 +126,9 @@
    "en": "The results are clearly reflected in sales figures."
   },
   "options": [
+   "legen",
    "schlagen",
-   "schlugen sich",
-   "legen"
+   "schlugen sich"
   ]
  },
  {
@@ -149,8 +149,8 @@
   },
   "options": [
    "untermauert",
-   "untermalt",
-   "unterhält"
+   "unterhält",
+   "untermalt"
   ]
  },
  {
@@ -170,9 +170,9 @@
    "en": "The price was decisive for the decision."
   },
   "options": [
-   "ausschlaggebend",
+   "ausgefallen",
    "ausgeglichen",
-   "ausgefallen"
+   "ausschlaggebend"
   ]
  },
  {
@@ -192,9 +192,9 @@
    "en": "The situation came to a head in recent days."
   },
   "options": [
-   "zugespitzt",
    "zugeschnitten",
-   "zugesprochen"
+   "zugesprochen",
+   "zugespitzt"
   ]
  },
  {
@@ -214,9 +214,9 @@
    "en": "This is by no means the end of the debate."
   },
   "options": [
+   "mitunter",
    "mitnichten",
-   "mittlerweile",
-   "mitunter"
+   "mittlerweile"
   ]
  },
  {
@@ -255,8 +255,8 @@
   },
   "options": [
    "entbehrt",
-   "entbehrt sich",
-   "fehlt"
+   "fehlt",
+   "entbehrt sich"
   ]
  },
  {
@@ -276,8 +276,8 @@
    "en": "He could not escape this criticism."
   },
   "options": [
-   "entziehen",
    "ziehen",
+   "entziehen",
    "beziehen"
   ]
  },
@@ -298,8 +298,8 @@
    "en": "Notwithstanding all efforts, the result fell short of expectations."
   },
   "options": [
-   "Ungeachtet",
    "Unachtsam",
+   "Ungeachtet",
    "Ungeacht"
   ]
  },
@@ -320,9 +320,9 @@
    "en": "The project failed miserably."
   },
   "options": [
-   "kläglich",
+   "beklagt",
    "klagend",
-   "beklagt"
+   "kläglich"
   ]
  },
  {
@@ -386,8 +386,8 @@
    "en": "That's another matter."
   },
   "options": [
-   "Blatt",
    "Papier",
+   "Blatt",
    "Buch"
   ]
  },
@@ -408,9 +408,9 @@
    "en": "One shouldn't throw the baby out with the bathwater."
   },
   "options": [
-   "ausschütten",
    "ausgießen",
-   "wegwerfen"
+   "wegwerfen",
+   "ausschütten"
   ]
  },
  {
@@ -475,6 +475,5696 @@
    "Wie",
    "dem"
   ]
+ },
+ {
+  "id": "goe-c2-37a6f004322b",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "Die ___ des Gedichts lädt zu vielen Deutungen ein.",
+  "answer": "Ambiguität",
+  "explanation": {
+   "es": "die Ambiguität = la ambigüedad.",
+   "de": "die Ambiguität: die Mehrdeutigkeit einer Aussage.",
+   "en": "die Ambiguität = the ambiguity."
+  },
+  "translation": {
+   "es": "La ambigüedad del poema invita a muchas interpretaciones.",
+   "en": "The poem's ambiguity invites many interpretations."
+  },
+  "options": [
+   "Katze im Sack kaufen",
+   "Gratwanderung",
+   "Ambiguität"
+  ]
+ },
+ {
+  "id": "goe-c2-a69058cc0f34",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "„die Ambiguität“ bedeutet: ___",
+  "answer": "die Mehrdeutigkeit einer Aussage",
+  "explanation": {
+   "es": "die Ambiguität = la ambigüedad.",
+   "de": "die Ambiguität: die Mehrdeutigkeit einer Aussage.",
+   "en": "die Ambiguität = the ambiguity."
+  },
+  "translation": {
+   "es": "„die Ambiguität“ significa: la ambigüedad.",
+   "en": "„die Ambiguität“ means: the ambiguity."
+  },
+  "options": [
+   "die Mehrdeutigkeit einer Aussage",
+   "die charakteristische Art, wie jemand schreibt oder spricht",
+   "eine Lage, in der jede Wahl Nachteile hat"
+  ]
+ },
+ {
+  "id": "goe-c2-d791bfb6bee8",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "___ Ambiguität",
+  "answer": "die",
+  "explanation": {
+   "es": "die Ambiguität (la ambigüedad): el artículo es «die».",
+   "de": "die Ambiguität.",
+   "en": "die Ambiguität (the ambiguity): the article is “die”."
+  },
+  "translation": {
+   "es": "la ambigüedad",
+   "en": "the ambiguity"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "die",
+   "das"
+  ]
+ },
+ {
+  "id": "goe-c2-99cc60a6bb4c",
+  "level": "G-C2",
+  "kind": "gap",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "die Ambiguität, Plural: die ___",
+  "answer": "Ambiguitäten",
+  "explanation": {
+   "es": "Plural de die Ambiguität: die Ambiguitäten.",
+   "de": "die Ambiguität → die Ambiguitäten.",
+   "en": "Plural of die Ambiguität: die Ambiguitäten."
+  },
+  "translation": {
+   "es": "la ambigüedad (plural)",
+   "en": "the ambiguity (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-c2-8fabd1d1bdb6",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "",
+  "answer": "Die Ambiguität des Gedichts lädt zu vielen Deutungen ein.",
+  "explanation": {
+   "es": "La ambigüedad del poema invita a muchas interpretaciones.",
+   "de": "Fachbegriff: die Ambiguität.",
+   "en": "The poem's ambiguity invites many interpretations."
+  },
+  "translation": {
+   "es": "La ambigüedad del poema invita a muchas interpretaciones.",
+   "en": "The poem's ambiguity invites many interpretations."
+  }
+ },
+ {
+  "id": "goe-c2-ea8cfea6f7e1",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "Die gesamte Theorie beruht auf einer falschen ___.",
+  "answer": "Prämisse",
+  "explanation": {
+   "es": "die Prämisse = la premisa.",
+   "de": "die Prämisse: eine Voraussetzung, von der eine Argumentation ausgeht.",
+   "en": "die Prämisse = the premise."
+  },
+  "translation": {
+   "es": "Toda la teoría se basa en una premisa falsa.",
+   "en": "The whole theory rests on a false premise."
+  },
+  "options": [
+   "Gratwanderung",
+   "Diskrepanz",
+   "Prämisse"
+  ]
+ },
+ {
+  "id": "goe-c2-53c113802103",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "„die Prämisse“ bedeutet: ___",
+  "answer": "eine Voraussetzung, von der eine Argumentation ausgeht",
+  "explanation": {
+   "es": "die Prämisse = la premisa.",
+   "de": "die Prämisse: eine Voraussetzung, von der eine Argumentation ausgeht.",
+   "en": "die Prämisse = the premise."
+  },
+  "translation": {
+   "es": "„die Prämisse“ significa: la premisa.",
+   "en": "„die Prämisse“ means: the premise."
+  },
+  "options": [
+   "etwas kaufen, ohne es vorher zu prüfen",
+   "die Mehrdeutigkeit einer Aussage",
+   "eine Voraussetzung, von der eine Argumentation ausgeht"
+  ]
+ },
+ {
+  "id": "goe-c2-79eb81d4c9e4",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "___ Prämisse",
+  "answer": "die",
+  "explanation": {
+   "es": "die Prämisse (la premisa): el artículo es «die».",
+   "de": "die Prämisse.",
+   "en": "die Prämisse (the premise): the article is “die”."
+  },
+  "translation": {
+   "es": "la premisa",
+   "en": "the premise"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "der",
+   "das"
+  ]
+ },
+ {
+  "id": "goe-c2-87175787254d",
+  "level": "G-C2",
+  "kind": "gap",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "die Prämisse, Plural: die ___",
+  "answer": "Prämissen",
+  "explanation": {
+   "es": "Plural de die Prämisse: die Prämissen.",
+   "de": "die Prämisse → die Prämissen.",
+   "en": "Plural of die Prämisse: die Prämissen."
+  },
+  "translation": {
+   "es": "la premisa (plural)",
+   "en": "the premise (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-c2-693fbbce9edb",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "",
+  "answer": "Die gesamte Theorie beruht auf einer falschen Prämisse.",
+  "explanation": {
+   "es": "Toda la teoría se basa en una premisa falsa.",
+   "de": "Fachbegriff: die Prämisse.",
+   "en": "The whole theory rests on a false premise."
+  },
+  "translation": {
+   "es": "Toda la teoría se basa en una premisa falsa.",
+   "en": "The whole theory rests on a false premise."
+  }
+ },
+ {
+  "id": "goe-c2-62ed6066d2b1",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "Der belehrende ___ des Artikels stört viele Leser.",
+  "answer": "Duktus",
+  "explanation": {
+   "es": "der Duktus = el estilo.",
+   "de": "der Duktus: die charakteristische Art, wie jemand schreibt oder spricht.",
+   "en": "der Duktus = the tone."
+  },
+  "translation": {
+   "es": "El tono aleccionador del artículo molesta a muchos lectores.",
+   "en": "The article's lecturing tone bothers many readers."
+  },
+  "options": [
+   "Habitus",
+   "Trugschluss",
+   "Duktus"
+  ]
+ },
+ {
+  "id": "goe-c2-6930de5ddef8",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "„der Duktus“ bedeutet: ___",
+  "answer": "die charakteristische Art, wie jemand schreibt oder spricht",
+  "explanation": {
+   "es": "der Duktus = el estilo.",
+   "de": "der Duktus: die charakteristische Art, wie jemand schreibt oder spricht.",
+   "en": "der Duktus = the tone."
+  },
+  "translation": {
+   "es": "„der Duktus“ significa: el estilo.",
+   "en": "„der Duktus“ means: the tone."
+  },
+  "options": [
+   "die Mehrdeutigkeit einer Aussage",
+   "eine übliche Verhaltensweise",
+   "die charakteristische Art, wie jemand schreibt oder spricht"
+  ]
+ },
+ {
+  "id": "goe-c2-21974f47bad7",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "___ Duktus",
+  "answer": "der",
+  "explanation": {
+   "es": "der Duktus (el estilo): el artículo es «der».",
+   "de": "der Duktus.",
+   "en": "der Duktus (the tone): the article is “der”."
+  },
+  "translation": {
+   "es": "el estilo",
+   "en": "the tone"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "die",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-c2-7ecb1193f595",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "",
+  "answer": "Der belehrende Duktus des Artikels stört viele Leser.",
+  "explanation": {
+   "es": "El tono aleccionador del artículo molesta a muchos lectores.",
+   "de": "Fachbegriff: der Duktus.",
+   "en": "The article's lecturing tone bothers many readers."
+  },
+  "translation": {
+   "es": "El tono aleccionador del artículo molesta a muchos lectores.",
+   "en": "The article's lecturing tone bothers many readers."
+  }
+ },
+ {
+  "id": "goe-c2-0334a21af933",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "Ihre Rede bestach durch ___.",
+  "answer": "Prägnanz",
+  "explanation": {
+   "es": "die Prägnanz = la concisión.",
+   "de": "die Prägnanz: die Eigenschaft, etwas kurz und genau auszudrücken.",
+   "en": "die Prägnanz = the conciseness."
+  },
+  "translation": {
+   "es": "Su discurso destacó por su concisión.",
+   "en": "Her speech was impressively concise."
+  },
+  "options": [
+   "Prägnanz",
+   "Akribie",
+   "Polemik"
+  ]
+ },
+ {
+  "id": "goe-c2-4c8079eba87c",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "„die Prägnanz“ bedeutet: ___",
+  "answer": "die Eigenschaft, etwas kurz und genau auszudrücken",
+  "explanation": {
+   "es": "die Prägnanz = la concisión.",
+   "de": "die Prägnanz: die Eigenschaft, etwas kurz und genau auszudrücken.",
+   "en": "die Prägnanz = the conciseness."
+  },
+  "translation": {
+   "es": "„die Prägnanz“ significa: la concisión.",
+   "en": "„die Prägnanz“ means: the conciseness."
+  },
+  "options": [
+   "die negative Seite einer Sache",
+   "eine Haltung, die sich an praktischen Lösungen orientiert",
+   "die Eigenschaft, etwas kurz und genau auszudrücken"
+  ]
+ },
+ {
+  "id": "goe-c2-c5c4c9f46449",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "___ Prägnanz",
+  "answer": "die",
+  "explanation": {
+   "es": "die Prägnanz (la concisión): el artículo es «die».",
+   "de": "die Prägnanz.",
+   "en": "die Prägnanz (the conciseness): the article is “die”."
+  },
+  "translation": {
+   "es": "la concisión",
+   "en": "the conciseness"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "das",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-c2-fdf0a886e3bb",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "",
+  "answer": "Ihre Rede bestach durch Prägnanz.",
+  "explanation": {
+   "es": "Su discurso destacó por su concisión.",
+   "de": "Fachbegriff: die Prägnanz.",
+   "en": "Her speech was impressively concise."
+  },
+  "translation": {
+   "es": "Su discurso destacó por su concisión.",
+   "en": "Her speech was impressively concise."
+  }
+ },
+ {
+  "id": "goe-c2-362b6acb8273",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "Sein bürgerlicher ___ verrät seine Herkunft.",
+  "answer": "Habitus",
+  "explanation": {
+   "es": "der Habitus = el habitus.",
+   "de": "der Habitus: das typische Auftreten und Verhalten einer Person oder Gruppe.",
+   "en": "der Habitus = the habitus."
+  },
+  "translation": {
+   "es": "Su habitus burgués delata su origen.",
+   "en": "His bourgeois habitus betrays his background."
+  },
+  "options": [
+   "Euphemismus",
+   "Habitus",
+   "Präzedenzfall"
+  ]
+ },
+ {
+  "id": "goe-c2-e644738ccae2",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "„der Habitus“ bedeutet: ___",
+  "answer": "das typische Auftreten und Verhalten einer Person oder Gruppe",
+  "explanation": {
+   "es": "der Habitus = el habitus.",
+   "de": "der Habitus: das typische Auftreten und Verhalten einer Person oder Gruppe.",
+   "en": "der Habitus = the habitus."
+  },
+  "translation": {
+   "es": "„der Habitus“ significa: el habitus.",
+   "en": "„der Habitus“ means: the habitus."
+  },
+  "options": [
+   "ein Fall, an dem sich spätere Fälle orientieren",
+   "die negative Seite einer Sache",
+   "das typische Auftreten und Verhalten einer Person oder Gruppe"
+  ]
+ },
+ {
+  "id": "goe-c2-0d8f4650f676",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "___ Habitus",
+  "answer": "der",
+  "explanation": {
+   "es": "der Habitus (el habitus): el artículo es «der».",
+   "de": "der Habitus.",
+   "en": "der Habitus (the habitus): the article is “der”."
+  },
+  "translation": {
+   "es": "el habitus",
+   "en": "the habitus"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "das",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-c2-f7bcf7ea2e51",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "",
+  "answer": "Sein bürgerlicher Habitus verrät seine Herkunft.",
+  "explanation": {
+   "es": "Su habitus burgués delata su origen.",
+   "de": "Fachbegriff: der Habitus.",
+   "en": "His bourgeois habitus betrays his background."
+  },
+  "translation": {
+   "es": "Su habitus burgués delata su origen.",
+   "en": "His bourgeois habitus betrays his background."
+  }
+ },
+ {
+  "id": "goe-c2-e9b98f32a4be",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "Es besteht eine deutliche ___ zwischen Anspruch und Wirklichkeit.",
+  "answer": "Diskrepanz",
+  "explanation": {
+   "es": "die Diskrepanz = la discrepancia.",
+   "de": "die Diskrepanz: ein Widerspruch zwischen zwei Dingen.",
+   "en": "die Diskrepanz = the discrepancy."
+  },
+  "translation": {
+   "es": "Hay una clara discrepancia entre aspiración y realidad.",
+   "en": "There is a clear discrepancy between aspiration and reality."
+  },
+  "options": [
+   "Polemik",
+   "Diskrepanz",
+   "Kehrseite"
+  ]
+ },
+ {
+  "id": "goe-c2-40ff93945350",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "„die Diskrepanz“ bedeutet: ___",
+  "answer": "ein Widerspruch zwischen zwei Dingen",
+  "explanation": {
+   "es": "die Diskrepanz = la discrepancia.",
+   "de": "die Diskrepanz: ein Widerspruch zwischen zwei Dingen.",
+   "en": "die Diskrepanz = the discrepancy."
+  },
+  "translation": {
+   "es": "„die Diskrepanz“ significa: la discrepancia.",
+   "en": "„die Diskrepanz“ means: the discrepancy."
+  },
+  "options": [
+   "die typische Denkweise einer Epoche",
+   "ein Widerspruch zwischen zwei Dingen",
+   "eine übliche Verhaltensweise"
+  ]
+ },
+ {
+  "id": "goe-c2-a34235f10faa",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "___ Diskrepanz",
+  "answer": "die",
+  "explanation": {
+   "es": "die Diskrepanz (la discrepancia): el artículo es «die».",
+   "de": "die Diskrepanz.",
+   "en": "die Diskrepanz (the discrepancy): the article is “die”."
+  },
+  "translation": {
+   "es": "la discrepancia",
+   "en": "the discrepancy"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "die",
+   "das"
+  ]
+ },
+ {
+  "id": "goe-c2-15e58ecd1c7b",
+  "level": "G-C2",
+  "kind": "gap",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "die Diskrepanz, Plural: die ___",
+  "answer": "Diskrepanzen",
+  "explanation": {
+   "es": "Plural de die Diskrepanz: die Diskrepanzen.",
+   "de": "die Diskrepanz → die Diskrepanzen.",
+   "en": "Plural of die Diskrepanz: die Diskrepanzen."
+  },
+  "translation": {
+   "es": "la discrepancia (plural)",
+   "en": "the discrepancy (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-c2-14560fd835e3",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "",
+  "answer": "Es besteht eine deutliche Diskrepanz zwischen Anspruch und Wirklichkeit.",
+  "explanation": {
+   "es": "Hay una clara discrepancia entre aspiración y realidad.",
+   "de": "Fachbegriff: die Diskrepanz.",
+   "en": "There is a clear discrepancy between aspiration and reality."
+  },
+  "translation": {
+   "es": "Hay una clara discrepancia entre aspiración y realidad.",
+   "en": "There is a clear discrepancy between aspiration and reality."
+  }
+ },
+ {
+  "id": "goe-c2-9a73d2acea93",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "Viele Bürger empfinden ___ gegenüber der Bürokratie.",
+  "answer": "Ohnmacht",
+  "explanation": {
+   "es": "die Ohnmacht = la impotencia.",
+   "de": "die Ohnmacht: das Gefühl, nichts tun zu können.",
+   "en": "die Ohnmacht = the powerlessness."
+  },
+  "translation": {
+   "es": "Muchos ciudadanos sienten impotencia frente a la burocracia.",
+   "en": "Many citizens feel powerless against bureaucracy."
+  },
+  "options": [
+   "Prägnanz",
+   "Gratwanderung",
+   "Ohnmacht"
+  ]
+ },
+ {
+  "id": "goe-c2-0efff2f805dd",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "„die Ohnmacht“ bedeutet: ___",
+  "answer": "das Gefühl, nichts tun zu können",
+  "explanation": {
+   "es": "die Ohnmacht = la impotencia.",
+   "de": "die Ohnmacht: das Gefühl, nichts tun zu können.",
+   "en": "die Ohnmacht = the powerlessness."
+  },
+  "translation": {
+   "es": "„die Ohnmacht“ significa: la impotencia.",
+   "en": "„die Ohnmacht“ means: the powerlessness."
+  },
+  "options": [
+   "das Gefühl, nichts tun zu können",
+   "äußerste Sorgfalt und Genauigkeit",
+   "etwas kaufen, ohne es vorher zu prüfen"
+  ]
+ },
+ {
+  "id": "goe-c2-bf6053ea7098",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "___ Ohnmacht",
+  "answer": "die",
+  "explanation": {
+   "es": "die Ohnmacht (la impotencia): el artículo es «die».",
+   "de": "die Ohnmacht.",
+   "en": "die Ohnmacht (the powerlessness): the article is “die”."
+  },
+  "translation": {
+   "es": "la impotencia",
+   "en": "the powerlessness"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "das",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-c2-279b8cdf256d",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "",
+  "answer": "Viele Bürger empfinden Ohnmacht gegenüber der Bürokratie.",
+  "explanation": {
+   "es": "Muchos ciudadanos sienten impotencia frente a la burocracia.",
+   "de": "Fachbegriff: die Ohnmacht.",
+   "en": "Many citizens feel powerless against bureaucracy."
+  },
+  "translation": {
+   "es": "Muchos ciudadanos sienten impotencia frente a la burocracia.",
+   "en": "Many citizens feel powerless against bureaucracy."
+  }
+ },
+ {
+  "id": "goe-c2-d26a72a7ff40",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "Sauberes Trinkwasser ist für uns eine ___.",
+  "answer": "Selbstverständlichkeit",
+  "explanation": {
+   "es": "die Selbstverständlichkeit = lo evidente.",
+   "de": "die Selbstverständlichkeit: etwas, das ganz normal erscheint.",
+   "en": "die Selbstverständlichkeit = the matter of course."
+  },
+  "translation": {
+   "es": "El agua potable limpia es para nosotros algo evidente.",
+   "en": "Clean drinking water is a matter of course for us."
+  },
+  "options": [
+   "Selbstverständlichkeit",
+   "Gepflogenheit",
+   "Diskrepanz"
+  ]
+ },
+ {
+  "id": "goe-c2-3d817f1cc1d8",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "„die Selbstverständlichkeit“ bedeutet: ___",
+  "answer": "etwas, das ganz normal erscheint",
+  "explanation": {
+   "es": "die Selbstverständlichkeit = lo evidente.",
+   "de": "die Selbstverständlichkeit: etwas, das ganz normal erscheint.",
+   "en": "die Selbstverständlichkeit = the matter of course."
+  },
+  "translation": {
+   "es": "„die Selbstverständlichkeit“ significa: lo evidente.",
+   "en": "„die Selbstverständlichkeit“ means: the matter of course."
+  },
+  "options": [
+   "eine mögliche Interpretation eines Textes",
+   "etwas, das ganz normal erscheint",
+   "die Eigenschaft, etwas kurz und genau auszudrücken"
+  ]
+ },
+ {
+  "id": "goe-c2-9bc7279b1184",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "___ Selbstverständlichkeit",
+  "answer": "die",
+  "explanation": {
+   "es": "die Selbstverständlichkeit (lo evidente): el artículo es «die».",
+   "de": "die Selbstverständlichkeit.",
+   "en": "die Selbstverständlichkeit (the matter of course): the article is “die”."
+  },
+  "translation": {
+   "es": "lo evidente",
+   "en": "the matter of course"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "das",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-c2-44ef78100433",
+  "level": "G-C2",
+  "kind": "gap",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "die Selbstverständlichkeit, Plural: die ___",
+  "answer": "Selbstverständlichkeiten",
+  "explanation": {
+   "es": "Plural de die Selbstverständlichkeit: die Selbstverständlichkeiten.",
+   "de": "die Selbstverständlichkeit → die Selbstverständlichkeiten.",
+   "en": "Plural of die Selbstverständlichkeit: die Selbstverständlichkeiten."
+  },
+  "translation": {
+   "es": "lo evidente (plural)",
+   "en": "the matter of course (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-c2-a910898e66e9",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "",
+  "answer": "Sauberes Trinkwasser ist für uns eine Selbstverständlichkeit.",
+  "explanation": {
+   "es": "El agua potable limpia es para nosotros algo evidente.",
+   "de": "Fachbegriff: die Selbstverständlichkeit.",
+   "en": "Clean drinking water is a matter of course for us."
+  },
+  "translation": {
+   "es": "El agua potable limpia es para nosotros algo evidente.",
+   "en": "Clean drinking water is a matter of course for us."
+  }
+ },
+ {
+  "id": "goe-c2-0f1a0aed0d38",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "Der Roman trifft genau den ___.",
+  "answer": "Zeitgeist",
+  "explanation": {
+   "es": "der Zeitgeist = el espíritu de la época.",
+   "de": "der Zeitgeist: die typische Denkweise einer Epoche.",
+   "en": "der Zeitgeist = the zeitgeist."
+  },
+  "translation": {
+   "es": "La novela capta exactamente el espíritu de la época.",
+   "en": "The novel captures the zeitgeist exactly."
+  },
+  "options": [
+   "Euphemismus",
+   "Zeitgeist",
+   "Duktus"
+  ]
+ },
+ {
+  "id": "goe-c2-1e1eee641423",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "„der Zeitgeist“ bedeutet: ___",
+  "answer": "die typische Denkweise einer Epoche",
+  "explanation": {
+   "es": "der Zeitgeist = el espíritu de la época.",
+   "de": "der Zeitgeist: die typische Denkweise einer Epoche.",
+   "en": "der Zeitgeist = the zeitgeist."
+  },
+  "translation": {
+   "es": "„der Zeitgeist“ significa: el espíritu de la época.",
+   "en": "„der Zeitgeist“ means: the zeitgeist."
+  },
+  "options": [
+   "eine Haltung, die sich an praktischen Lösungen orientiert",
+   "äußerste Sorgfalt und Genauigkeit",
+   "die typische Denkweise einer Epoche"
+  ]
+ },
+ {
+  "id": "goe-c2-6835c72bbba1",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "___ Zeitgeist",
+  "answer": "der",
+  "explanation": {
+   "es": "der Zeitgeist (el espíritu de la época): el artículo es «der».",
+   "de": "der Zeitgeist.",
+   "en": "der Zeitgeist (the zeitgeist): the article is “der”."
+  },
+  "translation": {
+   "es": "el espíritu de la época",
+   "en": "the zeitgeist"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "die",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-c2-d0d722fcb69c",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "",
+  "answer": "Der Roman trifft genau den Zeitgeist.",
+  "explanation": {
+   "es": "La novela capta exactamente el espíritu de la época.",
+   "de": "Fachbegriff: der Zeitgeist.",
+   "en": "The novel captures the zeitgeist exactly."
+  },
+  "translation": {
+   "es": "La novela capta exactamente el espíritu de la época.",
+   "en": "The novel captures the zeitgeist exactly."
+  }
+ },
+ {
+  "id": "goe-c2-95082d677153",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "Satire ist immer eine ___.",
+  "answer": "Gratwanderung",
+  "explanation": {
+   "es": "die Gratwanderung = el equilibrio delicado.",
+   "de": "die Gratwanderung: eine Situation zwischen zwei Gefahren.",
+   "en": "die Gratwanderung = the balancing act."
+  },
+  "translation": {
+   "es": "La sátira siempre es un equilibrio delicado.",
+   "en": "Satire is always a balancing act."
+  },
+  "options": [
+   "Gratwanderung",
+   "Diskrepanz",
+   "Akribie"
+  ]
+ },
+ {
+  "id": "goe-c2-8cc1f021762b",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "„die Gratwanderung“ bedeutet: ___",
+  "answer": "eine Situation zwischen zwei Gefahren",
+  "explanation": {
+   "es": "die Gratwanderung = el equilibrio delicado.",
+   "de": "die Gratwanderung: eine Situation zwischen zwei Gefahren.",
+   "en": "die Gratwanderung = the balancing act."
+  },
+  "translation": {
+   "es": "„die Gratwanderung“ significa: el equilibrio delicado.",
+   "en": "„die Gratwanderung“ means: the balancing act."
+  },
+  "options": [
+   "eine Voraussetzung, von der eine Argumentation ausgeht",
+   "scharfe, oft unsachliche Kritik",
+   "eine Situation zwischen zwei Gefahren"
+  ]
+ },
+ {
+  "id": "goe-c2-a6eaa347093a",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "___ Gratwanderung",
+  "answer": "die",
+  "explanation": {
+   "es": "die Gratwanderung (el equilibrio delicado): el artículo es «die».",
+   "de": "die Gratwanderung.",
+   "en": "die Gratwanderung (the balancing act): the article is “die”."
+  },
+  "translation": {
+   "es": "el equilibrio delicado",
+   "en": "the balancing act"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "das",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-c2-b47e3ef3dfdf",
+  "level": "G-C2",
+  "kind": "gap",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "die Gratwanderung, Plural: die ___",
+  "answer": "Gratwanderungen",
+  "explanation": {
+   "es": "Plural de die Gratwanderung: die Gratwanderungen.",
+   "de": "die Gratwanderung → die Gratwanderungen.",
+   "en": "Plural of die Gratwanderung: die Gratwanderungen."
+  },
+  "translation": {
+   "es": "el equilibrio delicado (plural)",
+   "en": "the balancing act (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-c2-2372ebc9d5c2",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "",
+  "answer": "Satire ist immer eine Gratwanderung.",
+  "explanation": {
+   "es": "La sátira siempre es un equilibrio delicado.",
+   "de": "Fachbegriff: die Gratwanderung.",
+   "en": "Satire is always a balancing act."
+  },
+  "translation": {
+   "es": "La sátira siempre es un equilibrio delicado.",
+   "en": "Satire is always a balancing act."
+  }
+ },
+ {
+  "id": "goe-c2-58bd136f8702",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "Nach einer anderen ___ ist der Schluss ironisch gemeint.",
+  "answer": "Lesart",
+  "explanation": {
+   "es": "die Lesart = la interpretación.",
+   "de": "die Lesart: eine mögliche Interpretation eines Textes.",
+   "en": "die Lesart = the reading."
+  },
+  "translation": {
+   "es": "Según otra interpretación el final es irónico.",
+   "en": "According to another reading the ending is ironic."
+  },
+  "options": [
+   "Ohnmacht",
+   "Lesart",
+   "Vehemenz"
+  ]
+ },
+ {
+  "id": "goe-c2-a02c45ec133b",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "„die Lesart“ bedeutet: ___",
+  "answer": "eine mögliche Interpretation eines Textes",
+  "explanation": {
+   "es": "die Lesart = la interpretación.",
+   "de": "die Lesart: eine mögliche Interpretation eines Textes.",
+   "en": "die Lesart = the reading."
+  },
+  "translation": {
+   "es": "„die Lesart“ significa: la interpretación.",
+   "en": "„die Lesart“ means: the reading."
+  },
+  "options": [
+   "die charakteristische Art, wie jemand schreibt oder spricht",
+   "große Heftigkeit und Leidenschaft",
+   "eine mögliche Interpretation eines Textes"
+  ]
+ },
+ {
+  "id": "goe-c2-731760b0510c",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "___ Lesart",
+  "answer": "die",
+  "explanation": {
+   "es": "die Lesart (la interpretación): el artículo es «die».",
+   "de": "die Lesart.",
+   "en": "die Lesart (the reading): the article is “die”."
+  },
+  "translation": {
+   "es": "la interpretación",
+   "en": "the reading"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "das",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-c2-8ebb78ff69b9",
+  "level": "G-C2",
+  "kind": "gap",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "die Lesart, Plural: die ___",
+  "answer": "Lesarten",
+  "explanation": {
+   "es": "Plural de die Lesart: die Lesarten.",
+   "de": "die Lesart → die Lesarten.",
+   "en": "Plural of die Lesart: die Lesarten."
+  },
+  "translation": {
+   "es": "la interpretación (plural)",
+   "en": "the reading (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-c2-8ab0e29b2c65",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "",
+  "answer": "Nach einer anderen Lesart ist der Schluss ironisch gemeint.",
+  "explanation": {
+   "es": "Según otra interpretación el final es irónico.",
+   "de": "Fachbegriff: die Lesart.",
+   "en": "According to another reading the ending is ironic."
+  },
+  "translation": {
+   "es": "Según otra interpretación el final es irónico.",
+   "en": "According to another reading the ending is ironic."
+  }
+ },
+ {
+  "id": "goe-c2-f8bdbb6763c4",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "Mit großer ___ verteidigte sie ihren Standpunkt.",
+  "answer": "Vehemenz",
+  "explanation": {
+   "es": "die Vehemenz = la vehemencia.",
+   "de": "die Vehemenz: große Heftigkeit und Leidenschaft.",
+   "en": "die Vehemenz = the vehemence."
+  },
+  "translation": {
+   "es": "Con gran vehemencia defendió su punto de vista.",
+   "en": "She defended her position with great vehemence."
+  },
+  "options": [
+   "Selbstverständlichkeit",
+   "Lesart",
+   "Vehemenz"
+  ]
+ },
+ {
+  "id": "goe-c2-bff385a820e2",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "„die Vehemenz“ bedeutet: ___",
+  "answer": "große Heftigkeit und Leidenschaft",
+  "explanation": {
+   "es": "die Vehemenz = la vehemencia.",
+   "de": "die Vehemenz: große Heftigkeit und Leidenschaft.",
+   "en": "die Vehemenz = the vehemence."
+  },
+  "translation": {
+   "es": "„die Vehemenz“ significa: la vehemencia.",
+   "en": "„die Vehemenz“ means: the vehemence."
+  },
+  "options": [
+   "ein Grundsatz, nach dem man lebt",
+   "große Heftigkeit und Leidenschaft",
+   "die Eigenschaft, etwas kurz und genau auszudrücken"
+  ]
+ },
+ {
+  "id": "goe-c2-fe1eb1ecdf04",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "___ Vehemenz",
+  "answer": "die",
+  "explanation": {
+   "es": "die Vehemenz (la vehemencia): el artículo es «die».",
+   "de": "die Vehemenz.",
+   "en": "die Vehemenz (the vehemence): the article is “die”."
+  },
+  "translation": {
+   "es": "la vehemencia",
+   "en": "the vehemence"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "die",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-c2-6fe675860cd9",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "",
+  "answer": "Mit großer Vehemenz verteidigte sie ihren Standpunkt.",
+  "explanation": {
+   "es": "Con gran vehemencia defendió su punto de vista.",
+   "de": "Fachbegriff: die Vehemenz.",
+   "en": "She defended her position with great vehemence."
+  },
+  "translation": {
+   "es": "Con gran vehemencia defendió su punto de vista.",
+   "en": "She defended her position with great vehemence."
+  }
+ },
+ {
+  "id": "goe-c2-236ace206101",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "\"Freisetzung\" ist ein ___ für Entlassung.",
+  "answer": "Euphemismus",
+  "explanation": {
+   "es": "der Euphemismus = el eufemismo.",
+   "de": "der Euphemismus: ein beschönigender Ausdruck.",
+   "en": "der Euphemismus = the euphemism."
+  },
+  "translation": {
+   "es": "\"Liberación\" es un eufemismo de despido.",
+   "en": "\"Release\" is a euphemism for dismissal."
+  },
+  "options": [
+   "Euphemismus",
+   "Pragmatismus",
+   "Präzedenzfall"
+  ]
+ },
+ {
+  "id": "goe-c2-56eab9c30bb6",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "„der Euphemismus“ bedeutet: ___",
+  "answer": "ein beschönigender Ausdruck",
+  "explanation": {
+   "es": "der Euphemismus = el eufemismo.",
+   "de": "der Euphemismus: ein beschönigender Ausdruck.",
+   "en": "der Euphemismus = the euphemism."
+  },
+  "translation": {
+   "es": "„der Euphemismus“ significa: el eufemismo.",
+   "en": "„der Euphemismus“ means: the euphemism."
+  },
+  "options": [
+   "ein beschönigender Ausdruck",
+   "ein Widerspruch zwischen zwei Dingen",
+   "eine unangenehme, schwierige Lage"
+  ]
+ },
+ {
+  "id": "goe-c2-5533b0c721a7",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "___ Euphemismus",
+  "answer": "der",
+  "explanation": {
+   "es": "der Euphemismus (el eufemismo): el artículo es «der».",
+   "de": "der Euphemismus.",
+   "en": "der Euphemismus (the euphemism): the article is “der”."
+  },
+  "translation": {
+   "es": "el eufemismo",
+   "en": "the euphemism"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "die",
+   "das"
+  ]
+ },
+ {
+  "id": "goe-c2-0afcaf79fb37",
+  "level": "G-C2",
+  "kind": "gap",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "der Euphemismus, Plural: die ___",
+  "answer": "Euphemismen",
+  "explanation": {
+   "es": "Plural de der Euphemismus: die Euphemismen.",
+   "de": "der Euphemismus → die Euphemismen.",
+   "en": "Plural of der Euphemismus: die Euphemismen."
+  },
+  "translation": {
+   "es": "el eufemismo (plural)",
+   "en": "the euphemism (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-c2-cc1a41ded644",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "",
+  "answer": "\"Freisetzung\" ist ein Euphemismus für Entlassung.",
+  "explanation": {
+   "es": "\"Liberación\" es un eufemismo de despido.",
+   "de": "Fachbegriff: der Euphemismus.",
+   "en": "\"Release\" is a euphemism for dismissal."
+  },
+  "translation": {
+   "es": "\"Liberación\" es un eufemismo de despido.",
+   "en": "\"Release\" is a euphemism for dismissal."
+  }
+ },
+ {
+  "id": "goe-c2-60568d3ae3e4",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "„das Ressentiment“ bedeutet: ___",
+  "answer": "ein tief sitzender, oft unbegründeter Groll",
+  "explanation": {
+   "es": "das Ressentiment = el resentimiento.",
+   "de": "das Ressentiment: ein tief sitzender, oft unbegründeter Groll.",
+   "en": "das Ressentiment = the resentment."
+  },
+  "translation": {
+   "es": "„das Ressentiment“ significa: el resentimiento.",
+   "en": "„das Ressentiment“ means: the resentment."
+  },
+  "options": [
+   "ein tief sitzender, oft unbegründeter Groll",
+   "aufgeben",
+   "etwas kaufen, ohne es vorher zu prüfen"
+  ]
+ },
+ {
+  "id": "goe-c2-d1540cf31a7d",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "___ Ressentiment",
+  "answer": "das",
+  "explanation": {
+   "es": "das Ressentiment (el resentimiento): el artículo es «das».",
+   "de": "das Ressentiment.",
+   "en": "das Ressentiment (the resentment): the article is “das”."
+  },
+  "translation": {
+   "es": "el resentimiento",
+   "en": "the resentment"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "das",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-c2-45b798a41d42",
+  "level": "G-C2",
+  "kind": "gap",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "das Ressentiment, Plural: die ___",
+  "answer": "Ressentiments",
+  "explanation": {
+   "es": "Plural de das Ressentiment: die Ressentiments.",
+   "de": "das Ressentiment → die Ressentiments.",
+   "en": "Plural of das Ressentiment: die Ressentiments."
+  },
+  "translation": {
+   "es": "el resentimiento (plural)",
+   "en": "the resentment (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-c2-27cb4b78a579",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "",
+  "answer": "Die Partei schürt gezielt Ressentiments gegen Fremde.",
+  "explanation": {
+   "es": "El partido atiza deliberadamente resentimientos contra los extranjeros.",
+   "de": "Fachbegriff: das Ressentiment.",
+   "en": "The party deliberately stokes resentment against foreigners."
+  },
+  "translation": {
+   "es": "El partido atiza deliberadamente resentimientos contra los extranjeros.",
+   "en": "The party deliberately stokes resentment against foreigners."
+  }
+ },
+ {
+  "id": "goe-c2-e20697befef4",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "In der Krise ist ___ gefragt.",
+  "answer": "Pragmatismus",
+  "explanation": {
+   "es": "der Pragmatismus = el pragmatismo.",
+   "de": "der Pragmatismus: eine Haltung, die sich an praktischen Lösungen orientiert.",
+   "en": "der Pragmatismus = the pragmatism."
+  },
+  "translation": {
+   "es": "En la crisis se necesita pragmatismo.",
+   "en": "Pragmatism is needed in the crisis."
+  },
+  "options": [
+   "Trugschluss",
+   "Pragmatismus",
+   "Präzedenzfall"
+  ]
+ },
+ {
+  "id": "goe-c2-859b5ee16d76",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "„der Pragmatismus“ bedeutet: ___",
+  "answer": "eine Haltung, die sich an praktischen Lösungen orientiert",
+  "explanation": {
+   "es": "der Pragmatismus = el pragmatismo.",
+   "de": "der Pragmatismus: eine Haltung, die sich an praktischen Lösungen orientiert.",
+   "en": "der Pragmatismus = the pragmatism."
+  },
+  "translation": {
+   "es": "„der Pragmatismus“ significa: el pragmatismo.",
+   "en": "„der Pragmatismus“ means: the pragmatism."
+  },
+  "options": [
+   "eine Haltung, die sich an praktischen Lösungen orientiert",
+   "eine herausragende Fachperson",
+   "das Gefühl, nichts tun zu können"
+  ]
+ },
+ {
+  "id": "goe-c2-629964fffeeb",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "___ Pragmatismus",
+  "answer": "der",
+  "explanation": {
+   "es": "der Pragmatismus (el pragmatismo): el artículo es «der».",
+   "de": "der Pragmatismus.",
+   "en": "der Pragmatismus (the pragmatism): the article is “der”."
+  },
+  "translation": {
+   "es": "el pragmatismo",
+   "en": "the pragmatism"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "das",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-c2-dd46d9290be1",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "",
+  "answer": "In der Krise ist Pragmatismus gefragt.",
+  "explanation": {
+   "es": "En la crisis se necesita pragmatismo.",
+   "de": "Fachbegriff: der Pragmatismus.",
+   "en": "Pragmatism is needed in the crisis."
+  },
+  "translation": {
+   "es": "En la crisis se necesita pragmatismo.",
+   "en": "Pragmatism is needed in the crisis."
+  }
+ },
+ {
+  "id": "goe-c2-a0e64c61a359",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "Neue Kollegen müssen erst die ___ im Haus kennenlernen.",
+  "answer": "Gepflogenheiten",
+  "explanation": {
+   "es": "die Gepflogenheit = la costumbre.",
+   "de": "die Gepflogenheit: eine übliche Verhaltensweise.",
+   "en": "die Gepflogenheit = the custom."
+  },
+  "translation": {
+   "es": "Los colegas nuevos primero deben conocer las costumbres de la casa.",
+   "en": "New colleagues first have to learn the customs of the house."
+  },
+  "options": [
+   "Prämissen",
+   "Koryphäen",
+   "Gepflogenheiten"
+  ]
+ },
+ {
+  "id": "goe-c2-879a8efdeb01",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "„die Gepflogenheit“ bedeutet: ___",
+  "answer": "eine übliche Verhaltensweise",
+  "explanation": {
+   "es": "die Gepflogenheit = la costumbre.",
+   "de": "die Gepflogenheit: eine übliche Verhaltensweise.",
+   "en": "die Gepflogenheit = the custom."
+  },
+  "translation": {
+   "es": "„die Gepflogenheit“ significa: la costumbre.",
+   "en": "„die Gepflogenheit“ means: the custom."
+  },
+  "options": [
+   "etwas, das ganz normal erscheint",
+   "eine übliche Verhaltensweise",
+   "die Eigenschaft, etwas kurz und genau auszudrücken"
+  ]
+ },
+ {
+  "id": "goe-c2-f2a0004b3c77",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "___ Gepflogenheit",
+  "answer": "die",
+  "explanation": {
+   "es": "die Gepflogenheit (la costumbre): el artículo es «die».",
+   "de": "die Gepflogenheit.",
+   "en": "die Gepflogenheit (the custom): the article is “die”."
+  },
+  "translation": {
+   "es": "la costumbre",
+   "en": "the custom"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "die",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-c2-94846eff60f3",
+  "level": "G-C2",
+  "kind": "gap",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "die Gepflogenheit, Plural: die ___",
+  "answer": "Gepflogenheiten",
+  "explanation": {
+   "es": "Plural de die Gepflogenheit: die Gepflogenheiten.",
+   "de": "die Gepflogenheit → die Gepflogenheiten.",
+   "en": "Plural of die Gepflogenheit: die Gepflogenheiten."
+  },
+  "translation": {
+   "es": "la costumbre (plural)",
+   "en": "the custom (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-c2-a0dd6d0df2de",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "",
+  "answer": "Neue Kollegen müssen erst die Gepflogenheiten im Haus kennenlernen.",
+  "explanation": {
+   "es": "Los colegas nuevos primero deben conocer las costumbres de la casa.",
+   "de": "Fachbegriff: die Gepflogenheit.",
+   "en": "New colleagues first have to learn the customs of the house."
+  },
+  "translation": {
+   "es": "Los colegas nuevos primero deben conocer las costumbres de la casa.",
+   "en": "New colleagues first have to learn the customs of the house."
+  }
+ },
+ {
+  "id": "goe-c2-fba8432b40b0",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "Statt Argumenten bot er nur ___.",
+  "answer": "Polemik",
+  "explanation": {
+   "es": "die Polemik = la polémica.",
+   "de": "die Polemik: scharfe, oft unsachliche Kritik.",
+   "en": "die Polemik = the polemic."
+  },
+  "translation": {
+   "es": "En lugar de argumentos solo ofreció polémica.",
+   "en": "Instead of arguments he offered only polemic."
+  },
+  "options": [
+   "Polemik",
+   "Vehemenz",
+   "Akribie"
+  ]
+ },
+ {
+  "id": "goe-c2-cdeabb5d3393",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "„die Polemik“ bedeutet: ___",
+  "answer": "scharfe, oft unsachliche Kritik",
+  "explanation": {
+   "es": "die Polemik = la polémica.",
+   "de": "die Polemik: scharfe, oft unsachliche Kritik.",
+   "en": "die Polemik = the polemic."
+  },
+  "translation": {
+   "es": "„die Polemik“ significa: la polémica.",
+   "en": "„die Polemik“ means: the polemic."
+  },
+  "options": [
+   "scharfe, oft unsachliche Kritik",
+   "eine übliche Verhaltensweise",
+   "eine herausragende Fachperson"
+  ]
+ },
+ {
+  "id": "goe-c2-88e1c2abfaff",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "___ Polemik",
+  "answer": "die",
+  "explanation": {
+   "es": "die Polemik (la polémica): el artículo es «die».",
+   "de": "die Polemik.",
+   "en": "die Polemik (the polemic): the article is “die”."
+  },
+  "translation": {
+   "es": "la polémica",
+   "en": "the polemic"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "das",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-c2-67314f3f87ec",
+  "level": "G-C2",
+  "kind": "gap",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "die Polemik, Plural: die ___",
+  "answer": "Polemiken",
+  "explanation": {
+   "es": "Plural de die Polemik: die Polemiken.",
+   "de": "die Polemik → die Polemiken.",
+   "en": "Plural of die Polemik: die Polemiken."
+  },
+  "translation": {
+   "es": "la polémica (plural)",
+   "en": "the polemic (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-c2-3b1c4063bd4d",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "",
+  "answer": "Statt Argumenten bot er nur Polemik.",
+  "explanation": {
+   "es": "En lugar de argumentos solo ofreció polémica.",
+   "de": "Fachbegriff: die Polemik.",
+   "en": "Instead of arguments he offered only polemic."
+  },
+  "translation": {
+   "es": "En lugar de argumentos solo ofreció polémica.",
+   "en": "Instead of arguments he offered only polemic."
+  }
+ },
+ {
+  "id": "goe-c2-62b704b7d8b5",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "Seine ___ führte schließlich zum Sturz.",
+  "answer": "Hybris",
+  "explanation": {
+   "es": "die Hybris = la soberbia.",
+   "de": "die Hybris: maßlose Selbstüberschätzung.",
+   "en": "die Hybris = the hubris."
+  },
+  "translation": {
+   "es": "Su soberbia lo llevó finalmente a la caída.",
+   "en": "His hubris finally led to his downfall."
+  },
+  "options": [
+   "Hybris",
+   "Kehrseite",
+   "Koryphäe"
+  ]
+ },
+ {
+  "id": "goe-c2-bca0311d2166",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "„die Hybris“ bedeutet: ___",
+  "answer": "maßlose Selbstüberschätzung",
+  "explanation": {
+   "es": "die Hybris = la soberbia.",
+   "de": "die Hybris: maßlose Selbstüberschätzung.",
+   "en": "die Hybris = the hubris."
+  },
+  "translation": {
+   "es": "„die Hybris“ significa: la soberbia.",
+   "en": "„die Hybris“ means: the hubris."
+  },
+  "options": [
+   "die charakteristische Art, wie jemand schreibt oder spricht",
+   "maßlose Selbstüberschätzung",
+   "scharfe, oft unsachliche Kritik"
+  ]
+ },
+ {
+  "id": "goe-c2-0c14fa86f5b1",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "___ Hybris",
+  "answer": "die",
+  "explanation": {
+   "es": "die Hybris (la soberbia): el artículo es «die».",
+   "de": "die Hybris.",
+   "en": "die Hybris (the hubris): the article is “die”."
+  },
+  "translation": {
+   "es": "la soberbia",
+   "en": "the hubris"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "das",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-c2-e1c01c6118e2",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "",
+  "answer": "Seine Hybris führte schließlich zum Sturz.",
+  "explanation": {
+   "es": "Su soberbia lo llevó finalmente a la caída.",
+   "de": "Fachbegriff: die Hybris.",
+   "en": "His hubris finally led to his downfall."
+  },
+  "translation": {
+   "es": "Su soberbia lo llevó finalmente a la caída.",
+   "en": "His hubris finally led to his downfall."
+  }
+ },
+ {
+  "id": "goe-c2-336b7e879984",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "Mit großer ___ prüfte sie jede Zahl.",
+  "answer": "Akribie",
+  "explanation": {
+   "es": "die Akribie = la meticulosidad.",
+   "de": "die Akribie: äußerste Sorgfalt und Genauigkeit.",
+   "en": "die Akribie = the meticulousness."
+  },
+  "translation": {
+   "es": "Con gran meticulosidad revisó cada cifra.",
+   "en": "She checked every figure with great meticulousness."
+  },
+  "options": [
+   "Akribie",
+   "Prämisse",
+   "Polemik"
+  ]
+ },
+ {
+  "id": "goe-c2-a3980ae3802c",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "„die Akribie“ bedeutet: ___",
+  "answer": "äußerste Sorgfalt und Genauigkeit",
+  "explanation": {
+   "es": "die Akribie = la meticulosidad.",
+   "de": "die Akribie: äußerste Sorgfalt und Genauigkeit.",
+   "en": "die Akribie = the meticulousness."
+  },
+  "translation": {
+   "es": "„die Akribie“ significa: la meticulosidad.",
+   "en": "„die Akribie“ means: the meticulousness."
+  },
+  "options": [
+   "äußerste Sorgfalt und Genauigkeit",
+   "scharfe, oft unsachliche Kritik",
+   "eine herausragende Fachperson"
+  ]
+ },
+ {
+  "id": "goe-c2-5dfc2d28021c",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "___ Akribie",
+  "answer": "die",
+  "explanation": {
+   "es": "die Akribie (la meticulosidad): el artículo es «die».",
+   "de": "die Akribie.",
+   "en": "die Akribie (the meticulousness): the article is “die”."
+  },
+  "translation": {
+   "es": "la meticulosidad",
+   "en": "the meticulousness"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "das",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-c2-c3f93093a9fc",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "",
+  "answer": "Mit großer Akribie prüfte sie jede Zahl.",
+  "explanation": {
+   "es": "Con gran meticulosidad revisó cada cifra.",
+   "de": "Fachbegriff: die Akribie.",
+   "en": "She checked every figure with great meticulousness."
+  },
+  "translation": {
+   "es": "Con gran meticulosidad revisó cada cifra.",
+   "en": "She checked every figure with great meticulousness."
+  }
+ },
+ {
+  "id": "goe-c2-eb3e63f19182",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "Es ist ein ___, dass mehr Geld automatisch mehr Glück bedeutet.",
+  "answer": "Trugschluss",
+  "explanation": {
+   "es": "der Trugschluss = la falacia.",
+   "de": "der Trugschluss: ein falscher Schluss, der richtig wirkt.",
+   "en": "der Trugschluss = the fallacy."
+  },
+  "translation": {
+   "es": "Es una falacia que más dinero signifique automáticamente más felicidad.",
+   "en": "It's a fallacy that more money automatically means more happiness."
+  },
+  "options": [
+   "Pragmatismus",
+   "Trugschluss",
+   "Euphemismus"
+  ]
+ },
+ {
+  "id": "goe-c2-ac3d542f9902",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "„der Trugschluss“ bedeutet: ___",
+  "answer": "ein falscher Schluss, der richtig wirkt",
+  "explanation": {
+   "es": "der Trugschluss = la falacia.",
+   "de": "der Trugschluss: ein falscher Schluss, der richtig wirkt.",
+   "en": "der Trugschluss = the fallacy."
+  },
+  "translation": {
+   "es": "„der Trugschluss“ significa: la falacia.",
+   "en": "„der Trugschluss“ means: the fallacy."
+  },
+  "options": [
+   "scharfe, oft unsachliche Kritik",
+   "eine unwichtige Kleinigkeit",
+   "ein falscher Schluss, der richtig wirkt"
+  ]
+ },
+ {
+  "id": "goe-c2-1272d17fee20",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "___ Trugschluss",
+  "answer": "der",
+  "explanation": {
+   "es": "der Trugschluss (la falacia): el artículo es «der».",
+   "de": "der Trugschluss.",
+   "en": "der Trugschluss (the fallacy): the article is “der”."
+  },
+  "translation": {
+   "es": "la falacia",
+   "en": "the fallacy"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "das",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-c2-3ee2f2029c72",
+  "level": "G-C2",
+  "kind": "gap",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "der Trugschluss, Plural: die ___",
+  "answer": "Trugschlüsse",
+  "explanation": {
+   "es": "Plural de der Trugschluss: die Trugschlüsse.",
+   "de": "der Trugschluss → die Trugschlüsse.",
+   "en": "Plural of der Trugschluss: die Trugschlüsse."
+  },
+  "translation": {
+   "es": "la falacia (plural)",
+   "en": "the fallacy (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-c2-9034dab56805",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "",
+  "answer": "Es ist ein Trugschluss, dass mehr Geld automatisch mehr Glück bedeutet.",
+  "explanation": {
+   "es": "Es una falacia que más dinero signifique automáticamente más felicidad.",
+   "de": "Fachbegriff: der Trugschluss.",
+   "en": "It's a fallacy that more money automatically means more happiness."
+  },
+  "translation": {
+   "es": "Es una falacia que más dinero signifique automáticamente más felicidad.",
+   "en": "It's a fallacy that more money automatically means more happiness."
+  }
+ },
+ {
+  "id": "goe-c2-88022a4ceef4",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "Die ___ des Erfolgs ist der ständige Druck.",
+  "answer": "Kehrseite",
+  "explanation": {
+   "es": "die Kehrseite = la otra cara.",
+   "de": "die Kehrseite: die negative Seite einer Sache.",
+   "en": "die Kehrseite = the downside."
+  },
+  "translation": {
+   "es": "La otra cara del éxito es la presión constante.",
+   "en": "The downside of success is the constant pressure."
+  },
+  "options": [
+   "Gratwanderung",
+   "Kehrseite",
+   "Ohnmacht"
+  ]
+ },
+ {
+  "id": "goe-c2-5180d5e0c57e",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "„die Kehrseite“ bedeutet: ___",
+  "answer": "die negative Seite einer Sache",
+  "explanation": {
+   "es": "die Kehrseite = la otra cara.",
+   "de": "die Kehrseite: die negative Seite einer Sache.",
+   "en": "die Kehrseite = the downside."
+  },
+  "translation": {
+   "es": "„die Kehrseite“ significa: la otra cara.",
+   "en": "„die Kehrseite“ means: the downside."
+  },
+  "options": [
+   "die charakteristische Art, wie jemand schreibt oder spricht",
+   "ein Widerspruch zwischen zwei Dingen",
+   "die negative Seite einer Sache"
+  ]
+ },
+ {
+  "id": "goe-c2-57cc2305c2b8",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "___ Kehrseite",
+  "answer": "die",
+  "explanation": {
+   "es": "die Kehrseite (la otra cara): el artículo es «die».",
+   "de": "die Kehrseite.",
+   "en": "die Kehrseite (the downside): the article is “die”."
+  },
+  "translation": {
+   "es": "la otra cara",
+   "en": "the downside"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "die",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-c2-12bedc531e68",
+  "level": "G-C2",
+  "kind": "gap",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "die Kehrseite, Plural: die ___",
+  "answer": "Kehrseiten",
+  "explanation": {
+   "es": "Plural de die Kehrseite: die Kehrseiten.",
+   "de": "die Kehrseite → die Kehrseiten.",
+   "en": "Plural of die Kehrseite: die Kehrseiten."
+  },
+  "translation": {
+   "es": "la otra cara (plural)",
+   "en": "the downside (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-c2-5b005e3bbeba",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "",
+  "answer": "Die Kehrseite des Erfolgs ist der ständige Druck.",
+  "explanation": {
+   "es": "La otra cara del éxito es la presión constante.",
+   "de": "Fachbegriff: die Kehrseite.",
+   "en": "The downside of success is the constant pressure."
+  },
+  "translation": {
+   "es": "La otra cara del éxito es la presión constante.",
+   "en": "The downside of success is the constant pressure."
+  }
+ },
+ {
+  "id": "goe-c2-2d3907617ea7",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "Das Urteil schafft einen ___.",
+  "answer": "Präzedenzfall",
+  "explanation": {
+   "es": "der Präzedenzfall = el precedente.",
+   "de": "der Präzedenzfall: ein Fall, an dem sich spätere Fälle orientieren.",
+   "en": "der Präzedenzfall = the precedent."
+  },
+  "translation": {
+   "es": "La sentencia sienta un precedente.",
+   "en": "The ruling sets a precedent."
+  },
+  "options": [
+   "Duktus",
+   "Präzedenzfall",
+   "Euphemismus"
+  ]
+ },
+ {
+  "id": "goe-c2-0e9dbd653d19",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "„der Präzedenzfall“ bedeutet: ___",
+  "answer": "ein Fall, an dem sich spätere Fälle orientieren",
+  "explanation": {
+   "es": "der Präzedenzfall = el precedente.",
+   "de": "der Präzedenzfall: ein Fall, an dem sich spätere Fälle orientieren.",
+   "en": "der Präzedenzfall = the precedent."
+  },
+  "translation": {
+   "es": "„der Präzedenzfall“ significa: el precedente.",
+   "en": "„der Präzedenzfall“ means: the precedent."
+  },
+  "options": [
+   "die Eigenschaft, etwas kurz und genau auszudrücken",
+   "ein tief sitzender, oft unbegründeter Groll",
+   "ein Fall, an dem sich spätere Fälle orientieren"
+  ]
+ },
+ {
+  "id": "goe-c2-beea872fd9f3",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "___ Präzedenzfall",
+  "answer": "der",
+  "explanation": {
+   "es": "der Präzedenzfall (el precedente): el artículo es «der».",
+   "de": "der Präzedenzfall.",
+   "en": "der Präzedenzfall (the precedent): the article is “der”."
+  },
+  "translation": {
+   "es": "el precedente",
+   "en": "the precedent"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "das",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-c2-bb13f4017ae9",
+  "level": "G-C2",
+  "kind": "gap",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "der Präzedenzfall, Plural: die ___",
+  "answer": "Präzedenzfälle",
+  "explanation": {
+   "es": "Plural de der Präzedenzfall: die Präzedenzfälle.",
+   "de": "der Präzedenzfall → die Präzedenzfälle.",
+   "en": "Plural of der Präzedenzfall: die Präzedenzfälle."
+  },
+  "translation": {
+   "es": "el precedente (plural)",
+   "en": "the precedent (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-c2-5125ee705f35",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "",
+  "answer": "Das Urteil schafft einen Präzedenzfall.",
+  "explanation": {
+   "es": "La sentencia sienta un precedente.",
+   "de": "Fachbegriff: der Präzedenzfall.",
+   "en": "The ruling sets a precedent."
+  },
+  "translation": {
+   "es": "La sentencia sienta un precedente.",
+   "en": "The ruling sets a precedent."
+  }
+ },
+ {
+  "id": "goe-c2-6635e3f43f0f",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "Die Ärztin steckt in einem moralischen ___.",
+  "answer": "Dilemma",
+  "explanation": {
+   "es": "das Dilemma = el dilema.",
+   "de": "das Dilemma: eine Lage, in der jede Wahl Nachteile hat.",
+   "en": "das Dilemma = the dilemma."
+  },
+  "translation": {
+   "es": "La médica está en un dilema moral.",
+   "en": "The doctor is in a moral dilemma."
+  },
+  "options": [
+   "Handtuch werfen",
+   "Ressentiment",
+   "Dilemma"
+  ]
+ },
+ {
+  "id": "goe-c2-77839fbee04c",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "„das Dilemma“ bedeutet: ___",
+  "answer": "eine Lage, in der jede Wahl Nachteile hat",
+  "explanation": {
+   "es": "das Dilemma = el dilema.",
+   "de": "das Dilemma: eine Lage, in der jede Wahl Nachteile hat.",
+   "en": "das Dilemma = the dilemma."
+  },
+  "translation": {
+   "es": "„das Dilemma“ significa: el dilema.",
+   "en": "„das Dilemma“ means: the dilemma."
+  },
+  "options": [
+   "ein tief sitzender, oft unbegründeter Groll",
+   "ein Widerspruch zwischen zwei Dingen",
+   "eine Lage, in der jede Wahl Nachteile hat"
+  ]
+ },
+ {
+  "id": "goe-c2-3e70f4bc1ea8",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "___ Dilemma",
+  "answer": "das",
+  "explanation": {
+   "es": "das Dilemma (el dilema): el artículo es «das».",
+   "de": "das Dilemma.",
+   "en": "das Dilemma (the dilemma): the article is “das”."
+  },
+  "translation": {
+   "es": "el dilema",
+   "en": "the dilemma"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "der",
+   "das"
+  ]
+ },
+ {
+  "id": "goe-c2-c44fb790fde5",
+  "level": "G-C2",
+  "kind": "gap",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "das Dilemma, Plural: die ___",
+  "answer": "Dilemmata",
+  "explanation": {
+   "es": "Plural de das Dilemma: die Dilemmata.",
+   "de": "das Dilemma → die Dilemmata.",
+   "en": "Plural of das Dilemma: die Dilemmata."
+  },
+  "translation": {
+   "es": "el dilema (plural)",
+   "en": "the dilemma (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-c2-a59eaeefbf5b",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "",
+  "answer": "Die Ärztin steckt in einem moralischen Dilemma.",
+  "explanation": {
+   "es": "La médica está en un dilema moral.",
+   "de": "Fachbegriff: das Dilemma.",
+   "en": "The doctor is in a moral dilemma."
+  },
+  "translation": {
+   "es": "La médica está en un dilema moral.",
+   "en": "The doctor is in a moral dilemma."
+  }
+ },
+ {
+  "id": "goe-c2-b09b593430be",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "Der Professor gilt als ___ auf seinem Gebiet.",
+  "answer": "Koryphäe",
+  "explanation": {
+   "es": "die Koryphäe = la eminencia.",
+   "de": "die Koryphäe: eine herausragende Fachperson.",
+   "en": "die Koryphäe = the leading expert."
+  },
+  "translation": {
+   "es": "El profesor es considerado una eminencia en su campo.",
+   "en": "The professor is regarded as a leading expert in his field."
+  },
+  "options": [
+   "Hybris",
+   "Koryphäe",
+   "Lappalie"
+  ]
+ },
+ {
+  "id": "goe-c2-fd6b5be037f3",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "„die Koryphäe“ bedeutet: ___",
+  "answer": "eine herausragende Fachperson",
+  "explanation": {
+   "es": "die Koryphäe = la eminencia.",
+   "de": "die Koryphäe: eine herausragende Fachperson.",
+   "en": "die Koryphäe = the leading expert."
+  },
+  "translation": {
+   "es": "„die Koryphäe“ significa: la eminencia.",
+   "en": "„die Koryphäe“ means: the leading expert."
+  },
+  "options": [
+   "eine herausragende Fachperson",
+   "eine übliche Verhaltensweise",
+   "eine unangenehme, schwierige Lage"
+  ]
+ },
+ {
+  "id": "goe-c2-d8cb52ab1590",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "___ Koryphäe",
+  "answer": "die",
+  "explanation": {
+   "es": "die Koryphäe (la eminencia): el artículo es «die».",
+   "de": "die Koryphäe.",
+   "en": "die Koryphäe (the leading expert): the article is “die”."
+  },
+  "translation": {
+   "es": "la eminencia",
+   "en": "the leading expert"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "der",
+   "das"
+  ]
+ },
+ {
+  "id": "goe-c2-c9a8840eb02d",
+  "level": "G-C2",
+  "kind": "gap",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "die Koryphäe, Plural: die ___",
+  "answer": "Koryphäen",
+  "explanation": {
+   "es": "Plural de die Koryphäe: die Koryphäen.",
+   "de": "die Koryphäe → die Koryphäen.",
+   "en": "Plural of die Koryphäe: die Koryphäen."
+  },
+  "translation": {
+   "es": "la eminencia (plural)",
+   "en": "the leading expert (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-c2-0fb93ed29132",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "",
+  "answer": "Der Professor gilt als Koryphäe auf seinem Gebiet.",
+  "explanation": {
+   "es": "El profesor es considerado una eminencia en su campo.",
+   "de": "Fachbegriff: die Koryphäe.",
+   "en": "The professor is regarded as a leading expert in his field."
+  },
+  "translation": {
+   "es": "El profesor es considerado una eminencia en su campo.",
+   "en": "The professor is regarded as a leading expert in his field."
+  }
+ },
+ {
+  "id": "goe-c2-2e5cf6a25efa",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "Sie streiten sich wegen jeder ___.",
+  "answer": "Lappalie",
+  "explanation": {
+   "es": "die Lappalie = la nimiedad.",
+   "de": "die Lappalie: eine unwichtige Kleinigkeit.",
+   "en": "die Lappalie = the trifle."
+  },
+  "translation": {
+   "es": "Se pelean por cualquier nimiedad.",
+   "en": "They argue over every trifle."
+  },
+  "options": [
+   "Kehrseite",
+   "Koryphäe",
+   "Lappalie"
+  ]
+ },
+ {
+  "id": "goe-c2-686c905a73d6",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "„die Lappalie“ bedeutet: ___",
+  "answer": "eine unwichtige Kleinigkeit",
+  "explanation": {
+   "es": "die Lappalie = la nimiedad.",
+   "de": "die Lappalie: eine unwichtige Kleinigkeit.",
+   "en": "die Lappalie = the trifle."
+  },
+  "translation": {
+   "es": "„die Lappalie“ significa: la nimiedad.",
+   "en": "„die Lappalie“ means: the trifle."
+  },
+  "options": [
+   "ein falscher Schluss, der richtig wirkt",
+   "eine unwichtige Kleinigkeit",
+   "ein Widerspruch zwischen zwei Dingen"
+  ]
+ },
+ {
+  "id": "goe-c2-6bacc293357a",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "___ Lappalie",
+  "answer": "die",
+  "explanation": {
+   "es": "die Lappalie (la nimiedad): el artículo es «die».",
+   "de": "die Lappalie.",
+   "en": "die Lappalie (the trifle): the article is “die”."
+  },
+  "translation": {
+   "es": "la nimiedad",
+   "en": "the trifle"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "der",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-c2-bf08b361633b",
+  "level": "G-C2",
+  "kind": "gap",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "die Lappalie, Plural: die ___",
+  "answer": "Lappalien",
+  "explanation": {
+   "es": "Plural de die Lappalie: die Lappalien.",
+   "de": "die Lappalie → die Lappalien.",
+   "en": "Plural of die Lappalie: die Lappalien."
+  },
+  "translation": {
+   "es": "la nimiedad (plural)",
+   "en": "the trifle (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-c2-3fd3c6b502f4",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "",
+  "answer": "Sie streiten sich wegen jeder Lappalie.",
+  "explanation": {
+   "es": "Se pelean por cualquier nimiedad.",
+   "de": "Fachbegriff: die Lappalie.",
+   "en": "They argue over every trifle."
+  },
+  "translation": {
+   "es": "Se pelean por cualquier nimiedad.",
+   "en": "They argue over every trifle."
+  }
+ },
+ {
+  "id": "goe-c2-9bbf27aa464a",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "Mit seiner Lüge hat er sich in die ___ gebracht.",
+  "answer": "Bredouille",
+  "explanation": {
+   "es": "die Bredouille = el aprieto.",
+   "de": "die Bredouille: eine unangenehme, schwierige Lage.",
+   "en": "die Bredouille = the predicament."
+  },
+  "translation": {
+   "es": "Con su mentira se metió en un aprieto.",
+   "en": "He got himself into a predicament with his lie."
+  },
+  "options": [
+   "Ambiguität",
+   "Bredouille",
+   "Lesart"
+  ]
+ },
+ {
+  "id": "goe-c2-98a9f205fc01",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "„die Bredouille“ bedeutet: ___",
+  "answer": "eine unangenehme, schwierige Lage",
+  "explanation": {
+   "es": "die Bredouille = el aprieto.",
+   "de": "die Bredouille: eine unangenehme, schwierige Lage.",
+   "en": "die Bredouille = the predicament."
+  },
+  "translation": {
+   "es": "„die Bredouille“ significa: el aprieto.",
+   "en": "„die Bredouille“ means: the predicament."
+  },
+  "options": [
+   "eine übliche Verhaltensweise",
+   "eine unangenehme, schwierige Lage",
+   "eine Haltung, die sich an praktischen Lösungen orientiert"
+  ]
+ },
+ {
+  "id": "goe-c2-65c856c98e7c",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "___ Bredouille",
+  "answer": "die",
+  "explanation": {
+   "es": "die Bredouille (el aprieto): el artículo es «die».",
+   "de": "die Bredouille.",
+   "en": "die Bredouille (the predicament): the article is “die”."
+  },
+  "translation": {
+   "es": "el aprieto",
+   "en": "the predicament"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "die",
+   "das"
+  ]
+ },
+ {
+  "id": "goe-c2-74646331a152",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "",
+  "answer": "Mit seiner Lüge hat er sich in die Bredouille gebracht.",
+  "explanation": {
+   "es": "Con su mentira se metió en un aprieto.",
+   "de": "Fachbegriff: die Bredouille.",
+   "en": "He got himself into a predicament with his lie."
+  },
+  "translation": {
+   "es": "Con su mentira se metió en un aprieto.",
+   "en": "He got himself into a predicament with his lie."
+  }
+ },
+ {
+  "id": "goe-c2-d47f82265024",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "Weniger ist mehr: Das ist ihr ___.",
+  "answer": "Credo",
+  "explanation": {
+   "es": "das Credo = el credo.",
+   "de": "das Credo: ein Grundsatz, nach dem man lebt.",
+   "en": "das Credo = the creed."
+  },
+  "translation": {
+   "es": "Menos es más: ese es su credo.",
+   "en": "Less is more: that is her creed."
+  },
+  "options": [
+   "Credo",
+   "Dilemma",
+   "Ressentiment"
+  ]
+ },
+ {
+  "id": "goe-c2-bd62e22c91d9",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "„das Credo“ bedeutet: ___",
+  "answer": "ein Grundsatz, nach dem man lebt",
+  "explanation": {
+   "es": "das Credo = el credo.",
+   "de": "das Credo: ein Grundsatz, nach dem man lebt.",
+   "en": "das Credo = the creed."
+  },
+  "translation": {
+   "es": "„das Credo“ significa: el credo.",
+   "en": "„das Credo“ means: the creed."
+  },
+  "options": [
+   "maßlose Selbstüberschätzung",
+   "die Eigenschaft, etwas kurz und genau auszudrücken",
+   "ein Grundsatz, nach dem man lebt"
+  ]
+ },
+ {
+  "id": "goe-c2-f87cf0123382",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "___ Credo",
+  "answer": "das",
+  "explanation": {
+   "es": "das Credo (el credo): el artículo es «das».",
+   "de": "das Credo.",
+   "en": "das Credo (the creed): the article is “das”."
+  },
+  "translation": {
+   "es": "el credo",
+   "en": "the creed"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "der",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-c2-d922d385df57",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Abstrakte Begriffe",
+  "sentence": "",
+  "answer": "Weniger ist mehr: Das ist ihr Credo.",
+  "explanation": {
+   "es": "Menos es más: ese es su credo.",
+   "de": "Fachbegriff: das Credo.",
+   "en": "Less is more: that is her creed."
+  },
+  "translation": {
+   "es": "Menos es más: ese es su credo.",
+   "en": "Less is more: that is her creed."
+  }
+ },
+ {
+  "id": "goe-c2-5836c828b74c",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "Mit solchen Bemerkungen kann man leicht ins Fettnäpfchen ___.",
+  "answer": "treten",
+  "explanation": {
+   "es": "ins Fettnäpfchen treten = meter la pata.",
+   "de": "ins Fettnäpfchen treten: etwas Peinliches oder Unpassendes sagen oder tun.",
+   "en": "ins Fettnäpfchen treten = to put one's foot in it."
+  },
+  "translation": {
+   "es": "Con comentarios así uno puede meter la pata fácilmente.",
+   "en": "With remarks like that you can easily put your foot in it."
+  },
+  "options": [
+   "spielen",
+   "treten",
+   "vereinnahmen"
+  ]
+ },
+ {
+  "id": "goe-c2-7935c4c33726",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "„ins Fettnäpfchen treten“ bedeutet: ___",
+  "answer": "etwas Peinliches oder Unpassendes sagen oder tun",
+  "explanation": {
+   "es": "ins Fettnäpfchen treten = meter la pata.",
+   "de": "ins Fettnäpfchen treten: etwas Peinliches oder Unpassendes sagen oder tun.",
+   "en": "ins Fettnäpfchen treten = to put one's foot in it."
+  },
+  "translation": {
+   "es": "„ins Fettnäpfchen treten“ significa: meter la pata.",
+   "en": "„ins Fettnäpfchen treten“ means: to put one's foot in it."
+  },
+  "options": [
+   "von anderen nachgeahmt werden",
+   "etwas für die eigenen Zwecke benutzen",
+   "etwas Peinliches oder Unpassendes sagen oder tun"
+  ]
+ },
+ {
+  "id": "goe-c2-3ae6a806e546",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "„meter la pata“ heißt auf Deutsch: ___",
+  "answer": "ins Fettnäpfchen treten",
+  "explanation": {
+   "es": "ins Fettnäpfchen treten = meter la pata.",
+   "de": "ins Fettnäpfchen treten: etwas Peinliches oder Unpassendes sagen oder tun.",
+   "en": "ins Fettnäpfchen treten = to put one's foot in it."
+  },
+  "translation": {
+   "es": "«meter la pata» en alemán: ins Fettnäpfchen treten.",
+   "en": "“to put one's foot in it” in German: ins Fettnäpfchen treten."
+  },
+  "options": [
+   "den Nagel auf den Kopf treffen",
+   "ins Fettnäpfchen treten",
+   "jemandem den Rücken stärken"
+  ]
+ },
+ {
+  "id": "goe-c2-0032969d52a3",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Redewendungen",
+  "sentence": "",
+  "answer": "Mit solchen Bemerkungen kann man leicht ins Fettnäpfchen treten.",
+  "explanation": {
+   "es": "Con comentarios así uno puede meter la pata fácilmente.",
+   "de": "Fachbegriff: ins Fettnäpfchen treten.",
+   "en": "With remarks like that you can easily put your foot in it."
+  },
+  "translation": {
+   "es": "Con comentarios así uno puede meter la pata fácilmente.",
+   "en": "With remarks like that you can easily put your foot in it."
+  }
+ },
+ {
+  "id": "goe-c2-11032be2eb51",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "Die Vorteile ___ auf der Hand.",
+  "answer": "liegen",
+  "explanation": {
+   "es": "auf der Hand liegen = ser evidente.",
+   "de": "auf der Hand liegen: ganz klar sein.",
+   "en": "auf der Hand liegen = to be obvious."
+  },
+  "translation": {
+   "es": "Las ventajas son evidentes.",
+   "en": "The advantages are obvious."
+  },
+  "options": [
+   "verklären",
+   "stoßen",
+   "liegen"
+  ]
+ },
+ {
+  "id": "goe-c2-c50ea12a281f",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "„auf der Hand liegen“ bedeutet: ___",
+  "answer": "ganz klar sein",
+  "explanation": {
+   "es": "auf der Hand liegen = ser evidente.",
+   "de": "auf der Hand liegen: ganz klar sein.",
+   "en": "auf der Hand liegen = to be obvious."
+  },
+  "translation": {
+   "es": "„auf der Hand liegen“ significa: ser evidente.",
+   "en": "„auf der Hand liegen“ means: to be obvious."
+  },
+  "options": [
+   "keine Wirkung haben",
+   "etwas für die eigenen Zwecke benutzen",
+   "ganz klar sein"
+  ]
+ },
+ {
+  "id": "goe-c2-1900707089a4",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "„ser evidente“ heißt auf Deutsch: ___",
+  "answer": "auf der Hand liegen",
+  "explanation": {
+   "es": "auf der Hand liegen = ser evidente.",
+   "de": "auf der Hand liegen: ganz klar sein.",
+   "en": "auf der Hand liegen = to be obvious."
+  },
+  "translation": {
+   "es": "«ser evidente» en alemán: auf der Hand liegen.",
+   "en": "“to be obvious” in German: auf der Hand liegen."
+  },
+  "options": [
+   "vereinnahmen",
+   "über den Tellerrand schauen",
+   "auf der Hand liegen"
+  ]
+ },
+ {
+  "id": "goe-c2-78f5f083085b",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Redewendungen",
+  "sentence": "",
+  "answer": "Die Vorteile liegen auf der Hand.",
+  "explanation": {
+   "es": "Las ventajas son evidentes.",
+   "de": "Fachbegriff: auf der Hand liegen.",
+   "en": "The advantages are obvious."
+  },
+  "translation": {
+   "es": "Las ventajas son evidentes.",
+   "en": "The advantages are obvious."
+  }
+ },
+ {
+  "id": "goe-c2-08ac397e73a0",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "Die Regierung will die Reform nicht länger auf die lange Bank ___.",
+  "answer": "schieben",
+  "explanation": {
+   "es": "etwas auf die lange Bank schieben = dejar algo para después.",
+   "de": "etwas auf die lange Bank schieben: etwas immer wieder verschieben.",
+   "en": "etwas auf die lange Bank schieben = to put something off."
+  },
+  "translation": {
+   "es": "El gobierno ya no quiere posponer la reforma.",
+   "en": "The government no longer wants to put off the reform."
+  },
+  "options": [
+   "schieben",
+   "anmaßen",
+   "revidieren"
+  ]
+ },
+ {
+  "id": "goe-c2-f19a76092a5a",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "„etwas auf die lange Bank schieben“ bedeutet: ___",
+  "answer": "etwas immer wieder verschieben",
+  "explanation": {
+   "es": "etwas auf die lange Bank schieben = dejar algo para después.",
+   "de": "etwas auf die lange Bank schieben: etwas immer wieder verschieben.",
+   "en": "etwas auf die lange Bank schieben = to put something off."
+  },
+  "translation": {
+   "es": "„etwas auf die lange Bank schieben“ significa: dejar algo para después.",
+   "en": "„etwas auf die lange Bank schieben“ means: to put something off."
+  },
+  "options": [
+   "sachlich feststellen",
+   "von anderen nachgeahmt werden",
+   "etwas immer wieder verschieben"
+  ]
+ },
+ {
+  "id": "goe-c2-7e50d2c60140",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "„dejar algo para después“ heißt auf Deutsch: ___",
+  "answer": "etwas auf die lange Bank schieben",
+  "explanation": {
+   "es": "etwas auf die lange Bank schieben = dejar algo para después.",
+   "de": "etwas auf die lange Bank schieben: etwas immer wieder verschieben.",
+   "en": "etwas auf die lange Bank schieben = to put something off."
+  },
+  "translation": {
+   "es": "«dejar algo para después» en alemán: etwas auf die lange Bank schieben.",
+   "en": "“to put something off” in German: etwas auf die lange Bank schieben."
+  },
+  "options": [
+   "etwas auf die lange Bank schieben",
+   "revidieren",
+   "verklären"
+  ]
+ },
+ {
+  "id": "goe-c2-9dc75fce17b0",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Redewendungen",
+  "sentence": "",
+  "answer": "Die Regierung will die Reform nicht länger auf die lange Bank schieben.",
+  "explanation": {
+   "es": "El gobierno ya no quiere posponer la reforma.",
+   "de": "Fachbegriff: etwas auf die lange Bank schieben.",
+   "en": "The government no longer wants to put off the reform."
+  },
+  "translation": {
+   "es": "El gobierno ya no quiere posponer la reforma.",
+   "en": "The government no longer wants to put off the reform."
+  }
+ },
+ {
+  "id": "goe-c2-335feb147636",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "Mit dieser Analyse ___ sie den Nagel auf den Kopf.",
+  "answer": "trifft",
+  "explanation": {
+   "es": "den Nagel auf den Kopf treffen = dar en el clavo.",
+   "de": "den Nagel auf den Kopf treffen: genau das Richtige sagen.",
+   "en": "den Nagel auf den Kopf treffen = to hit the nail on the head."
+  },
+  "translation": {
+   "es": "Con este análisis da en el clavo.",
+   "en": "With this analysis she hits the nail on the head."
+  },
+  "options": [
+   "machen",
+   "trifft",
+   "fallen"
+  ]
+ },
+ {
+  "id": "goe-c2-e5b98463d015",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "„den Nagel auf den Kopf treffen“ bedeutet: ___",
+  "answer": "genau das Richtige sagen",
+  "explanation": {
+   "es": "den Nagel auf den Kopf treffen = dar en el clavo.",
+   "de": "den Nagel auf den Kopf treffen: genau das Richtige sagen.",
+   "en": "den Nagel auf den Kopf treffen = to hit the nail on the head."
+  },
+  "translation": {
+   "es": "„den Nagel auf den Kopf treffen“ significa: dar en el clavo.",
+   "en": "„den Nagel auf den Kopf treffen“ means: to hit the nail on the head."
+  },
+  "options": [
+   "etwas bemängeln",
+   "sich ein Recht nehmen, das einem nicht zusteht",
+   "genau das Richtige sagen"
+  ]
+ },
+ {
+  "id": "goe-c2-80b354fff81d",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "„dar en el clavo“ heißt auf Deutsch: ___",
+  "answer": "den Nagel auf den Kopf treffen",
+  "explanation": {
+   "es": "den Nagel auf den Kopf treffen = dar en el clavo.",
+   "de": "den Nagel auf den Kopf treffen: genau das Richtige sagen.",
+   "en": "den Nagel auf den Kopf treffen = to hit the nail on the head."
+  },
+  "translation": {
+   "es": "«dar en el clavo» en alemán: den Nagel auf den Kopf treffen.",
+   "en": "“to hit the nail on the head” in German: den Nagel auf den Kopf treffen."
+  },
+  "options": [
+   "Schule machen",
+   "den Nagel auf den Kopf treffen",
+   "jemandem den Rücken stärken"
+  ]
+ },
+ {
+  "id": "goe-c2-8c844ebff911",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Redewendungen",
+  "sentence": "",
+  "answer": "Mit dieser Analyse trifft sie den Nagel auf den Kopf.",
+  "explanation": {
+   "es": "Con este análisis da en el clavo.",
+   "de": "Fachbegriff: den Nagel auf den Kopf treffen.",
+   "en": "With this analysis she hits the nail on the head."
+  },
+  "translation": {
+   "es": "Con este análisis da en el clavo.",
+   "en": "With this analysis she hits the nail on the head."
+  }
+ },
+ {
+  "id": "goe-c2-2768ae9cff08",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "Die Fraktion will der Ministerin den Rücken ___.",
+  "answer": "stärken",
+  "explanation": {
+   "es": "jemandem den Rücken stärken = respaldar a alguien.",
+   "de": "jemandem den Rücken stärken: jemanden unterstützen.",
+   "en": "jemandem den Rücken stärken = to back someone."
+  },
+  "translation": {
+   "es": "La bancada quiere respaldar a la ministra.",
+   "en": "The parliamentary group wants to back the minister."
+  },
+  "options": [
+   "verklären",
+   "anmaßen",
+   "stärken"
+  ]
+ },
+ {
+  "id": "goe-c2-87403da9632e",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "„jemandem den Rücken stärken“ bedeutet: ___",
+  "answer": "jemanden unterstützen",
+  "explanation": {
+   "es": "jemandem den Rücken stärken = respaldar a alguien.",
+   "de": "jemandem den Rücken stärken: jemanden unterstützen.",
+   "en": "jemandem den Rücken stärken = to back someone."
+  },
+  "translation": {
+   "es": "„jemandem den Rücken stärken“ significa: respaldar a alguien.",
+   "en": "„jemandem den Rücken stärken“ means: to back someone."
+  },
+  "options": [
+   "etwas Peinliches oder Unpassendes sagen oder tun",
+   "jemanden unterstützen",
+   "jemandem die unangenehme Wahrheit sagen"
+  ]
+ },
+ {
+  "id": "goe-c2-4edcc52b91ee",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "„respaldar a alguien“ heißt auf Deutsch: ___",
+  "answer": "jemandem den Rücken stärken",
+  "explanation": {
+   "es": "jemandem den Rücken stärken = respaldar a alguien.",
+   "de": "jemandem den Rücken stärken: jemanden unterstützen.",
+   "en": "jemandem den Rücken stärken = to back someone."
+  },
+  "translation": {
+   "es": "«respaldar a alguien» en alemán: jemandem den Rücken stärken.",
+   "en": "“to back someone” in German: jemandem den Rücken stärken."
+  },
+  "options": [
+   "mit offenen Karten spielen",
+   "ins Fettnäpfchen treten",
+   "jemandem den Rücken stärken"
+  ]
+ },
+ {
+  "id": "goe-c2-6843b80e92c7",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Redewendungen",
+  "sentence": "",
+  "answer": "Die Fraktion will der Ministerin den Rücken stärken.",
+  "explanation": {
+   "es": "La bancada quiere respaldar a la ministra.",
+   "de": "Fachbegriff: jemandem den Rücken stärken.",
+   "en": "The parliamentary group wants to back the minister."
+  },
+  "translation": {
+   "es": "La bancada quiere respaldar a la ministra.",
+   "en": "The parliamentary group wants to back the minister."
+  }
+ },
+ {
+  "id": "goe-c2-f84229f89584",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "Bei den Verhandlungen sollten alle mit offenen Karten ___.",
+  "answer": "spielen",
+  "explanation": {
+   "es": "mit offenen Karten spielen = jugar limpio.",
+   "de": "mit offenen Karten spielen: ehrlich und transparent handeln.",
+   "en": "mit offenen Karten spielen = to put one's cards on the table."
+  },
+  "translation": {
+   "es": "En las negociaciones todos deberían jugar limpio.",
+   "en": "Everyone should put their cards on the table in negotiations."
+  },
+  "options": [
+   "stoßen",
+   "spielen",
+   "liegen"
+  ]
+ },
+ {
+  "id": "goe-c2-74eeaa6c0301",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "„mit offenen Karten spielen“ bedeutet: ___",
+  "answer": "ehrlich und transparent handeln",
+  "explanation": {
+   "es": "mit offenen Karten spielen = jugar limpio.",
+   "de": "mit offenen Karten spielen: ehrlich und transparent handeln.",
+   "en": "mit offenen Karten spielen = to put one's cards on the table."
+  },
+  "translation": {
+   "es": "„mit offenen Karten spielen“ significa: jugar limpio.",
+   "en": "„mit offenen Karten spielen“ means: to put one's cards on the table."
+  },
+  "options": [
+   "wichtig sein für ein Ergebnis",
+   "ehrlich und transparent handeln",
+   "über den eigenen Bereich hinausdenken"
+  ]
+ },
+ {
+  "id": "goe-c2-fff8ddad1ef2",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "„jugar limpio“ heißt auf Deutsch: ___",
+  "answer": "mit offenen Karten spielen",
+  "explanation": {
+   "es": "mit offenen Karten spielen = jugar limpio.",
+   "de": "mit offenen Karten spielen: ehrlich und transparent handeln.",
+   "en": "mit offenen Karten spielen = to put one's cards on the table."
+  },
+  "translation": {
+   "es": "«jugar limpio» en alemán: mit offenen Karten spielen.",
+   "en": "“to put one's cards on the table” in German: mit offenen Karten spielen."
+  },
+  "options": [
+   "Schule machen",
+   "mit offenen Karten spielen",
+   "erörtern"
+  ]
+ },
+ {
+  "id": "goe-c2-21611e7756cf",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Redewendungen",
+  "sentence": "",
+  "answer": "Bei den Verhandlungen sollten alle mit offenen Karten spielen.",
+  "explanation": {
+   "es": "En las negociaciones todos deberían jugar limpio.",
+   "de": "Fachbegriff: mit offenen Karten spielen.",
+   "en": "Everyone should put their cards on the table in negotiations."
+  },
+  "translation": {
+   "es": "En las negociaciones todos deberían jugar limpio.",
+   "en": "Everyone should put their cards on the table in negotiations."
+  }
+ },
+ {
+  "id": "goe-c2-2a14887a34f3",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "Gute Forscher ___ über den Tellerrand.",
+  "answer": "schauen",
+  "explanation": {
+   "es": "über den Tellerrand schauen = ver más allá.",
+   "de": "über den Tellerrand schauen: über den eigenen Bereich hinausdenken.",
+   "en": "über den Tellerrand schauen = to think outside the box."
+  },
+  "translation": {
+   "es": "Los buenos investigadores ven más allá de su campo.",
+   "en": "Good researchers look beyond their own field."
+  },
+  "options": [
+   "schauen",
+   "fallen",
+   "vereinnahmen"
+  ]
+ },
+ {
+  "id": "goe-c2-1dfcf9aac6a2",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "„über den Tellerrand schauen“ bedeutet: ___",
+  "answer": "über den eigenen Bereich hinausdenken",
+  "explanation": {
+   "es": "über den Tellerrand schauen = ver más allá.",
+   "de": "über den Tellerrand schauen: über den eigenen Bereich hinausdenken.",
+   "en": "über den Tellerrand schauen = to think outside the box."
+  },
+  "translation": {
+   "es": "„über den Tellerrand schauen“ significa: ver más allá.",
+   "en": "„über den Tellerrand schauen“ means: to think outside the box."
+  },
+  "options": [
+   "nicht gehört oder beachtet werden",
+   "über den eigenen Bereich hinausdenken",
+   "genau das Richtige sagen"
+  ]
+ },
+ {
+  "id": "goe-c2-36a601c7912d",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "„ver más allá“ heißt auf Deutsch: ___",
+  "answer": "über den Tellerrand schauen",
+  "explanation": {
+   "es": "über den Tellerrand schauen = ver más allá.",
+   "de": "über den Tellerrand schauen: über den eigenen Bereich hinausdenken.",
+   "en": "über den Tellerrand schauen = to think outside the box."
+  },
+  "translation": {
+   "es": "«ver más allá» en alemán: über den Tellerrand schauen.",
+   "en": "“to think outside the box” in German: über den Tellerrand schauen."
+  },
+  "options": [
+   "über den Tellerrand schauen",
+   "auf der Hand liegen",
+   "erörtern"
+  ]
+ },
+ {
+  "id": "goe-c2-e1869799cedc",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Redewendungen",
+  "sentence": "",
+  "answer": "Gute Forscher schauen über den Tellerrand.",
+  "explanation": {
+   "es": "Los buenos investigadores ven más allá de su campo.",
+   "de": "Fachbegriff: über den Tellerrand schauen.",
+   "en": "Good researchers look beyond their own field."
+  },
+  "translation": {
+   "es": "Los buenos investigadores ven más allá de su campo.",
+   "en": "Good researchers look beyond their own field."
+  }
+ },
+ {
+  "id": "goe-c2-bc3f0724b2f5",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "Der Konzern wollte den Skandal unter den Teppich ___.",
+  "answer": "kehren",
+  "explanation": {
+   "es": "etwas unter den Teppich kehren = barrer algo bajo la alfombra.",
+   "de": "etwas unter den Teppich kehren: etwas Unangenehmes verheimlichen.",
+   "en": "etwas unter den Teppich kehren = to sweep something under the carpet."
+  },
+  "translation": {
+   "es": "El consorcio quería barrer el escándalo bajo la alfombra.",
+   "en": "The corporation wanted to sweep the scandal under the carpet."
+  },
+  "options": [
+   "stärken",
+   "stoßen",
+   "kehren"
+  ]
+ },
+ {
+  "id": "goe-c2-0349068758d3",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "„etwas unter den Teppich kehren“ bedeutet: ___",
+  "answer": "etwas Unangenehmes verheimlichen",
+  "explanation": {
+   "es": "etwas unter den Teppich kehren = barrer algo bajo la alfombra.",
+   "de": "etwas unter den Teppich kehren: etwas Unangenehmes verheimlichen.",
+   "en": "etwas unter den Teppich kehren = to sweep something under the carpet."
+  },
+  "translation": {
+   "es": "„etwas unter den Teppich kehren“ significa: barrer algo bajo la alfombra.",
+   "en": "„etwas unter den Teppich kehren“ means: to sweep something under the carpet."
+  },
+  "options": [
+   "etwas indirekt nahelegen",
+   "jemandem die unangenehme Wahrheit sagen",
+   "etwas Unangenehmes verheimlichen"
+  ]
+ },
+ {
+  "id": "goe-c2-861746508b56",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "„barrer algo bajo la alfombra“ heißt auf Deutsch: ___",
+  "answer": "etwas unter den Teppich kehren",
+  "explanation": {
+   "es": "etwas unter den Teppich kehren = barrer algo bajo la alfombra.",
+   "de": "etwas unter den Teppich kehren: etwas Unangenehmes verheimlichen.",
+   "en": "etwas unter den Teppich kehren = to sweep something under the carpet."
+  },
+  "translation": {
+   "es": "«barrer algo bajo la alfombra» en alemán: etwas unter den Teppich kehren.",
+   "en": "“to sweep something under the carpet” in German: etwas unter den Teppich kehren."
+  },
+  "options": [
+   "ins Gewicht fallen",
+   "verklären",
+   "etwas unter den Teppich kehren"
+  ]
+ },
+ {
+  "id": "goe-c2-09e28e4a5d9e",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Redewendungen",
+  "sentence": "",
+  "answer": "Der Konzern wollte den Skandal unter den Teppich kehren.",
+  "explanation": {
+   "es": "El consorcio quería barrer el escándalo bajo la alfombra.",
+   "de": "Fachbegriff: etwas unter den Teppich kehren.",
+   "en": "The corporation wanted to sweep the scandal under the carpet."
+  },
+  "translation": {
+   "es": "El consorcio quería barrer el escándalo bajo la alfombra.",
+   "en": "The corporation wanted to sweep the scandal under the carpet."
+  }
+ },
+ {
+  "id": "goe-c2-ef09203083d5",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "Diese Kosten ___ kaum ins Gewicht.",
+  "answer": "fallen",
+  "explanation": {
+   "es": "ins Gewicht fallen = pesar.",
+   "de": "ins Gewicht fallen: wichtig sein für ein Ergebnis.",
+   "en": "ins Gewicht fallen = to carry weight."
+  },
+  "translation": {
+   "es": "Estos costos apenas pesan.",
+   "en": "These costs hardly matter."
+  },
+  "options": [
+   "anmaßen",
+   "fallen",
+   "einzuschenken"
+  ]
+ },
+ {
+  "id": "goe-c2-ae765802c882",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "„ins Gewicht fallen“ bedeutet: ___",
+  "answer": "wichtig sein für ein Ergebnis",
+  "explanation": {
+   "es": "ins Gewicht fallen = pesar.",
+   "de": "ins Gewicht fallen: wichtig sein für ein Ergebnis.",
+   "en": "ins Gewicht fallen = to carry weight."
+  },
+  "translation": {
+   "es": "„ins Gewicht fallen“ significa: pesar.",
+   "en": "„ins Gewicht fallen“ means: to carry weight."
+  },
+  "options": [
+   "langsam zerstört werden oder schwinden",
+   "wichtig sein für ein Ergebnis",
+   "etwas Negatives verbergen"
+  ]
+ },
+ {
+  "id": "goe-c2-c398403ade4d",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "„pesar“ heißt auf Deutsch: ___",
+  "answer": "ins Gewicht fallen",
+  "explanation": {
+   "es": "ins Gewicht fallen = pesar.",
+   "de": "ins Gewicht fallen: wichtig sein für ein Ergebnis.",
+   "en": "ins Gewicht fallen = to carry weight."
+  },
+  "translation": {
+   "es": "«pesar» en alemán: ins Gewicht fallen.",
+   "en": "“to carry weight” in German: ins Gewicht fallen."
+  },
+  "options": [
+   "ins Gewicht fallen",
+   "etwas unter den Teppich kehren",
+   "ins Fettnäpfchen treten"
+  ]
+ },
+ {
+  "id": "goe-c2-b5605636ceed",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Redewendungen",
+  "sentence": "",
+  "answer": "Diese Kosten fallen kaum ins Gewicht.",
+  "explanation": {
+   "es": "Estos costos apenas pesan.",
+   "de": "Fachbegriff: ins Gewicht fallen.",
+   "en": "These costs hardly matter."
+  },
+  "translation": {
+   "es": "Estos costos apenas pesan.",
+   "en": "These costs hardly matter."
+  }
+ },
+ {
+  "id": "goe-c2-743c43b12347",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "Das Modell könnte bald Schule ___.",
+  "answer": "machen",
+  "explanation": {
+   "es": "Schule machen = sentar precedente.",
+   "de": "Schule machen: von anderen nachgeahmt werden.",
+   "en": "Schule machen = to catch on."
+  },
+  "translation": {
+   "es": "El modelo pronto podría sentar precedente.",
+   "en": "The model could soon catch on."
+  },
+  "options": [
+   "machen",
+   "revidieren",
+   "monieren"
+  ]
+ },
+ {
+  "id": "goe-c2-c6b4f52f6d5e",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "„Schule machen“ bedeutet: ___",
+  "answer": "von anderen nachgeahmt werden",
+  "explanation": {
+   "es": "Schule machen = sentar precedente.",
+   "de": "Schule machen: von anderen nachgeahmt werden.",
+   "en": "Schule machen = to catch on."
+  },
+  "translation": {
+   "es": "„Schule machen“ significa: sentar precedente.",
+   "en": "„Schule machen“ means: to catch on."
+  },
+  "options": [
+   "von anderen nachgeahmt werden",
+   "etwas schöner darstellen, als es war",
+   "ein Thema gründlich besprechen"
+  ]
+ },
+ {
+  "id": "goe-c2-160abf1bb2b4",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "„sentar precedente“ heißt auf Deutsch: ___",
+  "answer": "Schule machen",
+  "explanation": {
+   "es": "Schule machen = sentar precedente.",
+   "de": "Schule machen: von anderen nachgeahmt werden.",
+   "en": "Schule machen = to catch on."
+  },
+  "translation": {
+   "es": "«sentar precedente» en alemán: Schule machen.",
+   "en": "“to catch on” in German: Schule machen."
+  },
+  "options": [
+   "konstatieren",
+   "Schule machen",
+   "etwas auf die lange Bank schieben"
+  ]
+ },
+ {
+  "id": "goe-c2-5dca5d05cf45",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Redewendungen",
+  "sentence": "",
+  "answer": "Das Modell könnte bald Schule machen.",
+  "explanation": {
+   "es": "El modelo pronto podría sentar precedente.",
+   "de": "Fachbegriff: Schule machen.",
+   "en": "The model could soon catch on."
+  },
+  "translation": {
+   "es": "El modelo pronto podría sentar precedente.",
+   "en": "The model could soon catch on."
+  }
+ },
+ {
+  "id": "goe-c2-7066b88bd988",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "Die Warnungen der Experten ___ auf taube Ohren.",
+  "answer": "stoßen",
+  "explanation": {
+   "es": "auf taube Ohren stoßen = caer en oídos sordos.",
+   "de": "auf taube Ohren stoßen: nicht gehört oder beachtet werden.",
+   "en": "auf taube Ohren stoßen = to fall on deaf ears."
+  },
+  "translation": {
+   "es": "Las advertencias de los expertos caen en oídos sordos.",
+   "en": "The experts' warnings fall on deaf ears."
+  },
+  "options": [
+   "stoßen",
+   "schauen",
+   "treten"
+  ]
+ },
+ {
+  "id": "goe-c2-30e88c0331ce",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "„auf taube Ohren stoßen“ bedeutet: ___",
+  "answer": "nicht gehört oder beachtet werden",
+  "explanation": {
+   "es": "auf taube Ohren stoßen = caer en oídos sordos.",
+   "de": "auf taube Ohren stoßen: nicht gehört oder beachtet werden.",
+   "en": "auf taube Ohren stoßen = to fall on deaf ears."
+  },
+  "translation": {
+   "es": "„auf taube Ohren stoßen“ significa: caer en oídos sordos.",
+   "en": "„auf taube Ohren stoßen“ means: to fall on deaf ears."
+  },
+  "options": [
+   "nicht gehört oder beachtet werden",
+   "etwas schöner darstellen, als es war",
+   "etwas Peinliches oder Unpassendes sagen oder tun"
+  ]
+ },
+ {
+  "id": "goe-c2-3bd8db714430",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "„caer en oídos sordos“ heißt auf Deutsch: ___",
+  "answer": "auf taube Ohren stoßen",
+  "explanation": {
+   "es": "auf taube Ohren stoßen = caer en oídos sordos.",
+   "de": "auf taube Ohren stoßen: nicht gehört oder beachtet werden.",
+   "en": "auf taube Ohren stoßen = to fall on deaf ears."
+  },
+  "translation": {
+   "es": "«caer en oídos sordos» en alemán: auf taube Ohren stoßen.",
+   "en": "“to fall on deaf ears” in German: auf taube Ohren stoßen."
+  },
+  "options": [
+   "jemandem den Rücken stärken",
+   "auf der Hand liegen",
+   "auf taube Ohren stoßen"
+  ]
+ },
+ {
+  "id": "goe-c2-42b0e0274fcf",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Redewendungen",
+  "sentence": "",
+  "answer": "Die Warnungen der Experten stoßen auf taube Ohren.",
+  "explanation": {
+   "es": "Las advertencias de los expertos caen en oídos sordos.",
+   "de": "Fachbegriff: auf taube Ohren stoßen.",
+   "en": "The experts' warnings fall on deaf ears."
+  },
+  "translation": {
+   "es": "Las advertencias de los expertos caen en oídos sordos.",
+   "en": "The experts' warnings fall on deaf ears."
+  }
+ },
+ {
+  "id": "goe-c2-81bbbf21247f",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "Nach drei Niederlagen will der Trainer das Handtuch ___.",
+  "answer": "werfen",
+  "explanation": {
+   "es": "das Handtuch werfen = tirar la toalla.",
+   "de": "das Handtuch werfen: aufgeben.",
+   "en": "das Handtuch werfen = to throw in the towel."
+  },
+  "translation": {
+   "es": "Después de tres derrotas el entrenador quiere tirar la toalla.",
+   "en": "After three defeats the coach wants to throw in the towel."
+  },
+  "options": [
+   "werfen",
+   "Ressentiment",
+   "Credo"
+  ]
+ },
+ {
+  "id": "goe-c2-3f87ed0eb5b2",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "„das Handtuch werfen“ bedeutet: ___",
+  "answer": "aufgeben",
+  "explanation": {
+   "es": "das Handtuch werfen = tirar la toalla.",
+   "de": "das Handtuch werfen: aufgeben.",
+   "en": "das Handtuch werfen = to throw in the towel."
+  },
+  "translation": {
+   "es": "„das Handtuch werfen“ significa: tirar la toalla.",
+   "en": "„das Handtuch werfen“ means: to throw in the towel."
+  },
+  "options": [
+   "eine Voraussetzung, von der eine Argumentation ausgeht",
+   "aufgeben",
+   "die typische Denkweise einer Epoche"
+  ]
+ },
+ {
+  "id": "goe-c2-7b054cb35af6",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "___ Handtuch werfen",
+  "answer": "das",
+  "explanation": {
+   "es": "das Handtuch werfen (tirar la toalla): el artículo es «das».",
+   "de": "das Handtuch werfen.",
+   "en": "das Handtuch werfen (to throw in the towel): the article is “das”."
+  },
+  "translation": {
+   "es": "tirar la toalla",
+   "en": "to throw in the towel"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "die",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-c2-6e3f99c9db66",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Redewendungen",
+  "sentence": "",
+  "answer": "Nach drei Niederlagen will der Trainer das Handtuch werfen.",
+  "explanation": {
+   "es": "Después de tres derrotas el entrenador quiere tirar la toalla.",
+   "de": "Fachbegriff: das Handtuch werfen.",
+   "en": "After three defeats the coach wants to throw in the towel."
+  },
+  "translation": {
+   "es": "Después de tres derrotas el entrenador quiere tirar la toalla.",
+   "en": "After three defeats the coach wants to throw in the towel."
+  }
+ },
+ {
+  "id": "goe-c2-376415a778a0",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "Ohne Besichtigung will ich nicht die Katze im Sack ___.",
+  "answer": "kaufen",
+  "explanation": {
+   "es": "die Katze im Sack kaufen = comprar a ciegas.",
+   "de": "die Katze im Sack kaufen: etwas kaufen, ohne es vorher zu prüfen.",
+   "en": "die Katze im Sack kaufen = to buy a pig in a poke."
+  },
+  "translation": {
+   "es": "Sin verla no quiero comprar a ciegas.",
+   "en": "I don't want to buy a pig in a poke without a viewing."
+  },
+  "options": [
+   "kaufen",
+   "Akribie",
+   "Ohnmacht"
+  ]
+ },
+ {
+  "id": "goe-c2-037e799c7f21",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "„die Katze im Sack kaufen“ bedeutet: ___",
+  "answer": "etwas kaufen, ohne es vorher zu prüfen",
+  "explanation": {
+   "es": "die Katze im Sack kaufen = comprar a ciegas.",
+   "de": "die Katze im Sack kaufen: etwas kaufen, ohne es vorher zu prüfen.",
+   "en": "die Katze im Sack kaufen = to buy a pig in a poke."
+  },
+  "translation": {
+   "es": "„die Katze im Sack kaufen“ significa: comprar a ciegas.",
+   "en": "„die Katze im Sack kaufen“ means: to buy a pig in a poke."
+  },
+  "options": [
+   "das Gefühl, nichts tun zu können",
+   "etwas kaufen, ohne es vorher zu prüfen",
+   "aufgeben"
+  ]
+ },
+ {
+  "id": "goe-c2-48b1500dc05d",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "___ Katze im Sack kaufen",
+  "answer": "die",
+  "explanation": {
+   "es": "die Katze im Sack kaufen (comprar a ciegas): el artículo es «die».",
+   "de": "die Katze im Sack kaufen.",
+   "en": "die Katze im Sack kaufen (to buy a pig in a poke): the article is “die”."
+  },
+  "translation": {
+   "es": "comprar a ciegas",
+   "en": "to buy a pig in a poke"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "die",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-c2-8576e145c547",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Redewendungen",
+  "sentence": "",
+  "answer": "Ohne Besichtigung will ich nicht die Katze im Sack kaufen.",
+  "explanation": {
+   "es": "Sin verla no quiero comprar a ciegas.",
+   "de": "Fachbegriff: die Katze im Sack kaufen.",
+   "en": "I don't want to buy a pig in a poke without a viewing."
+  },
+  "translation": {
+   "es": "Sin verla no quiero comprar a ciegas.",
+   "en": "I don't want to buy a pig in a poke without a viewing."
+  }
+ },
+ {
+  "id": "goe-c2-41632fbc50ab",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "Es ist Zeit, den Mitarbeitern reinen Wein ___.",
+  "answer": "einzuschenken",
+  "explanation": {
+   "es": "jemandem reinen Wein einschenken = decirle a alguien la verdad.",
+   "de": "jemandem reinen Wein einschenken: jemandem die unangenehme Wahrheit sagen.",
+   "en": "jemandem reinen Wein einschenken = to tell someone the plain truth."
+  },
+  "translation": {
+   "es": "Es hora de decirles la verdad a los empleados.",
+   "en": "It's time to tell the staff the plain truth."
+  },
+  "options": [
+   "schauen",
+   "einzuschenken",
+   "kehren"
+  ]
+ },
+ {
+  "id": "goe-c2-28e3b56f0e88",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "„jemandem reinen Wein einschenken“ bedeutet: ___",
+  "answer": "jemandem die unangenehme Wahrheit sagen",
+  "explanation": {
+   "es": "jemandem reinen Wein einschenken = decirle a alguien la verdad.",
+   "de": "jemandem reinen Wein einschenken: jemandem die unangenehme Wahrheit sagen.",
+   "en": "jemandem reinen Wein einschenken = to tell someone the plain truth."
+  },
+  "translation": {
+   "es": "„jemandem reinen Wein einschenken“ significa: decirle a alguien la verdad.",
+   "en": "„jemandem reinen Wein einschenken“ means: to tell someone the plain truth."
+  },
+  "options": [
+   "etwas indirekt nahelegen",
+   "etwas Unangenehmes verheimlichen",
+   "jemandem die unangenehme Wahrheit sagen"
+  ]
+ },
+ {
+  "id": "goe-c2-1123e1112ce8",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "„decirle a alguien la verdad“ heißt auf Deutsch: ___",
+  "answer": "jemandem reinen Wein einschenken",
+  "explanation": {
+   "es": "jemandem reinen Wein einschenken = decirle a alguien la verdad.",
+   "de": "jemandem reinen Wein einschenken: jemandem die unangenehme Wahrheit sagen.",
+   "en": "jemandem reinen Wein einschenken = to tell someone the plain truth."
+  },
+  "translation": {
+   "es": "«decirle a alguien la verdad» en alemán: jemandem reinen Wein einschenken.",
+   "en": "“to tell someone the plain truth” in German: jemandem reinen Wein einschenken."
+  },
+  "options": [
+   "etwas unter den Teppich kehren",
+   "jemandem reinen Wein einschenken",
+   "kaschieren"
+  ]
+ },
+ {
+  "id": "goe-c2-6ad222229de6",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Redewendungen",
+  "sentence": "",
+  "answer": "Es ist Zeit, den Mitarbeitern reinen Wein einzuschenken.",
+  "explanation": {
+   "es": "Es hora de decirles la verdad a los empleados.",
+   "de": "Fachbegriff: jemandem reinen Wein einschenken.",
+   "en": "It's time to tell the staff the plain truth."
+  },
+  "translation": {
+   "es": "Es hora de decirles la verdad a los empleados.",
+   "en": "It's time to tell the staff the plain truth."
+  }
+ },
+ {
+  "id": "goe-c2-ae1485229048",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "Die Kritik der Opposition ___ ins Leere.",
+  "answer": "läuft",
+  "explanation": {
+   "es": "ins Leere laufen = quedarse en nada.",
+   "de": "ins Leere laufen: keine Wirkung haben.",
+   "en": "ins Leere laufen = to come to nothing."
+  },
+  "translation": {
+   "es": "La crítica de la oposición se queda en nada.",
+   "en": "The opposition's criticism comes to nothing."
+  },
+  "options": [
+   "läuft",
+   "erörtern",
+   "stoßen"
+  ]
+ },
+ {
+  "id": "goe-c2-f2162a75c2e7",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "„ins Leere laufen“ bedeutet: ___",
+  "answer": "keine Wirkung haben",
+  "explanation": {
+   "es": "ins Leere laufen = quedarse en nada.",
+   "de": "ins Leere laufen: keine Wirkung haben.",
+   "en": "ins Leere laufen = to come to nothing."
+  },
+  "translation": {
+   "es": "„ins Leere laufen“ significa: quedarse en nada.",
+   "en": "„ins Leere laufen“ means: to come to nothing."
+  },
+  "options": [
+   "von anderen nachgeahmt werden",
+   "keine Wirkung haben",
+   "ein Thema gründlich besprechen"
+  ]
+ },
+ {
+  "id": "goe-c2-c9464d08f178",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Redewendungen",
+  "sentence": "„quedarse en nada“ heißt auf Deutsch: ___",
+  "answer": "ins Leere laufen",
+  "explanation": {
+   "es": "ins Leere laufen = quedarse en nada.",
+   "de": "ins Leere laufen: keine Wirkung haben.",
+   "en": "ins Leere laufen = to come to nothing."
+  },
+  "translation": {
+   "es": "«quedarse en nada» en alemán: ins Leere laufen.",
+   "en": "“to come to nothing” in German: ins Leere laufen."
+  },
+  "options": [
+   "jemandem reinen Wein einschenken",
+   "jemandem den Rücken stärken",
+   "ins Leere laufen"
+  ]
+ },
+ {
+  "id": "goe-c2-61d85cf07e3c",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Redewendungen",
+  "sentence": "",
+  "answer": "Die Kritik der Opposition läuft ins Leere.",
+  "explanation": {
+   "es": "La crítica de la oposición se queda en nada.",
+   "de": "Fachbegriff: ins Leere laufen.",
+   "en": "The opposition's criticism comes to nothing."
+  },
+  "translation": {
+   "es": "La crítica de la oposición se queda en nada.",
+   "en": "The opposition's criticism comes to nothing."
+  }
+ },
+ {
+  "id": "goe-c2-dbeeb2ad82de",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Verben",
+  "sentence": "Das Vertrauen in die Institutionen ___.",
+  "answer": "erodiert",
+  "explanation": {
+   "es": "erodieren = erosionar.",
+   "de": "erodieren: langsam zerstört werden oder schwinden.",
+   "en": "erodieren = to erode."
+  },
+  "translation": {
+   "es": "La confianza en las instituciones se erosiona.",
+   "en": "Trust in institutions is eroding."
+  },
+  "options": [
+   "erörtert",
+   "vereinnahmt",
+   "erodiert"
+  ]
+ },
+ {
+  "id": "goe-c2-92ba804fb3ae",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Verben",
+  "sentence": "„erodieren“ bedeutet: ___",
+  "answer": "langsam zerstört werden oder schwinden",
+  "explanation": {
+   "es": "erodieren = erosionar.",
+   "de": "erodieren: langsam zerstört werden oder schwinden.",
+   "en": "erodieren = to erode."
+  },
+  "translation": {
+   "es": "„erodieren“ significa: erosionar.",
+   "en": "„erodieren“ means: to erode."
+  },
+  "options": [
+   "jemanden unterstützen",
+   "jemandem die unangenehme Wahrheit sagen",
+   "langsam zerstört werden oder schwinden"
+  ]
+ },
+ {
+  "id": "goe-c2-560eedae6e0e",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Verben",
+  "sentence": "„erosionar“ heißt auf Deutsch: ___",
+  "answer": "erodieren",
+  "explanation": {
+   "es": "erodieren = erosionar.",
+   "de": "erodieren: langsam zerstört werden oder schwinden.",
+   "en": "erodieren = to erode."
+  },
+  "translation": {
+   "es": "«erosionar» en alemán: erodieren.",
+   "en": "“to erode” in German: erodieren."
+  },
+  "options": [
+   "ins Gewicht fallen",
+   "erodieren",
+   "suggerieren"
+  ]
+ },
+ {
+  "id": "goe-c2-1723257b6233",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Gehobene Verben",
+  "sentence": "",
+  "answer": "Das Vertrauen in die Institutionen erodiert.",
+  "explanation": {
+   "es": "La confianza en las instituciones se erosiona.",
+   "de": "Fachbegriff: erodieren.",
+   "en": "Trust in institutions is eroding."
+  },
+  "translation": {
+   "es": "La confianza en las instituciones se erosiona.",
+   "en": "Trust in institutions is eroding."
+  }
+ },
+ {
+  "id": "goe-c2-54acfd5b1b3d",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Verben",
+  "sentence": "Der Bericht ___ einen Rückgang der Investitionen.",
+  "answer": "konstatiert",
+  "explanation": {
+   "es": "konstatieren = constatar.",
+   "de": "konstatieren: sachlich feststellen.",
+   "en": "konstatieren = to state."
+  },
+  "translation": {
+   "es": "El informe constata un descenso de las inversiones.",
+   "en": "The report states a fall in investment."
+  },
+  "options": [
+   "revidiert",
+   "verklärt",
+   "konstatiert"
+  ]
+ },
+ {
+  "id": "goe-c2-a818262379b3",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Verben",
+  "sentence": "„konstatieren“ bedeutet: ___",
+  "answer": "sachlich feststellen",
+  "explanation": {
+   "es": "konstatieren = constatar.",
+   "de": "konstatieren: sachlich feststellen.",
+   "en": "konstatieren = to state."
+  },
+  "translation": {
+   "es": "„konstatieren“ significa: constatar.",
+   "en": "„konstatieren“ means: to state."
+  },
+  "options": [
+   "ehrlich und transparent handeln",
+   "sachlich feststellen",
+   "jemandem die unangenehme Wahrheit sagen"
+  ]
+ },
+ {
+  "id": "goe-c2-e136c58df451",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Verben",
+  "sentence": "„constatar“ heißt auf Deutsch: ___",
+  "answer": "konstatieren",
+  "explanation": {
+   "es": "konstatieren = constatar.",
+   "de": "konstatieren: sachlich feststellen.",
+   "en": "konstatieren = to state."
+  },
+  "translation": {
+   "es": "«constatar» en alemán: konstatieren.",
+   "en": "“to state” in German: konstatieren."
+  },
+  "options": [
+   "konstatieren",
+   "etwas unter den Teppich kehren",
+   "kaschieren"
+  ]
+ },
+ {
+  "id": "goe-c2-c915e94e9d6d",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Gehobene Verben",
+  "sentence": "",
+  "answer": "Der Bericht konstatiert einen Rückgang der Investitionen.",
+  "explanation": {
+   "es": "El informe constata un descenso de las inversiones.",
+   "de": "Fachbegriff: konstatieren.",
+   "en": "The report states a fall in investment."
+  },
+  "translation": {
+   "es": "El informe constata un descenso de las inversiones.",
+   "en": "The report states a fall in investment."
+  }
+ },
+ {
+  "id": "goe-c2-0d61c1da2fdc",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Verben",
+  "sentence": "Die Überschrift ___ einen Skandal, den es nicht gibt.",
+  "answer": "suggeriert",
+  "explanation": {
+   "es": "suggerieren = sugerir.",
+   "de": "suggerieren: etwas indirekt nahelegen.",
+   "en": "suggerieren = to imply."
+  },
+  "translation": {
+   "es": "El titular sugiere un escándalo que no existe.",
+   "en": "The headline implies a scandal that doesn't exist."
+  },
+  "options": [
+   "verklärt",
+   "suggeriert",
+   "kaschiert"
+  ]
+ },
+ {
+  "id": "goe-c2-9c3f6266c393",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Verben",
+  "sentence": "„suggerieren“ bedeutet: ___",
+  "answer": "etwas indirekt nahelegen",
+  "explanation": {
+   "es": "suggerieren = sugerir.",
+   "de": "suggerieren: etwas indirekt nahelegen.",
+   "en": "suggerieren = to imply."
+  },
+  "translation": {
+   "es": "„suggerieren“ significa: sugerir.",
+   "en": "„suggerieren“ means: to imply."
+  },
+  "options": [
+   "etwas indirekt nahelegen",
+   "genau das Richtige sagen",
+   "etwas für die eigenen Zwecke benutzen"
+  ]
+ },
+ {
+  "id": "goe-c2-7af0b8d3f38b",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Verben",
+  "sentence": "„sugerir“ heißt auf Deutsch: ___",
+  "answer": "suggerieren",
+  "explanation": {
+   "es": "suggerieren = sugerir.",
+   "de": "suggerieren: etwas indirekt nahelegen.",
+   "en": "suggerieren = to imply."
+  },
+  "translation": {
+   "es": "«sugerir» en alemán: suggerieren.",
+   "en": "“to imply” in German: suggerieren."
+  },
+  "options": [
+   "suggerieren",
+   "verklären",
+   "Schule machen"
+  ]
+ },
+ {
+  "id": "goe-c2-8ec4f294891b",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Gehobene Verben",
+  "sentence": "",
+  "answer": "Die Überschrift suggeriert einen Skandal, den es nicht gibt.",
+  "explanation": {
+   "es": "El titular sugiere un escándalo que no existe.",
+   "de": "Fachbegriff: suggerieren.",
+   "en": "The headline implies a scandal that doesn't exist."
+  },
+  "translation": {
+   "es": "El titular sugiere un escándalo que no existe.",
+   "en": "The headline implies a scandal that doesn't exist."
+  }
+ },
+ {
+  "id": "goe-c2-2414a429851b",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Verben",
+  "sentence": "Die Musik ___ Erinnerungen an die Kindheit.",
+  "answer": "evoziert",
+  "explanation": {
+   "es": "evozieren = evocar.",
+   "de": "evozieren: Bilder oder Gefühle hervorrufen.",
+   "en": "evozieren = to evoke."
+  },
+  "translation": {
+   "es": "La música evoca recuerdos de la infancia.",
+   "en": "The music evokes childhood memories."
+  },
+  "options": [
+   "moniert",
+   "evoziert",
+   "verklärt"
+  ]
+ },
+ {
+  "id": "goe-c2-8ac1254a23b0",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Verben",
+  "sentence": "„evozieren“ bedeutet: ___",
+  "answer": "Bilder oder Gefühle hervorrufen",
+  "explanation": {
+   "es": "evozieren = evocar.",
+   "de": "evozieren: Bilder oder Gefühle hervorrufen.",
+   "en": "evozieren = to evoke."
+  },
+  "translation": {
+   "es": "„evozieren“ significa: evocar.",
+   "en": "„evozieren“ means: to evoke."
+  },
+  "options": [
+   "etwas bemängeln",
+   "genau das Richtige sagen",
+   "Bilder oder Gefühle hervorrufen"
+  ]
+ },
+ {
+  "id": "goe-c2-241206cd9365",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Verben",
+  "sentence": "„evocar“ heißt auf Deutsch: ___",
+  "answer": "evozieren",
+  "explanation": {
+   "es": "evozieren = evocar.",
+   "de": "evozieren: Bilder oder Gefühle hervorrufen.",
+   "en": "evozieren = to evoke."
+  },
+  "translation": {
+   "es": "«evocar» en alemán: evozieren.",
+   "en": "“to evoke” in German: evozieren."
+  },
+  "options": [
+   "ins Gewicht fallen",
+   "kaschieren",
+   "evozieren"
+  ]
+ },
+ {
+  "id": "goe-c2-db7849791a13",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Gehobene Verben",
+  "sentence": "",
+  "answer": "Die Musik evoziert Erinnerungen an die Kindheit.",
+  "explanation": {
+   "es": "La música evoca recuerdos de la infancia.",
+   "de": "Fachbegriff: evozieren.",
+   "en": "The music evokes childhood memories."
+  },
+  "translation": {
+   "es": "La música evoca recuerdos de la infancia.",
+   "en": "The music evokes childhood memories."
+  }
+ },
+ {
+  "id": "goe-c2-5f9b7e67bcac",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Verben",
+  "sentence": "Die Statistik ___ die wahre Lage.",
+  "answer": "kaschiert",
+  "explanation": {
+   "es": "kaschieren = disimular.",
+   "de": "kaschieren: etwas Negatives verbergen.",
+   "en": "kaschieren = to conceal."
+  },
+  "translation": {
+   "es": "La estadística disimula la verdadera situación.",
+   "en": "The statistics conceal the true situation."
+  },
+  "options": [
+   "suggeriert",
+   "evoziert",
+   "kaschiert"
+  ]
+ },
+ {
+  "id": "goe-c2-1fbea558d7bb",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Verben",
+  "sentence": "„kaschieren“ bedeutet: ___",
+  "answer": "etwas Negatives verbergen",
+  "explanation": {
+   "es": "kaschieren = disimular.",
+   "de": "kaschieren: etwas Negatives verbergen.",
+   "en": "kaschieren = to conceal."
+  },
+  "translation": {
+   "es": "„kaschieren“ significa: disimular.",
+   "en": "„kaschieren“ means: to conceal."
+  },
+  "options": [
+   "etwas bemängeln",
+   "von anderen nachgeahmt werden",
+   "etwas Negatives verbergen"
+  ]
+ },
+ {
+  "id": "goe-c2-48c5788e3b4c",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Verben",
+  "sentence": "„disimular“ heißt auf Deutsch: ___",
+  "answer": "kaschieren",
+  "explanation": {
+   "es": "kaschieren = disimular.",
+   "de": "kaschieren: etwas Negatives verbergen.",
+   "en": "kaschieren = to conceal."
+  },
+  "translation": {
+   "es": "«disimular» en alemán: kaschieren.",
+   "en": "“to conceal” in German: kaschieren."
+  },
+  "options": [
+   "vereinnahmen",
+   "kaschieren",
+   "über den Tellerrand schauen"
+  ]
+ },
+ {
+  "id": "goe-c2-750e15a237d3",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Gehobene Verben",
+  "sentence": "",
+  "answer": "Die Statistik kaschiert die wahre Lage.",
+  "explanation": {
+   "es": "La estadística disimula la verdadera situación.",
+   "de": "Fachbegriff: kaschieren.",
+   "en": "The statistics conceal the true situation."
+  },
+  "translation": {
+   "es": "La estadística disimula la verdadera situación.",
+   "en": "The statistics conceal the true situation."
+  }
+ },
+ {
+  "id": "goe-c2-b568cfca76d4",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Verben",
+  "sentence": "Nach dem Gespräch musste ich mein Urteil ___.",
+  "answer": "revidieren",
+  "explanation": {
+   "es": "revidieren = revisar.",
+   "de": "revidieren: eine Meinung oder Entscheidung ändern.",
+   "en": "revidieren = to revise."
+  },
+  "translation": {
+   "es": "Después de la plática tuve que revisar mi juicio.",
+   "en": "After the conversation I had to revise my judgement."
+  },
+  "options": [
+   "monieren",
+   "erörtern",
+   "revidieren"
+  ]
+ },
+ {
+  "id": "goe-c2-de9d2de89efc",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Verben",
+  "sentence": "„revidieren“ bedeutet: ___",
+  "answer": "eine Meinung oder Entscheidung ändern",
+  "explanation": {
+   "es": "revidieren = revisar.",
+   "de": "revidieren: eine Meinung oder Entscheidung ändern.",
+   "en": "revidieren = to revise."
+  },
+  "translation": {
+   "es": "„revidieren“ significa: revisar.",
+   "en": "„revidieren“ means: to revise."
+  },
+  "options": [
+   "jemanden unterstützen",
+   "eine Meinung oder Entscheidung ändern",
+   "Bilder oder Gefühle hervorrufen"
+  ]
+ },
+ {
+  "id": "goe-c2-82af25c95460",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Verben",
+  "sentence": "„revisar“ heißt auf Deutsch: ___",
+  "answer": "revidieren",
+  "explanation": {
+   "es": "revidieren = revisar.",
+   "de": "revidieren: eine Meinung oder Entscheidung ändern.",
+   "en": "revidieren = to revise."
+  },
+  "translation": {
+   "es": "«revisar» en alemán: revidieren.",
+   "en": "“to revise” in German: revidieren."
+  },
+  "options": [
+   "revidieren",
+   "monieren",
+   "ins Fettnäpfchen treten"
+  ]
+ },
+ {
+  "id": "goe-c2-962fa550debf",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Gehobene Verben",
+  "sentence": "",
+  "answer": "Nach dem Gespräch musste ich mein Urteil revidieren.",
+  "explanation": {
+   "es": "Después de la plática tuve que revisar mi juicio.",
+   "de": "Fachbegriff: revidieren.",
+   "en": "After the conversation I had to revise my judgement."
+  },
+  "translation": {
+   "es": "Después de la plática tuve que revisar mi juicio.",
+   "en": "After the conversation I had to revise my judgement."
+  }
+ },
+ {
+  "id": "goe-c2-2c71b8e92338",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Verben",
+  "sentence": "Im Seminar ___ wir die Frage der Verantwortung.",
+  "answer": "erörtern",
+  "explanation": {
+   "es": "erörtern = discutir a fondo.",
+   "de": "erörtern: ein Thema gründlich besprechen.",
+   "en": "erörtern = to discuss in depth."
+  },
+  "translation": {
+   "es": "En el seminario discutimos a fondo la cuestión de la responsabilidad.",
+   "en": "In the seminar we discuss the question of responsibility."
+  },
+  "options": [
+   "suggerieren",
+   "erörtern",
+   "revidieren"
+  ]
+ },
+ {
+  "id": "goe-c2-583fb0c97041",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Verben",
+  "sentence": "„erörtern“ bedeutet: ___",
+  "answer": "ein Thema gründlich besprechen",
+  "explanation": {
+   "es": "erörtern = discutir a fondo.",
+   "de": "erörtern: ein Thema gründlich besprechen.",
+   "en": "erörtern = to discuss in depth."
+  },
+  "translation": {
+   "es": "„erörtern“ significa: discutir a fondo.",
+   "en": "„erörtern“ means: to discuss in depth."
+  },
+  "options": [
+   "etwas Unangenehmes verheimlichen",
+   "ein Thema gründlich besprechen",
+   "keine Wirkung haben"
+  ]
+ },
+ {
+  "id": "goe-c2-b1cdcfc2fd0c",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Verben",
+  "sentence": "„discutir a fondo“ heißt auf Deutsch: ___",
+  "answer": "erörtern",
+  "explanation": {
+   "es": "erörtern = discutir a fondo.",
+   "de": "erörtern: ein Thema gründlich besprechen.",
+   "en": "erörtern = to discuss in depth."
+  },
+  "translation": {
+   "es": "«discutir a fondo» en alemán: erörtern.",
+   "en": "“to discuss in depth” in German: erörtern."
+  },
+  "options": [
+   "ins Gewicht fallen",
+   "erörtern",
+   "ins Leere laufen"
+  ]
+ },
+ {
+  "id": "goe-c2-11619011b266",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Gehobene Verben",
+  "sentence": "",
+  "answer": "Im Seminar erörtern wir die Frage der Verantwortung.",
+  "explanation": {
+   "es": "En el seminario discutimos a fondo la cuestión de la responsabilidad.",
+   "de": "Fachbegriff: erörtern.",
+   "en": "In the seminar we discuss the question of responsibility."
+  },
+  "translation": {
+   "es": "En el seminario discutimos a fondo la cuestión de la responsabilidad.",
+   "en": "In the seminar we discuss the question of responsibility."
+  }
+ },
+ {
+  "id": "goe-c2-97fff42c23f4",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Verben",
+  "sentence": "Ich will mir kein Urteil darüber ___.",
+  "answer": "anmaßen",
+  "explanation": {
+   "es": "anmaßen = arrogarse.",
+   "de": "anmaßen: sich ein Recht nehmen, das einem nicht zusteht.",
+   "en": "anmaßen = to presume."
+  },
+  "translation": {
+   "es": "No quiero arrogarme un juicio sobre eso.",
+   "en": "I don't presume to judge that."
+  },
+  "options": [
+   "erörtern",
+   "evozieren",
+   "anmaßen"
+  ]
+ },
+ {
+  "id": "goe-c2-6d834ed07b1d",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Verben",
+  "sentence": "„anmaßen“ bedeutet: ___",
+  "answer": "sich ein Recht nehmen, das einem nicht zusteht",
+  "explanation": {
+   "es": "anmaßen = arrogarse.",
+   "de": "anmaßen: sich ein Recht nehmen, das einem nicht zusteht.",
+   "en": "anmaßen = to presume."
+  },
+  "translation": {
+   "es": "„anmaßen“ significa: arrogarse.",
+   "en": "„anmaßen“ means: to presume."
+  },
+  "options": [
+   "genau das Richtige sagen",
+   "etwas indirekt nahelegen",
+   "sich ein Recht nehmen, das einem nicht zusteht"
+  ]
+ },
+ {
+  "id": "goe-c2-eb15f01f38ba",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Verben",
+  "sentence": "„arrogarse“ heißt auf Deutsch: ___",
+  "answer": "anmaßen",
+  "explanation": {
+   "es": "anmaßen = arrogarse.",
+   "de": "anmaßen: sich ein Recht nehmen, das einem nicht zusteht.",
+   "en": "anmaßen = to presume."
+  },
+  "translation": {
+   "es": "«arrogarse» en alemán: anmaßen.",
+   "en": "“to presume” in German: anmaßen."
+  },
+  "options": [
+   "anmaßen",
+   "den Nagel auf den Kopf treffen",
+   "suggerieren"
+  ]
+ },
+ {
+  "id": "goe-c2-f93b793a3fe8",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Gehobene Verben",
+  "sentence": "",
+  "answer": "Ich will mir kein Urteil darüber anmaßen.",
+  "explanation": {
+   "es": "No quiero arrogarme un juicio sobre eso.",
+   "de": "Fachbegriff: anmaßen.",
+   "en": "I don't presume to judge that."
+  },
+  "translation": {
+   "es": "No quiero arrogarme un juicio sobre eso.",
+   "en": "I don't presume to judge that."
+  }
+ },
+ {
+  "id": "goe-c2-ca99d9ef373c",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Verben",
+  "sentence": "Viele ___ die Vergangenheit.",
+  "answer": "verklären",
+  "explanation": {
+   "es": "verklären = idealizar.",
+   "de": "verklären: etwas schöner darstellen, als es war.",
+   "en": "verklären = to glorify."
+  },
+  "translation": {
+   "es": "Muchos idealizan el pasado.",
+   "en": "Many people glorify the past."
+  },
+  "options": [
+   "suggerieren",
+   "monieren",
+   "verklären"
+  ]
+ },
+ {
+  "id": "goe-c2-bf721f52e2b3",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Verben",
+  "sentence": "„verklären“ bedeutet: ___",
+  "answer": "etwas schöner darstellen, als es war",
+  "explanation": {
+   "es": "verklären = idealizar.",
+   "de": "verklären: etwas schöner darstellen, als es war.",
+   "en": "verklären = to glorify."
+  },
+  "translation": {
+   "es": "„verklären“ significa: idealizar.",
+   "en": "„verklären“ means: to glorify."
+  },
+  "options": [
+   "Bilder oder Gefühle hervorrufen",
+   "etwas schöner darstellen, als es war",
+   "eine Meinung oder Entscheidung ändern"
+  ]
+ },
+ {
+  "id": "goe-c2-6a63558467cf",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Verben",
+  "sentence": "„idealizar“ heißt auf Deutsch: ___",
+  "answer": "verklären",
+  "explanation": {
+   "es": "verklären = idealizar.",
+   "de": "verklären: etwas schöner darstellen, als es war.",
+   "en": "verklären = to glorify."
+  },
+  "translation": {
+   "es": "«idealizar» en alemán: verklären.",
+   "en": "“to glorify” in German: verklären."
+  },
+  "options": [
+   "suggerieren",
+   "verklären",
+   "evozieren"
+  ]
+ },
+ {
+  "id": "goe-c2-b1add08861e5",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Gehobene Verben",
+  "sentence": "",
+  "answer": "Viele verklären die Vergangenheit.",
+  "explanation": {
+   "es": "Muchos idealizan el pasado.",
+   "de": "Fachbegriff: verklären.",
+   "en": "Many people glorify the past."
+  },
+  "translation": {
+   "es": "Muchos idealizan el pasado.",
+   "en": "Many people glorify the past."
+  }
+ },
+ {
+  "id": "goe-c2-982836b4e1d2",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Verben",
+  "sentence": "Die Partei versucht, das Thema für sich zu ___.",
+  "answer": "vereinnahmen",
+  "explanation": {
+   "es": "vereinnahmen = apropiarse.",
+   "de": "vereinnahmen: etwas für die eigenen Zwecke benutzen.",
+   "en": "vereinnahmen = to co-opt."
+  },
+  "translation": {
+   "es": "El partido intenta apropiarse del tema.",
+   "en": "The party is trying to co-opt the issue."
+  },
+  "options": [
+   "vereinnahmen",
+   "jemandem reinen Wein einschenken",
+   "erodieren"
+  ]
+ },
+ {
+  "id": "goe-c2-ccda00cf5c3a",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Verben",
+  "sentence": "„vereinnahmen“ bedeutet: ___",
+  "answer": "etwas für die eigenen Zwecke benutzen",
+  "explanation": {
+   "es": "vereinnahmen = apropiarse.",
+   "de": "vereinnahmen: etwas für die eigenen Zwecke benutzen.",
+   "en": "vereinnahmen = to co-opt."
+  },
+  "translation": {
+   "es": "„vereinnahmen“ significa: apropiarse.",
+   "en": "„vereinnahmen“ means: to co-opt."
+  },
+  "options": [
+   "sich ein Recht nehmen, das einem nicht zusteht",
+   "etwas Unangenehmes verheimlichen",
+   "etwas für die eigenen Zwecke benutzen"
+  ]
+ },
+ {
+  "id": "goe-c2-730ed9b8ebbd",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Verben",
+  "sentence": "„apropiarse“ heißt auf Deutsch: ___",
+  "answer": "vereinnahmen",
+  "explanation": {
+   "es": "vereinnahmen = apropiarse.",
+   "de": "vereinnahmen: etwas für die eigenen Zwecke benutzen.",
+   "en": "vereinnahmen = to co-opt."
+  },
+  "translation": {
+   "es": "«apropiarse» en alemán: vereinnahmen.",
+   "en": "“to co-opt” in German: vereinnahmen."
+  },
+  "options": [
+   "über den Tellerrand schauen",
+   "vereinnahmen",
+   "ins Gewicht fallen"
+  ]
+ },
+ {
+  "id": "goe-c2-f8352b494fb9",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Gehobene Verben",
+  "sentence": "",
+  "answer": "Die Partei versucht, das Thema für sich zu vereinnahmen.",
+  "explanation": {
+   "es": "El partido intenta apropiarse del tema.",
+   "de": "Fachbegriff: vereinnahmen.",
+   "en": "The party is trying to co-opt the issue."
+  },
+  "translation": {
+   "es": "El partido intenta apropiarse del tema.",
+   "en": "The party is trying to co-opt the issue."
+  }
+ },
+ {
+  "id": "goe-c2-433ce08a998b",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Verben",
+  "sentence": "Die Prüfer ___ fehlende Belege.",
+  "answer": "monieren",
+  "explanation": {
+   "es": "monieren = objetar.",
+   "de": "monieren: etwas bemängeln.",
+   "en": "monieren = to criticise."
+  },
+  "translation": {
+   "es": "Los auditores objetan la falta de comprobantes.",
+   "en": "The auditors criticise missing receipts."
+  },
+  "options": [
+   "mit offenen Karten spielen",
+   "monieren",
+   "ins Gewicht fallen"
+  ]
+ },
+ {
+  "id": "goe-c2-ceb146de40ec",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Verben",
+  "sentence": "„monieren“ bedeutet: ___",
+  "answer": "etwas bemängeln",
+  "explanation": {
+   "es": "monieren = objetar.",
+   "de": "monieren: etwas bemängeln.",
+   "en": "monieren = to criticise."
+  },
+  "translation": {
+   "es": "„monieren“ significa: objetar.",
+   "en": "„monieren“ means: to criticise."
+  },
+  "options": [
+   "genau das Richtige sagen",
+   "etwas bemängeln",
+   "etwas Negatives verbergen"
+  ]
+ },
+ {
+  "id": "goe-c2-5e4ef7a7b29b",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Verben",
+  "sentence": "„objetar“ heißt auf Deutsch: ___",
+  "answer": "monieren",
+  "explanation": {
+   "es": "monieren = objetar.",
+   "de": "monieren: etwas bemängeln.",
+   "en": "monieren = to criticise."
+  },
+  "translation": {
+   "es": "«objetar» en alemán: monieren.",
+   "en": "“to criticise” in German: monieren."
+  },
+  "options": [
+   "suggerieren",
+   "monieren",
+   "auf taube Ohren stoßen"
+  ]
+ },
+ {
+  "id": "goe-c2-3130e65f090b",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Gehobene Verben",
+  "sentence": "",
+  "answer": "Die Prüfer monieren fehlende Belege.",
+  "explanation": {
+   "es": "Los auditores objetan la falta de comprobantes.",
+   "de": "Fachbegriff: monieren.",
+   "en": "The auditors criticise missing receipts."
+  },
+  "translation": {
+   "es": "Los auditores objetan la falta de comprobantes.",
+   "en": "The auditors criticise missing receipts."
+  }
+ },
+ {
+  "id": "goe-c2-ea18e6e926f4",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "Durch die Digitalisierung ist das Verfahren ___ geworden.",
+  "answer": "obsolet",
+  "explanation": {
+   "es": "obsolet = obsoleto.",
+   "de": "obsolet: veraltet und überflüssig.",
+   "en": "obsolet = obsolete."
+  },
+  "translation": {
+   "es": "Con la digitalización el procedimiento se volvió obsoleto.",
+   "en": "Digitalisation has made the procedure obsolete."
+  },
+  "options": [
+   "subtil",
+   "latent",
+   "obsolet"
+  ]
+ },
+ {
+  "id": "goe-c2-53e8369c82f0",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "„obsolet“ bedeutet: ___",
+  "answer": "veraltet und überflüssig",
+  "explanation": {
+   "es": "obsolet = obsoleto.",
+   "de": "obsolet: veraltet und überflüssig.",
+   "en": "obsolet = obsolete."
+  },
+  "translation": {
+   "es": "„obsolet“ significa: obsoleto.",
+   "en": "„obsolet“ means: obsolete."
+  },
+  "options": [
+   "veraltet und überflüssig",
+   "fein und nicht leicht zu bemerken",
+   "ohne Rücksicht auf"
+  ]
+ },
+ {
+  "id": "goe-c2-2bb96ee71ce6",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "„obsoleto“ heißt auf Deutsch: ___",
+  "answer": "obsolet",
+  "explanation": {
+   "es": "obsolet = obsoleto.",
+   "de": "obsolet: veraltet und überflüssig.",
+   "en": "obsolet = obsolete."
+  },
+  "translation": {
+   "es": "«obsoleto» en alemán: obsolet.",
+   "en": "“obsolete” in German: obsolet."
+  },
+  "options": [
+   "schlechterdings",
+   "obsolet",
+   "dezidiert"
+  ]
+ },
+ {
+  "id": "goe-c2-8f57a93ab496",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "",
+  "answer": "Durch die Digitalisierung ist das Verfahren obsolet geworden.",
+  "explanation": {
+   "es": "Con la digitalización el procedimiento se volvió obsoleto.",
+   "de": "Fachbegriff: obsolet.",
+   "en": "Digitalisation has made the procedure obsolete."
+  },
+  "translation": {
+   "es": "Con la digitalización el procedimiento se volvió obsoleto.",
+   "en": "Digitalisation has made the procedure obsolete."
+  }
+ },
+ {
+  "id": "goe-c2-acfe0bcf6791",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "Die Lage vieler Künstler ist ___.",
+  "answer": "prekär",
+  "explanation": {
+   "es": "prekär = precario.",
+   "de": "prekär: unsicher und schwierig.",
+   "en": "prekär = precarious."
+  },
+  "translation": {
+   "es": "La situación de muchos artistas es precaria.",
+   "en": "The situation of many artists is precarious."
+  },
+  "options": [
+   "prekär",
+   "subtil",
+   "lakonisch"
+  ]
+ },
+ {
+  "id": "goe-c2-9ecbb4fc584c",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "„prekär“ bedeutet: ___",
+  "answer": "unsicher und schwierig",
+  "explanation": {
+   "es": "prekär = precario.",
+   "de": "prekär: unsicher und schwierig.",
+   "en": "prekär = precarious."
+  },
+  "translation": {
+   "es": "„prekär“ significa: precario.",
+   "en": "„prekär“ means: precarious."
+  },
+  "options": [
+   "entschieden und klar",
+   "fein und nicht leicht zu bemerken",
+   "unsicher und schwierig"
+  ]
+ },
+ {
+  "id": "goe-c2-df5e2e852f04",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "„precario“ heißt auf Deutsch: ___",
+  "answer": "prekär",
+  "explanation": {
+   "es": "prekär = precario.",
+   "de": "prekär: unsicher und schwierig.",
+   "en": "prekär = precarious."
+  },
+  "translation": {
+   "es": "«precario» en alemán: prekär.",
+   "en": "“precarious” in German: prekär."
+  },
+  "options": [
+   "eklatant",
+   "prekär",
+   "lakonisch"
+  ]
+ },
+ {
+  "id": "goe-c2-d9c69a3dcda6",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "",
+  "answer": "Die Lage vieler Künstler ist prekär.",
+  "explanation": {
+   "es": "La situación de muchos artistas es precaria.",
+   "de": "Fachbegriff: prekär.",
+   "en": "The situation of many artists is precarious."
+  },
+  "translation": {
+   "es": "La situación de muchos artistas es precaria.",
+   "en": "The situation of many artists is precarious."
+  }
+ },
+ {
+  "id": "goe-c2-005e31ff7456",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "Der Verstoß gegen die Regeln ist ___.",
+  "answer": "eklatant",
+  "explanation": {
+   "es": "eklatant = flagrante.",
+   "de": "eklatant: sehr deutlich und auffällig.",
+   "en": "eklatant = blatant."
+  },
+  "translation": {
+   "es": "La violación de las reglas es flagrante.",
+   "en": "The breach of the rules is blatant."
+  },
+  "options": [
+   "schlechterdings",
+   "eklatant",
+   "latent"
+  ]
+ },
+ {
+  "id": "goe-c2-5c05305922b1",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "„eklatant“ bedeutet: ___",
+  "answer": "sehr deutlich und auffällig",
+  "explanation": {
+   "es": "eklatant = flagrante.",
+   "de": "eklatant: sehr deutlich und auffällig.",
+   "en": "eklatant = blatant."
+  },
+  "translation": {
+   "es": "„eklatant“ significa: flagrante.",
+   "en": "„eklatant“ means: blatant."
+  },
+  "options": [
+   "unsicher und schwierig",
+   "sehr deutlich und auffällig",
+   "betont auffällig, um gesehen zu werden"
+  ]
+ },
+ {
+  "id": "goe-c2-f5f393de524d",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "„flagrante“ heißt auf Deutsch: ___",
+  "answer": "eklatant",
+  "explanation": {
+   "es": "eklatant = flagrante.",
+   "de": "eklatant: sehr deutlich und auffällig.",
+   "en": "eklatant = blatant."
+  },
+  "translation": {
+   "es": "«flagrante» en alemán: eklatant.",
+   "en": "“blatant” in German: eklatant."
+  },
+  "options": [
+   "prekär",
+   "eklatant",
+   "mitunter"
+  ]
+ },
+ {
+  "id": "goe-c2-66b10a213003",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "",
+  "answer": "Der Verstoß gegen die Regeln ist eklatant.",
+  "explanation": {
+   "es": "La violación de las reglas es flagrante.",
+   "de": "Fachbegriff: eklatant.",
+   "en": "The breach of the rules is blatant."
+  },
+  "translation": {
+   "es": "La violación de las reglas es flagrante.",
+   "en": "The breach of the rules is blatant."
+  }
+ },
+ {
+  "id": "goe-c2-b3b4bb1fbc07",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "Der Humor des Films ist sehr ___.",
+  "answer": "subtil",
+  "explanation": {
+   "es": "subtil = sutil.",
+   "de": "subtil: fein und nicht leicht zu bemerken.",
+   "en": "subtil = subtle."
+  },
+  "translation": {
+   "es": "El humor de la película es muy sutil.",
+   "en": "The film's humour is very subtle."
+  },
+  "options": [
+   "gemeinhin",
+   "subtil",
+   "prekär"
+  ]
+ },
+ {
+  "id": "goe-c2-e6625852bbc8",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "„subtil“ bedeutet: ___",
+  "answer": "fein und nicht leicht zu bemerken",
+  "explanation": {
+   "es": "subtil = sutil.",
+   "de": "subtil: fein und nicht leicht zu bemerken.",
+   "en": "subtil = subtle."
+  },
+  "translation": {
+   "es": "„subtil“ significa: sutil.",
+   "en": "„subtil“ means: subtle."
+  },
+  "options": [
+   "veraltet und überflüssig",
+   "fein und nicht leicht zu bemerken",
+   "unsicher und schwierig"
+  ]
+ },
+ {
+  "id": "goe-c2-60d7fa585a8d",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "„sutil“ heißt auf Deutsch: ___",
+  "answer": "subtil",
+  "explanation": {
+   "es": "subtil = sutil.",
+   "de": "subtil: fein und nicht leicht zu bemerken.",
+   "en": "subtil = subtle."
+  },
+  "translation": {
+   "es": "«sutil» en alemán: subtil.",
+   "en": "“subtle” in German: subtil."
+  },
+  "options": [
+   "ostentativ",
+   "subtil",
+   "mitunter"
+  ]
+ },
+ {
+  "id": "goe-c2-4a5157a4f7dc",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "",
+  "answer": "Der Humor des Films ist sehr subtil.",
+  "explanation": {
+   "es": "El humor de la película es muy sutil.",
+   "de": "Fachbegriff: subtil.",
+   "en": "The film's humour is very subtle."
+  },
+  "translation": {
+   "es": "El humor de la película es muy sutil.",
+   "en": "The film's humour is very subtle."
+  }
+ },
+ {
+  "id": "goe-c2-11a061cee2a4",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "\"Wird schon\", meinte er ___.",
+  "answer": "lakonisch",
+  "explanation": {
+   "es": "lakonisch = lacónico.",
+   "de": "lakonisch: kurz und ohne Gefühlsäußerung.",
+   "en": "lakonisch = laconic."
+  },
+  "translation": {
+   "es": "\"Ya saldrá\", dijo lacónico.",
+   "en": "\"It'll be fine,\" he said laconically."
+  },
+  "options": [
+   "mitunter",
+   "lakonisch",
+   "obsolet"
+  ]
+ },
+ {
+  "id": "goe-c2-d5cb466c16bb",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "„lakonisch“ bedeutet: ___",
+  "answer": "kurz und ohne Gefühlsäußerung",
+  "explanation": {
+   "es": "lakonisch = lacónico.",
+   "de": "lakonisch: kurz und ohne Gefühlsäußerung.",
+   "en": "lakonisch = laconic."
+  },
+  "translation": {
+   "es": "„lakonisch“ significa: lacónico.",
+   "en": "„lakonisch“ means: laconic."
+  },
+  "options": [
+   "kurz und ohne Gefühlsäußerung",
+   "veraltet und überflüssig",
+   "sehr deutlich und auffällig"
+  ]
+ },
+ {
+  "id": "goe-c2-64492049c58c",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "„lacónico“ heißt auf Deutsch: ___",
+  "answer": "lakonisch",
+  "explanation": {
+   "es": "lakonisch = lacónico.",
+   "de": "lakonisch: kurz und ohne Gefühlsäußerung.",
+   "en": "lakonisch = laconic."
+  },
+  "translation": {
+   "es": "«lacónico» en alemán: lakonisch.",
+   "en": "“laconic” in German: lakonisch."
+  },
+  "options": [
+   "lakonisch",
+   "mitunter",
+   "gemeinhin"
+  ]
+ },
+ {
+  "id": "goe-c2-79add0e17b04",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "",
+  "answer": "\"Wird schon\", meinte er lakonisch.",
+  "explanation": {
+   "es": "\"Ya saldrá\", dijo lacónico.",
+   "de": "Fachbegriff: lakonisch.",
+   "en": "\"It'll be fine,\" he said laconically."
+  },
+  "translation": {
+   "es": "\"Ya saldrá\", dijo lacónico.",
+   "en": "\"It'll be fine,\" he said laconically."
+  }
+ },
+ {
+  "id": "goe-c2-a1aaff70f9c0",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "Es gibt eine ___ vorhandene Unzufriedenheit.",
+  "answer": "latent",
+  "explanation": {
+   "es": "latent = latente.",
+   "de": "latent: vorhanden, aber nicht offen sichtbar.",
+   "en": "latent = latent."
+  },
+  "translation": {
+   "es": "Hay un descontento latente.",
+   "en": "There is a latent dissatisfaction."
+  },
+  "options": [
+   "latent",
+   "lakonisch",
+   "dezidiert"
+  ]
+ },
+ {
+  "id": "goe-c2-49e5b5d21228",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "„latent“ bedeutet: ___",
+  "answer": "vorhanden, aber nicht offen sichtbar",
+  "explanation": {
+   "es": "latent = latente.",
+   "de": "latent: vorhanden, aber nicht offen sichtbar.",
+   "en": "latent = latent."
+  },
+  "translation": {
+   "es": "„latent“ significa: latente.",
+   "en": "„latent“ means: latent."
+  },
+  "options": [
+   "vorhanden, aber nicht offen sichtbar",
+   "betont auffällig, um gesehen zu werden",
+   "ohne Rücksicht auf"
+  ]
+ },
+ {
+  "id": "goe-c2-3308baf00c7c",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "„latente“ heißt auf Deutsch: ___",
+  "answer": "latent",
+  "explanation": {
+   "es": "latent = latente.",
+   "de": "latent: vorhanden, aber nicht offen sichtbar.",
+   "en": "latent = latent."
+  },
+  "translation": {
+   "es": "«latente» en alemán: latent.",
+   "en": "“latent” in German: latent."
+  },
+  "options": [
+   "eklatant",
+   "gemeinhin",
+   "latent"
+  ]
+ },
+ {
+  "id": "goe-c2-8cc80395f78d",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "",
+  "answer": "Es gibt eine latent vorhandene Unzufriedenheit.",
+  "explanation": {
+   "es": "Hay un descontento latente.",
+   "de": "Fachbegriff: latent.",
+   "en": "There is a latent dissatisfaction."
+  },
+  "translation": {
+   "es": "Hay un descontento latente.",
+   "en": "There is a latent dissatisfaction."
+  }
+ },
+ {
+  "id": "goe-c2-3de911fdd5df",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "Sie hat sich ___ gegen den Plan ausgesprochen.",
+  "answer": "dezidiert",
+  "explanation": {
+   "es": "dezidiert = decidido.",
+   "de": "dezidiert: entschieden und klar.",
+   "en": "dezidiert = decided."
+  },
+  "translation": {
+   "es": "Se pronunció decididamente en contra del plan.",
+   "en": "She spoke out decidedly against the plan."
+  },
+  "options": [
+   "latent",
+   "ostentativ",
+   "dezidiert"
+  ]
+ },
+ {
+  "id": "goe-c2-c9739b36ce7e",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "„dezidiert“ bedeutet: ___",
+  "answer": "entschieden und klar",
+  "explanation": {
+   "es": "dezidiert = decidido.",
+   "de": "dezidiert: entschieden und klar.",
+   "en": "dezidiert = decided."
+  },
+  "translation": {
+   "es": "„dezidiert“ significa: decidido.",
+   "en": "„dezidiert“ means: decided."
+  },
+  "options": [
+   "veraltet und überflüssig",
+   "fein und nicht leicht zu bemerken",
+   "entschieden und klar"
+  ]
+ },
+ {
+  "id": "goe-c2-68a474c41342",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "„decidido“ heißt auf Deutsch: ___",
+  "answer": "dezidiert",
+  "explanation": {
+   "es": "dezidiert = decidido.",
+   "de": "dezidiert: entschieden und klar.",
+   "en": "dezidiert = decided."
+  },
+  "translation": {
+   "es": "«decidido» en alemán: dezidiert.",
+   "en": "“decided” in German: dezidiert."
+  },
+  "options": [
+   "ostentativ",
+   "dezidiert",
+   "latent"
+  ]
+ },
+ {
+  "id": "goe-c2-9323d7f9d82e",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "",
+  "answer": "Sie hat sich dezidiert gegen den Plan ausgesprochen.",
+  "explanation": {
+   "es": "Se pronunció decididamente en contra del plan.",
+   "de": "Fachbegriff: dezidiert.",
+   "en": "She spoke out decidedly against the plan."
+  },
+  "translation": {
+   "es": "Se pronunció decididamente en contra del plan.",
+   "en": "She spoke out decidedly against the plan."
+  }
+ },
+ {
+  "id": "goe-c2-6b1d66373ca0",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "Er gähnte ___ während der Rede.",
+  "answer": "ostentativ",
+  "explanation": {
+   "es": "ostentativ = ostentoso.",
+   "de": "ostentativ: betont auffällig, um gesehen zu werden.",
+   "en": "ostentativ = ostentatious."
+  },
+  "translation": {
+   "es": "Bostezó de forma ostentosa durante el discurso.",
+   "en": "He yawned ostentatiously during the speech."
+  },
+  "options": [
+   "subtil",
+   "ostentativ",
+   "gemeinhin"
+  ]
+ },
+ {
+  "id": "goe-c2-81ab8bfdeefd",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "„ostentativ“ bedeutet: ___",
+  "answer": "betont auffällig, um gesehen zu werden",
+  "explanation": {
+   "es": "ostentativ = ostentoso.",
+   "de": "ostentativ: betont auffällig, um gesehen zu werden.",
+   "en": "ostentativ = ostentatious."
+  },
+  "translation": {
+   "es": "„ostentativ“ significa: ostentoso.",
+   "en": "„ostentativ“ means: ostentatious."
+  },
+  "options": [
+   "veraltet und überflüssig",
+   "betont auffällig, um gesehen zu werden",
+   "ganz und gar, überhaupt"
+  ]
+ },
+ {
+  "id": "goe-c2-db2c44b6cb0e",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "„ostentoso“ heißt auf Deutsch: ___",
+  "answer": "ostentativ",
+  "explanation": {
+   "es": "ostentativ = ostentoso.",
+   "de": "ostentativ: betont auffällig, um gesehen zu werden.",
+   "en": "ostentativ = ostentatious."
+  },
+  "translation": {
+   "es": "«ostentoso» en alemán: ostentativ.",
+   "en": "“ostentatious” in German: ostentativ."
+  },
+  "options": [
+   "ostentativ",
+   "gemeinhin",
+   "dezidiert"
+  ]
+ },
+ {
+  "id": "goe-c2-40f4de5954a3",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "",
+  "answer": "Er gähnte ostentativ während der Rede.",
+  "explanation": {
+   "es": "Bostezó de forma ostentosa durante el discurso.",
+   "de": "Fachbegriff: ostentativ.",
+   "en": "He yawned ostentatiously during the speech."
+  },
+  "translation": {
+   "es": "Bostezó de forma ostentosa durante el discurso.",
+   "en": "He yawned ostentatiously during the speech."
+  }
+ },
+ {
+  "id": "goe-c2-cc072e0912b8",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "Er hielt ___ aller Kritik an dem Projekt fest.",
+  "answer": "ungeachtet",
+  "explanation": {
+   "es": "ungeachtet = pese a.",
+   "de": "ungeachtet: ohne Rücksicht auf.",
+   "en": "ungeachtet = regardless of."
+  },
+  "translation": {
+   "es": "Pese a todas las críticas mantuvo el proyecto.",
+   "en": "Regardless of all criticism he stuck to the project."
+  },
+  "options": [
+   "prekär",
+   "ungeachtet",
+   "obsolet"
+  ]
+ },
+ {
+  "id": "goe-c2-ab2918eac18a",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "„ungeachtet“ bedeutet: ___",
+  "answer": "ohne Rücksicht auf",
+  "explanation": {
+   "es": "ungeachtet = pese a.",
+   "de": "ungeachtet: ohne Rücksicht auf.",
+   "en": "ungeachtet = regardless of."
+  },
+  "translation": {
+   "es": "„ungeachtet“ significa: pese a.",
+   "en": "„ungeachtet“ means: regardless of."
+  },
+  "options": [
+   "fein und nicht leicht zu bemerken",
+   "ohne Rücksicht auf",
+   "betont auffällig, um gesehen zu werden"
+  ]
+ },
+ {
+  "id": "goe-c2-6fa97248e634",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "„pese a“ heißt auf Deutsch: ___",
+  "answer": "ungeachtet",
+  "explanation": {
+   "es": "ungeachtet = pese a.",
+   "de": "ungeachtet: ohne Rücksicht auf.",
+   "en": "ungeachtet = regardless of."
+  },
+  "translation": {
+   "es": "«pese a» en alemán: ungeachtet.",
+   "en": "“regardless of” in German: ungeachtet."
+  },
+  "options": [
+   "ungeachtet",
+   "lakonisch",
+   "mitunter"
+  ]
+ },
+ {
+  "id": "goe-c2-d64599ca6a08",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "",
+  "answer": "Er hielt ungeachtet aller Kritik an dem Projekt fest.",
+  "explanation": {
+   "es": "Pese a todas las críticas mantuvo el proyecto.",
+   "de": "Fachbegriff: ungeachtet.",
+   "en": "Regardless of all criticism he stuck to the project."
+  },
+  "translation": {
+   "es": "Pese a todas las críticas mantuvo el proyecto.",
+   "en": "Regardless of all criticism he stuck to the project."
+  }
+ },
+ {
+  "id": "goe-c2-93b8ae74c00a",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "Das ist ___ unmöglich.",
+  "answer": "schlechterdings",
+  "explanation": {
+   "es": "schlechterdings = sencillamente.",
+   "de": "schlechterdings: ganz und gar, überhaupt.",
+   "en": "schlechterdings = simply."
+  },
+  "translation": {
+   "es": "Eso es sencillamente imposible.",
+   "en": "That is simply impossible."
+  },
+  "options": [
+   "eklatant",
+   "schlechterdings",
+   "obsolet"
+  ]
+ },
+ {
+  "id": "goe-c2-ab01f2996b3d",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "„schlechterdings“ bedeutet: ___",
+  "answer": "ganz und gar, überhaupt",
+  "explanation": {
+   "es": "schlechterdings = sencillamente.",
+   "de": "schlechterdings: ganz und gar, überhaupt.",
+   "en": "schlechterdings = simply."
+  },
+  "translation": {
+   "es": "„schlechterdings“ significa: sencillamente.",
+   "en": "„schlechterdings“ means: simply."
+  },
+  "options": [
+   "manchmal",
+   "ganz und gar, überhaupt",
+   "im Allgemeinen, normalerweise"
+  ]
+ },
+ {
+  "id": "goe-c2-f73d58d01e3c",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "„sencillamente“ heißt auf Deutsch: ___",
+  "answer": "schlechterdings",
+  "explanation": {
+   "es": "schlechterdings = sencillamente.",
+   "de": "schlechterdings: ganz und gar, überhaupt.",
+   "en": "schlechterdings = simply."
+  },
+  "translation": {
+   "es": "«sencillamente» en alemán: schlechterdings.",
+   "en": "“simply” in German: schlechterdings."
+  },
+  "options": [
+   "dezidiert",
+   "schlechterdings",
+   "mitunter"
+  ]
+ },
+ {
+  "id": "goe-c2-fc60939cde35",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "",
+  "answer": "Das ist schlechterdings unmöglich.",
+  "explanation": {
+   "es": "Eso es sencillamente imposible.",
+   "de": "Fachbegriff: schlechterdings.",
+   "en": "That is simply impossible."
+  },
+  "translation": {
+   "es": "Eso es sencillamente imposible.",
+   "en": "That is simply impossible."
+  }
+ },
+ {
+  "id": "goe-c2-ab878393ee05",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "Die Debatte wurde ___ sehr emotional geführt.",
+  "answer": "mitunter",
+  "explanation": {
+   "es": "mitunter = a veces.",
+   "de": "mitunter: manchmal.",
+   "en": "mitunter = at times."
+  },
+  "translation": {
+   "es": "El debate a veces fue muy emocional.",
+   "en": "The debate was at times very emotional."
+  },
+  "options": [
+   "prekär",
+   "mitunter",
+   "gemeinhin"
+  ]
+ },
+ {
+  "id": "goe-c2-ba0dd3b3580f",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "„mitunter“ bedeutet: ___",
+  "answer": "manchmal",
+  "explanation": {
+   "es": "mitunter = a veces.",
+   "de": "mitunter: manchmal.",
+   "en": "mitunter = at times."
+  },
+  "translation": {
+   "es": "„mitunter“ significa: a veces.",
+   "en": "„mitunter“ means: at times."
+  },
+  "options": [
+   "ganz und gar, überhaupt",
+   "manchmal",
+   "vorhanden, aber nicht offen sichtbar"
+  ]
+ },
+ {
+  "id": "goe-c2-98b5d25a552b",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "„a veces“ heißt auf Deutsch: ___",
+  "answer": "mitunter",
+  "explanation": {
+   "es": "mitunter = a veces.",
+   "de": "mitunter: manchmal.",
+   "en": "mitunter = at times."
+  },
+  "translation": {
+   "es": "«a veces» en alemán: mitunter.",
+   "en": "“at times” in German: mitunter."
+  },
+  "options": [
+   "mitunter",
+   "dezidiert",
+   "prekär"
+  ]
+ },
+ {
+  "id": "goe-c2-408c53f3797c",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "",
+  "answer": "Die Debatte wurde mitunter sehr emotional geführt.",
+  "explanation": {
+   "es": "El debate a veces fue muy emocional.",
+   "de": "Fachbegriff: mitunter.",
+   "en": "The debate was at times very emotional."
+  },
+  "translation": {
+   "es": "El debate a veces fue muy emocional.",
+   "en": "The debate was at times very emotional."
+  }
+ },
+ {
+  "id": "goe-c2-a095ab492803",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "Er gilt ___ als Begründer der Soziologie.",
+  "answer": "gemeinhin",
+  "explanation": {
+   "es": "gemeinhin = por lo general.",
+   "de": "gemeinhin: im Allgemeinen, normalerweise.",
+   "en": "gemeinhin = commonly."
+  },
+  "translation": {
+   "es": "Por lo general se le considera fundador de la sociología.",
+   "en": "He is commonly regarded as the founder of sociology."
+  },
+  "options": [
+   "obsolet",
+   "gemeinhin",
+   "ungeachtet"
+  ]
+ },
+ {
+  "id": "goe-c2-29efa7cb0252",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "„gemeinhin“ bedeutet: ___",
+  "answer": "im Allgemeinen, normalerweise",
+  "explanation": {
+   "es": "gemeinhin = por lo general.",
+   "de": "gemeinhin: im Allgemeinen, normalerweise.",
+   "en": "gemeinhin = commonly."
+  },
+  "translation": {
+   "es": "„gemeinhin“ significa: por lo general.",
+   "en": "„gemeinhin“ means: commonly."
+  },
+  "options": [
+   "entschieden und klar",
+   "vorhanden, aber nicht offen sichtbar",
+   "im Allgemeinen, normalerweise"
+  ]
+ },
+ {
+  "id": "goe-c2-ca22e25d4872",
+  "level": "G-C2",
+  "kind": "choice",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "„por lo general“ heißt auf Deutsch: ___",
+  "answer": "gemeinhin",
+  "explanation": {
+   "es": "gemeinhin = por lo general.",
+   "de": "gemeinhin: im Allgemeinen, normalerweise.",
+   "en": "gemeinhin = commonly."
+  },
+  "translation": {
+   "es": "«por lo general» en alemán: gemeinhin.",
+   "en": "“commonly” in German: gemeinhin."
+  },
+  "options": [
+   "gemeinhin",
+   "mitunter",
+   "obsolet"
+  ]
+ },
+ {
+  "id": "goe-c2-e8150dc864c6",
+  "level": "G-C2",
+  "kind": "dictation",
+  "topic": "Gehobene Adjektive und Adverbien",
+  "sentence": "",
+  "answer": "Er gilt gemeinhin als Begründer der Soziologie.",
+  "explanation": {
+   "es": "Por lo general se le considera fundador de la sociología.",
+   "de": "Fachbegriff: gemeinhin.",
+   "en": "He is commonly regarded as the founder of sociology."
+  },
+  "translation": {
+   "es": "Por lo general se le considera fundador de la sociología.",
+   "en": "He is commonly regarded as the founder of sociology."
+  }
  },
  {
   "id": "goe-c2-r348558fb034",
@@ -566,6 +6256,198 @@
    "es": "El PIB tampoco es neutral.",
    "de": "Auch das BIP ist nicht neutral.",
    "en": "GDP isn't neutral either."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-c2-r1bc24d7091a",
+  "level": "G-C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie wird Nichtstun in der heutigen Gesellschaft laut Text gesehen?",
+  "options": [
+   "als gesundheitsschädlich",
+   "als Tugend",
+   "als verdächtig",
+   "als Luxus der Reichen"
+  ],
+  "answer": "als verdächtig",
+  "passage": "t-g-c2-6e5d480572",
+  "explanation": {
+   "es": "Se ve como sospechoso.",
+   "de": "Nichtstun gilt als verdächtig.",
+   "en": "Idleness is viewed with suspicion."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-c2-r96f47b3d47a",
+  "level": "G-C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was sagt die Hirnforschung?",
+  "options": [
+   "Untätigkeit schadet dem Gehirn.",
+   "In Ruhephasen ordnet das Gehirn Erinnerungen und knüpft Verbindungen.",
+   "Das Gehirn schaltet in Ruhe ab.",
+   "Kreativität entsteht nur unter Druck."
+  ],
+  "answer": "In Ruhephasen ordnet das Gehirn Erinnerungen und knüpft Verbindungen.",
+  "passage": "t-g-c2-6e5d480572",
+  "explanation": {
+   "es": "En reposo el cerebro ordena recuerdos y crea conexiones.",
+   "de": "Ruhezustandsnetzwerk ordnet und verknüpft.",
+   "en": "The default network organises and connects."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-c2-r111603d8ee1",
+  "level": "G-C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Worin sieht der Autor eine Ironie?",
+  "options": [
+   "dass Philosophen faul waren",
+   "dass niemand mehr liest",
+   "dass Forscher keine Pausen machen",
+   "dass Ratgeber Müßiggang zur Leistungssteigerung vermarkten"
+  ],
+  "answer": "dass Ratgeber Müßiggang zur Leistungssteigerung vermarkten",
+  "passage": "t-g-c2-6e5d480572",
+  "explanation": {
+   "es": "La industria de autoayuda vende el ocio como herramienta de rendimiento.",
+   "de": "Muße als Mittel zur Leistung verkauft.",
+   "en": "Leisure sold as a productivity tool."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-c2-r3633aefeb34",
+  "level": "G-C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was verliert die Muße, wenn man ihr einen Zweck gibt?",
+  "options": [
+   "ihre Freiheit von Nutzenkalkül",
+   "ihre Beliebtheit",
+   "ihren Preis",
+   "ihre Dauer"
+  ],
+  "answer": "ihre Freiheit von Nutzenkalkül",
+  "passage": "t-g-c2-6e5d480572",
+  "explanation": {
+   "es": "Pierde su libertad frente a todo cálculo de utilidad.",
+   "de": "Ihre Zweckfreiheit.",
+   "en": "Its freedom from utility."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-c2-rf560bb7ce2a",
+  "level": "G-C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was wird als Beleg für den angeblichen Sprachverfall genannt?",
+  "options": [
+   "zu lange Sätze",
+   "Anglizismen und Chatsprache",
+   "mehr Dialekte",
+   "weniger Bücher"
+  ],
+  "answer": "Anglizismen und Chatsprache",
+  "passage": "t-g-c2-fdf6ae3cb9",
+  "explanation": {
+   "es": "Anglicismos y mensajes de chat abreviados.",
+   "de": "Anglizismen, Chatnachrichten, Rechtschreibung.",
+   "en": "Anglicisms and chat language."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-c2-r4085a931a6f",
+  "level": "G-C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was zeigt das Beispiel aus dem 17. Jahrhundert?",
+  "options": [
+   "Sprachgesellschaften hatten großen Erfolg gegen Fremdwörter.",
+   "Französisch war damals verboten.",
+   "Die Klage über Überfremdung ist nicht neu, und die Sprache hat sich bereichert.",
+   "Das Deutsche wäre fast ausgestorben."
+  ],
+  "answer": "Die Klage über Überfremdung ist nicht neu, und die Sprache hat sich bereichert.",
+  "passage": "t-g-c2-fdf6ae3cb9",
+  "explanation": {
+   "es": "La queja no es nueva y el alemán se enriqueció.",
+   "de": "Alte Klage, Sprache bereichert.",
+   "en": "An old complaint; the language was enriched."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-c2-re328d398302",
+  "level": "G-C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wie beschreiben Sprachwissenschaftler die Sprache?",
+  "options": [
+   "als statisches Gebilde",
+   "als bedrohtes Kulturgut",
+   "als System, das sich den Bedürfnissen der Sprecher anpasst",
+   "als rein schriftliches Regelwerk"
+  ],
+  "answer": "als System, das sich den Bedürfnissen der Sprecher anpasst",
+  "passage": "t-g-c2-fdf6ae3cb9",
+  "explanation": {
+   "es": "Como algo que se adapta a las necesidades de los hablantes.",
+   "de": "Sie passt sich an.",
+   "en": "It adapts to its speakers."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-c2-rfd09cfd0916",
+  "level": "G-C2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wozu rät der Text am Ende?",
+  "options": [
+   "zwischen echtem Verlust und stilistischer Verschiebung zu unterscheiden",
+   "mehr Französisch zu lernen",
+   "Anglizismen zu verbieten",
+   "jede Veränderung abzulehnen"
+  ],
+  "answer": "zwischen echtem Verlust und stilistischer Verschiebung zu unterscheiden",
+  "passage": "t-g-c2-fdf6ae3cb9",
+  "explanation": {
+   "es": "Distinguir entre pérdida real y cambio de estilo.",
+   "de": "Verlust und Stilwandel unterscheiden.",
+   "en": "Distinguish real loss from stylistic shift."
   },
   "translation": {
    "es": "",

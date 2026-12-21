@@ -137,7 +137,7 @@ for level in TRACKS:
             item = {"id": f"{idp(level)}-{fp[:12]}", "level": level.upper(), "kind": kind, "topic": topic, "sentence": sent,
                     "answer": ans, "explanation": {"es": ees, "de": ede, "en": een}, "translation": {"es": tes, "en": ten}}
             if hint: item["hint"] = hint
-            if opts: item["options"] = opts
+            if opts: item["options"] = fixed_shuffle(opts, fp) if kind == "choice" else opts
             if alts: item["alternatives"] = alts
             items.append(item)
     items += extra_items(level)

@@ -16,9 +16,9 @@
    "en": "Due to a fault the train is 20 minutes late."
   },
   "options": [
+   "spät",
    "Verspätung",
-   "Verspätet",
-   "spät"
+   "Verspätet"
   ]
  },
  {
@@ -38,9 +38,9 @@
    "en": "You have to change trains in Frankfurt."
   },
   "options": [
-   "umsteigen",
+   "steigen um",
    "aussteigen um",
-   "steigen um"
+   "umsteigen"
   ]
  },
  {
@@ -82,9 +82,9 @@
    "en": "My neighbour plays loud music. It bothers me."
   },
   "options": [
+   "stören",
    "stört",
-   "störe",
-   "stören"
+   "störe"
   ]
  },
  {
@@ -127,8 +127,8 @@
   },
   "options": [
    "Werkstatt",
-   "Werkzeug",
-   "Wirtschaft"
+   "Wirtschaft",
+   "Werkzeug"
   ]
  },
  {
@@ -148,9 +148,9 @@
    "en": "I applied for a job as a waitress."
   },
   "options": [
-   "um",
    "für",
-   "auf"
+   "auf",
+   "um"
   ]
  },
  {
@@ -170,9 +170,9 @@
    "en": "Tomorrow I have a job interview at a company."
   },
   "options": [
-   "Vorstellungsgespräch",
+   "Gesprächsvorstellung",
    "Vorstellung",
-   "Gesprächsvorstellung"
+   "Vorstellungsgespräch"
   ]
  },
  {
@@ -192,9 +192,9 @@
    "en": "I've been in a football club for two years."
   },
   "options": [
-   "verein",
    "vereint",
-   "verband"
+   "verband",
+   "verein"
   ]
  },
  {
@@ -236,9 +236,9 @@
    "en": "Unfortunately I can't come because I have to work."
   },
   "options": [
-   "kann",
    "könnte",
-   "konnte"
+   "konnte",
+   "kann"
   ]
  },
  {
@@ -258,9 +258,9 @@
    "en": "What should I bring to the party?"
   },
   "options": [
-   "mitbringen",
    "bringen mit",
-   "mitnehme"
+   "mitnehme",
+   "mitbringen"
   ]
  },
  {
@@ -280,9 +280,9 @@
    "en": "How about Saturday afternoon?"
   },
   "options": [
-   "mit",
    "für",
-   "am"
+   "am",
+   "mit"
   ]
  },
  {
@@ -342,8 +342,8 @@
   },
   "options": [
    "für",
-   "über",
-   "an"
+   "an",
+   "über"
   ]
  },
  {
@@ -363,8 +363,8 @@
    "en": "Unfortunately I can't come because I have to work."
   },
   "options": [
-   "weil",
    "denn",
+   "weil",
    "deshalb"
   ]
  },
@@ -385,9 +385,9 @@
    "en": "I have to work, so I can't come."
   },
   "options": [
+   "denn",
    "deshalb",
-   "weil",
-   "denn"
+   "weil"
   ]
  },
  {
@@ -407,9 +407,9 @@
    "en": "Can you tell me when the party starts?"
   },
   "options": [
-   "wann",
+   "als",
    "wenn",
-   "als"
+   "wann"
   ]
  },
  {
@@ -429,9 +429,9 @@
    "en": "Yesterday I went to the cinema with my sister."
   },
   "options": [
-   "bin",
    "habe",
-   "war"
+   "war",
+   "bin"
   ]
  },
  {
@@ -452,8 +452,8 @@
   },
   "options": [
    "wohne",
-   "wohnte",
-   "habe gewohnt"
+   "habe gewohnt",
+   "wohnte"
   ]
  },
  {
@@ -496,8 +496,8 @@
   },
   "options": [
    "mit",
-   "an",
-   "um"
+   "um",
+   "an"
   ]
  },
  {
@@ -517,8 +517,8 @@
    "en": "That's a good idea!"
   },
   "options": [
-   "Idee",
    "Ideen",
+   "Idee",
    "Ide"
   ]
  },
@@ -603,6 +603,5632 @@
    "nächste",
    "der"
   ]
+ },
+ {
+  "id": "goe-a2-5ac71bbd3362",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "Für den ___ brauchen wir einen großen Wagen.",
+  "answer": "Umzug",
+  "explanation": {
+   "es": "der Umzug = la mudanza.",
+   "de": "der Umzug: wenn man in eine neue Wohnung zieht.",
+   "en": "der Umzug = the move."
+  },
+  "translation": {
+   "es": "Para la mudanza necesitamos una camioneta grande.",
+   "en": "We need a big van for the move."
+  },
+  "options": [
+   "Führerschein",
+   "Hausmeister",
+   "Umzug"
+  ]
+ },
+ {
+  "id": "goe-a2-e235f8912f74",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "„der Umzug“ bedeutet: ___",
+  "answer": "wenn man in eine neue Wohnung zieht",
+  "explanation": {
+   "es": "der Umzug = la mudanza.",
+   "de": "der Umzug: wenn man in eine neue Wohnung zieht.",
+   "en": "der Umzug = the move."
+  },
+  "translation": {
+   "es": "„der Umzug“ significa: la mudanza.",
+   "en": "„der Umzug“ means: the move."
+  },
+  "options": [
+   "Tisch, Stuhl, Schrank und Bett",
+   "wenn man in eine neue Wohnung zieht",
+   "Sonne, Regen, Wind oder Schnee"
+  ]
+ },
+ {
+  "id": "goe-a2-f407f62ae056",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "___ Umzug",
+  "answer": "der",
+  "explanation": {
+   "es": "der Umzug (la mudanza): el artículo es «der».",
+   "de": "der Umzug.",
+   "en": "der Umzug (the move): the article is “der”."
+  },
+  "translation": {
+   "es": "la mudanza",
+   "en": "the move"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "das",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-a2-035896a45243",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "der Umzug, Plural: die ___",
+  "answer": "Umzüge",
+  "explanation": {
+   "es": "Plural de der Umzug: die Umzüge.",
+   "de": "der Umzug → die Umzüge.",
+   "en": "Plural of der Umzug: die Umzüge."
+  },
+  "translation": {
+   "es": "la mudanza (plural)",
+   "en": "the move (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-4ece09600c8a",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "",
+  "answer": "Für den Umzug brauchen wir einen großen Wagen.",
+  "explanation": {
+   "es": "Para la mudanza necesitamos una camioneta grande.",
+   "de": "Fachbegriff: der Umzug.",
+   "en": "We need a big van for the move."
+  },
+  "translation": {
+   "es": "Para la mudanza necesitamos una camioneta grande.",
+   "en": "We need a big van for the move."
+  }
+ },
+ {
+  "id": "goe-a2-ef15c47d1169",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "Der ___ repariert die Heizung nächste Woche.",
+  "answer": "Vermieter",
+  "explanation": {
+   "es": "der Vermieter = el casero.",
+   "de": "der Vermieter: die Person, der die Wohnung gehört.",
+   "en": "der Vermieter = the landlord."
+  },
+  "translation": {
+   "es": "El casero arregla la calefacción la próxima semana.",
+   "en": "The landlord will fix the heating next week."
+  },
+  "options": [
+   "Arbeitsplatz",
+   "Umtausch",
+   "Vermieter"
+  ]
+ },
+ {
+  "id": "goe-a2-2a086f588e64",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "„der Vermieter“ bedeutet: ___",
+  "answer": "die Person, der die Wohnung gehört",
+  "explanation": {
+   "es": "der Vermieter = el casero.",
+   "de": "der Vermieter: die Person, der die Wohnung gehört.",
+   "en": "der Vermieter = the landlord."
+  },
+  "translation": {
+   "es": "„der Vermieter“ significa: el casero.",
+   "en": "„der Vermieter“ means: the landlord."
+  },
+  "options": [
+   "wie groß ein Kleidungsstück ist",
+   "wenn man in eine neue Wohnung zieht",
+   "die Person, der die Wohnung gehört"
+  ]
+ },
+ {
+  "id": "goe-a2-591068f236a4",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "___ Vermieter",
+  "answer": "der",
+  "explanation": {
+   "es": "der Vermieter (el casero): el artículo es «der».",
+   "de": "der Vermieter.",
+   "en": "der Vermieter (the landlord): the article is “der”."
+  },
+  "translation": {
+   "es": "el casero",
+   "en": "the landlord"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "die",
+   "das"
+  ]
+ },
+ {
+  "id": "goe-a2-11ab318a1382",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "der Vermieter, Plural: die ___",
+  "answer": "Vermieter",
+  "explanation": {
+   "es": "Plural de der Vermieter: die Vermieter.",
+   "de": "der Vermieter → die Vermieter.",
+   "en": "Plural of der Vermieter: die Vermieter."
+  },
+  "translation": {
+   "es": "el casero (plural)",
+   "en": "the landlord (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-333117c15da3",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "",
+  "answer": "Der Vermieter repariert die Heizung nächste Woche.",
+  "explanation": {
+   "es": "El casero arregla la calefacción la próxima semana.",
+   "de": "Fachbegriff: der Vermieter.",
+   "en": "The landlord will fix the heating next week."
+  },
+  "translation": {
+   "es": "El casero arregla la calefacción la próxima semana.",
+   "en": "The landlord will fix the heating next week."
+  }
+ },
+ {
+  "id": "goe-a2-d62a2c4eeec2",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "Die ___ funktioniert nicht.",
+  "answer": "Heizung",
+  "explanation": {
+   "es": "die Heizung = la calefacción.",
+   "de": "die Heizung: damit wird es im Winter warm.",
+   "en": "die Heizung = the heating."
+  },
+  "translation": {
+   "es": "La calefacción no funciona.",
+   "en": "The heating doesn't work."
+  },
+  "options": [
+   "Heizung",
+   "Schicht",
+   "Größe"
+  ]
+ },
+ {
+  "id": "goe-a2-af7f3e6cd17c",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "„die Heizung“ bedeutet: ___",
+  "answer": "damit wird es im Winter warm",
+  "explanation": {
+   "es": "die Heizung = la calefacción.",
+   "de": "die Heizung: damit wird es im Winter warm.",
+   "en": "die Heizung = the heating."
+  },
+  "translation": {
+   "es": "„die Heizung“ significa: la calefacción.",
+   "en": "„die Heizung“ means: the heating."
+  },
+  "options": [
+   "damit wird es im Winter warm",
+   "ein bekannter, schöner Ort für Touristen",
+   "eine Zahl für die Leistung in der Schule"
+  ]
+ },
+ {
+  "id": "goe-a2-f4dd093a38af",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "___ Heizung",
+  "answer": "die",
+  "explanation": {
+   "es": "die Heizung (la calefacción): el artículo es «die».",
+   "de": "die Heizung.",
+   "en": "die Heizung (the heating): the article is “die”."
+  },
+  "translation": {
+   "es": "la calefacción",
+   "en": "the heating"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "das",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-a2-af313b479b09",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "die Heizung, Plural: die ___",
+  "answer": "Heizungen",
+  "explanation": {
+   "es": "Plural de die Heizung: die Heizungen.",
+   "de": "die Heizung → die Heizungen.",
+   "en": "Plural of die Heizung: die Heizungen."
+  },
+  "translation": {
+   "es": "la calefacción (plural)",
+   "en": "the heating (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-b97cefba12a0",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "",
+  "answer": "Die Heizung funktioniert nicht.",
+  "explanation": {
+   "es": "La calefacción no funciona.",
+   "de": "Fachbegriff: die Heizung.",
+   "en": "The heating doesn't work."
+  },
+  "translation": {
+   "es": "La calefacción no funciona.",
+   "en": "The heating doesn't work."
+  }
+ },
+ {
+  "id": "goe-a2-0de5c4145ce4",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "Den ___ bringen wir am Dienstag raus.",
+  "answer": "Müll",
+  "explanation": {
+   "es": "der Müll = la basura.",
+   "de": "der Müll: Sachen, die man wegwirft.",
+   "en": "der Müll = the rubbish."
+  },
+  "translation": {
+   "es": "La basura la sacamos el martes.",
+   "en": "We take the rubbish out on Tuesday."
+  },
+  "options": [
+   "Kassenbon",
+   "Vermieter",
+   "Müll"
+  ]
+ },
+ {
+  "id": "goe-a2-4a0bbd4bff95",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "„der Müll“ bedeutet: ___",
+  "answer": "Sachen, die man wegwirft",
+  "explanation": {
+   "es": "der Müll = la basura.",
+   "de": "der Müll: Sachen, die man wegwirft.",
+   "en": "der Müll = the rubbish."
+  },
+  "translation": {
+   "es": "„der Müll“ significa: la basura.",
+   "en": "„der Müll“ means: the rubbish."
+  },
+  "options": [
+   "Sachen, die man wegwirft",
+   "ein Mann, der im Haus kleine Reparaturen macht",
+   "Geld, das man beim Einzug als Sicherheit zahlt"
+  ]
+ },
+ {
+  "id": "goe-a2-94aa5fa9e13c",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "___ Müll",
+  "answer": "der",
+  "explanation": {
+   "es": "der Müll (la basura): el artículo es «der».",
+   "de": "der Müll.",
+   "en": "der Müll (the rubbish): the article is “der”."
+  },
+  "translation": {
+   "es": "la basura",
+   "en": "the rubbish"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "die",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-a2-5286915eb8f0",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "",
+  "answer": "Den Müll bringen wir am Dienstag raus.",
+  "explanation": {
+   "es": "La basura la sacamos el martes.",
+   "de": "Fachbegriff: der Müll.",
+   "en": "We take the rubbish out on Tuesday."
+  },
+  "translation": {
+   "es": "La basura la sacamos el martes.",
+   "en": "We take the rubbish out on Tuesday."
+  }
+ },
+ {
+  "id": "goe-a2-1960f752494b",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "Die ___ beträgt zwei Monatsmieten.",
+  "answer": "Kaution",
+  "explanation": {
+   "es": "die Kaution = el depósito.",
+   "de": "die Kaution: Geld, das man beim Einzug als Sicherheit zahlt.",
+   "en": "die Kaution = the deposit."
+  },
+  "translation": {
+   "es": "El depósito es de dos meses de renta.",
+   "en": "The deposit is two months' rent."
+  },
+  "options": [
+   "Kaution",
+   "Größe",
+   "Hausaufgabe"
+  ]
+ },
+ {
+  "id": "goe-a2-515b0a2d1dbd",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "„die Kaution“ bedeutet: ___",
+  "answer": "Geld, das man beim Einzug als Sicherheit zahlt",
+  "explanation": {
+   "es": "die Kaution = el depósito.",
+   "de": "die Kaution: Geld, das man beim Einzug als Sicherheit zahlt.",
+   "en": "die Kaution = the deposit."
+  },
+  "translation": {
+   "es": "„die Kaution“ significa: el depósito.",
+   "en": "„die Kaution“ means: the deposit."
+  },
+  "options": [
+   "ein Dokument, mit dem man Auto fahren darf",
+   "Geld, das man beim Einzug als Sicherheit zahlt",
+   "Tisch, Stuhl, Schrank und Bett"
+  ]
+ },
+ {
+  "id": "goe-a2-17627c72289d",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "___ Kaution",
+  "answer": "die",
+  "explanation": {
+   "es": "die Kaution (el depósito): el artículo es «die».",
+   "de": "die Kaution.",
+   "en": "die Kaution (the deposit): the article is “die”."
+  },
+  "translation": {
+   "es": "el depósito",
+   "en": "the deposit"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "die",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-a2-7cfc3edbb925",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "die Kaution, Plural: die ___",
+  "answer": "Kautionen",
+  "explanation": {
+   "es": "Plural de die Kaution: die Kautionen.",
+   "de": "die Kaution → die Kautionen.",
+   "en": "Plural of die Kaution: die Kautionen."
+  },
+  "translation": {
+   "es": "el depósito (plural)",
+   "en": "the deposit (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-380b10a01f7e",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "",
+  "answer": "Die Kaution beträgt zwei Monatsmieten.",
+  "explanation": {
+   "es": "El depósito es de dos meses de renta.",
+   "de": "Fachbegriff: die Kaution.",
+   "en": "The deposit is two months' rent."
+  },
+  "translation": {
+   "es": "El depósito es de dos meses de renta.",
+   "en": "The deposit is two months' rent."
+  }
+ },
+ {
+  "id": "goe-a2-3b39c86f0907",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "Rufen Sie bitte den ___ an.",
+  "answer": "Hausmeister",
+  "explanation": {
+   "es": "der Hausmeister = el conserje.",
+   "de": "der Hausmeister: ein Mann, der im Haus kleine Reparaturen macht.",
+   "en": "der Hausmeister = the caretaker."
+  },
+  "translation": {
+   "es": "Por favor llame al conserje.",
+   "en": "Please call the caretaker."
+  },
+  "options": [
+   "Chef",
+   "Hausmeister",
+   "Müll"
+  ]
+ },
+ {
+  "id": "goe-a2-56ebb6b79683",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "„der Hausmeister“ bedeutet: ___",
+  "answer": "ein Mann, der im Haus kleine Reparaturen macht",
+  "explanation": {
+   "es": "der Hausmeister = el conserje.",
+   "de": "der Hausmeister: ein Mann, der im Haus kleine Reparaturen macht.",
+   "en": "der Hausmeister = the caretaker."
+  },
+  "translation": {
+   "es": "„der Hausmeister“ significa: el conserje.",
+   "en": "„der Hausmeister“ means: the caretaker."
+  },
+  "options": [
+   "ein Mann, der im Haus kleine Reparaturen macht",
+   "wie groß ein Kleidungsstück ist",
+   "der Ort, an dem man arbeitet"
+  ]
+ },
+ {
+  "id": "goe-a2-d50537dae51a",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "___ Hausmeister",
+  "answer": "der",
+  "explanation": {
+   "es": "der Hausmeister (el conserje): el artículo es «der».",
+   "de": "der Hausmeister.",
+   "en": "der Hausmeister (the caretaker): the article is “der”."
+  },
+  "translation": {
+   "es": "el conserje",
+   "en": "the caretaker"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "das",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-a2-4dc54a7ef7e0",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "der Hausmeister, Plural: die ___",
+  "answer": "Hausmeister",
+  "explanation": {
+   "es": "Plural de der Hausmeister: die Hausmeister.",
+   "de": "der Hausmeister → die Hausmeister.",
+   "en": "Plural of der Hausmeister: die Hausmeister."
+  },
+  "translation": {
+   "es": "el conserje (plural)",
+   "en": "the caretaker (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-743b966239cc",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "",
+  "answer": "Rufen Sie bitte den Hausmeister an.",
+  "explanation": {
+   "es": "Por favor llame al conserje.",
+   "de": "Fachbegriff: der Hausmeister.",
+   "en": "Please call the caretaker."
+  },
+  "translation": {
+   "es": "Por favor llame al conserje.",
+   "en": "Please call the caretaker."
+  }
+ },
+ {
+  "id": "goe-a2-71c0ad904a3c",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "Der ___ von der Straße stört beim Schlafen.",
+  "answer": "Lärm",
+  "explanation": {
+   "es": "der Lärm = el ruido.",
+   "de": "der Lärm: sehr laute, störende Geräusche.",
+   "en": "der Lärm = the noise."
+  },
+  "translation": {
+   "es": "El ruido de la calle molesta para dormir.",
+   "en": "The noise from the street disturbs sleep."
+  },
+  "options": [
+   "Umzug",
+   "Kassenbon",
+   "Lärm"
+  ]
+ },
+ {
+  "id": "goe-a2-fbe59a2254c0",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "„der Lärm“ bedeutet: ___",
+  "answer": "sehr laute, störende Geräusche",
+  "explanation": {
+   "es": "der Lärm = el ruido.",
+   "de": "der Lärm: sehr laute, störende Geräusche.",
+   "en": "der Lärm = the noise."
+  },
+  "translation": {
+   "es": "„der Lärm“ significa: el ruido.",
+   "en": "„der Lärm“ means: the noise."
+  },
+  "options": [
+   "ein Papier mit den Noten",
+   "wenn man eine gekaufte Ware zurückbringt und etwas anderes nimmt",
+   "sehr laute, störende Geräusche"
+  ]
+ },
+ {
+  "id": "goe-a2-aed1b3edcb0b",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "___ Lärm",
+  "answer": "der",
+  "explanation": {
+   "es": "der Lärm (el ruido): el artículo es «der».",
+   "de": "der Lärm.",
+   "en": "der Lärm (the noise): the article is “der”."
+  },
+  "translation": {
+   "es": "el ruido",
+   "en": "the noise"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "das",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-a2-3dec24107597",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "",
+  "answer": "Der Lärm von der Straße stört beim Schlafen.",
+  "explanation": {
+   "es": "El ruido de la calle molesta para dormir.",
+   "de": "Fachbegriff: der Lärm.",
+   "en": "The noise from the street disturbs sleep."
+  },
+  "translation": {
+   "es": "El ruido de la calle molesta para dormir.",
+   "en": "The noise from the street disturbs sleep."
+  }
+ },
+ {
+  "id": "goe-a2-89e8d1e1c554",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "Die ___ kommen am Samstag.",
+  "answer": "Möbel",
+  "explanation": {
+   "es": "die Möbel = los muebles.",
+   "de": "die Möbel: Tisch, Stuhl, Schrank und Bett.",
+   "en": "die Möbel = the furniture."
+  },
+  "translation": {
+   "es": "Los muebles llegan el sábado.",
+   "en": "The furniture arrives on Saturday."
+  },
+  "options": [
+   "Größe",
+   "Sehenswürdigkeit",
+   "Möbel"
+  ]
+ },
+ {
+  "id": "goe-a2-37bffdca7a1c",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "„die Möbel“ bedeutet: ___",
+  "answer": "Tisch, Stuhl, Schrank und Bett",
+  "explanation": {
+   "es": "die Möbel = los muebles.",
+   "de": "die Möbel: Tisch, Stuhl, Schrank und Bett.",
+   "en": "die Möbel = the furniture."
+  },
+  "translation": {
+   "es": "„die Möbel“ significa: los muebles.",
+   "en": "„die Möbel“ means: the furniture."
+  },
+  "options": [
+   "wenn man eine gekaufte Ware zurückbringt und etwas anderes nimmt",
+   "Tisch, Stuhl, Schrank und Bett",
+   "ein Karton, den man mit der Post schickt"
+  ]
+ },
+ {
+  "id": "goe-a2-e8783eb1acc9",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "___ Möbel",
+  "answer": "die",
+  "explanation": {
+   "es": "die Möbel (los muebles): el artículo es «die».",
+   "de": "die Möbel.",
+   "en": "die Möbel (the furniture): the article is “die”."
+  },
+  "translation": {
+   "es": "los muebles",
+   "en": "the furniture"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "die",
+   "das"
+  ]
+ },
+ {
+  "id": "goe-a2-1c856d4ff4d5",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Wohnen und Nachbarn",
+  "sentence": "",
+  "answer": "Die Möbel kommen am Samstag.",
+  "explanation": {
+   "es": "Los muebles llegan el sábado.",
+   "de": "Fachbegriff: die Möbel.",
+   "en": "The furniture arrives on Saturday."
+  },
+  "translation": {
+   "es": "Los muebles llegan el sábado.",
+   "en": "The furniture arrives on Saturday."
+  }
+ },
+ {
+  "id": "goe-a2-12199c8b0926",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Arbeit und Beruf",
+  "sentence": "Mein ___ ist im dritten Stock.",
+  "answer": "Arbeitsplatz",
+  "explanation": {
+   "es": "der Arbeitsplatz = el lugar de trabajo.",
+   "de": "der Arbeitsplatz: der Ort, an dem man arbeitet.",
+   "en": "der Arbeitsplatz = the workplace."
+  },
+  "translation": {
+   "es": "Mi lugar de trabajo está en el tercer piso.",
+   "en": "My workplace is on the third floor."
+  },
+  "options": [
+   "Arbeitsplatz",
+   "Vermieter",
+   "Hausmeister"
+  ]
+ },
+ {
+  "id": "goe-a2-2fb4fe2f987b",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Arbeit und Beruf",
+  "sentence": "„der Arbeitsplatz“ bedeutet: ___",
+  "answer": "der Ort, an dem man arbeitet",
+  "explanation": {
+   "es": "der Arbeitsplatz = el lugar de trabajo.",
+   "de": "der Arbeitsplatz: der Ort, an dem man arbeitet.",
+   "en": "der Arbeitsplatz = the workplace."
+  },
+  "translation": {
+   "es": "„der Arbeitsplatz“ significa: el lugar de trabajo.",
+   "en": "„der Arbeitsplatz“ means: the workplace."
+  },
+  "options": [
+   "wenn eine bestellte Ware zu einem kommt",
+   "Unterricht in einer Gruppe",
+   "der Ort, an dem man arbeitet"
+  ]
+ },
+ {
+  "id": "goe-a2-a589d6e35265",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Arbeit und Beruf",
+  "sentence": "___ Arbeitsplatz",
+  "answer": "der",
+  "explanation": {
+   "es": "der Arbeitsplatz (el lugar de trabajo): el artículo es «der».",
+   "de": "der Arbeitsplatz.",
+   "en": "der Arbeitsplatz (the workplace): the article is “der”."
+  },
+  "translation": {
+   "es": "el lugar de trabajo",
+   "en": "the workplace"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "der",
+   "das"
+  ]
+ },
+ {
+  "id": "goe-a2-594ac022b7e2",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Arbeit und Beruf",
+  "sentence": "der Arbeitsplatz, Plural: die ___",
+  "answer": "Arbeitsplätze",
+  "explanation": {
+   "es": "Plural de der Arbeitsplatz: die Arbeitsplätze.",
+   "de": "der Arbeitsplatz → die Arbeitsplätze.",
+   "en": "Plural of der Arbeitsplatz: die Arbeitsplätze."
+  },
+  "translation": {
+   "es": "el lugar de trabajo (plural)",
+   "en": "the workplace (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-50e1678994c1",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Arbeit und Beruf",
+  "sentence": "",
+  "answer": "Mein Arbeitsplatz ist im dritten Stock.",
+  "explanation": {
+   "es": "Mi lugar de trabajo está en el tercer piso.",
+   "de": "Fachbegriff: der Arbeitsplatz.",
+   "en": "My workplace is on the third floor."
+  },
+  "translation": {
+   "es": "Mi lugar de trabajo está en el tercer piso.",
+   "en": "My workplace is on the third floor."
+  }
+ },
+ {
+  "id": "goe-a2-bbabb36f4453",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Arbeit und Beruf",
+  "sentence": "Das ___ kommt am Monatsende.",
+  "answer": "Gehalt",
+  "explanation": {
+   "es": "das Gehalt = el sueldo.",
+   "de": "das Gehalt: das Geld, das man jeden Monat für die Arbeit bekommt.",
+   "en": "das Gehalt = the salary."
+  },
+  "translation": {
+   "es": "El sueldo llega a fin de mes.",
+   "en": "The salary comes at the end of the month."
+  },
+  "options": [
+   "Medikament",
+   "Gehalt",
+   "Doppelzimmer"
+  ]
+ },
+ {
+  "id": "goe-a2-5fc3940ef717",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Arbeit und Beruf",
+  "sentence": "„das Gehalt“ bedeutet: ___",
+  "answer": "das Geld, das man jeden Monat für die Arbeit bekommt",
+  "explanation": {
+   "es": "das Gehalt = el sueldo.",
+   "de": "das Gehalt: das Geld, das man jeden Monat für die Arbeit bekommt.",
+   "en": "das Gehalt = the salary."
+  },
+  "translation": {
+   "es": "„das Gehalt“ significa: el sueldo.",
+   "en": "„das Gehalt“ means: the salary."
+  },
+  "options": [
+   "dort bleiben sehr kranke Menschen",
+   "das Geld, das man jeden Monat für die Arbeit bekommt",
+   "ein Papier, das zeigt, dass man bezahlt hat"
+  ]
+ },
+ {
+  "id": "goe-a2-336c21d23cde",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Arbeit und Beruf",
+  "sentence": "___ Gehalt",
+  "answer": "das",
+  "explanation": {
+   "es": "das Gehalt (el sueldo): el artículo es «das».",
+   "de": "das Gehalt.",
+   "en": "das Gehalt (the salary): the article is “das”."
+  },
+  "translation": {
+   "es": "el sueldo",
+   "en": "the salary"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "das",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-a2-0f20027b8404",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Arbeit und Beruf",
+  "sentence": "das Gehalt, Plural: die ___",
+  "answer": "Gehälter",
+  "explanation": {
+   "es": "Plural de das Gehalt: die Gehälter.",
+   "de": "das Gehalt → die Gehälter.",
+   "en": "Plural of das Gehalt: die Gehälter."
+  },
+  "translation": {
+   "es": "el sueldo (plural)",
+   "en": "the salary (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-c99160db512b",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Arbeit und Beruf",
+  "sentence": "",
+  "answer": "Das Gehalt kommt am Monatsende.",
+  "explanation": {
+   "es": "El sueldo llega a fin de mes.",
+   "de": "Fachbegriff: das Gehalt.",
+   "en": "The salary comes at the end of the month."
+  },
+  "translation": {
+   "es": "El sueldo llega a fin de mes.",
+   "en": "The salary comes at the end of the month."
+  }
+ },
+ {
+  "id": "goe-a2-4e82cdfb165c",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Arbeit und Beruf",
+  "sentence": "Mein ___ ist heute im Urlaub.",
+  "answer": "Chef",
+  "explanation": {
+   "es": "der Chef = el jefe.",
+   "de": "der Chef: die Person, die im Büro bestimmt.",
+   "en": "der Chef = the boss."
+  },
+  "translation": {
+   "es": "Mi jefe hoy está de vacaciones.",
+   "en": "My boss is on holiday today."
+  },
+  "options": [
+   "Chef",
+   "Arbeitsplatz",
+   "Ausweis"
+  ]
+ },
+ {
+  "id": "goe-a2-a0152c340b9b",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Arbeit und Beruf",
+  "sentence": "„der Chef“ bedeutet: ___",
+  "answer": "die Person, die im Büro bestimmt",
+  "explanation": {
+   "es": "der Chef = el jefe.",
+   "de": "der Chef: die Person, die im Büro bestimmt.",
+   "en": "der Chef = the boss."
+  },
+  "translation": {
+   "es": "„der Chef“ significa: el jefe.",
+   "en": "„der Chef“ means: the boss."
+  },
+  "options": [
+   "wenn eine bestellte Ware zu einem kommt",
+   "ein Mann, der im Haus kleine Reparaturen macht",
+   "die Person, die im Büro bestimmt"
+  ]
+ },
+ {
+  "id": "goe-a2-fffc70411a15",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Arbeit und Beruf",
+  "sentence": "___ Chef",
+  "answer": "der",
+  "explanation": {
+   "es": "der Chef (el jefe): el artículo es «der».",
+   "de": "der Chef.",
+   "en": "der Chef (the boss): the article is “der”."
+  },
+  "translation": {
+   "es": "el jefe",
+   "en": "the boss"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "der",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-a2-e99d0737e34a",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Arbeit und Beruf",
+  "sentence": "der Chef, Plural: die ___",
+  "answer": "Chefs",
+  "explanation": {
+   "es": "Plural de der Chef: die Chefs.",
+   "de": "der Chef → die Chefs.",
+   "en": "Plural of der Chef: die Chefs."
+  },
+  "translation": {
+   "es": "el jefe (plural)",
+   "en": "the boss (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-6307f2d54bf9",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Arbeit und Beruf",
+  "sentence": "",
+  "answer": "Mein Chef ist heute im Urlaub.",
+  "explanation": {
+   "es": "Mi jefe hoy está de vacaciones.",
+   "de": "Fachbegriff: der Chef.",
+   "en": "My boss is on holiday today."
+  },
+  "translation": {
+   "es": "Mi jefe hoy está de vacaciones.",
+   "en": "My boss is on holiday today."
+  }
+ },
+ {
+  "id": "goe-a2-f802015bfabc",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Arbeit und Beruf",
+  "sentence": "Die ___ beginnt um zehn Uhr.",
+  "answer": "Besprechung",
+  "explanation": {
+   "es": "die Besprechung = la junta.",
+   "de": "die Besprechung: ein Treffen, bei dem man über die Arbeit spricht.",
+   "en": "die Besprechung = the meeting."
+  },
+  "translation": {
+   "es": "La junta empieza a las diez.",
+   "en": "The meeting starts at ten."
+  },
+  "options": [
+   "Besprechung",
+   "Kündigung",
+   "Bibliothek"
+  ]
+ },
+ {
+  "id": "goe-a2-72e23526a613",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Arbeit und Beruf",
+  "sentence": "„die Besprechung“ bedeutet: ___",
+  "answer": "ein Treffen, bei dem man über die Arbeit spricht",
+  "explanation": {
+   "es": "die Besprechung = la junta.",
+   "de": "die Besprechung: ein Treffen, bei dem man über die Arbeit spricht.",
+   "en": "die Besprechung = the meeting."
+  },
+  "translation": {
+   "es": "„die Besprechung“ significa: la junta.",
+   "en": "„die Besprechung“ means: the meeting."
+  },
+  "options": [
+   "was am Ende herauskommt",
+   "ein Treffen, bei dem man über die Arbeit spricht",
+   "dort bleiben sehr kranke Menschen"
+  ]
+ },
+ {
+  "id": "goe-a2-dd643263c2ee",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Arbeit und Beruf",
+  "sentence": "___ Besprechung",
+  "answer": "die",
+  "explanation": {
+   "es": "die Besprechung (la junta): el artículo es «die».",
+   "de": "die Besprechung.",
+   "en": "die Besprechung (the meeting): the article is “die”."
+  },
+  "translation": {
+   "es": "la junta",
+   "en": "the meeting"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "der",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-a2-30a5bf016758",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Arbeit und Beruf",
+  "sentence": "die Besprechung, Plural: die ___",
+  "answer": "Besprechungen",
+  "explanation": {
+   "es": "Plural de die Besprechung: die Besprechungen.",
+   "de": "die Besprechung → die Besprechungen.",
+   "en": "Plural of die Besprechung: die Besprechungen."
+  },
+  "translation": {
+   "es": "la junta (plural)",
+   "en": "the meeting (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-dc7e48e3014d",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Arbeit und Beruf",
+  "sentence": "",
+  "answer": "Die Besprechung beginnt um zehn Uhr.",
+  "explanation": {
+   "es": "La junta empieza a las diez.",
+   "de": "Fachbegriff: die Besprechung.",
+   "en": "The meeting starts at ten."
+  },
+  "translation": {
+   "es": "La junta empieza a las diez.",
+   "en": "The meeting starts at ten."
+  }
+ },
+ {
+  "id": "goe-a2-dc76e3648ccd",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Arbeit und Beruf",
+  "sentence": "Im Sommer mache ich ein ___ bei einer Bank.",
+  "answer": "Praktikum",
+  "explanation": {
+   "es": "das Praktikum = las prácticas.",
+   "de": "das Praktikum: eine kurze Zeit, in der man in einer Firma lernt.",
+   "en": "das Praktikum = the internship."
+  },
+  "translation": {
+   "es": "En verano hago prácticas en un banco.",
+   "en": "In summer I'm doing an internship at a bank."
+  },
+  "options": [
+   "Praktikum",
+   "Krankenhaus",
+   "Gehalt"
+  ]
+ },
+ {
+  "id": "goe-a2-c900977ceaf5",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Arbeit und Beruf",
+  "sentence": "„das Praktikum“ bedeutet: ___",
+  "answer": "eine kurze Zeit, in der man in einer Firma lernt",
+  "explanation": {
+   "es": "das Praktikum = las prácticas.",
+   "de": "das Praktikum: eine kurze Zeit, in der man in einer Firma lernt.",
+   "en": "das Praktikum = the internship."
+  },
+  "translation": {
+   "es": "„das Praktikum“ significa: las prácticas.",
+   "en": "„das Praktikum“ means: the internship."
+  },
+  "options": [
+   "eine kurze Zeit, in der man in einer Firma lernt",
+   "ein Test am Ende von einem Kurs",
+   "wenn man in eine neue Wohnung zieht"
+  ]
+ },
+ {
+  "id": "goe-a2-922990c1c69a",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Arbeit und Beruf",
+  "sentence": "___ Praktikum",
+  "answer": "das",
+  "explanation": {
+   "es": "das Praktikum (las prácticas): el artículo es «das».",
+   "de": "das Praktikum.",
+   "en": "das Praktikum (the internship): the article is “das”."
+  },
+  "translation": {
+   "es": "las prácticas",
+   "en": "the internship"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "das",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-a2-8170a0a866de",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Arbeit und Beruf",
+  "sentence": "das Praktikum, Plural: die ___",
+  "answer": "Praktika",
+  "explanation": {
+   "es": "Plural de das Praktikum: die Praktika.",
+   "de": "das Praktikum → die Praktika.",
+   "en": "Plural of das Praktikum: die Praktika."
+  },
+  "translation": {
+   "es": "las prácticas (plural)",
+   "en": "the internship (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-c52a2da44f83",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Arbeit und Beruf",
+  "sentence": "",
+  "answer": "Im Sommer mache ich ein Praktikum bei einer Bank.",
+  "explanation": {
+   "es": "En verano hago prácticas en un banco.",
+   "de": "Fachbegriff: das Praktikum.",
+   "en": "In summer I'm doing an internship at a bank."
+  },
+  "translation": {
+   "es": "En verano hago prácticas en un banco.",
+   "en": "In summer I'm doing an internship at a bank."
+  }
+ },
+ {
+  "id": "goe-a2-b8e6bb8cf495",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Arbeit und Beruf",
+  "sentence": "Ich bewerbe mich um die ___ als Verkäuferin.",
+  "answer": "Stelle",
+  "explanation": {
+   "es": "die Stelle = el puesto.",
+   "de": "die Stelle: ein freier Arbeitsplatz.",
+   "en": "die Stelle = the position."
+  },
+  "translation": {
+   "es": "Me postulo al puesto de vendedora.",
+   "en": "I'm applying for the position of saleswoman."
+  },
+  "options": [
+   "Stelle",
+   "Schicht",
+   "Reise"
+  ]
+ },
+ {
+  "id": "goe-a2-3f34c3a920cd",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Arbeit und Beruf",
+  "sentence": "„die Stelle“ bedeutet: ___",
+  "answer": "ein freier Arbeitsplatz",
+  "explanation": {
+   "es": "die Stelle = el puesto.",
+   "de": "die Stelle: ein freier Arbeitsplatz.",
+   "en": "die Stelle = the position."
+  },
+  "translation": {
+   "es": "„die Stelle“ significa: el puesto.",
+   "en": "„die Stelle“ means: the position."
+  },
+  "options": [
+   "Tisch, Stuhl, Schrank und Bett",
+   "ein freier Arbeitsplatz",
+   "wenn man in eine neue Wohnung zieht"
+  ]
+ },
+ {
+  "id": "goe-a2-28a8f0a0c95e",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Arbeit und Beruf",
+  "sentence": "___ Stelle",
+  "answer": "die",
+  "explanation": {
+   "es": "die Stelle (el puesto): el artículo es «die».",
+   "de": "die Stelle.",
+   "en": "die Stelle (the position): the article is “die”."
+  },
+  "translation": {
+   "es": "el puesto",
+   "en": "the position"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "die",
+   "das"
+  ]
+ },
+ {
+  "id": "goe-a2-d1b33e37a718",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Arbeit und Beruf",
+  "sentence": "die Stelle, Plural: die ___",
+  "answer": "Stellen",
+  "explanation": {
+   "es": "Plural de die Stelle: die Stellen.",
+   "de": "die Stelle → die Stellen.",
+   "en": "Plural of die Stelle: die Stellen."
+  },
+  "translation": {
+   "es": "el puesto (plural)",
+   "en": "the position (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-4dd05f78cdce",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Arbeit und Beruf",
+  "sentence": "",
+  "answer": "Ich bewerbe mich um die Stelle als Verkäuferin.",
+  "explanation": {
+   "es": "Me postulo al puesto de vendedora.",
+   "de": "Fachbegriff: die Stelle.",
+   "en": "I'm applying for the position of saleswoman."
+  },
+  "translation": {
+   "es": "Me postulo al puesto de vendedora.",
+   "en": "I'm applying for the position of saleswoman."
+  }
+ },
+ {
+  "id": "goe-a2-4c09ee7c4f8d",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Arbeit und Beruf",
+  "sentence": "Sie schreibt ihre ___, weil sie umzieht.",
+  "answer": "Kündigung",
+  "explanation": {
+   "es": "die Kündigung = la renuncia.",
+   "de": "die Kündigung: das Ende von einem Arbeits- oder Mietvertrag.",
+   "en": "die Kündigung = the notice."
+  },
+  "translation": {
+   "es": "Escribe su renuncia porque se muda.",
+   "en": "She's writing her notice because she's moving."
+  },
+  "options": [
+   "Kündigung",
+   "Lieferung",
+   "Hausaufgabe"
+  ]
+ },
+ {
+  "id": "goe-a2-c5134d59b1e4",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Arbeit und Beruf",
+  "sentence": "„die Kündigung“ bedeutet: ___",
+  "answer": "das Ende von einem Arbeits- oder Mietvertrag",
+  "explanation": {
+   "es": "die Kündigung = la renuncia.",
+   "de": "die Kündigung: das Ende von einem Arbeits- oder Mietvertrag.",
+   "en": "die Kündigung = the notice."
+  },
+  "translation": {
+   "es": "„die Kündigung“ significa: la renuncia.",
+   "en": "„die Kündigung“ means: the notice."
+  },
+  "options": [
+   "das Ende von einem Arbeits- oder Mietvertrag",
+   "wenn man eine gekaufte Ware zurückbringt und etwas anderes nimmt",
+   "Tisch, Stuhl, Schrank und Bett"
+  ]
+ },
+ {
+  "id": "goe-a2-80781c94b037",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Arbeit und Beruf",
+  "sentence": "___ Kündigung",
+  "answer": "die",
+  "explanation": {
+   "es": "die Kündigung (la renuncia): el artículo es «die».",
+   "de": "die Kündigung.",
+   "en": "die Kündigung (the notice): the article is “die”."
+  },
+  "translation": {
+   "es": "la renuncia",
+   "en": "the notice"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "das",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-a2-938fbb973f61",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Arbeit und Beruf",
+  "sentence": "die Kündigung, Plural: die ___",
+  "answer": "Kündigungen",
+  "explanation": {
+   "es": "Plural de die Kündigung: die Kündigungen.",
+   "de": "die Kündigung → die Kündigungen.",
+   "en": "Plural of die Kündigung: die Kündigungen."
+  },
+  "translation": {
+   "es": "la renuncia (plural)",
+   "en": "the notice (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-5c5c59b1ac35",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Arbeit und Beruf",
+  "sentence": "",
+  "answer": "Sie schreibt ihre Kündigung, weil sie umzieht.",
+  "explanation": {
+   "es": "Escribe su renuncia porque se muda.",
+   "de": "Fachbegriff: die Kündigung.",
+   "en": "She's writing her notice because she's moving."
+  },
+  "translation": {
+   "es": "Escribe su renuncia porque se muda.",
+   "en": "She's writing her notice because she's moving."
+  }
+ },
+ {
+  "id": "goe-a2-2db673bf9546",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Arbeit und Beruf",
+  "sentence": "Diese Woche habe ich die späte ___.",
+  "answer": "Schicht",
+  "explanation": {
+   "es": "die Schicht = el turno.",
+   "de": "die Schicht: eine feste Arbeitszeit, z. B. Früh- oder Nachtdienst.",
+   "en": "die Schicht = the shift."
+  },
+  "translation": {
+   "es": "Esta semana tengo el turno de la tarde.",
+   "en": "This week I have the late shift."
+  },
+  "options": [
+   "Schicht",
+   "Note",
+   "Möbel"
+  ]
+ },
+ {
+  "id": "goe-a2-7cf3b8b4cfe1",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Arbeit und Beruf",
+  "sentence": "„die Schicht“ bedeutet: ___",
+  "answer": "eine feste Arbeitszeit, z. B. Früh- oder Nachtdienst",
+  "explanation": {
+   "es": "die Schicht = el turno.",
+   "de": "die Schicht: eine feste Arbeitszeit, z. B. Früh- oder Nachtdienst.",
+   "en": "die Schicht = the shift."
+  },
+  "translation": {
+   "es": "„die Schicht“ significa: el turno.",
+   "en": "„die Schicht“ means: the shift."
+  },
+  "options": [
+   "eine feste Arbeitszeit, z. B. Früh- oder Nachtdienst",
+   "sehr laute, störende Geräusche",
+   "ein Hotelzimmer für zwei Personen"
+  ]
+ },
+ {
+  "id": "goe-a2-f50986c2e8f9",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Arbeit und Beruf",
+  "sentence": "___ Schicht",
+  "answer": "die",
+  "explanation": {
+   "es": "die Schicht (el turno): el artículo es «die».",
+   "de": "die Schicht.",
+   "en": "die Schicht (the shift): the article is “die”."
+  },
+  "translation": {
+   "es": "el turno",
+   "en": "the shift"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "der",
+   "das"
+  ]
+ },
+ {
+  "id": "goe-a2-1cc84a9c1caa",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Arbeit und Beruf",
+  "sentence": "die Schicht, Plural: die ___",
+  "answer": "Schichten",
+  "explanation": {
+   "es": "Plural de die Schicht: die Schichten.",
+   "de": "die Schicht → die Schichten.",
+   "en": "Plural of die Schicht: die Schichten."
+  },
+  "translation": {
+   "es": "el turno (plural)",
+   "en": "the shift (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-ade15a456ab0",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Arbeit und Beruf",
+  "sentence": "",
+  "answer": "Diese Woche habe ich die späte Schicht.",
+  "explanation": {
+   "es": "Esta semana tengo el turno de la tarde.",
+   "de": "Fachbegriff: die Schicht.",
+   "en": "This week I have the late shift."
+  },
+  "translation": {
+   "es": "Esta semana tengo el turno de la tarde.",
+   "en": "This week I have the late shift."
+  }
+ },
+ {
+  "id": "goe-a2-8f8533a4b09d",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Gesundheit",
+  "sentence": "Haben Sie eine ___?",
+  "answer": "Krankenversicherung",
+  "explanation": {
+   "es": "die Krankenversicherung = el seguro médico.",
+   "de": "die Krankenversicherung: sie bezahlt den Arzt und das Krankenhaus.",
+   "en": "die Krankenversicherung = the health insurance."
+  },
+  "translation": {
+   "es": "¿Tiene seguro médico?",
+   "en": "Do you have health insurance?"
+  },
+  "options": [
+   "Krankenversicherung",
+   "Sehenswürdigkeit",
+   "Möbel"
+  ]
+ },
+ {
+  "id": "goe-a2-646bf97204c8",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Gesundheit",
+  "sentence": "„die Krankenversicherung“ bedeutet: ___",
+  "answer": "sie bezahlt den Arzt und das Krankenhaus",
+  "explanation": {
+   "es": "die Krankenversicherung = el seguro médico.",
+   "de": "die Krankenversicherung: sie bezahlt den Arzt und das Krankenhaus.",
+   "en": "die Krankenversicherung = the health insurance."
+  },
+  "translation": {
+   "es": "„die Krankenversicherung“ significa: el seguro médico.",
+   "en": "„die Krankenversicherung“ means: the health insurance."
+  },
+  "options": [
+   "Sonne, Regen, Wind oder Schnee",
+   "sie bezahlt den Arzt und das Krankenhaus",
+   "die Person, der die Wohnung gehört"
+  ]
+ },
+ {
+  "id": "goe-a2-eeb119a06a6d",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Gesundheit",
+  "sentence": "___ Krankenversicherung",
+  "answer": "die",
+  "explanation": {
+   "es": "die Krankenversicherung (el seguro médico): el artículo es «die».",
+   "de": "die Krankenversicherung.",
+   "en": "die Krankenversicherung (the health insurance): the article is “die”."
+  },
+  "translation": {
+   "es": "el seguro médico",
+   "en": "the health insurance"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "das",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-a2-984b6a27a834",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Gesundheit",
+  "sentence": "die Krankenversicherung, Plural: die ___",
+  "answer": "Krankenversicherungen",
+  "explanation": {
+   "es": "Plural de die Krankenversicherung: die Krankenversicherungen.",
+   "de": "die Krankenversicherung → die Krankenversicherungen.",
+   "en": "Plural of die Krankenversicherung: die Krankenversicherungen."
+  },
+  "translation": {
+   "es": "el seguro médico (plural)",
+   "en": "the health insurance (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-2db87d0e5cea",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Gesundheit",
+  "sentence": "",
+  "answer": "Haben Sie eine Krankenversicherung?",
+  "explanation": {
+   "es": "¿Tiene seguro médico?",
+   "de": "Fachbegriff: die Krankenversicherung.",
+   "en": "Do you have health insurance?"
+  },
+  "translation": {
+   "es": "¿Tiene seguro médico?",
+   "en": "Do you have health insurance?"
+  }
+ },
+ {
+  "id": "goe-a2-8a8476abafc2",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Gesundheit",
+  "sentence": "Nehmen Sie das ___ nach dem Essen.",
+  "answer": "Medikament",
+  "explanation": {
+   "es": "das Medikament = el medicamento.",
+   "de": "das Medikament: etwas, das man gegen eine Krankheit nimmt.",
+   "en": "das Medikament = the medicine."
+  },
+  "translation": {
+   "es": "Tome el medicamento después de comer.",
+   "en": "Take the medicine after eating."
+  },
+  "options": [
+   "Gehalt",
+   "Medikament",
+   "Konto"
+  ]
+ },
+ {
+  "id": "goe-a2-d6f70cf777a7",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Gesundheit",
+  "sentence": "„das Medikament“ bedeutet: ___",
+  "answer": "etwas, das man gegen eine Krankheit nimmt",
+  "explanation": {
+   "es": "das Medikament = el medicamento.",
+   "de": "das Medikament: etwas, das man gegen eine Krankheit nimmt.",
+   "en": "das Medikament = the medicine."
+  },
+  "translation": {
+   "es": "„das Medikament“ significa: el medicamento.",
+   "en": "„das Medikament“ means: the medicine."
+  },
+  "options": [
+   "etwas, das man gegen eine Krankheit nimmt",
+   "dort bleiben sehr kranke Menschen",
+   "Tisch, Stuhl, Schrank und Bett"
+  ]
+ },
+ {
+  "id": "goe-a2-22968c18a724",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Gesundheit",
+  "sentence": "___ Medikament",
+  "answer": "das",
+  "explanation": {
+   "es": "das Medikament (el medicamento): el artículo es «das».",
+   "de": "das Medikament.",
+   "en": "das Medikament (the medicine): the article is “das”."
+  },
+  "translation": {
+   "es": "el medicamento",
+   "en": "the medicine"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "die",
+   "das"
+  ]
+ },
+ {
+  "id": "goe-a2-7d7962665cc0",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Gesundheit",
+  "sentence": "das Medikament, Plural: die ___",
+  "answer": "Medikamente",
+  "explanation": {
+   "es": "Plural de das Medikament: die Medikamente.",
+   "de": "das Medikament → die Medikamente.",
+   "en": "Plural of das Medikament: die Medikamente."
+  },
+  "translation": {
+   "es": "el medicamento (plural)",
+   "en": "the medicine (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-a3d5b6c046b2",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Gesundheit",
+  "sentence": "",
+  "answer": "Nehmen Sie das Medikament nach dem Essen.",
+  "explanation": {
+   "es": "Tome el medicamento después de comer.",
+   "de": "Fachbegriff: das Medikament.",
+   "en": "Take the medicine after eating."
+  },
+  "translation": {
+   "es": "Tome el medicamento después de comer.",
+   "en": "Take the medicine after eating."
+  }
+ },
+ {
+  "id": "goe-a2-cd9f6c111ada",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Gesundheit",
+  "sentence": "Ich habe eine starke ___.",
+  "answer": "Erkältung",
+  "explanation": {
+   "es": "die Erkältung = el resfriado.",
+   "de": "die Erkältung: eine leichte Krankheit mit Husten und Schnupfen.",
+   "en": "die Erkältung = the cold."
+  },
+  "translation": {
+   "es": "Tengo un resfriado fuerte.",
+   "en": "I have a bad cold."
+  },
+  "options": [
+   "Stelle",
+   "Krankenversicherung",
+   "Erkältung"
+  ]
+ },
+ {
+  "id": "goe-a2-15974b85b18c",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Gesundheit",
+  "sentence": "„die Erkältung“ bedeutet: ___",
+  "answer": "eine leichte Krankheit mit Husten und Schnupfen",
+  "explanation": {
+   "es": "die Erkältung = el resfriado.",
+   "de": "die Erkältung: eine leichte Krankheit mit Husten und Schnupfen.",
+   "en": "die Erkältung = the cold."
+  },
+  "translation": {
+   "es": "„die Erkältung“ significa: el resfriado.",
+   "en": "„die Erkältung“ means: the cold."
+  },
+  "options": [
+   "das Geld, das man jeden Monat für die Arbeit bekommt",
+   "eine leichte Krankheit mit Husten und Schnupfen",
+   "ein Dokument, das zeigt, wer man ist"
+  ]
+ },
+ {
+  "id": "goe-a2-b8d8b0f955ff",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Gesundheit",
+  "sentence": "___ Erkältung",
+  "answer": "die",
+  "explanation": {
+   "es": "die Erkältung (el resfriado): el artículo es «die».",
+   "de": "die Erkältung.",
+   "en": "die Erkältung (the cold): the article is “die”."
+  },
+  "translation": {
+   "es": "el resfriado",
+   "en": "the cold"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "der",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-a2-7e7ae51ea35b",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Gesundheit",
+  "sentence": "die Erkältung, Plural: die ___",
+  "answer": "Erkältungen",
+  "explanation": {
+   "es": "Plural de die Erkältung: die Erkältungen.",
+   "de": "die Erkältung → die Erkältungen.",
+   "en": "Plural of die Erkältung: die Erkältungen."
+  },
+  "translation": {
+   "es": "el resfriado (plural)",
+   "en": "the cold (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-975fba0e9a62",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Gesundheit",
+  "sentence": "",
+  "answer": "Ich habe eine starke Erkältung.",
+  "explanation": {
+   "es": "Tengo un resfriado fuerte.",
+   "de": "Fachbegriff: die Erkältung.",
+   "en": "I have a bad cold."
+  },
+  "translation": {
+   "es": "Tengo un resfriado fuerte.",
+   "en": "I have a bad cold."
+  }
+ },
+ {
+  "id": "goe-a2-78081ea12021",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Gesundheit",
+  "sentence": "Nach dem Unfall musste er ins ___.",
+  "answer": "Krankenhaus",
+  "explanation": {
+   "es": "das Krankenhaus = el hospital.",
+   "de": "das Krankenhaus: dort bleiben sehr kranke Menschen.",
+   "en": "das Krankenhaus = the hospital."
+  },
+  "translation": {
+   "es": "Después del accidente tuvo que ir al hospital.",
+   "en": "After the accident he had to go to hospital."
+  },
+  "options": [
+   "Wetter",
+   "Ergebnis",
+   "Krankenhaus"
+  ]
+ },
+ {
+  "id": "goe-a2-0ded2978666d",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Gesundheit",
+  "sentence": "„das Krankenhaus“ bedeutet: ___",
+  "answer": "dort bleiben sehr kranke Menschen",
+  "explanation": {
+   "es": "das Krankenhaus = el hospital.",
+   "de": "das Krankenhaus: dort bleiben sehr kranke Menschen.",
+   "en": "das Krankenhaus = the hospital."
+  },
+  "translation": {
+   "es": "„das Krankenhaus“ significa: el hospital.",
+   "en": "„das Krankenhaus“ means: the hospital."
+  },
+  "options": [
+   "dort bleiben sehr kranke Menschen",
+   "Sachen, die man wegwirft",
+   "der kleine Zettel von der Kasse"
+  ]
+ },
+ {
+  "id": "goe-a2-b07d17005463",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Gesundheit",
+  "sentence": "___ Krankenhaus",
+  "answer": "das",
+  "explanation": {
+   "es": "das Krankenhaus (el hospital): el artículo es «das».",
+   "de": "das Krankenhaus.",
+   "en": "das Krankenhaus (the hospital): the article is “das”."
+  },
+  "translation": {
+   "es": "el hospital",
+   "en": "the hospital"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "das",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-a2-63734edecb3e",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Gesundheit",
+  "sentence": "das Krankenhaus, Plural: die ___",
+  "answer": "Krankenhäuser",
+  "explanation": {
+   "es": "Plural de das Krankenhaus: die Krankenhäuser.",
+   "de": "das Krankenhaus → die Krankenhäuser.",
+   "en": "Plural of das Krankenhaus: die Krankenhäuser."
+  },
+  "translation": {
+   "es": "el hospital (plural)",
+   "en": "the hospital (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-8578094e8077",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Gesundheit",
+  "sentence": "",
+  "answer": "Nach dem Unfall musste er ins Krankenhaus.",
+  "explanation": {
+   "es": "Después del accidente tuvo que ir al hospital.",
+   "de": "Fachbegriff: das Krankenhaus.",
+   "en": "After the accident he had to go to hospital."
+  },
+  "translation": {
+   "es": "Después del accidente tuvo que ir al hospital.",
+   "en": "After the accident he had to go to hospital."
+  }
+ },
+ {
+  "id": "goe-a2-9f5fa9715c2f",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Gesundheit",
+  "sentence": "Im ___ rufen Sie die 112 an.",
+  "answer": "Notfall",
+  "explanation": {
+   "es": "der Notfall = la emergencia.",
+   "de": "der Notfall: eine gefährliche Situation, in der man schnell Hilfe braucht.",
+   "en": "der Notfall = the emergency."
+  },
+  "translation": {
+   "es": "En caso de emergencia llame al 112.",
+   "en": "In an emergency call 112."
+  },
+  "options": [
+   "Notfall",
+   "Chef",
+   "Eintritt"
+  ]
+ },
+ {
+  "id": "goe-a2-e1159c61e6ea",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Gesundheit",
+  "sentence": "„der Notfall“ bedeutet: ___",
+  "answer": "eine gefährliche Situation, in der man schnell Hilfe braucht",
+  "explanation": {
+   "es": "der Notfall = la emergencia.",
+   "de": "der Notfall: eine gefährliche Situation, in der man schnell Hilfe braucht.",
+   "en": "der Notfall = the emergency."
+  },
+  "translation": {
+   "es": "„der Notfall“ significa: la emergencia.",
+   "en": "„der Notfall“ means: the emergency."
+  },
+  "options": [
+   "das Geld, das man für Museum oder Konzert zahlt",
+   "das Geld, das man jeden Monat für die Arbeit bekommt",
+   "eine gefährliche Situation, in der man schnell Hilfe braucht"
+  ]
+ },
+ {
+  "id": "goe-a2-d2db48a9fe00",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Gesundheit",
+  "sentence": "___ Notfall",
+  "answer": "der",
+  "explanation": {
+   "es": "der Notfall (la emergencia): el artículo es «der».",
+   "de": "der Notfall.",
+   "en": "der Notfall (the emergency): the article is “der”."
+  },
+  "translation": {
+   "es": "la emergencia",
+   "en": "the emergency"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "das",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-a2-f13526cb07dc",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Gesundheit",
+  "sentence": "der Notfall, Plural: die ___",
+  "answer": "Notfälle",
+  "explanation": {
+   "es": "Plural de der Notfall: die Notfälle.",
+   "de": "der Notfall → die Notfälle.",
+   "en": "Plural of der Notfall: die Notfälle."
+  },
+  "translation": {
+   "es": "la emergencia (plural)",
+   "en": "the emergency (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-d59726db3b86",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Gesundheit",
+  "sentence": "",
+  "answer": "Im Notfall rufen Sie die 112 an.",
+  "explanation": {
+   "es": "En caso de emergencia llame al 112.",
+   "de": "Fachbegriff: der Notfall.",
+   "en": "In an emergency call 112."
+  },
+  "translation": {
+   "es": "En caso de emergencia llame al 112.",
+   "en": "In an emergency call 112."
+  }
+ },
+ {
+  "id": "goe-a2-15fe8e369239",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Reisen und Freizeit",
+  "sentence": "Die ___ nach Spanien war wunderschön.",
+  "answer": "Reise",
+  "explanation": {
+   "es": "die Reise = el viaje.",
+   "de": "die Reise: wenn man in eine andere Stadt oder ein anderes Land fährt.",
+   "en": "die Reise = the trip."
+  },
+  "translation": {
+   "es": "El viaje a España fue precioso.",
+   "en": "The trip to Spain was wonderful."
+  },
+  "options": [
+   "Reise",
+   "Bibliothek",
+   "Stelle"
+  ]
+ },
+ {
+  "id": "goe-a2-ab02fe971764",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Reisen und Freizeit",
+  "sentence": "„die Reise“ bedeutet: ___",
+  "answer": "wenn man in eine andere Stadt oder ein anderes Land fährt",
+  "explanation": {
+   "es": "die Reise = el viaje.",
+   "de": "die Reise: wenn man in eine andere Stadt oder ein anderes Land fährt.",
+   "en": "die Reise = the trip."
+  },
+  "translation": {
+   "es": "„die Reise“ significa: el viaje.",
+   "en": "„die Reise“ means: the trip."
+  },
+  "options": [
+   "sehr laute, störende Geräusche",
+   "wenn man in eine andere Stadt oder ein anderes Land fährt",
+   "die Linie zwischen zwei Ländern"
+  ]
+ },
+ {
+  "id": "goe-a2-662a589cafbc",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Reisen und Freizeit",
+  "sentence": "___ Reise",
+  "answer": "die",
+  "explanation": {
+   "es": "die Reise (el viaje): el artículo es «die».",
+   "de": "die Reise.",
+   "en": "die Reise (the trip): the article is “die”."
+  },
+  "translation": {
+   "es": "el viaje",
+   "en": "the trip"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "die",
+   "das"
+  ]
+ },
+ {
+  "id": "goe-a2-0e53e1d11711",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Reisen und Freizeit",
+  "sentence": "die Reise, Plural: die ___",
+  "answer": "Reisen",
+  "explanation": {
+   "es": "Plural de die Reise: die Reisen.",
+   "de": "die Reise → die Reisen.",
+   "en": "Plural of die Reise: die Reisen."
+  },
+  "translation": {
+   "es": "el viaje (plural)",
+   "en": "the trip (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-0055b8976c42",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Reisen und Freizeit",
+  "sentence": "",
+  "answer": "Die Reise nach Spanien war wunderschön.",
+  "explanation": {
+   "es": "El viaje a España fue precioso.",
+   "de": "Fachbegriff: die Reise.",
+   "en": "The trip to Spain was wonderful."
+  },
+  "translation": {
+   "es": "El viaje a España fue precioso.",
+   "en": "The trip to Spain was wonderful."
+  }
+ },
+ {
+  "id": "goe-a2-b8ba3c8c6443",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Reisen und Freizeit",
+  "sentence": "Wir möchten ein ___ für drei Nächte.",
+  "answer": "Doppelzimmer",
+  "explanation": {
+   "es": "das Doppelzimmer = la habitación doble.",
+   "de": "das Doppelzimmer: ein Hotelzimmer für zwei Personen.",
+   "en": "das Doppelzimmer = the double room."
+  },
+  "translation": {
+   "es": "Queremos una habitación doble para tres noches.",
+   "en": "We'd like a double room for three nights."
+  },
+  "options": [
+   "Konto",
+   "Medikament",
+   "Doppelzimmer"
+  ]
+ },
+ {
+  "id": "goe-a2-938e7f5cf3ec",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Reisen und Freizeit",
+  "sentence": "„das Doppelzimmer“ bedeutet: ___",
+  "answer": "ein Hotelzimmer für zwei Personen",
+  "explanation": {
+   "es": "das Doppelzimmer = la habitación doble.",
+   "de": "das Doppelzimmer: ein Hotelzimmer für zwei Personen.",
+   "en": "das Doppelzimmer = the double room."
+  },
+  "translation": {
+   "es": "„das Doppelzimmer“ significa: la habitación doble.",
+   "en": "„das Doppelzimmer“ means: the double room."
+  },
+  "options": [
+   "der Ort, an dem man arbeitet",
+   "ein Hotelzimmer für zwei Personen",
+   "eine Zahl für die Leistung in der Schule"
+  ]
+ },
+ {
+  "id": "goe-a2-be556ada0da2",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Reisen und Freizeit",
+  "sentence": "___ Doppelzimmer",
+  "answer": "das",
+  "explanation": {
+   "es": "das Doppelzimmer (la habitación doble): el artículo es «das».",
+   "de": "das Doppelzimmer.",
+   "en": "das Doppelzimmer (the double room): the article is “das”."
+  },
+  "translation": {
+   "es": "la habitación doble",
+   "en": "the double room"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "der",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-a2-744106393283",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Reisen und Freizeit",
+  "sentence": "das Doppelzimmer, Plural: die ___",
+  "answer": "Doppelzimmer",
+  "explanation": {
+   "es": "Plural de das Doppelzimmer: die Doppelzimmer.",
+   "de": "das Doppelzimmer → die Doppelzimmer.",
+   "en": "Plural of das Doppelzimmer: die Doppelzimmer."
+  },
+  "translation": {
+   "es": "la habitación doble (plural)",
+   "en": "the double room (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-7d0c58283d28",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Reisen und Freizeit",
+  "sentence": "",
+  "answer": "Wir möchten ein Doppelzimmer für drei Nächte.",
+  "explanation": {
+   "es": "Queremos una habitación doble para tres noches.",
+   "de": "Fachbegriff: das Doppelzimmer.",
+   "en": "We'd like a double room for three nights."
+  },
+  "translation": {
+   "es": "Queremos una habitación doble para tres noches.",
+   "en": "We'd like a double room for three nights."
+  }
+ },
+ {
+  "id": "goe-a2-4a90a97493e1",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Reisen und Freizeit",
+  "sentence": "Das Schloss ist die bekannteste ___ der Stadt.",
+  "answer": "Sehenswürdigkeit",
+  "explanation": {
+   "es": "die Sehenswürdigkeit = el lugar de interés.",
+   "de": "die Sehenswürdigkeit: ein bekannter, schöner Ort für Touristen.",
+   "en": "die Sehenswürdigkeit = the sight."
+  },
+  "translation": {
+   "es": "El castillo es el lugar más conocido de la ciudad.",
+   "en": "The castle is the city's best-known sight."
+  },
+  "options": [
+   "Wanderung",
+   "Besprechung",
+   "Sehenswürdigkeit"
+  ]
+ },
+ {
+  "id": "goe-a2-89cb87a14c5d",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Reisen und Freizeit",
+  "sentence": "„die Sehenswürdigkeit“ bedeutet: ___",
+  "answer": "ein bekannter, schöner Ort für Touristen",
+  "explanation": {
+   "es": "die Sehenswürdigkeit = el lugar de interés.",
+   "de": "die Sehenswürdigkeit: ein bekannter, schöner Ort für Touristen.",
+   "en": "die Sehenswürdigkeit = the sight."
+  },
+  "translation": {
+   "es": "„die Sehenswürdigkeit“ significa: el lugar de interés.",
+   "en": "„die Sehenswürdigkeit“ means: the sight."
+  },
+  "options": [
+   "ein bekannter, schöner Ort für Touristen",
+   "ein Karton, den man mit der Post schickt",
+   "ein Treffen, bei dem man über die Arbeit spricht"
+  ]
+ },
+ {
+  "id": "goe-a2-165a78e50adf",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Reisen und Freizeit",
+  "sentence": "___ Sehenswürdigkeit",
+  "answer": "die",
+  "explanation": {
+   "es": "die Sehenswürdigkeit (el lugar de interés): el artículo es «die».",
+   "de": "die Sehenswürdigkeit.",
+   "en": "die Sehenswürdigkeit (the sight): the article is “die”."
+  },
+  "translation": {
+   "es": "el lugar de interés",
+   "en": "the sight"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "der",
+   "das"
+  ]
+ },
+ {
+  "id": "goe-a2-e8f27d34212e",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Reisen und Freizeit",
+  "sentence": "die Sehenswürdigkeit, Plural: die ___",
+  "answer": "Sehenswürdigkeiten",
+  "explanation": {
+   "es": "Plural de die Sehenswürdigkeit: die Sehenswürdigkeiten.",
+   "de": "die Sehenswürdigkeit → die Sehenswürdigkeiten.",
+   "en": "Plural of die Sehenswürdigkeit: die Sehenswürdigkeiten."
+  },
+  "translation": {
+   "es": "el lugar de interés (plural)",
+   "en": "the sight (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-34df805f2907",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Reisen und Freizeit",
+  "sentence": "",
+  "answer": "Das Schloss ist die bekannteste Sehenswürdigkeit der Stadt.",
+  "explanation": {
+   "es": "El castillo es el lugar más conocido de la ciudad.",
+   "de": "Fachbegriff: die Sehenswürdigkeit.",
+   "en": "The castle is the city's best-known sight."
+  },
+  "translation": {
+   "es": "El castillo es el lugar más conocido de la ciudad.",
+   "en": "The castle is the city's best-known sight."
+  }
+ },
+ {
+  "id": "goe-a2-a049263ee25c",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Reisen und Freizeit",
+  "sentence": "Der ___ für Kinder ist frei.",
+  "answer": "Eintritt",
+  "explanation": {
+   "es": "der Eintritt = la entrada.",
+   "de": "der Eintritt: das Geld, das man für Museum oder Konzert zahlt.",
+   "en": "der Eintritt = the admission."
+  },
+  "translation": {
+   "es": "La entrada para niños es gratis.",
+   "en": "Admission is free for children."
+  },
+  "options": [
+   "Müll",
+   "Regen",
+   "Eintritt"
+  ]
+ },
+ {
+  "id": "goe-a2-b34bddcba909",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Reisen und Freizeit",
+  "sentence": "„der Eintritt“ bedeutet: ___",
+  "answer": "das Geld, das man für Museum oder Konzert zahlt",
+  "explanation": {
+   "es": "der Eintritt = la entrada.",
+   "de": "der Eintritt: das Geld, das man für Museum oder Konzert zahlt.",
+   "en": "der Eintritt = the admission."
+  },
+  "translation": {
+   "es": "„der Eintritt“ significa: la entrada.",
+   "en": "„der Eintritt“ means: the admission."
+  },
+  "options": [
+   "das Geld, das man für Museum oder Konzert zahlt",
+   "wenn man in eine neue Wohnung zieht",
+   "ein Papier, das zeigt, dass man bezahlt hat"
+  ]
+ },
+ {
+  "id": "goe-a2-c074f1417686",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Reisen und Freizeit",
+  "sentence": "___ Eintritt",
+  "answer": "der",
+  "explanation": {
+   "es": "der Eintritt (la entrada): el artículo es «der».",
+   "de": "der Eintritt.",
+   "en": "der Eintritt (the admission): the article is “der”."
+  },
+  "translation": {
+   "es": "la entrada",
+   "en": "the admission"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "das",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-a2-a8468357677d",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Reisen und Freizeit",
+  "sentence": "",
+  "answer": "Der Eintritt für Kinder ist frei.",
+  "explanation": {
+   "es": "La entrada para niños es gratis.",
+   "de": "Fachbegriff: der Eintritt.",
+   "en": "Admission is free for children."
+  },
+  "translation": {
+   "es": "La entrada para niños es gratis.",
+   "en": "Admission is free for children."
+  }
+ },
+ {
+  "id": "goe-a2-e4ff99f9e5ab",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Reisen und Freizeit",
+  "sentence": "Am Sonntag machen wir eine ___ in den Bergen.",
+  "answer": "Wanderung",
+  "explanation": {
+   "es": "die Wanderung = la caminata.",
+   "de": "die Wanderung: ein langer Spaziergang in der Natur.",
+   "en": "die Wanderung = the hike."
+  },
+  "translation": {
+   "es": "El domingo hacemos una caminata en las montañas.",
+   "en": "On Sunday we're hiking in the mountains."
+  },
+  "options": [
+   "Wanderung",
+   "Kaution",
+   "Note"
+  ]
+ },
+ {
+  "id": "goe-a2-bd9b74acb89e",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Reisen und Freizeit",
+  "sentence": "„die Wanderung“ bedeutet: ___",
+  "answer": "ein langer Spaziergang in der Natur",
+  "explanation": {
+   "es": "die Wanderung = la caminata.",
+   "de": "die Wanderung: ein langer Spaziergang in der Natur.",
+   "en": "die Wanderung = the hike."
+  },
+  "translation": {
+   "es": "„die Wanderung“ significa: la caminata.",
+   "en": "„die Wanderung“ means: the hike."
+  },
+  "options": [
+   "damit wird es im Winter warm",
+   "der kleine Zettel von der Kasse",
+   "ein langer Spaziergang in der Natur"
+  ]
+ },
+ {
+  "id": "goe-a2-10e7a8684624",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Reisen und Freizeit",
+  "sentence": "___ Wanderung",
+  "answer": "die",
+  "explanation": {
+   "es": "die Wanderung (la caminata): el artículo es «die».",
+   "de": "die Wanderung.",
+   "en": "die Wanderung (the hike): the article is “die”."
+  },
+  "translation": {
+   "es": "la caminata",
+   "en": "the hike"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "das",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-a2-a6e955bd69f0",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Reisen und Freizeit",
+  "sentence": "die Wanderung, Plural: die ___",
+  "answer": "Wanderungen",
+  "explanation": {
+   "es": "Plural de die Wanderung: die Wanderungen.",
+   "de": "die Wanderung → die Wanderungen.",
+   "en": "Plural of die Wanderung: die Wanderungen."
+  },
+  "translation": {
+   "es": "la caminata (plural)",
+   "en": "the hike (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-46ccb4484c48",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Reisen und Freizeit",
+  "sentence": "",
+  "answer": "Am Sonntag machen wir eine Wanderung in den Bergen.",
+  "explanation": {
+   "es": "El domingo hacemos una caminata en las montañas.",
+   "de": "Fachbegriff: die Wanderung.",
+   "en": "On Sunday we're hiking in the mountains."
+  },
+  "translation": {
+   "es": "El domingo hacemos una caminata en las montañas.",
+   "en": "On Sunday we're hiking in the mountains."
+  }
+ },
+ {
+  "id": "goe-a2-8ace1388224f",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Reisen und Freizeit",
+  "sentence": "Wie wird das ___ morgen?",
+  "answer": "Wetter",
+  "explanation": {
+   "es": "das Wetter = el clima.",
+   "de": "das Wetter: Sonne, Regen, Wind oder Schnee.",
+   "en": "das Wetter = the weather."
+  },
+  "translation": {
+   "es": "¿Cómo va a estar el clima mañana?",
+   "en": "What will the weather be like tomorrow?"
+  },
+  "options": [
+   "Ergebnis",
+   "Gehalt",
+   "Wetter"
+  ]
+ },
+ {
+  "id": "goe-a2-2f33e0936dbd",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Reisen und Freizeit",
+  "sentence": "„das Wetter“ bedeutet: ___",
+  "answer": "Sonne, Regen, Wind oder Schnee",
+  "explanation": {
+   "es": "das Wetter = el clima.",
+   "de": "das Wetter: Sonne, Regen, Wind oder Schnee.",
+   "en": "das Wetter = the weather."
+  },
+  "translation": {
+   "es": "„das Wetter“ significa: el clima.",
+   "en": "„das Wetter“ means: the weather."
+  },
+  "options": [
+   "Sonne, Regen, Wind oder Schnee",
+   "der kleine Zettel von der Kasse",
+   "wenn man in eine neue Wohnung zieht"
+  ]
+ },
+ {
+  "id": "goe-a2-2b45c463ecd1",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Reisen und Freizeit",
+  "sentence": "___ Wetter",
+  "answer": "das",
+  "explanation": {
+   "es": "das Wetter (el clima): el artículo es «das».",
+   "de": "das Wetter.",
+   "en": "das Wetter (the weather): the article is “das”."
+  },
+  "translation": {
+   "es": "el clima",
+   "en": "the weather"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "das",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-a2-383e7f08fd43",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Reisen und Freizeit",
+  "sentence": "",
+  "answer": "Wie wird das Wetter morgen?",
+  "explanation": {
+   "es": "¿Cómo va a estar el clima mañana?",
+   "de": "Fachbegriff: das Wetter.",
+   "en": "What will the weather be like tomorrow?"
+  },
+  "translation": {
+   "es": "¿Cómo va a estar el clima mañana?",
+   "en": "What will the weather be like tomorrow?"
+  }
+ },
+ {
+  "id": "goe-a2-dffc198d4410",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Reisen und Freizeit",
+  "sentence": "Bei ___ bleiben wir zu Hause.",
+  "answer": "Regen",
+  "explanation": {
+   "es": "der Regen = la lluvia.",
+   "de": "der Regen: Wasser, das vom Himmel fällt.",
+   "en": "der Regen = the rain."
+  },
+  "translation": {
+   "es": "Si llueve nos quedamos en casa.",
+   "en": "When it rains we stay at home."
+  },
+  "options": [
+   "Regen",
+   "Führerschein",
+   "Lärm"
+  ]
+ },
+ {
+  "id": "goe-a2-0534bbf257dd",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Reisen und Freizeit",
+  "sentence": "„der Regen“ bedeutet: ___",
+  "answer": "Wasser, das vom Himmel fällt",
+  "explanation": {
+   "es": "der Regen = la lluvia.",
+   "de": "der Regen: Wasser, das vom Himmel fällt.",
+   "en": "der Regen = the rain."
+  },
+  "translation": {
+   "es": "„der Regen“ significa: la lluvia.",
+   "en": "„der Regen“ means: the rain."
+  },
+  "options": [
+   "Geld, das man beim Einzug als Sicherheit zahlt",
+   "Wasser, das vom Himmel fällt",
+   "dort ist das Geld bei der Bank"
+  ]
+ },
+ {
+  "id": "goe-a2-e5733cfe7a56",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Reisen und Freizeit",
+  "sentence": "___ Regen",
+  "answer": "der",
+  "explanation": {
+   "es": "der Regen (la lluvia): el artículo es «der».",
+   "de": "der Regen.",
+   "en": "der Regen (the rain): the article is “der”."
+  },
+  "translation": {
+   "es": "la lluvia",
+   "en": "the rain"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "der",
+   "das"
+  ]
+ },
+ {
+  "id": "goe-a2-93a265ae3ea2",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Reisen und Freizeit",
+  "sentence": "",
+  "answer": "Bei Regen bleiben wir zu Hause.",
+  "explanation": {
+   "es": "Si llueve nos quedamos en casa.",
+   "de": "Fachbegriff: der Regen.",
+   "en": "When it rains we stay at home."
+  },
+  "translation": {
+   "es": "Si llueve nos quedamos en casa.",
+   "en": "When it rains we stay at home."
+  }
+ },
+ {
+  "id": "goe-a2-c1082d7a4652",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Reisen und Freizeit",
+  "sentence": "An der ___ müssen Sie Ihren Pass zeigen.",
+  "answer": "Grenze",
+  "explanation": {
+   "es": "die Grenze = la frontera.",
+   "de": "die Grenze: die Linie zwischen zwei Ländern.",
+   "en": "die Grenze = the border."
+  },
+  "translation": {
+   "es": "En la frontera debe mostrar su pasaporte.",
+   "en": "You have to show your passport at the border."
+  },
+  "options": [
+   "Note",
+   "Grenze",
+   "Besprechung"
+  ]
+ },
+ {
+  "id": "goe-a2-93cdc40c3317",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Reisen und Freizeit",
+  "sentence": "„die Grenze“ bedeutet: ___",
+  "answer": "die Linie zwischen zwei Ländern",
+  "explanation": {
+   "es": "die Grenze = la frontera.",
+   "de": "die Grenze: die Linie zwischen zwei Ländern.",
+   "en": "die Grenze = the border."
+  },
+  "translation": {
+   "es": "„die Grenze“ significa: la frontera.",
+   "en": "„die Grenze“ means: the border."
+  },
+  "options": [
+   "das Geld, das man für Museum oder Konzert zahlt",
+   "die Linie zwischen zwei Ländern",
+   "ein Test am Ende von einem Kurs"
+  ]
+ },
+ {
+  "id": "goe-a2-2e6345ab52df",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Reisen und Freizeit",
+  "sentence": "___ Grenze",
+  "answer": "die",
+  "explanation": {
+   "es": "die Grenze (la frontera): el artículo es «die».",
+   "de": "die Grenze.",
+   "en": "die Grenze (the border): the article is “die”."
+  },
+  "translation": {
+   "es": "la frontera",
+   "en": "the border"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "der",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-a2-b199ca9a945f",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Reisen und Freizeit",
+  "sentence": "die Grenze, Plural: die ___",
+  "answer": "Grenzen",
+  "explanation": {
+   "es": "Plural de die Grenze: die Grenzen.",
+   "de": "die Grenze → die Grenzen.",
+   "en": "Plural of die Grenze: die Grenzen."
+  },
+  "translation": {
+   "es": "la frontera (plural)",
+   "en": "the border (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-12fd9a2b1c1b",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Reisen und Freizeit",
+  "sentence": "",
+  "answer": "An der Grenze müssen Sie Ihren Pass zeigen.",
+  "explanation": {
+   "es": "En la frontera debe mostrar su pasaporte.",
+   "de": "Fachbegriff: die Grenze.",
+   "en": "You have to show your passport at the border."
+  },
+  "translation": {
+   "es": "En la frontera debe mostrar su pasaporte.",
+   "en": "You have to show your passport at the border."
+  }
+ },
+ {
+  "id": "goe-a2-7b5a7d1a7ea1",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Einkaufen und Dienstleistungen",
+  "sentence": "Brauchen Sie eine ___?",
+  "answer": "Quittung",
+  "explanation": {
+   "es": "die Quittung = el recibo.",
+   "de": "die Quittung: ein Papier, das zeigt, dass man bezahlt hat.",
+   "en": "die Quittung = the receipt."
+  },
+  "translation": {
+   "es": "¿Necesita recibo?",
+   "en": "Do you need a receipt?"
+  },
+  "options": [
+   "Größe",
+   "Erkältung",
+   "Quittung"
+  ]
+ },
+ {
+  "id": "goe-a2-63c3377dee0c",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Einkaufen und Dienstleistungen",
+  "sentence": "„die Quittung“ bedeutet: ___",
+  "answer": "ein Papier, das zeigt, dass man bezahlt hat",
+  "explanation": {
+   "es": "die Quittung = el recibo.",
+   "de": "die Quittung: ein Papier, das zeigt, dass man bezahlt hat.",
+   "en": "die Quittung = the receipt."
+  },
+  "translation": {
+   "es": "„die Quittung“ significa: el recibo.",
+   "en": "„die Quittung“ means: the receipt."
+  },
+  "options": [
+   "ein Papier, das zeigt, dass man bezahlt hat",
+   "sehr laute, störende Geräusche",
+   "ein bekannter, schöner Ort für Touristen"
+  ]
+ },
+ {
+  "id": "goe-a2-eb9054f1552f",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Einkaufen und Dienstleistungen",
+  "sentence": "___ Quittung",
+  "answer": "die",
+  "explanation": {
+   "es": "die Quittung (el recibo): el artículo es «die».",
+   "de": "die Quittung.",
+   "en": "die Quittung (the receipt): the article is “die”."
+  },
+  "translation": {
+   "es": "el recibo",
+   "en": "the receipt"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "das",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-a2-d0a3c462a0e3",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Einkaufen und Dienstleistungen",
+  "sentence": "die Quittung, Plural: die ___",
+  "answer": "Quittungen",
+  "explanation": {
+   "es": "Plural de die Quittung: die Quittungen.",
+   "de": "die Quittung → die Quittungen.",
+   "en": "Plural of die Quittung: die Quittungen."
+  },
+  "translation": {
+   "es": "el recibo (plural)",
+   "en": "the receipt (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-8a7f60ab7903",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Einkaufen und Dienstleistungen",
+  "sentence": "",
+  "answer": "Brauchen Sie eine Quittung?",
+  "explanation": {
+   "es": "¿Necesita recibo?",
+   "de": "Fachbegriff: die Quittung.",
+   "en": "Do you need a receipt?"
+  },
+  "translation": {
+   "es": "¿Necesita recibo?",
+   "en": "Do you need a receipt?"
+  }
+ },
+ {
+  "id": "goe-a2-8855438559e8",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Einkaufen und Dienstleistungen",
+  "sentence": "Ein ___ ist nur mit Kassenbon möglich.",
+  "answer": "Umtausch",
+  "explanation": {
+   "es": "der Umtausch = el cambio.",
+   "de": "der Umtausch: wenn man eine gekaufte Ware zurückbringt und etwas anderes nimmt.",
+   "en": "der Umtausch = the exchange."
+  },
+  "translation": {
+   "es": "El cambio solo es posible con ticket.",
+   "en": "An exchange is only possible with a receipt."
+  },
+  "options": [
+   "Umtausch",
+   "Chef",
+   "Umzug"
+  ]
+ },
+ {
+  "id": "goe-a2-a99808842c8d",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Einkaufen und Dienstleistungen",
+  "sentence": "„der Umtausch“ bedeutet: ___",
+  "answer": "wenn man eine gekaufte Ware zurückbringt und etwas anderes nimmt",
+  "explanation": {
+   "es": "der Umtausch = el cambio.",
+   "de": "der Umtausch: wenn man eine gekaufte Ware zurückbringt und etwas anderes nimmt.",
+   "en": "der Umtausch = the exchange."
+  },
+  "translation": {
+   "es": "„der Umtausch“ significa: el cambio.",
+   "en": "„der Umtausch“ means: the exchange."
+  },
+  "options": [
+   "sie bezahlt den Arzt und das Krankenhaus",
+   "Wasser, das vom Himmel fällt",
+   "wenn man eine gekaufte Ware zurückbringt und etwas anderes nimmt"
+  ]
+ },
+ {
+  "id": "goe-a2-8120f505763e",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Einkaufen und Dienstleistungen",
+  "sentence": "___ Umtausch",
+  "answer": "der",
+  "explanation": {
+   "es": "der Umtausch (el cambio): el artículo es «der».",
+   "de": "der Umtausch.",
+   "en": "der Umtausch (the exchange): the article is “der”."
+  },
+  "translation": {
+   "es": "el cambio",
+   "en": "the exchange"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "die",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-a2-bc59c4456763",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Einkaufen und Dienstleistungen",
+  "sentence": "",
+  "answer": "Ein Umtausch ist nur mit Kassenbon möglich.",
+  "explanation": {
+   "es": "El cambio solo es posible con ticket.",
+   "de": "Fachbegriff: der Umtausch.",
+   "en": "An exchange is only possible with a receipt."
+  },
+  "translation": {
+   "es": "El cambio solo es posible con ticket.",
+   "en": "An exchange is only possible with a receipt."
+  }
+ },
+ {
+  "id": "goe-a2-77d3fae6450e",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Einkaufen und Dienstleistungen",
+  "sentence": "Haben Sie die Hose auch in ___ 40?",
+  "answer": "Größe",
+  "explanation": {
+   "es": "die Größe = la talla.",
+   "de": "die Größe: wie groß ein Kleidungsstück ist.",
+   "en": "die Größe = the size."
+  },
+  "translation": {
+   "es": "¿Tiene el pantalón en talla 40?",
+   "en": "Do you have the trousers in size 40?"
+  },
+  "options": [
+   "Kaution",
+   "Größe",
+   "Grenze"
+  ]
+ },
+ {
+  "id": "goe-a2-a3c67e64bb63",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Einkaufen und Dienstleistungen",
+  "sentence": "„die Größe“ bedeutet: ___",
+  "answer": "wie groß ein Kleidungsstück ist",
+  "explanation": {
+   "es": "die Größe = la talla.",
+   "de": "die Größe: wie groß ein Kleidungsstück ist.",
+   "en": "die Größe = the size."
+  },
+  "translation": {
+   "es": "„die Größe“ significa: la talla.",
+   "en": "„die Größe“ means: the size."
+  },
+  "options": [
+   "wenn man eine gekaufte Ware zurückbringt und etwas anderes nimmt",
+   "wie groß ein Kleidungsstück ist",
+   "ein langer Spaziergang in der Natur"
+  ]
+ },
+ {
+  "id": "goe-a2-e54195b4b48e",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Einkaufen und Dienstleistungen",
+  "sentence": "___ Größe",
+  "answer": "die",
+  "explanation": {
+   "es": "die Größe (la talla): el artículo es «die».",
+   "de": "die Größe.",
+   "en": "die Größe (the size): the article is “die”."
+  },
+  "translation": {
+   "es": "la talla",
+   "en": "the size"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "die",
+   "das"
+  ]
+ },
+ {
+  "id": "goe-a2-502cc26b99ae",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Einkaufen und Dienstleistungen",
+  "sentence": "die Größe, Plural: die ___",
+  "answer": "Größen",
+  "explanation": {
+   "es": "Plural de die Größe: die Größen.",
+   "de": "die Größe → die Größen.",
+   "en": "Plural of die Größe: die Größen."
+  },
+  "translation": {
+   "es": "la talla (plural)",
+   "en": "the size (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-4efeb6bd5890",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Einkaufen und Dienstleistungen",
+  "sentence": "",
+  "answer": "Haben Sie die Hose auch in Größe 40?",
+  "explanation": {
+   "es": "¿Tiene el pantalón en talla 40?",
+   "de": "Fachbegriff: die Größe.",
+   "en": "Do you have the trousers in size 40?"
+  },
+  "translation": {
+   "es": "¿Tiene el pantalón en talla 40?",
+   "en": "Do you have the trousers in size 40?"
+  }
+ },
+ {
+  "id": "goe-a2-f020783fecf8",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Einkaufen und Dienstleistungen",
+  "sentence": "Ich möchte ein ___ eröffnen.",
+  "answer": "Konto",
+  "explanation": {
+   "es": "das Konto = la cuenta.",
+   "de": "das Konto: dort ist das Geld bei der Bank.",
+   "en": "das Konto = the account."
+  },
+  "translation": {
+   "es": "Quiero abrir una cuenta.",
+   "en": "I'd like to open an account."
+  },
+  "options": [
+   "Konto",
+   "Praktikum",
+   "Krankenhaus"
+  ]
+ },
+ {
+  "id": "goe-a2-d4a57e4d2eea",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Einkaufen und Dienstleistungen",
+  "sentence": "„das Konto“ bedeutet: ___",
+  "answer": "dort ist das Geld bei der Bank",
+  "explanation": {
+   "es": "das Konto = la cuenta.",
+   "de": "das Konto: dort ist das Geld bei der Bank.",
+   "en": "das Konto = the account."
+  },
+  "translation": {
+   "es": "„das Konto“ significa: la cuenta.",
+   "en": "„das Konto“ means: the account."
+  },
+  "options": [
+   "dort ist das Geld bei der Bank",
+   "das Ende von einem Arbeits- oder Mietvertrag",
+   "das Geld, das man für Museum oder Konzert zahlt"
+  ]
+ },
+ {
+  "id": "goe-a2-d32557726a4f",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Einkaufen und Dienstleistungen",
+  "sentence": "___ Konto",
+  "answer": "das",
+  "explanation": {
+   "es": "das Konto (la cuenta): el artículo es «das».",
+   "de": "das Konto.",
+   "en": "das Konto (the account): the article is “das”."
+  },
+  "translation": {
+   "es": "la cuenta",
+   "en": "the account"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "die",
+   "das"
+  ]
+ },
+ {
+  "id": "goe-a2-7c395756ebfb",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Einkaufen und Dienstleistungen",
+  "sentence": "das Konto, Plural: die ___",
+  "answer": "Konten",
+  "explanation": {
+   "es": "Plural de das Konto: die Konten.",
+   "de": "das Konto → die Konten.",
+   "en": "Plural of das Konto: die Konten."
+  },
+  "translation": {
+   "es": "la cuenta (plural)",
+   "en": "the account (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-398505917b6e",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Einkaufen und Dienstleistungen",
+  "sentence": "",
+  "answer": "Ich möchte ein Konto eröffnen.",
+  "explanation": {
+   "es": "Quiero abrir una cuenta.",
+   "de": "Fachbegriff: das Konto.",
+   "en": "I'd like to open an account."
+  },
+  "translation": {
+   "es": "Quiero abrir una cuenta.",
+   "en": "I'd like to open an account."
+  }
+ },
+ {
+  "id": "goe-a2-6d649aa85779",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Einkaufen und Dienstleistungen",
+  "sentence": "Die ___ kommt in drei Tagen.",
+  "answer": "Lieferung",
+  "explanation": {
+   "es": "die Lieferung = la entrega.",
+   "de": "die Lieferung: wenn eine bestellte Ware zu einem kommt.",
+   "en": "die Lieferung = the delivery."
+  },
+  "translation": {
+   "es": "La entrega llega en tres días.",
+   "en": "The delivery arrives in three days."
+  },
+  "options": [
+   "Note",
+   "Möbel",
+   "Lieferung"
+  ]
+ },
+ {
+  "id": "goe-a2-cce7ae7e5323",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Einkaufen und Dienstleistungen",
+  "sentence": "„die Lieferung“ bedeutet: ___",
+  "answer": "wenn eine bestellte Ware zu einem kommt",
+  "explanation": {
+   "es": "die Lieferung = la entrega.",
+   "de": "die Lieferung: wenn eine bestellte Ware zu einem kommt.",
+   "en": "die Lieferung = the delivery."
+  },
+  "translation": {
+   "es": "„die Lieferung“ significa: la entrega.",
+   "en": "„die Lieferung“ means: the delivery."
+  },
+  "options": [
+   "Aufgaben, die man zu Hause macht",
+   "dort kann man Bücher ausleihen",
+   "wenn eine bestellte Ware zu einem kommt"
+  ]
+ },
+ {
+  "id": "goe-a2-694b652be303",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Einkaufen und Dienstleistungen",
+  "sentence": "___ Lieferung",
+  "answer": "die",
+  "explanation": {
+   "es": "die Lieferung (la entrega): el artículo es «die».",
+   "de": "die Lieferung.",
+   "en": "die Lieferung (the delivery): the article is “die”."
+  },
+  "translation": {
+   "es": "la entrega",
+   "en": "the delivery"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "die",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-a2-b060d002c139",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Einkaufen und Dienstleistungen",
+  "sentence": "die Lieferung, Plural: die ___",
+  "answer": "Lieferungen",
+  "explanation": {
+   "es": "Plural de die Lieferung: die Lieferungen.",
+   "de": "die Lieferung → die Lieferungen.",
+   "en": "Plural of die Lieferung: die Lieferungen."
+  },
+  "translation": {
+   "es": "la entrega (plural)",
+   "en": "the delivery (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-d11ebc3089ca",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Einkaufen und Dienstleistungen",
+  "sentence": "",
+  "answer": "Die Lieferung kommt in drei Tagen.",
+  "explanation": {
+   "es": "La entrega llega en tres días.",
+   "de": "Fachbegriff: die Lieferung.",
+   "en": "The delivery arrives in three days."
+  },
+  "translation": {
+   "es": "La entrega llega en tres días.",
+   "en": "The delivery arrives in three days."
+  }
+ },
+ {
+  "id": "goe-a2-8bb67046e77b",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Einkaufen und Dienstleistungen",
+  "sentence": "Ich hole ein ___ von der Post ab.",
+  "answer": "Paket",
+  "explanation": {
+   "es": "das Paket = el paquete.",
+   "de": "das Paket: ein Karton, den man mit der Post schickt.",
+   "en": "das Paket = the parcel."
+  },
+  "translation": {
+   "es": "Recojo un paquete en el correo.",
+   "en": "I'm picking up a parcel from the post office."
+  },
+  "options": [
+   "Ergebnis",
+   "Paket",
+   "Wetter"
+  ]
+ },
+ {
+  "id": "goe-a2-f9ff35a091e5",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Einkaufen und Dienstleistungen",
+  "sentence": "„das Paket“ bedeutet: ___",
+  "answer": "ein Karton, den man mit der Post schickt",
+  "explanation": {
+   "es": "das Paket = el paquete.",
+   "de": "das Paket: ein Karton, den man mit der Post schickt.",
+   "en": "das Paket = the parcel."
+  },
+  "translation": {
+   "es": "„das Paket“ significa: el paquete.",
+   "en": "„das Paket“ means: the parcel."
+  },
+  "options": [
+   "ein Karton, den man mit der Post schickt",
+   "Aufgaben, die man zu Hause macht",
+   "das Geld, das man jeden Monat für die Arbeit bekommt"
+  ]
+ },
+ {
+  "id": "goe-a2-7b91caf390be",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Einkaufen und Dienstleistungen",
+  "sentence": "___ Paket",
+  "answer": "das",
+  "explanation": {
+   "es": "das Paket (el paquete): el artículo es «das».",
+   "de": "das Paket.",
+   "en": "das Paket (the parcel): the article is “das”."
+  },
+  "translation": {
+   "es": "el paquete",
+   "en": "the parcel"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "der",
+   "das"
+  ]
+ },
+ {
+  "id": "goe-a2-0db2e773d240",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Einkaufen und Dienstleistungen",
+  "sentence": "das Paket, Plural: die ___",
+  "answer": "Pakete",
+  "explanation": {
+   "es": "Plural de das Paket: die Pakete.",
+   "de": "das Paket → die Pakete.",
+   "en": "Plural of das Paket: die Pakete."
+  },
+  "translation": {
+   "es": "el paquete (plural)",
+   "en": "the parcel (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-dddf7f2c4b0a",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Einkaufen und Dienstleistungen",
+  "sentence": "",
+  "answer": "Ich hole ein Paket von der Post ab.",
+  "explanation": {
+   "es": "Recojo un paquete en el correo.",
+   "de": "Fachbegriff: das Paket.",
+   "en": "I'm picking up a parcel from the post office."
+  },
+  "translation": {
+   "es": "Recojo un paquete en el correo.",
+   "en": "I'm picking up a parcel from the post office."
+  }
+ },
+ {
+  "id": "goe-a2-58addfafe2b4",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Einkaufen und Dienstleistungen",
+  "sentence": "Bitte heben Sie den ___ auf.",
+  "answer": "Kassenbon",
+  "explanation": {
+   "es": "der Kassenbon = el ticket de compra.",
+   "de": "der Kassenbon: der kleine Zettel von der Kasse.",
+   "en": "der Kassenbon = the till receipt."
+  },
+  "translation": {
+   "es": "Por favor guarde el ticket de compra.",
+   "en": "Please keep the till receipt."
+  },
+  "options": [
+   "Kassenbon",
+   "Umzug",
+   "Arbeitsplatz"
+  ]
+ },
+ {
+  "id": "goe-a2-3114461c79ea",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Einkaufen und Dienstleistungen",
+  "sentence": "„der Kassenbon“ bedeutet: ___",
+  "answer": "der kleine Zettel von der Kasse",
+  "explanation": {
+   "es": "der Kassenbon = el ticket de compra.",
+   "de": "der Kassenbon: der kleine Zettel von der Kasse.",
+   "en": "der Kassenbon = the till receipt."
+  },
+  "translation": {
+   "es": "„der Kassenbon“ significa: el ticket de compra.",
+   "en": "„der Kassenbon“ means: the till receipt."
+  },
+  "options": [
+   "der kleine Zettel von der Kasse",
+   "ein Papier, das zeigt, dass man bezahlt hat",
+   "Aufgaben, die man zu Hause macht"
+  ]
+ },
+ {
+  "id": "goe-a2-7b3ecb87e98d",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Einkaufen und Dienstleistungen",
+  "sentence": "___ Kassenbon",
+  "answer": "der",
+  "explanation": {
+   "es": "der Kassenbon (el ticket de compra): el artículo es «der».",
+   "de": "der Kassenbon.",
+   "en": "der Kassenbon (the till receipt): the article is “der”."
+  },
+  "translation": {
+   "es": "el ticket de compra",
+   "en": "the till receipt"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "die",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-a2-57201d05a720",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Einkaufen und Dienstleistungen",
+  "sentence": "der Kassenbon, Plural: die ___",
+  "answer": "Kassenbons",
+  "explanation": {
+   "es": "Plural de der Kassenbon: die Kassenbons.",
+   "de": "der Kassenbon → die Kassenbons.",
+   "en": "Plural of der Kassenbon: die Kassenbons."
+  },
+  "translation": {
+   "es": "el ticket de compra (plural)",
+   "en": "the till receipt (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-78ea5f6c8799",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Einkaufen und Dienstleistungen",
+  "sentence": "",
+  "answer": "Bitte heben Sie den Kassenbon auf.",
+  "explanation": {
+   "es": "Por favor guarde el ticket de compra.",
+   "de": "Fachbegriff: der Kassenbon.",
+   "en": "Please keep the till receipt."
+  },
+  "translation": {
+   "es": "Por favor guarde el ticket de compra.",
+   "en": "Please keep the till receipt."
+  }
+ },
+ {
+  "id": "goe-a2-744c23080664",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Schule und Lernen",
+  "sentence": "Die ___ ist am Freitag.",
+  "answer": "Prüfung",
+  "explanation": {
+   "es": "die Prüfung = el examen.",
+   "de": "die Prüfung: ein Test am Ende von einem Kurs.",
+   "en": "die Prüfung = the exam."
+  },
+  "translation": {
+   "es": "El examen es el viernes.",
+   "en": "The exam is on Friday."
+  },
+  "options": [
+   "Prüfung",
+   "Besprechung",
+   "Sehenswürdigkeit"
+  ]
+ },
+ {
+  "id": "goe-a2-7c9a1852acf3",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Schule und Lernen",
+  "sentence": "„die Prüfung“ bedeutet: ___",
+  "answer": "ein Test am Ende von einem Kurs",
+  "explanation": {
+   "es": "die Prüfung = el examen.",
+   "de": "die Prüfung: ein Test am Ende von einem Kurs.",
+   "en": "die Prüfung = the exam."
+  },
+  "translation": {
+   "es": "„die Prüfung“ significa: el examen.",
+   "en": "„die Prüfung“ means: the exam."
+  },
+  "options": [
+   "ein Papier mit den Noten",
+   "ein bekannter, schöner Ort für Touristen",
+   "ein Test am Ende von einem Kurs"
+  ]
+ },
+ {
+  "id": "goe-a2-bff3f1a606d2",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Schule und Lernen",
+  "sentence": "___ Prüfung",
+  "answer": "die",
+  "explanation": {
+   "es": "die Prüfung (el examen): el artículo es «die».",
+   "de": "die Prüfung.",
+   "en": "die Prüfung (the exam): the article is “die”."
+  },
+  "translation": {
+   "es": "el examen",
+   "en": "the exam"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "die",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-a2-1d9d636eb51b",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Schule und Lernen",
+  "sentence": "die Prüfung, Plural: die ___",
+  "answer": "Prüfungen",
+  "explanation": {
+   "es": "Plural de die Prüfung: die Prüfungen.",
+   "de": "die Prüfung → die Prüfungen.",
+   "en": "Plural of die Prüfung: die Prüfungen."
+  },
+  "translation": {
+   "es": "el examen (plural)",
+   "en": "the exam (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-7e01366c6e63",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Schule und Lernen",
+  "sentence": "",
+  "answer": "Die Prüfung ist am Freitag.",
+  "explanation": {
+   "es": "El examen es el viernes.",
+   "de": "Fachbegriff: die Prüfung.",
+   "en": "The exam is on Friday."
+  },
+  "translation": {
+   "es": "El examen es el viernes.",
+   "en": "The exam is on Friday."
+  }
+ },
+ {
+  "id": "goe-a2-4b2b5301f258",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Schule und Lernen",
+  "sentence": "Im Juli bekommen die Kinder ihr ___.",
+  "answer": "Zeugnis",
+  "explanation": {
+   "es": "das Zeugnis = la boleta de calificaciones.",
+   "de": "das Zeugnis: ein Papier mit den Noten.",
+   "en": "das Zeugnis = the report card."
+  },
+  "translation": {
+   "es": "En julio los niños reciben su boleta.",
+   "en": "In July the children get their report cards."
+  },
+  "options": [
+   "Medikament",
+   "Doppelzimmer",
+   "Zeugnis"
+  ]
+ },
+ {
+  "id": "goe-a2-077c3e9cb41c",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Schule und Lernen",
+  "sentence": "„das Zeugnis“ bedeutet: ___",
+  "answer": "ein Papier mit den Noten",
+  "explanation": {
+   "es": "das Zeugnis = la boleta de calificaciones.",
+   "de": "das Zeugnis: ein Papier mit den Noten.",
+   "en": "das Zeugnis = the report card."
+  },
+  "translation": {
+   "es": "„das Zeugnis“ significa: la boleta de calificaciones.",
+   "en": "„das Zeugnis“ means: the report card."
+  },
+  "options": [
+   "dort kann man Bücher ausleihen",
+   "ein Papier mit den Noten",
+   "die Linie zwischen zwei Ländern"
+  ]
+ },
+ {
+  "id": "goe-a2-528ab530deec",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Schule und Lernen",
+  "sentence": "___ Zeugnis",
+  "answer": "das",
+  "explanation": {
+   "es": "das Zeugnis (la boleta de calificaciones): el artículo es «das».",
+   "de": "das Zeugnis.",
+   "en": "das Zeugnis (the report card): the article is “das”."
+  },
+  "translation": {
+   "es": "la boleta de calificaciones",
+   "en": "the report card"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "der",
+   "das"
+  ]
+ },
+ {
+  "id": "goe-a2-1e0b7f07e041",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Schule und Lernen",
+  "sentence": "das Zeugnis, Plural: die ___",
+  "answer": "Zeugnisse",
+  "explanation": {
+   "es": "Plural de das Zeugnis: die Zeugnisse.",
+   "de": "das Zeugnis → die Zeugnisse.",
+   "en": "Plural of das Zeugnis: die Zeugnisse."
+  },
+  "translation": {
+   "es": "la boleta de calificaciones (plural)",
+   "en": "the report card (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-61c82a800ef9",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Schule und Lernen",
+  "sentence": "",
+  "answer": "Im Juli bekommen die Kinder ihr Zeugnis.",
+  "explanation": {
+   "es": "En julio los niños reciben su boleta.",
+   "de": "Fachbegriff: das Zeugnis.",
+   "en": "In July the children get their report cards."
+  },
+  "translation": {
+   "es": "En julio los niños reciben su boleta.",
+   "en": "In July the children get their report cards."
+  }
+ },
+ {
+  "id": "goe-a2-aab4f08998d4",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Schule und Lernen",
+  "sentence": "Hast du die ___ schon gemacht?",
+  "answer": "Hausaufgabe",
+  "explanation": {
+   "es": "die Hausaufgabe = la tarea.",
+   "de": "die Hausaufgabe: Aufgaben, die man zu Hause macht.",
+   "en": "die Hausaufgabe = the homework."
+  },
+  "translation": {
+   "es": "¿Ya hiciste la tarea?",
+   "en": "Have you done the homework yet?"
+  },
+  "options": [
+   "Hausaufgabe",
+   "Stelle",
+   "Note"
+  ]
+ },
+ {
+  "id": "goe-a2-99ef1742f3b6",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Schule und Lernen",
+  "sentence": "„die Hausaufgabe“ bedeutet: ___",
+  "answer": "Aufgaben, die man zu Hause macht",
+  "explanation": {
+   "es": "die Hausaufgabe = la tarea.",
+   "de": "die Hausaufgabe: Aufgaben, die man zu Hause macht.",
+   "en": "die Hausaufgabe = the homework."
+  },
+  "translation": {
+   "es": "„die Hausaufgabe“ significa: la tarea.",
+   "en": "„die Hausaufgabe“ means: the homework."
+  },
+  "options": [
+   "sie bezahlt den Arzt und das Krankenhaus",
+   "ein langer Spaziergang in der Natur",
+   "Aufgaben, die man zu Hause macht"
+  ]
+ },
+ {
+  "id": "goe-a2-59286a944e92",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Schule und Lernen",
+  "sentence": "___ Hausaufgabe",
+  "answer": "die",
+  "explanation": {
+   "es": "die Hausaufgabe (la tarea): el artículo es «die».",
+   "de": "die Hausaufgabe.",
+   "en": "die Hausaufgabe (the homework): the article is “die”."
+  },
+  "translation": {
+   "es": "la tarea",
+   "en": "the homework"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "der",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-a2-e0d39816d91e",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Schule und Lernen",
+  "sentence": "die Hausaufgabe, Plural: die ___",
+  "answer": "Hausaufgaben",
+  "explanation": {
+   "es": "Plural de die Hausaufgabe: die Hausaufgaben.",
+   "de": "die Hausaufgabe → die Hausaufgaben.",
+   "en": "Plural of die Hausaufgabe: die Hausaufgaben."
+  },
+  "translation": {
+   "es": "la tarea (plural)",
+   "en": "the homework (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-0d1fb3e0f298",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Schule und Lernen",
+  "sentence": "",
+  "answer": "Hast du die Hausaufgabe schon gemacht?",
+  "explanation": {
+   "es": "¿Ya hiciste la tarea?",
+   "de": "Fachbegriff: die Hausaufgabe.",
+   "en": "Have you done the homework yet?"
+  },
+  "translation": {
+   "es": "¿Ya hiciste la tarea?",
+   "en": "Have you done the homework yet?"
+  }
+ },
+ {
+  "id": "goe-a2-6a555a4280f4",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Schule und Lernen",
+  "sentence": "Der ___ findet zweimal pro Woche statt.",
+  "answer": "Kurs",
+  "explanation": {
+   "es": "der Kurs = el curso.",
+   "de": "der Kurs: Unterricht in einer Gruppe.",
+   "en": "der Kurs = the course."
+  },
+  "translation": {
+   "es": "El curso es dos veces por semana.",
+   "en": "The course takes place twice a week."
+  },
+  "options": [
+   "Chef",
+   "Kurs",
+   "Regen"
+  ]
+ },
+ {
+  "id": "goe-a2-35b1f68053f6",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Schule und Lernen",
+  "sentence": "„der Kurs“ bedeutet: ___",
+  "answer": "Unterricht in einer Gruppe",
+  "explanation": {
+   "es": "der Kurs = el curso.",
+   "de": "der Kurs: Unterricht in einer Gruppe.",
+   "en": "der Kurs = the course."
+  },
+  "translation": {
+   "es": "„der Kurs“ significa: el curso.",
+   "en": "„der Kurs“ means: the course."
+  },
+  "options": [
+   "eine Zahl für die Leistung in der Schule",
+   "ein Karton, den man mit der Post schickt",
+   "Unterricht in einer Gruppe"
+  ]
+ },
+ {
+  "id": "goe-a2-1911f06fcf91",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Schule und Lernen",
+  "sentence": "___ Kurs",
+  "answer": "der",
+  "explanation": {
+   "es": "der Kurs (el curso): el artículo es «der».",
+   "de": "der Kurs.",
+   "en": "der Kurs (the course): the article is “der”."
+  },
+  "translation": {
+   "es": "el curso",
+   "en": "the course"
+  },
+  "hint": "Artikel",
+  "options": [
+   "der",
+   "das",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-a2-f16b2cd9d150",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Schule und Lernen",
+  "sentence": "der Kurs, Plural: die ___",
+  "answer": "Kurse",
+  "explanation": {
+   "es": "Plural de der Kurs: die Kurse.",
+   "de": "der Kurs → die Kurse.",
+   "en": "Plural of der Kurs: die Kurse."
+  },
+  "translation": {
+   "es": "el curso (plural)",
+   "en": "the course (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-de757a65d6e4",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Schule und Lernen",
+  "sentence": "",
+  "answer": "Der Kurs findet zweimal pro Woche statt.",
+  "explanation": {
+   "es": "El curso es dos veces por semana.",
+   "de": "Fachbegriff: der Kurs.",
+   "en": "The course takes place twice a week."
+  },
+  "translation": {
+   "es": "El curso es dos veces por semana.",
+   "en": "The course takes place twice a week."
+  }
+ },
+ {
+  "id": "goe-a2-0f95b1ccfc29",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Schule und Lernen",
+  "sentence": "Mit 18 macht sie den ___.",
+  "answer": "Führerschein",
+  "explanation": {
+   "es": "der Führerschein = la licencia de manejo.",
+   "de": "der Führerschein: ein Dokument, mit dem man Auto fahren darf.",
+   "en": "der Führerschein = the driving licence."
+  },
+  "translation": {
+   "es": "A los 18 saca la licencia de manejo.",
+   "en": "At 18 she gets her driving licence."
+  },
+  "options": [
+   "Führerschein",
+   "Vermieter",
+   "Chef"
+  ]
+ },
+ {
+  "id": "goe-a2-42131ea96614",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Schule und Lernen",
+  "sentence": "„der Führerschein“ bedeutet: ___",
+  "answer": "ein Dokument, mit dem man Auto fahren darf",
+  "explanation": {
+   "es": "der Führerschein = la licencia de manejo.",
+   "de": "der Führerschein: ein Dokument, mit dem man Auto fahren darf.",
+   "en": "der Führerschein = the driving licence."
+  },
+  "translation": {
+   "es": "„der Führerschein“ significa: la licencia de manejo.",
+   "en": "„der Führerschein“ means: the driving licence."
+  },
+  "options": [
+   "damit wird es im Winter warm",
+   "ein Dokument, mit dem man Auto fahren darf",
+   "wie groß ein Kleidungsstück ist"
+  ]
+ },
+ {
+  "id": "goe-a2-a94aabcc88d4",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Schule und Lernen",
+  "sentence": "___ Führerschein",
+  "answer": "der",
+  "explanation": {
+   "es": "der Führerschein (la licencia de manejo): el artículo es «der».",
+   "de": "der Führerschein.",
+   "en": "der Führerschein (the driving licence): the article is “der”."
+  },
+  "translation": {
+   "es": "la licencia de manejo",
+   "en": "the driving licence"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "der",
+   "das"
+  ]
+ },
+ {
+  "id": "goe-a2-53fc78a33aed",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Schule und Lernen",
+  "sentence": "der Führerschein, Plural: die ___",
+  "answer": "Führerscheine",
+  "explanation": {
+   "es": "Plural de der Führerschein: die Führerscheine.",
+   "de": "der Führerschein → die Führerscheine.",
+   "en": "Plural of der Führerschein: die Führerscheine."
+  },
+  "translation": {
+   "es": "la licencia de manejo (plural)",
+   "en": "the driving licence (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-b53236fcc29e",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Schule und Lernen",
+  "sentence": "",
+  "answer": "Mit 18 macht sie den Führerschein.",
+  "explanation": {
+   "es": "A los 18 saca la licencia de manejo.",
+   "de": "Fachbegriff: der Führerschein.",
+   "en": "At 18 she gets her driving licence."
+  },
+  "translation": {
+   "es": "A los 18 saca la licencia de manejo.",
+   "en": "At 18 she gets her driving licence."
+  }
+ },
+ {
+  "id": "goe-a2-1b88ab95cdbd",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Schule und Lernen",
+  "sentence": "In der ___ ist es immer ruhig.",
+  "answer": "Bibliothek",
+  "explanation": {
+   "es": "die Bibliothek = la biblioteca.",
+   "de": "die Bibliothek: dort kann man Bücher ausleihen.",
+   "en": "die Bibliothek = the library."
+  },
+  "translation": {
+   "es": "En la biblioteca siempre hay silencio.",
+   "en": "It's always quiet in the library."
+  },
+  "options": [
+   "Bibliothek",
+   "Schicht",
+   "Kündigung"
+  ]
+ },
+ {
+  "id": "goe-a2-d678bb538711",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Schule und Lernen",
+  "sentence": "„die Bibliothek“ bedeutet: ___",
+  "answer": "dort kann man Bücher ausleihen",
+  "explanation": {
+   "es": "die Bibliothek = la biblioteca.",
+   "de": "die Bibliothek: dort kann man Bücher ausleihen.",
+   "en": "die Bibliothek = the library."
+  },
+  "translation": {
+   "es": "„die Bibliothek“ significa: la biblioteca.",
+   "en": "„die Bibliothek“ means: the library."
+  },
+  "options": [
+   "ein bekannter, schöner Ort für Touristen",
+   "dort kann man Bücher ausleihen",
+   "Geld, das man beim Einzug als Sicherheit zahlt"
+  ]
+ },
+ {
+  "id": "goe-a2-ccaacb6bdd56",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Schule und Lernen",
+  "sentence": "___ Bibliothek",
+  "answer": "die",
+  "explanation": {
+   "es": "die Bibliothek (la biblioteca): el artículo es «die».",
+   "de": "die Bibliothek.",
+   "en": "die Bibliothek (the library): the article is “die”."
+  },
+  "translation": {
+   "es": "la biblioteca",
+   "en": "the library"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "die",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-a2-e057bff83fa8",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Schule und Lernen",
+  "sentence": "die Bibliothek, Plural: die ___",
+  "answer": "Bibliotheken",
+  "explanation": {
+   "es": "Plural de die Bibliothek: die Bibliotheken.",
+   "de": "die Bibliothek → die Bibliotheken.",
+   "en": "Plural of die Bibliothek: die Bibliotheken."
+  },
+  "translation": {
+   "es": "la biblioteca (plural)",
+   "en": "the library (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-5a010d4ac04c",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Schule und Lernen",
+  "sentence": "",
+  "answer": "In der Bibliothek ist es immer ruhig.",
+  "explanation": {
+   "es": "En la biblioteca siempre hay silencio.",
+   "de": "Fachbegriff: die Bibliothek.",
+   "en": "It's always quiet in the library."
+  },
+  "translation": {
+   "es": "En la biblioteca siempre hay silencio.",
+   "en": "It's always quiet in the library."
+  }
+ },
+ {
+  "id": "goe-a2-595f28bc6931",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Schule und Lernen",
+  "sentence": "In Mathe hat er eine gute ___.",
+  "answer": "Note",
+  "explanation": {
+   "es": "die Note = la calificación.",
+   "de": "die Note: eine Zahl für die Leistung in der Schule.",
+   "en": "die Note = the grade."
+  },
+  "translation": {
+   "es": "En matemáticas tiene buena calificación.",
+   "en": "He has a good grade in maths."
+  },
+  "options": [
+   "Grenze",
+   "Reise",
+   "Note"
+  ]
+ },
+ {
+  "id": "goe-a2-633c93ade689",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Schule und Lernen",
+  "sentence": "„die Note“ bedeutet: ___",
+  "answer": "eine Zahl für die Leistung in der Schule",
+  "explanation": {
+   "es": "die Note = la calificación.",
+   "de": "die Note: eine Zahl für die Leistung in der Schule.",
+   "en": "die Note = the grade."
+  },
+  "translation": {
+   "es": "„die Note“ significa: la calificación.",
+   "en": "„die Note“ means: the grade."
+  },
+  "options": [
+   "eine Zahl für die Leistung in der Schule",
+   "ein Mann, der im Haus kleine Reparaturen macht",
+   "etwas, das man gegen eine Krankheit nimmt"
+  ]
+ },
+ {
+  "id": "goe-a2-7da05b6c8050",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Schule und Lernen",
+  "sentence": "___ Note",
+  "answer": "die",
+  "explanation": {
+   "es": "die Note (la calificación): el artículo es «die».",
+   "de": "die Note.",
+   "en": "die Note (the grade): the article is “die”."
+  },
+  "translation": {
+   "es": "la calificación",
+   "en": "the grade"
+  },
+  "hint": "Artikel",
+  "options": [
+   "die",
+   "das",
+   "der"
+  ]
+ },
+ {
+  "id": "goe-a2-30975ed60245",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Schule und Lernen",
+  "sentence": "die Note, Plural: die ___",
+  "answer": "Noten",
+  "explanation": {
+   "es": "Plural de die Note: die Noten.",
+   "de": "die Note → die Noten.",
+   "en": "Plural of die Note: die Noten."
+  },
+  "translation": {
+   "es": "la calificación (plural)",
+   "en": "the grade (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-33e165f081d5",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Schule und Lernen",
+  "sentence": "",
+  "answer": "In Mathe hat er eine gute Note.",
+  "explanation": {
+   "es": "En matemáticas tiene buena calificación.",
+   "de": "Fachbegriff: die Note.",
+   "en": "He has a good grade in maths."
+  },
+  "translation": {
+   "es": "En matemáticas tiene buena calificación.",
+   "en": "He has a good grade in maths."
+  }
+ },
+ {
+  "id": "goe-a2-80119da1944f",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Schule und Lernen",
+  "sentence": "Das ___ der Prüfung kommt per E-Mail.",
+  "answer": "Ergebnis",
+  "explanation": {
+   "es": "das Ergebnis = el resultado.",
+   "de": "das Ergebnis: was am Ende herauskommt.",
+   "en": "das Ergebnis = the result."
+  },
+  "translation": {
+   "es": "El resultado del examen llega por correo.",
+   "en": "The exam result comes by email."
+  },
+  "options": [
+   "Gehalt",
+   "Paket",
+   "Ergebnis"
+  ]
+ },
+ {
+  "id": "goe-a2-9b5cbc987061",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Schule und Lernen",
+  "sentence": "„das Ergebnis“ bedeutet: ___",
+  "answer": "was am Ende herauskommt",
+  "explanation": {
+   "es": "das Ergebnis = el resultado.",
+   "de": "das Ergebnis: was am Ende herauskommt.",
+   "en": "das Ergebnis = the result."
+  },
+  "translation": {
+   "es": "„das Ergebnis“ significa: el resultado.",
+   "en": "„das Ergebnis“ means: the result."
+  },
+  "options": [
+   "eine leichte Krankheit mit Husten und Schnupfen",
+   "was am Ende herauskommt",
+   "ein freier Arbeitsplatz"
+  ]
+ },
+ {
+  "id": "goe-a2-6cc9043f8d37",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Schule und Lernen",
+  "sentence": "___ Ergebnis",
+  "answer": "das",
+  "explanation": {
+   "es": "das Ergebnis (el resultado): el artículo es «das».",
+   "de": "das Ergebnis.",
+   "en": "das Ergebnis (the result): the article is “das”."
+  },
+  "translation": {
+   "es": "el resultado",
+   "en": "the result"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "der",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-a2-16b572a3b55b",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Schule und Lernen",
+  "sentence": "das Ergebnis, Plural: die ___",
+  "answer": "Ergebnisse",
+  "explanation": {
+   "es": "Plural de das Ergebnis: die Ergebnisse.",
+   "de": "das Ergebnis → die Ergebnisse.",
+   "en": "Plural of das Ergebnis: die Ergebnisse."
+  },
+  "translation": {
+   "es": "el resultado (plural)",
+   "en": "the result (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-3f27a500a81d",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Schule und Lernen",
+  "sentence": "",
+  "answer": "Das Ergebnis der Prüfung kommt per E-Mail.",
+  "explanation": {
+   "es": "El resultado del examen llega por correo.",
+   "de": "Fachbegriff: das Ergebnis.",
+   "en": "The exam result comes by email."
+  },
+  "translation": {
+   "es": "El resultado del examen llega por correo.",
+   "en": "The exam result comes by email."
+  }
+ },
+ {
+  "id": "goe-a2-a5ad15987b9e",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Schule und Lernen",
+  "sentence": "Zeigen Sie bitte Ihren ___.",
+  "answer": "Ausweis",
+  "explanation": {
+   "es": "der Ausweis = la identificación.",
+   "de": "der Ausweis: ein Dokument, das zeigt, wer man ist.",
+   "en": "der Ausweis = the ID card."
+  },
+  "translation": {
+   "es": "Muestre por favor su identificación.",
+   "en": "Please show your ID."
+  },
+  "options": [
+   "Ausweis",
+   "Vermieter",
+   "Umzug"
+  ]
+ },
+ {
+  "id": "goe-a2-f17f83246169",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Schule und Lernen",
+  "sentence": "„der Ausweis“ bedeutet: ___",
+  "answer": "ein Dokument, das zeigt, wer man ist",
+  "explanation": {
+   "es": "der Ausweis = la identificación.",
+   "de": "der Ausweis: ein Dokument, das zeigt, wer man ist.",
+   "en": "der Ausweis = the ID card."
+  },
+  "translation": {
+   "es": "„der Ausweis“ significa: la identificación.",
+   "en": "„der Ausweis“ means: the ID card."
+  },
+  "options": [
+   "ein Dokument, das zeigt, wer man ist",
+   "dort kann man Bücher ausleihen",
+   "die Person, der die Wohnung gehört"
+  ]
+ },
+ {
+  "id": "goe-a2-4f39a2e48abd",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Schule und Lernen",
+  "sentence": "___ Ausweis",
+  "answer": "der",
+  "explanation": {
+   "es": "der Ausweis (la identificación): el artículo es «der».",
+   "de": "der Ausweis.",
+   "en": "der Ausweis (the ID card): the article is “der”."
+  },
+  "translation": {
+   "es": "la identificación",
+   "en": "the ID card"
+  },
+  "hint": "Artikel",
+  "options": [
+   "das",
+   "der",
+   "die"
+  ]
+ },
+ {
+  "id": "goe-a2-905493803835",
+  "level": "G-A2",
+  "kind": "gap",
+  "topic": "Schule und Lernen",
+  "sentence": "der Ausweis, Plural: die ___",
+  "answer": "Ausweise",
+  "explanation": {
+   "es": "Plural de der Ausweis: die Ausweise.",
+   "de": "der Ausweis → die Ausweise.",
+   "en": "Plural of der Ausweis: die Ausweise."
+  },
+  "translation": {
+   "es": "la identificación (plural)",
+   "en": "the ID card (plural)"
+  },
+  "hint": "Plural"
+ },
+ {
+  "id": "goe-a2-696e1b322b6c",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Schule und Lernen",
+  "sentence": "",
+  "answer": "Zeigen Sie bitte Ihren Ausweis.",
+  "explanation": {
+   "es": "Muestre por favor su identificación.",
+   "de": "Fachbegriff: der Ausweis.",
+   "en": "Please show your ID."
+  },
+  "translation": {
+   "es": "Muestre por favor su identificación.",
+   "en": "Please show your ID."
+  }
+ },
+ {
+  "id": "goe-a2-cefc4b0073c9",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Verben",
+  "sentence": "Ich möchte euch zu meiner Party ___.",
+  "answer": "einladen",
+  "explanation": {
+   "es": "einladen = invitar.",
+   "de": "einladen: jemanden bitten zu kommen.",
+   "en": "einladen = to invite."
+  },
+  "translation": {
+   "es": "Quiero invitarlos a mi fiesta.",
+   "en": "I'd like to invite you to my party."
+  },
+  "options": [
+   "mieten",
+   "vergessen",
+   "einladen"
+  ]
+ },
+ {
+  "id": "goe-a2-25ca7f6b9fac",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Verben",
+  "sentence": "„einladen“ bedeutet: ___",
+  "answer": "jemanden bitten zu kommen",
+  "explanation": {
+   "es": "einladen = invitar.",
+   "de": "einladen: jemanden bitten zu kommen.",
+   "en": "einladen = to invite."
+  },
+  "translation": {
+   "es": "„einladen“ significa: invitar.",
+   "en": "„einladen“ means: to invite."
+  },
+  "options": [
+   "jemanden bitten zu kommen",
+   "seinen Namen für einen Kurs oder ein Amt angeben",
+   "sagen, was man haben möchte"
+  ]
+ },
+ {
+  "id": "goe-a2-c7f731c99fbe",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Verben",
+  "sentence": "„invitar“ heißt auf Deutsch: ___",
+  "answer": "einladen",
+  "explanation": {
+   "es": "einladen = invitar.",
+   "de": "einladen: jemanden bitten zu kommen.",
+   "en": "einladen = to invite."
+  },
+  "translation": {
+   "es": "«invitar» en alemán: einladen.",
+   "en": "“to invite” in German: einladen."
+  },
+  "options": [
+   "einladen",
+   "bestellen",
+   "anrufen"
+  ]
+ },
+ {
+  "id": "goe-a2-430731b056e6",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Verben",
+  "sentence": "",
+  "answer": "Ich möchte euch zu meiner Party einladen.",
+  "explanation": {
+   "es": "Quiero invitarlos a mi fiesta.",
+   "de": "Fachbegriff: einladen.",
+   "en": "I'd like to invite you to my party."
+  },
+  "translation": {
+   "es": "Quiero invitarlos a mi fiesta.",
+   "en": "I'd like to invite you to my party."
+  }
+ },
+ {
+  "id": "goe-a2-463b806f1a6a",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Verben",
+  "sentence": "Kannst du mich heute Abend ___?",
+  "answer": "anrufen",
+  "explanation": {
+   "es": "anrufen = llamar por teléfono.",
+   "de": "anrufen: mit jemandem telefonieren.",
+   "en": "anrufen = to call."
+  },
+  "translation": {
+   "es": "¿Me puedes llamar hoy en la noche?",
+   "en": "Can you call me tonight?"
+  },
+  "options": [
+   "anrufen",
+   "sich freuen",
+   "abholen"
+  ]
+ },
+ {
+  "id": "goe-a2-a83ca9b3442f",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Verben",
+  "sentence": "„anrufen“ bedeutet: ___",
+  "answer": "mit jemandem telefonieren",
+  "explanation": {
+   "es": "anrufen = llamar por teléfono.",
+   "de": "anrufen: mit jemandem telefonieren.",
+   "en": "anrufen = to call."
+  },
+  "translation": {
+   "es": "„anrufen“ significa: llamar por teléfono.",
+   "en": "„anrufen“ means: to call."
+  },
+  "options": [
+   "mit jemandem telefonieren",
+   "gegen Geld eine Wohnung oder ein Auto benutzen",
+   "sich nicht mehr erinnern"
+  ]
+ },
+ {
+  "id": "goe-a2-cbf3508988b2",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Verben",
+  "sentence": "„llamar por teléfono“ heißt auf Deutsch: ___",
+  "answer": "anrufen",
+  "explanation": {
+   "es": "anrufen = llamar por teléfono.",
+   "de": "anrufen: mit jemandem telefonieren.",
+   "en": "anrufen = to call."
+  },
+  "translation": {
+   "es": "«llamar por teléfono» en alemán: anrufen.",
+   "en": "“to call” in German: anrufen."
+  },
+  "options": [
+   "sich anmelden",
+   "anrufen",
+   "bestellen"
+  ]
+ },
+ {
+  "id": "goe-a2-e631c8dc61a4",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Verben",
+  "sentence": "",
+  "answer": "Kannst du mich heute Abend anrufen?",
+  "explanation": {
+   "es": "¿Me puedes llamar hoy en la noche?",
+   "de": "Fachbegriff: anrufen.",
+   "en": "Can you call me tonight?"
+  },
+  "translation": {
+   "es": "¿Me puedes llamar hoy en la noche?",
+   "en": "Can you call me tonight?"
+  }
+ },
+ {
+  "id": "goe-a2-e4162a841437",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Verben",
+  "sentence": "Bis Freitag müssen Sie sich für den Kurs ___.",
+  "answer": "anmelden",
+  "explanation": {
+   "es": "sich anmelden = inscribirse.",
+   "de": "sich anmelden: seinen Namen für einen Kurs oder ein Amt angeben.",
+   "en": "sich anmelden = to register."
+  },
+  "translation": {
+   "es": "Hasta el viernes debe inscribirse al curso.",
+   "en": "You must register for the course by Friday."
+  },
+  "options": [
+   "einladen",
+   "anmelden",
+   "mieten"
+  ]
+ },
+ {
+  "id": "goe-a2-4f25655f30fd",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Verben",
+  "sentence": "„sich anmelden“ bedeutet: ___",
+  "answer": "seinen Namen für einen Kurs oder ein Amt angeben",
+  "explanation": {
+   "es": "sich anmelden = inscribirse.",
+   "de": "sich anmelden: seinen Namen für einen Kurs oder ein Amt angeben.",
+   "en": "sich anmelden = to register."
+  },
+  "translation": {
+   "es": "„sich anmelden“ significa: inscribirse.",
+   "en": "„sich anmelden“ means: to register."
+  },
+  "options": [
+   "sagen, was man haben möchte",
+   "gegen Geld eine Wohnung oder ein Auto benutzen",
+   "seinen Namen für einen Kurs oder ein Amt angeben"
+  ]
+ },
+ {
+  "id": "goe-a2-51ba8e9b5216",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Verben",
+  "sentence": "„inscribirse“ heißt auf Deutsch: ___",
+  "answer": "sich anmelden",
+  "explanation": {
+   "es": "sich anmelden = inscribirse.",
+   "de": "sich anmelden: seinen Namen für einen Kurs oder ein Amt angeben.",
+   "en": "sich anmelden = to register."
+  },
+  "translation": {
+   "es": "«inscribirse» en alemán: sich anmelden.",
+   "en": "“to register” in German: sich anmelden."
+  },
+  "options": [
+   "einladen",
+   "abholen",
+   "sich anmelden"
+  ]
+ },
+ {
+  "id": "goe-a2-b93412ebeeb4",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Verben",
+  "sentence": "",
+  "answer": "Bis Freitag müssen Sie sich für den Kurs anmelden.",
+  "explanation": {
+   "es": "Hasta el viernes debe inscribirse al curso.",
+   "de": "Fachbegriff: sich anmelden.",
+   "en": "You must register for the course by Friday."
+  },
+  "translation": {
+   "es": "Hasta el viernes debe inscribirse al curso.",
+   "en": "You must register for the course by Friday."
+  }
+ },
+ {
+  "id": "goe-a2-baacf4e62e3e",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Verben",
+  "sentence": "Ich muss die Kinder um vier ___.",
+  "answer": "abholen",
+  "explanation": {
+   "es": "abholen = recoger.",
+   "de": "abholen: jemanden oder etwas von einem Ort holen.",
+   "en": "abholen = to pick up."
+  },
+  "translation": {
+   "es": "Tengo que recoger a los niños a las cuatro.",
+   "en": "I have to pick up the children at four."
+  },
+  "options": [
+   "abholen",
+   "sich anmelden",
+   "anrufen"
+  ]
+ },
+ {
+  "id": "goe-a2-2b19c78d7495",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Verben",
+  "sentence": "„abholen“ bedeutet: ___",
+  "answer": "jemanden oder etwas von einem Ort holen",
+  "explanation": {
+   "es": "abholen = recoger.",
+   "de": "abholen: jemanden oder etwas von einem Ort holen.",
+   "en": "abholen = to pick up."
+  },
+  "translation": {
+   "es": "„abholen“ significa: recoger.",
+   "en": "„abholen“ means: to pick up."
+  },
+  "options": [
+   "seinen Namen für einen Kurs oder ein Amt angeben",
+   "jemanden oder etwas von einem Ort holen",
+   "sich nicht mehr erinnern"
+  ]
+ },
+ {
+  "id": "goe-a2-59a8710c36d9",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Verben",
+  "sentence": "„recoger“ heißt auf Deutsch: ___",
+  "answer": "abholen",
+  "explanation": {
+   "es": "abholen = recoger.",
+   "de": "abholen: jemanden oder etwas von einem Ort holen.",
+   "en": "abholen = to pick up."
+  },
+  "translation": {
+   "es": "«recoger» en alemán: abholen.",
+   "en": "“to pick up” in German: abholen."
+  },
+  "options": [
+   "abholen",
+   "anrufen",
+   "vergessen"
+  ]
+ },
+ {
+  "id": "goe-a2-128d419dc3ad",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Verben",
+  "sentence": "",
+  "answer": "Ich muss die Kinder um vier abholen.",
+  "explanation": {
+   "es": "Tengo que recoger a los niños a las cuatro.",
+   "de": "Fachbegriff: abholen.",
+   "en": "I have to pick up the children at four."
+  },
+  "translation": {
+   "es": "Tengo que recoger a los niños a las cuatro.",
+   "en": "I have to pick up the children at four."
+  }
+ },
+ {
+  "id": "goe-a2-031b582d1000",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Verben",
+  "sentence": "Ich habe leider deinen Geburtstag ___.",
+  "answer": "vergessen",
+  "explanation": {
+   "es": "vergessen = olvidar.",
+   "de": "vergessen: sich nicht mehr erinnern.",
+   "en": "vergessen = to forget."
+  },
+  "translation": {
+   "es": "Lamentablemente olvidé tu cumpleaños.",
+   "en": "Unfortunately I forgot your birthday."
+  },
+  "options": [
+   "vergessen",
+   "bestellen",
+   "abholen"
+  ]
+ },
+ {
+  "id": "goe-a2-6d7b047a864e",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Verben",
+  "sentence": "„vergessen“ bedeutet: ___",
+  "answer": "sich nicht mehr erinnern",
+  "explanation": {
+   "es": "vergessen = olvidar.",
+   "de": "vergessen: sich nicht mehr erinnern.",
+   "en": "vergessen = to forget."
+  },
+  "translation": {
+   "es": "„vergessen“ significa: olvidar.",
+   "en": "„vergessen“ means: to forget."
+  },
+  "options": [
+   "jemanden bitten zu kommen",
+   "sich nicht mehr erinnern",
+   "jemanden oder etwas von einem Ort holen"
+  ]
+ },
+ {
+  "id": "goe-a2-20cfb1ca2546",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Verben",
+  "sentence": "„olvidar“ heißt auf Deutsch: ___",
+  "answer": "vergessen",
+  "explanation": {
+   "es": "vergessen = olvidar.",
+   "de": "vergessen: sich nicht mehr erinnern.",
+   "en": "vergessen = to forget."
+  },
+  "translation": {
+   "es": "«olvidar» en alemán: vergessen.",
+   "en": "“to forget” in German: vergessen."
+  },
+  "options": [
+   "einladen",
+   "sich anmelden",
+   "vergessen"
+  ]
+ },
+ {
+  "id": "goe-a2-14d93b167a37",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Verben",
+  "sentence": "",
+  "answer": "Ich habe leider deinen Geburtstag vergessen.",
+  "explanation": {
+   "es": "Lamentablemente olvidé tu cumpleaños.",
+   "de": "Fachbegriff: vergessen.",
+   "en": "Unfortunately I forgot your birthday."
+  },
+  "translation": {
+   "es": "Lamentablemente olvidé tu cumpleaños.",
+   "en": "Unfortunately I forgot your birthday."
+  }
+ },
+ {
+  "id": "goe-a2-b90a9da0439f",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Verben",
+  "sentence": "Ich würde mich sehr ___, wenn du kommst.",
+  "answer": "freuen",
+  "explanation": {
+   "es": "sich freuen = alegrarse.",
+   "de": "sich freuen: glücklich sein über etwas.",
+   "en": "sich freuen = to be glad."
+  },
+  "translation": {
+   "es": "Me alegraría mucho si vienes.",
+   "en": "I'd be very glad if you came."
+  },
+  "options": [
+   "einladen",
+   "freuen",
+   "vergessen"
+  ]
+ },
+ {
+  "id": "goe-a2-316c466e2112",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Verben",
+  "sentence": "„sich freuen“ bedeutet: ___",
+  "answer": "glücklich sein über etwas",
+  "explanation": {
+   "es": "sich freuen = alegrarse.",
+   "de": "sich freuen: glücklich sein über etwas.",
+   "en": "sich freuen = to be glad."
+  },
+  "translation": {
+   "es": "„sich freuen“ significa: alegrarse.",
+   "en": "„sich freuen“ means: to be glad."
+  },
+  "options": [
+   "jemanden oder etwas von einem Ort holen",
+   "jemanden bitten zu kommen",
+   "glücklich sein über etwas"
+  ]
+ },
+ {
+  "id": "goe-a2-f3e0a234dfbc",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Verben",
+  "sentence": "„alegrarse“ heißt auf Deutsch: ___",
+  "answer": "sich freuen",
+  "explanation": {
+   "es": "sich freuen = alegrarse.",
+   "de": "sich freuen: glücklich sein über etwas.",
+   "en": "sich freuen = to be glad."
+  },
+  "translation": {
+   "es": "«alegrarse» en alemán: sich freuen.",
+   "en": "“to be glad” in German: sich freuen."
+  },
+  "options": [
+   "einladen",
+   "mieten",
+   "sich freuen"
+  ]
+ },
+ {
+  "id": "goe-a2-efbe3d520c0e",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Verben",
+  "sentence": "",
+  "answer": "Ich würde mich sehr freuen, wenn du kommst.",
+  "explanation": {
+   "es": "Me alegraría mucho si vienes.",
+   "de": "Fachbegriff: sich freuen.",
+   "en": "I'd be very glad if you came."
+  },
+  "translation": {
+   "es": "Me alegraría mucho si vienes.",
+   "en": "I'd be very glad if you came."
+  }
+ },
+ {
+  "id": "goe-a2-42ad6d064f4f",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Verben",
+  "sentence": "Wir möchten jetzt ___.",
+  "answer": "bestellen",
+  "explanation": {
+   "es": "bestellen = pedir.",
+   "de": "bestellen: sagen, was man haben möchte.",
+   "en": "bestellen = to order."
+  },
+  "translation": {
+   "es": "Queremos pedir ahora.",
+   "en": "We'd like to order now."
+  },
+  "options": [
+   "einladen",
+   "bestellen",
+   "sich freuen"
+  ]
+ },
+ {
+  "id": "goe-a2-ba65d4ff6b07",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Verben",
+  "sentence": "„bestellen“ bedeutet: ___",
+  "answer": "sagen, was man haben möchte",
+  "explanation": {
+   "es": "bestellen = pedir.",
+   "de": "bestellen: sagen, was man haben möchte.",
+   "en": "bestellen = to order."
+  },
+  "translation": {
+   "es": "„bestellen“ significa: pedir.",
+   "en": "„bestellen“ means: to order."
+  },
+  "options": [
+   "jemanden oder etwas von einem Ort holen",
+   "mit jemandem telefonieren",
+   "sagen, was man haben möchte"
+  ]
+ },
+ {
+  "id": "goe-a2-70dea0231592",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Verben",
+  "sentence": "„pedir“ heißt auf Deutsch: ___",
+  "answer": "bestellen",
+  "explanation": {
+   "es": "bestellen = pedir.",
+   "de": "bestellen: sagen, was man haben möchte.",
+   "en": "bestellen = to order."
+  },
+  "translation": {
+   "es": "«pedir» en alemán: bestellen.",
+   "en": "“to order” in German: bestellen."
+  },
+  "options": [
+   "mieten",
+   "bestellen",
+   "sich anmelden"
+  ]
+ },
+ {
+  "id": "goe-a2-fb67387ebb55",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Verben",
+  "sentence": "",
+  "answer": "Wir möchten jetzt bestellen.",
+  "explanation": {
+   "es": "Queremos pedir ahora.",
+   "de": "Fachbegriff: bestellen.",
+   "en": "We'd like to order now."
+  },
+  "translation": {
+   "es": "Queremos pedir ahora.",
+   "en": "We'd like to order now."
+  }
+ },
+ {
+  "id": "goe-a2-30452c2aaa35",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Verben",
+  "sentence": "Im Urlaub wollen wir ein Auto ___.",
+  "answer": "mieten",
+  "explanation": {
+   "es": "mieten = rentar.",
+   "de": "mieten: gegen Geld eine Wohnung oder ein Auto benutzen.",
+   "en": "mieten = to rent."
+  },
+  "translation": {
+   "es": "En las vacaciones queremos rentar un coche.",
+   "en": "On holiday we want to rent a car."
+  },
+  "options": [
+   "sich freuen",
+   "sich anmelden",
+   "mieten"
+  ]
+ },
+ {
+  "id": "goe-a2-d38f4642a763",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Verben",
+  "sentence": "„mieten“ bedeutet: ___",
+  "answer": "gegen Geld eine Wohnung oder ein Auto benutzen",
+  "explanation": {
+   "es": "mieten = rentar.",
+   "de": "mieten: gegen Geld eine Wohnung oder ein Auto benutzen.",
+   "en": "mieten = to rent."
+  },
+  "translation": {
+   "es": "„mieten“ significa: rentar.",
+   "en": "„mieten“ means: to rent."
+  },
+  "options": [
+   "gegen Geld eine Wohnung oder ein Auto benutzen",
+   "sagen, was man haben möchte",
+   "seinen Namen für einen Kurs oder ein Amt angeben"
+  ]
+ },
+ {
+  "id": "goe-a2-24d6698de450",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Verben",
+  "sentence": "„rentar“ heißt auf Deutsch: ___",
+  "answer": "mieten",
+  "explanation": {
+   "es": "mieten = rentar.",
+   "de": "mieten: gegen Geld eine Wohnung oder ein Auto benutzen.",
+   "en": "mieten = to rent."
+  },
+  "translation": {
+   "es": "«rentar» en alemán: mieten.",
+   "en": "“to rent” in German: mieten."
+  },
+  "options": [
+   "anrufen",
+   "mieten",
+   "bestellen"
+  ]
+ },
+ {
+  "id": "goe-a2-1b04a1bedd78",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Verben",
+  "sentence": "",
+  "answer": "Im Urlaub wollen wir ein Auto mieten.",
+  "explanation": {
+   "es": "En las vacaciones queremos rentar un coche.",
+   "de": "Fachbegriff: mieten.",
+   "en": "On holiday we want to rent a car."
+  },
+  "translation": {
+   "es": "En las vacaciones queremos rentar un coche.",
+   "en": "On holiday we want to rent a car."
+  }
+ },
+ {
+  "id": "goe-a2-56fa83f1745a",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Adjektive",
+  "sentence": "Das Café ist klein und ___.",
+  "answer": "gemütlich",
+  "explanation": {
+   "es": "gemütlich = acogedor.",
+   "de": "gemütlich: angenehm und warm, man fühlt sich wohl.",
+   "en": "gemütlich = cosy."
+  },
+  "translation": {
+   "es": "El café es pequeño y acogedor.",
+   "en": "The café is small and cosy."
+  },
+  "options": [
+   "freundlich",
+   "gesund",
+   "gemütlich"
+  ]
+ },
+ {
+  "id": "goe-a2-f059cc7a924d",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Adjektive",
+  "sentence": "„gemütlich“ bedeutet: ___",
+  "answer": "angenehm und warm, man fühlt sich wohl",
+  "explanation": {
+   "es": "gemütlich = acogedor.",
+   "de": "gemütlich: angenehm und warm, man fühlt sich wohl.",
+   "en": "gemütlich = cosy."
+  },
+  "translation": {
+   "es": "„gemütlich“ significa: acogedor.",
+   "en": "„gemütlich“ means: cosy."
+  },
+  "options": [
+   "nicht krank, gut für den Körper",
+   "nett zu anderen Menschen",
+   "angenehm und warm, man fühlt sich wohl"
+  ]
+ },
+ {
+  "id": "goe-a2-c0b8967da748",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Adjektive",
+  "sentence": "„acogedor“ heißt auf Deutsch: ___",
+  "answer": "gemütlich",
+  "explanation": {
+   "es": "gemütlich = acogedor.",
+   "de": "gemütlich: angenehm und warm, man fühlt sich wohl.",
+   "en": "gemütlich = cosy."
+  },
+  "translation": {
+   "es": "«acogedor» en alemán: gemütlich.",
+   "en": "“cosy” in German: gemütlich."
+  },
+  "options": [
+   "kostenlos",
+   "ruhig",
+   "gemütlich"
+  ]
+ },
+ {
+  "id": "goe-a2-2c7e1c03de5e",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Adjektive",
+  "sentence": "",
+  "answer": "Das Café ist klein und gemütlich.",
+  "explanation": {
+   "es": "El café es pequeño y acogedor.",
+   "de": "Fachbegriff: gemütlich.",
+   "en": "The café is small and cosy."
+  },
+  "translation": {
+   "es": "El café es pequeño y acogedor.",
+   "en": "The café is small and cosy."
+  }
+ },
+ {
+  "id": "goe-a2-c366f4578ae9",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Adjektive",
+  "sentence": "Die Musik der Nachbarn ist sehr ___.",
+  "answer": "laut",
+  "explanation": {
+   "es": "laut = ruidoso.",
+   "de": "laut: mit viel Lärm.",
+   "en": "laut = loud."
+  },
+  "translation": {
+   "es": "La música de los vecinos es muy ruidosa.",
+   "en": "The neighbours' music is very loud."
+  },
+  "options": [
+   "freundlich",
+   "laut",
+   "gemütlich"
+  ]
+ },
+ {
+  "id": "goe-a2-55c622c48c17",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Adjektive",
+  "sentence": "„laut“ bedeutet: ___",
+  "answer": "mit viel Lärm",
+  "explanation": {
+   "es": "laut = ruidoso.",
+   "de": "laut: mit viel Lärm.",
+   "en": "laut = loud."
+  },
+  "translation": {
+   "es": "„laut“ significa: ruidoso.",
+   "en": "„laut“ means: loud."
+  },
+  "options": [
+   "mit viel Lärm",
+   "man muss nichts bezahlen",
+   "nicht krank, gut für den Körper"
+  ]
+ },
+ {
+  "id": "goe-a2-f4f82079d1c0",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Adjektive",
+  "sentence": "„ruidoso“ heißt auf Deutsch: ___",
+  "answer": "laut",
+  "explanation": {
+   "es": "laut = ruidoso.",
+   "de": "laut: mit viel Lärm.",
+   "en": "laut = loud."
+  },
+  "translation": {
+   "es": "«ruidoso» en alemán: laut.",
+   "en": "“loud” in German: laut."
+  },
+  "options": [
+   "kostenlos",
+   "laut",
+   "freundlich"
+  ]
+ },
+ {
+  "id": "goe-a2-08d16fc16e50",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Adjektive",
+  "sentence": "",
+  "answer": "Die Musik der Nachbarn ist sehr laut.",
+  "explanation": {
+   "es": "La música de los vecinos es muy ruidosa.",
+   "de": "Fachbegriff: laut.",
+   "en": "The neighbours' music is very loud."
+  },
+  "translation": {
+   "es": "La música de los vecinos es muy ruidosa.",
+   "en": "The neighbours' music is very loud."
+  }
+ },
+ {
+  "id": "goe-a2-ca3a43786242",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Adjektive",
+  "sentence": "Unsere Straße ist abends sehr ___.",
+  "answer": "ruhig",
+  "explanation": {
+   "es": "ruhig = tranquilo.",
+   "de": "ruhig: ohne Lärm.",
+   "en": "ruhig = quiet."
+  },
+  "translation": {
+   "es": "Nuestra calle es muy tranquila en la noche.",
+   "en": "Our street is very quiet in the evening."
+  },
+  "options": [
+   "laut",
+   "ruhig",
+   "gemütlich"
+  ]
+ },
+ {
+  "id": "goe-a2-1502eca6d9ab",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Adjektive",
+  "sentence": "„ruhig“ bedeutet: ___",
+  "answer": "ohne Lärm",
+  "explanation": {
+   "es": "ruhig = tranquilo.",
+   "de": "ruhig: ohne Lärm.",
+   "en": "ruhig = quiet."
+  },
+  "translation": {
+   "es": "„ruhig“ significa: tranquilo.",
+   "en": "„ruhig“ means: quiet."
+  },
+  "options": [
+   "nicht krank, gut für den Körper",
+   "mit viel Lärm",
+   "ohne Lärm"
+  ]
+ },
+ {
+  "id": "goe-a2-83b5154e715a",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Adjektive",
+  "sentence": "„tranquilo“ heißt auf Deutsch: ___",
+  "answer": "ruhig",
+  "explanation": {
+   "es": "ruhig = tranquilo.",
+   "de": "ruhig: ohne Lärm.",
+   "en": "ruhig = quiet."
+  },
+  "translation": {
+   "es": "«tranquilo» en alemán: ruhig.",
+   "en": "“quiet” in German: ruhig."
+  },
+  "options": [
+   "laut",
+   "ruhig",
+   "freundlich"
+  ]
+ },
+ {
+  "id": "goe-a2-c6218a200e16",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Adjektive",
+  "sentence": "",
+  "answer": "Unsere Straße ist abends sehr ruhig.",
+  "explanation": {
+   "es": "Nuestra calle es muy tranquila en la noche.",
+   "de": "Fachbegriff: ruhig.",
+   "en": "Our street is very quiet in the evening."
+  },
+  "translation": {
+   "es": "Nuestra calle es muy tranquila en la noche.",
+   "en": "Our street is very quiet in the evening."
+  }
+ },
+ {
+  "id": "goe-a2-8b6fb3dd77f0",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Adjektive",
+  "sentence": "Die Verkäuferin war sehr ___.",
+  "answer": "freundlich",
+  "explanation": {
+   "es": "freundlich = amable.",
+   "de": "freundlich: nett zu anderen Menschen.",
+   "en": "freundlich = friendly."
+  },
+  "translation": {
+   "es": "La vendedora fue muy amable.",
+   "en": "The saleswoman was very friendly."
+  },
+  "options": [
+   "freundlich",
+   "gemütlich",
+   "gesund"
+  ]
+ },
+ {
+  "id": "goe-a2-91373e8adf55",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Adjektive",
+  "sentence": "„freundlich“ bedeutet: ___",
+  "answer": "nett zu anderen Menschen",
+  "explanation": {
+   "es": "freundlich = amable.",
+   "de": "freundlich: nett zu anderen Menschen.",
+   "en": "freundlich = friendly."
+  },
+  "translation": {
+   "es": "„freundlich“ significa: amable.",
+   "en": "„freundlich“ means: friendly."
+  },
+  "options": [
+   "nett zu anderen Menschen",
+   "ohne Lärm",
+   "man muss nichts bezahlen"
+  ]
+ },
+ {
+  "id": "goe-a2-c5eef03469d6",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Adjektive",
+  "sentence": "„amable“ heißt auf Deutsch: ___",
+  "answer": "freundlich",
+  "explanation": {
+   "es": "freundlich = amable.",
+   "de": "freundlich: nett zu anderen Menschen.",
+   "en": "freundlich = friendly."
+  },
+  "translation": {
+   "es": "«amable» en alemán: freundlich.",
+   "en": "“friendly” in German: freundlich."
+  },
+  "options": [
+   "freundlich",
+   "gemütlich",
+   "gesund"
+  ]
+ },
+ {
+  "id": "goe-a2-7e14a43502c1",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Adjektive",
+  "sentence": "",
+  "answer": "Die Verkäuferin war sehr freundlich.",
+  "explanation": {
+   "es": "La vendedora fue muy amable.",
+   "de": "Fachbegriff: freundlich.",
+   "en": "The saleswoman was very friendly."
+  },
+  "translation": {
+   "es": "La vendedora fue muy amable.",
+   "en": "The saleswoman was very friendly."
+  }
+ },
+ {
+  "id": "goe-a2-df1dac81e0bc",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Adjektive",
+  "sentence": "Das WLAN im Hotel ist ___.",
+  "answer": "kostenlos",
+  "explanation": {
+   "es": "kostenlos = gratis.",
+   "de": "kostenlos: man muss nichts bezahlen.",
+   "en": "kostenlos = free of charge."
+  },
+  "translation": {
+   "es": "El wifi del hotel es gratis.",
+   "en": "The hotel Wi-Fi is free of charge."
+  },
+  "options": [
+   "ruhig",
+   "gemütlich",
+   "kostenlos"
+  ]
+ },
+ {
+  "id": "goe-a2-565ebd33b995",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Adjektive",
+  "sentence": "„kostenlos“ bedeutet: ___",
+  "answer": "man muss nichts bezahlen",
+  "explanation": {
+   "es": "kostenlos = gratis.",
+   "de": "kostenlos: man muss nichts bezahlen.",
+   "en": "kostenlos = free of charge."
+  },
+  "translation": {
+   "es": "„kostenlos“ significa: gratis.",
+   "en": "„kostenlos“ means: free of charge."
+  },
+  "options": [
+   "man muss nichts bezahlen",
+   "nett zu anderen Menschen",
+   "nicht krank, gut für den Körper"
+  ]
+ },
+ {
+  "id": "goe-a2-59c184088e83",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Adjektive",
+  "sentence": "„gratis“ heißt auf Deutsch: ___",
+  "answer": "kostenlos",
+  "explanation": {
+   "es": "kostenlos = gratis.",
+   "de": "kostenlos: man muss nichts bezahlen.",
+   "en": "kostenlos = free of charge."
+  },
+  "translation": {
+   "es": "«gratis» en alemán: kostenlos.",
+   "en": "“free of charge” in German: kostenlos."
+  },
+  "options": [
+   "laut",
+   "gesund",
+   "kostenlos"
+  ]
+ },
+ {
+  "id": "goe-a2-964dce4239bd",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Adjektive",
+  "sentence": "",
+  "answer": "Das WLAN im Hotel ist kostenlos.",
+  "explanation": {
+   "es": "El wifi del hotel es gratis.",
+   "de": "Fachbegriff: kostenlos.",
+   "en": "The hotel Wi-Fi is free of charge."
+  },
+  "translation": {
+   "es": "El wifi del hotel es gratis.",
+   "en": "The hotel Wi-Fi is free of charge."
+  }
+ },
+ {
+  "id": "goe-a2-a744ce283280",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Adjektive",
+  "sentence": "Obst und Gemüse sind ___.",
+  "answer": "gesund",
+  "explanation": {
+   "es": "gesund = sano.",
+   "de": "gesund: nicht krank, gut für den Körper.",
+   "en": "gesund = healthy."
+  },
+  "translation": {
+   "es": "La fruta y la verdura son sanas.",
+   "en": "Fruit and vegetables are healthy."
+  },
+  "options": [
+   "freundlich",
+   "gesund",
+   "ruhig"
+  ]
+ },
+ {
+  "id": "goe-a2-52518886b5d6",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Adjektive",
+  "sentence": "„gesund“ bedeutet: ___",
+  "answer": "nicht krank, gut für den Körper",
+  "explanation": {
+   "es": "gesund = sano.",
+   "de": "gesund: nicht krank, gut für den Körper.",
+   "en": "gesund = healthy."
+  },
+  "translation": {
+   "es": "„gesund“ significa: sano.",
+   "en": "„gesund“ means: healthy."
+  },
+  "options": [
+   "angenehm und warm, man fühlt sich wohl",
+   "ohne Lärm",
+   "nicht krank, gut für den Körper"
+  ]
+ },
+ {
+  "id": "goe-a2-62e99f031ffe",
+  "level": "G-A2",
+  "kind": "choice",
+  "topic": "Adjektive",
+  "sentence": "„sano“ heißt auf Deutsch: ___",
+  "answer": "gesund",
+  "explanation": {
+   "es": "gesund = sano.",
+   "de": "gesund: nicht krank, gut für den Körper.",
+   "en": "gesund = healthy."
+  },
+  "translation": {
+   "es": "«sano» en alemán: gesund.",
+   "en": "“healthy” in German: gesund."
+  },
+  "options": [
+   "gesund",
+   "kostenlos",
+   "freundlich"
+  ]
+ },
+ {
+  "id": "goe-a2-5d046441a574",
+  "level": "G-A2",
+  "kind": "dictation",
+  "topic": "Adjektive",
+  "sentence": "",
+  "answer": "Obst und Gemüse sind gesund.",
+  "explanation": {
+   "es": "La fruta y la verdura son sanas.",
+   "de": "Fachbegriff: gesund.",
+   "en": "Fruit and vegetables are healthy."
+  },
+  "translation": {
+   "es": "La fruta y la verdura son sanas.",
+   "en": "Fruit and vegetables are healthy."
+  }
  },
  {
   "id": "goe-a2-r31ea218c27c",
@@ -790,6 +6416,198 @@
    "es": "Un paseo en barco.",
    "de": "Eine Schifffahrt.",
    "en": "A boat trip."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a2-r3e7296de7f0",
+  "level": "G-A2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wo findet der Kurs ab nächster Woche statt?",
+  "options": [
+   "online",
+   "im Erdgeschoss",
+   "in Raum 25",
+   "in Raum 12"
+  ],
+  "answer": "in Raum 25",
+  "passage": "t-g-a2-afb374c2c2",
+  "explanation": {
+   "es": "En el salón 25.",
+   "de": "In Raum 25 im zweiten Stock.",
+   "en": "In room 25 on the second floor."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a2-ra9b5c01bd2a",
+  "level": "G-A2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wann endet der Kurs jetzt?",
+  "options": [
+   "um 18 Uhr",
+   "um 20 Uhr",
+   "um 20.15 Uhr",
+   "um 19.45 Uhr"
+  ],
+  "answer": "um 20.15 Uhr",
+  "passage": "t-g-a2-afb374c2c2",
+  "explanation": {
+   "es": "Termina a las 20:15.",
+   "de": "Um 20.15 Uhr.",
+   "en": "At 8.15 pm."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a2-r9c83937fb72",
+  "level": "G-A2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum fällt der Unterricht am 12. Mai aus?",
+  "options": [
+   "Es ist ein Feiertag.",
+   "Die Lehrerin ist krank.",
+   "Der Raum ist besetzt.",
+   "Die Lehrerin ist auf einer Fortbildung."
+  ],
+  "answer": "Die Lehrerin ist auf einer Fortbildung.",
+  "passage": "t-g-a2-afb374c2c2",
+  "explanation": {
+   "es": "La maestra está en una capacitación.",
+   "de": "Fortbildung der Lehrerin.",
+   "en": "The teacher is at a training course."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a2-r95a93568f9c",
+  "level": "G-A2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Bis wann muss man sich für die Prüfung anmelden?",
+  "options": [
+   "bis zum 12. Mai",
+   "bis zum 1. Juni",
+   "bis zum 30. Juni",
+   "bis morgen"
+  ],
+  "answer": "bis zum 1. Juni",
+  "passage": "t-g-a2-afb374c2c2",
+  "explanation": {
+   "es": "Hasta el 1 de junio.",
+   "de": "Bis zum 1. Juni.",
+   "en": "By 1 June."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a2-re3a3b6bc567",
+  "level": "G-A2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Ab wann sucht Carlos eine Wohnung?",
+  "options": [
+   "ab Dezember",
+   "ab sofort",
+   "ab September",
+   "ab nächstem Jahr"
+  ],
+  "answer": "ab September",
+  "passage": "t-g-a2-0b7b5a8833",
+  "explanation": {
+   "es": "Busca a partir de septiembre.",
+   "de": "Ab September.",
+   "en": "From September."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a2-r57b5fee61c0",
+  "level": "G-A2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Warum möchte er in der Nähe einer Haltestelle wohnen?",
+  "options": [
+   "Er fährt gern Straßenbahn.",
+   "Er hat einen Hund.",
+   "Er hat kein Auto.",
+   "Er arbeitet nachts."
+  ],
+  "answer": "Er hat kein Auto.",
+  "passage": "t-g-a2-0b7b5a8833",
+  "explanation": {
+   "es": "No tiene coche.",
+   "de": "Er hat kein Auto.",
+   "en": "He has no car."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a2-rc684b6dff56",
+  "level": "G-A2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Was ist für Carlos nicht so wichtig?",
+  "options": [
+   "die Haltestelle",
+   "die Größe",
+   "ein Balkon",
+   "der Preis"
+  ],
+  "answer": "ein Balkon",
+  "passage": "t-g-a2-0b7b5a8833",
+  "explanation": {
+   "es": "El balcón no es tan importante.",
+   "de": "Ein Balkon ist nicht so wichtig.",
+   "en": "A balcony isn't so important."
+  },
+  "translation": {
+   "es": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "goe-a2-r24b4ea00a12",
+  "level": "G-A2",
+  "kind": "reading",
+  "topic": "Leseverstehen",
+  "sentence": "Wann soll man ihn anrufen?",
+  "options": [
+   "abends",
+   "mittags",
+   "am Wochenende",
+   "morgens"
+  ],
+  "answer": "abends",
+  "passage": "t-g-a2-0b7b5a8833",
+  "explanation": {
+   "es": "En la noche.",
+   "de": "Abends.",
+   "en": "In the evening."
   },
   "translation": {
    "es": "",
