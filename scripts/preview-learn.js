@@ -14,7 +14,8 @@
     for (let i = 1; i <= a.length; i++) { const cur = [i]; for (let j = 1; j <= b.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); prev = cur; } return prev[b.length]; };
   const grade = (ex, g) => { if (ex.kind === "article") { const a = ex.answer.split(" / "), b = g.split(" / "); const w = a.filter((x, k) => norm(x) !== norm(b[k] ?? "")).length; return w === 0 ? "exact" : w === 1 && a.length >= 4 ? "close" : "wrong"; }
     const all = [ex.answer, ...ex.alternatives]; if (all.some((a) => norm(a) === norm(g))) return "exact";
-    if (!["gap", "dictation"].includes(ex.kind) || !norm(g)) return "wrong"; if (all.some((a) => plain(a) === plain(g))) return "close";
+    if (ex.kind === "picture" && norm(ex.answer).split(" ")[0] !== norm(g).split(" ")[0]) return "wrong";
+    if (!["gap", "dictation", "picture"].includes(ex.kind) || !norm(g)) return "wrong"; if (all.some((a) => plain(a) === plain(g))) return "close";
     return all.some((a) => { const n = norm(a); const al = ex.kind === "dictation" ? Math.max(1, Math.floor(n.length / 20)) : n.length >= 5 ? 1 : 0; return al > 0 && dist(plain(a), plain(g)) <= al; }) ? "close" : "wrong"; };
   const LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"];
   const pts = (l) => (LEVELS.includes(l) ? 10 + LEVELS.indexOf(l) * 2 : l.startsWith("G-") ? 12 + LEVELS.indexOf(l.slice(2)) * 2 : 16);
@@ -22,7 +23,7 @@
   const SUMMARY = ["match", "article", "sort"];
   // wie archiveHeadline() in src/lib/exercises/types.ts
   const headline = (ex) => ex.kind === "order" || ex.kind === "dictation" ? ex.answer : SUMMARY.includes(ex.kind) ? ex.explanation : ex.kind === "error" ? ex.sentence + " → " + ex.answer + " → " + ex.hint
-    : ex.kind === "reading" ? (ex.passage?.title || "") + ": " + ex.sentence + " → " + ex.answer : ex.kind === "transform" ? ex.sentence + " → " + ex.answer : ex.kind === "build" ? ex.answer + " = " + ex.hint
+    : ex.kind === "reading" ? (ex.passage?.title || "") + ": " + ex.sentence + " → " + ex.answer : ex.kind === "transform" ? ex.sentence + " → " + ex.answer : ex.kind === "build" ? ex.answer + " = " + ex.hint : ex.kind === "picture" ? ex.explanation
     : ex.sentence.replace(/\n/g, " · ").replace("___", "[" + ex.answer + "]");
   const h = (html) => { const d = document.createElement("div"); d.innerHTML = html.trim(); return d.firstChild; };
 
@@ -172,6 +173,18 @@
       body += `<div data-sort class="mt-5"></div>`;
     } else if (ex.kind === "build") {
       body += `<div data-build class="mt-5"></div>`;
+    } else if (ex.kind === "picture") {
+      // wie PictureCard.tsx: w = Wort wählen, b = Bild wählen, t = tippen
+      const mode = (/^p-[A-Z0-9]+-([wbt])-/.exec(ex.id) || [])[1] || "w";
+      const img = (c, cls) => `<img src="bilder/${c}.svg" alt="" class="${cls}" draggable="false">`;
+      const st = (o) => (!done ? "" : o === ex.answer ? "bg-mint-soft" : o === r.given ? "bg-coral-soft" : "opacity-60");
+      body += `<div class="mt-5" data-picture="${mode}">`;
+      if (mode !== "b") body += `<div class="mx-auto flex w-fit justify-center rounded-3xl border border-ink/10 bg-cream p-4">${img(ex.image, "h-36 w-36 sm:h-40 sm:w-40")}</div>`;
+      else body += `<p class="text-center font-display text-3xl font-bold sm:text-4xl">${esc(ex.sentence)}</p>`;
+      if (mode === "w") body += `<div class="mt-6 grid gap-3 sm:grid-cols-2">${ex.options.map((o, k) => `<button data-o="${k}" ${done ? "disabled" : ""} class="btn btn-light justify-center !rounded-2xl text-lg ${st(o)}">${esc(o)}</button>`).join("")}</div>`;
+      if (mode === "b") body += `<div class="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4">${ex.options.map((o, k) => `<button data-o="${k}" ${done ? "disabled" : ""} class="flex flex-col items-center gap-1 rounded-2xl border-2 border-ink/10 p-3 transition ${done ? st(o) || "bg-paper" : "bg-paper hover:bg-sun-soft"}">${img(ex.pictures[k], "h-20 w-20 sm:h-24 sm:w-24")}<span class="text-sm font-semibold ${done ? "" : "invisible"}">${esc(o)}</span></button>`).join("")}</div>`;
+      if (mode === "t") body += `<form data-f class="mt-6 flex flex-col gap-3 sm:flex-row"><input ${done ? `disabled value="${esc(r.given)}"` : ""} placeholder="${t("pictureTypeHere")}" autocapitalize="off" autocomplete="off" spellcheck="false" class="flex-1 rounded-2xl border border-ink/10 bg-cream px-4 py-3 text-lg outline-none focus:bg-paper focus:ring-4 focus:ring-sun">${done ? "" : `<button class="btn btn-primary">${t("check")}</button>`}</form>`;
+      body += `</div>`;
     } else if (ex.kind === "dialog" || ex.kind === "transform") {
       body += ex.kind === "dialog" ? `<div data-dialog class="mt-5 grid gap-2 rounded-2xl border border-ink/10 bg-cream p-4">${turns(ex.sentence).map((tu) => `<div class="flex ${tu.side ? "justify-end" : "justify-start"}"><div class="max-w-[85%] rounded-2xl px-4 py-2.5 ${tu.side ? "rounded-br-sm bg-sky-soft" : "rounded-bl-sm bg-paper"}">${tu.name ? `<p class="text-xs font-bold text-ink-soft">${esc(tu.name)}</p>` : ""}<p class="text-lg">${tu.text.split("___").map(esc).join(`<span class="mx-1 inline-block min-w-16 border-b-4 border-dashed border-coral px-1 text-center font-semibold text-coral">${done ? esc(ex.answer) : "?"}</span>`)}</p></div></div>`).join("")}</div>`
         : `<div data-transform class="mt-5"><p class="rounded-2xl border border-ink/10 bg-cream p-4 font-display text-xl font-bold leading-snug sm:text-2xl">${esc(ex.sentence)}</p><p class="mt-3 font-bold text-coral">→ ${esc(ex.hint)}</p></div>`;

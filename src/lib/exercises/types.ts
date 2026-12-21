@@ -35,11 +35,13 @@ export const isLevel = (t: string): t is Level => (LEVELS as string[]).includes(
  * - sort:   Kategorien sortieren; options = Wörter, right = Kategorien, Antwort = Kategorie-Nummer je Wort mit " / "
  * - dialog: Dialog ergänzen; sentence = Gesprächszeilen (getrennt mit \n), eine Zeile mit "___", 3 Optionen
  * - transform: Satz umformen; sentence = Ausgangssatz, hint = Ziel (z. B. Passiv), 3 Umformungen zur Auswahl
+ * - picture: Bildwortschatz; image = Bild (Hexcode), Antwort = Nomen mit Artikel. Art steht in der ID (p-A1-w/b/t-…):
+ *           w = Wort wählen, b = Bild wählen (sentence = Wort, pictures = Bild je Option), t = Wort tippen
  * - build:  Wortbildung; sentence = Bedeutung, options = Bausteine (mit Ablenkern), Antwort = Bausteine mit " + ", hint = fertiges Wort
  */
-export type ExerciseKind = "choice" | "gap" | "order" | "match" | "reading" | "dictation" | "error" | "article" | "sort" | "dialog" | "transform" | "build";
+export type ExerciseKind = "choice" | "gap" | "order" | "match" | "reading" | "dictation" | "error" | "article" | "sort" | "dialog" | "transform" | "build" | "picture";
 /** Alle Übungsarten in fester Reihenfolge (Statistik, Abzeichen). */
-export const ALL_KINDS: ExerciseKind[] = ["choice", "gap", "order", "match", "reading", "dictation", "error", "article", "sort", "dialog", "transform", "build"];
+export const ALL_KINDS: ExerciseKind[] = ["choice", "gap", "order", "match", "reading", "dictation", "error", "article", "sort", "dialog", "transform", "build", "picture"];
 export const BUILD_SEP = " + ";
 export type ExerciseContent = {
   kind: ExerciseKind;
@@ -53,6 +55,9 @@ export type ExerciseContent = {
   explanation: string;
   translation: string;
   right?: string[];
+  /** picture: Bild (Hexcode) bzw. ein Bild je Option */
+  image?: string;
+  pictures?: string[];
   /** listen: Hörtext, wird vorgelesen und erst nach der Antwort gezeigt */
   passage?: { id: string; title: string; text: string; listen?: boolean };
 };
@@ -96,7 +101,12 @@ function distance(a: string, b: string) {
 }
 
 /** Getippte Übungen (Lücke, Diktat) verzeihen kleine Tippfehler und fehlende Umlaute. */
-export const TYPED_KINDS: ExerciseKind[] = ["gap", "dictation"];
+export const TYPED_KINDS: ExerciseKind[] = ["gap", "dictation", "picture"];
+
+/** Art einer Bildübung aus der ID: w = Wort wählen, b = Bild wählen, t = tippen. */
+export const pictureMode = (id: string) => (/^p-[A-Z0-9]+-([wbt])-/.exec(id)?.[1] ?? "w") as "w" | "b" | "t";
+/** Pfad eines Bildes der Bildübungen. */
+export const pictureSrc = (code: string) => `/bilder/${code}.svg`;
 
 /**
  * Bewertet eine Antwort: "exact" = genau richtig, "close" = fast richtig (zählt als richtig,
@@ -111,6 +121,8 @@ export function grade(ex: Pick<ExerciseContent, "answer" | "alternatives"> & { k
   }
   const all = [ex.answer, ...ex.alternatives];
   if (all.some((a) => norm(a) === g)) return "exact";
+  // Bildwörter: der Artikel muss stimmen, Tippfehler werden nur im Nomen verziehen
+  if (ex.kind === "picture" && norm(ex.answer).split(" ")[0] !== g.split(" ")[0]) return "wrong";
   if (!ex.kind || !TYPED_KINDS.includes(ex.kind) || !g) return "wrong";
   if (all.some((a) => plain(a) === plain(given))) return "close";
   // Tippfehler: 1 Fehler bei Wörtern ab 5 Buchstaben, beim Diktat 1 Fehler je 20 Zeichen
@@ -146,6 +158,8 @@ export function archiveHeadline(ex: Pick<Exercise, "kind" | "sentence" | "answer
       return `${ex.sentence} → ${ex.answer}`;
     case "build":
       return `${ex.answer} = ${ex.hint}`;
+    case "picture":
+      return ex.explanation;
     default:
       return ex.sentence.replace(/\n/g, " · ").replace("___", `[${ex.answer}]`);
   }

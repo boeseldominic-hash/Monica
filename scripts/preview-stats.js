@@ -42,7 +42,7 @@
   const ORDER = ["A1", "A2", "B1", "B2", "C1", "C2", "G-A1", "G-A2", "G-B1", "G-B2", "G-C1", "G-C2", "MED", "TECH", "JUR"];
   const levels = [...group((e) => e.level)].map(([level, g]) => ({ level, answered: g.answered, accuracy: g.right / g.answered })).sort((a, b) => ORDER.indexOf(a.level) - ORDER.indexOf(b.level));
   const byKind = group((e) => e.kind);
-  const kinds = ["choice", "gap", "order", "match", "reading", "listening", "dictation", "error"].filter((k) => byKind.has(k)).map((kind) => ({ kind, answered: byKind.get(kind).answered, accuracy: byKind.get(kind).right / byKind.get(kind).answered }));
+  const kinds = ["choice", "gap", "order", "match", "reading", "listening", "dictation", "error", "article", "sort", "dialog", "transform", "build", "picture"].filter((k) => byKind.has(k)).map((kind) => ({ kind, answered: byKind.get(kind).answered, accuracy: byKind.get(kind).right / byKind.get(kind).answered }));
   const weakest = kinds.filter((k) => k.answered >= 5 && k.accuracy < 0.8).sort((a, b) => a.accuracy - b.accuracy)[0]?.kind ?? null;
 
   const max = Math.max(1, ...days.map((d) => d.count));

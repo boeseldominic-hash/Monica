@@ -261,7 +261,8 @@
     "grammar": "Gramática",
     "rights": "Todos los derechos reservados.",
     "platform": "Plataforma",
-    "admin": "Panel de Monica"
+    "admin": "Panel de Monica",
+    "pictureCredit": "Imágenes de los ejercicios: OpenMoji, licencia CC BY-SA 4.0"
   },
   "dog": {
     "name": "Milly",
@@ -411,7 +412,10 @@
       "sort": "Ordena las palabras en la columna correcta.",
       "dialog": "Elige la respuesta adecuada en la conversación.",
       "transform": "Transforma la frase y elige la versión correcta.",
-      "build": "Forma la palabra con las piezas."
+      "build": "Forma la palabra con las piezas.",
+      "picture": "¿Qué hay en la imagen? Elige la palabra con artículo.",
+      "pictureWord": "Toca la imagen correcta.",
+      "pictureType": "¿Qué hay en la imagen? Escribe la palabra con artículo."
     },
     "check": "Comprobar",
     "next": "Siguiente",
@@ -482,7 +486,8 @@
     "blitzCount": "Palabra {n} de {total}",
     "sortHelp": "Toca una palabra y luego la columna correcta. En la computadora también puedes arrastrarlas.",
     "buildMeaning": "Significado",
-    "buildHelp": "Toca las piezas en el orden correcto. No todas se necesitan."
+    "buildHelp": "Toca las piezas en el orden correcto. No todas se necesitan.",
+    "pictureTypeHere": "p. ej. der Hund"
   },
   "learnNav": {
     "practice": "Ejercicios",
@@ -904,7 +909,8 @@
       "sort": "Clasificar",
       "dialog": "Diálogo",
       "transform": "Transformar",
-      "build": "Formación de palabras"
+      "build": "Formación de palabras",
+      "picture": "Palabras con imágenes"
     },
     "tip": {
       "title": "El consejo de Milly",
@@ -921,7 +927,8 @@
       "sort": "Clasificar todavía cuesta. Revisa en la gramática la regla de cada columna.",
       "dialog": "En las conversaciones la respuesta aún no siempre encaja. Lee bien la línea anterior: ¿qué se pregunta?",
       "transform": "Transformar frases aún es difícil. Comprueba primero que el tiempo verbal y el significado no cambien.",
-      "build": "La formación de palabras aún es complicada. Memoriza piezas típicas: un-, -bar, -keit, -ung, -los."
+      "build": "La formación de palabras aún es complicada. Memoriza piezas típicas: un-, -bar, -keit, -ung, -los.",
+      "picture": "Las palabras con imágenes todavía cuestan. Aprende cada sustantivo con su artículo, mejor con colores: der azul, die rojo, das verde."
     }
   },
   "profile": {
@@ -1188,7 +1195,7 @@
       },
       "allkinds": {
         "name": "Probé de todo",
-        "text": "Prueba los 13 tipos de ejercicio."
+        "text": "Prueba los 14 tipos de ejercicio."
       }
     }
   },

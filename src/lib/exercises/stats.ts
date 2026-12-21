@@ -1,5 +1,5 @@
 /** Lernstatistik für Schüler; läuft im Browser und auf dem Server. */
-export const STAT_KINDS = ["choice", "gap", "order", "match", "reading", "listening", "dictation", "error", "article", "sort", "dialog", "transform", "build"] as const;
+export const STAT_KINDS = ["choice", "gap", "order", "match", "reading", "listening", "dictation", "error", "article", "sort", "dialog", "transform", "build", "picture"] as const;
 export type StatKind = (typeof STAT_KINDS)[number];
 export type StatEntry = { level: string; kind: StatKind; correct: boolean; points: number; at: string };
 

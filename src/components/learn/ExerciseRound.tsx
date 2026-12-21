@@ -9,6 +9,7 @@ import { BUILD_SEP, grade, MATCH_SEP, PERFECT_BONUS, pointsFor, SUMMARY_KINDS, t
 import { forgetSeen, loadProgress, saveRound, type ArchiveEntry } from "@/lib/exercises/local";
 import type { Track } from "@/lib/exercises/types";
 import { ListenPlayer } from "./ListenPlayer";
+import { PictureCard } from "./PictureCard";
 
 type Phase = "loading" | "play" | "done" | "empty" | "error" | "limit";
 type Result = { ex: Exercise; given: string; correct: boolean; close?: boolean };
@@ -289,6 +290,7 @@ function ExerciseCard({ ex, locked, onAnswer }: { ex: Exercise; locked: boolean;
       {ex.kind === "article" && <ArticleBlitz ex={ex} locked={locked} onAnswer={onAnswer} />}
       {ex.kind === "sort" && <SortBoard ex={ex} locked={locked} onAnswer={onAnswer} />}
       {ex.kind === "build" && <BuildBoard ex={ex} locked={locked} onAnswer={onAnswer} />}
+      {ex.kind === "picture" && <PictureCard ex={ex} locked={locked} onAnswer={onAnswer} />}
 
       {ex.kind === "dialog" && (
         <div className="mt-5 grid gap-2 rounded-2xl border border-ink/10 bg-cream p-4" data-dialog>

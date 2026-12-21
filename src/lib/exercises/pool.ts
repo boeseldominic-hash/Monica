@@ -18,7 +18,8 @@ import gc2 from "@/content/pool/g-c2.json";
 import vocab from "@/content/pool/vokabeln.json";
 import texte from "@/content/pool/texte.json";
 import sortSets from "@/content/pool/sortieren.json";
-import { isLevel, MATCH_SEP, ROUND_SIZE, type Exercise, type Track } from "./types";
+import pictures from "@/content/pool/bilder.json";
+import { isLevel, MATCH_SEP, ROUND_SIZE, pictureMode, type Exercise, type Track } from "./types";
 import { fromId, generate, templatesFor } from "@/lib/generator/templates";
 
 /**
@@ -53,7 +54,7 @@ export function poolSize(level: Track) {
 export function poolItem(id: string) {
   return (
     BY_ID.get(id) ??
-    (id.startsWith("g-") ? fromId(id) : id.startsWith("m-") ? matchFromId(id) : id.startsWith("a-") ? articleFromId(id) : id.startsWith("s-") ? sortFromId(id) : null)
+    (id.startsWith("g-") ? fromId(id) : id.startsWith("m-") ? matchFromId(id) : id.startsWith("a-") ? articleFromId(id) : id.startsWith("s-") ? sortFromId(id) : id.startsWith("p-") ? pictureFromId(id) : null)
   );
 }
 
@@ -136,6 +137,67 @@ function randomSort(level: Track, seen: Set<string>): PoolItem | null {
 }
 
 /**
+ * Bildübungen (A1–B1) aus dem Bildwortschatz (src/content/pool/bilder.json, OpenMoji-Bilder in public/bilder):
+ * - w: Bild sehen, eines von 4 Wörtern mit Artikel wählen
+ * - b: Wort lesen, eines von 4 Bildern antippen
+ * - t: Bild sehen, Wort mit Artikel tippen (kleine Tippfehler zählen als fast richtig)
+ * ID = p-<Niveau>-<Art>-<Ziel>[.<Ablenker>…], Zahlen = Positionen in der Liste.
+ */
+const PICTURES = pictures as unknown as Record<string, [string, string, string, string][]>;
+const PICTURE_OPTIONS = 4;
+const plainWord = (s: string) => s.toLowerCase().replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/ß/g, "ss");
+/** Ablenker dürfen dem Ziel nicht zu ähnlich sein (sonst würde die Tippfehler-Toleranz sie als richtig werten). */
+function tooClose(a: string, b: string) {
+  const x = plainWord(a), y = plainWord(b);
+  if (Math.abs(x.length - y.length) > 2) return false;
+  let prev = Array.from({ length: y.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= x.length; i++) {
+    const cur = [i];
+    for (let j = 1; j <= y.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (x[i - 1] === y[j - 1] ? 0 : 1));
+    prev = cur;
+  }
+  return prev[y.length] <= 2;
+}
+function pictureItem(level: Track, mode: string, idx: number[]): PoolItem | null {
+  const list = PICTURES[level] ?? [];
+  const want = mode === "t" ? 1 : PICTURE_OPTIONS;
+  if (!["w", "b", "t"].includes(mode) || idx.length !== want || new Set(idx).size !== idx.length || idx.some((i) => !list[i])) return null;
+  const rows = idx.map((i) => list[i]);
+  const [de, es, en, img] = rows[0];
+  if (rows.slice(1).some((r) => tooClose(r[0], de))) return null;
+  const opts = [...rows].sort((a, b) => a[0].localeCompare(b[0], "de"));
+  return {
+    id: `p-${level}-${mode}-${idx.join(".")}`,
+    level,
+    kind: "picture",
+    topic: "Bildwörter",
+    sentence: mode === "b" ? de : "",
+    options: mode === "t" ? [] : opts.map((r) => r[0]),
+    answer: de,
+    explanation: { es: `${de} = ${es}`, de: `${de} = ${en}`, en: `${de} = ${en}` },
+    translation: { es: "", en: "" },
+    image: mode === "b" ? undefined : img,
+    pictures: mode === "b" ? opts.map((r) => r[3]) : undefined,
+  };
+}
+function pictureFromId(id: string) {
+  const m = /^p-(A1|A2|B1)-([wbt])-([\d.]+)$/.exec(id);
+  return m ? pictureItem(m[1] as Track, m[2], m[3].split(".").map(Number)) : null;
+}
+function randomPicture(level: Track, seen: Set<string>): PoolItem | null {
+  const list = PICTURES[level] ?? [];
+  if (list.length < PICTURE_OPTIONS + 2) return null;
+  for (let tries = 0; tries < 30; tries++) {
+    const mode = ["w", "b", "t"][Math.floor(Math.random() * 3)];
+    const target = Math.floor(Math.random() * list.length);
+    const others = shuffle([...list.keys()].filter((i) => i !== target && !tooClose(list[i][0], list[target][0])));
+    const item = pictureItem(level, mode, mode === "t" ? [target] : [target, ...others.slice(0, PICTURE_OPTIONS - 1)]);
+    if (item && !seen.has(item.id)) return item;
+  }
+  return null;
+}
+
+/**
  * Zuordnen-Übung aus 5 Wörtern der Vokabelliste. Die ID enthält die Positionen in der Liste
  * (Reihenfolge = rechte Spalte); links stehen die deutschen Wörter nach Position sortiert.
  */
@@ -190,14 +252,18 @@ function drawReading(level: Track, seen: Set<string>, count = 2): PoolItem[] {
 
 type Locale = "es" | "de" | "en";
 
-export function localize(p: PoolItem, locale: Locale, instructions: Record<Exercise["kind"] | "listening", string>): Exercise {
+export function localize(p: PoolItem, locale: Locale, instructions: Record<Exercise["kind"] | "listening" | "pictureWord" | "pictureType", string>): Exercise {
   const text = p.passage ? TEXTS[p.passage] : undefined;
   return {
     id: p.id,
     level: p.level,
     kind: p.kind,
     topic: p.topic,
-    instruction: text?.listen ? instructions.listening : instructions[p.kind],
+    instruction: text?.listen
+      ? instructions.listening
+      : p.kind === "picture"
+        ? instructions[({ w: "picture", b: "pictureWord", t: "pictureType" } as const)[pictureMode(p.id)]]
+        : instructions[p.kind],
     sentence: typeof p.sentence === "string" ? p.sentence : p.sentence[locale],
     hint: typeof p.hint === "object" ? p.hint[locale] : (p.hint ?? ""),
     options: p.options ?? [],
@@ -207,6 +273,8 @@ export function localize(p: PoolItem, locale: Locale, instructions: Record<Exerc
     translation: locale === "de" ? "" : p.translation[locale],
     ...(p.pairs ? { right: p.pairs.map((x) => x[locale === "de" ? "en" : locale]) } : {}),
     ...(p.cats ? { right: p.cats.map((c) => c[locale]) } : {}),
+    ...(p.image ? { image: p.image } : {}),
+    ...(p.pictures ? { pictures: p.pictures } : {}),
     ...(text && p.passage ? { passage: { id: p.passage, title: text.title, text: text.text, ...(text.listen ? { listen: true } : {}) } } : {}),
   };
 }
@@ -223,8 +291,10 @@ export function drawRound(level: Track, seen: Set<string>, size = ROUND_SIZE): P
   const reading = drawReading(level, seen);
   // Sonderplatz: Zuordnen, Artikel-Blitz (A1–A2) oder Kategorien sortieren, abwechselnd
   const match = pickSpecial(level, seen);
+  // A1–B1: zusätzlich eine Bildübung pro Runde
+  const pic = randomPicture(level, seen);
   const genWanted = templates.length ? 1 : 0;
-  const fixed = reading.length + (match ? 1 : 0);
+  const fixed = reading.length + (match ? 1 : 0) + (pic ? 1 : 0);
   const gen: PoolItem[] = [];
   const ids = new Set<string>();
   for (let tries = 0; gen.length < Math.min(genWanted, size - fixed) && tries < 40; tries++) {
@@ -234,7 +304,7 @@ export function drawRound(level: Track, seen: Set<string>, size = ROUND_SIZE): P
     gen.push(g);
   }
   const hand = drawHand(level, seen, Math.max(size - fixed - gen.length, 0));
-  const head = shuffle([...hand, ...gen, ...(match ? [match] : [])]);
+  const head = shuffle([...hand, ...gen, ...(match ? [match] : []), ...(pic ? [pic] : [])]);
   // reicht der Vorrat nicht, mit Generator auffüllen
   for (let tries = 0; head.length + reading.length < size && templates.length && tries < size * 20; tries++) {
     const g = generate(templates[tries % templates.length]);

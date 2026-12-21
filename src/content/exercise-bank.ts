@@ -25,6 +25,9 @@ export type PoolItem = {
   pairs?: { de: string; es: string; en: string }[];
   /** sort: Namen der Kategorien */
   cats?: L[];
+  /** picture: OpenMoji-Bild (Hexcode, public/bilder/<code>.svg) bzw. ein Bild je Option */
+  image?: string;
+  pictures?: string[];
   /** reading: ID des Lesetexts (src/content/pool/texte.json) */
   passage?: string;
 };

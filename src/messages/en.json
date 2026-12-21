@@ -261,7 +261,8 @@
     "grammar": "Grammar",
     "rights": "All rights reserved.",
     "platform": "Practice platform",
-    "admin": "Monica's dashboard"
+    "admin": "Monica's dashboard",
+    "pictureCredit": "Exercise pictures: OpenMoji, licence CC BY-SA 4.0"
   },
   "dog": {
     "name": "Milly",
@@ -411,7 +412,10 @@
       "sort": "Sort the words into the right column.",
       "dialog": "Pick the reply that fits the conversation.",
       "transform": "Transform the sentence and pick the right version.",
-      "build": "Build the word from its parts."
+      "build": "Build the word from its parts.",
+      "picture": "What's in the picture? Choose the word with its article.",
+      "pictureWord": "Tap the matching picture.",
+      "pictureType": "What's in the picture? Type the word with its article."
     },
     "check": "Check",
     "next": "Next",
@@ -482,7 +486,8 @@
     "blitzCount": "Word {n} of {total}",
     "sortHelp": "Tap a word, then the right column. On a computer you can also drag the words.",
     "buildMeaning": "Meaning",
-    "buildHelp": "Tap the parts in the right order. Not all of them are needed."
+    "buildHelp": "Tap the parts in the right order. Not all of them are needed.",
+    "pictureTypeHere": "e.g. der Hund"
   },
   "learnNav": {
     "practice": "Practice",
@@ -904,7 +909,8 @@
       "sort": "Sorting",
       "dialog": "Dialogue",
       "transform": "Transforming",
-      "build": "Word building"
+      "build": "Word building",
+      "picture": "Picture words"
     },
     "tip": {
       "title": "Milly's tip",
@@ -921,7 +927,8 @@
       "sort": "Sorting is still tricky. Check the rule behind each column in the grammar section.",
       "dialog": "In conversations the reply doesn't always fit yet. Read the line before carefully: what is being asked?",
       "transform": "Transforming is still hard. First check that tense and meaning stay the same.",
-      "build": "Word building is still tricky. Learn the typical parts: un-, -bar, -keit, -ung, -los."
+      "build": "Word building is still tricky. Learn the typical parts: un-, -bar, -keit, -ung, -los.",
+      "picture": "Picture words are still tricky. Learn every noun together with its article, ideally with colours: der blue, die red, das green."
     }
   },
   "profile": {
@@ -1188,7 +1195,7 @@
       },
       "allkinds": {
         "name": "Tried it all",
-        "text": "Try all 13 exercise types."
+        "text": "Try all 14 exercise types."
       }
     }
   },

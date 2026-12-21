@@ -32,6 +32,8 @@ export async function Footer() {
       </div>
       <p className="border-t border-cream/15 px-5 py-4 text-center text-xs text-cream/50">
         © {new Date().getFullYear()} Deutsch con Monica · {t("rights")}
+        <br />
+        <a href="https://openmoji.org" target="_blank" rel="noopener noreferrer" className="hover:text-sun">{t("pictureCredit")}</a>
       </p>
     </footer>
   );
