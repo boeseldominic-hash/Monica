@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@source "../../public/games.js";
 
 @theme {
   --color-cream: #f7f5f2;

@@ -504,7 +504,8 @@
     "messages": "Messages",
     "groupLearn": "Learn",
     "groupMine": "My area",
-    "logout": "Log out"
+    "logout": "Log out",
+    "games": "Games"
   },
   "learnModules": {
     "title": "Add-on modules",
@@ -1346,5 +1347,37 @@
       "goetheC1": "Goethe C1",
       "goetheC2": "Goethe C2"
     }
+  },
+  "games": {
+    "title": "Games",
+    "text": "Learn vocabulary by playing: three short games for every level, with points and a personal best.",
+    "level": "Level",
+    "play": "Play",
+    "back": "Back",
+    "again": "Play again",
+    "best": "Best: {points} points",
+    "noBest": "No record yet",
+    "localNote": "Your records are saved in this browser.",
+    "points": "points",
+    "pointsN": "{n} points",
+    "lives": "{n} lives",
+    "gameOver": "Game over!",
+    "newBest": "New record!",
+    "memoryName": "Word memory",
+    "memoryDesc": "Find the pairs: German word and its translation.",
+    "memoryHint": "Turn over two cards. If the German word and the translation match, they stay open.",
+    "moves": "{n} moves",
+    "memoryDone": "{n} moves in {s} seconds",
+    "rainName": "Article rain",
+    "rainDesc": "Words fall from the sky. der, die or das? Quick!",
+    "rainHint": "Pick the article before the word hits the ground. Keyboard: 1 = der, 2 = die, 3 = das.",
+    "rainDone": "{n} words played",
+    "guessName": "Guess the word",
+    "guessDesc": "Guess the German word letter by letter. Milly gives you 6 bones.",
+    "guessHint": "You see the translation. Tap letters (or use your keyboard). Every mistake costs a bone.",
+    "meaning": "Meaning",
+    "solution": "The word was: {word}",
+    "guessDone": "{n} words guessed",
+    "wellDone": "Well done!"
   }
 }

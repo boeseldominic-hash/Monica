@@ -11,6 +11,7 @@ import { isSupabaseConfigured } from "@/lib/supabase/config";
 const LEARN_TABS = [
   { key: "practice", href: "/lernen", icon: "M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z", match: (p: string) => p === "/lernen" || p.startsWith("/lernen/ueben") },
   { key: "vocab", href: "/lernen/vokabeln", icon: "M3 7h13v13H3zM8 3h13v13h-5", match: (p: string) => p.startsWith("/lernen/vokabeln") },
+  { key: "games", href: "/lernen/spiele", icon: "M6 11h4M8 9v4M15 12h.01M18 10h.01M17.3 5H6.7a4 4 0 0 0-3.95 3.4L2 14a3 3 0 0 0 5.3 2.3L9 14h6l1.7 2.3A3 3 0 0 0 22 14l-.75-5.6A4 4 0 0 0 17.3 5z", match: (p: string) => p.startsWith("/lernen/spiele") },
   { key: "grammar", href: "/grammatik", icon: "M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5zM4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5", match: (p: string) => p.startsWith("/grammatik") },
   { key: "modules", href: "/lernen/module", icon: "M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z", match: (p: string) => p.startsWith("/lernen/module") },
 ] as const;

@@ -504,7 +504,8 @@
     "messages": "Mensajes",
     "groupLearn": "Aprender",
     "groupMine": "Mi espacio",
-    "logout": "Salir"
+    "logout": "Salir",
+    "games": "Juegos"
   },
   "learnModules": {
     "title": "Módulos adicionales",
@@ -1346,5 +1347,37 @@
       "goetheC1": "Goethe C1",
       "goetheC2": "Goethe C2"
     }
+  },
+  "games": {
+    "title": "Juegos",
+    "text": "Aprende vocabulario jugando: tres juegos cortos para cada nivel, con puntos y récord personal.",
+    "level": "Nivel",
+    "play": "Jugar",
+    "back": "Volver",
+    "again": "Otra vez",
+    "best": "Récord: {points} puntos",
+    "noBest": "Aún sin récord",
+    "localNote": "Tus récords se guardan en este navegador.",
+    "points": "puntos",
+    "pointsN": "{n} puntos",
+    "lives": "{n} vidas",
+    "gameOver": "¡Fin del juego!",
+    "newBest": "¡Nuevo récord!",
+    "memoryName": "Memoria de palabras",
+    "memoryDesc": "Encuentra las parejas: palabra alemana y su traducción.",
+    "memoryHint": "Voltea dos cartas. Si la palabra alemana y la traducción coinciden, se quedan abiertas.",
+    "moves": "{n} jugadas",
+    "memoryDone": "{n} jugadas en {s} segundos",
+    "rainName": "Lluvia de artículos",
+    "rainDesc": "Las palabras caen del cielo. ¿der, die o das? ¡Rápido!",
+    "rainHint": "Elige el artículo antes de que la palabra llegue al suelo. Teclado: 1 = der, 2 = die, 3 = das.",
+    "rainDone": "{n} palabras jugadas",
+    "guessName": "Adivina la palabra",
+    "guessDesc": "Adivina la palabra alemana letra por letra. Milly te da 6 huesos.",
+    "guessHint": "Ves la traducción. Toca letras (o usa tu teclado). Cada error cuesta un hueso.",
+    "meaning": "Significa",
+    "solution": "La palabra era: {word}",
+    "guessDone": "{n} palabras adivinadas",
+    "wellDone": "¡Lo lograste!"
   }
 }

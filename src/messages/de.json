@@ -504,7 +504,8 @@
     "messages": "Nachrichten",
     "groupLearn": "Lernen",
     "groupMine": "Mein Bereich",
-    "logout": "Abmelden"
+    "logout": "Abmelden",
+    "games": "Spiele"
   },
   "learnModules": {
     "title": "Zusatzmodule",
@@ -1346,5 +1347,37 @@
       "goetheC1": "Goethe C1",
       "goetheC2": "Goethe C2"
     }
+  },
+  "games": {
+    "title": "Spiele",
+    "text": "Wortschatz spielerisch lernen: drei kurze Spiele für jedes Niveau, mit Punkten und persönlichem Rekord.",
+    "level": "Niveau",
+    "play": "Spielen",
+    "back": "Zurück",
+    "again": "Nochmal",
+    "best": "Rekord: {points} Punkte",
+    "noBest": "Noch kein Rekord",
+    "localNote": "Deine Rekorde werden in diesem Browser gespeichert.",
+    "points": "Punkte",
+    "pointsN": "{n} Punkte",
+    "lives": "{n} Leben",
+    "gameOver": "Spiel vorbei!",
+    "newBest": "Neuer Rekord!",
+    "memoryName": "Wort-Memory",
+    "memoryDesc": "Finde die Paare: deutsches Wort und seine Übersetzung.",
+    "memoryHint": "Decke zwei Karten auf. Passen deutsches Wort und Übersetzung zusammen, bleiben sie offen.",
+    "moves": "{n} Züge",
+    "memoryDone": "{n} Züge in {s} Sekunden",
+    "rainName": "Artikel-Regen",
+    "rainDesc": "Die Wörter fallen vom Himmel. der, die oder das? Schnell!",
+    "rainHint": "Wähle den Artikel, bevor das Wort unten ankommt. Tastatur: 1 = der, 2 = die, 3 = das.",
+    "rainDone": "{n} Wörter gespielt",
+    "guessName": "Wort-Raten",
+    "guessDesc": "Errate das deutsche Wort Buchstabe für Buchstabe. Milly gibt dir 6 Knochen.",
+    "guessHint": "Du siehst die Übersetzung. Tippe Buchstaben an (oder nutze deine Tastatur). Jeder Fehler kostet einen Knochen.",
+    "meaning": "Bedeutung",
+    "solution": "Das Wort war: {word}",
+    "guessDone": "{n} Wörter erraten",
+    "wellDone": "Geschafft!"
   }
 }
