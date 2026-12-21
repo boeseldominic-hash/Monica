@@ -4,12 +4,13 @@ import { MODULE_PRODUCTS, fmtPrice, priceFor, round2 } from "@/lib/pricing";
 import { loadPricing } from "@/lib/pricing-server";
 import { Discounted, fill } from "./PriceTags";
 import { Link } from "@/i18n/navigation";
+import { MODULES_FOR_SALE } from "@/config/site";
 
 type Item = { title: string; text: string };
 const MODULE_COLORS = ["tile-salmon", "tile-peri", "tile-teal", "tile-sun"];
 
 /** Die vier Zusatzmodule (Medizin, Technik, Recht, Goethe) mit Preis. Startseite und Lernplattform. */
-export async function ModuleCards({ items, note, hrefs, openLabel }: { items: Item[]; note?: string; hrefs?: string[]; openLabel?: string }) {
+export async function ModuleCards({ items, note, hrefs, openLabel, showLinks = false }: { items: Item[]; note?: string; hrefs?: string[]; openLabel?: string; /** Links auch zeigen, solange die Module nicht verkauft werden (Admin) */ showLinks?: boolean }) {
   const t = await getTranslations("modules");
   const tp = await getTranslations("pricing");
   const pr = await loadPricing(null);
@@ -26,7 +27,9 @@ export async function ModuleCards({ items, note, hrefs, openLabel }: { items: It
             </span>
             <h3 className="mt-4 font-display text-xl font-semibold">{m.title}</h3>
             <p className="mt-2 flex-1 opacity-90">{m.text}</p>
-            {(() => {
+            {!MODULES_FOR_SALE ? (
+              <p className="mt-5 inline-block self-start rounded-full bg-white/40 px-3 py-1 text-sm font-bold" data-module-soon>{t("soon")}</p>
+            ) : (() => {
               const prod = MODULE_PRODUCTS[i] ?? "med";
               const x = priceFor(pr, prod);
               return (
@@ -38,7 +41,7 @@ export async function ModuleCards({ items, note, hrefs, openLabel }: { items: It
               );
             })()}
             {note && <p className="mt-4 inline-block self-start rounded-full bg-white/30 px-3 py-1 text-xs font-bold">{note}</p>}
-            {hrefs?.[i] && (
+            {hrefs?.[i] && (MODULES_FOR_SALE || showLinks) && (
               <Link href={hrefs[i]} className="btn btn-primary mt-5 self-start">
                 {openLabel} →
               </Link>

@@ -384,7 +384,8 @@
       }
     ],
     "price": "+{price} USD/mes",
-    "total": "Total con la plataforma: {total} USD/mes"
+    "total": "Total con la plataforma: {total} USD/mes",
+    "soon": "Disponible pronto"
   },
   "learn": {
     "title": "Plataforma de ejercicios",

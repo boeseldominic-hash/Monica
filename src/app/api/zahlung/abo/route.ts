@@ -1,3 +1,4 @@
+import { MODULES_FOR_SALE } from "@/config/site";
 import { NextResponse } from "next/server";
 import { getViewer } from "@/lib/auth";
 import { MODULE_PRODUCTS } from "@/lib/pricing";
@@ -26,7 +27,8 @@ export async function POST(req: Request) {
   if (!viewer) return NextResponse.json({ error: "login_required" }, { status: 401 });
   const b = (await req.json().catch(() => ({}))) as { plan?: string; modules?: string[]; locale?: string };
   const plan = b.plan === "year" ? "year" : "month";
-  const modules = [...new Set(b.modules ?? [])].filter((m): m is ModuleProduct => (MODULE_PRODUCTS as readonly string[]).includes(m));
+  // Module werden erst wieder verkauft, wenn genug Inhalt da ist (MODULES_FOR_SALE)
+  const modules = [...new Set(MODULES_FOR_SALE ? (b.modules ?? []) : [])].filter((m): m is ModuleProduct => (MODULE_PRODUCTS as readonly string[]).includes(m));
   const loc = b.locale === "de" || b.locale === "en" ? b.locale : "es";
 
   const { count } = await db.from("subscriptions").select("id", { count: "exact", head: true }).eq("student_id", viewer.id).in("status", ["active", "trialing", "past_due"]);

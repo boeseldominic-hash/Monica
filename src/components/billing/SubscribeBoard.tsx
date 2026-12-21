@@ -5,6 +5,7 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { MODULE_PRODUCTS, PREVIEW_STUDENT, fmtPrice, loadPreviewPricing, type PricingState } from "@/lib/pricing";
 import { quote, type ModuleProduct, type Plan } from "@/lib/subscription";
+import { MODULES_FOR_SALE } from "@/config/site";
 
 export type ActiveSub = { status: string; products: string[]; periodEnd: string | null; cancelAtPeriodEnd: boolean; interval: string | null; amount: number | null };
 
@@ -89,6 +90,7 @@ export function SubscribeBoard({
           ))}
         </div>
 
+        {MODULES_FOR_SALE && (<>
         <h2 className="mt-6 font-display text-xl font-bold">{t("modules")}</h2>
         <div className="mt-3 grid gap-2 sm:grid-cols-2">
           {MODULE_PRODUCTS.map((m) => {
@@ -108,6 +110,7 @@ export function SubscribeBoard({
           })}
         </div>
         {plan === "year" && <p className="mt-2 text-sm text-ink-soft">{t("moduleYearNote")}</p>}
+        </>)}
 
         <div className="mt-6 flex flex-wrap items-end justify-between gap-4 border-t border-ink/10 pt-5">
           <div>

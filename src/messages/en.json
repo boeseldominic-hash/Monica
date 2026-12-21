@@ -384,7 +384,8 @@
       }
     ],
     "price": "+{price} USD/month",
-    "total": "Total with the platform: {total} USD/month"
+    "total": "Total with the platform: {total} USD/month",
+    "soon": "Coming soon"
   },
   "learn": {
     "title": "Practice platform",

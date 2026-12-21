@@ -384,7 +384,8 @@
       }
     ],
     "price": "+{price} USD/Monat",
-    "total": "Gesamt mit Plattform: {total} USD/Monat"
+    "total": "Gesamt mit Plattform: {total} USD/Monat",
+    "soon": "Bald verfügbar"
   },
   "learn": {
     "title": "Übungsplattform",
