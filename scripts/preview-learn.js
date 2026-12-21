@@ -176,7 +176,7 @@
     } else if (ex.kind === "picture") {
       // wie PictureCard.tsx: w = Wort wählen, b = Bild wählen, t = tippen
       const mode = (/^p-[A-Z0-9]+-([wbt])-/.exec(ex.id) || [])[1] || "w";
-      const img = (c, cls) => `<img src="bilder/${c}.svg" alt="" class="${cls}" draggable="false">`;
+      const img = (c, cls) => `<img src="${(L.img && L.img[c]) || "bilder/" + c + ".svg"}" alt="" class="${cls}" draggable="false">`;
       const st = (o) => (!done ? "" : o === ex.answer ? "bg-mint-soft" : o === r.given ? "bg-coral-soft" : "opacity-60");
       body += `<div class="mt-5" data-picture="${mode}">`;
       if (mode !== "b") body += `<div class="mx-auto flex w-fit justify-center rounded-3xl border border-ink/10 bg-cream p-4">${img(ex.image, "h-36 w-36 sm:h-40 sm:w-40")}</div>`;

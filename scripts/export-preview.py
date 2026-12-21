@@ -3,7 +3,7 @@
 Aufruf: python3 scripts/export-preview.py http://localhost:3123 .preview
 Ergebnis: eine HTML-Datei pro Sprache und Seite mit eingebettetem CSS, Startseite ES = index.html.
 """
-import json, re, sys, urllib.request, pathlib
+import base64, json, re, sys, urllib.request, pathlib
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 base, out = sys.argv[1].rstrip("/"), pathlib.Path(sys.argv[2])
@@ -142,6 +142,11 @@ for loc in LOCALES:
             data = {"t": MESSAGES[loc], "links": {"dash": fname(loc, "lernen"), "archive": fname(loc, "lernen/archiv")}}
             if page.startswith("lernen/ueben/"):
                 data["rounds"] = round_items(page.rsplit("/", 1)[1], loc)
+                # Bildübungen: Bilder direkt einbetten (die Vorschau darf nicht beliebig viele Dateien haben)
+                codes = {c for r in data["rounds"] for e in r for c in [e.get("image"), *(e.get("pictures") or [])] if c}
+                if codes:
+                    bdir = pathlib.Path(__file__).parent.parent / "public/bilder"
+                    data["img"] = {c: "data:image/svg+xml;base64," + base64.b64encode((bdir / f"{c}.svg").read_bytes()).decode() for c in codes}
             elif page in MODULE_PAGES:
                 data["rounds"] = round_items(MODULE_PAGES[page], loc)
             elif page == "lernen/vokabeln":
