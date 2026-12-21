@@ -5,7 +5,8 @@ import type { BookingKind } from "@/lib/booking/slots";
 
 const TZ = "America/Mexico_City";
 /** Monatspreise der Abos (USD), wie auf der Preisseite. */
-const PRICE = { portal: 10, med: 5, tech: 5, jur: 5, goethe: 10 } as const;
+/** goethe: je gebuchte Stufe */
+const PRICE = { portal: 10, med: 5, tech: 5, jur: 5, goethe: 5 } as const;
 type SubKey = keyof typeof PRICE;
 
 export type Insights = {
@@ -69,9 +70,10 @@ export function computeInsights(bookings: BRow[], profiles: PRow[], attempts: AR
   const subs = { portal: 0, med: 0, tech: 0, jur: 0, goethe: 0, mrr: 0 };
   for (const pr of profiles) {
     if (pr.portal_access_until && Date.parse(pr.portal_access_until) > now) subs.portal++;
-    for (const k of ["med", "tech", "jur", "goethe"] as const) {
-      const until = pr.module_access?.[k];
-      if (until && Date.parse(until) > now) subs[k]++;
+    for (const [k, until] of Object.entries(pr.module_access ?? {})) {
+      if (!until || Date.parse(until) <= now) continue;
+      if (k === "med" || k === "tech" || k === "jur") subs[k]++;
+      else if (k.startsWith("goethe")) subs.goethe++; // Goethe: Zahl der gebuchten Stufen
     }
   }
   subs.mrr = (Object.keys(PRICE) as SubKey[]).reduce((s, k) => s + subs[k] * PRICE[k], 0);
@@ -138,7 +140,7 @@ function demoInsights(): Insights {
     email: null,
     created_at: new Date(now - (10 + i * 14) * day).toISOString(),
     portal_access_until: i < 8 ? new Date(now + 20 * day).toISOString() : null,
-    module_access: i === 1 || i === 4 ? { goethe: new Date(now + 20 * day).toISOString() } : i === 2 ? { med: new Date(now + 20 * day).toISOString() } : ({} as Record<string, string>),
+    module_access: i === 1 || i === 4 ? { goetheB1: new Date(now + 20 * day).toISOString() } : i === 2 ? { med: new Date(now + 20 * day).toISOString() } : ({} as Record<string, string>),
   }));
   const bookings: BRow[] = [];
   for (let d = 180; d > -14; d--) {

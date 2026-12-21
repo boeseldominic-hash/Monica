@@ -7,11 +7,16 @@ import { pricing } from "@/config/pricing";
 /** Stunden (einmalig) */
 export const LESSON_PRODUCTS = ["trial", "lesson", "pack5", "pack10", "native"] as const;
 /** Abos pro Monat (portalYear pro Jahr); Module nur zusätzlich zum Plattform-Abo */
-export const PLATFORM_PRODUCTS = ["portal", "portalYear", "med", "tech", "jur", "goethe"] as const;
+/** Goethe-Training: jede Stufe einzeln buchbar (Dominic 2026-12-21) */
+export const GOETHE_PRODUCTS = ["goetheA1", "goetheA2", "goetheB1", "goetheB2", "goetheC1", "goetheC2"] as const;
+export type GoetheProduct = (typeof GOETHE_PRODUCTS)[number];
+/** "B1" → "goetheB1" */
+export const goetheProduct = (level: string) => `goethe${level.toUpperCase()}` as GoetheProduct;
+export const PLATFORM_PRODUCTS = ["portal", "portalYear", "med", "tech", "jur", ...GOETHE_PRODUCTS] as const;
 export const PRODUCTS = [...LESSON_PRODUCTS, ...PLATFORM_PRODUCTS] as const;
 export type Product = (typeof PRODUCTS)[number];
-/** Reihenfolge wie in ModuleCards / modules.items: Medizin, Technik, Recht, Goethe */
-export const MODULE_PRODUCTS = ["med", "tech", "jur", "goethe"] as const;
+/** Buchbare Zusatzmodule: Medizin, Technik, Recht, Goethe A1–C2 */
+export const MODULE_PRODUCTS = ["med", "tech", "jur", ...GOETHE_PRODUCTS] as const;
 
 export const DEFAULT_PRICES: Record<Product, number> = {
   trial: pricing.trial,
@@ -24,7 +29,12 @@ export const DEFAULT_PRICES: Record<Product, number> = {
   med: pricing.moduleMonthly,
   tech: pricing.moduleMonthly,
   jur: pricing.moduleMonthly,
-  goethe: pricing.goetheMonthly,
+  goetheA1: pricing.goetheLevelMonthly,
+  goetheA2: pricing.goetheLevelMonthly,
+  goetheB1: pricing.goetheLevelMonthly,
+  goetheB2: pricing.goetheLevelMonthly,
+  goetheC1: pricing.goetheLevelMonthly,
+  goetheC2: pricing.goetheLevelMonthly,
 };
 
 /** Rabatt in Prozent: für alle (studentId null) oder für einen Schüler, auf ausgewählte Angebote, optional befristet. */

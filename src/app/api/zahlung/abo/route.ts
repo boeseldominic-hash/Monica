@@ -15,7 +15,12 @@ const NAME: Record<string, string> = {
   med: "Modul Medizin / Medicina",
   tech: "Modul Technik / Ingeniería",
   jur: "Modul Recht / Derecho",
-  goethe: "Modul Goethe-Prüfung / Examen Goethe",
+  goetheA1: "Goethe A1",
+  goetheA2: "Goethe A2",
+  goetheB1: "Goethe B1",
+  goetheB2: "Goethe B2",
+  goetheC1: "Goethe C1",
+  goetheC2: "Goethe C2",
 };
 
 /** Plattform-Abo (Monat/Jahr) mit Zusatzmodulen über Stripe Checkout starten. Preise mit Monicas Rabatten. */

@@ -11,11 +11,11 @@ export type GoetheTrack = (typeof GOETHE_TRACKS)[number];
 export type Track = Level | ModuleTrack | GoetheTrack;
 export const TRACKS: Track[] = [...LEVELS, ...MODULE_TRACKS, ...GOETHE_TRACKS];
 /** Welches Abo ein Bereich braucht: Plattform oder ein Zusatzmodul. */
-export function moduleOf(t: Track): "portal" | "med" | "tech" | "jur" | "goethe" {
+export function moduleOf(t: Track): "portal" | "med" | "tech" | "jur" | `goethe${"A1" | "A2" | "B1" | "B2" | "C1" | "C2"}` {
   if (t === "MED") return "med";
   if (t === "TECH") return "tech";
   if (t === "JUR") return "jur";
-  if (t.startsWith("G-")) return "goethe";
+  if (t.startsWith("G-")) return `goethe${t.slice(2) as "A1" | "A2" | "B1" | "B2" | "C1" | "C2"}`;
   return "portal";
 }
 export const isLevel = (t: string): t is Level => (LEVELS as string[]).includes(t);

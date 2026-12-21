@@ -385,7 +385,8 @@
     ],
     "price": "+{price} USD/month",
     "total": "Total with the platform: {total} USD/month",
-    "soon": "Coming soon"
+    "soon": "Coming soon",
+    "priceLevel": "+{price} USD/month per level"
   },
   "learn": {
     "title": "Practice platform",
@@ -541,7 +542,10 @@
     "speakingText": "Practise out loud, ideally with a timer or with Monica in a lesson.",
     "phrases": "Useful phrases",
     "listening": "Listening practice coming soon.",
-    "own": "Our own exam-style tasks, not original Goethe-Institut tasks."
+    "own": "Our own exam-style tasks, not original Goethe-Institut tasks.",
+    "booked": "Booked",
+    "perLevel": "+{price} USD/month",
+    "buyLevels": "Each level is booked separately, on top of the platform."
   },
   "booking": {
     "title": "Book a lesson",
@@ -873,7 +877,7 @@
       "med": "Medicine",
       "tech": "Engineering",
       "jur": "Law",
-      "note": "Estimated with monthly prices (platform 10, Goethe 10, subject modules 5 USD each). Yearly plans count as monthly here."
+      "note": "Estimated with monthly prices (platform 10, Goethe 5 per level, subject modules 5 USD each). Yearly plans count as monthly here."
     }
   },
   "stats": {
@@ -1017,7 +1021,13 @@
       "med": "Medicine module (month)",
       "tech": "Engineering module (month)",
       "jur": "Law module (month)",
-      "goethe": "Goethe exam module (month)"
+      "goethe": "Goethe exam module (month)",
+      "goetheA1": "Goethe A1 module (month)",
+      "goetheA2": "Goethe A2 module (month)",
+      "goetheB1": "Goethe B1 module (month)",
+      "goetheB2": "Goethe B2 module (month)",
+      "goetheC1": "Goethe C1 module (month)",
+      "goetheC2": "Goethe C2 module (month)"
     },
     "discounts": "Discounts",
     "none": "No discounts yet.",
@@ -1081,10 +1091,17 @@
       "med": "Medicine",
       "tech": "Engineering",
       "jur": "Law",
-      "goethe": "Goethe exam"
+      "goethe": "Goethe exam",
+      "goetheA1": "Goethe A1",
+      "goetheA2": "Goethe A2",
+      "goetheB1": "Goethe B1",
+      "goetheB2": "Goethe B2",
+      "goetheC1": "Goethe C1",
+      "goetheC2": "Goethe C2"
     },
     "cta": "Subscribe",
-    "secure": "Secure payment with Stripe. Cancel anytime at the end of the period."
+    "secure": "Secure payment with Stripe. Cancel anytime at the end of the period.",
+    "goetheHint": "Goethe: pick only the level of your exam."
   },
   "trainer": {
     "tabList": "List",
@@ -1321,7 +1338,13 @@
       "med": "Medicine",
       "tech": "Engineering",
       "jur": "Law",
-      "goethe": "Goethe"
+      "goethe": "Goethe",
+      "goetheA1": "Goethe A1",
+      "goetheA2": "Goethe A2",
+      "goetheB1": "Goethe B1",
+      "goetheB2": "Goethe B2",
+      "goetheC1": "Goethe C1",
+      "goetheC2": "Goethe C2"
     }
   }
 }

@@ -1,6 +1,7 @@
 import { NextResponse, after } from "next/server";
 import type Stripe from "stripe";
 import { getStripe } from "@/lib/stripe";
+import { MODULE_PRODUCTS } from "@/lib/pricing";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { notifyPayment, notifyReferralReward } from "@/lib/notify";
 
@@ -96,7 +97,7 @@ async function syncSubscription(db: Db, sub: Stripe.Subscription) {
   });
   if (!periodEnd || !["active", "trialing", "past_due"].includes(sub.status)) return;
   await extendPortal(db, student, periodEnd);
-  const mods = products.filter((p) => ["med", "tech", "jur", "goethe"].includes(p));
+  const mods = products.filter((p) => (MODULE_PRODUCTS as readonly string[]).includes(p));
   if (mods.length) {
     const { data } = await db.from("profiles").select("module_access").eq("id", student).single();
     const access = { ...((data?.module_access as Record<string, string>) ?? {}) };

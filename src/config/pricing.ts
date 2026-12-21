@@ -11,5 +11,6 @@ export const pricing = {
   portalYearly: 90,
   // Zusatzmodule pro Monat, zusätzlich zum Plattform-Abo (von Dominic bestätigt 2026-12-16)
   moduleMonthly: 5, // Medizin, Technik, Recht
-  goetheMonthly: 10, // Goethe-Prüfungsvorbereitung
+  goetheMonthly: 10, // alt: Goethe alle Stufen (wird nicht mehr verkauft)
+  goetheLevelMonthly: 5, // Goethe-Training pro Stufe A1–C2 (Dominic 2026-12-21: pro Stufe buchbar)
 } as const;

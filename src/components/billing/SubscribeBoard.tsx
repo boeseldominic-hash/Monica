@@ -92,6 +92,7 @@ export function SubscribeBoard({
 
         {MODULES_FOR_SALE && (<>
         <h2 className="mt-6 font-display text-xl font-bold">{t("modules")}</h2>
+        <p className="mt-1 text-sm text-ink-soft">{t("goetheHint")}</p>
         <div className="mt-3 grid gap-2 sm:grid-cols-2">
           {MODULE_PRODUCTS.map((m) => {
             const line = quote(pricing, plan, [m], who).lines[1];

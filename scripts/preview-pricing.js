@@ -2,8 +2,8 @@
 // Stellt window.DCMPrice bereit, setzt Preise auf der Startseite und baut Monicas Preis-Seite nach (window.PRICING).
 (() => {
   const KEY = "dcm-pricing-v1", ME = "preview-student";
-  const PRODUCTS = ["trial", "lesson", "pack5", "pack10", "native", "portal", "portalYear", "med", "tech", "jur", "goethe"];
-  const DEF = { trial: 10, lesson: 25, pack5: 110, pack10: 200, native: 35, portal: 10, portalYear: 90, med: 5, tech: 5, jur: 5, goethe: 10 };
+  const PRODUCTS = ["trial", "lesson", "pack5", "pack10", "native", "portal", "portalYear", "med", "tech", "jur", "goetheA1", "goetheA2", "goetheB1", "goetheB2", "goetheC1", "goetheC2"];
+  const DEF = { trial: 10, lesson: 25, pack5: 110, pack10: 200, native: 35, portal: 10, portalYear: 90, med: 5, tech: 5, jur: 5, goetheA1: 5, goetheA2: 5, goetheB1: 5, goetheB2: 5, goetheC1: 5, goetheC2: 5 };
   const load = () => { try { const r = JSON.parse(localStorage.getItem(KEY) || "null"); return { prices: { ...DEF, ...(r?.prices || {}) }, discounts: r?.discounts || [] }; } catch { return { prices: { ...DEF }, discounts: [] }; } };
   const save = (s) => localStorage.setItem(KEY, JSON.stringify(s));
   const today = () => new Date().toISOString().slice(0, 10);

@@ -385,7 +385,8 @@
     ],
     "price": "+{price} USD/mes",
     "total": "Total con la plataforma: {total} USD/mes",
-    "soon": "Disponible pronto"
+    "soon": "Disponible pronto",
+    "priceLevel": "+{price} USD/mes por nivel"
   },
   "learn": {
     "title": "Plataforma de ejercicios",
@@ -541,7 +542,10 @@
     "speakingText": "Practica en voz alta, mejor con un temporizador o con Monica en una clase.",
     "phrases": "Frases útiles",
     "listening": "El entrenamiento auditivo llega pronto.",
-    "own": "Tareas propias al estilo del examen, no son tareas originales del Goethe-Institut."
+    "own": "Tareas propias al estilo del examen, no son tareas originales del Goethe-Institut.",
+    "booked": "Reservado",
+    "perLevel": "+{price} USD/mes",
+    "buyLevels": "Cada nivel se reserva por separado, junto con la plataforma."
   },
   "booking": {
     "title": "Reservar una clase",
@@ -873,7 +877,7 @@
       "med": "Medicina",
       "tech": "Técnica",
       "jur": "Derecho",
-      "note": "Estimado con precios mensuales (plataforma 10, Goethe 10, módulos 5 USD cada uno). Las suscripciones anuales cuentan aquí como mensuales."
+      "note": "Estimado con precios mensuales (plataforma 10, Goethe 5 por nivel, módulos 5 USD cada uno). Las suscripciones anuales cuentan aquí como mensuales."
     }
   },
   "stats": {
@@ -1017,7 +1021,13 @@
       "med": "Módulo Medicina (mes)",
       "tech": "Módulo Técnica/Ingeniería (mes)",
       "jur": "Módulo Derecho (mes)",
-      "goethe": "Módulo examen Goethe (mes)"
+      "goethe": "Módulo examen Goethe (mes)",
+      "goetheA1": "Módulo Goethe A1 (mes)",
+      "goetheA2": "Módulo Goethe A2 (mes)",
+      "goetheB1": "Módulo Goethe B1 (mes)",
+      "goetheB2": "Módulo Goethe B2 (mes)",
+      "goetheC1": "Módulo Goethe C1 (mes)",
+      "goetheC2": "Módulo Goethe C2 (mes)"
     },
     "discounts": "Descuentos",
     "none": "Aún no hay descuentos.",
@@ -1081,10 +1091,17 @@
       "med": "Medicina",
       "tech": "Técnica/Ingeniería",
       "jur": "Derecho",
-      "goethe": "Examen Goethe"
+      "goethe": "Examen Goethe",
+      "goetheA1": "Goethe A1",
+      "goetheA2": "Goethe A2",
+      "goetheB1": "Goethe B1",
+      "goetheB2": "Goethe B2",
+      "goetheC1": "Goethe C1",
+      "goetheC2": "Goethe C2"
     },
     "cta": "Suscribirme",
-    "secure": "Pago seguro con Stripe. Cancela cuando quieras al final del periodo."
+    "secure": "Pago seguro con Stripe. Cancela cuando quieras al final del periodo.",
+    "goetheHint": "Goethe: elige solo el nivel de tu examen."
   },
   "trainer": {
     "tabList": "Lista",
@@ -1321,7 +1338,13 @@
       "med": "Medicina",
       "tech": "Ingeniería",
       "jur": "Derecho",
-      "goethe": "Goethe"
+      "goethe": "Goethe",
+      "goetheA1": "Goethe A1",
+      "goetheA2": "Goethe A2",
+      "goetheB1": "Goethe B1",
+      "goetheB2": "Goethe B2",
+      "goetheC1": "Goethe C1",
+      "goetheC2": "Goethe C2"
     }
   }
 }

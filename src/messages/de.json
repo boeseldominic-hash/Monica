@@ -385,7 +385,8 @@
     ],
     "price": "+{price} USD/Monat",
     "total": "Gesamt mit Plattform: {total} USD/Monat",
-    "soon": "Bald verfügbar"
+    "soon": "Bald verfügbar",
+    "priceLevel": "+{price} USD/Monat pro Stufe"
   },
   "learn": {
     "title": "Übungsplattform",
@@ -541,7 +542,10 @@
     "speakingText": "Übe laut, am besten mit einem Timer oder mit Monica in einer Stunde.",
     "phrases": "Nützliche Redemittel",
     "listening": "Hörtraining kommt bald.",
-    "own": "Eigene Aufgaben im Prüfungsstil, keine Originalaufgaben des Goethe-Instituts."
+    "own": "Eigene Aufgaben im Prüfungsstil, keine Originalaufgaben des Goethe-Instituts.",
+    "booked": "Gebucht",
+    "perLevel": "+{price} USD/Monat",
+    "buyLevels": "Jede Stufe wird einzeln gebucht, zusätzlich zur Plattform."
   },
   "booking": {
     "title": "Termin buchen",
@@ -873,7 +877,7 @@
       "med": "Medizin",
       "tech": "Technik",
       "jur": "Recht",
-      "note": "Geschätzt mit Monatspreisen (Plattform 10, Goethe 10, Fachmodule je 5 USD). Jahresabos zählen hier wie Monatsabos."
+      "note": "Geschätzt mit Monatspreisen (Plattform 10, Goethe 5 je Stufe, Fachmodule je 5 USD). Jahresabos zählen hier wie Monatsabos."
     }
   },
   "stats": {
@@ -1017,7 +1021,13 @@
       "med": "Modul Medizin (Monat)",
       "tech": "Modul Technik/Ingenieure (Monat)",
       "jur": "Modul Recht (Monat)",
-      "goethe": "Modul Goethe-Prüfung (Monat)"
+      "goethe": "Modul Goethe-Prüfung (Monat)",
+      "goetheA1": "Modul Goethe A1 (Monat)",
+      "goetheA2": "Modul Goethe A2 (Monat)",
+      "goetheB1": "Modul Goethe B1 (Monat)",
+      "goetheB2": "Modul Goethe B2 (Monat)",
+      "goetheC1": "Modul Goethe C1 (Monat)",
+      "goetheC2": "Modul Goethe C2 (Monat)"
     },
     "discounts": "Rabatte",
     "none": "Noch keine Rabatte.",
@@ -1081,10 +1091,17 @@
       "med": "Medizin",
       "tech": "Technik/Ingenieure",
       "jur": "Recht",
-      "goethe": "Goethe-Prüfung"
+      "goethe": "Goethe-Prüfung",
+      "goetheA1": "Goethe A1",
+      "goetheA2": "Goethe A2",
+      "goetheB1": "Goethe B1",
+      "goetheB2": "Goethe B2",
+      "goetheC1": "Goethe C1",
+      "goetheC2": "Goethe C2"
     },
     "cta": "Abo abschließen",
-    "secure": "Sichere Zahlung über Stripe. Jederzeit zum Ende des Zeitraums kündbar."
+    "secure": "Sichere Zahlung über Stripe. Jederzeit zum Ende des Zeitraums kündbar.",
+    "goetheHint": "Goethe: Wähle nur die Stufe deiner Prüfung."
   },
   "trainer": {
     "tabList": "Liste",
@@ -1321,7 +1338,13 @@
       "med": "Medizin",
       "tech": "Technik",
       "jur": "Recht",
-      "goethe": "Goethe"
+      "goethe": "Goethe",
+      "goetheA1": "Goethe A1",
+      "goetheA2": "Goethe A2",
+      "goetheB1": "Goethe B1",
+      "goetheB2": "Goethe B2",
+      "goetheC1": "Goethe C1",
+      "goetheC2": "Goethe C2"
     }
   }
 }

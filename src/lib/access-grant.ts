@@ -1,5 +1,7 @@
-/** Freischaltbare Bereiche: Plattform und die vier Zusatzmodule. */
-export const GRANT_ITEMS = ["portal", "med", "tech", "jur", "goethe"] as const;
+import { GOETHE_PRODUCTS } from "./pricing";
+
+/** Freischaltbare Bereiche: Plattform, Fachmodule und Goethe pro Stufe. */
+export const GRANT_ITEMS = ["portal", "med", "tech", "jur", ...GOETHE_PRODUCTS] as const;
 export type GrantItem = (typeof GRANT_ITEMS)[number];
 export const GRANT_MONTHS = [1, 3, 6, 12] as const;
 

@@ -1,4 +1,5 @@
 import { isSupabaseConfigured } from "./supabase/config";
+import { GOETHE_PRODUCTS, type GoetheProduct } from "./pricing";
 import { createClient } from "./supabase/server";
 
 export type Role = "student" | "admin";
@@ -10,11 +11,12 @@ export type Viewer = {
   role: Role;
   /** Aktives Lernportal-Abo (oder laufendes Stundenpaket). */
   hasPortalAccess: boolean;
-  /** Gebuchte Zusatzmodule (med, tech, jur, goethe), jeweils noch gültig. */
+  /** Gebuchte Zusatzmodule (med, tech, jur, goetheA1 … goetheC2), jeweils noch gültig. */
   modules: ModuleKey[];
 };
 
-export type ModuleKey = "med" | "tech" | "jur" | "goethe";
+export type ModuleKey = "med" | "tech" | "jur" | GoetheProduct;
+export const MODULE_KEYS: ModuleKey[] = ["med", "tech", "jur", ...GOETHE_PRODUCTS];
 
 /** Liefert den angemeldeten Nutzer mit Rolle, oder null. */
 export async function getViewer(): Promise<Viewer | null> {
@@ -35,7 +37,9 @@ export async function getViewer(): Promise<Viewer | null> {
   const until = profile?.portal_access_until ? new Date(profile.portal_access_until) : null;
   const now = new Date();
   const booked = (profile?.module_access ?? {}) as Record<string, string>;
-  const modules = (["med", "tech", "jur", "goethe"] as ModuleKey[]).filter((k) => role === "admin" || (booked[k] && new Date(booked[k]) > now));
+  const valid = (k: string) => Boolean(booked[k] && new Date(booked[k]) > now);
+  // Früher gab es "goethe" für alle Stufen: gilt weiter für jede Stufe
+  const modules = MODULE_KEYS.filter((k) => role === "admin" || valid(k) || (k.startsWith("goethe") && valid("goethe")));
   return {
     id: user.id,
     email: user.email ?? null,

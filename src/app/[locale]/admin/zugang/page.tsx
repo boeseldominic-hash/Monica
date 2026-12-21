@@ -41,7 +41,7 @@ export default async function AccessPage({ params }: { params: Promise<{ locale:
       id: c.id,
       name: c.name,
       email: null,
-      until: i === 1 ? { portal: new Date(now + 40 * DAY).toISOString(), goethe: new Date(now + 40 * DAY).toISOString() } : i === 2 ? { portal: new Date(now - 5 * DAY).toISOString() } : {},
+      until: i === 1 ? { portal: new Date(now + 40 * DAY).toISOString(), goetheB1: new Date(now + 40 * DAY).toISOString() } : i === 2 ? { portal: new Date(now - 5 * DAY).toISOString() } : {},
     }));
   }
   return (

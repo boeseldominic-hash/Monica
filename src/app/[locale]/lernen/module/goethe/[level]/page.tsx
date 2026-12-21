@@ -8,6 +8,7 @@ import { checkAccess } from "@/lib/auth";
 import { goetheFor } from "@/content/goethe";
 import type { L } from "@/content/grammar";
 import type { GoetheTrack } from "@/lib/exercises/types";
+import { goetheProduct } from "@/lib/pricing";
 
 export const dynamic = "force-dynamic";
 
@@ -19,7 +20,7 @@ export default async function GoetheLevelPage({ params }: { params: Promise<{ lo
   if (!g) notFound();
   const l = locale as keyof L;
   const t = await getTranslations("goethe");
-  const { access } = await checkAccess("goethe");
+  const { access } = await checkAccess(goetheProduct(g.level));
 
   return (
     <AreaShell title={g.exam} subtitle={t("trainingText")} access={access} allowPreview learnNav>

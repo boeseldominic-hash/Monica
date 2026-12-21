@@ -1,12 +1,14 @@
 import { getTranslations } from "next-intl/server";
 import { Reveal } from "./Reveal";
-import { MODULE_PRODUCTS, fmtPrice, priceFor, round2 } from "@/lib/pricing";
+import { fmtPrice, priceFor, round2 } from "@/lib/pricing";
 import { loadPricing } from "@/lib/pricing-server";
 import { Discounted, fill } from "./PriceTags";
 import { Link } from "@/i18n/navigation";
 import { MODULES_FOR_SALE } from "@/config/site";
 
 type Item = { title: string; text: string };
+/** Preis je Karte; Goethe zeigt den Preis einer Stufe */
+const CARD_PRODUCTS = ["med", "tech", "jur", "goetheA1"] as const;
 const MODULE_COLORS = ["tile-salmon", "tile-peri", "tile-teal", "tile-sun"];
 
 /** Die vier Zusatzmodule (Medizin, Technik, Recht, Goethe) mit Preis. Startseite und Lernplattform. */
@@ -16,7 +18,7 @@ export async function ModuleCards({ items, note, hrefs, openLabel, showLinks = f
   const pr = await loadPricing(null);
   const portal = priceFor(pr, "portal");
   const tags = { was: tp.raw("was") as string, off: tp.raw("off") as string, per: "" };
-  const tplPrice = t.raw("price") as string, tplTotal = t.raw("total") as string;
+  const tplOne = t.raw("price") as string, tplLevel = t.raw("priceLevel") as string, tplTotal = t.raw("total") as string;
   return (
     <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
       {items.map((m, i) => (
@@ -30,8 +32,9 @@ export async function ModuleCards({ items, note, hrefs, openLabel, showLinks = f
             {!MODULES_FOR_SALE ? (
               <p className="mt-5 inline-block self-start rounded-full bg-white/40 px-3 py-1 text-sm font-bold" data-module-soon>{t("soon")}</p>
             ) : (() => {
-              const prod = MODULE_PRODUCTS[i] ?? "med";
+              const prod = CARD_PRODUCTS[i] ?? "med";
               const x = priceFor(pr, prod);
+              const tplPrice = i === 3 ? tplLevel : tplOne;
               return (
                 <div className="mt-5" data-price-card={prod} data-tpl-final={tplPrice} data-tpl-was={tags.was} data-tpl-off={tags.off} data-plus="portal" data-tpl-total={tplTotal}>
                   <p className="font-display text-lg font-bold" data-pc-final>{fill(tplPrice, { price: fmtPrice(x.final) })}</p>
