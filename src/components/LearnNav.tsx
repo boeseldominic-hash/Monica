@@ -1,9 +1,11 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { previewUnread } from "./chat/store";
 import { Link, usePathname } from "@/i18n/navigation";
+import { createClient } from "@/lib/supabase/client";
+import { isSupabaseConfigured } from "@/lib/supabase/config";
 
 // Zwei Gruppen: Lernen (Inhalte) und Mein Bereich (eigene Daten, Kontakt, Termine)
 const LEARN_TABS = [
@@ -30,6 +32,7 @@ function Icon({ d }: { d: string }) {
 /** Unternavigation der Lernplattform: Üben, Grammatik, Module, Archiv und Anmelden. */
 export function LearnNav() {
   const t = useTranslations("learnNav");
+  const locale = useLocale();
   const path = usePathname();
   // Ungelesene Nachrichten von Monica als kleines Abzeichen
   const [unread, setUnread] = useState(0);
@@ -39,6 +42,19 @@ export function LearnNav() {
       .then((d: { count?: number; preview?: boolean }) => setUnread(d.preview ? previewUnread(false) : d.count ?? 0))
       .catch(() => {});
   }, [path]);
+  // Angemeldet? Dann "Abmelden" statt "Anmelden" zeigen (ohne Supabase, z. B. in der Vorschau, bleibt "Anmelden")
+  const [signedIn, setSignedIn] = useState(false);
+  useEffect(() => {
+    if (!isSupabaseConfigured) return;
+    const sb = createClient();
+    sb.auth.getSession().then(({ data }) => setSignedIn(Boolean(data.session)));
+    const { data } = sb.auth.onAuthStateChange((_e, session) => setSignedIn(Boolean(session)));
+    return () => data.subscription.unsubscribe();
+  }, []);
+  async function signOut() {
+    await createClient().auth.signOut();
+    window.location.href = `/${locale}`;
+  }
   // Aktiven Reiter auf dem Handy sichtbar machen (die Reiterleiste scrollt dort seitwärts)
   const rail = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -87,10 +103,17 @@ export function LearnNav() {
                 );
               })}
             </nav>
-            <Link href="/login" className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-ink/10 bg-paper px-3.5 py-2 text-sm font-bold whitespace-nowrap shadow-sm hover:bg-sun">
-              <Icon d="M20 21a8 8 0 0 0-16 0M12 13a4 4 0 1 0 0-8 4 4 0 0 0 0 8z" />
-              {t("login")}
-            </Link>
+            {signedIn ? (
+              <button type="button" onClick={signOut} data-logout className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-ink/10 bg-paper px-3.5 py-2 text-sm font-bold whitespace-nowrap shadow-sm hover:bg-sun">
+                <Icon d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+                {t("logout")}
+              </button>
+            ) : (
+              <Link href="/login" className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-ink/10 bg-paper px-3.5 py-2 text-sm font-bold whitespace-nowrap shadow-sm hover:bg-sun">
+                <Icon d="M20 21a8 8 0 0 0-16 0M12 13a4 4 0 1 0 0-8 4 4 0 0 0 0 8z" />
+                {t("login")}
+              </Link>
+            )}
           </div>
           <span aria-hidden className="pointer-events-none absolute inset-y-0 right-0 w-8 bg-gradient-to-l from-sun-soft xl:hidden" />
         </div>
