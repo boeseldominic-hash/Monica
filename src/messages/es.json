@@ -819,7 +819,8 @@
       "calendar": "Calendario",
       "messages": "Mensajes",
       "prices": "Precios",
-      "referrals": "Recomendaciones"
+      "referrals": "Recomendaciones",
+      "access": "Accesos"
     },
     "demo": "Vista previa: estos son datos de ejemplo. Cuando la base de datos esté conectada, aquí verás los números reales de Monica.",
     "tiles": {
@@ -1285,6 +1286,33 @@
       },
       "void": "Anular",
       "voidReward": "Anular crédito"
+    }
+  },
+  "grant": {
+    "title": "Dar acceso",
+    "intro": "Aquí activas la plataforma o los módulos a mano, por ejemplo si alguien pagó en efectivo o ya había pagado antes. La persona tiene que haberse registrado una vez en la página. Con × quitas un acceso al instante.",
+    "search": "Buscar nombre o correo",
+    "empty": "Todavía no hay estudiantes con cuenta.",
+    "grant": "Dar acceso",
+    "none": "Sin acceso",
+    "until": "hasta {date}",
+    "expired": "venció el {date}",
+    "revoke": "Quitar acceso",
+    "what": "¿Qué quieres activar?",
+    "moduleHint": "Los módulos solo funcionan junto con la plataforma. Marca también la plataforma si todavía no tiene acceso.",
+    "duration": "¿Por cuánto tiempo?",
+    "months": "{n, plural, one {# mes} other {# meses}}",
+    "extendHint": "Si todavía tiene un acceso vigente, se alarga a partir de su fecha final.",
+    "save": "Dar acceso",
+    "cancel": "Cancelar",
+    "saved": "Guardado.",
+    "error": "No funcionó. Inténtalo de nuevo.",
+    "items": {
+      "portal": "Plataforma",
+      "med": "Medicina",
+      "tech": "Ingeniería",
+      "jur": "Derecho",
+      "goethe": "Goethe"
     }
   }
 }

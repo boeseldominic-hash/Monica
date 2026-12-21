@@ -819,7 +819,8 @@
       "calendar": "Kalender",
       "messages": "Nachrichten",
       "prices": "Preise",
-      "referrals": "Empfehlungen"
+      "referrals": "Empfehlungen",
+      "access": "Zugänge"
     },
     "demo": "Vorschau: Das sind Beispieldaten. Sobald die Datenbank verbunden ist, stehen hier Monicas echte Zahlen.",
     "tiles": {
@@ -1285,6 +1286,33 @@
       },
       "void": "Ungültig machen",
       "voidReward": "Guthaben zurücknehmen"
+    }
+  },
+  "grant": {
+    "title": "Zugang freischalten",
+    "intro": "Hier schaltest du Plattform oder Module von Hand frei, zum Beispiel wenn jemand bar oder schon früher bezahlt hat. Die Person muss sich dafür einmal auf der Seite registriert haben. Mit × entziehst du einen Zugang sofort.",
+    "search": "Name oder E-Mail suchen",
+    "empty": "Noch keine Schüler mit Konto.",
+    "grant": "Freischalten",
+    "none": "Kein Zugang",
+    "until": "bis {date}",
+    "expired": "abgelaufen am {date}",
+    "revoke": "Zugang entziehen",
+    "what": "Was freischalten?",
+    "moduleHint": "Module funktionieren nur zusammen mit der Plattform. Kreuze die Plattform also mit an, wenn sie noch keinen Zugang hat.",
+    "duration": "Wie lange?",
+    "months": "{n, plural, one {# Monat} other {# Monate}}",
+    "extendHint": "Läuft noch ein Zugang, wird er ab seinem Ende verlängert.",
+    "save": "Freischalten",
+    "cancel": "Abbrechen",
+    "saved": "Gespeichert.",
+    "error": "Das hat nicht geklappt. Bitte nochmal versuchen.",
+    "items": {
+      "portal": "Plattform",
+      "med": "Medizin",
+      "tech": "Technik",
+      "jur": "Recht",
+      "goethe": "Goethe"
     }
   }
 }

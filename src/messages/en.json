@@ -819,7 +819,8 @@
       "calendar": "Calendar",
       "messages": "Messages",
       "prices": "Prices",
-      "referrals": "Referrals"
+      "referrals": "Referrals",
+      "access": "Access"
     },
     "demo": "Preview: this is sample data. Once the database is connected, Monica's real numbers appear here.",
     "tiles": {
@@ -1285,6 +1286,33 @@
       },
       "void": "Cancel",
       "voidReward": "Cancel credit"
+    }
+  },
+  "grant": {
+    "title": "Grant access",
+    "intro": "Here you unlock the platform or modules by hand, for example when someone paid in cash or had already paid before. The person needs to have registered on the site once. Use × to remove access right away.",
+    "search": "Search name or email",
+    "empty": "No students with an account yet.",
+    "grant": "Grant access",
+    "none": "No access",
+    "until": "until {date}",
+    "expired": "expired on {date}",
+    "revoke": "Remove access",
+    "what": "What to unlock?",
+    "moduleHint": "Modules only work together with the platform. Tick the platform too if they don't have it yet.",
+    "duration": "For how long?",
+    "months": "{n, plural, one {# month} other {# months}}",
+    "extendHint": "If access is still running, it is extended from its end date.",
+    "save": "Grant access",
+    "cancel": "Cancel",
+    "saved": "Saved.",
+    "error": "That didn't work. Please try again.",
+    "items": {
+      "portal": "Platform",
+      "med": "Medicine",
+      "tech": "Engineering",
+      "jur": "Law",
+      "goethe": "Goethe"
     }
   }
 }

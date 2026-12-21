@@ -2,7 +2,7 @@ import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 
 /** Umschalter zwischen Terminen und Insights in Monicas Übersicht. */
-export async function AdminTabs({ active }: { active: "bookings" | "calendar" | "messages" | "prices" | "referrals" | "insights" }) {
+export async function AdminTabs({ active }: { active: "bookings" | "calendar" | "messages" | "prices" | "referrals" | "access" | "insights" }) {
   const t = await getTranslations("insights");
   const tabs = [
     { key: "bookings", href: "/admin", label: t("tabs.bookings") },
@@ -10,6 +10,7 @@ export async function AdminTabs({ active }: { active: "bookings" | "calendar" | 
     { key: "messages", href: "/admin/nachrichten", label: t("tabs.messages") },
     { key: "prices", href: "/admin/preise", label: t("tabs.prices") },
     { key: "referrals", href: "/admin/empfehlungen", label: t("tabs.referrals") },
+    { key: "access", href: "/admin/zugang", label: t("tabs.access") },
     { key: "insights", href: "/admin/insights", label: t("tabs.insights") },
   ] as const;
   return (
