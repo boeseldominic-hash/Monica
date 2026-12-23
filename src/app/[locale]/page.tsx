@@ -97,8 +97,8 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               </ul>
             </Reveal>
             <Reveal delay={0.15} className="relative mx-auto w-full max-w-md">
-              <MonicaPhoto label={t("hero.photo")} src="/monica.webp" />
-              <div className="absolute -bottom-12 -left-10 sm:-left-20">
+              <MonicaPhoto label={t("hero.photo")} src="/monica.webp" tags={[t("hero.photoTag1"), t("hero.photoTag2")]} />
+              <div className="absolute -bottom-14 -left-8 origin-bottom-left scale-75 sm:-bottom-12 sm:-left-20 sm:scale-100">
                 <PixelSchnauzer size={190} label={t("dog.name")} />
               </div>
             </Reveal>
