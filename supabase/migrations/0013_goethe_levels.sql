@@ -13,7 +13,11 @@ alter table public.discounts alter column products set default array[
 create or replace function public.effective_price(p_product text, p_student uuid)
 returns numeric
 language sql stable security definer set search_path = public as $$
-  select round(
+  select case
+    -- gratis Probestunde für Geworbene (aus 0009, bleibt erhalten)
+    when p_product = 'trial' and p_student is not null
+      and exists (select 1 from public.referrals where referred_id = p_student and status <> 'void') then 0
+    else round(
     coalesce(
       (select price_usd from public.prices where product = p_product),
       case p_product when 'trial' then 10 when 'lesson' then 25 when 'pack5' then 110 when 'pack10' then 200 when 'native' then 35
@@ -25,5 +29,6 @@ language sql stable security definer set search_path = public as $$
         and (student_id is null or student_id = p_student)
         and (valid_until is null or valid_until >= (now() at time zone 'America/Mexico_City')::date)
     ), 0) / 100.0),
-  2);
+  2)
+  end;
 $$;
