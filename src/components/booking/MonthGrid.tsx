@@ -60,13 +60,13 @@ export function MonthGrid({
   return (
     <div className="card min-w-0 bg-paper p-4 sm:p-5" data-calendar>
       <div className="flex items-center justify-between gap-2">
-        <button type="button" data-month-prev onClick={() => shift(-1)} disabled={key <= from.slice(0, 7)} aria-label={t("cal.prev")} className="btn btn-light !px-3 !py-1 disabled:opacity-30">
+        <button type="button" data-month-prev onClick={() => shift(-1)} disabled={key <= from.slice(0, 7)} aria-label={t("cal.prev")} className="btn btn-light h-10 w-10 !p-0 text-lg disabled:opacity-30">
           ‹
         </button>
-        <p className="font-display text-xl font-bold capitalize" data-month={key}>
+        <p className="font-display text-xl font-bold first-letter:uppercase" data-month={key}>
           {new Date(Date.UTC(month.y, month.m, 15)).toLocaleDateString(locale, { month: "long", year: "numeric", timeZone: "UTC" })}
         </p>
-        <button type="button" data-month-next onClick={() => shift(1)} disabled={key >= to.slice(0, 7)} aria-label={t("cal.next")} className="btn btn-light !px-3 !py-1 disabled:opacity-30">
+        <button type="button" data-month-next onClick={() => shift(1)} disabled={key >= to.slice(0, 7)} aria-label={t("cal.next")} className="btn btn-light h-10 w-10 !p-0 text-lg disabled:opacity-30">
           ›
         </button>
       </div>

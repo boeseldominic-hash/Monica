@@ -89,8 +89,9 @@ export function LearnNav() {
           {/* weicher Rand rechts: zeigt auf dem Handy, dass es weitergeht */}
           <span aria-hidden className="pointer-events-none absolute inset-y-0 right-0 w-8 bg-gradient-to-l from-sun-soft xl:hidden" />
         </div>
-        <div className="relative min-w-0 xl:shrink-0">
-          <div className="no-scrollbar flex items-center gap-2 overflow-x-auto px-5 xl:overflow-visible xl:p-0">
+        <div className="flex min-w-0 items-center gap-2 px-5 xl:shrink-0 xl:p-0">
+          <div className="relative min-w-0 flex-1">
+          <div className="no-scrollbar flex items-center gap-2 overflow-x-auto xl:overflow-visible">
             <span className={label}>{t("groupMine")}</span>
             <nav aria-label={t("groupMine")} className={group}>
               {MINE_TABS.map((x) => {
@@ -104,16 +105,19 @@ export function LearnNav() {
                 );
               })}
             </nav>
+          </div>
+          <span aria-hidden className="pointer-events-none absolute inset-y-0 right-0 w-6 bg-gradient-to-l from-sun-soft xl:hidden" />
+          </div>
             {signedIn && (
-              <Link href="/passwort" aria-current={path.startsWith("/passwort") ? "page" : undefined} className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-ink/10 bg-paper px-3.5 py-2 text-sm font-bold whitespace-nowrap shadow-sm hover:bg-sun" data-nav-password>
+              <Link href="/passwort" aria-current={path.startsWith("/passwort") ? "page" : undefined} title={t("password")} aria-label={t("password")} className="inline-flex h-10 min-w-10 shrink-0 items-center justify-center gap-1.5 rounded-full border border-ink/10 bg-paper px-2.5 text-sm font-bold whitespace-nowrap shadow-sm hover:bg-sun sm:px-3.5" data-nav-password>
                 <Icon d="M15.5 7.5a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0zM12 11v10M12 17h3M12 20h2" />
-                {t("password")}
+                <span className="hidden sm:inline">{t("password")}</span>
               </Link>
             )}
             {signedIn ? (
-              <button type="button" onClick={signOut} data-logout className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-ink/10 bg-paper px-3.5 py-2 text-sm font-bold whitespace-nowrap shadow-sm hover:bg-sun">
+              <button type="button" onClick={signOut} data-logout title={t("logout")} aria-label={t("logout")} className="inline-flex h-10 min-w-10 shrink-0 items-center justify-center gap-1.5 rounded-full border border-ink/10 bg-paper px-2.5 text-sm font-bold whitespace-nowrap shadow-sm hover:bg-sun sm:px-3.5">
                 <Icon d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
-                {t("logout")}
+                <span className="hidden sm:inline">{t("logout")}</span>
               </button>
             ) : (
               <Link href="/login" className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-ink/10 bg-paper px-3.5 py-2 text-sm font-bold whitespace-nowrap shadow-sm hover:bg-sun">
@@ -121,8 +125,6 @@ export function LearnNav() {
                 {t("login")}
               </Link>
             )}
-          </div>
-          <span aria-hidden className="pointer-events-none absolute inset-y-0 right-0 w-8 bg-gradient-to-l from-sun-soft xl:hidden" />
         </div>
       </div>
     </div>

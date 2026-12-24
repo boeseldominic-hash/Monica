@@ -63,7 +63,7 @@ export function LearnDashboard({ stats, preview, streak }: { stats: Stats | null
             </button>
           </>
         ) : (
-          <button type="button" data-reset-ask onClick={() => setConfirm(true)} className="font-semibold text-ink-soft underline underline-offset-4 hover:text-coral">
+          <button type="button" data-reset-ask onClick={() => setConfirm(true)} className="min-h-10 font-semibold text-ink-soft underline underline-offset-4 hover:text-coral">
             {t("resetScore")}
           </button>
         )}

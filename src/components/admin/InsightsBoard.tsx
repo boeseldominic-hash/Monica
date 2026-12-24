@@ -146,8 +146,10 @@ export async function InsightsBoard({ data, locale }: { data: Insights; locale: 
               {data.top.map((u, i) => (
                 <li key={u.name + i} className="flex items-center gap-3 rounded-2xl bg-cream px-4 py-2">
                   <span className="font-display text-xl font-bold">{i + 1}</span>
-                  <span className="flex-1 truncate">{u.name}</span>
-                  <span className="text-sm tabular-nums text-ink-soft">{t("top.points", { points: u.points, n: u.answered })}</span>
+                  <span className="flex min-w-0 flex-1 flex-col sm:flex-row sm:items-center sm:gap-3">
+                    <span className="truncate font-semibold sm:flex-1">{u.name}</span>
+                    <span className="text-xs tabular-nums text-ink-soft sm:text-sm">{t("top.points", { points: u.points, n: u.answered })}</span>
+                  </span>
                 </li>
               ))}
             </ol>

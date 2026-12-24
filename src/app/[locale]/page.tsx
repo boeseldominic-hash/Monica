@@ -85,7 +85,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                   {t("hero.secondary")}
                 </a>
               </div>
-              <Link href="/einstufung" className="mt-4 inline-block font-semibold text-ink-soft underline decoration-coral decoration-2 underline-offset-4 hover:text-ink" data-placement-link>
+              <Link href="/einstufung" className="mt-2 inline-block py-2 font-semibold text-ink-soft underline decoration-coral decoration-2 underline-offset-4 hover:text-ink" data-placement-link>
                 {t("placement.teaserTitle")} {t("placement.teaserCta")} →
               </Link>
               <ul className="mt-9 flex flex-wrap gap-2">
@@ -357,7 +357,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             <div className="tile tile-salmon mx-auto grid max-w-6xl items-center gap-6 p-8 sm:p-12 md:grid-cols-[1.1fr_1fr]">
               <div>
                 <span className="pill-glass">¡Vamos! · Los geht&apos;s!</span>
-                <h2 className="mt-4 font-display text-5xl font-semibold sm:text-6xl">{t("cta.title")}</h2>
+                <h2 className="mt-4 font-display text-4xl font-semibold sm:text-6xl">{t("cta.title")}</h2>
                 <p className="mt-4 max-w-xl text-lg text-white/90">{t("cta.text")}</p>
                 <a href={bookHref(locale)} className="btn btn-primary mt-8 text-lg">
                   {t("cta.button")} →
@@ -445,7 +445,7 @@ const CHIPS = [
 
 function FloatingChips() {
   return (
-    <div className="pointer-events-none absolute inset-0 hidden min-[1360px]:block" aria-hidden>
+    <div className="pointer-events-none absolute inset-0 hidden min-[1500px]:block" aria-hidden>
       {CHIPS.map((c) => (
         <span
           key={c.w}

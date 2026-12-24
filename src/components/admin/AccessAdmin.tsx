@@ -89,7 +89,7 @@ export function AccessAdmin({ initial, preview, locale }: { initial: AccessRow[]
                     <span key={it} data-grant-chip={it} className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-bold ${active ? "bg-mint-soft" : "bg-ink/5 text-ink-soft"}`}>
                       {t(`items.${it}`)} · {active ? t("until", { date: fmt(r.until[it]!) }) : t("expired", { date: fmt(r.until[it]!) })}
                       {active && (
-                        <button type="button" data-grant-revoke={it} onClick={() => revoke(r.id, it)} disabled={busy} title={t("revoke")} aria-label={`${t("revoke")}: ${t(`items.${it}`)}`} className="-mr-1 rounded-full px-1 leading-none hover:bg-ink/10">
+                        <button type="button" data-grant-revoke={it} onClick={() => revoke(r.id, it)} disabled={busy} title={t("revoke")} aria-label={`${t("revoke")}: ${t(`items.${it}`)}`} className="-my-1 -mr-2 inline-flex h-8 w-8 items-center justify-center rounded-full text-base leading-none hover:bg-ink/10">
                           ×
                         </button>
                       )}

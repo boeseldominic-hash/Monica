@@ -110,7 +110,7 @@ export function SubscribeBoard({
                   <input type="checkbox" data-sub-module={m} checked={mods.includes(m)} onChange={() => setMods(mods.includes(m) ? mods.filter((x) => x !== m) : [...mods, m])} className="h-5 w-5 accent-coral" />
                   {t(`products.${m}`)}
                 </span>
-                <span className="text-sm font-bold">
+                <span className="shrink-0 whitespace-nowrap text-sm font-bold">
                   +{fmtPrice(line.final)} USD{per}
                   {line.percent > 0 && <s className="ml-1 text-ink-soft">{fmtPrice(line.base)}</s>}
                 </span>

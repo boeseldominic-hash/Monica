@@ -39,7 +39,7 @@ export async function ModuleCards({ items, note, hrefs, openLabel, showLinks = f
                 <div className="mt-5" data-price-card={prod} data-tpl-final={tplPrice} data-tpl-was={tags.was} data-tpl-off={tags.off} data-plus="portal" data-tpl-total={tplTotal}>
                   <p className="font-display text-lg font-bold" data-pc-final>{fill(tplPrice, { price: fmtPrice(x.final) })}</p>
                   <Discounted p={x} tags={tags} light />
-                  <p className="text-sm opacity-80" data-pc-total>{fill(tplTotal, { total: fmtPrice(round2(portal.final + x.final)) })}</p>
+                  <p className="text-sm opacity-95" data-pc-total>{fill(tplTotal, { total: fmtPrice(round2(portal.final + x.final)) })}</p>
                 </div>
               );
             })()}

@@ -68,7 +68,7 @@ export function ListenPlayer({ title, text, reveal }: { title: string; text: str
       )}
       {reveal && (
         <details className="mt-4 rounded-xl border-2 border-ink/30 bg-paper p-4" open>
-          <summary className="cursor-pointer font-semibold">{t("transcript")}</summary>
+          <summary className="cursor-pointer py-2 font-semibold">{t("transcript")}</summary>
           {text.split(/\n\s*\n/).map((p, i) => (
             <p key={i} className="mt-2 whitespace-pre-line leading-relaxed" lang="de">{p}</p>
           ))}

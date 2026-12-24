@@ -94,7 +94,7 @@ export function ExerciseDemo({ demos, tryLabel }: { demos: Demo[]; tryLabel: str
           )}
         </AnimatePresence>
       </div>
-      <div className="absolute bottom-5 right-6 flex gap-1.5">
+      <div className="absolute bottom-2 right-3 flex">
         {demos.map((x, i) => (
           <button
             key={x.level}
@@ -102,8 +102,10 @@ export function ExerciseDemo({ demos, tryLabel }: { demos: Demo[]; tryLabel: str
             data-dot={i}
             aria-label={x.level}
             onClick={() => go(i)}
-            className={`h-2.5 rounded-full transition-all ${i === idx ? "w-6 bg-ink" : "w-2.5 bg-ink/20"}`}
-          />
+            className="group flex h-10 min-w-8 items-center justify-center px-1"
+          >
+            <span className={`block h-2.5 rounded-full transition-all ${i === idx ? "w-6 bg-ink" : "w-2.5 bg-ink/20 group-hover:bg-ink/40"}`} />
+          </button>
         ))}
       </div>
     </div>

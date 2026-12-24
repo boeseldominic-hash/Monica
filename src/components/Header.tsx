@@ -51,16 +51,16 @@ export function Header() {
       {/* Immer im HTML (auch für die statische Vorschau), nur ein- und ausgeblendet */}
       <nav data-mobile-menu data-open={open} className="menu-panel lg:hidden" aria-hidden={!open}>
         <div className="menu-inner">
-          <ul className="grid gap-3 border-t border-ink/10 bg-paper px-5 py-4 font-semibold">
+          <ul className="grid gap-1 border-t border-ink/10 bg-paper px-5 py-4 font-semibold">
             {SECTIONS.map((s) => (
               <li key={s}>
-                <Link href={{ pathname: "/", hash: s }} onClick={() => setOpen(false)}>
+                <Link href={{ pathname: "/", hash: s }} onClick={() => setOpen(false)} className="block py-2">
                   {t(s)}
                 </Link>
               </li>
             ))}
             <li>
-              <Link href="/lernen" onClick={() => setOpen(false)} className="inline-block rounded-full border border-ink/10 bg-sun px-3.5 py-1">
+              <Link href="/lernen" onClick={() => setOpen(false)} className="mt-1 inline-block rounded-full border border-ink/10 bg-sun px-4 py-2">
                 {t("platform")}
               </Link>
             </li>

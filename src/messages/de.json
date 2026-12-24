@@ -1424,5 +1424,11 @@
     "error": "Das hat nicht geklappt. Fordere mit „Passwort vergessen?“ einen neuen Link an.",
     "go": "Zu meinem Konto",
     "profileLink": "Passwort festlegen oder ändern"
+  },
+  "notFound": {
+    "title": "Diese Seite gibt es nicht",
+    "text": "Milly hat überall geschnüffelt, aber hier ist nichts. Vielleicht ist der Link falsch geschrieben oder die Seite ist umgezogen.",
+    "home": "Zur Startseite",
+    "platform": "Zur Lernplattform"
   }
 }

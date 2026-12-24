@@ -281,13 +281,13 @@ function HoursEditor({ teacher, locale, preview, initial, meet }: { teacher: Tea
             {rules.map((r, i) =>
               r.weekday !== d ? null : (
                 <span key={i} className="flex items-center gap-1 rounded-xl border border-ink/10 bg-cream px-2 py-1 text-sm">
-                  <input type="time" step={1800} value={r.start} onChange={(e) => setRule(i, { start: e.target.value })} className="bg-transparent" aria-label="start" />–
-                  <input type="time" step={1800} value={r.end} onChange={(e) => setRule(i, { end: e.target.value })} className="bg-transparent" aria-label="end" />
-                  <button type="button" onClick={() => setRules((x) => x.filter((_, k) => k !== i))} aria-label={t("admin.remove")} className="px-1 font-bold text-coral">×</button>
+                  <input type="time" step={1800} value={r.start} onChange={(e) => setRule(i, { start: e.target.value })} className="min-h-9 bg-transparent" aria-label="start" />–
+                  <input type="time" step={1800} value={r.end} onChange={(e) => setRule(i, { end: e.target.value })} className="min-h-9 bg-transparent" aria-label="end" />
+                  <button type="button" onClick={() => setRules((x) => x.filter((_, k) => k !== i))} aria-label={t("admin.remove")} className="inline-flex h-9 w-9 items-center justify-center rounded-full text-lg font-bold text-coral hover:bg-coral-soft">×</button>
                 </span>
               ),
             )}
-            <button type="button" onClick={() => setRules((x) => [...x, { weekday: d, start: "09:00", end: "12:00" }])} className="text-sm font-semibold underline">
+            <button type="button" onClick={() => setRules((x) => [...x, { weekday: d, start: "09:00", end: "12:00" }])} className="min-h-9 text-sm font-semibold underline">
               {t("admin.addTime")}
             </button>
           </li>
@@ -296,8 +296,8 @@ function HoursEditor({ teacher, locale, preview, initial, meet }: { teacher: Tea
       <h3 className="mt-5 font-display text-lg font-bold">{t("admin.blocked")}</h3>
       <div className="mt-2 flex flex-wrap gap-2">
         {blocked.map((d) => (
-          <span key={d} className="rounded-full border border-ink/10 bg-coral-soft px-3 py-0.5 text-sm">
-            {d} <button type="button" onClick={() => setBlocked((b) => b.filter((x) => x !== d))} className="font-bold" aria-label={t("admin.remove")}>×</button>
+          <span key={d} className="inline-flex items-center rounded-full border border-ink/10 bg-coral-soft pl-3 text-sm">
+            {d} <button type="button" onClick={() => setBlocked((b) => b.filter((x) => x !== d))} className="-mr-1 inline-flex h-8 w-8 items-center justify-center rounded-full font-bold hover:bg-ink/10" aria-label={t("admin.remove")}>×</button>
           </span>
         ))}
       </div>

@@ -73,7 +73,7 @@ dots=[...d.querySelectorAll('[data-dot]')],dog=d.querySelector('svg');let idx=0,
 const reset=()=>{blank.textContent=' ';blank.className=blank.className.replace(/border-(mint|coral) bg-(mint|coral)-soft/,'border-ink/30');
 bs.forEach(x=>{x.classList.remove('bg-mint','bg-coral','text-white','text-ink');x.classList.add('btn-light')});fb.hidden=true};
 const show=i=>{idx=i;picked=null;if(dog)dog.classList.remove('dog-happy','dog-sad');const x=demos[i],[b,a]=x.question.split('___');reset();lv.textContent=x.level;bf.textContent=b;af.textContent=a;
-bs.forEach((btn,k)=>btn.textContent=x.options[k]);dots.forEach((dt,k)=>{dt.classList.toggle('w-6',k===i);dt.classList.toggle('bg-ink',k===i);dt.classList.toggle('w-2.5',k!==i);dt.classList.toggle('bg-ink/20',k!==i)});
+bs.forEach((btn,k)=>btn.textContent=x.options[k]);dots.forEach((dt0,k)=>{const dt=dt0.firstElementChild||dt0;dt.classList.toggle('w-6',k===i);dt.classList.toggle('bg-ink',k===i);dt.classList.toggle('w-2.5',k!==i);dt.classList.toggle('bg-ink/20',k!==i)});
 body.animate([{opacity:0,transform:'translateY(8px)'},{opacity:1,transform:'none'}],{duration:250});schedule()};
 const schedule=()=>{clearTimeout(timer);if(hover&&picked===null)return;timer=setTimeout(()=>show((idx+1)%demos.length),picked===null?6000:4500)};
 d.addEventListener('mouseenter',()=>{hover=true;schedule()});d.addEventListener('mouseleave',()=>{hover=false;schedule()});

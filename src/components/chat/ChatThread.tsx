@@ -102,7 +102,7 @@ export function ChatThread({
         )}
         <div className="min-w-0">
           <p className="truncate font-display text-lg font-bold">{title}</p>
-          {subtitle && <p className="truncate text-xs text-ink-soft">{subtitle}</p>}
+          {subtitle && <p className="text-xs text-ink-soft">{subtitle}</p>}
         </div>
       </header>
 

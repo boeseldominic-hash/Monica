@@ -1424,5 +1424,11 @@
     "error": "No se pudo guardar. Pide un enlace nuevo con «¿Olvidaste tu contraseña?».",
     "go": "Ir a mi cuenta",
     "profileLink": "Poner o cambiar contraseña"
+  },
+  "notFound": {
+    "title": "Esta página no existe",
+    "text": "Milly buscó por todas partes, pero aquí no hay nada. Quizá el enlace está mal escrito o la página se movió.",
+    "home": "Ir al inicio",
+    "platform": "Ir a la plataforma"
   }
 }

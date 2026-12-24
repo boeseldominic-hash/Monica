@@ -39,9 +39,9 @@ export function ReferralCard({
 
   return (
     <section className="card relative overflow-hidden bg-sun-soft p-6 sm:p-8" data-referral-card id="empfehlen">
-      <span aria-hidden className="absolute -right-4 -top-6 text-8xl opacity-20">🎁</span>
-      <p className="font-display text-sm font-bold uppercase tracking-wider text-ink-soft">{t("kicker")}</p>
-      <h2 className="mt-1 font-display text-2xl font-bold sm:text-3xl">{t("title")}</h2>
+      <span aria-hidden className="pointer-events-none absolute -right-6 -top-8 -z-0 text-7xl opacity-15 sm:text-8xl">🎁</span>
+      <p className="relative pr-10 font-display text-sm font-bold uppercase tracking-wider text-ink-soft">{t("kicker")}</p>
+      <h2 className="relative mt-1 pr-10 font-display text-2xl font-bold sm:pr-16 sm:text-3xl">{t("title")}</h2>
       <p className="mt-2 max-w-2xl text-ink-soft">{t("text")}</p>
 
       {code ? (
@@ -81,7 +81,7 @@ export function ReferralCard({
         </p>
       )}
       <details className="mt-5 text-sm text-ink-soft">
-        <summary className="cursor-pointer font-bold text-ink">{t("rulesTitle")}</summary>
+        <summary className="cursor-pointer py-2 font-bold text-ink">{t("rulesTitle")}</summary>
         <ul className="mt-2 grid list-disc gap-1 pl-5">
           {(t.raw("rules") as string[]).map((r) => <li key={r}>{r}</li>)}
         </ul>

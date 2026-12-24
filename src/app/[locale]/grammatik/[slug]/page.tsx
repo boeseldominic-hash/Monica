@@ -44,7 +44,7 @@ export default async function GrammarTopicPage({ params }: { params: Promise<{ l
       <LearnNav />
       <main className="dotted-bg">
         <article className="mx-auto max-w-4xl px-5 py-14">
-          <Link href="/grammatik" className="font-semibold text-ink-soft hover:text-coral">← {t("back")}</Link>
+          <Link href="/grammatik" className="inline-flex min-h-10 items-center font-semibold text-ink-soft hover:text-coral">← {t("back")}</Link>
           <div className="mt-6 flex items-center gap-3">
             <span className="rounded-full border border-ink/10 bg-sun px-3 py-0.5 font-display text-sm font-bold">{topic.level}</span>
             <span className="text-sm text-ink-soft">{t("draft")}</span>

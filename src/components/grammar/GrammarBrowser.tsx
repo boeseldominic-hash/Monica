@@ -25,7 +25,7 @@ export function GrammarBrowser({
   const [cat, setCat] = useState("all");
   const shown = topics.filter((g) => (level === "all" || g.level === level) && (cat === "all" || g.cat === cat));
   const chip = (active: boolean) =>
-    `rounded-full border border-ink/10 px-3.5 py-1 text-sm font-semibold transition-colors ${active ? "bg-ink text-cream" : "bg-paper hover:bg-sun-soft"}`;
+    `rounded-full border border-ink/10 min-h-9 px-3.5 py-1.5 text-sm font-semibold transition-colors ${active ? "bg-ink text-cream" : "bg-paper hover:bg-sun-soft"}`;
 
   return (
     <div data-grammar-browser>

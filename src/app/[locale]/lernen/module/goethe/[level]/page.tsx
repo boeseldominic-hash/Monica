@@ -25,7 +25,7 @@ export default async function GoetheLevelPage({ params }: { params: Promise<{ lo
   return (
     <AreaShell title={g.exam} subtitle={t("trainingText")} access={access} allowPreview learnNav>
       <div className="-mt-4 flex flex-wrap items-center gap-3">
-        <Link href="/lernen/module/goethe" className="font-semibold text-ink-soft hover:text-coral">← {t("choose")}</Link>
+        <Link href="/lernen/module/goethe" className="inline-flex min-h-10 items-center font-semibold text-ink-soft hover:text-coral">← {t("choose")}</Link>
         <span className="text-sm text-ink-soft">{t("own")}</span>
       </div>
 
@@ -66,7 +66,7 @@ export default async function GoetheLevelPage({ params }: { params: Promise<{ lo
                 {w.points.map((p) => <li key={p}>{p}</li>)}
               </ul>
               <details className="mt-4 rounded-2xl border border-ink/10 bg-mint-soft p-4">
-                <summary className="cursor-pointer font-display font-bold">{t("model")}</summary>
+                <summary className="cursor-pointer py-2 font-display font-bold">{t("model")}</summary>
                 <p className="mt-3 whitespace-pre-line leading-relaxed" lang="de">{w.model}</p>
               </details>
             </article>

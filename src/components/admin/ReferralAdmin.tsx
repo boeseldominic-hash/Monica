@@ -69,7 +69,7 @@ export function ReferralAdmin({ initial, preview, locale }: { initial: ReferralR
                   </td>
                   <td className="p-3 text-right">
                     {r.status !== "void" && (
-                      <button type="button" data-ref-void onClick={() => voidIt(r.referredId)} disabled={busy === r.referredId} className="btn btn-light !px-3 !py-1 text-xs">
+                      <button type="button" data-ref-void onClick={() => voidIt(r.referredId)} disabled={busy === r.referredId} className="btn btn-light min-h-9 !px-3 !py-1 text-xs">
                         {r.status === "rewarded" ? t("voidReward") : t("void")}
                       </button>
                     )}

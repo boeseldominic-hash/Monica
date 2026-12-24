@@ -179,9 +179,9 @@ body {
   border-radius: 999px; padding: .3rem .85rem; font-weight: 700; font-size: .85rem;
   animation: float 6s ease-in-out infinite;
 }
-.tile-salmon { background: var(--color-coral); }
-.tile-teal { background: var(--color-mint); }
-.tile-peri { background: var(--color-sky); }
+.tile-salmon { background: #e5765c; }
+.tile-teal { background: #17a596; }
+.tile-peri { background: #7482ec; }
 .tile-sun { background: var(--color-sun); color: var(--color-ink); }
 .tile-ink { background: var(--color-ink); }
 .pill-glass { display: inline-flex; align-items: center; gap: .4rem; border-radius: 999px; background: rgb(255 255 255 / 0.25); padding: .35rem .9rem; font-weight: 600; font-size: .85rem; }

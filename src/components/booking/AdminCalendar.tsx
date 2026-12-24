@@ -262,7 +262,7 @@ export function AdminCalendar({ locale, preview, initial, timeOff: initialOff }:
                     {taken ? (
                       <span className="text-xs font-bold text-mint">✓ {t("cal.taken")}</span>
                     ) : (
-                      <button type="button" data-holiday={h.day} onClick={() => takeHolidays([h])} className="text-xs font-bold underline">
+                      <button type="button" data-holiday={h.day} onClick={() => takeHolidays([h])} className="min-h-8 shrink-0 whitespace-nowrap px-1 text-xs font-bold underline">
                         {t("cal.takeOff")}
                       </button>
                     )}

@@ -25,7 +25,7 @@ export default async function GoethePage({ params }: { params: Promise<{ locale:
   return (
     <AreaShell title={item.title} subtitle={item.text} access={access} allowPreview learnNav>
       <div className="-mt-4 flex flex-wrap items-center gap-3">
-        <Link href="/lernen/module" className="font-semibold text-ink-soft hover:text-coral">← {tl("back")}</Link>
+        <Link href="/lernen/module" className="inline-flex min-h-10 items-center font-semibold text-ink-soft hover:text-coral">← {tl("back")}</Link>
         <span className="text-sm text-ink-soft">{t("own")}</span>
       </div>
       <h2 className="mt-8 font-display text-2xl font-bold">{t("choose")}</h2>

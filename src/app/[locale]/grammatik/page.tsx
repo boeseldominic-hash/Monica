@@ -29,7 +29,7 @@ export default async function GrammarIndex({ params }: { params: Promise<{ local
               <h1 className="font-display text-4xl font-semibold break-words sm:text-6xl">{t("title")}</h1>
               <p className="mt-4 text-lg text-ink-soft">{t("subtitle")}</p>
             </div>
-            <PixelSchnauzer size={150} pose="sit" prop="glasses" bubbles={["der · die · das", "Dativ?", "Partizip!"]} />
+            <PixelSchnauzer size={150} pose="sit" prop="glasses" bubbles={["der · die · das", "Dativ?", "Partizip!"]} className="mt-8 md:mt-0" />
           </div>
           {access !== "ok" && access !== "preview" && <GrammarLock access={access} />}
           <GrammarBrowser

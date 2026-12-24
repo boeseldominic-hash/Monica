@@ -1424,5 +1424,11 @@
     "error": "That didn't work. Request a new link with “Forgot your password?”.",
     "go": "Go to my account",
     "profileLink": "Set or change password"
+  },
+  "notFound": {
+    "title": "This page doesn't exist",
+    "text": "Milly sniffed everywhere, but there's nothing here. Maybe the link is mistyped or the page has moved.",
+    "home": "Go to homepage",
+    "platform": "Go to the platform"
   }
 }
