@@ -612,7 +612,7 @@
     "pay": "El pago se hace en la página. Mientras el pago en línea no esté activo, Monica confirma tu cita y te envía los datos de pago por correo.",
     "credit": "Tienes {n} horas de saldo. Esta clase se descuenta de ahí.",
     "doneTitle": "¡Solicitud enviada!",
-    "doneText": "Ya puedes ver la cita en tu área. Cuando Monica la confirme, también verás allí el enlace de Google Meet.",
+    "doneText": "Ya puedes ver la cita en tu área. Cuando Monica la confirme, también verás allí el enlace de Google Meet. Entonces también podrás pagar la clase (te avisamos por correo).",
     "toMine": "Ir a mis citas",
     "another": "Reservar otra clase",
     "previewNote": "Vista previa: sin base de datos, tu solicitud solo se guarda en este navegador.",
@@ -843,7 +843,7 @@
     "noteDominic": "Mensaje para Dominic (opcional)",
     "notePlaceholderDominic": "Por ejemplo: Quiero hablar sobre mi trabajo o practicar para una entrevista.",
     "payDominic": "El pago se hace en la página. Mientras el pago en línea no esté activo, Dominic confirma tu cita y te envía los datos de pago por correo.",
-    "doneTextDominic": "Ya puedes ver la cita en tu área. Cuando Dominic la confirme, también verás allí el enlace de Google Meet."
+    "doneTextDominic": "Ya puedes ver la cita en tu área. Cuando Dominic la confirme, también verás allí el enlace de Google Meet. Entonces también podrás pagar la cita (te avisamos por correo)."
   },
   "insights": {
     "tabs": {

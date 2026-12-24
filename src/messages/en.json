@@ -612,7 +612,7 @@
     "pay": "Payment happens on the site. Until online payment is active, Monica confirms your booking and emails you the payment details.",
     "credit": "You have {n} hours of credit. This lesson will be deducted from it.",
     "doneTitle": "Request sent!",
-    "doneText": "You'll find the booking in your area now. Once Monica confirms it, the Google Meet link appears there too.",
+    "doneText": "You'll find the booking in your area now. Once Monica confirms it, the Google Meet link appears there too. You can then pay for the lesson too (we'll email you).",
     "toMine": "Go to my bookings",
     "another": "Book another lesson",
     "previewNote": "Preview: without a database your request is only saved in this browser.",
@@ -843,7 +843,7 @@
     "noteDominic": "Message for Dominic (optional)",
     "notePlaceholderDominic": "For example: I want to talk about my job or practise for an interview.",
     "payDominic": "Payment happens on the site. Until online payment is active, Dominic confirms your booking and emails you the payment details.",
-    "doneTextDominic": "You can now see the booking in your area. Once Dominic confirms it, you will also find the Google Meet link there."
+    "doneTextDominic": "You can now see the booking in your area. Once Dominic confirms it, you will also find the Google Meet link there. You can then pay for the session too (we'll email you)."
   },
   "insights": {
     "tabs": {

@@ -612,7 +612,7 @@
     "pay": "Bezahlt wird über die Seite. Bis die Online-Zahlung aktiv ist, bestätigt Monica deinen Termin und schickt dir die Zahlungsdetails per E-Mail.",
     "credit": "Du hast {n} Stunden Guthaben. Diese Stunde wird davon abgezogen.",
     "doneTitle": "Anfrage gesendet!",
-    "doneText": "Du findest den Termin jetzt in deinem Bereich. Sobald Monica ihn bestätigt, siehst du dort auch den Google-Meet-Link.",
+    "doneText": "Du findest den Termin jetzt in deinem Bereich. Sobald Monica ihn bestätigt, siehst du dort auch den Google-Meet-Link. Dann kannst du die Stunde auch bezahlen (wir schicken dir eine Mail).",
     "toMine": "Zu meinen Terminen",
     "another": "Noch einen Termin buchen",
     "previewNote": "Vorschau: Ohne Datenbank wird deine Anfrage nur in diesem Browser gespeichert.",
@@ -843,7 +843,7 @@
     "noteDominic": "Nachricht an Dominic (optional)",
     "notePlaceholderDominic": "Zum Beispiel: Ich möchte über meinen Beruf sprechen oder ein Vorstellungsgespräch üben.",
     "payDominic": "Bezahlt wird auf der Seite. Solange die Online-Zahlung noch nicht aktiv ist, bestätigt Dominic deinen Termin und schickt dir die Zahlungsdaten per E-Mail.",
-    "doneTextDominic": "Du siehst den Termin jetzt in deinem Bereich. Sobald Dominic ihn bestätigt, findest du dort auch den Google-Meet-Link."
+    "doneTextDominic": "Du siehst den Termin jetzt in deinem Bereich. Sobald Dominic ihn bestätigt, findest du dort auch den Google-Meet-Link. Dann kannst du den Termin auch bezahlen (wir schicken dir eine Mail)."
   },
   "insights": {
     "tabs": {
