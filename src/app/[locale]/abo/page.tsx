@@ -4,6 +4,8 @@ import { SubscribeBoard, type ActiveSub } from "@/components/billing/SubscribeBo
 import { checkAccess } from "@/lib/auth";
 import { loadPricing } from "@/lib/pricing-server";
 import { createAdminClient } from "@/lib/supabase/admin";
+import { isStripeConfigured } from "@/lib/stripe";
+import { paypalMeName } from "@/lib/paypal";
 
 export const dynamic = "force-dynamic";
 
@@ -38,6 +40,8 @@ export default async function SubscriptionPage({ params, searchParams }: { param
         active={active}
         packUntil={packUntil}
         paid={bezahlt === "1"}
+        canStripe={isStripeConfigured}
+        paypalMe={paypalMeName()}
       />
     </AreaShell>
   );

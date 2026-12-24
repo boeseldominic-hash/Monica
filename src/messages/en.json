@@ -1384,5 +1384,16 @@
     "solution": "The word was: {word}",
     "guessDone": "{n} words guessed",
     "wellDone": "Well done!"
+  },
+  "paypal": {
+    "pay": "Pay {price} USD with PayPal",
+    "done": "I've paid",
+    "hint": "PayPal opens in a new tab.",
+    "sent": "Thanks! We've been notified and will confirm as soon as the payment arrives (usually the same day).",
+    "error": "Couldn't send the notice. Please write to us under Messages.",
+    "noteBooking": "I paid {price} USD via PayPal for the session on {date} at {time}.",
+    "notePack": "I paid {price} USD via PayPal for the {n}-lesson package.",
+    "noteSub": "I paid {price} USD via PayPal for: {items}.",
+    "subHint": "With PayPal you pay each period separately (no automatic renewal). Monica unlocks your access as soon as the payment arrives."
   }
 }

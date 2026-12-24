@@ -1384,5 +1384,16 @@
     "solution": "La palabra era: {word}",
     "guessDone": "{n} palabras adivinadas",
     "wellDone": "¡Lo lograste!"
+  },
+  "paypal": {
+    "pay": "Pagar {price} USD con PayPal",
+    "done": "Ya pagué",
+    "hint": "Se abre PayPal en una pestaña nueva.",
+    "sent": "¡Gracias! Avisamos del pago. Lo confirmamos en cuanto llegue (normalmente el mismo día).",
+    "error": "No se pudo enviar el aviso. Escríbenos en Mensajes, por favor.",
+    "noteBooking": "Pagué {price} USD por PayPal por la cita del {date} a las {time}.",
+    "notePack": "Pagué {price} USD por PayPal por el paquete de {n} clases.",
+    "noteSub": "Pagué {price} USD por PayPal por: {items}.",
+    "subHint": "Con PayPal pagas cada periodo por separado (no se renueva solo). Monica activa tu acceso a mano en cuanto llega el pago."
   }
 }

@@ -5,6 +5,7 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { canCancel } from "@/lib/booking/slots";
 import { PREVIEW_ME, previewSend } from "@/components/chat/store";
+import { PayPalPay } from "@/components/billing/PayPalPay";
 import { fmtDay, fmtTime, loadPreview, loadPreviewCredits, savePreview, savePreviewCredits, updatePreview, type UiBooking } from "./store";
 
 const STATUS_COLOR: Record<string, string> = {
@@ -17,6 +18,7 @@ export function MyBookings({
   initial,
   credits: serverCredits,
   canPay = false,
+  paypalMe = null,
   paid = false,
 }: {
   locale: string;
@@ -25,11 +27,14 @@ export function MyBookings({
   credits: number;
   /** Stripe eingerichtet (oder Vorschau): Knopf "Jetzt bezahlen" */
   canPay?: boolean;
+  /** PayPal.me-Name: Knopf "Mit PayPal zahlen" (von Hand bestätigt) */
+  paypalMe?: string | null;
   /** Rückkehr von Stripe nach erfolgreicher Zahlung */
   paid?: boolean;
 }) {
   const t = useTranslations("booking");
   const tc = useTranslations("chat");
+  const tp = useTranslations("paypal");
   const [list, setList] = useState<UiBooking[]>(initial);
   const [ask, setAsk] = useState<string | null>(null);
   const [msg, setMsg] = useState<string | null>(paid ? t("mine.paidThanks") : null);
@@ -135,11 +140,21 @@ export function MyBookings({
         )}
       </div>
       {showActions && (
-        <div className="flex flex-wrap gap-2">
+        <div className="flex flex-wrap gap-2 sm:max-w-[55%] sm:justify-end">
           {canPay && payable(b) && (
             <button type="button" data-pay={b.id} disabled={paying === b.id} onClick={() => pay({ bookingId: b.id })} className="btn btn-primary !py-2 text-sm">
               {t("mine.pay")}
             </button>
+          )}
+          {paypalMe && payable(b) && (
+            <PayPalPay
+              name={paypalMe}
+              amount={b.price}
+              teacher={b.teacher}
+              preview={preview}
+              compact
+              note={tp("noteBooking", { price: String(b.price), date: fmtDay(b.startsAt, locale), time: fmtTime(b.startsAt, locale) })}
+            />
           )}
           {b.status === "confirmed" && b.meetLink && (
             <a href={b.meetLink} target="_blank" rel="noopener noreferrer" className="btn btn-primary !py-2 text-sm">{t("mine.meet")}</a>
@@ -177,16 +192,27 @@ export function MyBookings({
           <Link href="/buchen?art=lesson" className="btn btn-primary">{t("mine.book")}</Link>
         </div>
       </div>
-      {canPay && openPacks.length > 0 && (
+      {(canPay || paypalMe) && openPacks.length > 0 && (
         <div className="grid gap-3" data-open-packs>
           {openPacks.map((b) => (
             <div key={b.packageId} className="card flex flex-wrap items-center justify-between gap-3 bg-coral-soft p-5">
               <p className="font-display text-lg font-bold">
                 {t("mine.packOpen")} · {t("admin.pack", { n: b.packSize ?? 5 })}
               </p>
-              <button type="button" data-pay-pack={b.packageId} disabled={paying === b.packageId} onClick={() => pay({ packageId: b.packageId! })} className="btn btn-primary !py-2 text-sm">
-                {t("mine.payPack", { price: Math.round(b.price * (b.packSize ?? 5) * 100) / 100 })}
-              </button>
+              {canPay && (
+                <button type="button" data-pay-pack={b.packageId} disabled={paying === b.packageId} onClick={() => pay({ packageId: b.packageId! })} className="btn btn-primary !py-2 text-sm">
+                  {t("mine.payPack", { price: Math.round(b.price * (b.packSize ?? 5) * 100) / 100 })}
+                </button>
+              )}
+              {paypalMe && (
+                <PayPalPay
+                  name={paypalMe}
+                  amount={Math.round(b.price * (b.packSize ?? 5) * 100) / 100}
+                  preview={preview}
+                  compact
+                  note={tp("notePack", { price: String(Math.round(b.price * (b.packSize ?? 5) * 100) / 100), n: b.packSize ?? 5 })}
+                />
+              )}
             </div>
           ))}
         </div>

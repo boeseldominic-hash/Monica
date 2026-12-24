@@ -1384,5 +1384,16 @@
     "solution": "Das Wort war: {word}",
     "guessDone": "{n} Wörter erraten",
     "wellDone": "Geschafft!"
+  },
+  "paypal": {
+    "pay": "{price} USD mit PayPal zahlen",
+    "done": "Ich habe bezahlt",
+    "hint": "PayPal öffnet sich in einem neuen Tab.",
+    "sent": "Danke! Wir haben die Zahlung gemeldet und bestätigen sie, sobald sie da ist (meist am selben Tag).",
+    "error": "Die Meldung konnte nicht gesendet werden. Schreib uns bitte unter Nachrichten.",
+    "noteBooking": "Ich habe {price} USD per PayPal für den Termin am {date} um {time} bezahlt.",
+    "notePack": "Ich habe {price} USD per PayPal für das {n}er-Paket bezahlt.",
+    "noteSub": "Ich habe {price} USD per PayPal bezahlt für: {items}.",
+    "subHint": "Mit PayPal zahlst du jeden Zeitraum einzeln (keine automatische Verlängerung). Monica schaltet dich frei, sobald die Zahlung da ist."
   }
 }

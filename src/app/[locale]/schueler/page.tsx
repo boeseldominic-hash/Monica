@@ -7,6 +7,7 @@ import { createClient } from "@/lib/supabase/server";
 import { checkAccess } from "@/lib/auth";
 import { loadStudentData } from "@/lib/booking/server";
 import { isStripeConfigured } from "@/lib/stripe";
+import { paypalMeName } from "@/lib/paypal";
 
 export const dynamic = "force-dynamic";
 
@@ -44,7 +45,7 @@ export default async function StudentPage({ params, searchParams }: { params: Pr
   return (
     <AreaShell title={tb("mine.title")} subtitle={viewer ? t("hello", { name: viewer.fullName ?? viewer.email ?? "" }) : undefined} access={access} allowPreview learnNav>
       <div className="grid gap-10">
-        <MyBookings locale={locale} preview={access === "preview"} initial={data.bookings} credits={data.credits} canPay={isStripeConfigured || access === "preview"} paid={bezahlt === "1"} />
+        <MyBookings locale={locale} preview={access === "preview"} initial={data.bookings} credits={data.credits} canPay={isStripeConfigured || access === "preview"} paypalMe={paypalMeName()} paid={bezahlt === "1"} />
         {(viewer || access === "preview") && <ReferralCard locale={locale} preview={access === "preview"} code={refCode} stats={refStats} />}
         <ProfileForm preview={access === "preview"} initial={profile} />
       </div>

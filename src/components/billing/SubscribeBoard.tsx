@@ -6,6 +6,7 @@ import { Link } from "@/i18n/navigation";
 import { MODULE_PRODUCTS, PREVIEW_STUDENT, fmtPrice, loadPreviewPricing, type PricingState } from "@/lib/pricing";
 import { quote, type ModuleProduct, type Plan } from "@/lib/subscription";
 import { MODULES_FOR_SALE } from "@/config/site";
+import { PayPalPay } from "./PayPalPay";
 
 export type ActiveSub = { status: string; products: string[]; periodEnd: string | null; cancelAtPeriodEnd: boolean; interval: string | null; amount: number | null };
 
@@ -19,6 +20,8 @@ export function SubscribeBoard({
   active,
   packUntil,
   paid,
+  canStripe = true,
+  paypalMe = null,
 }: {
   locale: string;
   preview: boolean;
@@ -28,8 +31,13 @@ export function SubscribeBoard({
   active: ActiveSub | null;
   packUntil: string | null;
   paid: boolean;
+  /** Stripe eingerichtet: Knopf "Abo starten" */
+  canStripe?: boolean;
+  /** PayPal.me-Name: Bezahlen per PayPal, Freischaltung von Hand */
+  paypalMe?: string | null;
 }) {
   const t = useTranslations("subscription");
+  const tp = useTranslations("paypal");
   const [pricing, setPricing] = useState(serverPricing);
   const [plan, setPlan] = useState<Plan>("month");
   const [mods, setMods] = useState<ModuleProduct[]>([]);
@@ -122,9 +130,21 @@ export function SubscribeBoard({
             {q.totalBase > q.total && <p className="text-sm font-bold text-coral"><s className="text-ink-soft">{fmtPrice(q.totalBase)} USD</s></p>}
           </div>
           {loggedIn || preview ? (
-            <button type="button" disabled={busy} onClick={() => go("/api/zahlung/abo", { plan, modules: mods })} className="btn btn-primary" data-sub-start>
-              {t("start")}
-            </button>
+            <div className="flex flex-col items-end gap-2">
+              {(canStripe || preview) && (
+                <button type="button" disabled={busy} onClick={() => go("/api/zahlung/abo", { plan, modules: mods })} className="btn btn-primary" data-sub-start>
+                  {t("start")}
+                </button>
+              )}
+              {paypalMe && (
+                <PayPalPay
+                  name={paypalMe}
+                  amount={q.total}
+                  preview={preview}
+                  note={tp("noteSub", { price: String(q.total), items: [t(`products.${plan === "year" ? "portalYear" : "portal"}`), ...mods.map((m) => t(`products.${m}`))].join(", ") })}
+                />
+              )}
+            </div>
           ) : (
             <div className="text-right">
               <p className="text-sm text-ink-soft">{t("login")}</p>
@@ -133,6 +153,7 @@ export function SubscribeBoard({
           )}
         </div>
         <p className="mt-3 text-xs text-ink-soft">{t("secure")}</p>
+        {paypalMe && <p className="mt-1 text-xs text-ink-soft" data-paypal-subhint>{tp("subHint")}</p>}
       </section>
     </div>
   );

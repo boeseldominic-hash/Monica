@@ -47,3 +47,9 @@ Wie bezahlt wird:
 - **Abo:** Seite `/abo` – Plattform monatlich oder jährlich, Module dazu. Beim Jahresabo kosten Module 12 Monatspreise.
 - Monicas Preise und Rabatte (`/admin/preise`) gelten automatisch, auch persönliche Rabatte.
 - Ohne Stripe kann Monica Zahlungen wie bisher von Hand als bezahlt markieren.
+
+## PayPal (einfach, ohne API)
+- In Railway `PAYPAL_ME` = PayPal.me-Name (z. B. `dominicb`, ohne https://paypal.me/).
+- Dann erscheint bei bestätigten, unbezahlten Terminen, offenen Paketen und auf /abo der Knopf „Mit PayPal zahlen“ (öffnet paypal.me/NAME/BETRAGUSD).
+- Nach der Zahlung tippt der Schüler „Ich habe bezahlt“: Monica bzw. Dominic bekommt eine Chat-Nachricht (und E-Mail).
+- Freischalten von Hand: Termin im Panel „Als bezahlt markieren“, Abo/Module unter „Zugänge“.
