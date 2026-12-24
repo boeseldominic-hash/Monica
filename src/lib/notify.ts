@@ -85,7 +85,7 @@ export const notifyStatus = (bookingId: string, status: "confirmed" | "declined"
     if (!b) return;
     const { data: set } = await d.from("teacher_settings").select("meet_link").eq("teacher", b.teacher).maybeSingle();
     const st = await student(b.student_id as string);
-    const payNow = Boolean(process.env.STRIPE_SECRET_KEY) && !b.paid && !b.paid_with_credit;
+    const payNow = Boolean(process.env.STRIPE_SECRET_KEY || process.env.PAYPAL_ME) && !b.paid && !b.paid_with_credit;
     await deliver(st, T.bookingStatus(st.locale, { status, kind: b.kind as string, startsAt: b.starts_at as string, tz: st.tz, meetLink: (set?.meet_link as string | null) ?? null, teacher: TEACHER_NAME[b.teacher as Teacher], payNow }));
   });
 
