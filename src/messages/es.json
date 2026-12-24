@@ -1006,7 +1006,9 @@
     "dominicTag": "Dominic",
     "titleAsDominic": "{name} → Dominic",
     "asDominic": "Respondes como Dominic",
-    "writeDominic": "Escribir a Dominic"
+    "writeDominic": "Escribir a Dominic",
+    "adminHint": "Estás conectado como administrador. Aquí escriben los alumnos; tú respondes sus mensajes en el panel. Para probar el chat como alumno, entra con otro correo en una ventana privada.",
+    "adminCta": "Ir a los mensajes del panel"
   },
   "pricingAdmin": {
     "title": "Precios y descuentos",

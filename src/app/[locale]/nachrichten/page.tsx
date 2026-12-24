@@ -3,6 +3,7 @@ import { AreaShell } from "@/components/AreaShell";
 import { StudentChat } from "@/components/chat/StudentChat";
 import { checkAccess } from "@/lib/auth";
 import { canWriteDominic, loadThread } from "@/lib/chat-server";
+import { Link } from "@/i18n/navigation";
 
 export const dynamic = "force-dynamic";
 
@@ -14,6 +15,17 @@ export default async function MessagesPage({ params, searchParams }: { params: P
   const t = await getTranslations("chat");
   const { access, viewer } = await checkAccess("account");
   const ok = access === "ok" && viewer;
+  // Admins (Monica/Dominic) haben hier kein eigenes Gespräch: sie antworten im Panel
+  if (ok && viewer.role === "admin") {
+    return (
+      <AreaShell title={t("title")} access={access} learnNav>
+        <div className="card p-8" data-admin-hint>
+          <p className="text-lg font-semibold">{t("adminHint")}</p>
+          <Link href="/admin/nachrichten" className="btn btn-primary mt-5">{t("adminCta")}</Link>
+        </div>
+      </AreaShell>
+    );
+  }
   // ?mit=dominic (z. B. von der Buchungsseite) öffnet das Gespräch mit Dominic auch vor der ersten Buchung
   const canDominic = ok ? mit === "dominic" || (await canWriteDominic(viewer.id)) : false;
   const teacher = canDominic && mit === "dominic" ? "dominic" : "monica";
