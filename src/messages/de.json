@@ -284,7 +284,8 @@
     "sent": "Fertig! Schau in dein Postfach und öffne den Link.",
     "error": "Etwas ist schiefgelaufen. Bitte versuch es noch einmal.",
     "notConfigured": "Die Anmeldung ist noch nicht aktiv. Bald kannst du hier dein Konto anlegen.",
-    "logout": "Abmelden"
+    "logout": "Abmelden",
+    "linkFailed": "Dieser Link hat nicht funktioniert (abgelaufen, schon benutzt oder in einem anderen Browser geöffnet). Fordere unten einfach einen neuen an."
   },
   "area": {
     "studentTitle": "Dein Bereich",

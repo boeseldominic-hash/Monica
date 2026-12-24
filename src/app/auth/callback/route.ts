@@ -1,4 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server";
+import type { EmailOtpType } from "@supabase/supabase-js";
 import { createClient } from "@/lib/supabase/server";
 
 /** Ziel des Magic Links aus der Login-E-Mail. */
@@ -13,9 +14,15 @@ export async function GET(request: NextRequest) {
   const next = searchParams.get("next") ?? "/";
   const safeNext = next.startsWith("/") && !next.startsWith("//") ? next : "/";
 
-  if (code) {
+  // Zwei Wege: token_hash (Link funktioniert in jedem Browser, z. B. wenn die Mail-App einen anderen Browser öffnet)
+  // oder code (PKCE, klappt nur im Browser, in dem der Link angefordert wurde).
+  const tokenHash = searchParams.get("token_hash");
+  const type = (searchParams.get("type") ?? "email") as EmailOtpType;
+  if (tokenHash || code) {
     const supabase = await createClient();
-    const { error } = await supabase.auth.exchangeCodeForSession(code);
+    const { error } = tokenHash
+      ? await supabase.auth.verifyOtp({ token_hash: tokenHash, type })
+      : await supabase.auth.exchangeCodeForSession(code!);
     if (!error) {
       // Gemerkten Empfehlungscode einlösen (die Datenbank prüft, ob das Konto neu ist).
       const ref = request.cookies.get("dcm_ref")?.value;

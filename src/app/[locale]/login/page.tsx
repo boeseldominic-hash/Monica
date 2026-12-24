@@ -5,8 +5,9 @@ import { PixelSchnauzer } from "@/components/PixelSchnauzer";
 import { LoginForm } from "@/components/LoginForm";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
 
-export default async function LoginPage({ params }: { params: Promise<{ locale: string }> }) {
+export default async function LoginPage({ params, searchParams }: { params: Promise<{ locale: string }>; searchParams: Promise<{ error?: string }> }) {
   const { locale } = await params;
+  const { error } = await searchParams;
   setRequestLocale(locale);
   const t = await getTranslations("auth");
   return (
@@ -20,6 +21,11 @@ export default async function LoginPage({ params }: { params: Promise<{ locale: 
           <div className="card mt-4 p-8">
             <h1 className="font-display text-4xl font-bold">{t("title")}</h1>
             <p className="mt-2 text-ink-soft">{t("subtitle")}</p>
+            {error && (
+              <p className="mt-4 rounded-2xl bg-coral-soft p-4 text-sm font-semibold" data-login-error>
+                {t("linkFailed")}
+              </p>
+            )}
             {isSupabaseConfigured ? (
               <LoginForm locale={locale} />
             ) : (

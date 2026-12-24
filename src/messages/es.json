@@ -284,7 +284,8 @@
     "sent": "¡Listo! Revisa tu correo y abre el enlace.",
     "error": "Algo salió mal. Intenta de nuevo.",
     "notConfigured": "El inicio de sesión todavía no está activo. Muy pronto podrás crear tu cuenta aquí.",
-    "logout": "Salir"
+    "logout": "Salir",
+    "linkFailed": "Ese enlace ya no funcionó (caducó, ya se usó o se abrió en otro navegador). Pide uno nuevo aquí abajo."
   },
   "area": {
     "studentTitle": "Tu espacio",
