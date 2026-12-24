@@ -1,6 +1,7 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { AreaShell } from "@/components/AreaShell";
 import { MyBookings } from "@/components/booking/MyBookings";
+import { Link } from "@/i18n/navigation";
 import { ProfileForm } from "@/components/booking/ProfileForm";
 import { ReferralCard } from "@/components/booking/ReferralCard";
 import { createClient } from "@/lib/supabase/server";
@@ -17,6 +18,7 @@ export default async function StudentPage({ params, searchParams }: { params: Pr
   setRequestLocale(locale);
   const t = await getTranslations("area");
   const tb = await getTranslations("booking");
+  const tp = await getTranslations("newPassword");
   const { access, viewer } = await checkAccess("account");
   const data = viewer ? await loadStudentData(viewer.id) : { bookings: [], credits: 0 };
   let profile = { name: viewer?.fullName ?? "", level: null as string | null, locale };
@@ -48,6 +50,11 @@ export default async function StudentPage({ params, searchParams }: { params: Pr
         <MyBookings locale={locale} preview={access === "preview"} initial={data.bookings} credits={data.credits} canPay={isStripeConfigured || access === "preview"} paypalMe={paypalMeName()} paid={bezahlt === "1"} />
         {(viewer || access === "preview") && <ReferralCard locale={locale} preview={access === "preview"} code={refCode} stats={refStats} />}
         <ProfileForm preview={access === "preview"} initial={profile} />
+        {viewer && (
+          <Link href="/passwort" className="justify-self-start text-sm font-semibold underline decoration-coral underline-offset-4" data-password-link>
+            {tp("profileLink")}
+          </Link>
+        )}
       </div>
     </AreaShell>
   );

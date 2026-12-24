@@ -277,7 +277,7 @@
   },
   "auth": {
     "title": "Entrar",
-    "subtitle": "Te enviamos un enlace mágico a tu correo. Sin contraseña.",
+    "subtitle": "Entra con tu correo y contraseña. ¿Primera vez? Crea tu cuenta gratis.",
     "email": "Tu correo",
     "send": "Enviar enlace",
     "sending": "Enviando…",
@@ -285,7 +285,23 @@
     "error": "Algo salió mal. Intenta de nuevo.",
     "notConfigured": "El inicio de sesión todavía no está activo. Muy pronto podrás crear tu cuenta aquí.",
     "logout": "Salir",
-    "linkFailed": "Ese enlace ya no funcionó (caducó, ya se usó o se abrió en otro navegador). Pide uno nuevo aquí abajo."
+    "linkFailed": "Ese enlace ya no funcionó (caducó, ya se usó o se abrió en otro navegador). Pide uno nuevo aquí abajo.",
+    "tabLogin": "Entrar",
+    "tabSignup": "Crear cuenta",
+    "password": "Contraseña",
+    "passwordHint": "Mínimo 8 caracteres.",
+    "login": "Entrar",
+    "signup": "Crear cuenta",
+    "wrong": "Correo o contraseña incorrectos. Si nunca pusiste contraseña, usa «¿Olvidaste tu contraseña?».",
+    "exists": "Ya existe una cuenta con este correo. Entra o usa «¿Olvidaste tu contraseña?».",
+    "forgot": "¿Olvidaste tu contraseña?",
+    "useLink": "Entrar con un enlace por correo",
+    "backToLogin": "Volver a entrar con contraseña",
+    "resetText": "Te enviamos un enlace para poner una contraseña nueva.",
+    "sendReset": "Enviar enlace",
+    "linkText": "Te enviamos un enlace para entrar sin contraseña.",
+    "sentSignup": "¡Casi listo! Te enviamos un correo para confirmar tu cuenta. Revisa también la carpeta de spam.",
+    "sentReset": "Listo. Revisa tu correo y abre el enlace para poner tu nueva contraseña."
   },
   "area": {
     "studentTitle": "Tu espacio",
@@ -1397,5 +1413,15 @@
     "notePack": "Pagué {price} USD por PayPal por el paquete de {n} clases.",
     "noteSub": "Pagué {price} USD por PayPal por: {items}.",
     "subHint": "Con PayPal pagas cada periodo por separado (no se renueva solo). Monica activa tu acceso a mano en cuanto llega el pago."
+  },
+  "newPassword": {
+    "title": "Nueva contraseña",
+    "text": "Elige una contraseña para entrar la próxima vez sin enlace.",
+    "label": "Nueva contraseña",
+    "save": "Guardar contraseña",
+    "saved": "¡Contraseña guardada! A partir de ahora entras con tu correo y esta contraseña.",
+    "error": "No se pudo guardar. Pide un enlace nuevo con «¿Olvidaste tu contraseña?».",
+    "go": "Ir a mi cuenta",
+    "profileLink": "Poner o cambiar contraseña"
   }
 }

@@ -277,7 +277,7 @@
   },
   "auth": {
     "title": "Anmelden",
-    "subtitle": "Wir schicken dir einen Zauberlink per E-Mail. Ohne Passwort.",
+    "subtitle": "Melde dich mit E-Mail und Passwort an. Zum ersten Mal hier? Leg kostenlos ein Konto an.",
     "email": "Deine E-Mail",
     "send": "Link senden",
     "sending": "Wird gesendet…",
@@ -285,7 +285,23 @@
     "error": "Etwas ist schiefgelaufen. Bitte versuch es noch einmal.",
     "notConfigured": "Die Anmeldung ist noch nicht aktiv. Bald kannst du hier dein Konto anlegen.",
     "logout": "Abmelden",
-    "linkFailed": "Dieser Link hat nicht funktioniert (abgelaufen, schon benutzt oder in einem anderen Browser geöffnet). Fordere unten einfach einen neuen an."
+    "linkFailed": "Dieser Link hat nicht funktioniert (abgelaufen, schon benutzt oder in einem anderen Browser geöffnet). Fordere unten einfach einen neuen an.",
+    "tabLogin": "Anmelden",
+    "tabSignup": "Konto anlegen",
+    "password": "Passwort",
+    "passwordHint": "Mindestens 8 Zeichen.",
+    "login": "Anmelden",
+    "signup": "Konto anlegen",
+    "wrong": "E-Mail oder Passwort stimmt nicht. Falls du noch nie ein Passwort gesetzt hast, nutze „Passwort vergessen?“.",
+    "exists": "Zu dieser E-Mail gibt es schon ein Konto. Melde dich an oder nutze „Passwort vergessen?“.",
+    "forgot": "Passwort vergessen?",
+    "useLink": "Mit Link per E-Mail anmelden",
+    "backToLogin": "Zurück zur Anmeldung mit Passwort",
+    "resetText": "Wir schicken dir einen Link, mit dem du ein neues Passwort festlegst.",
+    "sendReset": "Link senden",
+    "linkText": "Wir schicken dir einen Link, mit dem du dich ohne Passwort anmeldest.",
+    "sentSignup": "Fast geschafft! Wir haben dir eine Mail geschickt, um dein Konto zu bestätigen. Schau auch im Spam-Ordner nach.",
+    "sentReset": "Erledigt. Öffne den Link in deiner Mail und leg dein neues Passwort fest."
   },
   "area": {
     "studentTitle": "Dein Bereich",
@@ -1397,5 +1413,15 @@
     "notePack": "Ich habe {price} USD per PayPal für das {n}er-Paket bezahlt.",
     "noteSub": "Ich habe {price} USD per PayPal bezahlt für: {items}.",
     "subHint": "Mit PayPal zahlst du jeden Zeitraum einzeln (keine automatische Verlängerung). Monica schaltet dich frei, sobald die Zahlung da ist."
+  },
+  "newPassword": {
+    "title": "Neues Passwort",
+    "text": "Leg ein Passwort fest, dann meldest du dich nächstes Mal ohne Link an.",
+    "label": "Neues Passwort",
+    "save": "Passwort speichern",
+    "saved": "Passwort gespeichert! Ab jetzt meldest du dich mit E-Mail und diesem Passwort an.",
+    "error": "Das hat nicht geklappt. Fordere mit „Passwort vergessen?“ einen neuen Link an.",
+    "go": "Zu meinem Konto",
+    "profileLink": "Passwort festlegen oder ändern"
   }
 }

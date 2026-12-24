@@ -277,7 +277,7 @@
   },
   "auth": {
     "title": "Log in",
-    "subtitle": "We'll email you a magic link. No password needed.",
+    "subtitle": "Sign in with your email and password. First time here? Create a free account.",
     "email": "Your email",
     "send": "Send link",
     "sending": "Sending…",
@@ -285,7 +285,23 @@
     "error": "Something went wrong. Please try again.",
     "notConfigured": "Login isn't active yet. Soon you'll be able to create your account here.",
     "logout": "Log out",
-    "linkFailed": "That link didn't work (expired, already used or opened in another browser). Just request a new one below."
+    "linkFailed": "That link didn't work (expired, already used or opened in another browser). Just request a new one below.",
+    "tabLogin": "Sign in",
+    "tabSignup": "Create account",
+    "password": "Password",
+    "passwordHint": "At least 8 characters.",
+    "login": "Sign in",
+    "signup": "Create account",
+    "wrong": "Wrong email or password. If you never set a password, use “Forgot your password?”.",
+    "exists": "There's already an account with this email. Sign in or use “Forgot your password?”.",
+    "forgot": "Forgot your password?",
+    "useLink": "Sign in with an email link",
+    "backToLogin": "Back to sign in with password",
+    "resetText": "We'll send you a link to set a new password.",
+    "sendReset": "Send link",
+    "linkText": "We'll send you a link to sign in without a password.",
+    "sentSignup": "Almost done! We sent you an email to confirm your account. Check your spam folder too.",
+    "sentReset": "Done. Open the link in your email to set your new password."
   },
   "area": {
     "studentTitle": "Your space",
@@ -1397,5 +1413,15 @@
     "notePack": "I paid {price} USD via PayPal for the {n}-lesson package.",
     "noteSub": "I paid {price} USD via PayPal for: {items}.",
     "subHint": "With PayPal you pay each period separately (no automatic renewal). Monica unlocks your access as soon as the payment arrives."
+  },
+  "newPassword": {
+    "title": "New password",
+    "text": "Choose a password so you can sign in without a link next time.",
+    "label": "New password",
+    "save": "Save password",
+    "saved": "Password saved! From now on, sign in with your email and this password.",
+    "error": "That didn't work. Request a new link with “Forgot your password?”.",
+    "go": "Go to my account",
+    "profileLink": "Set or change password"
   }
 }
