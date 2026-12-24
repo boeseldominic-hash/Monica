@@ -1,5 +1,6 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Header } from "@/components/Header";
+import { LearnNav } from "@/components/LearnNav";
 import { Footer } from "@/components/Footer";
 import { PixelSchnauzer } from "@/components/PixelSchnauzer";
 import { NewPasswordForm } from "@/components/NewPasswordForm";
@@ -18,6 +19,7 @@ export default async function NewPasswordPage({ params }: { params: Promise<{ lo
   return (
     <>
       <Header />
+      {viewer && <LearnNav />}
       <main className="dotted-bg">
         <div className="mx-auto max-w-md px-5 py-20">
           <div className="flex justify-center">

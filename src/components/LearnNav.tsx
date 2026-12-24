@@ -104,6 +104,12 @@ export function LearnNav() {
                 );
               })}
             </nav>
+            {signedIn && (
+              <Link href="/passwort" aria-current={path.startsWith("/passwort") ? "page" : undefined} className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-ink/10 bg-paper px-3.5 py-2 text-sm font-bold whitespace-nowrap shadow-sm hover:bg-sun" data-nav-password>
+                <Icon d="M15.5 7.5a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0zM12 11v10M12 17h3M12 20h2" />
+                {t("password")}
+              </Link>
+            )}
             {signedIn ? (
               <button type="button" onClick={signOut} data-logout className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-ink/10 bg-paper px-3.5 py-2 text-sm font-bold whitespace-nowrap shadow-sm hover:bg-sun">
                 <Icon d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
