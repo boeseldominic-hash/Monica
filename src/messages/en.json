@@ -309,7 +309,9 @@
       "Calendar"
     ],
     "back": "Back to home",
-    "subscribeCta": "Subscribe"
+    "subscribeCta": "Subscribe",
+    "signedInAs": "You're signed in as {email}.",
+    "switchAccount": "Sign out and switch account"
   },
   "grammar": {
     "title": "Grammar portal",

@@ -309,7 +309,9 @@
       "Calendario"
     ],
     "back": "Volver al inicio",
-    "subscribeCta": "Suscribirme"
+    "subscribeCta": "Suscribirme",
+    "signedInAs": "Estás conectado como {email}.",
+    "switchAccount": "Cerrar sesión y cambiar de cuenta"
   },
   "grammar": {
     "title": "Portal de gramática",

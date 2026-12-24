@@ -309,7 +309,9 @@
       "Kalender"
     ],
     "back": "Zur Startseite",
-    "subscribeCta": "Abo abschließen"
+    "subscribeCta": "Abo abschließen",
+    "signedInAs": "Du bist angemeldet als {email}.",
+    "switchAccount": "Abmelden und Konto wechseln"
   },
   "grammar": {
     "title": "Grammatikportal",
