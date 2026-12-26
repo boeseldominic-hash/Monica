@@ -63,7 +63,7 @@ export type ExerciseContent = {
 };
 export type Exercise = ExerciseContent & { id: string; level: Track };
 
-export const ROUND_SIZE = 6;
+export const ROUND_SIZE = 10;
 export const MATCH_SEP = " / ";
 
 /** Punkte für eine richtige Antwort: höhere Niveaus geben mehr. */

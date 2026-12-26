@@ -145,7 +145,7 @@
     const done = results.length > i;
     const r = done ? results[i] : null;
     const [before, after = ""] = ex.sentence.split("___");
-    const dots = items.map((_, k) => `<span class="h-2.5 w-7 rounded-full border border-ink/10 ${k < results.length ? (results[k].correct ? "bg-mint" : "bg-coral") : k === i ? "bg-sun" : "bg-paper"}"></span>`).join("");
+    const dots = items.map((_, k) => `<span class="h-2.5 w-7 min-w-1.5 shrink rounded-full border border-ink/10 ${k < results.length ? (results[k].correct ? "bg-mint" : "bg-coral") : k === i ? "bg-sun" : "bg-paper"}"></span>`).join("");
     let body = "";
     if (ex.kind === "reading" && ex.passage) {
       const paras = ex.passage.text.split(/\n\s*\n/).map((p) => `<p class="mt-3 whitespace-pre-line leading-relaxed">${esc(p)}</p>`).join("");
@@ -157,7 +157,7 @@
       } else body += `<article class="mt-5 max-h-[22rem] overflow-y-auto rounded-2xl border border-ink/10 bg-cream p-5"><h3 class="font-display text-xl font-bold">${esc(ex.passage.title)}</h3>${paras}</article>`;
       body += `
         <p class="mt-5 font-display text-xl font-bold leading-snug sm:text-2xl">${esc(ex.sentence)}</p>
-        <div class="mt-4 grid gap-3">${ex.options.map((o, k) => `<button data-o="${k}" ${done ? "disabled" : ""} class="btn btn-light justify-start !rounded-2xl text-left ${done ? (o === ex.answer ? "bg-mint-soft" : o === r.given ? "bg-coral-soft" : "opacity-60") : ""}"><span class="mr-2 font-display font-bold">${"abcd"[k]})</span>${esc(o)}</button>`).join("")}</div>`;
+        <div class="mt-4 grid gap-3">${ex.options.map((o, k) => `<button data-o="${k}" ${done ? "disabled" : ""} class="btn btn-light justify-start !rounded-2xl text-left whitespace-normal ${done ? (o === ex.answer ? "bg-mint-soft" : o === r.given ? "bg-coral-soft" : "opacity-60") : ""}"><span class="mr-2 font-display font-bold">${"abcd"[k]})</span>${esc(o)}</button>`).join("")}</div>`;
     } else if (ex.kind === "match") {
       body += `<div class="mt-5"><p class="text-sm text-ink-soft">${t("matchHelp")}</p><div data-match class="mt-4 grid grid-cols-2 gap-3 sm:gap-6"></div>
         ${done ? "" : `<div class="mt-5 flex gap-3"><button data-check class="btn btn-primary" disabled>${t("check")}</button><button data-clear class="btn btn-light">${t("clear")}</button></div>`}</div>`;
@@ -188,12 +188,12 @@
     } else if (ex.kind === "dialog" || ex.kind === "transform") {
       body += ex.kind === "dialog" ? `<div data-dialog class="mt-5 grid gap-2 rounded-2xl border border-ink/10 bg-cream p-4">${turns(ex.sentence).map((tu) => `<div class="flex ${tu.side ? "justify-end" : "justify-start"}"><div class="max-w-[85%] rounded-2xl px-4 py-2.5 ${tu.side ? "rounded-br-sm bg-sky-soft" : "rounded-bl-sm bg-paper"}">${tu.name ? `<p class="text-xs font-bold text-ink-soft">${esc(tu.name)}</p>` : ""}<p class="text-lg">${tu.text.split("___").map(esc).join(`<span class="mx-1 inline-block min-w-16 border-b-4 border-dashed border-coral px-1 text-center font-semibold text-coral">${done ? esc(ex.answer) : "?"}</span>`)}</p></div></div>`).join("")}</div>`
         : `<div data-transform class="mt-5"><p class="rounded-2xl border border-ink/10 bg-cream p-4 font-display text-xl font-bold leading-snug sm:text-2xl">${esc(ex.sentence)}</p><p class="mt-3 font-bold text-coral">→ ${esc(ex.hint)}</p></div>`;
-      body += `<div class="mt-5 grid gap-3">${ex.options.map((o, k) => `<button data-o="${k}" ${done ? "disabled" : ""} class="btn btn-light justify-start !rounded-2xl text-left ${done ? (o === ex.answer ? "bg-mint-soft" : o === r.given ? "bg-coral-soft" : "opacity-60") : ""}"><span class="mr-2 font-display font-bold">${"abc"[k]})</span>${esc(o)}</button>`).join("")}</div>`;
+      body += `<div class="mt-5 grid gap-3">${ex.options.map((o, k) => `<button data-o="${k}" ${done ? "disabled" : ""} class="btn btn-light justify-start !rounded-2xl text-left whitespace-normal ${done ? (o === ex.answer ? "bg-mint-soft" : o === r.given ? "bg-coral-soft" : "opacity-60") : ""}"><span class="mr-2 font-display font-bold">${"abc"[k]})</span>${esc(o)}</button>`).join("")}</div>`;
     } else if (ex.kind !== "order") {
       body += `<p class="mt-5 font-display text-2xl font-bold leading-relaxed sm:text-3xl">${esc(before)}<span data-blank class="mx-1 inline-block min-w-20 border-b-4 border-dashed border-coral px-1 text-center text-coral">${done ? esc(ex.answer) : ex.kind === "choice" ? "?" : "&nbsp;"}</span>${esc(after)}${ex.hint ? `<span class="ml-2 text-base font-semibold text-ink-soft">(${esc(ex.hint)})</span>` : ""}</p>`;
     }
     if (ex.kind === "choice") {
-      body += `<div class="mt-6 grid gap-3 sm:grid-cols-2">${ex.options.map((o, k) => `<button data-o="${k}" ${done ? "disabled" : ""} class="btn btn-light justify-start !rounded-2xl text-left text-lg ${done ? (o === ex.answer ? "bg-mint-soft" : o === r.given ? "bg-coral-soft" : "opacity-60") : ""}">${esc(o)}</button>`).join("")}</div>`;
+      body += `<div class="mt-6 grid gap-3 sm:grid-cols-2">${ex.options.map((o, k) => `<button data-o="${k}" ${done ? "disabled" : ""} class="btn btn-light justify-start !rounded-2xl text-left whitespace-normal text-lg ${done ? (o === ex.answer ? "bg-mint-soft" : o === r.given ? "bg-coral-soft" : "opacity-60") : ""}">${esc(o)}</button>`).join("")}</div>`;
     } else if (ex.kind === "gap" || ex.kind === "dictation") {
       body += `<form data-f class="mt-6 flex flex-col gap-3 sm:flex-row"><input ${done ? `disabled value="${esc(r.given)}"` : ""} placeholder="${t("typeHere")}" autocapitalize="off" autocomplete="off" spellcheck="false" class="flex-1 rounded-2xl border border-ink/10 bg-cream px-4 py-3 text-lg outline-none focus:bg-paper focus:ring-4 focus:ring-sun">${done ? "" : `<button class="btn btn-primary">${t("check")}</button>`}</form>`;
     } else if (ex.kind === "order") {
@@ -207,8 +207,8 @@
       ${r.correct || SUMMARY.includes(ex.kind) || ex.kind === "error" || ex.kind === "build" ? "" : `<p class="mt-1">${t("solution")}: <strong>${esc(ex.answer)}</strong></p>`}<p class="mt-2 text-ink-soft">${esc(ex.explanation)}</p>
       ${ex.translation ? `<p class="mt-2 text-sm text-ink-soft"><span class="font-bold">${t("translation")}:</span> ${esc(ex.translation)}</p>` : ""}
       <div class="mt-4"><button data-next class="btn btn-primary">${i + 1 < items.length ? t("next") : t("finish")}</button></div></div>` : "";
-    root.innerHTML = `${note}<div class="grid gap-8 md:grid-cols-[1fr_180px] md:items-start"><div>
-      <div class="mb-4 flex items-center justify-between gap-4"><p class="text-sm font-bold text-ink-soft">${t("progress", { n: i + 1, total: items.length })}</p><div class="flex gap-1.5">${dots}</div></div>
+    root.innerHTML = `${note}<div class="grid grid-cols-1 gap-8 md:grid-cols-[minmax(0,1fr)_180px] md:items-start"><div class="min-w-0">
+      <div class="mb-4 flex items-center justify-between gap-4"><p class="shrink-0 text-sm font-bold whitespace-nowrap text-ink-soft">${t("progress", { n: i + 1, total: items.length })}</p><div class="flex min-w-0 flex-1 justify-end gap-1">${dots}</div></div>
       <div class="card bg-paper p-6 sm:p-8"><div class="flex flex-wrap items-center gap-2"><span class="rounded-full border border-ink/10 bg-sky-soft px-3 py-0.5 text-xs font-bold">${esc(ex.topic)}</span><p class="text-sm font-bold text-ink-soft">${esc(ex.instruction)}</p></div>${body}</div>${fb}</div>
       <div class="hidden justify-center md:flex"><div class="w-[170px] ${r ? (r.correct ? "dog-happy" : "dog-sad") : ""}">${dogSvg}</div></div></div>`;
 
@@ -290,7 +290,7 @@
       const chip = (w, inCol) => { const ok = done && place[w] === sol[w]; return `<button type="button" data-sw="${w}" ${done ? "disabled" : 'draggable="true"'} data-in="${inCol ? 1 : 0}" class="rounded-xl border border-ink/10 px-3 py-1.5 font-semibold ${done ? (ok ? "bg-mint-soft" : "bg-coral-soft") : inCol ? "bg-paper" : sel === w ? "bg-sun ring-2 ring-ink" : "bg-paper hover:bg-sun-soft"}">${esc(ex.options[w])}${done && !ok ? `<span class="ml-1 text-xs text-ink-soft">→ ${esc(cats[sol[w]])}</span>` : ""}</button>`; };
       const draw = () => {
         sb.innerHTML = `<p class="text-sm text-ink-soft">${t("sortHelp")}</p>${done ? "" : `<div class="mt-3 flex min-h-12 flex-wrap gap-2">${ex.options.map((_, w) => (place[w] === null ? chip(w, false) : "")).join("")}</div>`}
-          <div class="mt-4 grid gap-3 ${cats.length === 3 ? "sm:grid-cols-3" : "grid-cols-2"}">${cats.map((c, ci) => `<div data-col="${ci}" class="min-h-32 cursor-pointer rounded-2xl border-2 border-dashed border-ink/30 p-3 ${SORT_COL[ci % 3]} ${sel !== null ? "ring-2 ring-sun" : ""}"><p class="font-display text-lg font-bold">${esc(c)}</p><div class="mt-2 flex flex-wrap gap-2">${ex.options.map((_, w) => (place[w] === ci ? chip(w, true) : "")).join("")}</div></div>`).join("")}</div>
+          <div class="mt-4 grid gap-3 ${cats.length === 3 ? "sm:grid-cols-3" : "grid-cols-2"}">${cats.map((c, ci) => `<div data-col="${ci}" class="min-h-32 min-w-0 cursor-pointer rounded-2xl border-2 border-dashed border-ink/30 p-3 ${SORT_COL[ci % 3]} ${sel !== null ? "ring-2 ring-sun" : ""}"><p class="font-display text-base font-bold break-words hyphens-auto sm:text-lg">${esc(c)}</p><div class="mt-2 flex flex-wrap gap-2">${ex.options.map((_, w) => (place[w] === ci ? chip(w, true) : "")).join("")}</div></div>`).join("")}</div>
           ${done ? "" : `<div class="mt-5 flex gap-3"><button data-check class="btn btn-primary" ${place.some((p) => p === null) ? "disabled" : ""}>${t("check")}</button><button data-clear class="btn btn-light">${t("clear")}</button></div>`}`;
         if (done) return;
         sb.querySelectorAll("[data-sw]").forEach((b) => { const w = +b.dataset.sw;

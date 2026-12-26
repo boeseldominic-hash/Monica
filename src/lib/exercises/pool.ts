@@ -279,59 +279,91 @@ export function localize(p: PoolItem, locale: Locale, instructions: Record<Exerc
   };
 }
 
+/** Rundengröße: A1–B2 länger (Monica 2026-12-26: mehr Übungen pro Runde), sonst 8. */
+export function roundSizeFor(level: Track) {
+  return (["A1", "A2", "B1", "B2"] as Track[]).includes(level) ? ROUND_SIZE : 8;
+}
+
 /**
- * Zieht eine Runde (6 Übungen), ohne KI und ohne laufende Kosten:
- * - A1 bis B2: 2 handgeschriebene, 1 Zuordnen, 2 Fragen zu einem Lesetext, 1 aus dem Regel-Generator
- * - C1, C2: 3 handgeschriebene, 1 Zuordnen, 2 Fragen zu einem Lesetext
- * Fehlt etwas (z. B. alle Texte gelöst), wird mit handgeschriebenen Übungen aufgefüllt.
- * Der Lesetext steht immer am Ende der Runde, damit beide Fragen direkt hintereinander kommen.
+ * Zieht eine Runde, ohne KI und ohne laufende Kosten. Jede Runde ist anders gemischt:
+ * - 2 Sonderübungen aus Zuordnen, Artikel-Blitz (A1–A2) und Kategorien sortieren
+ * - meist eine Bildübung (A1–B1)
+ * - in etwa jeder zweiten Runde ein Lese- oder Hörtext mit 2 Fragen (C1/C2 immer)
+ * - 2 aus dem Regel-Generator (A1–B2)
+ * - Rest handgeschrieben, zuerst möglichst viele verschiedene Übungsarten (Dialog, Fehler, Diktat, Satzbau …)
+ * Gleiche Übungsarten stehen nicht direkt hintereinander; der Text steht an zufälliger Stelle.
  */
-export function drawRound(level: Track, seen: Set<string>, size = ROUND_SIZE): PoolItem[] {
+export function drawRound(level: Track, seen: Set<string>, size?: number): PoolItem[] {
+  const n = size ?? roundSizeFor(level);
   const templates = templatesOf(level);
-  const reading = drawReading(level, seen);
-  // Sonderplatz: Zuordnen, Artikel-Blitz (A1–A2) oder Kategorien sortieren, abwechselnd
-  const match = pickSpecial(level, seen);
-  // A1–B1: zusätzlich eine Bildübung pro Runde
-  const pic = randomPicture(level, seen);
-  const genWanted = templates.length ? 1 : 0;
-  const fixed = reading.length + (match ? 1 : 0) + (pic ? 1 : 0);
+  const longLevel = ["C1", "C2"].includes(level);
+  const reading = longLevel || Math.random() < 0.55 ? drawReading(level, seen) : [];
+  const specials = pickSpecials(level, seen, n >= 8 ? 2 : 1);
+  const pic = Math.random() < 0.75 ? randomPicture(level, seen) : null;
+  const genWanted = templates.length ? (n >= 8 ? 2 : 1) : 0;
+  const fixed = reading.length + specials.length + (pic ? 1 : 0);
   const gen: PoolItem[] = [];
   const ids = new Set<string>();
-  for (let tries = 0; gen.length < Math.min(genWanted, size - fixed) && tries < 40; tries++) {
+  for (let tries = 0; gen.length < Math.min(genWanted, n - fixed) && tries < 40; tries++) {
     const g = generate(templates[(gen.length + tries) % templates.length]);
     if (seen.has(g.id) || ids.has(g.id)) continue;
     ids.add(g.id);
     gen.push(g);
   }
-  const hand = drawHand(level, seen, Math.max(size - fixed - gen.length, 0));
-  const head = shuffle([...hand, ...gen, ...(match ? [match] : []), ...(pic ? [pic] : [])]);
+  const hand = drawHand(level, seen, Math.max(n - fixed - gen.length, 0), new Set(gen.map((g) => g.kind)));
+  const head = [...hand, ...gen, ...specials, ...(pic ? [pic] : [])];
   // reicht der Vorrat nicht, mit Generator auffüllen
-  for (let tries = 0; head.length + reading.length < size && templates.length && tries < size * 20; tries++) {
+  for (let tries = 0; head.length + reading.length < n && templates.length && tries < n * 20; tries++) {
     const g = generate(templates[tries % templates.length]);
     if (seen.has(g.id) || ids.has(g.id)) continue;
     ids.add(g.id);
     head.push(g);
   }
-  return [...head, ...reading];
+  const mixed = spreadKinds(shuffle(head));
+  if (!reading.length) return mixed;
+  // Text-Fragen bleiben zusammen, aber nicht immer am Ende
+  const at = mixed.length < 3 ? mixed.length : 2 + Math.floor(Math.random() * (mixed.length - 1));
+  return [...mixed.slice(0, at), ...reading, ...mixed.slice(at)];
 }
 
-function pickSpecial(level: Track, seen: Set<string>): PoolItem | null {
-  const makers = shuffle([randomMatch, randomArticle, randomSort]);
-  for (const make of makers) {
-    const item = make(level, seen);
-    if (item) return item;
+/** Ordnet so, dass möglichst nie zwei gleiche Übungsarten direkt aufeinander folgen. */
+function spreadKinds(items: PoolItem[]): PoolItem[] {
+  const rest = [...items];
+  // erste Übung zufällig, damit nicht jede Runde gleich beginnt
+  const out: PoolItem[] = rest.length ? rest.splice(Math.floor(Math.random() * rest.length), 1) : [];
+  while (rest.length) {
+    const prev = out[out.length - 1]?.kind;
+    // die Art mit den meisten verbleibenden Übungen zuerst, damit am Ende keine Häufung bleibt
+    const counts = new Map<string, number>();
+    for (const p of rest) counts.set(p.kind, (counts.get(p.kind) ?? 0) + 1);
+    let best = -1;
+    for (let i = 0; i < rest.length; i++) {
+      if (rest[i].kind === prev) continue;
+      if (best < 0 || counts.get(rest[i].kind)! > counts.get(rest[best].kind)!) best = i;
+    }
+    out.push(rest.splice(best < 0 ? 0 : best, 1)[0]);
   }
-  return null;
+  return out;
+}
+
+function pickSpecials(level: Track, seen: Set<string>, count: number): PoolItem[] {
+  const out: PoolItem[] = [];
+  for (const make of shuffle([randomMatch, randomArticle, randomSort])) {
+    if (out.length >= count) break;
+    const item = make(level, seen);
+    if (item) out.push(item);
+  }
+  return out;
 }
 
 const STORY_KINDS: string[] = ["dialog", "transform", "build"];
 
-function drawHand(level: Track, seen: Set<string>, size: number): PoolItem[] {
+function drawHand(level: Track, seen: Set<string>, size: number, avoid = new Set<string>()): PoolItem[] {
   const fresh = ALL.filter((p) => p.level === level && p.kind !== "reading" && !seen.has(p.id));
   shuffle(fresh);
   const picked: PoolItem[] = [];
   const topics = new Set<string>();
-  const kinds = new Set<string>();
+  const kinds = new Set<string>(avoid);
   // Dialog, Umformen oder Wortbildung: pro Runde eine davon, solange der Vorrat reicht
   const special = fresh.find((p) => STORY_KINDS.includes(p.kind));
   if (special && size > 0) {

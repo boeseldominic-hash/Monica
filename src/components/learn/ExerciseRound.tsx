@@ -120,15 +120,15 @@ export function ExerciseRound({ level }: { level: Track }) {
       )}
 
       {phase === "play" && current && (
-        <div className="grid gap-8 md:grid-cols-[1fr_180px] md:items-start">
-          <div>
+        <div className="grid grid-cols-1 gap-8 md:grid-cols-[minmax(0,1fr)_180px] md:items-start">
+          <div className="min-w-0">
             <div className="mb-4 flex items-center justify-between gap-4">
-              <p className="text-sm font-bold text-ink-soft">{t("progress", { n: index + 1, total: items.length })}</p>
-              <div className="flex gap-1.5" aria-hidden>
+              <p className="shrink-0 text-sm font-bold whitespace-nowrap text-ink-soft">{t("progress", { n: index + 1, total: items.length })}</p>
+              <div className="flex min-w-0 flex-1 justify-end gap-1" aria-hidden>
                 {items.map((it, i) => (
                   <span
                     key={it.id}
-                    className={`h-2.5 w-7 rounded-full border border-ink/10 ${
+                    className={`h-2.5 w-7 min-w-1.5 shrink rounded-full border border-ink/10 ${
                       i < results.length ? (results[i].correct ? "bg-mint" : "bg-coral") : i === index ? "bg-sun" : "bg-paper"
                     }`}
                   />
@@ -275,7 +275,7 @@ function ExerciseCard({ ex, locked, onAnswer }: { ex: Exercise; locked: boolean;
                     setGiven(o);
                     onAnswer(o);
                   }}
-                  className={`btn btn-light justify-start !rounded-2xl text-left ${state}`}
+                  className={`btn btn-light justify-start !rounded-2xl text-left whitespace-normal ${state}`}
                 >
                   <span className="mr-2 font-display font-bold">{"abcd"[i]})</span>
                   {o}
@@ -336,7 +336,7 @@ function ExerciseCard({ ex, locked, onAnswer }: { ex: Exercise; locked: boolean;
                   setGiven(o);
                   onAnswer(o);
                 }}
-                className={`btn btn-light justify-start !rounded-2xl text-left ${state}`}
+                className={`btn btn-light justify-start !rounded-2xl text-left whitespace-normal ${state}`}
               >
                 <span className="mr-2 font-display font-bold">{"abc"[i]})</span>
                 {o}
@@ -395,7 +395,7 @@ function ExerciseCard({ ex, locked, onAnswer }: { ex: Exercise; locked: boolean;
                   setGiven(o);
                   onAnswer(o);
                 }}
-                className={`btn btn-light justify-start !rounded-2xl text-left text-lg ${state}`}
+                className={`btn btn-light justify-start !rounded-2xl text-left text-lg whitespace-normal ${state}`}
               >
                 {o}
               </button>
@@ -788,9 +788,9 @@ function SortBoard({ ex, locked, onAnswer }: { ex: Exercise; locked: boolean; on
               e.preventDefault();
               drop(ci, Number(e.dataTransfer.getData("text/plain")));
             }}
-            className={`min-h-32 cursor-pointer rounded-2xl border-2 border-dashed border-ink/30 p-3 ${SORT_COLORS[ci % 3]} ${sel !== null ? "ring-2 ring-sun" : ""}`}
+            className={`min-h-32 min-w-0 cursor-pointer rounded-2xl border-2 border-dashed border-ink/30 p-3 ${SORT_COLORS[ci % 3]} ${sel !== null ? "ring-2 ring-sun" : ""}`}
           >
-            <p className="font-display text-lg font-bold">{c}</p>
+            <p className="font-display text-base font-bold break-words hyphens-auto sm:text-lg">{c}</p>
             <div className="mt-2 flex flex-wrap gap-2">
               {ex.options.map((_, w) => (place[w] === ci ? chip(w, true) : null))}
             </div>
