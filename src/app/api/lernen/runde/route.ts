@@ -29,7 +29,7 @@ export async function POST(req: Request) {
   }
 
   const t = await getTranslations({ locale, namespace: "learn" });
-  const instructions = { choice: t("kinds.choice"), gap: t("kinds.gap"), order: t("kinds.order"), match: t("kinds.match"), reading: t("kinds.reading"), dictation: t("kinds.dictation"), error: t("kinds.error"), article: t("kinds.article"), sort: t("kinds.sort"), dialog: t("kinds.dialog"), transform: t("kinds.transform"), build: t("kinds.build"), picture: t("kinds.picture"), pictureWord: t("kinds.pictureWord"), pictureType: t("kinds.pictureType"), listening: t("kinds.listening") };
+  const instructions = { choice: t("kinds.choice"), gap: t("kinds.gap"), order: t("kinds.order"), match: t("kinds.match"), reading: t("kinds.reading"), dictation: t("kinds.dictation"), error: t("kinds.error"), article: t("kinds.article"), sort: t("kinds.sort"), dialog: t("kinds.dialog"), transform: t("kinds.transform"), build: t("kinds.build"), picture: t("kinds.picture"), conjugate: t("kinds.conjugate"), scramble: t("kinds.scramble"), halves: t("kinds.halves"), pictureWord: t("kinds.pictureWord"), pictureType: t("kinds.pictureType"), listening: t("kinds.listening") };
   // size nur für den Export der statischen Vorschau (ohne Konto)
   const size = !viewer && typeof body.size === "number" ? Math.min(Math.max(body.size, 1), 60) : undefined;
   const exercises = drawRound(level, seen, size).map((p) => localize(p, locale, instructions));

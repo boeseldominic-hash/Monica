@@ -290,6 +290,9 @@ function ExerciseCard({ ex, locked, onAnswer }: { ex: Exercise; locked: boolean;
       {ex.kind === "article" && <ArticleBlitz ex={ex} locked={locked} onAnswer={onAnswer} />}
       {ex.kind === "sort" && <SortBoard ex={ex} locked={locked} onAnswer={onAnswer} />}
       {ex.kind === "build" && <BuildBoard ex={ex} locked={locked} onAnswer={onAnswer} />}
+      {ex.kind === "halves" && <MatchBoard ex={ex} locked={locked} onAnswer={onAnswer} />}
+      {ex.kind === "conjugate" && <ConjugateBoard ex={ex} locked={locked} onAnswer={onAnswer} />}
+      {ex.kind === "scramble" && <ScrambleBoard ex={ex} locked={locked} onAnswer={onAnswer} />}
       {ex.kind === "picture" && <PictureCard ex={ex} locked={locked} onAnswer={onAnswer} />}
 
       {ex.kind === "dialog" && (
@@ -569,8 +572,8 @@ function MatchBoard({ ex, locked, onAnswer }: { ex: Exercise; locked: boolean; o
 
   return (
     <div className="mt-5">
-      <p className="text-sm text-ink-soft">{t("matchHelp")}</p>
-      <div className="mt-4 grid grid-cols-2 gap-3 sm:gap-6">
+      <p className="text-sm text-ink-soft">{t(ex.kind === "halves" ? "halvesHelp" : "matchHelp")}</p>
+      <div className={`mt-4 grid gap-3 sm:gap-6 ${ex.kind === "halves" ? "grid-cols-1 sm:grid-cols-2" : "grid-cols-2"}`}>
         <div className="grid content-start gap-2">
           {ex.options.map((w, l) => (
             <button
@@ -847,6 +850,138 @@ function BuildBoard({ ex, locked, onAnswer }: { ex: Exercise; locked: boolean; o
           </div>
           <div className="mt-5 flex gap-3">
             <button className="btn btn-primary" disabled={picked.length < 2} onClick={() => onAnswer(picked.map((i) => ex.options[i]).join(BUILD_SEP))}>
+              {t("check")}
+            </button>
+            <button className="btn btn-light" onClick={() => setPicked([])} disabled={picked.length === 0}>
+              {t("clear")}
+            </button>
+          </div>
+        </>
+      )}
+    </div>
+  );
+}
+
+const PERSONS = ["ich", "du", "er/sie/es", "wir", "ihr", "sie/Sie"];
+
+/** Konjugation: Tabelle mit 6 Personen, 3 Formen sind leer und werden getippt. */
+function ConjugateBoard({ ex, locked, onAnswer }: { ex: Exercise; locked: boolean; onAnswer: (given: string) => void }) {
+  const t = useTranslations("learn");
+  const blanks = ex.options.flatMap((o, i) => (o === "" ? [i] : []));
+  const solution = ex.answer.split(MATCH_SEP);
+  const [vals, setVals] = useState<string[]>(() => blanks.map(() => ""));
+  const first = useRef<HTMLInputElement>(null);
+  useEffect(() => {
+    setVals(ex.options.filter((o) => o === "").map(() => ""));
+    first.current?.focus();
+  }, [ex.id, ex.options]);
+  const submit = () => onAnswer(vals.map((v) => v.trim()).join(MATCH_SEP));
+  const complete = vals.every((v) => v.trim());
+  return (
+    <form
+      className="mt-5"
+      data-conjugate
+      onSubmit={(e) => {
+        e.preventDefault();
+        if (complete && !locked) submit();
+      }}
+    >
+      <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+        <p className="font-display text-3xl font-bold">{ex.sentence}</p>
+        <span className="rounded-full bg-sun-soft px-3 py-0.5 text-sm font-bold">{t("conjugateTense")}: {ex.hint}</span>
+      </div>
+      <div className="mt-4 grid gap-2 sm:grid-cols-2">
+        {ex.options.map((form, i) => {
+          const b = blanks.indexOf(i);
+          const ok = b >= 0 && locked ? grade({ kind: "conjugate", answer: solution[b], alternatives: [] }, vals[b] ?? "") !== "wrong" : true;
+          return (
+            <label key={i} className="flex min-w-0 items-center gap-3 rounded-2xl border border-ink/10 bg-cream px-4 py-2">
+              <span className="w-20 shrink-0 text-sm font-bold text-ink-soft">{PERSONS[i]}</span>
+              {b < 0 ? (
+                <span className="font-display text-lg font-semibold">{form}</span>
+              ) : (
+                <span className="flex min-w-0 flex-1 flex-col">
+                  <input
+                    ref={b === 0 ? first : undefined}
+                    value={vals[b] ?? ""}
+                    disabled={locked}
+                    onChange={(e) => setVals(vals.map((v, k) => (k === b ? e.target.value : v)))}
+                    autoCapitalize="off"
+                    autoComplete="off"
+                    spellCheck={false}
+                    data-conj-input={b}
+                    className={`min-h-10 w-full min-w-0 rounded-xl border-2 px-3 font-display text-lg outline-none focus:border-ink ${
+                      locked ? (ok ? "border-mint bg-mint-soft" : "border-coral bg-coral-soft") : "border-ink/20 bg-paper"
+                    }`}
+                  />
+                  {locked && !ok && <span className="mt-1 text-sm font-bold">→ {solution[b]}</span>}
+                </span>
+              )}
+            </label>
+          );
+        })}
+      </div>
+      {!locked && (
+        <div className="mt-5 flex gap-3">
+          <button type="submit" className="btn btn-primary" disabled={!complete}>
+            {t("check")}
+          </button>
+        </div>
+      )}
+    </form>
+  );
+}
+
+/** Buchstabensalat: Buchstaben antippen, bis das Wort steht. */
+function ScrambleBoard({ ex, locked, onAnswer }: { ex: Exercise; locked: boolean; onAnswer: (given: string) => void }) {
+  const t = useTranslations("learn");
+  const [picked, setPicked] = useState<number[]>([]);
+  useEffect(() => setPicked([]), [ex.id]);
+  const word = picked.map((i) => ex.options[i]).join("");
+  const right = word === ex.answer.toLowerCase();
+  return (
+    <div className="mt-5" data-scramble>
+      <p className="rounded-2xl border border-ink/10 bg-cream p-4 text-lg">
+        <span className="text-sm font-bold text-ink-soft">{t("scrambleMeaning")}: </span>
+        {ex.hint}
+      </p>
+      <p className="mt-4 text-sm text-ink-soft">{t("scrambleHelp")}</p>
+      <div className="mt-3 flex min-h-16 flex-wrap items-center gap-1.5 rounded-2xl border-2 border-dashed border-ink/50 bg-cream p-3">
+        {ex.sentence && <span className="mr-2 font-display text-xl font-bold text-ink-soft">{ex.sentence}</span>}
+        {picked.map((i) => (
+          <button
+            key={i}
+            type="button"
+            disabled={locked}
+            onClick={() => setPicked(picked.filter((p) => p !== i))}
+            className={`flex h-11 w-9 items-center justify-center rounded-xl border border-ink/10 font-display text-xl font-bold ${locked ? (right ? "bg-mint-soft" : "bg-coral-soft") : "bg-sun"}`}
+          >
+            {ex.options[i]}
+          </button>
+        ))}
+        {locked && !right && <span className="ml-2 font-display text-xl font-bold">→ {ex.answer}</span>}
+      </div>
+      {!locked && (
+        <>
+          <div className="mt-3 flex flex-wrap gap-1.5">
+            {ex.options.map((l, i) =>
+              picked.includes(i) ? (
+                <span key={i} className="h-11 w-9 rounded-xl border border-dashed border-ink/15" />
+              ) : (
+                <button
+                  key={i}
+                  type="button"
+                  data-letter={i}
+                  onClick={() => setPicked([...picked, i])}
+                  className="flex h-11 w-9 items-center justify-center rounded-xl border border-ink/10 bg-paper font-display text-xl font-bold shadow-sm hover:bg-sun-soft"
+                >
+                  {l}
+                </button>
+              ),
+            )}
+          </div>
+          <div className="mt-5 flex gap-3">
+            <button className="btn btn-primary" disabled={picked.length !== ex.options.length} onClick={() => onAnswer(word)}>
               {t("check")}
             </button>
             <button className="btn btn-light" onClick={() => setPicked([])} disabled={picked.length === 0}>

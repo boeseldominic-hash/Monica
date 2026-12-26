@@ -39,9 +39,9 @@ export const isLevel = (t: string): t is Level => (LEVELS as string[]).includes(
  *           w = Wort wählen, b = Bild wählen (sentence = Wort, pictures = Bild je Option), t = Wort tippen
  * - build:  Wortbildung; sentence = Bedeutung, options = Bausteine (mit Ablenkern), Antwort = Bausteine mit " + ", hint = fertiges Wort
  */
-export type ExerciseKind = "choice" | "gap" | "order" | "match" | "reading" | "dictation" | "error" | "article" | "sort" | "dialog" | "transform" | "build" | "picture";
+export type ExerciseKind = "choice" | "gap" | "order" | "match" | "reading" | "dictation" | "error" | "article" | "sort" | "dialog" | "transform" | "build" | "picture" | "conjugate" | "scramble" | "halves";
 /** Alle Übungsarten in fester Reihenfolge (Statistik, Abzeichen). */
-export const ALL_KINDS: ExerciseKind[] = ["choice", "gap", "order", "match", "reading", "dictation", "error", "article", "sort", "dialog", "transform", "build", "picture"];
+export const ALL_KINDS: ExerciseKind[] = ["choice", "gap", "order", "match", "reading", "dictation", "error", "article", "sort", "dialog", "transform", "build", "picture", "conjugate", "scramble", "halves"];
 export const BUILD_SEP = " + ";
 export type ExerciseContent = {
   kind: ExerciseKind;
@@ -114,6 +114,12 @@ export const pictureSrc = (code: string) => `/bilder/${code}.svg`;
  */
 export function grade(ex: Pick<ExerciseContent, "answer" | "alternatives"> & { kind?: ExerciseKind }, given: string): "exact" | "close" | "wrong" {
   const g = norm(given);
+  if (ex.kind === "conjugate") {
+    // jede Form einzeln; nur fehlende Umlaute/ß gelten als fast richtig, keine Tippfehler (es geht um die Endung)
+    const a = ex.answer.split(MATCH_SEP), b = given.split(MATCH_SEP);
+    const res = a.map((x, i) => (norm(x) === norm(b[i] ?? "") ? "exact" : plain(x) === plain(b[i] ?? "") ? "close" : "wrong"));
+    return res.includes("wrong") ? "wrong" : res.includes("close") ? "close" : "exact";
+  }
   if (ex.kind === "article") {
     const a = ex.answer.split(MATCH_SEP), b = given.split(MATCH_SEP);
     const wrong = a.filter((x, i) => norm(x) !== norm(b[i] ?? "")).length;
@@ -148,6 +154,9 @@ export function archiveHeadline(ex: Pick<Exercise, "kind" | "sentence" | "answer
       return ex.answer;
     case "match":
     case "article":
+    case "conjugate":
+    case "scramble":
+    case "halves":
     case "sort":
       return ex.explanation;
     case "error":
@@ -165,4 +174,4 @@ export function archiveHeadline(ex: Pick<Exercise, "kind" | "sentence" | "answer
   }
 }
 /** Übungsarten, bei denen die Erklärung schon die Lösung ist (Archiv zeigt sie als Überschrift). */
-export const SUMMARY_KINDS: ExerciseKind[] = ["match", "article", "sort"];
+export const SUMMARY_KINDS: ExerciseKind[] = ["match", "article", "sort", "conjugate", "scramble", "halves"];

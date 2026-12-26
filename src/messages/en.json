@@ -438,7 +438,10 @@
       "build": "Build the word from its parts.",
       "picture": "What's in the picture? Choose the word with its article.",
       "pictureWord": "Tap the matching picture.",
-      "pictureType": "What's in the picture? Type the word with its article."
+      "pictureType": "What's in the picture? Type the word with its article.",
+      "conjugate": "Fill in the verb forms.",
+      "scramble": "Put the letters in the right order.",
+      "halves": "Match each sentence beginning with its ending."
     },
     "check": "Check",
     "next": "Next",
@@ -510,7 +513,11 @@
     "sortHelp": "Tap a word, then the right column. On a computer you can also drag the words.",
     "buildMeaning": "Meaning",
     "buildHelp": "Tap the parts in the right order. Not all of them are needed.",
-    "pictureTypeHere": "e.g. der Hund"
+    "pictureTypeHere": "e.g. der Hund",
+    "halvesHelp": "Tap a beginning, then its matching ending. Tap a pair to undo it.",
+    "scrambleHelp": "Tap the letters in order. Tap a letter in the word to put it back.",
+    "scrambleMeaning": "Meaning",
+    "conjugateTense": "Tense"
   },
   "learnNav": {
     "practice": "Practice",
@@ -939,7 +946,10 @@
       "dialog": "Dialogue",
       "transform": "Transforming",
       "build": "Word building",
-      "picture": "Picture words"
+      "picture": "Picture words",
+      "conjugate": "Conjugation",
+      "scramble": "Letter scramble",
+      "halves": "Sentence halves"
     },
     "tip": {
       "title": "Milly's tip",

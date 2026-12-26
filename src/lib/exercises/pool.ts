@@ -21,6 +21,7 @@ import sortSets from "@/content/pool/sortieren.json";
 import pictures from "@/content/pool/bilder.json";
 import { isLevel, MATCH_SEP, ROUND_SIZE, pictureMode, type Exercise, type Track } from "./types";
 import { fromId, generate, templatesFor } from "@/lib/generator/templates";
+import { VERBS } from "@/lib/generator/lexicon";
 
 /**
  * Übungsvorrat: handgeschriebene Beispiele + einmalig erzeugte Übungen (src/content/pool/*.json).
@@ -54,7 +55,7 @@ export function poolSize(level: Track) {
 export function poolItem(id: string) {
   return (
     BY_ID.get(id) ??
-    (id.startsWith("g-") ? fromId(id) : id.startsWith("m-") ? matchFromId(id) : id.startsWith("a-") ? articleFromId(id) : id.startsWith("s-") ? sortFromId(id) : id.startsWith("p-") ? pictureFromId(id) : null)
+    (id.startsWith("g-") ? fromId(id) : id.startsWith("m-") ? matchFromId(id) : id.startsWith("a-") ? articleFromId(id) : id.startsWith("s-") ? sortFromId(id) : id.startsWith("p-") ? pictureFromId(id) : id.startsWith("k-") ? conjugateFromId(id) : id.startsWith("w-") ? scrambleFromId(id) : id.startsWith("h-") ? halvesFromId(id) : null)
   );
 }
 
@@ -250,6 +251,148 @@ function drawReading(level: Track, seen: Set<string>, count = 2): PoolItem[] {
   return groups.length ? groups[0].slice(0, count) : [];
 }
 
+/* ---------- Konjugation (2026-12-26): 3 von 6 Verbformen tippen, aus der Verbliste des Generators ---------- */
+const PERSONS = ["ich", "du", "er/sie/es", "wir", "ihr", "sie/Sie"];
+const CONJ_LEVELS: Partial<Record<Track, ("p" | "t")[]>> = { A1: ["p"], A2: ["p"], B1: ["p", "t"], B2: ["t"] };
+const TENSE_NAME = { p: { es: "Präsens (presente)", de: "Präsens", en: "Präsens (present)" }, t: { es: "Präteritum (pasado)", de: "Präteritum", en: "Präteritum (simple past)" } };
+function conjugateItem(level: Track, tense: "p" | "t", vi: number, blanks: number[]): PoolItem | null {
+  const verb = VERBS[vi];
+  if (!verb || !CONJ_LEVELS[level]?.includes(tense) || blanks.length !== 3 || new Set(blanks).size !== 3 || blanks.some((b) => b < 0 || b > 5)) return null;
+  const forms = tense === "p" ? verb.pres : verb.prat;
+  const sorted = [...blanks].sort((a, b) => a - b);
+  const table = PERSONS.map((pr, i) => `${pr} ${forms[i]}`).join(" · ");
+  return {
+    id: `k-${level}-${tense}-${vi}-${sorted.join(".")}`,
+    level,
+    kind: "conjugate",
+    topic: TENSE_NAME[tense].de,
+    sentence: verb.inf,
+    hint: TENSE_NAME[tense],
+    options: forms.map((f, i) => (sorted.includes(i) ? "" : f)),
+    answer: sorted.map((i) => forms[i]).join(MATCH_SEP),
+    explanation: { es: table, de: table, en: table },
+    translation: { es: "", en: "" },
+  };
+}
+function conjugateFromId(id: string) {
+  const m = /^k-([A-Z0-9]+)-([pt])-(\d+)-([\d.]+)$/.exec(id);
+  return m ? conjugateItem(m[1] as Track, m[2] as "p" | "t", Number(m[3]), m[4].split(".").map(Number)) : null;
+}
+function randomConjugate(level: Track, seen: Set<string>): PoolItem | null {
+  const tenses = CONJ_LEVELS[level];
+  if (!tenses) return null;
+  for (let tries = 0; tries < 20; tries++) {
+    const tense = tenses[Math.floor(Math.random() * tenses.length)];
+    const item = conjugateItem(level, tense, Math.floor(Math.random() * VERBS.length), shuffle([0, 1, 2, 3, 4, 5]).slice(0, 3));
+    if (item && !seen.has(item.id)) return item;
+  }
+  return null;
+}
+
+/* ---------- Buchstabensalat (2026-12-26): Wort aus gemischten Buchstaben legen (A1–B1) ---------- */
+const SCRAMBLE_LEVELS: Track[] = ["A1", "A2", "B1"];
+const scrambleWord = (de: string) => /^(?:(der|die|das) )?([A-Za-zÄÖÜäöüß]{4,11})$/.exec(de);
+function scrambleItem(level: Track, idx: number, seed: number): PoolItem | null {
+  const row = (VOCAB[level] ?? [])[idx];
+  const m = row && SCRAMBLE_LEVELS.includes(level) ? scrambleWord(row[0]) : null;
+  if (!m) return null;
+  const word = m[2];
+  // feste Mischung aus dem Seed, nie die richtige Reihenfolge
+  const letters = word.toLowerCase().split("");
+  let x = seed || 1;
+  for (let i = letters.length - 1; i > 0; i--) {
+    x = (x * 16807) % 2147483647;
+    const j = x % (i + 1);
+    [letters[i], letters[j]] = [letters[j], letters[i]];
+  }
+  if (letters.join("") === word.toLowerCase()) letters.push(letters.shift()!);
+  return {
+    id: `w-${level}-${idx}-${seed}`,
+    level,
+    kind: "scramble",
+    topic: "Wortschatz",
+    sentence: m[1] ?? "",
+    hint: { es: row[1], de: row[2], en: row[2] },
+    options: letters,
+    answer: word,
+    explanation: { es: `${row[0]} = ${row[1]}`, de: `${row[0]} = ${row[2]}`, en: `${row[0]} = ${row[2]}` },
+    translation: { es: "", en: "" },
+  };
+}
+function scrambleFromId(id: string) {
+  const m = /^w-([A-Z0-9]+)-(\d+)-(\d+)$/.exec(id);
+  return m ? scrambleItem(m[1] as Track, Number(m[2]), Number(m[3])) : null;
+}
+function randomScramble(level: Track, seen: Set<string>): PoolItem | null {
+  if (!SCRAMBLE_LEVELS.includes(level)) return null;
+  const ok = (VOCAB[level] ?? []).flatMap((r, i) => (scrambleWord(r[0]) ? [i] : []));
+  for (let tries = 0; tries < 20 && ok.length; tries++) {
+    const item = scrambleItem(level, ok[Math.floor(Math.random() * ok.length)], 1 + Math.floor(Math.random() * 9999));
+    if (item && !seen.has(item.id.replace(/-\d+$/, "")) && !seen.has(item.id)) return item;
+  }
+  return null;
+}
+
+/* ---------- Satzhälften (2026-12-26): 4 Satzanfänge mit dem passenden Ende verbinden ---------- */
+const HALVES = 4;
+type Sent = { de: string; es: string; en: string };
+const SENTENCES = new Map<Track, Sent[]>();
+function sentencesOf(level: Track): Sent[] {
+  if (!SENTENCES.has(level)) {
+    const seenDe = new Set<string>();
+    const list: Sent[] = [];
+    for (const p of ALL) {
+      if (p.level !== level || !["dictation", "order", "gap"].includes(p.kind) || typeof p.sentence !== "string") continue;
+      // Lückensätze enthalten oft Hinweise in Klammern, z. B. "(un)" oder "(cumplir: halten)"
+      const de = (p.kind === "gap" ? p.sentence.replace("___", p.answer) : p.answer).replace(/\s*\([^)]*\)/g, "").replace(/\s+([.,!?])/g, "$1").trim();
+      const n = de.split(/\s+/).length;
+      if (de.includes("___") || de.includes("\n") || /[.?!:;–]\s/.test(de) || n < 5 || n > 14 || seenDe.has(de)) continue;
+      seenDe.add(de);
+      list.push({ de, es: p.translation.es, en: p.translation.en });
+    }
+    SENTENCES.set(level, list);
+  }
+  return SENTENCES.get(level)!;
+}
+function splitSentence(de: string): [string, string] {
+  const w = de.split(/\s+/);
+  const comma = w.findIndex((x, i) => i >= 1 && i <= w.length - 3 && x.endsWith(","));
+  const k = comma >= 0 ? comma + 1 : Math.ceil(w.length / 2);
+  return [w.slice(0, k).join(" "), w.slice(k).join(" ")];
+}
+function halvesItem(level: Track, idx: number[]): PoolItem | null {
+  const list = sentencesOf(level);
+  if (idx.length !== HALVES || new Set(idx).size !== HALVES || idx.some((i) => !list[i])) return null;
+  const rows = idx.map((i) => ({ ...list[i], parts: splitSentence(list[i].de) }));
+  if (new Set(rows.map((r) => r.parts[0])).size !== HALVES || new Set(rows.map((r) => r.parts[1])).size !== HALVES) return null;
+  const show = (l: "es" | "en" | "de") => rows.map((r) => (l === "de" || !r[l] ? r.de : `${r.de} (${r[l]})`)).join(" · ");
+  return {
+    id: `h-${level}-${idx.join(".")}`,
+    level,
+    kind: "halves",
+    topic: "Satzbau",
+    sentence: "",
+    options: [...rows.map((r) => r.parts[0])].sort((a, b) => a.localeCompare(b, "de")),
+    answer: rows.map((r) => r.parts[0]).join(MATCH_SEP),
+    pairs: rows.map((r) => ({ de: r.parts[0], es: r.parts[1], en: r.parts[1] })),
+    explanation: { es: show("es"), de: show("de"), en: show("en") },
+    translation: { es: "", en: "" },
+  };
+}
+function halvesFromId(id: string) {
+  const m = /^h-([A-Z0-9-]+?)-([\d.]+)$/.exec(id);
+  return m ? halvesItem(m[1] as Track, m[2].split(".").map(Number)) : null;
+}
+function randomHalves(level: Track, seen: Set<string>): PoolItem | null {
+  const n = sentencesOf(level).length;
+  if (n < HALVES * 2) return null;
+  for (let tries = 0; tries < 20; tries++) {
+    const item = halvesItem(level, shuffle([...Array(n).keys()]).slice(0, HALVES));
+    if (item && !seen.has(item.id) && item.answer.split(MATCH_SEP).join() !== (item.options ?? []).join()) return item;
+  }
+  return null;
+}
+
 type Locale = "es" | "de" | "en";
 
 export function localize(p: PoolItem, locale: Locale, instructions: Record<Exercise["kind"] | "listening" | "pictureWord" | "pictureType", string>): Exercise {
@@ -298,7 +441,7 @@ export function drawRound(level: Track, seen: Set<string>, size?: number): PoolI
   const templates = templatesOf(level);
   const longLevel = ["C1", "C2"].includes(level);
   const reading = longLevel || Math.random() < 0.55 ? drawReading(level, seen) : [];
-  const specials = pickSpecials(level, seen, n >= 8 ? 2 : 1);
+  const specials = pickSpecials(level, seen, n >= 10 ? 3 : n >= 8 ? 2 : 1);
   const pic = Math.random() < 0.75 ? randomPicture(level, seen) : null;
   const genWanted = templates.length ? (n >= 8 ? 2 : 1) : 0;
   const fixed = reading.length + specials.length + (pic ? 1 : 0);
@@ -348,7 +491,7 @@ function spreadKinds(items: PoolItem[]): PoolItem[] {
 
 function pickSpecials(level: Track, seen: Set<string>, count: number): PoolItem[] {
   const out: PoolItem[] = [];
-  for (const make of shuffle([randomMatch, randomArticle, randomSort])) {
+  for (const make of shuffle([randomMatch, randomArticle, randomSort, randomConjugate, randomScramble, randomHalves])) {
     if (out.length >= count) break;
     const item = make(level, seen);
     if (item) out.push(item);

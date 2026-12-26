@@ -438,7 +438,10 @@
       "build": "Forma la palabra con las piezas.",
       "picture": "¿Qué hay en la imagen? Elige la palabra con artículo.",
       "pictureWord": "Toca la imagen correcta.",
-      "pictureType": "¿Qué hay en la imagen? Escribe la palabra con artículo."
+      "pictureType": "¿Qué hay en la imagen? Escribe la palabra con artículo.",
+      "conjugate": "Completa las formas del verbo.",
+      "scramble": "Ordena las letras y forma la palabra.",
+      "halves": "Une cada inicio de frase con su final."
     },
     "check": "Comprobar",
     "next": "Siguiente",
@@ -510,7 +513,11 @@
     "sortHelp": "Toca una palabra y luego la columna correcta. En la computadora también puedes arrastrarlas.",
     "buildMeaning": "Significado",
     "buildHelp": "Toca las piezas en el orden correcto. No todas se necesitan.",
-    "pictureTypeHere": "p. ej. der Hund"
+    "pictureTypeHere": "p. ej. der Hund",
+    "halvesHelp": "Toca un inicio y luego el final que le corresponde. Toca una pareja para deshacerla.",
+    "scrambleHelp": "Toca las letras en orden. Toca una letra de la palabra para devolverla.",
+    "scrambleMeaning": "Significado",
+    "conjugateTense": "Tiempo"
   },
   "learnNav": {
     "practice": "Ejercicios",
@@ -939,7 +946,10 @@
       "dialog": "Diálogo",
       "transform": "Transformar",
       "build": "Formación de palabras",
-      "picture": "Palabras con imágenes"
+      "picture": "Palabras con imágenes",
+      "conjugate": "Conjugación",
+      "scramble": "Letras revueltas",
+      "halves": "Mitades de frase"
     },
     "tip": {
       "title": "El consejo de Milly",

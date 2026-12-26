@@ -438,7 +438,10 @@
       "build": "Bau das Wort aus den Bausteinen.",
       "picture": "Was ist auf dem Bild? Wähle das Wort mit Artikel.",
       "pictureWord": "Tippe das passende Bild an.",
-      "pictureType": "Was ist auf dem Bild? Schreib das Wort mit Artikel."
+      "pictureType": "Was ist auf dem Bild? Schreib das Wort mit Artikel.",
+      "conjugate": "Ergänze die Verbformen.",
+      "scramble": "Bring die Buchstaben in die richtige Reihenfolge.",
+      "halves": "Verbinde jeden Satzanfang mit dem passenden Ende."
     },
     "check": "Prüfen",
     "next": "Weiter",
@@ -510,7 +513,11 @@
     "sortHelp": "Tippe ein Wort an und dann die passende Spalte. Am Computer kannst du die Wörter auch ziehen.",
     "buildMeaning": "Bedeutung",
     "buildHelp": "Tippe die Bausteine in der richtigen Reihenfolge an. Nicht alle werden gebraucht.",
-    "pictureTypeHere": "z. B. der Hund"
+    "pictureTypeHere": "z. B. der Hund",
+    "halvesHelp": "Tippe einen Satzanfang an und dann das passende Ende. Tippe ein Paar an, um es zu lösen.",
+    "scrambleHelp": "Tippe die Buchstaben der Reihe nach an. Tippe einen Buchstaben im Wort an, um ihn zurückzulegen.",
+    "scrambleMeaning": "Bedeutung",
+    "conjugateTense": "Zeitform"
   },
   "learnNav": {
     "practice": "Üben",
@@ -939,7 +946,10 @@
       "dialog": "Dialog",
       "transform": "Umformen",
       "build": "Wortbildung",
-      "picture": "Bildwörter"
+      "picture": "Bildwörter",
+      "conjugate": "Konjugation",
+      "scramble": "Buchstabensalat",
+      "halves": "Satzhälften"
     },
     "tip": {
       "title": "Millys Tipp",
