@@ -33,7 +33,7 @@ export default async function VocabPage({ params }: { params: Promise<{ locale: 
       .limit(2000)
       .returns<Row[]>();
     const loc = locale as "es" | "de" | "en";
-    const instructions = { choice: "", gap: "", order: "", match: "", reading: "", dictation: "", error: "", article: "", sort: "", dialog: "", transform: "", build: "", picture: "", conjugate: "", scramble: "", halves: "", pictureWord: "", pictureType: "", listening: "" };
+    const instructions = { choice: "", gap: "", order: "", match: "", reading: "", dictation: "", error: "", article: "", sort: "", dialog: "", transform: "", build: "", picture: "", conjugate: "", scramble: "", halves: "", numbers: "", cases: "", opposites: "", pictureWord: "", pictureType: "", listening: "" };
     items = (data ?? []).flatMap((r) => {
       const p = poolItem(r.exercise_id);
       return p ? [{ ex: localize(p, loc, instructions), given: r.answer, correct: r.correct, points: r.points, at: r.created_at }] : [];

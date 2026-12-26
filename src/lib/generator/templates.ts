@@ -11,13 +11,13 @@ import { ADJECTIVES, MOTION, NOUNS, PREPS, SUBJECTS, VERBS, type Cat, type Gende
 type Case = "nom" | "acc" | "dat" | "gen";
 type L = { es: string; de: string; en: string };
 
-const DEF: Record<Case, Record<Gender, string>> = {
+export const DEF: Record<Case, Record<Gender, string>> = {
   nom: { m: "der", f: "die", n: "das" },
   acc: { m: "den", f: "die", n: "das" },
   dat: { m: "dem", f: "der", n: "dem" },
   gen: { m: "des", f: "der", n: "des" },
 };
-const INDEF: Record<Case, Record<Gender, string>> = {
+export const INDEF: Record<Case, Record<Gender, string>> = {
   nom: { m: "ein", f: "eine", n: "ein" },
   acc: { m: "einen", f: "eine", n: "ein" },
   dat: { m: "einem", f: "einer", n: "einem" },
@@ -54,7 +54,7 @@ const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 const has = (n: Noun, cats?: Cat[]) => !!cats && n.cats.some((c) => cats.includes(c));
 
 /** Nomenform im Fall (n-Deklination, Genitiv-s) */
-function form(n: Noun, c: Case) {
+export function form(n: Noun, c: Case) {
   if (c === "nom") return n.s;
   if (n.weak) return n.weakForm ?? n.pl;
   if (c === "gen" && n.g !== "f") return n.gen ?? `${n.s}s`;

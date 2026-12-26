@@ -441,7 +441,10 @@
       "pictureType": "Was ist auf dem Bild? Schreib das Wort mit Artikel.",
       "conjugate": "Ergänze die Verbformen.",
       "scramble": "Bring die Buchstaben in die richtige Reihenfolge.",
-      "halves": "Verbinde jeden Satzanfang mit dem passenden Ende."
+      "halves": "Verbinde jeden Satzanfang mit dem passenden Ende.",
+      "numbers": "Hör zu und schreib die Zahl mit Ziffern.",
+      "cases": "In welchem Fall steht der markierte Satzteil?",
+      "opposites": "Ordne jedem Wort sein Gegenteil zu."
     },
     "check": "Prüfen",
     "next": "Weiter",
@@ -517,7 +520,10 @@
     "halvesHelp": "Tippe einen Satzanfang an und dann das passende Ende. Tippe ein Paar an, um es zu lösen.",
     "scrambleHelp": "Tippe die Buchstaben der Reihe nach an. Tippe einen Buchstaben im Wort an, um ihn zurückzulegen.",
     "scrambleMeaning": "Bedeutung",
-    "conjugateTense": "Zeitform"
+    "conjugateTense": "Zeitform",
+    "numbersHelp": "Zum Beispiel 47, 3,50 oder 14:30.",
+    "oppositesHelp": "Tippe ein Wort an und dann sein Gegenteil. Tippe ein Paar an, um es zu lösen.",
+    "numbersPlaceholder": "Mit Ziffern schreiben …"
   },
   "learnNav": {
     "practice": "Üben",
@@ -949,7 +955,10 @@
       "picture": "Bildwörter",
       "conjugate": "Konjugation",
       "scramble": "Buchstabensalat",
-      "halves": "Satzhälften"
+      "halves": "Satzhälften",
+      "numbers": "Zahlen hören",
+      "cases": "Fälle",
+      "opposites": "Gegenteile"
     },
     "tip": {
       "title": "Millys Tipp",

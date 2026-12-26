@@ -441,7 +441,10 @@
       "pictureType": "What's in the picture? Type the word with its article.",
       "conjugate": "Fill in the verb forms.",
       "scramble": "Put the letters in the right order.",
-      "halves": "Match each sentence beginning with its ending."
+      "halves": "Match each sentence beginning with its ending.",
+      "numbers": "Listen and write the number in digits.",
+      "cases": "Which case is the marked part in?",
+      "opposites": "Match each word with its opposite."
     },
     "check": "Check",
     "next": "Next",
@@ -517,7 +520,10 @@
     "halvesHelp": "Tap a beginning, then its matching ending. Tap a pair to undo it.",
     "scrambleHelp": "Tap the letters in order. Tap a letter in the word to put it back.",
     "scrambleMeaning": "Meaning",
-    "conjugateTense": "Tense"
+    "conjugateTense": "Tense",
+    "numbersHelp": "For example 47, 3,50 or 14:30.",
+    "oppositesHelp": "Tap a word, then its opposite. Tap a pair to undo it.",
+    "numbersPlaceholder": "Type in digits …"
   },
   "learnNav": {
     "practice": "Practice",
@@ -949,7 +955,10 @@
       "picture": "Picture words",
       "conjugate": "Conjugation",
       "scramble": "Letter scramble",
-      "halves": "Sentence halves"
+      "halves": "Sentence halves",
+      "numbers": "Numbers",
+      "cases": "Cases",
+      "opposites": "Opposites"
     },
     "tip": {
       "title": "Milly's tip",

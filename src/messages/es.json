@@ -441,7 +441,10 @@
       "pictureType": "¿Qué hay en la imagen? Escribe la palabra con artículo.",
       "conjugate": "Completa las formas del verbo.",
       "scramble": "Ordena las letras y forma la palabra.",
-      "halves": "Une cada inicio de frase con su final."
+      "halves": "Une cada inicio de frase con su final.",
+      "numbers": "Escucha y escribe el número con cifras.",
+      "cases": "¿En qué caso está la parte marcada?",
+      "opposites": "Une cada palabra con su contrario."
     },
     "check": "Comprobar",
     "next": "Siguiente",
@@ -517,7 +520,10 @@
     "halvesHelp": "Toca un inicio y luego el final que le corresponde. Toca una pareja para deshacerla.",
     "scrambleHelp": "Toca las letras en orden. Toca una letra de la palabra para devolverla.",
     "scrambleMeaning": "Significado",
-    "conjugateTense": "Tiempo"
+    "conjugateTense": "Tiempo",
+    "numbersHelp": "Por ejemplo 47, 3,50 o 14:30.",
+    "oppositesHelp": "Toca una palabra y luego su contrario. Toca una pareja para deshacerla.",
+    "numbersPlaceholder": "Escribe con cifras …"
   },
   "learnNav": {
     "practice": "Ejercicios",
@@ -949,7 +955,10 @@
       "picture": "Palabras con imágenes",
       "conjugate": "Conjugación",
       "scramble": "Letras revueltas",
-      "halves": "Mitades de frase"
+      "halves": "Mitades de frase",
+      "numbers": "Números y horas",
+      "cases": "Casos",
+      "opposites": "Contrarios"
     },
     "tip": {
       "title": "El consejo de Milly",

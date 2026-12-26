@@ -22,6 +22,7 @@ import pictures from "@/content/pool/bilder.json";
 import { isLevel, MATCH_SEP, ROUND_SIZE, pictureMode, type Exercise, type Track } from "./types";
 import { fromId, generate, templatesFor } from "@/lib/generator/templates";
 import { VERBS } from "@/lib/generator/lexicon";
+import { casesFromId, numbersFromId, oppositesFromId, randomCases, randomNumbers, randomOpposites } from "./more-kinds";
 
 /**
  * Übungsvorrat: handgeschriebene Beispiele + einmalig erzeugte Übungen (src/content/pool/*.json).
@@ -55,7 +56,7 @@ export function poolSize(level: Track) {
 export function poolItem(id: string) {
   return (
     BY_ID.get(id) ??
-    (id.startsWith("g-") ? fromId(id) : id.startsWith("m-") ? matchFromId(id) : id.startsWith("a-") ? articleFromId(id) : id.startsWith("s-") ? sortFromId(id) : id.startsWith("p-") ? pictureFromId(id) : id.startsWith("k-") ? conjugateFromId(id) : id.startsWith("w-") ? scrambleFromId(id) : id.startsWith("h-") ? halvesFromId(id) : null)
+    (id.startsWith("g-") ? fromId(id) : id.startsWith("m-") ? matchFromId(id) : id.startsWith("a-") ? articleFromId(id) : id.startsWith("s-") ? sortFromId(id) : id.startsWith("p-") ? pictureFromId(id) : id.startsWith("k-") ? conjugateFromId(id) : id.startsWith("w-") ? scrambleFromId(id) : id.startsWith("h-") ? halvesFromId(id) : id.startsWith("z-") ? numbersFromId(id) : id.startsWith("c-") ? casesFromId(id) : id.startsWith("o-") ? oppositesFromId(id) : null)
   );
 }
 
@@ -491,7 +492,7 @@ function spreadKinds(items: PoolItem[]): PoolItem[] {
 
 function pickSpecials(level: Track, seen: Set<string>, count: number): PoolItem[] {
   const out: PoolItem[] = [];
-  for (const make of shuffle([randomMatch, randomArticle, randomSort, randomConjugate, randomScramble, randomHalves])) {
+  for (const make of shuffle([randomMatch, randomArticle, randomSort, randomConjugate, randomScramble, randomHalves, randomNumbers, randomCases, randomOpposites])) {
     if (out.length >= count) break;
     const item = make(level, seen);
     if (item) out.push(item);

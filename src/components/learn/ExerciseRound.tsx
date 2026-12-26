@@ -290,7 +290,9 @@ function ExerciseCard({ ex, locked, onAnswer }: { ex: Exercise; locked: boolean;
       {ex.kind === "article" && <ArticleBlitz ex={ex} locked={locked} onAnswer={onAnswer} />}
       {ex.kind === "sort" && <SortBoard ex={ex} locked={locked} onAnswer={onAnswer} />}
       {ex.kind === "build" && <BuildBoard ex={ex} locked={locked} onAnswer={onAnswer} />}
-      {ex.kind === "halves" && <MatchBoard ex={ex} locked={locked} onAnswer={onAnswer} />}
+      {(ex.kind === "halves" || ex.kind === "opposites") && <MatchBoard ex={ex} locked={locked} onAnswer={onAnswer} />}
+      {ex.kind === "numbers" && <NumbersCard ex={ex} locked={locked} onAnswer={onAnswer} />}
+      {ex.kind === "cases" && <CasesCard ex={ex} locked={locked} onAnswer={onAnswer} />}
       {ex.kind === "conjugate" && <ConjugateBoard ex={ex} locked={locked} onAnswer={onAnswer} />}
       {ex.kind === "scramble" && <ScrambleBoard ex={ex} locked={locked} onAnswer={onAnswer} />}
       {ex.kind === "picture" && <PictureCard ex={ex} locked={locked} onAnswer={onAnswer} />}
@@ -572,7 +574,7 @@ function MatchBoard({ ex, locked, onAnswer }: { ex: Exercise; locked: boolean; o
 
   return (
     <div className="mt-5">
-      <p className="text-sm text-ink-soft">{t(ex.kind === "halves" ? "halvesHelp" : "matchHelp")}</p>
+      <p className="text-sm text-ink-soft">{t(ex.kind === "halves" ? "halvesHelp" : ex.kind === "opposites" ? "oppositesHelp" : "matchHelp")}</p>
       <div className={`mt-4 grid gap-3 sm:gap-6 ${ex.kind === "halves" ? "grid-cols-1 sm:grid-cols-2" : "grid-cols-2"}`}>
         <div className="grid content-start gap-2">
           {ex.options.map((w, l) => (
@@ -990,6 +992,84 @@ function ScrambleBoard({ ex, locked, onAnswer }: { ex: Exercise; locked: boolean
           </div>
         </>
       )}
+    </div>
+  );
+}
+
+/** Zahlen hören: Milly sagt eine Zahl, einen Preis oder eine Uhrzeit, man schreibt sie mit Ziffern. */
+function NumbersCard({ ex, locked, onAnswer }: { ex: Exercise; locked: boolean; onAnswer: (given: string) => void }) {
+  const t = useTranslations("learn");
+  const [given, setGiven] = useState("");
+  useEffect(() => setGiven(""), [ex.id]);
+  return (
+    <div data-numbers>
+      <SpeakButtons text={ex.sentence} reveal={locked} />
+      <p className="mt-3 text-sm text-ink-soft">{t("numbersHelp")}</p>
+      <form
+        className="mt-3 flex flex-col gap-3 sm:flex-row"
+        onSubmit={(e) => {
+          e.preventDefault();
+          if (given.trim() && !locked) onAnswer(given.trim());
+        }}
+      >
+        <input
+          value={given}
+          disabled={locked}
+          onChange={(e) => setGiven(e.target.value)}
+          inputMode="decimal"
+          autoComplete="off"
+          placeholder={t("numbersPlaceholder")}
+          className="min-w-0 flex-1 rounded-2xl border border-ink/10 bg-cream px-4 py-3 font-display text-2xl outline-none focus:bg-paper focus:ring-4 focus:ring-sun"
+          data-numbers-input
+        />
+        {!locked && (
+          <button className="btn btn-primary" disabled={!given.trim()}>
+            {t("check")}
+          </button>
+        )}
+      </form>
+    </div>
+  );
+}
+
+/** Fall erkennen: der Satzteil in [eckigen Klammern] wird markiert, darunter die Fälle zur Auswahl. */
+function CasesCard({ ex, locked, onAnswer }: { ex: Exercise; locked: boolean; onAnswer: (given: string) => void }) {
+  const [given, setGiven] = useState("");
+  useEffect(() => setGiven(""), [ex.id]);
+  const m = /^(.*)\[(.+)\](.*)$/.exec(ex.sentence);
+  return (
+    <div data-cases>
+      <p className="mt-5 font-display text-2xl font-bold leading-snug sm:text-3xl">
+        {m ? (
+          <>
+            {m[1]}
+            <mark className="rounded-lg bg-sun px-1.5 text-ink">{m[2]}</mark>
+            {m[3]}
+          </>
+        ) : (
+          ex.sentence
+        )}
+      </p>
+      <div className="mt-5 grid grid-cols-2 gap-3">
+        {ex.options.map((o) => {
+          const state = !locked ? "" : o === ex.answer ? "bg-mint-soft" : o === given ? "bg-coral-soft" : "opacity-60";
+          return (
+            <button
+              key={o}
+              type="button"
+              disabled={locked}
+              data-case={o}
+              onClick={() => {
+                setGiven(o);
+                onAnswer(o);
+              }}
+              className={`btn btn-light !rounded-2xl whitespace-normal ${state}`}
+            >
+              {o}
+            </button>
+          );
+        })}
+      </div>
     </div>
   );
 }

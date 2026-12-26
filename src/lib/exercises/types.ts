@@ -39,9 +39,9 @@ export const isLevel = (t: string): t is Level => (LEVELS as string[]).includes(
  *           w = Wort wählen, b = Bild wählen (sentence = Wort, pictures = Bild je Option), t = Wort tippen
  * - build:  Wortbildung; sentence = Bedeutung, options = Bausteine (mit Ablenkern), Antwort = Bausteine mit " + ", hint = fertiges Wort
  */
-export type ExerciseKind = "choice" | "gap" | "order" | "match" | "reading" | "dictation" | "error" | "article" | "sort" | "dialog" | "transform" | "build" | "picture" | "conjugate" | "scramble" | "halves";
+export type ExerciseKind = "choice" | "gap" | "order" | "match" | "reading" | "dictation" | "error" | "article" | "sort" | "dialog" | "transform" | "build" | "picture" | "conjugate" | "scramble" | "halves" | "numbers" | "cases" | "opposites";
 /** Alle Übungsarten in fester Reihenfolge (Statistik, Abzeichen). */
-export const ALL_KINDS: ExerciseKind[] = ["choice", "gap", "order", "match", "reading", "dictation", "error", "article", "sort", "dialog", "transform", "build", "picture", "conjugate", "scramble", "halves"];
+export const ALL_KINDS: ExerciseKind[] = ["choice", "gap", "order", "match", "reading", "dictation", "error", "article", "sort", "dialog", "transform", "build", "picture", "conjugate", "scramble", "halves", "numbers", "cases", "opposites"];
 export const BUILD_SEP = " + ";
 export type ExerciseContent = {
   kind: ExerciseKind;
@@ -114,6 +114,11 @@ export const pictureSrc = (code: string) => `/bilder/${code}.svg`;
  */
 export function grade(ex: Pick<ExerciseContent, "answer" | "alternatives"> & { kind?: ExerciseKind }, given: string): "exact" | "close" | "wrong" {
   const g = norm(given);
+  if (ex.kind === "numbers") {
+    // Ziffern vergleichen: Leerzeichen, €, "Uhr" und "Euro" zählen nicht
+    const clean = (x: string) => x.toLowerCase().replace(/€|euro|uhr|\s/g, "").replace(/^0(\d)/, "$1");
+    return [ex.answer, ...ex.alternatives].some((a) => clean(a) === clean(given)) ? "exact" : "wrong";
+  }
   if (ex.kind === "conjugate") {
     // jede Form einzeln; nur fehlende Umlaute/ß gelten als fast richtig, keine Tippfehler (es geht um die Endung)
     const a = ex.answer.split(MATCH_SEP), b = given.split(MATCH_SEP);
@@ -157,6 +162,9 @@ export function archiveHeadline(ex: Pick<Exercise, "kind" | "sentence" | "answer
     case "conjugate":
     case "scramble":
     case "halves":
+    case "numbers":
+    case "cases":
+    case "opposites":
     case "sort":
       return ex.explanation;
     case "error":
@@ -174,4 +182,4 @@ export function archiveHeadline(ex: Pick<Exercise, "kind" | "sentence" | "answer
   }
 }
 /** Übungsarten, bei denen die Erklärung schon die Lösung ist (Archiv zeigt sie als Überschrift). */
-export const SUMMARY_KINDS: ExerciseKind[] = ["match", "article", "sort", "conjugate", "scramble", "halves"];
+export const SUMMARY_KINDS: ExerciseKind[] = ["match", "article", "sort", "conjugate", "scramble", "halves", "numbers", "cases", "opposites"];

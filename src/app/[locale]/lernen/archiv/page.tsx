@@ -26,7 +26,7 @@ export default async function ArchivePage({ params }: { params: Promise<{ locale
       .limit(300)
       .returns<Row[]>();
     const loc = locale as "es" | "de" | "en";
-    const instructions = { choice: t("kinds.choice"), gap: t("kinds.gap"), order: t("kinds.order"), match: t("kinds.match"), reading: t("kinds.reading"), dictation: t("kinds.dictation"), error: t("kinds.error"), article: t("kinds.article"), sort: t("kinds.sort"), dialog: t("kinds.dialog"), transform: t("kinds.transform"), build: t("kinds.build"), picture: t("kinds.picture"), conjugate: t("kinds.conjugate"), scramble: t("kinds.scramble"), halves: t("kinds.halves"), pictureWord: t("kinds.pictureWord"), pictureType: t("kinds.pictureType"), listening: t("kinds.listening") };
+    const instructions = { choice: t("kinds.choice"), gap: t("kinds.gap"), order: t("kinds.order"), match: t("kinds.match"), reading: t("kinds.reading"), dictation: t("kinds.dictation"), error: t("kinds.error"), article: t("kinds.article"), sort: t("kinds.sort"), dialog: t("kinds.dialog"), transform: t("kinds.transform"), build: t("kinds.build"), picture: t("kinds.picture"), conjugate: t("kinds.conjugate"), scramble: t("kinds.scramble"), halves: t("kinds.halves"), numbers: t("kinds.numbers"), cases: t("kinds.cases"), opposites: t("kinds.opposites"), pictureWord: t("kinds.pictureWord"), pictureType: t("kinds.pictureType"), listening: t("kinds.listening") };
     items = (data ?? []).flatMap((r) => {
       const p = poolItem(r.exercise_id);
       return p ? [{ ex: localize(p, loc, instructions), given: r.answer, correct: r.correct, points: r.points, at: r.created_at }] : [];
